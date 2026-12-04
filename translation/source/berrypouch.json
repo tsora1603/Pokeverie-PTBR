@@ -1,0 +1,113 @@
+{
+  "berrypouch.berry_pouch.tab": {
+    "en": "Berry Pouch"
+  },
+  "accessories.slot.pouch": {
+    "en": "Pouch"
+  },
+  "accessories.slot_group.utility": {
+    "en": "Cobblemon"
+  },
+  "advancements.berrypouch.apricorn_basket": {
+    "en": "Apricorn Basket"
+  },
+  "advancements.berrypouch.apricorn_basket.description": {
+    "en": "A dedicated basket for storing Apricorns, which can also be used to harvest Apricorns and Berries over a large area."
+  },
+  "advancements.berrypouch.apricorns": {
+    "en": "Only Seven Colors?"
+  },
+  "advancements.berrypouch.apricorns.description": {
+    "en": "Find all colors of Apricorns during your adventures!"
+  },
+  "advancements.berrypouch.berry_pouch": {
+    "en": "Berry Pouch"
+  },
+  "advancements.berrypouch.berry_pouch.description": {
+    "en": "A dedicated pouch for storing Berries. It can also be used to store bait."
+  },
+  "advancements.berrypouch.mutation_berries": {
+    "en": "The Great Mutated Berry Challenge"
+  },
+  "advancements.berrypouch.mutation_berries.description": {
+    "en": "Cultivate every type of mutated Berry!"
+  },
+  "advancements.berrypouch.natural_berries": {
+    "en": "The Great Natural Berry Challenge"
+  },
+  "advancements.berrypouch.natural_berries.description": {
+    "en": "Find every type of natural Berry during your adventures!"
+  },
+  "advancements.berrypouch.other_baits": {
+    "en": "Any Bait"
+  },
+  "advancements.berrypouch.other_baits.description": {
+    "en": "Obtain vanilla bait, or craft Poké Bait using a Campfire Pot!"
+  },
+  "advancements.berrypouch.pokeball_gun": {
+    "en": "A...Gun?"
+  },
+  "advancements.berrypouch.pokeball_gun.description": {
+    "en": "Save inventory space, quickly switch between, and fire Poké Balls!"
+  },
+  "advancements.berrypouch.poke_rods": {
+    "en": "We Need More Bait!"
+  },
+  "advancements.berrypouch.poke_rods.description": {
+    "en": "Quickly switch bait when using the Berry Pouch with a Poké Rod!"
+  },
+  "advancements.berrypouch.root": {
+    "en": "Berry Pouch"
+  },
+  "advancements.berrypouch.root.description": {
+    "en": "Thanks for downloading and playing the Berry Pouch Mod!"
+  },
+  "container.berrypouch.apricorn_basket": {
+    "en": "Apricorn Basket"
+  },
+  "container.berrypouch.pokeball_gun": {
+    "en": "Pokéball Launcher"
+  },
+  "message.berrypouch.auto_berry_toggled.false": {
+    "en": "Auto-equipped bait False"
+  },
+  "message.berrypouch.auto_berry_toggled.true": {
+    "en": "Auto-equipped bait True"
+  },
+  "message.berrypouch.autobait": {
+    "en": "Auto-equipped bait: %s"
+  },
+  "message.berrypouch.bait_dropped": {
+    "en": "Your pouch is full, dropped %s to the ground"
+  },
+  "message.berrypouch.capability_missing": {
+    "en": "Accessories system error"
+  },
+  "message.berrypouch.gun_slot_empty": {
+    "en": "Empty"
+  },
+  "message.berrypouch.marked_bait_exhausted": {
+    "en": "Marked bait exhausted!"
+  },
+  "message.berrypouch.marked_bait_exhausted_switching_none": {
+    "en": "Marked bait exhausted! Switched to none."
+  },
+  "message.berrypouch.need_pouch": {
+    "en": "You need to equip a Berry Pouch"
+  },
+  "message.berrypouch.no_bait_in_pouch": {
+    "en": "No available berries in pouch"
+  },
+  "message.berrypouch.not_holding_rod": {
+    "en": "You must holding a Cobblemon fishing rod."
+  },
+  "message.berrypouch.slot_empty": {
+    "en": "Empty"
+  },
+  "message.berrypouch.switched_bait": {
+    "en": "Bait: %s"
+  },
+  "message.berrypouch.switched_pokeball": {
+    "en": "%s"
+  }
+}

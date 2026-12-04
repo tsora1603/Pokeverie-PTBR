@@ -1,0 +1,410 @@
+#!/usr/bin/env python3
+"""Pipeline de tradução PT-BR do Pokéverie.
+
+Subcomandos:
+  fetch                 baixa mods do manifest.json e DLCs para .cache/mods
+  catalog               extrai en_us/zh_cn de todos os mods/packs -> .cache/catalog.json
+  sources               aplica translation/scope.json -> translation/source/<ns>.json
+  status                progresso por namespace
+  next NS [-n N]        gera lote de strings não traduzidas (.cache/batch/NS.tsv)
+  apply NS ARQ          aplica lote traduzido (linhas "id<TAB>texto")
+  validate [NS]         confere placeholders/formatação
+  build                 gera resource pack e datapack em overrides/
+
+Os textos usam \\n literal para quebras de linha dentro dos lotes TSV.
+"""
+import argparse, io, json, os, re, sys, zipfile, hashlib, subprocess, urllib.parse
+from collections import OrderedDict, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(ROOT, '.cache')
+TR = os.path.join(ROOT, 'translation')
+CJK = re.compile(r'[\u3400-\u9fff]')
+
+
+def jload(p):
+    with open(p, encoding='utf-8-sig') as f:
+        return json.load(f, object_pairs_hook=OrderedDict)
+
+
+def jdump(obj, p):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8') as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.write('\n')
+
+
+# ---------------------------------------------------------------- fetch
+def cmd_fetch(a):
+    mods = os.path.join(CACHE, 'mods')
+    os.makedirs(mods, exist_ok=True)
+    m = jload(os.path.join(ROOT, 'manifest.json'))
+
+    def get(f):
+        p, fi = f['projectID'], f['fileID']
+        url = f"https://www.curseforge.com/api/v1/mods/{p}/files/{fi}/download"
+        loc = subprocess.run(['curl', '-s', '-m', '30', '-o', '/dev/null', '-w', '%{redirect_url}', url],
+                             capture_output=True, text=True).stdout.strip()
+        if not loc:
+            return f'FALHA {p}/{fi}: sem redirect'
+        name = urllib.parse.unquote(urllib.parse.urlparse(loc).path.split('/')[-1])
+        out = os.path.join(mods, f'{p}__{name}')
+        if os.path.exists(out) and os.path.getsize(out) > 0:
+            return None
+        r = subprocess.run(['curl', '-s', '-L', '--retry', '3', '-m', '600', '-o', out, loc])
+        return None if r.returncode == 0 else f'FALHA {p}/{fi}: curl {r.returncode}'
+
+    with ThreadPoolExecutor(8) as ex:
+        for res in ex.map(get, m['files']):
+            if res:
+                print(res)
+    dlc = os.path.join(ROOT, 'overrides/config/dlc_manager/required')
+    for f in sorted(os.listdir(dlc)):
+        if not f.endswith('.dc'):
+            continue
+        t = open(os.path.join(dlc, f), encoding='utf-8').read()
+        url = re.search(r'directUrl = \["([^"]+)"', t)
+        name = re.search(r'file_name = "([^"]+)"', t)
+        if url and name:
+            out = os.path.join(mods, 'dlc__' + name.group(1))
+            if not os.path.exists(out):
+                subprocess.run(['curl', '-s', '-L', '-o', out, url.group(1)])
+    print('ok:', len(os.listdir(mods)), 'arquivos em', mods)
+
+
+# ---------------------------------------------------------------- catalog
+def iter_zip(zf, prefix):
+    """Gera (caminho, bytes) para lang/npcs/trainers, inclusive em jars aninhados."""
+    for info in zf.infolist():
+        n = info.filename
+        low = n.lower()
+        if low.endswith(('.jar', '.zip')):
+            try:
+                with zipfile.ZipFile(io.BytesIO(zf.read(n))) as z2:
+                    yield from iter_zip(z2, prefix + '!' + n)
+            except zipfile.BadZipFile:
+                pass
+        elif (re.search(r'/lang/(en_us|zh_cn)\.json$', low)
+              or re.search(r'data/[^/]+/(npcs|dialogues)/.+\.json$', low)
+              or re.search(r'data/rctmod/trainers/.+\.json$', low)):
+            yield prefix + '!' + n, zf.read(n)
+
+
+def layer_of(path):
+    # 0 = mod; 1 = pack embutido em mod; 2 = pack global do modpack
+    if path.startswith('OVR:'):
+        return 2
+    return 1 if re.search(r'!(?:[^!]*/)?packs/[^/]+/(assets|data)/', path) else 0
+
+
+def cmd_catalog(a):
+    mods = os.path.join(CACHE, 'mods')
+    entries = []
+    for f in sorted(os.listdir(mods)):
+        try:
+            with zipfile.ZipFile(os.path.join(mods, f)) as z:
+                entries += list(iter_zip(z, f))
+        except zipfile.BadZipFile:
+            print('ignorado (não é zip):', f)
+    gp = os.path.join(ROOT, 'overrides/global_packs')
+    for d in ('both', 'resourcepacks', 'datapacks'):
+        for f in sorted(os.listdir(os.path.join(gp, d))):
+            if f.endswith('.zip') and 'PTBR' not in f:
+                try:
+                    with zipfile.ZipFile(os.path.join(gp, d, f)) as z:
+                        entries += list(iter_zip(z, f'OVR:{d}/{f}'))
+                except zipfile.BadZipFile:
+                    pass
+    entries.sort(key=lambda e: layer_of(e[0]))
+    lang = {'en_us': defaultdict(OrderedDict), 'zh_cn': defaultdict(OrderedDict)}
+    npcs, trainers, dialogues = {}, {}, {}
+    for path, data in entries:
+        if '/zh_translation/' in path:
+            continue
+        inner = path.split('!')[-1]
+        try:
+            obj = json.loads(data.decode('utf-8-sig'), object_pairs_hook=OrderedDict)
+        except Exception:
+            continue
+        m = re.search(r'assets/([^/]+)/lang/(en_us|zh_cn)\.json$', inner)
+        if m and isinstance(obj, dict):
+            lang[m.group(2)][m.group(1)].update({k: v for k, v in obj.items() if isinstance(v, str)})
+        elif '/npcs/' in inner:
+            npcs[inner] = {'src': path, 'names': obj.get('names', []) if isinstance(obj, dict) else []}
+        elif '/dialogues/' in inner:
+            dialogues[inner] = path
+        elif 'rctmod/trainers/' in inner:
+            tid = inner.split('/')[-1][:-5]
+            trainers.setdefault(tid, {})[('pokeverie' if 'pokeverie' in path else 'rct')] = {
+                'src': path, 'name': obj.get('name') if isinstance(obj, dict) else None}
+    cat = {'en_us': lang['en_us'], 'zh_cn': lang['zh_cn'], 'npcs': npcs, 'trainers': trainers}
+    jdump(cat, os.path.join(CACHE, 'catalog.json'))
+    print('namespaces en:', len(lang['en_us']), 'zh:', len(lang['zh_cn']),
+          '| npcs:', len(npcs), '| treinadores:', len(trainers))
+
+
+# ---------------------------------------------------------------- sources
+def in_scope(key, rules):
+    inc = rules.get('include')
+    if inc and not any(re.search(p, key) for p in inc):
+        return False
+    return not any(re.search(p, key) for p in rules.get('exclude', []))
+
+
+def cmd_sources(a):
+    cat = jload(os.path.join(CACHE, 'catalog.json'))
+    scope = jload(os.path.join(TR, 'scope.json'))
+    glob_ex = scope.get('global_exclude', [])
+    for ns, rules in scope['namespaces'].items():
+        en = cat['en_us'].get(ns, {})
+        zh = cat['zh_cn'].get(ns, {})
+        rules = dict(rules)
+        rules['exclude'] = glob_ex + rules.get('exclude', [])
+        out = OrderedDict()
+        keys = list(en.keys()) + [k for k in zh if k not in en and rules.get('zh_only')]
+        for k in keys:
+            if not in_scope(k, rules):
+                continue
+            e, z = en.get(k), zh.get(k)
+            if e is not None and not re.search(r'[A-Za-zÀ-ÿ]', e) and not CJK.search(e):
+                continue  # só símbolos/números
+            item = OrderedDict()
+            item['en'] = e if e is not None else ''
+            if z and (e is None or CJK.search(e) or rules.get('with_zh')):
+                item['zh'] = z
+            out[k] = item
+        jdump(out, os.path.join(TR, 'source', ns + '.json'))
+        print(f'{ns}: {len(out)} chaves')
+    # nomes de NPCs do Cobblemon (são chaves de tradução literais, às vezes em chinês)
+    names = OrderedDict()
+    allen = {}
+    for d in cat['en_us'].values():
+        allen.update(d)
+    for inner, info in sorted(cat['npcs'].items()):
+        for n in info['names']:
+            if isinstance(n, str) and n not in allen and CJK.search(n):
+                names[n] = OrderedDict(en='', zh=n)
+    jdump(names, os.path.join(TR, 'source', '_npc_names.json'))
+    # nomes dos treinadores RCT sobrescritos em chinês pelo Pokeverie
+    tr = OrderedDict()
+    for tid, d in sorted(cat['trainers'].items()):
+        pv, rc = d.get('pokeverie'), d.get('rct')
+        if pv and pv.get('name') and CJK.search(pv['name']):
+            tr[tid] = OrderedDict(en=(rc or {}).get('name') or '', zh=pv['name'])
+    jdump(tr, os.path.join(TR, 'source', '_rct_trainers.json'))
+    print('_npc_names:', len(names), '| _rct_trainers:', len(tr))
+
+
+# ---------------------------------------------------------------- batches
+def load_ns(ns):
+    src = jload(os.path.join(TR, 'source', ns + '.json'))
+    p = os.path.join(TR, 'pt_br', ns + '.json')
+    dst = jload(p) if os.path.exists(p) else OrderedDict()
+    return src, dst, p
+
+
+def esc(s):
+    return s.replace('\\', '\\\\').replace('\n', '\\n').replace('\t', '\\t')
+
+
+def unesc(s):
+    out, i = [], 0
+    while i < len(s):
+        c = s[i]
+        if c == '\\' and i + 1 < len(s):
+            n = s[i + 1]
+            out.append({'n': '\n', 't': '\t', '\\': '\\'}.get(n, '\\' + n))
+            i += 2
+        else:
+            out.append(c)
+            i += 1
+    return ''.join(out)
+
+
+def cmd_next(a):
+    src, dst, _ = load_ns(a.ns)
+    keys = [k for k in src if k not in dst and (not a.prefix or k.startswith(a.prefix))]
+    batch = keys[:a.n]
+    os.makedirs(os.path.join(CACHE, 'batch'), exist_ok=True)
+    idx = {k: i for i, k in enumerate(src)}
+    lines = []
+    for k in batch:
+        s = src[k]
+        text = s['en'] if s['en'] and not CJK.search(s['en']) else s.get('zh', s['en'])
+        tag = '' if text is s['en'] else '[ZH] '
+        extra = f"  ||ZH: {esc(s['zh'])}" if a.zh and 'zh' in s and tag == '' else ''
+        lines.append(f"{idx[k]}\t{tag}{esc(text)}{extra}")
+    p = os.path.join(CACHE, 'batch', a.ns + '.tsv')
+    with open(p, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines) + '\n')
+    print(f'# {a.ns}: {len(batch)} de {len(keys)} pendentes (total {len(src)}) -> {p}')
+    if not a.quiet:
+        print('\n'.join(lines))
+
+
+def cmd_apply(a):
+    src, dst, p = load_ns(a.ns)
+    keys = list(src)
+    n = bad = 0
+    for line in open(a.file, encoding='utf-8'):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith('#'):
+            continue
+        i, _, txt = line.partition('\t')
+        if not i.strip().isdigit():
+            print('linha inválida:', line[:80]); bad += 1; continue
+        k = keys[int(i)]
+        dst[k] = unesc(txt)
+        n += 1
+    ordered = OrderedDict((k, dst[k]) for k in keys if k in dst)
+    jdump(ordered, p)
+    probs = check_ns(a.ns, src, ordered, only=None)
+    print(f'{a.ns}: +{n} aplicadas, {len(ordered)}/{len(src)} traduzidas, {len(probs)} alertas')
+    for pr in probs[:30]:
+        print('  !', pr)
+
+
+# ---------------------------------------------------------------- validate
+PH = re.compile(r'%(?:\d+\$)?[sdf%]|§[0-9a-fk-orA-FK-OR]|\{\{[^}]*\}\}|\{[A-Za-z0-9_.:]*\}|<[^<>\s]+>|\$\{[^}]+\}')
+
+
+def placeholders(s):
+    return sorted(PH.findall(s or ''))
+
+
+def check_ns(ns, src, dst, only=None):
+    probs = []
+    for k, t in dst.items():
+        if k not in src:
+            probs.append(f'{k}: chave não existe mais na fonte')
+            continue
+        s = src[k]
+        base = s['en'] if s['en'] and not CJK.search(s['en']) else s.get('zh', '')
+        if CJK.search(t):
+            probs.append(f'{k}: contém chinês')
+        a, b = placeholders(base), placeholders(t)
+        if a != b:
+            probs.append(f'{k}: placeholders {a} != {b}')
+    return probs
+
+
+def cmd_validate(a):
+    total = 0
+    for f in sorted(os.listdir(os.path.join(TR, 'pt_br'))):
+        ns = f[:-5]
+        if a.ns and ns != a.ns:
+            continue
+        src, dst, _ = load_ns(ns)
+        probs = check_ns(ns, src, dst)
+        total += len(probs)
+        for pr in probs:
+            print(f'[{ns}] {pr}')
+    print('alertas:', total)
+    return 1 if total and a.strict else 0
+
+
+def cmd_status(a):
+    rows = []
+    for f in sorted(os.listdir(os.path.join(TR, 'source'))):
+        ns = f[:-5]
+        src, dst, _ = load_ns(ns)
+        w = sum(len((v['en'] or v.get('zh', '')).split()) for v in src.values())
+        wd = sum(len((src[k]['en'] or src[k].get('zh', '')).split()) for k in dst if k in src)
+        rows.append((ns, len(dst), len(src), wd, w))
+    tot = [0, 0, 0, 0]
+    for ns, d, s, wd, w in rows:
+        print(f'{ns:40s} {d:6d}/{s:<6d} {100*d/max(s,1):5.1f}%  ({wd}/{w} palavras)')
+        tot = [tot[0] + d, tot[1] + s, tot[2] + wd, tot[3] + w]
+    print(f'{"TOTAL":40s} {tot[0]:6d}/{tot[1]:<6d} {100*tot[0]/max(tot[1],1):5.1f}%  ({tot[2]}/{tot[3]} palavras)')
+
+
+# ---------------------------------------------------------------- build
+PACK_FORMAT = 34  # 1.21 / 1.21.1
+
+
+def zip_dir(files, out):
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
+        for name in sorted(files):
+            zi = zipfile.ZipInfo(name, date_time=(2026, 1, 1, 0, 0, 0))
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(zi, files[name])
+
+
+def read_nested(outer, parts, cache):
+    """Lê um arquivo dentro de jars aninhados: parts = [jar_interno..., arquivo]."""
+    key = (outer,) + tuple(parts[:-1])
+    if key not in cache:
+        z = zipfile.ZipFile(outer)
+        for p in parts[:-1]:
+            z = zipfile.ZipFile(io.BytesIO(z.read(p)))
+        cache[key] = z
+    return cache[key].read(parts[-1])
+
+
+def cmd_build(a):
+    meta = jload(os.path.join(TR, 'scope.json'))
+    files = {}
+    files['pack.mcmeta'] = json.dumps({'pack': {
+        'pack_format': PACK_FORMAT,
+        'supported_formats': [34, 34],
+        'description': '§bPokéverie §fem Português Brasileiro §7(Minecraft em inglês)'}}, ensure_ascii=False, indent=2)
+    readme = os.path.join(ROOT, 'translation', 'PACK_README.txt')
+    if os.path.exists(readme):
+        files['LEIA-ME.txt'] = open(readme, encoding='utf-8').read()
+    count = 0
+    for f in sorted(os.listdir(os.path.join(TR, 'pt_br'))):
+        ns = f[:-5]
+        dst = jload(os.path.join(TR, 'pt_br', f))
+        if ns == '_rct_trainers' or not dst:
+            continue
+        target = meta.get('lang_namespace', {}).get(ns, ns.lstrip('_') if not ns.startswith('_') else 'pokeverie_ptbr')
+        path = f'assets/{target}/lang/en_us.json'
+        prev = json.loads(files[path]) if path in files else {}
+        prev.update(dst)
+        files[path] = json.dumps(prev, ensure_ascii=False, indent=1)
+        count += len(dst)
+    out = os.path.join(ROOT, 'overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip')
+    zip_dir({k: v.encode('utf-8') for k, v in files.items()}, out)
+    print(f'resource pack: {count} textos -> {os.path.relpath(out, ROOT)}')
+
+    # datapack com nomes dos treinadores RCT
+    trp = os.path.join(TR, 'pt_br', '_rct_trainers.json')
+    if os.path.exists(trp):
+        names = jload(trp)
+        cat = jload(os.path.join(CACHE, 'catalog.json'))
+        dfiles = {'pack.mcmeta': json.dumps({'pack': {'pack_format': 48,
+                  'description': 'Pokéverie PT-BR: nomes dos treinadores'}}, ensure_ascii=False, indent=2).encode()}
+        mods = os.path.join(CACHE, 'mods')
+        cache = {}
+        for tid, nm in names.items():
+            parts = cat['trainers'][tid]['pokeverie']['src'].split('!')
+            data = read_nested(os.path.join(mods, parts[0]), parts[1:], cache)
+            obj = json.loads(data.decode('utf-8-sig'), object_pairs_hook=OrderedDict)
+            obj['name'] = nm
+            rel = re.sub(r'^.*?(data/rctmod/trainers/)', r'\1', parts[-1])
+            dfiles[rel] = json.dumps(obj, ensure_ascii=False, indent=1).encode('utf-8')
+        out2 = os.path.join(ROOT, 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Treinadores.zip')
+        zip_dir(dfiles, out2)
+        print(f'datapack: {len(names)} treinadores -> {os.path.relpath(out2, ROOT)}')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sp = ap.add_subparsers(dest='cmd', required=True)
+    sp.add_parser('fetch')
+    sp.add_parser('catalog')
+    sp.add_parser('sources')
+    sp.add_parser('status')
+    p = sp.add_parser('next'); p.add_argument('ns'); p.add_argument('-n', type=int, default=200)
+    p.add_argument('--prefix'); p.add_argument('--zh', action='store_true'); p.add_argument('-q', '--quiet', action='store_true')
+    p = sp.add_parser('apply'); p.add_argument('ns'); p.add_argument('file')
+    p = sp.add_parser('validate'); p.add_argument('ns', nargs='?'); p.add_argument('--strict', action='store_true')
+    sp.add_parser('build')
+    a = ap.parse_args()
+    sys.exit(globals()['cmd_' + a.cmd](a) or 0)
+
+
+if __name__ == '__main__':
+    main()

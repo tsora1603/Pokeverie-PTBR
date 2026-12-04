@@ -1,0 +1,167 @@
+{
+  "mine_chat.network.client_missing": {
+    "en": "MineChat client is required to join this server."
+  },
+  "text.mine_chat.globe_channel": {
+    "en": "Globe"
+  },
+  "text.mine_chat.dm_channel": {
+    "en": "DM"
+  },
+  "text.mine_chat.team_channel": {
+    "en": "Team"
+  },
+  "text.mine_chat.system": {
+    "en": "System"
+  },
+  "text.mine_chat.other": {
+    "en": "Other"
+  },
+  "text.mine_chat.not_in_team": {
+    "en": "Not in any team!"
+  },
+  "text.mine_chat.select_player": {
+    "en": "Please select a player"
+  },
+  "text.mine_chat.player_search": {
+    "en": "Search"
+  },
+  "text.mine_chat.chat_unread_dm": {
+    "en": "Unread private messages"
+  },
+  "text.mine_chat.chat_unread_team": {
+    "en": "Unread team messages"
+  },
+  "text.mine_chat.offline": {
+    "en": " (offline)"
+  },
+  "text.mine_chat.recent_disabled": {
+    "en": "Recent Message Disabled"
+  },
+  "text.mine_chat.recent_enabled": {
+    "en": "Recent Message Enabled"
+  },
+  "text.mine_chat.globe_tool_tip": {
+    "en": "Click to switch recent message display"
+  },
+  "text.mine_chat.picture_message": {
+    "en": "[Image message]"
+  },
+  "text.mine_chat.unknow_picture": {
+    "en": "[Unknow Image]"
+  },
+  "text.mine_chat.picture_loading": {
+    "en": "[Loading Image...]"
+  },
+  "text.mine_chat.mention_you": {
+    "en": "mentioned you"
+  },
+  "text.mine_chat.server_not_installed": {
+    "en": "MineChat is not installed or disabled custom emojis on the server!"
+  },
+  "text.mine_chat.custom_emoji": {
+    "en": "Custom Emoji"
+  },
+  "text.mine_chat.common_emoji": {
+    "en": "Common Emoji"
+  },
+  "text.mine_chat.send_picture_tooltip": {
+    "en": "Left Click: Open emoji menu\nRight Click: Switch common/custom emoji"
+  },
+  "text.mine_chat.network_picture_disabled": {
+    "en": "Network picture receiving is disabled in the configuration file. Changes will take effect after re-entering the save."
+  },
+  "text.mine_chat.picture_group.minecraft": {
+    "en": "Minecraft"
+  },
+  "text.mine_chat.picture_group.other": {
+    "en": "Other"
+  },
+  "text.mine_chat.picture_group.mine_chat": {
+    "en": "MineChat"
+  },
+  "mine_chat.picture.custom_folder_added": {
+    "en": "Added custom picture folder: %s"
+  },
+  "mine_chat.picture.custom_folder_invalid": {
+    "en": "Custom picture folder already exists or is invalid: %s"
+  },
+  "mine_chat.picture.custom_loading.progress": {
+    "en": "Loading custom pictures: %s/%s"
+  },
+  "mine_chat.picture.custom_loading.finished": {
+    "en": "Finished loading custom pictures: %s/%s"
+  },
+  "mine_chat.picture.npc_call.calling": {
+    "en": "%s is calling you"
+  },
+  "mine_chat.picture.custom_config.title": {
+    "en": "Custom Picture Folders"
+  },
+  "mine_chat.picture.custom_config.add_file": {
+    "en": "Add File"
+  },
+  "mine_chat.picture.custom_config.delete": {
+    "en": "Delete"
+  },
+  "mine_chat.picture.custom_config.save_load": {
+    "en": "Save & Load"
+  },
+  "mine_chat.picture.custom_config.close": {
+    "en": "Close"
+  },
+  "mine_chat.picture.custom_config.empty": {
+    "en": "No custom pictures, please click add button or drag images into this window."
+  },
+  "mine_chat.picture.custom_config.invalid": {
+    "en": "Folder does not exist"
+  },
+  "mine_chat.picture.custom_folder_removed": {
+    "en": "Removed custom picture folder: %s"
+  },
+  "mine_chat.picture.custom_folder_reload": {
+    "en": "Custom pictures reloaded"
+  },
+  "mine_chat.picture.custom_config.save_and_load": {
+    "en": "Save & Load"
+  },
+  "mine_chat.picture.custom_config.error": {
+    "en": "Error"
+  },
+  "mine_chat.picture.custom_config.folder_not_exist": {
+    "en": "The selected folder does not exist"
+  },
+  "mine_chat.picture.custom_config.not_directory": {
+    "en": "The selected path is not a folder"
+  },
+  "mine_chat.picture.custom_config.not_readable": {
+    "en": "The selected folder cannot be read"
+  },
+  "mine_chat.picture.custom_config.root_forbidden": {
+    "en": "The filesystem root cannot be selected"
+  },
+  "mine_chat.picture.custom_config.too_many_files": {
+    "en": "The folder contains too many files. A maximum of %s files can be scanned"
+  },
+  "mine_chat.picture.custom_config.selection_error": {
+    "en": "An unknown error occurred while selecting the folder"
+  },
+  "mine_chat.picture.custom_config.add_failed": {
+    "en": "Unable to add this folder"
+  },
+  "gui.ok": {
+    "en": "OK"
+  },
+  "mine_chat.picture.custom_config.info": {
+    "en": "Info"
+  },
+  "mine_chat.picture.loading": {
+    "en": "Loading pictures. Temporary lag is normal, please wait patiently."
+  },
+  "mine_chat.picture.load_result": {
+    "en": "Successfully loaded %s pictures, %s failed to load"
+  },
+  "mine_chat.picture.load_failed": {
+    "en": "Failed to load pictures. Please check whether the image format is supported."
+  }
+}

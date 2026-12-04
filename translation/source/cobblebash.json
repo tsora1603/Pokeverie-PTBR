@@ -1,0 +1,656 @@
+{
+  "cobblebash.dialogue.action.battle": {
+    "en": "Battle"
+  },
+  "cobblebash.dialogue.action.cancel": {
+    "en": "Cancel"
+  },
+  "cobblebash.dialogue.battle_format.doubles_warning": {
+    "en": "This will be a Double Battle. Two Pokémon may fight at once!"
+  },
+  "cobblebash.dialogue.bug.boss.line_1": {
+    "en": "Every tiny opening becomes a swarm. Show me you can survive one."
+  },
+  "cobblebash.dialogue.bug.boss.name": {
+    "en": "The Hive Queen"
+  },
+  "cobblebash.dialogue.bug.trainer_1.line_1": {
+    "en": "Welcome to the Bug gym. The web is already set, so step carefully."
+  },
+  "cobblebash.dialogue.bug.trainer_1.name": {
+    "en": "The Trapper"
+  },
+  "cobblebash.dialogue.bug.trainer_2.line_1": {
+    "en": "Small wings, sharp instincts. Let us see if you can keep up."
+  },
+  "cobblebash.dialogue.bug.trainer_2.name": {
+    "en": "The Swarm"
+  },
+  "cobblebash.dialogue.dark.boss.line_1": {
+    "en": "No more warnings. Step forward, and bring your nerve with you."
+  },
+  "cobblebash.dialogue.dark.boss.name": {
+    "en": "Dark Boss"
+  },
+  "cobblebash.dialogue.dark.trainer_1.line_1": {
+    "en": "The Dark gym begins here. Keep your nerve where the light thins."
+  },
+  "cobblebash.dialogue.dark.trainer_1.name": {
+    "en": "Dark Trainer 1"
+  },
+  "cobblebash.dialogue.dark.trainer_2.line_1": {
+    "en": "Keep your eyes open. The nastiest tricks happen in plain sight."
+  },
+  "cobblebash.dialogue.dark.trainer_2.name": {
+    "en": "Dark Trainer 2"
+  },
+  "cobblebash.dialogue.dragon.boss.line_1": {
+    "en": "Stand tall. Dragons only respect challengers who refuse to bow."
+  },
+  "cobblebash.dialogue.dragon.boss.name": {
+    "en": "Dragon Boss"
+  },
+  "cobblebash.dialogue.dragon.trainer_1.line_1": {
+    "en": "The Dragon gym begins here. Show me the courage behind your roar."
+  },
+  "cobblebash.dialogue.dragon.trainer_1.name": {
+    "en": "Dragon Trainer 1"
+  },
+  "cobblebash.dialogue.dragon.trainer_2.line_1": {
+    "en": "A dragon battle is decided before the first roar fades."
+  },
+  "cobblebash.dialogue.dragon.trainer_2.name": {
+    "en": "Dragon Trainer 2"
+  },
+  "cobblebash.dialogue.electric.boss.line_1": {
+    "en": "I want to see if your spark can survive a storm."
+  },
+  "cobblebash.dialogue.electric.boss.name": {
+    "en": "Electric Boss"
+  },
+  "cobblebash.dialogue.electric.trainer_1.line_1": {
+    "en": "The Electric gym begins here. One spark is all it takes."
+  },
+  "cobblebash.dialogue.electric.trainer_1.name": {
+    "en": "Electric Trainer 1"
+  },
+  "cobblebash.dialogue.electric.trainer_2.line_1": {
+    "en": "One wrong step and this match is over in a flash."
+  },
+  "cobblebash.dialogue.electric.trainer_2.name": {
+    "en": "Electric Trainer 2"
+  },
+  "cobblebash.dialogue.elite4_champion.boss.line_1": {
+    "en": "You have reached your final challenge, Trainer. Prove you are worthy of the Champion's crown."
+  },
+  "cobblebash.dialogue.elite4_champion.boss.name": {
+    "en": "Champion Darius"
+  },
+  "cobblebash.dialogue.elite4_electric_ground.boss.line_1": {
+    "en": "The ground remembers every storm. Prove you can stand in both."
+  },
+  "cobblebash.dialogue.elite4_electric_ground.boss.name": {
+    "en": "Elite Four Cassian"
+  },
+  "cobblebash.dialogue.elite4_fire_fairy.boss.line_1": {
+    "en": "Flame reveals the shape of courage. Light reveals what is left."
+  },
+  "cobblebash.dialogue.elite4_fire_fairy.boss.name": {
+    "en": "Elite Four Solara"
+  },
+  "cobblebash.dialogue.elite4_grass_ghost.boss.line_1": {
+    "en": "Every victory decays. Every defeat takes root."
+  },
+  "cobblebash.dialogue.elite4_grass_ghost.boss.name": {
+    "en": "Elite Four Morrigan"
+  },
+  "cobblebash.dialogue.elite4_water_steel.boss.line_1": {
+    "en": "Steel bends in the deep. The tide does not."
+  },
+  "cobblebash.dialogue.elite4_water_steel.boss.name": {
+    "en": "Elite Four Calder"
+  },
+  "cobblebash.dialogue.fairy.boss.line_1": {
+    "en": "Charm, mischief, and power. You will need answers for all three."
+  },
+  "cobblebash.dialogue.fairy.boss.name": {
+    "en": "Fairy Boss"
+  },
+  "cobblebash.dialogue.fairy.trainer_1.line_1": {
+    "en": "The Fairy gym begins here. Pretty moves can still bite."
+  },
+  "cobblebash.dialogue.fairy.trainer_1.name": {
+    "en": "Fairy Trainer 1"
+  },
+  "cobblebash.dialogue.fairy.trainer_2.line_1": {
+    "en": "A pretty move can still hit like a hammer."
+  },
+  "cobblebash.dialogue.fairy.trainer_2.name": {
+    "en": "Fairy Trainer 2"
+  },
+  "cobblebash.dialogue.fighting.boss.line_1": {
+    "en": "Words are done. Show me the strength behind your training."
+  },
+  "cobblebash.dialogue.fighting.boss.name": {
+    "en": "Fighting Boss"
+  },
+  "cobblebash.dialogue.fighting.trainer_1.line_1": {
+    "en": "The Fighting gym begins here. Show me your opening move."
+  },
+  "cobblebash.dialogue.fighting.trainer_1.name": {
+    "en": "Fighting Trainer 1"
+  },
+  "cobblebash.dialogue.fighting.trainer_2.line_1": {
+    "en": "Plant your feet. If your stance breaks, so will your team."
+  },
+  "cobblebash.dialogue.fighting.trainer_2.name": {
+    "en": "Fighting Trainer 2"
+  },
+  "cobblebash.dialogue.fire.boss.line_1": {
+    "en": "If your resolve burns clean, you may leave here with my badge."
+  },
+  "cobblebash.dialogue.fire.boss.name": {
+    "en": "The Ash King"
+  },
+  "cobblebash.dialogue.fire.trainer_1.line_1": {
+    "en": "The Fire gym begins here. Every blaze starts with a spark."
+  },
+  "cobblebash.dialogue.fire.trainer_1.name": {
+    "en": "The Kindler"
+  },
+  "cobblebash.dialogue.fire.trainer_2.line_1": {
+    "en": "Heat alone is nothing. Control is what wins battles."
+  },
+  "cobblebash.dialogue.fire.trainer_2.name": {
+    "en": "The Furnace"
+  },
+  "cobblebash.dialogue.flying.boss.line_1": {
+    "en": "Meet me at the edge of the sky and prove you will not fall."
+  },
+  "cobblebash.dialogue.flying.boss.name": {
+    "en": "Flying Boss"
+  },
+  "cobblebash.dialogue.flying.trainer_1.line_1": {
+    "en": "The Flying gym begins here. Keep your footing when the wind rises."
+  },
+  "cobblebash.dialogue.flying.trainer_1.name": {
+    "en": "Flying Trainer 1"
+  },
+  "cobblebash.dialogue.flying.trainer_2.line_1": {
+    "en": "Up here, hesitation drops faster than any Pokemon."
+  },
+  "cobblebash.dialogue.flying.trainer_2.name": {
+    "en": "Flying Trainer 2"
+  },
+  "cobblebash.dialogue.ghost.boss.line_1": {
+    "en": "The brave do not fear shadows. They learn what waits inside them."
+  },
+  "cobblebash.dialogue.ghost.boss.name": {
+    "en": "Ghost Boss"
+  },
+  "cobblebash.dialogue.ghost.trainer_1.line_1": {
+    "en": "The Ghost gym begins here. Do not let the silence fool you."
+  },
+  "cobblebash.dialogue.ghost.trainer_1.name": {
+    "en": "Ghost Trainer 1"
+  },
+  "cobblebash.dialogue.ghost.trainer_2.line_1": {
+    "en": "Do not trust the silence. That is when ghosts move first."
+  },
+  "cobblebash.dialogue.ghost.trainer_2.name": {
+    "en": "Ghost Trainer 2"
+  },
+  "cobblebash.dialogue.grass.boss.line_1": {
+    "en": "Growth takes patience. Victory takes roots strong enough to hold."
+  },
+  "cobblebash.dialogue.grass.boss.name": {
+    "en": "Grass Boss"
+  },
+  "cobblebash.dialogue.grass.trainer_1.line_1": {
+    "en": "The Grass gym begins here. Roots first, then victory."
+  },
+  "cobblebash.dialogue.grass.trainer_1.name": {
+    "en": "Grass Trainer 1"
+  },
+  "cobblebash.dialogue.grass.trainer_2.line_1": {
+    "en": "Roots hold. Vines pull. Let us see where you stand."
+  },
+  "cobblebash.dialogue.grass.trainer_2.name": {
+    "en": "Grass Trainer 2"
+  },
+  "cobblebash.dialogue.ground.boss.line_1": {
+    "en": "The earth does not move for anyone. Make it move for you."
+  },
+  "cobblebash.dialogue.ground.boss.name": {
+    "en": "Ground Boss"
+  },
+  "cobblebash.dialogue.ground.trainer_1.line_1": {
+    "en": "The Ground gym begins here. Watch your step."
+  },
+  "cobblebash.dialogue.ground.trainer_1.name": {
+    "en": "Ground Trainer 1"
+  },
+  "cobblebash.dialogue.ground.trainer_2.line_1": {
+    "en": "The arena remembers every careless step."
+  },
+  "cobblebash.dialogue.ground.trainer_2.name": {
+    "en": "Ground Trainer 2"
+  },
+  "cobblebash.dialogue.ice.boss.line_1": {
+    "en": "One calm breath. One clean strike. That is all the cold allows."
+  },
+  "cobblebash.dialogue.ice.boss.name": {
+    "en": "Ice Boss"
+  },
+  "cobblebash.dialogue.ice.trainer_1.line_1": {
+    "en": "The Ice gym begins here. Stay calm, or crack."
+  },
+  "cobblebash.dialogue.ice.trainer_1.name": {
+    "en": "Ice Trainer 1"
+  },
+  "cobblebash.dialogue.ice.trainer_2.line_1": {
+    "en": "Stay calm. Panic cracks faster than thin ice."
+  },
+  "cobblebash.dialogue.ice.trainer_2.name": {
+    "en": "Ice Trainer 2"
+  },
+  "cobblebash.dialogue.normal.boss.line_1": {
+    "en": "Simple does not mean easy. Let us settle this properly."
+  },
+  "cobblebash.dialogue.normal.boss.name": {
+    "en": "Normal Boss"
+  },
+  "cobblebash.dialogue.normal.trainer_1.line_1": {
+    "en": "The Normal gym begins here. No tricks, just battle sense."
+  },
+  "cobblebash.dialogue.normal.trainer_1.name": {
+    "en": "Normal Trainer 1"
+  },
+  "cobblebash.dialogue.normal.trainer_2.line_1": {
+    "en": "No tricks here. Just clean reads and sharper timing."
+  },
+  "cobblebash.dialogue.normal.trainer_2.name": {
+    "en": "Normal Trainer 2"
+  },
+  "cobblebash.dialogue.poison.boss.line_1": {
+    "en": "Endure the venom, read the pattern, and maybe you earn the badge."
+  },
+  "cobblebash.dialogue.poison.boss.name": {
+    "en": "Poison Boss"
+  },
+  "cobblebash.dialogue.poison.trainer_1.line_1": {
+    "en": "The Poison gym begins here. One careless move is all it takes."
+  },
+  "cobblebash.dialogue.poison.trainer_1.name": {
+    "en": "Poison Trainer 1"
+  },
+  "cobblebash.dialogue.poison.trainer_2.line_1": {
+    "en": "The first mistake stings. The second one decides it."
+  },
+  "cobblebash.dialogue.poison.trainer_2.name": {
+    "en": "Poison Trainer 2"
+  },
+  "cobblebash.dialogue.psychic.boss.line_1": {
+    "en": "Mind against mind, then. Try to surprise me."
+  },
+  "cobblebash.dialogue.psychic.boss.name": {
+    "en": "Psychic Boss"
+  },
+  "cobblebash.dialogue.psychic.trainer_1.line_1": {
+    "en": "The Psychic gym begins here. Think carefully before you move."
+  },
+  "cobblebash.dialogue.psychic.trainer_1.name": {
+    "en": "Psychic Trainer 1"
+  },
+  "cobblebash.dialogue.psychic.trainer_2.line_1": {
+    "en": "If I know your move before you make it, is it still yours?"
+  },
+  "cobblebash.dialogue.psychic.trainer_2.name": {
+    "en": "Psychic Trainer 2"
+  },
+  "cobblebash.dialogue.rock.boss.line_1": {
+    "en": "If your team can weather this, the badge is yours."
+  },
+  "cobblebash.dialogue.rock.boss.name": {
+    "en": "Rock Boss"
+  },
+  "cobblebash.dialogue.rock.trainer_1.line_1": {
+    "en": "The Rock gym begins here. Stand firm or be broken."
+  },
+  "cobblebash.dialogue.rock.trainer_1.name": {
+    "en": "Rock Trainer 1"
+  },
+  "cobblebash.dialogue.rock.trainer_2.line_1": {
+    "en": "Pressure makes stone, but it also breaks weak teams."
+  },
+  "cobblebash.dialogue.rock.trainer_2.name": {
+    "en": "Rock Trainer 2"
+  },
+  "cobblebash.dialogue.steel.boss.line_1": {
+    "en": "I have tempered this team for challengers like you."
+  },
+  "cobblebash.dialogue.steel.boss.name": {
+    "en": "Steel Boss"
+  },
+  "cobblebash.dialogue.steel.trainer_1.line_1": {
+    "en": "The Steel gym begins here. Every strike is tested here."
+  },
+  "cobblebash.dialogue.steel.trainer_1.name": {
+    "en": "Steel Trainer 1"
+  },
+  "cobblebash.dialogue.steel.trainer_2.line_1": {
+    "en": "Steel does not rush. Steel waits for the perfect strike."
+  },
+  "cobblebash.dialogue.steel.trainer_2.name": {
+    "en": "Steel Trainer 2"
+  },
+  "cobblebash.dialogue.water.boss.line_1": {
+    "en": "Flow with the battle or be swept out of it."
+  },
+  "cobblebash.dialogue.water.boss.name": {
+    "en": "Water Boss"
+  },
+  "cobblebash.dialogue.water.trainer_1.line_1": {
+    "en": "The Water gym begins here. Flow with the battle or be swept away."
+  },
+  "cobblebash.dialogue.water.trainer_1.name": {
+    "en": "Water Trainer 1"
+  },
+  "cobblebash.dialogue.water.trainer_2.line_1": {
+    "en": "The tide turns slowly, then all at once."
+  },
+  "cobblebash.dialogue.water.trainer_2.name": {
+    "en": "Water Trainer 2"
+  },
+  "container.cobblebash.champion_beacon": {
+    "en": "Champion Beacon"
+  },
+  "item.cobblebash.smithing_template.champion_upgrade.additions_slot_description": {
+    "en": "Add Netherite Ingot"
+  },
+  "item.cobblebash.smithing_template.champion_upgrade.applies_to": {
+    "en": "Trainer Ribbons & Beacons"
+  },
+  "item.cobblebash.smithing_template.champion_upgrade.base_slot_description": {
+    "en": "Add a Trainer Ribbon or Beacon"
+  },
+  "item.cobblebash.smithing_template.champion_upgrade.ingredients": {
+    "en": "Netherite Ingot"
+  },
+  "cobblebash.dialogue.generated.trainer.aiden": {
+    "en": "Trainer Aiden"
+  },
+  "cobblebash.dialogue.generated.gym_leader.aiden": {
+    "en": "Gym Leader Aiden"
+  },
+  "cobblebash.dialogue.generated.trainer.ben": {
+    "en": "Trainer Ben"
+  },
+  "cobblebash.dialogue.generated.gym_leader.ben": {
+    "en": "Gym Leader Ben"
+  },
+  "cobblebash.dialogue.generated.trainer.caleb": {
+    "en": "Trainer Caleb"
+  },
+  "cobblebash.dialogue.generated.gym_leader.caleb": {
+    "en": "Gym Leader Caleb"
+  },
+  "cobblebash.dialogue.generated.trainer.dante": {
+    "en": "Trainer Dante"
+  },
+  "cobblebash.dialogue.generated.gym_leader.dante": {
+    "en": "Gym Leader Dante"
+  },
+  "cobblebash.dialogue.generated.trainer.eli": {
+    "en": "Trainer Eli"
+  },
+  "cobblebash.dialogue.generated.gym_leader.eli": {
+    "en": "Gym Leader Eli"
+  },
+  "cobblebash.dialogue.generated.trainer.felix": {
+    "en": "Trainer Felix"
+  },
+  "cobblebash.dialogue.generated.gym_leader.felix": {
+    "en": "Gym Leader Felix"
+  },
+  "cobblebash.dialogue.generated.trainer.grant": {
+    "en": "Trainer Grant"
+  },
+  "cobblebash.dialogue.generated.gym_leader.grant": {
+    "en": "Gym Leader Grant"
+  },
+  "cobblebash.dialogue.generated.trainer.hugo": {
+    "en": "Trainer Hugo"
+  },
+  "cobblebash.dialogue.generated.gym_leader.hugo": {
+    "en": "Gym Leader Hugo"
+  },
+  "cobblebash.dialogue.generated.trainer.ivan": {
+    "en": "Trainer Ivan"
+  },
+  "cobblebash.dialogue.generated.gym_leader.ivan": {
+    "en": "Gym Leader Ivan"
+  },
+  "cobblebash.dialogue.generated.trainer.jasper": {
+    "en": "Trainer Jasper"
+  },
+  "cobblebash.dialogue.generated.gym_leader.jasper": {
+    "en": "Gym Leader Jasper"
+  },
+  "cobblebash.dialogue.generated.trainer.kai": {
+    "en": "Trainer Kai"
+  },
+  "cobblebash.dialogue.generated.gym_leader.kai": {
+    "en": "Gym Leader Kai"
+  },
+  "cobblebash.dialogue.generated.trainer.leo": {
+    "en": "Trainer Leo"
+  },
+  "cobblebash.dialogue.generated.gym_leader.leo": {
+    "en": "Gym Leader Leo"
+  },
+  "cobblebash.dialogue.generated.trainer.miles": {
+    "en": "Trainer Miles"
+  },
+  "cobblebash.dialogue.generated.gym_leader.miles": {
+    "en": "Gym Leader Miles"
+  },
+  "cobblebash.dialogue.generated.trainer.nolan": {
+    "en": "Trainer Nolan"
+  },
+  "cobblebash.dialogue.generated.gym_leader.nolan": {
+    "en": "Gym Leader Nolan"
+  },
+  "cobblebash.dialogue.generated.trainer.owen": {
+    "en": "Trainer Owen"
+  },
+  "cobblebash.dialogue.generated.gym_leader.owen": {
+    "en": "Gym Leader Owen"
+  },
+  "cobblebash.dialogue.generated.trainer.theo": {
+    "en": "Trainer Theo"
+  },
+  "cobblebash.dialogue.generated.gym_leader.theo": {
+    "en": "Gym Leader Theo"
+  },
+  "cobblebash.dialogue.generated.trainer.ava": {
+    "en": "Trainer Ava"
+  },
+  "cobblebash.dialogue.generated.gym_leader.ava": {
+    "en": "Gym Leader Ava"
+  },
+  "cobblebash.dialogue.generated.trainer.bianca": {
+    "en": "Trainer Bianca"
+  },
+  "cobblebash.dialogue.generated.gym_leader.bianca": {
+    "en": "Gym Leader Bianca"
+  },
+  "cobblebash.dialogue.generated.trainer.clara": {
+    "en": "Trainer Clara"
+  },
+  "cobblebash.dialogue.generated.gym_leader.clara": {
+    "en": "Gym Leader Clara"
+  },
+  "cobblebash.dialogue.generated.trainer.daphne": {
+    "en": "Trainer Daphne"
+  },
+  "cobblebash.dialogue.generated.gym_leader.daphne": {
+    "en": "Gym Leader Daphne"
+  },
+  "cobblebash.dialogue.generated.trainer.elena": {
+    "en": "Trainer Elena"
+  },
+  "cobblebash.dialogue.generated.gym_leader.elena": {
+    "en": "Gym Leader Elena"
+  },
+  "cobblebash.dialogue.generated.trainer.freya": {
+    "en": "Trainer Freya"
+  },
+  "cobblebash.dialogue.generated.gym_leader.freya": {
+    "en": "Gym Leader Freya"
+  },
+  "cobblebash.dialogue.generated.trainer.gwen": {
+    "en": "Trainer Gwen"
+  },
+  "cobblebash.dialogue.generated.gym_leader.gwen": {
+    "en": "Gym Leader Gwen"
+  },
+  "cobblebash.dialogue.generated.trainer.iris": {
+    "en": "Trainer Iris"
+  },
+  "cobblebash.dialogue.generated.gym_leader.iris": {
+    "en": "Gym Leader Iris"
+  },
+  "cobblebash.dialogue.generated.trainer.jade": {
+    "en": "Trainer Jade"
+  },
+  "cobblebash.dialogue.generated.gym_leader.jade": {
+    "en": "Gym Leader Jade"
+  },
+  "cobblebash.dialogue.generated.trainer.kira": {
+    "en": "Trainer Kira"
+  },
+  "cobblebash.dialogue.generated.gym_leader.kira": {
+    "en": "Gym Leader Kira"
+  },
+  "cobblebash.dialogue.generated.trainer.lena": {
+    "en": "Trainer Lena"
+  },
+  "cobblebash.dialogue.generated.gym_leader.lena": {
+    "en": "Gym Leader Lena"
+  },
+  "cobblebash.dialogue.generated.trainer.maya": {
+    "en": "Trainer Maya"
+  },
+  "cobblebash.dialogue.generated.gym_leader.maya": {
+    "en": "Gym Leader Maya"
+  },
+  "cobblebash.dialogue.generated.trainer.nora": {
+    "en": "Trainer Nora"
+  },
+  "cobblebash.dialogue.generated.gym_leader.nora": {
+    "en": "Gym Leader Nora"
+  },
+  "cobblebash.dialogue.generated.trainer.piper": {
+    "en": "Trainer Piper"
+  },
+  "cobblebash.dialogue.generated.gym_leader.piper": {
+    "en": "Gym Leader Piper"
+  },
+  "cobblebash.dialogue.generated.trainer.rhea": {
+    "en": "Trainer Rhea"
+  },
+  "cobblebash.dialogue.generated.gym_leader.rhea": {
+    "en": "Gym Leader Rhea"
+  },
+  "cobblebash.dialogue.generated.trainer.talia": {
+    "en": "Trainer Talia"
+  },
+  "cobblebash.dialogue.generated.gym_leader.talia": {
+    "en": "Gym Leader Talia"
+  },
+  "message.cobblebash.cobble_dollars_reward": {
+    "en": "Received %s bonus Cobble Dollars."
+  },
+  "message.cobblebash.gym_entered": {
+    "en": "You entered the %s Gym."
+  },
+  "message.cobblebash.elite_four_entered": {
+    "en": "You entered the Elite Four challenge."
+  },
+  "message.cobblebash.leave_gym": {
+    "en": "[Leave Gym]"
+  },
+  "message.cobblebash.leave_gym.hover": {
+    "en": "Return to where you entered."
+  },
+  "message.cobblebash.trainer_build_range_fallback": {
+    "en": "Warning: no trainer loadout covers level %s (available: %s). The nearest loadout will be used."
+  },
+  "criterion.cobblebadges.bug_gym_advancement": {
+    "en": "Complete Bug Gym"
+  },
+  "criterion.cobblebadges.dark_gym_advancement": {
+    "en": "Complete Dark Gym"
+  },
+  "criterion.cobblebadges.dragon_gym_advancement": {
+    "en": "Complete Dragon Gym"
+  },
+  "criterion.cobblebadges.electric_gym_advancement": {
+    "en": "Complete Electric Gym"
+  },
+  "criterion.cobblebadges.fairy_gym_advancement": {
+    "en": "Complete Fairy Gym"
+  },
+  "criterion.cobblebadges.fighting_gym_advancement": {
+    "en": "Complete Fighting Gym"
+  },
+  "criterion.cobblebadges.fire_gym_advancement": {
+    "en": "Complete Fire Gym"
+  },
+  "criterion.cobblebadges.flying_gym_advancement": {
+    "en": "Complete Flying Gym"
+  },
+  "criterion.cobblebadges.ghost_gym_advancement": {
+    "en": "Complete Ghost Gym"
+  },
+  "criterion.cobblebadges.grass_gym_advancement": {
+    "en": "Complete Grass Gym"
+  },
+  "criterion.cobblebadges.ground_gym_advancement": {
+    "en": "Complete Ground Gym"
+  },
+  "criterion.cobblebadges.ice_gym_advancement": {
+    "en": "Complete Ice Gym"
+  },
+  "criterion.cobblebadges.normal_gym_advancement": {
+    "en": "Complete Normal Gym"
+  },
+  "criterion.cobblebadges.poison_gym_advancement": {
+    "en": "Complete Poison Gym"
+  },
+  "criterion.cobblebadges.psychic_gym_advancement": {
+    "en": "Complete Psychic Gym"
+  },
+  "criterion.cobblebadges.rock_gym_advancement": {
+    "en": "Complete Rock Gym"
+  },
+  "criterion.cobblebadges.steel_gym_advancement": {
+    "en": "Complete Steel Gym"
+  },
+  "criterion.cobblebadges.water_gym_advancement": {
+    "en": "Complete Water Gym"
+  },
+  "stat.cobblebash.gyms_completed": {
+    "en": "Gyms Completed"
+  },
+  "upgrade.cobblebash.champion_upgrade": {
+    "en": "Champion Upgrade"
+  },
+  "message.cobblebash.trainer_locked": {
+    "en": "Cannot battle %1$s. Beat %2$s first."
+  },
+  "message.cobblebash.elite_four_items_used": {
+    "en": "Battle Items Used: %s"
+  }
+}

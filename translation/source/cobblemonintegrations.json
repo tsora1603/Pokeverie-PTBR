@@ -1,0 +1,242 @@
+{
+  "jei.cobblemon_drops.title": {
+    "en": "Pokemon Drops"
+  },
+  "jei.evo_items.title": {
+    "en": "Evolution Items"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.dex_status": {
+    "en": "%s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.display_name": {
+    "en": "%s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.nickname": {
+    "en": "§f\"%s§f\""
+  },
+  "cobblemonintegrations.jade.pokemon_entity.species": {
+    "en": "%s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.gender": {
+    "en": "%s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.size": {
+    "en": "Size: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.level": {
+    "en": "§fLv.%s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.typing": {
+    "en": "Typing: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.ev_yield": {
+    "en": "EV Yield: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.nature": {
+    "en": "Nature: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.ability": {
+    "en": "Ability: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.ivs": {
+    "en": "IVs: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.evs": {
+    "en": "EVs: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.trainer": {
+    "en": "Trainer: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.egg_groups": {
+    "en": "Egg Groups: %s"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.battle_message": {
+    "en": "§8<press %s§8 to battle>"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.crouch_message": {
+    "en": "§8<crouch for more info>"
+  },
+  "cobblemonintegrations.jade.pokemon_entity.species_label": {
+    "en": "Species:"
+  },
+  "cobblemonintegrations.jade.healer.charge": {
+    "en": "Charge: %d%%"
+  },
+  "cobblemonintegrations.jade.fossil_analyzer.incomplete": {
+    "en": "Structure Incomplete"
+  },
+  "cobblemonintegrations.jade.fossil_analyzer.completed": {
+    "en": "Completed: %s"
+  },
+  "cobblemonintegrations.jade.fossil_analyzer.organic_material": {
+    "en": "Organic Material: %d%%"
+  },
+  "cobblemonintegrations.jade.fossil_analyzer.progress": {
+    "en": "Progress: %d%%"
+  },
+  "cobblemonintegrations.jade.tm_machine.move": {
+    "en": "TM: %s"
+  },
+  "cobblemonintegrations.jade.tm_machine.burning": {
+    "en": "Burning: %d%%"
+  },
+  "cobblemonintegrations.jade.tm_machine.finishing": {
+    "en": "Finishing"
+  },
+  "cobblemonintegrations.jade.tm_machine.idle": {
+    "en": "Idle"
+  },
+  "cobblemonintegrations.jade.tm_machine.ready": {
+    "en": "Ready"
+  },
+  "cobblemonintegrations.jade.tm_machine.missing_materials": {
+    "en": "Missing materials"
+  },
+  "cobblemonintegrations.jade.tm_machine.output_blocked": {
+    "en": "Output blocked"
+  },
+  "cobblemonintegrations.ui.interact.teleport": {
+    "en": "Waystones Teleport"
+  },
+  "cobblemonintegrations.jei.evo_items.requirements": {
+    "en": "Requirements:"
+  },
+  "cobblemonintegrations.jei.evo_items.none": {
+    "en": "No additional requirements."
+  },
+  "cobblemonintegrations.jei.evo_items.unknown": {
+    "en": "Unknown: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.any": {
+    "en": "(Any)"
+  },
+  "cobblemonintegrations.jei.evo_items.area": {
+    "en": "Within %s"
+  },
+  "cobblemonintegrations.jei.evo_items.attack_defence_ratio.attack_higher": {
+    "en": "Attack > Defence"
+  },
+  "cobblemonintegrations.jei.evo_items.attack_defence_ratio.defence_higher": {
+    "en": "Attack < Defence"
+  },
+  "cobblemonintegrations.jei.evo_items.attack_defence_ratio.equal": {
+    "en": "Attack = Defence"
+  },
+  "cobblemonintegrations.jei.evo_items.battle_critical_hits": {
+    "en": "%s Critical Hits"
+  },
+  "cobblemonintegrations.jei.evo_items.biome.in": {
+    "en": "In biome %s"
+  },
+  "cobblemonintegrations.jei.evo_items.biome.in_tag": {
+    "en": "In biome #%s"
+  },
+  "cobblemonintegrations.jei.evo_items.biome.not_in": {
+    "en": "Not in biome %s"
+  },
+  "cobblemonintegrations.jei.evo_items.biome.not_in_tag": {
+    "en": "Not in biome #%s"
+  },
+  "cobblemonintegrations.jei.evo_items.blocks_traveled": {
+    "en": "%s Blocks Traveled"
+  },
+  "cobblemonintegrations.jei.evo_items.damage_taken": {
+    "en": "%s Damage Taken"
+  },
+  "cobblemonintegrations.jei.evo_items.defeats": {
+    "en": "%s Defeats"
+  },
+  "cobblemonintegrations.jei.evo_items.friendship": {
+    "en": "%s Friendship"
+  },
+  "cobblemonintegrations.jei.evo_items.holding_item": {
+    "en": "Holding %s"
+  },
+  "cobblemonintegrations.jei.evo_items.holding_item_tag": {
+    "en": "Holding #%s"
+  },
+  "cobblemonintegrations.jei.evo_items.level": {
+    "en": "%s ≤ Level ≤ %s"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.full_moon": {
+    "en": "Moon Phase: Full Moon"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.waning_gibbous": {
+    "en": "Moon Phase: Waning Gibbous"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.third_quarter": {
+    "en": "Moon Phase: Third Quarter"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.waning_crescent": {
+    "en": "Moon Phase: Waning Crescent"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.new_moon": {
+    "en": "Moon Phase: New Moon"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.waxing_crescent": {
+    "en": "Moon Phase: Waxing Crescent"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.first_quarter": {
+    "en": "Moon Phase: First Quarter"
+  },
+  "cobblemonintegrations.jei.evo_items.moon_phase.waxing_gibbous": {
+    "en": "Moon Phase: Waxing Gibbous"
+  },
+  "cobblemonintegrations.jei.evo_items.move_set": {
+    "en": "Move: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.move_type": {
+    "en": "Move Type: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.party_member": {
+    "en": "Party Member: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.pokemon_properties": {
+    "en": "Properties: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.recoil_damage": {
+    "en": "%s Recoil Damage"
+  },
+  "cobblemonintegrations.jei.evo_items.near_structure": {
+    "en": "Near Structure %s"
+  },
+  "cobblemonintegrations.jei.evo_items.near_structure_tag": {
+    "en": "Near Structure #%s"
+  },
+  "cobblemonintegrations.jei.evo_items.away_from_structure": {
+    "en": "Away from Structure %s"
+  },
+  "cobblemonintegrations.jei.evo_items.away_from_structure_tag": {
+    "en": "Away from Structure #%s"
+  },
+  "cobblemonintegrations.jei.evo_items.time_range": {
+    "en": "Specific Time Range"
+  },
+  "cobblemonintegrations.jei.evo_items.use_move": {
+    "en": "Use %s %s times"
+  },
+  "cobblemonintegrations.jei.evo_items.weather.raining": {
+    "en": "Raining"
+  },
+  "cobblemonintegrations.jei.evo_items.weather.not_raining": {
+    "en": "Not Raining"
+  },
+  "cobblemonintegrations.jei.evo_items.weather.thundering": {
+    "en": "Thundering"
+  },
+  "cobblemonintegrations.jei.evo_items.weather.not_thundering": {
+    "en": "Not Thundering"
+  },
+  "cobblemonintegrations.jei.evo_items.world": {
+    "en": "Dimension: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.lunar_event": {
+    "en": "Lunar Event: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.season": {
+    "en": "Allowed Seasons: %s"
+  },
+  "cobblemonintegrations.jei.evo_items.season.any": {
+    "en": "Allowed Seasons: Any"
+  }
+}

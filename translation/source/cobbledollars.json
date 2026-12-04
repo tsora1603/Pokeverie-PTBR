@@ -1,0 +1,146 @@
+{
+  "item.cobbledollars.cobble_dollars_omnitool.edit_shop": {
+    "en": "Edit Shop"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.copy_paste_shop": {
+    "en": "Copy/Paste Shop"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.save_shop": {
+    "en": "Save Shop"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.copy_paste_bank": {
+    "en": "Copy/Paste Bank"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.save_bank": {
+    "en": "Save Bank"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.edit_infos": {
+    "en": "%s on a Merchant to open the Edit Shop Menu"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.switch_mode_info": {
+    "en": "%s to change mode"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.shop_empty": {
+    "en": "%s on a Merchant to copy their shop"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.shop_saved": {
+    "en": "Contains Shop (%s on a Merchant to paste):"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.shop_details": {
+    "en": " - %s Offers in %s Categories"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.shop_details_default": {
+    "en": " - Default Shop"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.shop_id": {
+    "en": " - [%s]"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.clear_shop_infos": {
+    "en": "%s in the air to clear the contained Shop"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.bank_empty": {
+    "en": "%s on a Merchant to copy their bank"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.bank_saved": {
+    "en": "Contains Bank (%s on a Merchant to paste):"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.bank_details": {
+    "en": " - %s Offers"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.bank_details_default": {
+    "en": " - Default Bank"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.bank_id": {
+    "en": " - [%s]"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.clear_bank_infos": {
+    "en": "%s in the air to clear the contained Bank"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.save_infos": {
+    "en": "%s on a Merchant to save their Shop into a Json File"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool.save_infos_2": {
+    "en": " - The file will be created in %s"
+  },
+  "entity.cobbledollars.cobble_merchant": {
+    "en": "Cobble Merchant"
+  },
+  "gui.cobbledollars.shop": {
+    "en": "Shop"
+  },
+  "gui.cobbledollars.bank": {
+    "en": "Bank"
+  },
+  "gui.cobbledollars.buy": {
+    "en": "Buy"
+  },
+  "gui.cobbledollars.sell": {
+    "en": "Sell"
+  },
+  "gui.cobbledollars.add_offer": {
+    "en": "Click to add %s as an offer"
+  },
+  "screen.cobbledollars.shop": {
+    "en": "Shop"
+  },
+  "screen.cobbledollars.bank": {
+    "en": "Bank"
+  },
+  "option.cobbledollars.overlay_position.disabled": {
+    "en": "Disabled"
+  },
+  "option.cobbledollars.overlay_position.top_left": {
+    "en": "Top Left"
+  },
+  "option.cobbledollars.overlay_position.top_right": {
+    "en": "Top Right"
+  },
+  "option.cobbledollars.overlay_position.bottom_left": {
+    "en": "Bottom Left"
+  },
+  "option.cobbledollars.overlay_position.bottom_right": {
+    "en": "Bottom Right"
+  },
+  "chat.cobbledollars.offline_earnings": {
+    "en": "You made %s while offline!"
+  },
+  "chat.cobbledollars.no_permission": {
+    "en": "You don't have the permission to use: %s"
+  },
+  "chat.cobbledollars.shop_copied": {
+    "en": "Shop Copied!"
+  },
+  "chat.cobbledollars.shop_pasted": {
+    "en": "Shop Pasted!"
+  },
+  "chat.cobbledollars.no_shop": {
+    "en": "No Shop Copied!"
+  },
+  "chat.cobbledollars.bank_copied": {
+    "en": "Bank Copied!"
+  },
+  "chat.cobbledollars.bank_pasted": {
+    "en": "Bank Pasted!"
+  },
+  "chat.cobbledollars.no_bank": {
+    "en": "No Bank Copied!"
+  },
+  "chat.cobbledollars.shop_saved": {
+    "en": "Shop Saved as %s!"
+  },
+  "chat.cobbledollars.shop_saved_failed": {
+    "en": "Failed to save shop file!"
+  },
+  "chat.cobbledollars.copy_to_clipboard": {
+    "en": "Click to copy to clipboard!"
+  },
+  "argument.cobbledollars.big_integer.low": {
+    "en": "Insufficient parameters for formatting 'Big Integer must not be less than %s, found %s'"
+  },
+  "argument.cobbledollars.big_integer.big": {
+    "en": "Insufficient parameters for formatting 'Big Integer must not be more than %s, found %s'"
+  },
+  "npc.cobbledollars.harmex.name": {
+    "en": "Hazuriel"
+  }
+}

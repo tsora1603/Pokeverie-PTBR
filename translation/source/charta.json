@@ -1,0 +1,1073 @@
+{
+  "charta.cards": {
+    "en": "Cards"
+  },
+  "charta.card": {
+    "en": "Card"
+  },
+  "charta.suits": {
+    "en": "Suits"
+  },
+  "charta.suit": {
+    "en": "Suit"
+  },
+  "charta.color": {
+    "en": "Color"
+  },
+  "charta.game_history": {
+    "en": "Game History"
+  },
+  "charta.crazy_eights": {
+    "en": "Crazy Eights"
+  },
+  "charta.fun": {
+    "en": "Fun"
+  },
+  "charta.solitaire": {
+    "en": "Solitaire"
+  },
+  "block.minecraft.banner.charta.spades": {
+    "en": "Spades"
+  },
+  "block.minecraft.banner.charta.spades.black": {
+    "en": "Black Spades"
+  },
+  "block.minecraft.banner.charta.spades.blue": {
+    "en": "Blue Spades"
+  },
+  "block.minecraft.banner.charta.spades.brown": {
+    "en": "Brown Spades"
+  },
+  "block.minecraft.banner.charta.spades.cyan": {
+    "en": "Cyan Spades"
+  },
+  "block.minecraft.banner.charta.spades.gray": {
+    "en": "Gray Spades"
+  },
+  "block.minecraft.banner.charta.spades.green": {
+    "en": "Green Spades"
+  },
+  "block.minecraft.banner.charta.spades.light_blue": {
+    "en": "Light Blue Spades"
+  },
+  "block.minecraft.banner.charta.spades.light_gray": {
+    "en": "Light Gray Spades"
+  },
+  "block.minecraft.banner.charta.spades.lime": {
+    "en": "Lime Spades"
+  },
+  "block.minecraft.banner.charta.spades.magenta": {
+    "en": "Magenta Spades"
+  },
+  "block.minecraft.banner.charta.spades.orange": {
+    "en": "Orange Spades"
+  },
+  "block.minecraft.banner.charta.spades.pink": {
+    "en": "Pink Spades"
+  },
+  "block.minecraft.banner.charta.spades.purple": {
+    "en": "Purple Spades"
+  },
+  "block.minecraft.banner.charta.spades.red": {
+    "en": "Red Spades"
+  },
+  "block.minecraft.banner.charta.spades.white": {
+    "en": "White Spades"
+  },
+  "block.minecraft.banner.charta.spades.yellow": {
+    "en": "Yellow Spades"
+  },
+  "block.minecraft.banner.charta.hearts": {
+    "en": "Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.black": {
+    "en": "Black Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.blue": {
+    "en": "Blue Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.brown": {
+    "en": "Brown Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.cyan": {
+    "en": "Cyan Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.gray": {
+    "en": "Gray Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.green": {
+    "en": "Green Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.light_blue": {
+    "en": "Light Blue Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.light_gray": {
+    "en": "Light Gray Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.lime": {
+    "en": "Lime Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.magenta": {
+    "en": "Magenta Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.orange": {
+    "en": "Orange Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.pink": {
+    "en": "Pink Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.purple": {
+    "en": "Purple Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.red": {
+    "en": "Red Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.white": {
+    "en": "White Hearts"
+  },
+  "block.minecraft.banner.charta.hearts.yellow": {
+    "en": "Yellow Hearts"
+  },
+  "block.minecraft.banner.charta.clubs": {
+    "en": "Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.black": {
+    "en": "Black Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.blue": {
+    "en": "Blue Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.brown": {
+    "en": "Brown Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.cyan": {
+    "en": "Cyan Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.gray": {
+    "en": "Gray Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.green": {
+    "en": "Green Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.light_blue": {
+    "en": "Light Blue Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.light_gray": {
+    "en": "Light Gray Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.lime": {
+    "en": "Lime Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.magenta": {
+    "en": "Magenta Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.orange": {
+    "en": "Orange Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.pink": {
+    "en": "Pink Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.purple": {
+    "en": "Purple Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.red": {
+    "en": "Red Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.white": {
+    "en": "White Clubs"
+  },
+  "block.minecraft.banner.charta.clubs.yellow": {
+    "en": "Yellow Clubs"
+  },
+  "block.minecraft.banner.charta.diamonds": {
+    "en": "Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.black": {
+    "en": "Black Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.blue": {
+    "en": "Blue Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.brown": {
+    "en": "Brown Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.cyan": {
+    "en": "Cyan Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.gray": {
+    "en": "Gray Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.green": {
+    "en": "Green Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.light_blue": {
+    "en": "Light Blue Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.light_gray": {
+    "en": "Light Gray Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.lime": {
+    "en": "Lime Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.magenta": {
+    "en": "Magenta Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.orange": {
+    "en": "Orange Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.pink": {
+    "en": "Pink Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.purple": {
+    "en": "Purple Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.red": {
+    "en": "Red Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.white": {
+    "en": "White Diamonds"
+  },
+  "block.minecraft.banner.charta.diamonds.yellow": {
+    "en": "Yellow Diamonds"
+  },
+  "deck.charta.unknown": {
+    "en": "§f????"
+  },
+  "deck.charta.standard.black": {
+    "en": "Standard Black Deck"
+  },
+  "deck.charta.standard.red": {
+    "en": "Standard Red Deck"
+  },
+  "deck.charta.standard.blue": {
+    "en": "Standard Blue Deck"
+  },
+  "deck.charta.standard.green": {
+    "en": "Standard Green Deck"
+  },
+  "deck.charta.standard.yellow": {
+    "en": "Standard Yellow Deck"
+  },
+  "deck.charta.light.aqua": {
+    "en": "Light Aqua Deck"
+  },
+  "deck.charta.light.blue": {
+    "en": "Light Blue Deck"
+  },
+  "deck.charta.light.green": {
+    "en": "Light Green Deck"
+  },
+  "deck.charta.light.orange": {
+    "en": "Light Orange Deck"
+  },
+  "deck.charta.light.pink": {
+    "en": "Light Ping Deck"
+  },
+  "deck.charta.light.red": {
+    "en": "Light Red Deck"
+  },
+  "deck.charta.light.yellow": {
+    "en": "Light Yellow Deck"
+  },
+  "deck.charta.dark.aqua": {
+    "en": "Dark Aqua Deck"
+  },
+  "deck.charta.dark.blue": {
+    "en": "Dark Blue Deck"
+  },
+  "deck.charta.dark.green": {
+    "en": "Dark Green Deck"
+  },
+  "deck.charta.dark.orange": {
+    "en": "Dark Orange Deck"
+  },
+  "deck.charta.dark.pink": {
+    "en": "Dark Pink Deck"
+  },
+  "deck.charta.dark.red": {
+    "en": "Dark Red Deck"
+  },
+  "deck.charta.dark.yellow": {
+    "en": "Dark Yellow Deck"
+  },
+  "deck.charta.neon.aqua": {
+    "en": "Neon Aqua Deck"
+  },
+  "deck.charta.neon.blue": {
+    "en": "Neon Blue Deck"
+  },
+  "deck.charta.neon.green": {
+    "en": "Neon Green Deck"
+  },
+  "deck.charta.neon.orange": {
+    "en": "Neon Orange Deck"
+  },
+  "deck.charta.neon.pink": {
+    "en": "Neon Pink Deck"
+  },
+  "deck.charta.neon.red": {
+    "en": "Neon Red Deck"
+  },
+  "deck.charta.neon.yellow": {
+    "en": "Neon Yellow Deck"
+  },
+  "deck.charta.fun": {
+    "en": "Fun Deck"
+  },
+  "deck.charta.fun_light": {
+    "en": "Fun Light Deck"
+  },
+  "deck.charta.fun_minimal": {
+    "en": "Fun Minimal Deck"
+  },
+  "deck.charta.fun_classic": {
+    "en": "Fun Classic Deck"
+  },
+  "deck.charta.fun_inverted": {
+    "en": "Fun Inverted Deck"
+  },
+  "deck.charta.fun_neon": {
+    "en": "Neon Fun Deck"
+  },
+  "deck.charta.fun_minimal_neon": {
+    "en": "Neon Fun Minimal Deck"
+  },
+  "deck.charta.flags.argentina": {
+    "en": "Argentina Deck"
+  },
+  "deck.charta.flags.australia": {
+    "en": "Australia Deck"
+  },
+  "deck.charta.flags.belgium": {
+    "en": "Belgium Deck"
+  },
+  "deck.charta.flags.brazil": {
+    "en": "Brazil Deck"
+  },
+  "deck.charta.flags.canada": {
+    "en": "Canada Deck"
+  },
+  "deck.charta.flags.china": {
+    "en": "China Deck"
+  },
+  "deck.charta.flags.france": {
+    "en": "France Deck"
+  },
+  "deck.charta.flags.germany": {
+    "en": "Germany Deck"
+  },
+  "deck.charta.flags.india": {
+    "en": "India Deck"
+  },
+  "deck.charta.flags.indonesia": {
+    "en": "Indonesia Deck"
+  },
+  "deck.charta.flags.ireland": {
+    "en": "Ireland Deck"
+  },
+  "deck.charta.flags.italy": {
+    "en": "Italy Deck"
+  },
+  "deck.charta.flags.japan": {
+    "en": "Japan Deck"
+  },
+  "deck.charta.flags.mexico": {
+    "en": "Mexico Deck"
+  },
+  "deck.charta.flags.netherlands": {
+    "en": "Netherlands Deck"
+  },
+  "deck.charta.flags.philippines": {
+    "en": "Philippines Deck"
+  },
+  "deck.charta.flags.poland": {
+    "en": "Poland Deck"
+  },
+  "deck.charta.flags.portugal": {
+    "en": "Portugal Deck"
+  },
+  "deck.charta.flags.rainbow": {
+    "en": "Rainbow Deck"
+  },
+  "deck.charta.flags.russia": {
+    "en": "Russia Deck"
+  },
+  "deck.charta.flags.spain": {
+    "en": "Spain Deck"
+  },
+  "deck.charta.flags.thailand": {
+    "en": "Thailand Deck"
+  },
+  "deck.charta.flags.ukraine": {
+    "en": "Ukraine Deck"
+  },
+  "deck.charta.flags.united_kingdom": {
+    "en": "United Kingdom Deck"
+  },
+  "deck.charta.flags.usa": {
+    "en": "United States Deck"
+  },
+  "deck.charta.inverted": {
+    "en": "Inverted Deck"
+  },
+  "deck.charta.metals.copper": {
+    "en": "Copper Deck"
+  },
+  "deck.charta.metals.gold": {
+    "en": "Gold Deck"
+  },
+  "deck.charta.metals.iron": {
+    "en": "Iron Deck"
+  },
+  "deck.charta.gems.diamond": {
+    "en": "Diamond Deck"
+  },
+  "deck.charta.gems.emerald": {
+    "en": "Emerald Deck"
+  },
+  "deck.charta.gems.ruby": {
+    "en": "Ruby Deck"
+  },
+  "deck.charta.gems.amethyst": {
+    "en": "Amethyst Deck"
+  },
+  "deck.charta.gems.sapphire": {
+    "en": "Sapphire Deck"
+  },
+  "suit.charta.unknown": {
+    "en": "§f????"
+  },
+  "suit.charta.spades": {
+    "en": "Spades"
+  },
+  "suit.charta.hearts": {
+    "en": "Hearts"
+  },
+  "suit.charta.clubs": {
+    "en": "Clubs"
+  },
+  "suit.charta.diamonds": {
+    "en": "Diamonds"
+  },
+  "suit.charta.red": {
+    "en": "Red"
+  },
+  "suit.charta.yellow": {
+    "en": "Yellow"
+  },
+  "suit.charta.green": {
+    "en": "Green"
+  },
+  "suit.charta.blue": {
+    "en": "Blue"
+  },
+  "card.charta.unknown": {
+    "en": "§f????"
+  },
+  "card.charta.spades.ace": {
+    "en": "Ace of Spades"
+  },
+  "card.charta.spades.two": {
+    "en": "Two of Spades"
+  },
+  "card.charta.spades.three": {
+    "en": "Three of Spades"
+  },
+  "card.charta.spades.four": {
+    "en": "Four of Spades"
+  },
+  "card.charta.spades.five": {
+    "en": "Five of Spades"
+  },
+  "card.charta.spades.six": {
+    "en": "Six of Spades"
+  },
+  "card.charta.spades.seven": {
+    "en": "Seven of Spades"
+  },
+  "card.charta.spades.eight": {
+    "en": "Eight of Spades"
+  },
+  "card.charta.spades.nine": {
+    "en": "Nine of Spades"
+  },
+  "card.charta.spades.ten": {
+    "en": "Ten of Spades"
+  },
+  "card.charta.spades.jack": {
+    "en": "Jack of Spades"
+  },
+  "card.charta.spades.queen": {
+    "en": "Queen of Spades"
+  },
+  "card.charta.spades.king": {
+    "en": "King of Spades"
+  },
+  "card.charta.spades.joker": {
+    "en": "Joker of Spades"
+  },
+  "card.charta.hearts.ace": {
+    "en": "Ace of Hearts"
+  },
+  "card.charta.hearts.two": {
+    "en": "Two of Hearts"
+  },
+  "card.charta.hearts.three": {
+    "en": "Three of Hearts"
+  },
+  "card.charta.hearts.four": {
+    "en": "Four of Hearts"
+  },
+  "card.charta.hearts.five": {
+    "en": "Five of Hearts"
+  },
+  "card.charta.hearts.six": {
+    "en": "Six of Hearts"
+  },
+  "card.charta.hearts.seven": {
+    "en": "Seven of Hearts"
+  },
+  "card.charta.hearts.eight": {
+    "en": "Eight of Hearts"
+  },
+  "card.charta.hearts.nine": {
+    "en": "Nine of Hearts"
+  },
+  "card.charta.hearts.ten": {
+    "en": "Ten of Hearts"
+  },
+  "card.charta.hearts.jack": {
+    "en": "Jack of Hearts"
+  },
+  "card.charta.hearts.queen": {
+    "en": "Queen of Hearts"
+  },
+  "card.charta.hearts.king": {
+    "en": "King of Hearts"
+  },
+  "card.charta.hearts.joker": {
+    "en": "Joker of Hearts"
+  },
+  "card.charta.clubs.ace": {
+    "en": "Ace of Clubs"
+  },
+  "card.charta.clubs.two": {
+    "en": "Two of Clubs"
+  },
+  "card.charta.clubs.three": {
+    "en": "Three of Clubs"
+  },
+  "card.charta.clubs.four": {
+    "en": "Four of Clubs"
+  },
+  "card.charta.clubs.five": {
+    "en": "Five of Clubs"
+  },
+  "card.charta.clubs.six": {
+    "en": "Six of Clubs"
+  },
+  "card.charta.clubs.seven": {
+    "en": "Seven of Clubs"
+  },
+  "card.charta.clubs.eight": {
+    "en": "Eight of Clubs"
+  },
+  "card.charta.clubs.nine": {
+    "en": "Nine of Clubs"
+  },
+  "card.charta.clubs.ten": {
+    "en": "Ten of Clubs"
+  },
+  "card.charta.clubs.jack": {
+    "en": "Jack of Clubs"
+  },
+  "card.charta.clubs.queen": {
+    "en": "Queen of Clubs"
+  },
+  "card.charta.clubs.king": {
+    "en": "King of Clubs"
+  },
+  "card.charta.clubs.joker": {
+    "en": "Joker of Clubs"
+  },
+  "card.charta.diamonds.ace": {
+    "en": "Ace of Diamonds"
+  },
+  "card.charta.diamonds.two": {
+    "en": "Two of Diamonds"
+  },
+  "card.charta.diamonds.three": {
+    "en": "Three of Diamonds"
+  },
+  "card.charta.diamonds.four": {
+    "en": "Four of Diamonds"
+  },
+  "card.charta.diamonds.five": {
+    "en": "Five of Diamonds"
+  },
+  "card.charta.diamonds.six": {
+    "en": "Six of Diamonds"
+  },
+  "card.charta.diamonds.seven": {
+    "en": "Seven of Diamonds"
+  },
+  "card.charta.diamonds.eight": {
+    "en": "Eight of Diamonds"
+  },
+  "card.charta.diamonds.nine": {
+    "en": "Nine of Diamonds"
+  },
+  "card.charta.diamonds.ten": {
+    "en": "Ten of Diamonds"
+  },
+  "card.charta.diamonds.jack": {
+    "en": "Jack of Diamonds"
+  },
+  "card.charta.diamonds.queen": {
+    "en": "Queen of Diamonds"
+  },
+  "card.charta.diamonds.king": {
+    "en": "King of Diamonds"
+  },
+  "card.charta.diamonds.joker": {
+    "en": "Joker of Diamonds"
+  },
+  "card.charta.wild": {
+    "en": "§fWild Card"
+  },
+  "card.charta.wildplusfour": {
+    "en": "§fWild +4"
+  },
+  "card.charta.red.zero": {
+    "en": "Red Zero"
+  },
+  "card.charta.red.one": {
+    "en": "Red One"
+  },
+  "card.charta.red.two": {
+    "en": "Red Two"
+  },
+  "card.charta.red.three": {
+    "en": "Red Three"
+  },
+  "card.charta.red.four": {
+    "en": "Red Four"
+  },
+  "card.charta.red.five": {
+    "en": "Red Five"
+  },
+  "card.charta.red.six": {
+    "en": "Red Six"
+  },
+  "card.charta.red.seven": {
+    "en": "Red Seven"
+  },
+  "card.charta.red.eight": {
+    "en": "Red Eight"
+  },
+  "card.charta.red.nine": {
+    "en": "Red Nine"
+  },
+  "card.charta.red.block": {
+    "en": "Red Block"
+  },
+  "card.charta.red.reverse": {
+    "en": "Red Reverse"
+  },
+  "card.charta.red.plustwo": {
+    "en": "Red +2"
+  },
+  "card.charta.yellow.zero": {
+    "en": "Yellow Zero"
+  },
+  "card.charta.yellow.one": {
+    "en": "Yellow One"
+  },
+  "card.charta.yellow.two": {
+    "en": "Yellow Two"
+  },
+  "card.charta.yellow.three": {
+    "en": "Yellow Three"
+  },
+  "card.charta.yellow.four": {
+    "en": "Yellow Four"
+  },
+  "card.charta.yellow.five": {
+    "en": "Yellow Five"
+  },
+  "card.charta.yellow.six": {
+    "en": "Yellow Six"
+  },
+  "card.charta.yellow.seven": {
+    "en": "Yellow Seven"
+  },
+  "card.charta.yellow.eight": {
+    "en": "Yellow Eight"
+  },
+  "card.charta.yellow.nine": {
+    "en": "Yellow Nine"
+  },
+  "card.charta.yellow.block": {
+    "en": "Yellow Block"
+  },
+  "card.charta.yellow.reverse": {
+    "en": "Yellow Reverse"
+  },
+  "card.charta.yellow.plustwo": {
+    "en": "Yellow +2"
+  },
+  "card.charta.green.zero": {
+    "en": "Green Zero"
+  },
+  "card.charta.green.one": {
+    "en": "Green One"
+  },
+  "card.charta.green.two": {
+    "en": "Green Two"
+  },
+  "card.charta.green.three": {
+    "en": "Green Three"
+  },
+  "card.charta.green.four": {
+    "en": "Green Four"
+  },
+  "card.charta.green.five": {
+    "en": "Green Five"
+  },
+  "card.charta.green.six": {
+    "en": "Green Six"
+  },
+  "card.charta.green.seven": {
+    "en": "Green Seven"
+  },
+  "card.charta.green.eight": {
+    "en": "Green Eight"
+  },
+  "card.charta.green.nine": {
+    "en": "Green Nine"
+  },
+  "card.charta.green.block": {
+    "en": "Green Block"
+  },
+  "card.charta.green.reverse": {
+    "en": "Green Reverse"
+  },
+  "card.charta.green.plustwo": {
+    "en": "Green +2"
+  },
+  "card.charta.blue.zero": {
+    "en": "Blue Zero"
+  },
+  "card.charta.blue.one": {
+    "en": "Blue One"
+  },
+  "card.charta.blue.two": {
+    "en": "Blue Two"
+  },
+  "card.charta.blue.three": {
+    "en": "Blue Three"
+  },
+  "card.charta.blue.four": {
+    "en": "Blue Four"
+  },
+  "card.charta.blue.five": {
+    "en": "Blue Five"
+  },
+  "card.charta.blue.six": {
+    "en": "Blue Six"
+  },
+  "card.charta.blue.seven": {
+    "en": "Blue Seven"
+  },
+  "card.charta.blue.eight": {
+    "en": "Blue Eight"
+  },
+  "card.charta.blue.nine": {
+    "en": "Blue Nine"
+  },
+  "card.charta.blue.block": {
+    "en": "Blue Block"
+  },
+  "card.charta.blue.reverse": {
+    "en": "Blue Reverse"
+  },
+  "card.charta.blue.plustwo": {
+    "en": "Blue +2"
+  },
+  "button.charta.reset": {
+    "en": "Reset"
+  },
+  "button.charta.save": {
+    "en": "Save"
+  },
+  "button.charta.start": {
+    "en": "Start"
+  },
+  "button.charta.confirm": {
+    "en": "Confirm"
+  },
+  "button.charta.cancel": {
+    "en": "Cancel"
+  },
+  "rule.charta.available_draws": {
+    "en": "Last draw amount"
+  },
+  "rule.charta.available_draws.description": {
+    "en": "The amount of cards you are able to draw during your round."
+  },
+  "rule.charta.last_draw_amount": {
+    "en": "Last draw amount"
+  },
+  "rule.charta.last_draw_amount.description": {
+    "en": "The amount of cards you have to draw if you're on your last card and someone presses the last button before you."
+  },
+  "rule.charta.stack_any_plus2_on_plus2": {
+    "en": "Stack Any +2 on +2"
+  },
+  "rule.charta.stack_any_plus2_on_plus2.description": {
+    "en": "Controls if players are allowed to stack +2 cards on top of each other, independent of their colors."
+  },
+  "rule.charta.stack_same_plus2_on_plus2": {
+    "en": "Stack Same +2 on +2"
+  },
+  "rule.charta.stack_same_plus2_on_plus2.description": {
+    "en": "Controls if players are allowed to stack +2 cards on top of each other, if they're the same color."
+  },
+  "rule.charta.stack_plus4_on_plus2": {
+    "en": "Stack +4 on +2"
+  },
+  "rule.charta.stack_plus4_on_plus2.description": {
+    "en": "Controls if players are allowed to stack +4 cards on top of +2 cards."
+  },
+  "rule.charta.stack_plus4_on_plus4": {
+    "en": "Stack +4 on +4"
+  },
+  "rule.charta.stack_plus4_on_plus4.description": {
+    "en": "Controls if players are allowed to stack +4 cards on top of other +4 cards."
+  },
+  "rule.charta.stack_same_plus2_on_plus4": {
+    "en": "Stack Same +2 on +4"
+  },
+  "rule.charta.stack_same_plus2_on_plus4.description": {
+    "en": "Controls if players are allowed to stack +2 cards on top of +4 cards, if they're the same color as the one chose by the +4 player."
+  },
+  "rule.charta.stack_any_plus2_on_plus4": {
+    "en": "Stack Any +2 on +4"
+  },
+  "rule.charta.stack_any_plus2_on_plus4.description": {
+    "en": "Controls if players are allowed to stack +2 cards on top of +4 cards, independent of its color."
+  },
+  "message.charta.put_table_cloth": {
+    "en": "You need to put a carpet on this table."
+  },
+  "message.charta.not_playing_current": {
+    "en": "You're not playing the current game."
+  },
+  "message.charta.need_to_be_sat": {
+    "en": "You need to be sat in the table to start a game."
+  },
+  "message.charta.invalid_card_player": {
+    "en": "You are not a valid Card Player."
+  },
+  "message.charta.put_chair_cloth": {
+    "en": "You need to put a carpet on this chair."
+  },
+  "message.charta.game_started": {
+    "en": "Game started"
+  },
+  "message.charta.cant_play_deck": {
+    "en": "You can't play this game with this deck."
+  },
+  "message.charta.try_finding_another": {
+    "en": "Try finding another one."
+  },
+  "message.charta.table_unknown_game": {
+    "en": "Table received an unknown game id."
+  },
+  "message.charta.hold_to_options": {
+    "en": "Hold %s to change game options."
+  },
+  "message.charta.cant_remove_while_seat_occupied": {
+    "en": "You can't remove that while the seat is in use."
+  },
+  "message.charta.cant_remove_while_table_occupied": {
+    "en": "You can't remove that while the table is in use."
+  },
+  "message.charta.table_no_game": {
+    "en": "Table received no game id."
+  },
+  "message.charta.table_no_deck": {
+    "en": "You need a deck to be able to play games."
+  },
+  "message.charta.choose_game": {
+    "en": "Please choose a game to play:"
+  },
+  "message.charta.not_enough_players": {
+    "en": "There are not enough players for this game. (Minimum of %s)"
+  },
+  "message.charta.too_many_players": {
+    "en": "There are too many players for this game. (Maximum of %s)"
+  },
+  "message.charta.you_won": {
+    "en": "You won!"
+  },
+  "message.charta.you_lost": {
+    "en": "You lost!"
+  },
+  "message.charta.draw": {
+    "en": "Draw!"
+  },
+  "message.charta.congratulations": {
+    "en": "Congratulations!"
+  },
+  "message.charta.won_the_match": {
+    "en": "%s won the match."
+  },
+  "message.charta.no_winner": {
+    "en": "There were no winners."
+  },
+  "message.charta.give_up": {
+    "en": "You gave up the game."
+  },
+  "message.charta.match_unable": {
+    "en": "Match was unable to continue, either from lack of players or lack of cards."
+  },
+  "message.charta.draws_left": {
+    "en": "Draws left: %s"
+  },
+  "message.charta.your_turn": {
+    "en": "It's your turn!"
+  },
+  "message.charta.other_turn": {
+    "en": "It's %s's turn"
+  },
+  "message.charta.dealing_cards": {
+    "en": "Dealing cards..."
+  },
+  "message.charta.next_player": {
+    "en": "Next player is %s"
+  },
+  "message.charta.go_back": {
+    "en": "Go back."
+  },
+  "message.charta.drew_a_card": {
+    "en": "Drew a card"
+  },
+  "message.charta.piles_shuffled": {
+    "en": "Piles shuffled"
+  },
+  "message.charta.played_a_card": {
+    "en": "Played a %s"
+  },
+  "message.charta.chose_a_suit": {
+    "en": "Chose %s"
+  },
+  "message.charta.revealed_a_card": {
+    "en": "Revealed a %s on tableau %s"
+  },
+  "message.charta.did_a_move": {
+    "en": "Did a move"
+  },
+  "message.charta.its_player_turn": {
+    "en": "It's %s's turn"
+  },
+  "message.charta.game_reversed": {
+    "en": "Game direction was reversed"
+  },
+  "message.charta.player_was_skipped": {
+    "en": "%s was skipped"
+  },
+  "message.charta.its_player_turn_draw_stack": {
+    "en": "Its %s's turn. They need to draw %s cards."
+  },
+  "message.charta.player_said_last": {
+    "en": "%s said last!"
+  },
+  "message.charta.player_automatically_drew_cards": {
+    "en": "%s automatically drew %s card."
+  },
+  "message.charta.say_last": {
+    "en": "Say last!"
+  },
+  "message.charta.draw_all_cards": {
+    "en": "Draw all cards."
+  },
+  "message.charta.configure_game": {
+    "en": "Configure game options"
+  },
+  "message.charta.play_game": {
+    "en": "Play game"
+  },
+  "message.charta.this_game_options": {
+    "en": "%s Options"
+  },
+  "message.charta.reset_options": {
+    "en": "Reset all options to default"
+  },
+  "message.charta.save_options": {
+    "en": "Save all options."
+  },
+  "message.charta.start_options": {
+    "en": "Start the game with the current options."
+  },
+  "message.charta.original": {
+    "en": "Original: %s"
+  },
+  "message.charta.current": {
+    "en": "Current: %s"
+  },
+  "message.charta.custom_options": {
+    "en": "This game has custom options!"
+  },
+  "message.charta.game_history": {
+    "en": "History"
+  },
+  "message.charta.game_options": {
+    "en": "Options"
+  },
+  "message.charta.game_deck": {
+    "en": "Card Deck"
+  },
+  "message.charta.how_to_play": {
+    "en": "How to play"
+  },
+  "message.charta.are_you_sure": {
+    "en": "Are you sure?"
+  },
+  "message.charta.leaving_game": {
+    "en": "Leaving this chair will make you abandon the game, finishing it prematurely."
+  },
+  "message.charta.undo": {
+    "en": "Undo your last move"
+  },
+  "message.charta.hint": {
+    "en": "Gives you a hint"
+  },
+  "message.charta.moves": {
+    "en": "%s moves"
+  },
+  "message.charta.move_card_from_tableau_to_foundation": {
+    "en": "Move %s from Tableau to Foundation."
+  },
+  "message.charta.move_card_from_waste_to_foundation": {
+    "en": "Move %s from Waste to Foundation."
+  },
+  "message.charta.move_card_from_tableau_to_tableau": {
+    "en": "Move %s from one Tableau to another."
+  },
+  "message.charta.move_card_from_waste_to_tableau": {
+    "en": "Move %s from Waste to Tableau."
+  },
+  "message.charta.no_moves_available": {
+    "en": "No moves available. Try drawing a new card."
+  },
+  "charta_md:charta.how_to_play_fun": {
+    "en": "charta:en_us/how_to_play_fun"
+  },
+  "charta_md:charta.how_to_play_crazy_eights": {
+    "en": "charta:en_us/how_to_play_crazy_eights"
+  },
+  "charta_md:charta.how_to_play_solitaire": {
+    "en": "charta:en_us/how_to_play_solitaire"
+  }
+}

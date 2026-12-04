@@ -1,0 +1,53 @@
+{
+  "autobattle.enabled": {
+    "en": "Auto-Battle enabled: your sent-out Pokémon will hunt nearby wild Pokémon (level ≤ theirs + %s)."
+  },
+  "autobattle.disabled": {
+    "en": "Auto-Battle disabled."
+  },
+  "autobattle.disabled_in_config": {
+    "en": "Auto-Battle is disabled in the config."
+  },
+  "autobattle.no_usable_pokemon": {
+    "en": "You don't have any usable Pokémon in your party."
+  },
+  "autobattle.retreat": {
+    "en": "Auto-Battle: low HP, %s retreated."
+  },
+  "autobattle.rare_found": {
+    "en": "✦ Auto-Battle: found %s nearby — it will not be attacked!"
+  },
+  "autobattle.rare_found_shiny": {
+    "en": "✦ Auto-Battle: found a SHINY %s nearby — it will not be attacked!"
+  },
+  "autobattle.hunt_no_target": {
+    "en": "No wild Pokémon in your sights."
+  },
+  "autobattle.hunt_protected": {
+    "en": "%s is protected — it will not be attacked."
+  },
+  "autobattle.hunt_too_strong": {
+    "en": "%s (level %s) is too strong for your Pokémon."
+  },
+  "autobattle.hunt_started": {
+    "en": "%s is going after %s!"
+  },
+  "autobattle.battle_lost": {
+    "en": "%s lost the battle against %s and retreated!"
+  },
+  "autobattle.hunter_too_weak": {
+    "en": "%s is too hurt to keep battling — heal it first!"
+  },
+  "autobattle.victory": {
+    "en": "Auto-Battle: %s defeated %s"
+  },
+  "autobattle.victory_xp": {
+    "en": "Auto-Battle: %s defeated %s (+%s XP)"
+  },
+  "autobattle.command.reload": {
+    "en": "Auto-Battle reloaded: enabled=%s, search radius=%s, level margin=%s"
+  },
+  "autobattle.command.info": {
+    "en": "Auto-Battle: enabled=%s, search radius=%s, attack range=%s, level margin=%s, retreat at HP ≤ %s%%, XP=%s, EVs=%s, drops=%s"
+  }
+}

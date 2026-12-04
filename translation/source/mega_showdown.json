@@ -1,0 +1,2216 @@
+{
+  "tooltip.mega_showdown.absolite_z.tooltip": {
+    "en": "§7Allows Absol to Mega Evolve into Mega Absol Z"
+  },
+  "tooltip.mega_showdown.barbaracite.tooltip": {
+    "en": "§7Allows Barbaracle to Mega Evolve into Mega Barbaracle"
+  },
+  "tooltip.mega_showdown.baxcalibrite.tooltip": {
+    "en": "§7Allows Baxcalibur to Mega Evolve into Mega Baxcalibur"
+  },
+  "tooltip.mega_showdown.chandelurite.tooltip": {
+    "en": "§7Allows Chandelure to Mega Evolve into Mega Chandelure"
+  },
+  "tooltip.mega_showdown.chesnaughtite.tooltip": {
+    "en": "§7Allows Chesnaught to Mega Evolve into Mega Chesnaught"
+  },
+  "tooltip.mega_showdown.chimechite.tooltip": {
+    "en": "§7Allows Chimecho to Mega Evolve into Mega Chimecho"
+  },
+  "tooltip.mega_showdown.clefablite.tooltip": {
+    "en": "§7Allows Clefable to Mega Evolve into Mega Clefable"
+  },
+  "tooltip.mega_showdown.crabominite.tooltip": {
+    "en": "§7Allows Crabominable to Mega Evolve into Mega Crabominable"
+  },
+  "tooltip.mega_showdown.darkranite.tooltip": {
+    "en": "§7Allows Darkrai to Mega Evolve into Mega Darkrai"
+  },
+  "tooltip.mega_showdown.delphoxite.tooltip": {
+    "en": "§7Allows Delphox to Mega Evolve into Mega Delphox"
+  },
+  "tooltip.mega_showdown.dragalgite.tooltip": {
+    "en": "§7Allows Dragalge to Mega Evolve into Mega Dragalge"
+  },
+  "tooltip.mega_showdown.dragoninite.tooltip": {
+    "en": "§7Allows Dragonite to Mega Evolve into Mega Dragonite"
+  },
+  "tooltip.mega_showdown.drampanite.tooltip": {
+    "en": "§7Allows Drampa to Mega Evolve into Mega Drampa"
+  },
+  "tooltip.mega_showdown.eelektrossite.tooltip": {
+    "en": "§7Allows Eelektross to Mega Evolve into Mega Eelektross"
+  },
+  "tooltip.mega_showdown.emboarite.tooltip": {
+    "en": "§7Allows Emboar to Mega Evolve into Mega Emboar"
+  },
+  "tooltip.mega_showdown.excadrite.tooltip": {
+    "en": "§7Allows Excadrill to Mega Evolve into Mega Excadrill"
+  },
+  "tooltip.mega_showdown.falinksite.tooltip": {
+    "en": "§7Allows Falinks to Mega Evolve into Mega Falinks"
+  },
+  "tooltip.mega_showdown.feraligite.tooltip": {
+    "en": "§7Allows Feraligatr to Mega Evolve into Mega Feraligatr"
+  },
+  "tooltip.mega_showdown.floettite.tooltip": {
+    "en": "§7Allows Floette (Eternal Flower) to Mega Evolve into Mega Floette"
+  },
+  "tooltip.mega_showdown.froslassite.tooltip": {
+    "en": "§7Allows Froslass to Mega Evolve into Mega Froslass"
+  },
+  "tooltip.mega_showdown.garchompite_z.tooltip": {
+    "en": "§7Allows Garchomp to Mega Evolve into Mega Garchomp Z"
+  },
+  "tooltip.mega_showdown.glimmoranite.tooltip": {
+    "en": "§7Allows Glimmora to Mega Evolve into Mega Glimmora"
+  },
+  "tooltip.mega_showdown.golisopite.tooltip": {
+    "en": "§7Allows Golisopod to Mega Evolve into Mega Golisopod"
+  },
+  "tooltip.mega_showdown.golurkite.tooltip": {
+    "en": "§7Allows Golurk to Mega Evolve into Mega Golurk"
+  },
+  "tooltip.mega_showdown.greninjite.tooltip": {
+    "en": "§7Allows Greninja to Mega Evolve into Mega Greninja"
+  },
+  "tooltip.mega_showdown.hawluchanite.tooltip": {
+    "en": "§7Allows Hawlucha to Mega Evolve into Mega Hawlucha"
+  },
+  "tooltip.mega_showdown.heatranite.tooltip": {
+    "en": "§7Allows Heatran to Mega Evolve into Mega Heatran"
+  },
+  "tooltip.mega_showdown.lucarionite_z.tooltip": {
+    "en": "§7Allows Lucario to Mega Evolve into Mega Lucario Z"
+  },
+  "tooltip.mega_showdown.magearnite.tooltip": {
+    "en": "§7Allows Magearna to Mega Evolve into Mega Magearna"
+  },
+  "tooltip.mega_showdown.meganiumite.tooltip": {
+    "en": "§7Allows Meganium to Mega Evolve into Mega Meganium"
+  },
+  "tooltip.mega_showdown.malamarite.tooltip": {
+    "en": "§7Allows Malamar to Mega Evolve into Mega Malamar"
+  },
+  "tooltip.mega_showdown.meowsticite.tooltip": {
+    "en": "§7Allows Meowstic to Mega Evolve into Mega Meowstic"
+  },
+  "tooltip.mega_showdown.pyroarite.tooltip": {
+    "en": "§7Allows Pyroar to Mega Evolve into Mega Pyroar"
+  },
+  "tooltip.mega_showdown.raichunite_x.tooltip": {
+    "en": "§7Allows Raichu to Mega Evolve into Mega Raichu X"
+  },
+  "tooltip.mega_showdown.raichunite_y.tooltip": {
+    "en": "§7Allows Raichu to Mega Evolve into Mega Raichu Y"
+  },
+  "tooltip.mega_showdown.scolipite.tooltip": {
+    "en": "§7Allows Scolipede to Mega Evolve into Mega Scolipede"
+  },
+  "tooltip.mega_showdown.scovillainite.tooltip": {
+    "en": "§7Allows Scovillain to Mega Evolve into Mega Scovillain"
+  },
+  "tooltip.mega_showdown.scraftinite.tooltip": {
+    "en": "§7Allows Scrafty to Mega Evolve into Mega Scrafty"
+  },
+  "tooltip.mega_showdown.skarmorite.tooltip": {
+    "en": "§7Allows Skarmory to Mega Evolve into Mega Skarmory"
+  },
+  "tooltip.mega_showdown.staraptite.tooltip": {
+    "en": "§7Allows Staraptor to Mega Evolve into Mega Staraptor"
+  },
+  "tooltip.mega_showdown.starminite.tooltip": {
+    "en": "§7Allows Starmie to Mega Evolve into Mega Starmie"
+  },
+  "tooltip.mega_showdown.tatsugirinite.tooltip": {
+    "en": "§7Allows Tatsugiri to Mega Evolve into Mega Tatsugiri"
+  },
+  "tooltip.mega_showdown.victreebelite.tooltip": {
+    "en": "§7Allows Victreebel to Mega Evolve into Mega Victreebel"
+  },
+  "tooltip.mega_showdown.zeraorite.tooltip": {
+    "en": "§7Allows Zeraora to Mega Evolve into Mega Zeraora"
+  },
+  "tooltip.mega_showdown.zygardite.tooltip": {
+    "en": "§7Allows Zygarde (Completed Form) to Mega Evolve into Mega Zygarde"
+  },
+  "tooltip.mega_showdown.red_orb.tooltip": {
+    "en": "§7Allows Groudon to turn into a Primal"
+  },
+  "tooltip.mega_showdown.blue_orb.tooltip": {
+    "en": "§7Allows Kyogre to turn into a Primal"
+  },
+  "tooltip.mega_showdown.mega_stone.tooltip": {
+    "en": "§7Raw Mega Stone"
+  },
+  "tooltip.mega_showdown.abomasite.tooltip": {
+    "en": "§7Allows Abomasnow to Mega Evolve into Mega Abomasnow"
+  },
+  "tooltip.mega_showdown.absolite.tooltip": {
+    "en": "§7Allows Absol to Mega Evolve into Mega Absol"
+  },
+  "tooltip.mega_showdown.aerodactylite.tooltip": {
+    "en": "§7Allows Aerodactyl to Mega Evolve into Mega Aerodactyl"
+  },
+  "tooltip.mega_showdown.aggronite.tooltip": {
+    "en": "§7Allows Aggron to Mega Evolve into Mega Aggron"
+  },
+  "tooltip.mega_showdown.alakazite.tooltip": {
+    "en": "§7Allows Alakazam to Mega Evolve into Mega Alakazam"
+  },
+  "tooltip.mega_showdown.altarianite.tooltip": {
+    "en": "§7Allows Altaria to Mega Evolve into Mega Altaria"
+  },
+  "tooltip.mega_showdown.ampharosite.tooltip": {
+    "en": "§7Allows Ampharos to Mega Evolve into Mega Ampharos"
+  },
+  "tooltip.mega_showdown.audinite.tooltip": {
+    "en": "§7Allows Audino to Mega Evolve into Mega Audino"
+  },
+  "tooltip.mega_showdown.banettite.tooltip": {
+    "en": "§7Allows Banette to Mega Evolve into Mega Banette"
+  },
+  "tooltip.mega_showdown.beedrillite.tooltip": {
+    "en": "§7Allows Beedrill to Mega Evolve into Mega Beedrill"
+  },
+  "tooltip.mega_showdown.blastoisinite.tooltip": {
+    "en": "§7Allows Blastoise to Mega Evolve into Mega Blastoise"
+  },
+  "tooltip.mega_showdown.blazikenite.tooltip": {
+    "en": "§7Allows Blaziken to Mega Evolve into Mega Blaziken"
+  },
+  "tooltip.mega_showdown.cameruptite.tooltip": {
+    "en": "§7Allows Camerupt to Mega Evolve into Mega Camerupt"
+  },
+  "tooltip.mega_showdown.charizardite_x.tooltip": {
+    "en": "§7Allows Charizard to Mega Evolve into Mega Charizard X"
+  },
+  "tooltip.mega_showdown.charizardite_y.tooltip": {
+    "en": "§7Allows Charizard to Mega Evolve into Mega Charizard Y"
+  },
+  "tooltip.mega_showdown.diancite.tooltip": {
+    "en": "§7Allows Diancie to Mega Evolve into Mega Diancie"
+  },
+  "tooltip.mega_showdown.galladite.tooltip": {
+    "en": "§7Allows Gallade to Mega Evolve into Mega Gallade"
+  },
+  "tooltip.mega_showdown.garchompite.tooltip": {
+    "en": "§7Allows Garchomp to Mega Evolve into Mega Garchomp"
+  },
+  "tooltip.mega_showdown.gardevoirite.tooltip": {
+    "en": "§7Allows Gardevoir to Mega Evolve into Mega Gardevoir"
+  },
+  "tooltip.mega_showdown.gengarite.tooltip": {
+    "en": "§7Allows Gengar to Mega Evolve into Mega Gengar"
+  },
+  "tooltip.mega_showdown.glalitite.tooltip": {
+    "en": "§7Allows Glalie to Mega Evolve into Mega Glalie"
+  },
+  "tooltip.mega_showdown.gyaradosite.tooltip": {
+    "en": "§7Allows Gyarados to Mega Evolve into Mega Gyarados"
+  },
+  "tooltip.mega_showdown.heracronite.tooltip": {
+    "en": "§7Allows Heracross to Mega Evolve into Mega Heracross"
+  },
+  "tooltip.mega_showdown.houndoominite.tooltip": {
+    "en": "§7Allows Houndoom to Mega Evolve into Mega Houndoom"
+  },
+  "tooltip.mega_showdown.kangaskhanite.tooltip": {
+    "en": "§7Allows Kangaskhan to Mega Evolve into Mega Kangaskhan"
+  },
+  "tooltip.mega_showdown.latiasite.tooltip": {
+    "en": "§7Allows Latias to Mega Evolve into Mega Latias"
+  },
+  "tooltip.mega_showdown.latiosite.tooltip": {
+    "en": "§7Allows Latios to Mega Evolve into Mega Latios"
+  },
+  "tooltip.mega_showdown.lopunnite.tooltip": {
+    "en": "§7Allows Lopunny to Mega Evolve into Mega Lopunny"
+  },
+  "tooltip.mega_showdown.lucarionite.tooltip": {
+    "en": "§7Allows Lucario to Mega Evolve into Mega Lucario"
+  },
+  "tooltip.mega_showdown.manectite.tooltip": {
+    "en": "§7Allows Manectric to Mega Evolve into Mega Manectric"
+  },
+  "tooltip.mega_showdown.mawilite.tooltip": {
+    "en": "§7Allows Mawile to Mega Evolve into Mega Mawile"
+  },
+  "tooltip.mega_showdown.medichamite.tooltip": {
+    "en": "§7Allows Medicham to Mega Evolve into Mega Medicham"
+  },
+  "tooltip.mega_showdown.metagrossite.tooltip": {
+    "en": "§7Allows Metagross to Mega Evolve into Mega Metagross"
+  },
+  "tooltip.mega_showdown.mewtwonite_x.tooltip": {
+    "en": "§7Allows Mewtwo to Mega Evolve into Mega Mewtwo X"
+  },
+  "tooltip.mega_showdown.mewtwonite_y.tooltip": {
+    "en": "§7Allows Mewtwo to Mega Evolve into Mega Mewtwo Y"
+  },
+  "tooltip.mega_showdown.pidgeotite.tooltip": {
+    "en": "§7Allows Pidgeot to Mega Evolve into Mega Pidgeot"
+  },
+  "tooltip.mega_showdown.pinsirite.tooltip": {
+    "en": "§7Allows Pinsir to Mega Evolve into Mega Pinsir"
+  },
+  "tooltip.mega_showdown.sablenite.tooltip": {
+    "en": "§7Allows Sableye to Mega Evolve into Mega Sableye"
+  },
+  "tooltip.mega_showdown.salamencite.tooltip": {
+    "en": "§7Allows Salamence to Mega Evolve into Mega Salamence"
+  },
+  "tooltip.mega_showdown.sceptilite.tooltip": {
+    "en": "§7Allows Sceptile to Mega Evolve into Mega Sceptile"
+  },
+  "tooltip.mega_showdown.scizorite.tooltip": {
+    "en": "§7Allows Scizor to Mega Evolve into Mega Scizor"
+  },
+  "tooltip.mega_showdown.sharpedonite.tooltip": {
+    "en": "§7Allows Sharpedo to Mega Evolve into Mega Sharpedo"
+  },
+  "tooltip.mega_showdown.slowbronite.tooltip": {
+    "en": "§7Allows Slowbro to Mega Evolve into Mega Slowbro"
+  },
+  "tooltip.mega_showdown.steelixite.tooltip": {
+    "en": "§7Allows Steelix to Mega Evolve into Mega Steelix"
+  },
+  "tooltip.mega_showdown.swampertite.tooltip": {
+    "en": "§7Allows Swampert to Mega Evolve into Mega Swampert"
+  },
+  "tooltip.mega_showdown.tyranitarite.tooltip": {
+    "en": "§7Allows Tyranitar to Mega Evolve into Mega Tyranitar"
+  },
+  "tooltip.mega_showdown.venusaurite.tooltip": {
+    "en": "§7Allows Venusaur to Mega Evolve into Mega Venusaur"
+  },
+  "tooltip.mega_showdown.pedestal.tooltip": {
+    "en": "§7A block that can show off a specific Item Placed on it"
+  },
+  "tooltip.mega_showdown.keystone.tooltip": {
+    "en": "§7Used to create Mega Bracelet"
+  },
+  "tooltip.mega_showdown.mega_bracelet.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.mega_bracelet_red.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.mega_bracelet_pink.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.mega_bracelet_yellow.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.mega_bracelet_green.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.mega_bracelet_blue.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.mega_bracelet_black.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.mega_ring.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.brendan_mega_cuff.tooltip": {
+    "en": "§7Brendan's Mega Cuff contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.lysandre_ring.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.lisia_mega_tiara.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.diantha_mega_charm.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.zinnia_mega_anklet.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.maxie_glasses.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.korrina_glove.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.archie_anchor.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "accessories.slot.mega_slot": {
+    "en": "Mega Slot"
+  },
+  "accessories.slot.z_slot": {
+    "en": "Z Slot"
+  },
+  "accessories.slot.tera_slot": {
+    "en": "Tera Wear"
+  },
+  "accessories.slot.dynamax_slot": {
+    "en": "Dynamax Slot"
+  },
+  "tooltip.mega_showdown.aloraichium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Alolan Raichu and allows it to upgrade its Thunderbolt into the special Z-Move Stoked Sparksurfer"
+  },
+  "tooltip.mega_showdown.blank_z.tooltip": {
+    "en": "§7Blank Z Crystal"
+  },
+  "tooltip.mega_showdown.buginium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Bug type and allows Pokémon to upgrade their Bug-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.darkinium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Dark type and allows Pokémon to upgrade their Dark-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.decidium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Decidueye and allows it to upgrade its Spirit Shackle into the special Z-Move Sinister Arrow Raid"
+  },
+  "tooltip.mega_showdown.dragonium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Dragon type and allows Pokémon to upgrade their Dragon-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.eevium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Eevee and allows it to upgrade its Last Resort into the special Z-Move Extreme Evoboost"
+  },
+  "tooltip.mega_showdown.electrium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Electric type and allows Pokémon to upgrade their Electric-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.fairium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Fairy type and allows Pokémon to upgrade their Fairy-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.fightinium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Fighting type and allows Pokémon to upgrade their Fighting-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.firium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Fire type and allows Pokémon to upgrade their Fire-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.flyinium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Flying type and allows Pokémon to upgrade their Flying-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.ghostium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Ghost type and allows Pokémon to upgrade their Ghost-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.grassium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Grass type and allows Pokémon to upgrade their Grass-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.groundium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Ground type and allows Pokémon to upgrade their Ground-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.icium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Ice type and allows Pokémon to upgrade their Ice-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.incinium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Incineroar and allows it to upgrade its Darkest Lariat into the special Z-Move Malicious Moonsault"
+  },
+  "tooltip.mega_showdown.kommonium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Kommo-o and allows it to upgrade its Clanging Scales into the special Z-Move Clangorous Soulblaze"
+  },
+  "tooltip.mega_showdown.lunalium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Lunala and Dawn Wings Necrozma and allows either to upgrade its Moongeist Beam into the special Z-Move Menacing Moonraze Maelstrom"
+  },
+  "tooltip.mega_showdown.lycanium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Lycanroc and allows it to upgrade its Stone Edge into the special Z-Move Splintered Stormshards"
+  },
+  "tooltip.mega_showdown.marshadium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Marshadow and allows it to upgrade its Spectral Thief into the special Z-Move Soul-Stealing 7-Star Strike"
+  },
+  "tooltip.mega_showdown.mewnium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Mew and allows it to upgrade its Psychic into the special Z-Move Genesis Supernova"
+  },
+  "tooltip.mega_showdown.mimikium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Mimikyu and allows it to upgrade its Play Rough into the special Z-Move Let's Snuggle Forever"
+  },
+  "tooltip.mega_showdown.normalium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Normal type and allows Pokémon to upgrade their Normal-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.pikanium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Pikachu and allows it to upgrade its Volt Tackle into the special Z-Move Catastropika"
+  },
+  "tooltip.mega_showdown.pikashunium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Pikachu in a cap and allows it to upgrade its Thunderbolt into the special Z-Move 10,000,000 Volt Thunderbolt"
+  },
+  "tooltip.mega_showdown.poisonium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Poison type and allows Pokémon to upgrade their Poison-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.primarium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Primarina and allows it to upgrade its Sparkling Aria into the special Z-Move Oceanic Operetta"
+  },
+  "tooltip.mega_showdown.psychium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Psychic type and allows Pokémon to upgrade their Psychic-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.rockium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Rock type and allows Pokémon to upgrade their Rock-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.snorlium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Snorlax and allows it to upgrade its Giga Impact into the special Z-Move Pulverizing Pancake"
+  },
+  "tooltip.mega_showdown.solganium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Solgaleo and Dusk Mane Necrozma and allows either to upgrade its Sunsteel Strike into the special Z-Move Searing Sunraze Smash"
+  },
+  "tooltip.mega_showdown.steelium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Steel type and allows Pokémon to upgrade their Steel-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.tapunium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the tapu and allows them to upgrade their Nature's Madness into the special Z-Move Guardian of Alola"
+  },
+  "tooltip.mega_showdown.ultranecrozium_z.tooltip": {
+    "en": "§7Z-Crystal associated with Necrozma which allows it to transform into Ultra Necrozma after fusing with Solgaleo or Lunala, and also allows it to upgrade its Photon Geyser into the signature Z-Move Light That Burns the Sky when it is Ultra Necrozma"
+  },
+  "tooltip.mega_showdown.waterium_z.tooltip": {
+    "en": "§7Z-Crystal associated with the Water type and allows Pokémon to upgrade their Water-type moves to Z-Moves"
+  },
+  "tooltip.mega_showdown.z_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.z_ring_black.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.z_ring_yellow.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.z_ring_green.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.z_ring_blue.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.z_ring_pink.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.z_ring_red.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.tera_orb.tooltip": {
+    "en": "§7Orb that allows a Trainer to Terastallize their Pokémon, temporarily changing its type and boosting its moves"
+  },
+  "tooltip.mega_showdown.bug_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Bug Tera Type"
+  },
+  "tooltip.mega_showdown.dark_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Dark Tera Type"
+  },
+  "tooltip.mega_showdown.dragon_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Dragon Tera Type"
+  },
+  "tooltip.mega_showdown.electric_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Electric Tera Type"
+  },
+  "tooltip.mega_showdown.fairy_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Fairy Tera Type"
+  },
+  "tooltip.mega_showdown.fighting_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Fighting Tera Type"
+  },
+  "tooltip.mega_showdown.fire_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Fire Tera Type"
+  },
+  "tooltip.mega_showdown.flying_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Flying Tera Type"
+  },
+  "tooltip.mega_showdown.ghost_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Ghost Tera Type"
+  },
+  "tooltip.mega_showdown.grass_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Grass Tera Type"
+  },
+  "tooltip.mega_showdown.ground_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Ground Tera Type"
+  },
+  "tooltip.mega_showdown.ice_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Ice Tera Type"
+  },
+  "tooltip.mega_showdown.normal_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Normal Tera Type"
+  },
+  "tooltip.mega_showdown.poison_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Poison Tera Type"
+  },
+  "tooltip.mega_showdown.psychic_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Psychic Tera Type"
+  },
+  "tooltip.mega_showdown.rock_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Rock Tera Type"
+  },
+  "tooltip.mega_showdown.steel_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Steel Tera Type"
+  },
+  "tooltip.mega_showdown.stellar_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Stellar Tera Type"
+  },
+  "tooltip.mega_showdown.water_tera_shard.tooltip": {
+    "en": "§7Used to change a Pokémon’s Tera Type to the Water Tera Type"
+  },
+  "item.mega_showdown.n_lunarizer.inactive": {
+    "en": "N Lunarizer (Inactive)"
+  },
+  "item.mega_showdown.n_lunarizer.charged": {
+    "en": "N Lunarizer (Charged)"
+  },
+  "tooltip.mega_showdown.n_lunarizer.tooltip": {
+    "en": "§7Used to fuse Lunala with a mysterious being"
+  },
+  "item.mega_showdown.n_solarizer.inactive": {
+    "en": "N Solarizer (Inactive)"
+  },
+  "item.mega_showdown.n_solarizer.charged": {
+    "en": "N Solarizer (Charged)"
+  },
+  "tooltip.mega_showdown.n_solarizer.tooltip": {
+    "en": "§7Used to fuse Solgaleo with a mysterious being"
+  },
+  "item.mega_showdown.dna_splicer.inactive": {
+    "en": "DNA Splicers (Inactive)"
+  },
+  "item.mega_showdown.dna_splicer.charged": {
+    "en": "DNA Splicers (Charged)"
+  },
+  "tooltip.mega_showdown.dna_splicer.tooltip": {
+    "en": "§7Used to fuse Reshiram/Zekrom with a mysterious being"
+  },
+  "item.mega_showdown.reins_of_unity.inactive": {
+    "en": "Reins of Unity (Inactive)"
+  },
+  "item.mega_showdown.reins_of_unity.charged": {
+    "en": "Reins of Unity (Charged)"
+  },
+  "tooltip.mega_showdown.reins_of_unity.tooltip": {
+    "en": "§7Used to fuse Spectrier/Glastrier with a mysterious being"
+  },
+  "tooltip.mega_showdown.z_power_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.olivias_z_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.hapus_z_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.olivia_z_power_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.gladion_z_power_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.nanu_z_power_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.hapu_z_power_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.rocket_z_power_ring.tooltip": {
+    "en": "§7Bracelet that allows a Trainer and their Pokémon to gather the Z-Power required to perform Z-Moves"
+  },
+  "tooltip.mega_showdown.may_bracelet.tooltip": {
+    "en": "§7It contains a Key Stone that allows Pokémon holding a Mega Stone"
+  },
+  "tooltip.mega_showdown.rusted_sword.tooltip": {
+    "en": "§7It is said that a hero used this sword to halt a terrible disaster in ancient times"
+  },
+  "tooltip.mega_showdown.rusted_shield.tooltip": {
+    "en": "§7It is said that a hero used this shield to halt a terrible disaster in ancient times"
+  },
+  "tooltip.mega_showdown.prison_bottle.tooltip": {
+    "en": "§7A bottle believed to have been used to seal away the power of a certain Pokémon long, long ago"
+  },
+  "tooltip.mega_showdown.gracidea_flower.tooltip": {
+    "en": "§7A rare flower with a mystical aura, known to bloom in special conditions"
+  },
+  "tooltip.mega_showdown.cornerstone_mask.tooltip": {
+    "en": "§7A mystical mask that enhances the resilience of a Pokémon, embodying the spirit of unwavering defense"
+  },
+  "tooltip.mega_showdown.wellspring_mask.tooltip": {
+    "en": "§7A sacred mask infused with the power of flowing water, boosting a Pokémon's agility and recovery"
+  },
+  "tooltip.mega_showdown.hearthflame_mask.tooltip": {
+    "en": "§7A fiery mask that ignites a Pokémon’s inner strength, increasing their offensive power"
+  },
+  "tooltip.mega_showdown.star_core.tooltip": {
+    "en": "§7An orb which contains an immense energy"
+  },
+  "tooltip.mega_showdown.ash_cap.tooltip": {
+    "en": "§7A cap worn by a legendary trainer, carrying the spirit of adventure"
+  },
+  "tooltip.mega_showdown.pika_case.tooltip": {
+    "en": "§7Switches Cosplay Pikachu between its dazzling Cosplay forms"
+  },
+  "tooltip.mega_showdown.rotom_fan.tooltip": {
+    "en": "§7A special Fan a specific Pokemon can enter"
+  },
+  "tooltip.mega_showdown.rotom_fridge.tooltip": {
+    "en": "§7A special Fridge a specific Pokemon can enter"
+  },
+  "tooltip.mega_showdown.rotom_mow.tooltip": {
+    "en": "§7A special Mower a specific Pokemon can enter"
+  },
+  "tooltip.mega_showdown.rotom_oven.tooltip": {
+    "en": "§7A special Oven a specific Pokemon can enter"
+  },
+  "tooltip.mega_showdown.rotom_washing_machine.tooltip": {
+    "en": "§7A special Washing Machine a specific Pokemon can enter"
+  },
+  "tooltip.mega_showdown.rotom_catalogue.tooltip": {
+    "en": "§7A catalog of devices that Rotom like. Use the catalog to have Rotom hop in and out of the various devices listed within"
+  },
+  "tooltip.mega_showdown.flame_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Fire-type moves. When held by Arceus, it changes to the Fire type"
+  },
+  "tooltip.mega_showdown.splash_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Water-type moves. When held by Arceus, it changes to the Water type"
+  },
+  "tooltip.mega_showdown.zap_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Electric-type moves. When held by Arceus, it changes to the Electric type"
+  },
+  "tooltip.mega_showdown.meadow_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Grass-type moves. When held by Arceus, it changes to the Grass type"
+  },
+  "tooltip.mega_showdown.icicle_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Ice-type moves. When held by Arceus, it changes to the Ice type"
+  },
+  "tooltip.mega_showdown.fist_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Fighting-type moves. When held by Arceus, it changes to the Fighting type"
+  },
+  "tooltip.mega_showdown.toxic_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Poison-type moves. When held by Arceus, it changes to the Poison type"
+  },
+  "tooltip.mega_showdown.earth_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Ground-type moves. When held by Arceus, it changes to the Ground type"
+  },
+  "tooltip.mega_showdown.sky_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Flying-type moves. When held by Arceus, it changes to the Flying type"
+  },
+  "tooltip.mega_showdown.mind_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Psychic-type moves. When held by Arceus, it changes to the Psychic type"
+  },
+  "tooltip.mega_showdown.insect_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Bug-type moves. When held by Arceus, it changes to the Bug type"
+  },
+  "tooltip.mega_showdown.stone_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Rock-type moves. When held by Arceus, it changes to the Rock type"
+  },
+  "tooltip.mega_showdown.spooky_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Ghost-type moves. When held by Arceus, it changes to the Ghost type"
+  },
+  "tooltip.mega_showdown.draco_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Dragon-type moves. When held by Arceus, it changes to the Dragon type"
+  },
+  "tooltip.mega_showdown.dread_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Dark-type moves. When held by Arceus, it changes to the Dark type"
+  },
+  "tooltip.mega_showdown.iron_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Steel-type moves. When held by Arceus, it changes to the Steel type"
+  },
+  "tooltip.mega_showdown.pixie_plate.tooltip": {
+    "en": "§7A tablet that raises the power of Fairy-type moves. When held by Arceus, it changes to the Fairy type"
+  },
+  "tooltip.mega_showdown.bug_memory.tooltip": {
+    "en": "§7A disc with Bug-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.dark_memory.tooltip": {
+    "en": "§7A disc with Dark-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.dragon_memory.tooltip": {
+    "en": "§7A disc with Dragon-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.electric_memory.tooltip": {
+    "en": "§7A disc with Electric-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.fairy_memory.tooltip": {
+    "en": "§7A disc with Fairy-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.fighting_memory.tooltip": {
+    "en": "§7A disc with Fighting-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.fire_memory.tooltip": {
+    "en": "§7A disc with Fire-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.flying_memory.tooltip": {
+    "en": "§7A disc with Flying-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.ghost_memory.tooltip": {
+    "en": "§7A disc with Ghost-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.grass_memory.tooltip": {
+    "en": "§7A disc with Grass-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.ground_memory.tooltip": {
+    "en": "§7A disc with Ground-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.ice_memory.tooltip": {
+    "en": "§7A disc with Ice-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.poison_memory.tooltip": {
+    "en": "§7A disc with Poison-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.psychic_memory.tooltip": {
+    "en": "§7A disc with Psychic-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.rock_memory.tooltip": {
+    "en": "§7A disc with Rock-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.steel_memory.tooltip": {
+    "en": "§7A disc with Steel-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.water_memory.tooltip": {
+    "en": "§7A disc with Water-type data. It changes Silvally's type"
+  },
+  "tooltip.mega_showdown.douse_drive.tooltip": {
+    "en": "§7A cassette that contains Water-type data. It changes Genesect's Techno Blast to Water-type"
+  },
+  "tooltip.mega_showdown.shock_drive.tooltip": {
+    "en": "§7A cassette that contains Electric-type data. It changes Genesect's Techno Blast to Electric-type"
+  },
+  "tooltip.mega_showdown.burn_drive.tooltip": {
+    "en": "§7A cassette that contains Fire-type data. It changes Genesect's Techno Blast to Fire-type"
+  },
+  "tooltip.mega_showdown.chill_drive.tooltip": {
+    "en": "§7A cassette that contains Ice-type data. It changes Genesect's Techno Blast to Ice-type"
+  },
+  "tooltip.mega_showdown.pink_nectar.tooltip": {
+    "en": "§7A flower nectar that changes Oricorio to its Pa'u Style"
+  },
+  "tooltip.mega_showdown.purple_nectar.tooltip": {
+    "en": "§7A flower nectar that changes Oricorio to its Sensu Style"
+  },
+  "tooltip.mega_showdown.red_nectar.tooltip": {
+    "en": "§7A flower nectar that changes Oricorio to its Baile Style"
+  },
+  "tooltip.mega_showdown.yellow_nectar.tooltip": {
+    "en": "§7A flower nectar that changes Oricorio to its Pom-Pom Style"
+  },
+  "tooltip.mega_showdown.booster_energy.tooltip": {
+    "en": "§7An item that boosts the strongest stat of a Pokémon with Protosynthesis or Quark Drive"
+  },
+  "tooltip.mega_showdown.legend_plate.tooltip": {
+    "en": "§7A mysterious plate that changes a Pokémon's type to match its attack"
+  },
+  "tooltip.mega_showdown.adamant_crystal.tooltip": {
+    "en": "§7A radiant crystal that enhances Dialga's power when held"
+  },
+  "tooltip.mega_showdown.adamant_orb.tooltip": {
+    "en": "§7A glowing orb that boosts Dialga's Dragon- and Steel-type moves"
+  },
+  "tooltip.mega_showdown.lustrous_globe.tooltip": {
+    "en": "§7A mystical globe that strengthens Palkia's power when held"
+  },
+  "tooltip.mega_showdown.lustrous_orb.tooltip": {
+    "en": "§7A shimmering orb that enhances Palkia's Dragon- and Water-type moves"
+  },
+  "tooltip.mega_showdown.griseous_core.tooltip": {
+    "en": "§7A powerful core that amplifies Giratina's abilities when held"
+  },
+  "tooltip.mega_showdown.griseous_orb.tooltip": {
+    "en": "§7An eerie orb that boosts Giratina's Dragon- and Ghost-type moves"
+  },
+  "tooltip.mega_showdown.deoxys_meteorite.tooltip": {
+    "en": "§7A meteorite that allows Deoxys to change forms"
+  },
+  "tooltip.mega_showdown.adrenaline_orb.tooltip": {
+    "en": "§7An item that boosts Speed when intimidated"
+  },
+  "tooltip.mega_showdown.soul_dew.tooltip": {
+    "en": "§7A mysterious orb that boosts Latios and Latias' power"
+  },
+  "tooltip.mega_showdown.dynamax_band.tooltip": {
+    "en": "§7A special band that allows Pokémon to Dynamax during battle"
+  },
+  "tooltip.mega_showdown.dynamax_candy.tooltip": {
+    "en": "§7A candy that increases a Pokémon's Dynamax Level, enhancing its strength when Dynamaxed"
+  },
+  "tooltip.mega_showdown.wishing_star.tooltip": {
+    "en": "§7A mysterious stone said to grant Pokémon the power to Dynamax when embedded in a Dynamax Band"
+  },
+  "tooltip.mega_showdown.max_honey.tooltip": {
+    "en": "§7A rich and sweet honey that can trigger Max moves or be used to make Max Soup"
+  },
+  "tooltip.mega_showdown.max_soup.tooltip": {
+    "en": "§7A special soup that unlocks the Gigantamax potential of certain Pokémon"
+  },
+  "tooltip.mega_showdown.sweet_max_soup.tooltip": {
+    "en": "§7A tastier variant of Max Soup, preferred by certain Pokémon when unlocking Gigantamax forms"
+  },
+  "tooltip.mega_showdown.max_mushroom.tooltip": {
+    "en": "§7A rare mushroom with a strong Gigantamax smell. Needed to make Max Soup"
+  },
+  "tooltip.mega_showdown.power_spot.tooltip": {
+    "en": "§7A block used to create a power area"
+  },
+  "tooltip.mega_showdown.sparkling_stone_light.tooltip": {
+    "en": "§7A mysterious stone that radiates a gentle light. It resonates with Z-Power"
+  },
+  "tooltip.mega_showdown.sparkling_stone_dark.tooltip": {
+    "en": "§7A mysterious stone that emits a faint shadowy glow. It resonates with Z-Power"
+  },
+  "item.mega_showdown.zygarde_cube.full": {
+    "en": "Zygarde Cube (Filled)"
+  },
+  "item.mega_showdown.zygarde_cube.empty": {
+    "en": "Zygarde Cube (Empty)"
+  },
+  "tooltip.mega_showdown.zygarde_cube.tooltip": {
+    "en": "§7A cube that collects Zygarde Cells and Cores. It pulses faintly with energy from deep underground"
+  },
+  "tooltip.mega_showdown.zygarde_cell.tooltip": {
+    "en": "§7A component of Zygarde. It's said to be one of many living cells scattered across the world"
+  },
+  "tooltip.mega_showdown.zygarde_core.tooltip": {
+    "en": "§7The brain of Zygarde. It can think and act on its own, guiding the assembly of Zygarde Forms"
+  },
+  "tooltip.mega_showdown.reveal_glass.tooltip": {
+    "en": "§7A mysterious mirror that reveals the true forms of certain Pokémon"
+  },
+  "menu.zygade_cube": {
+    "en": "Zygarde Cube"
+  },
+  "tooltip.mega_showdown.reassembly_unit.tooltip": {
+    "en": "§7The Reassembly Unit can assemble a Zygarde using Cells and Cores from the Zygarde Cube"
+  },
+  "message.mega_showdown.not_enough_cells_core": {
+    "en": "You don't have enough cells/core"
+  },
+  "message.mega_showdown.reset_completed": {
+    "en": "Reset completed!"
+  },
+  "message.mega_showdown.not_so_fast": {
+    "en": "Not so fast!"
+  },
+  "message.mega_showdown.bond_not_close_mega": {
+    "en": "You are not close enough with your pokemon to mega outside"
+  },
+  "message.mega_showdown.rayquaza_no_dragonascent": {
+    "en": "Rayquaza doesn't have dragonascent"
+  },
+  "message.mega_showdown.mega_limit": {
+    "en": "You can only have one mega at a time"
+  },
+  "message.mega_showdown.incorrect_mega_stone": {
+    "en": "Don't have the correct stone"
+  },
+  "message.mega_showdown.battle_not_allowed": {
+    "en": "Not allowed in battle"
+  },
+  "message.mega_showdown.already_fused": {
+    "en": "Already fused!"
+  },
+  "message.mega_showdown.you_aint_slick": {
+    "en": "Bro thought he could get away with it"
+  },
+  "message.mega_showdown.tera_requirements": {
+    "en": "You need %d of these to be used"
+  },
+  "message.mega_showdown.primal_limit": {
+    "en": "You can only have one primal at a time"
+  },
+  "message.mega_showdown.resassembly_zygarde_req": {
+    "en": "You need a zygarde with power-construct"
+  },
+  "message.mega_showdown.cube_full": {
+    "en": "Cube already has a zygarde"
+  },
+  "message.mega_showdown.gyrados_jump_mega": {
+    "en": "Gyrados Jumping Mega"
+  },
+  "message.mega_showdown.region_bias_msd": {
+    "en": "Region Bias MSD"
+  },
+  "message.mega_showdown.zygarde_missing": {
+    "en": "Put your zygarde in the cube"
+  },
+  "message.mega_showdown.lost_map": {
+    "en": "Lost map"
+  },
+  "message.mega_showdown.lost_map.desc": {
+    "en": "This map leads you to the lost stone"
+  },
+  "message.mega_showdown.gmax_not_possible": {
+    "en": "Your pokemon can no longer gmax"
+  },
+  "message.mega_showdown.gmax_possible": {
+    "en": "Your pokemon can gmax now"
+  },
+  "message.mega_showdown.dmax_level_cap": {
+    "en": "Your pokemon has max dynamax level"
+  },
+  "message.mega_showdown.friendship_requirement": {
+    "en": "You have not bonded with your Pokemon enough"
+  },
+  "advancement.mega_showdown.ash_pikachu.title": {
+    "en": "Hat's Off to You"
+  },
+  "advancement.mega_showdown.ash_pikachu.description": {
+    "en": "Use 10,000,000v with pikachu"
+  },
+  "advancement.mega_showdown.ash_cap_bond.title": {
+    "en": "Ashes to Awesome"
+  },
+  "advancement.mega_showdown.ash_cap_bond.description": {
+    "en": "Bond with any pokemon"
+  },
+  "advancement.mega_showdown.ash_greninja.title": {
+    "en": "Robbed in Kalos League"
+  },
+  "advancement.mega_showdown.ash_greninja.description": {
+    "en": "Ash Greninja Transformation"
+  },
+  "advancement.mega_showdown.ash_battle_bond.title": {
+    "en": "Bonded for Life!"
+  },
+  "advancement.mega_showdown.ash_battle_bond.description": {
+    "en": "Battle Bond Stats up"
+  },
+  "advancement.mega_showdown.get_power_spot.title": {
+    "en": "Free Wi-Fi? No, Just Dynamax"
+  },
+  "advancement.mega_showdown.get_power_spot.description": {
+    "en": "Craft a Power Spot"
+  },
+  "advancement.mega_showdown.find_wishing_star.title": {
+    "en": "Falling Rocks? Nah, Free Power!"
+  },
+  "advancement.mega_showdown.find_wishing_star.description": {
+    "en": "Find a Wishing Star"
+  },
+  "advancements.mega_showdown.find_dynamax_structure.title": {
+    "en": "Fairy-tale Forest, Here I Come!"
+  },
+  "advancements.mega_showdown.find_dynamax_structure.description": {
+    "en": "Find Wishing Weald"
+  },
+  "advancement.mega_showdown.get_dynamax_band.title": {
+    "en": "Go Big or Go Home!"
+  },
+  "advancement.mega_showdown.get_dynamax_band.description": {
+    "en": "Craft a Dynamax Band"
+  },
+  "advancement.mega_showdown.gigantamax.title": {
+    "en": "Honey, I Blew Up the Pikachu!"
+  },
+  "advancement.mega_showdown.gigantamax.description": {
+    "en": "Gigantamax any Pokémon"
+  },
+  "advancement.mega_showdown.dynamax_candy_max.title": {
+    "en": "Now That’s Maxed Out"
+  },
+  "advancement.mega_showdown.dynamax_candy_max.description": {
+    "en": "Get a Pokémon to Dynamax Level 10"
+  },
+  "advancement.mega_showdown.dynamax.title": {
+    "en": "Tiny dude is big now"
+  },
+  "advancement.mega_showdown.dynamax.description": {
+    "en": "Dynamax any Pokémon"
+  },
+  "advancement.mega_showdown.all_gimmick.title": {
+    "en": "More Gimmicks Than a Circus!"
+  },
+  "advancement.mega_showdown.all_gimmick.description": {
+    "en": "Obtain all 4 type Gimmicks"
+  },
+  "advancement.mega_showdown.obtained_rotom_appliance.title": {
+    "en": "Just Plug It In and Hope for the Best!"
+  },
+  "advancement.mega_showdown.obtained_rotom_appliance.description": {
+    "en": "Rotom, Meet Your New Job!"
+  },
+  "advancement.mega_showdown.rotom_form_change.title": {
+    "en": "Rotom, Meet Your New Job!"
+  },
+  "advancement.mega_showdown.rotom_form_change.description": {
+    "en": "Using any Rotom Appliance on Rotom"
+  },
+  "advancement.mega_showdown.change_tera_stellar.title": {
+    "en": "Stellar Stellar"
+  },
+  "advancement.mega_showdown.change_tera_stellar.description": {
+    "en": "Change Tera Type of any Pokémon to the Stellar Tera Type"
+  },
+  "advancement.mega_showdown.get_tera_orb.title": {
+    "en": "Tera-iffic Creation!"
+  },
+  "advancement.mega_showdown.get_tera_orb.description": {
+    "en": "Craft a Tera Orb"
+  },
+  "advancement.mega_showdown.terastallized.title": {
+    "en": "Twinkle Twinkle Little Star"
+  },
+  "advancement.mega_showdown.terastallized.description": {
+    "en": "Terastallize any Pokémon"
+  },
+  "advancement.mega_showdown.change_tera.title": {
+    "en": "Tera-sform!"
+  },
+  "advancement.mega_showdown.change_tera.description": {
+    "en": "Change Tera Type of any Pokémon"
+  },
+  "advancement.mega_showdown.find_megastone.title": {
+    "en": "It’s Just a Shiny Rock... Right?"
+  },
+  "advancement.mega_showdown.find_megastone.description": {
+    "en": "Find a Raw Mega Stone"
+  },
+  "advancement.mega_showdown.craft_mega_stones.title": {
+    "en": "Gotta Collect 'Em All... Mega Style!"
+  },
+  "advancement.mega_showdown.craft_mega_stones.description": {
+    "en": "Collect all types of Mega Stones"
+  },
+  "advancement.mega_showdown.craft_mega_accessories.title": {
+    "en": "Mega Accessory Overload!"
+  },
+  "advancement.mega_showdown.craft_mega_bracelets.description": {
+    "en": "Collect every variant of Mega Accessories"
+  },
+  "advancement.mega_showdown.find_keystone.title": {
+    "en": "Finally, Some Plot Armor!"
+  },
+  "advancement.mega_showdown.find_keystone.description": {
+    "en": "Find a Keystone"
+  },
+  "advancements.mega_showdown.find_mega_structure.title": {
+    "en": "Mega Treasure Hunt: Unlocked!"
+  },
+  "advancements.mega_showdown.find_mega_structure.description": {
+    "en": "Find Megaroid or Mega Site"
+  },
+  "advancement.mega_showdown.mega_evolve.title": {
+    "en": "Mega Mode: Activated!"
+  },
+  "advancement.mega_showdown.mega_evolve.description": {
+    "en": "Mega evolve any Pokémon"
+  },
+  "advancement.mega_showdown.get_any_mega_bracelet.title": {
+    "en": "Brace Yourself for Mega!"
+  },
+  "advancement.mega_showdown.get_any_mega_bracelet.description": {
+    "en": "Get any mega bracelet"
+  },
+  "advancement.mega_showdown.get_any_mega_stone.title": {
+    "en": "Cooking with Extra Evolution!"
+  },
+  "advancement.mega_showdown.get_any_mega_stone.description": {
+    "en": "Craft any mega stone"
+  },
+  "advancement.mega_showdown.craft_mega_bracelets.title": {
+    "en": "Rainbow of Power, Ready to Mega!"
+  },
+  "advancement.mega_showdown.root.title": {
+    "en": "Showdown Time!"
+  },
+  "advancement.mega_showdown.root.description": {
+    "en": "Let the showdown begin!"
+  },
+  "advancement.mega_showdown.get_z_ring.title": {
+    "en": "The Z-Factor is Strong with This One!"
+  },
+  "advancement.mega_showdown.get_z_ring.description": {
+    "en": "Craft a Z-Ring"
+  },
+  "advancements.mega_showdown.find_z_structure.title": {
+    "en": "Indiana Jones Would Be Jealous!"
+  },
+  "advancements.mega_showdown.find_z_structure.description": {
+    "en": "Find Observatory or Archaeological Site"
+  },
+  "advancement.mega_showdown.z_moves.title": {
+    "en": "Dance First, Obliterate Later!"
+  },
+  "advancement.mega_showdown.z_moves.description": {
+    "en": "Power up any Pokémon with a Z-Move"
+  },
+  "advancement.mega_showdown.get_sparkling_stone.title": {
+    "en": "Shiny and Mysterious, Just Like Me!"
+  },
+  "advancement.mega_showdown.get_sparkling_stone.description": {
+    "en": "Obtain the sparkling stone"
+  },
+  "advancement.mega_showdown.get_z_move.title": {
+    "en": "Shiny Rock, Big Boom!"
+  },
+  "advancement.mega_showdown.get_z_move.description": {
+    "en": "Obtain any z move"
+  },
+  "advancement.mega_showdown.get_all_z_move.title": {
+    "en": "Crystal Collector Extraordinaire!"
+  },
+  "advancement.mega_showdown.get_all_z_move.description": {
+    "en": "Collect all types of Z-Crystals"
+  },
+  "advancement.mega_showdown.get_blank_move.title": {
+    "en": "Crystal Clear Confusion!"
+  },
+  "advancement.mega_showdown.get_blank_move.description": {
+    "en": "Obtain the blank-z"
+  },
+  "tooltip.mega_showdown.likos_pendant.tooltip": {
+    "en": "Becomes a summoning pendant when fully charged. Hold the charged pendant and right-click to summon Terapagos."
+  },
+  "tooltip.mega_showdown.dormant_crystal.tooltip": {
+    "en": "§7A mysterious crystal radiating a faint glow. It’s said to awaken under the bond between Trainer and Pokémon"
+  },
+  "message.mega_showdown.cube_core_full": {
+    "en": "You already have 5 cores"
+  },
+  "message.mega_showdown.machine_being_used": {
+    "en": "Machine is currently in use"
+  },
+  "cobblemon.ui.stash.meltan": {
+    "en": "Meltans"
+  },
+  "message.mega_showdown.dmax_level_up": {
+    "en": "%1$s has reached Dynamax Level: %2$s"
+  },
+  "message.mega_showdown.same_tera": {
+    "en": "Your pokemon already has this tera type"
+  },
+  "tooltip.mega_showdown.omni_ring.tooltip": {
+    "en": "§7A device in Pokémon Champions. It is a bracelet worn by a Pokémon Trainer with support for special battle features"
+  },
+  "cobblemon.battle.extremelyEffective": {
+    "en": "It was extremely effective!"
+  },
+  "cobblemon.battle.mostlyIneffective": {
+    "en": "It was mostly ineffective!"
+  },
+  "cobblemon.battle.extremelyEffective_spread": {
+    "en": "It was extremely effective on %1$s!!"
+  },
+  "cobblemon.battle.mostlyIneffective_spread": {
+    "en": "It was mostly ineffective on %1$s!!"
+  },
+  "accessories.slot_group.mega_showdown_group": {
+    "en": "MegaShowdown"
+  },
+  "mega_showdown.ui.ultra_burst": {
+    "en": "Ultra Burst"
+  },
+  "mega_showdown.ui.mega_evolve": {
+    "en": "Mega Evolve"
+  },
+  "mega_showdown.ui.crown": {
+    "en": "Crown"
+  },
+  "mega_showdown.ui.primal": {
+    "en": "Primal"
+  },
+  "message.mega_showdown.no_or_incorrect_mega_stone": {
+    "en": "Incorrect/No MegaStone"
+  },
+  "message.mega_showdown.no_ultranecroziumz": {
+    "en": "No Ultranecrozium-Z held"
+  },
+  "message.mega_showdown.no_mega_bracelet": {
+    "en": "No mega bracelet"
+  },
+  "message.mega_showdown.no_z_ring": {
+    "en": "No Z-ring"
+  },
+  "menu.tera_pouch": {
+    "en": "Tera Pouch"
+  },
+  "tooltip.mega_showdown.tera_pouch.tooltip": {
+    "en": "A pouch to store all your tera shards at one place"
+  },
+  "ui.mega_showdown.idle": {
+    "en": "Idle"
+  },
+  "ui.mega_showdown.ready": {
+    "en": "Ready"
+  },
+  "gui.battle.mega_showdown.ability": {
+    "en": "Ability"
+  },
+  "gui.battle.mega_showdown.ability.temp": {
+    "en": "%1$s (%2$s)"
+  },
+  "gui.battle.mega_showdown.form": {
+    "en": "Form"
+  },
+  "gui.battle.mega_showdown.item": {
+    "en": "Item"
+  },
+  "gui.battle.mega_showdown.move.pp": {
+    "en": "%1$s / %2$s"
+  },
+  "gui.battle.mega_showdown.moves": {
+    "en": "Moves"
+  },
+  "gui.battle.mega_showdown.stat": {
+    "en": "%1$s %2$s"
+  },
+  "gui.battle.mega_showdown.stat.atk": {
+    "en": "ATK"
+  },
+  "gui.battle.mega_showdown.stat.def": {
+    "en": "DEF"
+  },
+  "gui.battle.mega_showdown.stat.spa": {
+    "en": "SPA"
+  },
+  "gui.battle.mega_showdown.stat.spd": {
+    "en": "SPD"
+  },
+  "gui.battle.mega_showdown.stat.spe": {
+    "en": "SPE"
+  },
+  "gui.battle.mega_showdown.stat.accuracy": {
+    "en": "ACC"
+  },
+  "gui.battle.mega_showdown.stat.evasion": {
+    "en": "EVA"
+  },
+  "gui.battle.mega_showdown.stat.crt": {
+    "en": "CRT"
+  },
+  "gui.battle.mega_showdown.move.power_with_stab": {
+    "en": "%1$s §e(%2$s§e)"
+  },
+  "message.mega_showdown.untradable": {
+    "en": "Pokémon cannot be traded and you don't own this Pokémon"
+  },
+  "cobblemon.battle.weather.desolateland.start": {
+    "en": "The sunlight turned extremely harsh!"
+  },
+  "cobblemon.battle.weather.desolateland": {
+    "en": "The sunlight turned extremely harsh!"
+  },
+  "cobblemon.battle.weather.desolateland.end": {
+    "en": "The harsh sunlight faded away."
+  },
+  "cobblemon.battle.weather.primordialsea.start": {
+    "en": "A heavy rain began to fall!"
+  },
+  "cobblemon.battle.weather.primordialsea": {
+    "en": "A heavy rain began to fall!"
+  },
+  "cobblemon.battle.weather.primordialsea.end": {
+    "en": "The heavy rain subsided."
+  },
+  "cobblemon.battle.weather.deltastream.start": {
+    "en": "Strong winds began to blow!"
+  },
+  "cobblemon.battle.weather.deltastream": {
+    "en": "Strong winds are blowing!"
+  },
+  "cobblemon.battle.fieldactivate.deltastream": {
+    "en": "The strong winds are protecting Flying-type Pokémon!"
+  },
+  "cobblemon.battle.weather.deltastream.upkeep": {
+    "en": "The strong winds continue to protect Flying-type Pokémon!"
+  },
+  "cobblemon.battle.weather.deltastream.end": {
+    "en": "The strong winds dissipated!"
+  },
+  "cobblemon.ability.auraguard.desc": {
+    "en": "Halves the damage the Pokémon takes from contact moves."
+  },
+  "cobblemon.ability.megasol.desc": {
+    "en": "This Pokemon's moves are used as if the effects of Sunny Day were active."
+  },
+  "cobblemon.ability.dragonize.desc": {
+    "en": "This Pokemon's Normal-type moves become Dragon type and have 1.2x power."
+  },
+  "cobblemon.ability.piercingdrill.desc": {
+    "en": "When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered."
+  },
+  "cobblemon.ability.spicyspray.desc": {
+    "en": "When the Pokémon takes damage from a move, it burns the attacker."
+  },
+  "cobblemon.ability.eelevate.desc": {
+    "en": "The Pokémon has immunity to all Ground-type moves. Boosts the Pokémon's most proficient stat every time it knocks out a target."
+  },
+  "cobblemon.ability.firemane.desc": {
+    "en": "Powers up Fire-type moves."
+  },
+  "cobblemon.move.zswordsdance.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zwhirlwind.desc": {
+    "en": "Raises Special Defense by 1"
+  },
+  "cobblemon.move.zsandattack.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.ztailwhip.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zleer.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zgrowl.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zroar.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zsing.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zsupersonic.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zdisable.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zmist.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zleechseed.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zgrowth.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zpoisonpowder.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zstunspore.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zsleeppowder.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zstringshot.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zthunderwave.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.ztoxic.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zhypnosis.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zmeditate.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zagility.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zteleport.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zmimic.desc": {
+    "en": "Raises accuracy by 1 stage."
+  },
+  "cobblemon.move.zscreech.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zdoubleteam.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zrecover.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zharden.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zminimize.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zsmokescreen.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.zconfuseray.desc": {
+    "en": "Raises the user's Special Attack by 1."
+  },
+  "cobblemon.move.zwithdraw.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zdefensecurl.desc": {
+    "en": "Raises accuracy by 1 stage."
+  },
+  "cobblemon.move.zbarrier.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zlightscreen.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zhaze.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zreflect.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zfocusenergy.desc": {
+    "en": "Raises accuracy by 1 stage."
+  },
+  "cobblemon.move.zmetronome.desc": {
+    "en": "Calls a Z-move."
+  },
+  "cobblemon.move.zmirrormove.desc": {
+    "en": "Raises Attack by 2 stages, calls a Z-move."
+  },
+  "cobblemon.move.zamnesia.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zkinesis.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.zsoftboiled.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zglare.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zpoisongas.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zlovelykiss.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.ztransform.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zspore.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zflash.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.zsplash.desc": {
+    "en": "Raises Attack by 3 stages."
+  },
+  "cobblemon.move.zacidarmor.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zrest.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zsharpen.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zconversion.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zsubstitute.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zsketch.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zspiderweb.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zmindreader.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.znightmare.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zcurse.desc": {
+    "en": "Fully restores user's HP if Ghost-type, Raises Attack by 1 stage if non Ghost-type."
+  },
+  "cobblemon.move.zconversion2.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zcottonspore.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zspite.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zprotect.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zscaryface.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zsweetkiss.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zbellydrum.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zspikes.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zforesight.desc": {
+    "en": "Boosts critical-hit ratio by 2 stages."
+  },
+  "cobblemon.move.zdestinybond.desc": {
+    "en": "User becomes center of attention."
+  },
+  "cobblemon.move.zperishsong.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zdetect.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.zlockon.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zsandstorm.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zendure.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zcharm.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zswagger.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zmilkdrink.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zmeanlook.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zattract.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zsleeptalk.desc": {
+    "en": "Boosts critical-hit ratio by 2 stages, calls a Z-move"
+  },
+  "cobblemon.move.zhealbell.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zsafeguard.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zpainsplit.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zbatonpass.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zencore.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zsweetscent.desc": {
+    "en": "Raises accuracy by 1 stage."
+  },
+  "cobblemon.move.zmorningsun.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zsynthesis.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zmoonlight.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zraindance.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zsunnyday.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zpsychup.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zstockpile.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zswallow.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zhail.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.ztorment.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zflatter.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zwillowisp.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zmemento.desc": {
+    "en": "Fully restores switched-in ally's HP."
+  },
+  "cobblemon.move.zfollowme.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.znaturepower.desc": {
+    "en": "Calls a Z-move."
+  },
+  "cobblemon.move.zcharge.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.ztaunt.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zhelpinghand.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.ztrick.desc": {
+    "en": "Raises Speed by 2 stages."
+  },
+  "cobblemon.move.zroleplay.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zwish.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zassist.desc": {
+    "en": "Calls a Z-move."
+  },
+  "cobblemon.move.zingrain.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zmagiccoat.desc": {
+    "en": "Raises Special Defense by 2 stages."
+  },
+  "cobblemon.move.zrecycle.desc": {
+    "en": "Raises Speed by 2 stages."
+  },
+  "cobblemon.move.zyawn.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zskillswap.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zimprison.desc": {
+    "en": "Raises Special Defense by 2 stages."
+  },
+  "cobblemon.move.zrefresh.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zgrudge.desc": {
+    "en": "User becomes center of attention."
+  },
+  "cobblemon.move.zsnatch.desc": {
+    "en": "Raises Speed by 2 stages."
+  },
+  "cobblemon.move.zcamouflage.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.ztailglow.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zfeatherdance.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zteeterdance.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zmudsport.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zslackoff.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zaromatherapy.desc": {
+    "en": "Fully restores user's HP."
+  },
+  "cobblemon.move.zfaketears.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zodorsleuth.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zmetalsound.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zgrasswhistle.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.ztickle.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zcosmicpower.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zirondefense.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zblock.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zhowl.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zbulkup.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zwatersport.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zcalmmind.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zdragondance.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zroost.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zgravity.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zmiracleeye.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zhealingwish.desc": {
+    "en": "Nothing."
+  },
+  "cobblemon.move.ztailwind.desc": {
+    "en": "Boosts critical-hit ratio by 2 stages."
+  },
+  "cobblemon.move.zacupressure.desc": {
+    "en": "Boosts critical-hit ratio by 2 stages."
+  },
+  "cobblemon.move.zembargo.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zpsychoshift.desc": {
+    "en": "Raises Special Attack by 2 stages."
+  },
+  "cobblemon.move.zhealblock.desc": {
+    "en": "Raises Special Attack by 2 stages."
+  },
+  "cobblemon.move.zpowertrick.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zgastroacid.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zluckychant.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.zmefirst.desc": {
+    "en": "Raises Speed by 2 stages."
+  },
+  "cobblemon.move.zcopycat.desc": {
+    "en": "Raises accuracy by 1 stage."
+  },
+  "cobblemon.move.zpowerswap.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zguardswap.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zworryseed.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.ztoxicspikes.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zheartswap.desc": {
+    "en": "Boosts critical-hit ratio by 2 stages."
+  },
+  "cobblemon.move.zaquaring.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zmagnetrise.desc": {
+    "en": "Raises the user's evasiveness by 1."
+  },
+  "cobblemon.move.zrockpolish.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zswitcheroo.desc": {
+    "en": "Raises Speed by 2 stages."
+  },
+  "cobblemon.move.znastyplot.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zdefog.desc": {
+    "en": "Raises accuracy by 1 stage."
+  },
+  "cobblemon.move.ztrickroom.desc": {
+    "en": "Raises accuracy by 1 stage."
+  },
+  "cobblemon.move.zcaptivate.desc": {
+    "en": "Raises Special Defense by 2 stages."
+  },
+  "cobblemon.move.zstealthrock.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zdefendorder.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zhealorder.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zlunardance.desc": {
+    "en": "Nothing."
+  },
+  "cobblemon.move.zdarkvoid.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zhoneclaws.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zwideguard.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zguardsplit.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zpowersplit.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zwonderroom.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zautotomize.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zragepowder.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.ztelekinesis.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zmagicroom.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zquiverdance.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zsoak.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zcoil.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zsimplebeam.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zentrainment.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zafteryou.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zquickguard.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zallyswitch.desc": {
+    "en": "Raises Speed by 2 stages."
+  },
+  "cobblemon.move.zshellsmash.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zhealpulse.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zshiftgear.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zquash.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zreflecttype.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zbestow.desc": {
+    "en": "Raises Speed by 2 stages."
+  },
+  "cobblemon.move.zworkup.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zcottonguard.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zmatblock.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zrototiller.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zstickyweb.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.ztrickortreat.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.znobleroar.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.ziondeluge.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zforestscurse.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zpartingshot.desc": {
+    "en": "Fully restores switched-in ally's HP."
+  },
+  "cobblemon.move.ztopsyturvy.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zcraftyshield.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zflowershield.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zgrassyterrain.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zmistyterrain.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zelectrify.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zfairylock.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zkingsshield.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zplaynice.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zconfide.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zspikyshield.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zaromaticmist.desc": {
+    "en": "Raises Special Defense by 2 stages."
+  },
+  "cobblemon.move.zeerieimpulse.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zvenomdrench.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zpowder.desc": {
+    "en": "Raises Special Defense by 2 stages."
+  },
+  "cobblemon.move.zgeomancy.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zmagneticflux.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.zhappyhour.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zelectricterrain.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zcelebrate.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zholdhands.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zbabydolleyes.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zshoreup.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zbanefulbunker.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zfloralhealing.desc": {
+    "en": "Resets user's lowered stats."
+  },
+  "cobblemon.move.zstrengthsap.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.move.zspotlight.desc": {
+    "en": "Raises Special Defense by 1 stage."
+  },
+  "cobblemon.move.ztoxicthread.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zlaserfocus.desc": {
+    "en": "Raises Attack by 1 stage."
+  },
+  "cobblemon.move.zgearup.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zpsychicterrain.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zspeedswap.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.zpurify.desc": {
+    "en": "Raises Attack, Defense, Sp. Atk, Sp. Def, and Speed by 1 stage."
+  },
+  "cobblemon.move.zinstruct.desc": {
+    "en": "Raises Special Attack by 1 stage."
+  },
+  "cobblemon.move.zauroraveil.desc": {
+    "en": "Raises Speed by 1 stage."
+  },
+  "cobblemon.move.ztearfullook.desc": {
+    "en": "Raises Defense by 1 stage."
+  },
+  "cobblemon.battle.formechange.default.temporary.end": {
+    "en": "%1$s reverted!"
+  },
+  "cobblemon.battle.activate.battlebond": {
+    "en": "%1$s stats were raised!"
+  },
+  "cobblemon.battle.activate.protosynthesis": {
+    "en": "The booster energy activated %1$s's Protosynthesis!"
+  },
+  "cobblemon.battle.activate.quarkdrive": {
+    "en": "The booster energy activated %1$s's Quarkdrive!"
+  },
+  "cobblemon.battle.start.protosynthesisatk": {
+    "en": "%1$s Attack raised!"
+  },
+  "cobblemon.battle.start.protosynthesisdef": {
+    "en": "%1$s Defense raised!"
+  },
+  "cobblemon.battle.start.protosynthesisspa": {
+    "en": "%1$s Special Attack raised!"
+  },
+  "cobblemon.battle.start.protosynthesisspd": {
+    "en": "%1$s Special Defense raised!"
+  },
+  "cobblemon.battle.start.protosynthesisspe": {
+    "en": "%1$s Speed raised!"
+  },
+  "cobblemon.battle.start.quarkdriveatk": {
+    "en": "%1$s Attack raised!"
+  },
+  "cobblemon.battle.start.quarkdrivedef": {
+    "en": "%1$s Defense raised!"
+  },
+  "cobblemon.battle.start.quarkdrivespa": {
+    "en": "%1$s Special Attack raised!"
+  },
+  "cobblemon.battle.start.quarkdrivespd": {
+    "en": "%1$s Special Defense raised!"
+  },
+  "cobblemon.battle.start.quarkdrivespe": {
+    "en": "%1$s Speed raised!"
+  },
+  "cobblemon.battle.damage.gulpmissile": {
+    "en": "%1$s threw the Arrokuda on the foe"
+  },
+  "cobblemon.battle.activate.gmaxcentiferno": {
+    "en": "%1$s became trapped in the fiery vortex!"
+  },
+  "cobblemon.battle.activate.gmaxsandblast": {
+    "en": "%1$s is buffeted by the sandstorm!"
+  },
+  "cobblemon.battle.start.gmaxchistrike": {
+    "en": "%1$s concentrated intensely!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxvinelash": {
+    "en": "Vines were placed on the battlefield!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxvolcalith": {
+    "en": "Your Pokémon became surrounded by rocks!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxwildfire": {
+    "en": "Flames are going wild!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxsteelsurge": {
+    "en": "Spikes were scattered on the ground!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxcannonade": {
+    "en": "Your Pokémon are trapped in a vortex!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxvinelash": {
+    "en": "Vines were placed on the opposing side!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxvolcalith": {
+    "en": "The opposing side became surrounded by rocks!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxwildfire": {
+    "en": "Flames are going wild on the opposing side!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxsteelsurge": {
+    "en": "Spikes were scattered on the ground all around the opposing team!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxcannonade": {
+    "en": "The opposing side was trapped in a vortex!"
+  },
+  "cobblemon.battle.sideend.ally.gmaxvinelash": {
+    "en": "The vines disappeared."
+  },
+  "cobblemon.battle.sideend.ally.gmaxvolcalith": {
+    "en": "The rocks were cleared."
+  },
+  "cobblemon.battle.sideend.ally.gmaxwildfire": {
+    "en": "The flames went away."
+  },
+  "cobblemon.battle.sideend.ally.gmaxsteelsurge": {
+    "en": "The spikes were cleared."
+  },
+  "cobblemon.battle.sideend.ally.gmaxcannonade": {
+    "en": "The vortex vanished."
+  },
+  "cobblemon.battle.sideend.opponent.gmaxvinelash": {
+    "en": "The vines on the opposing side disappeared."
+  },
+  "cobblemon.battle.sideend.opponent.gmaxvolcalith": {
+    "en": "The rocks on the opposing side were cleared."
+  },
+  "cobblemon.battle.sideend.opponent.gmaxwildfire": {
+    "en": "The flames on the opposing side went away."
+  },
+  "cobblemon.battle.sideend.opponent.gmaxsteelsurge": {
+    "en": "The spikes on the opposing side were cleared."
+  },
+  "cobblemon.battle.sideend.opponent.gmaxcannonade": {
+    "en": "The vortex on the opposing side vanished."
+  },
+  "cobblemon.battle.end.gmaxcentiferno": {
+    "en": "The fiery vortex vanished."
+  },
+  "cobblemon.battle.end.gmaxsandblast": {
+    "en": "The sandstorm ceases."
+  },
+  "cobblemon.battle.damage.gmaxvinelash": {
+    "en": "%1$s was damaged by vines!"
+  },
+  "cobblemon.battle.damage.gmaxwildfire": {
+    "en": "%1$s was damaged by the fire!"
+  },
+  "cobblemon.battle.damage.gmaxvolcalith": {
+    "en": "%1$s was damaged by the rocks!"
+  },
+  "cobblemon.battle.damage.gmaxcentiferno": {
+    "en": "%1$s is hurt by fiery vortex!"
+  },
+  "cobblemon.battle.damage.gmaxcannonade": {
+    "en": "%1$s is hurt by the vortex!"
+  },
+  "cobblemon.battle.damage.gmaxsteelsurge": {
+    "en": "%1$s was damaged by the spikes!"
+  },
+  "cobblemon.battle.damage.gmaxsandblast": {
+    "en": "%1$s was damaged by a sandstorm!"
+  },
+  "cobblemon.battle.item.gmaxreplenish": {
+    "en": "%1$s replenished it's %2$s!"
+  },
+  "cobblemon.battle.ultra": {
+    "en": "%1$s has regained its true power through Ultra Burst!"
+  },
+  "cobblemon.ui.stats.dynamax_level": {
+    "en": "Dynamax Level"
+  },
+  "cobblemon.ui.stats.gmax": {
+    "en": "Gigantamax"
+  },
+  "cobblemon.ui.stats.dmax": {
+    "en": "Dynamax"
+  },
+  "cobblemon.battle.activate.powerconstruct": {
+    "en": "You sensed the presence of many"
+  },
+  "cobblemon.battle.activate.terashift": {
+    "en": "A glow surrounds %1$s!"
+  },
+  "cobblemon.battle.activate.terashell": {
+    "en": "%1$s made its shell gleam! It's distorting type matchups!"
+  },
+  "cobblemon.battle.extremelyeffective": {
+    "en": "It was extremely effective!"
+  },
+  "cobblemon.battle.mostlyineffective": {
+    "en": "It was mostly ineffective!"
+  },
+  "msg.pokeverie.may_pendant_ready": {
+    "en": "Yoyo's Pendant is fully charged and has become a summoning pendant. Hold it and right-click to consume one and summon Terapagos."
+  },
+  "tooltip.pokeverie.may_pendant_awakened": {
+    "en": "Right-click to summon Terapagos"
+  }
+}

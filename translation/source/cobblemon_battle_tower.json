@@ -1,0 +1,842 @@
+{
+  "battletower.gui.title": {
+    "en": "Battle Tower"
+  },
+  "battletower.gui.tab.tower": {
+    "en": "Battle Tower"
+  },
+  "battletower.gui.tab.tasks": {
+    "en": "Tasks"
+  },
+  "battletower.gui.tasks.title": {
+    "en": "Tower Tasks"
+  },
+  "battletower.gui.tasks.subtitle": {
+    "en": "Complete battle tower challenges and claim the rewards."
+  },
+  "battletower.gui.tasks.claim": {
+    "en": "Claim"
+  },
+  "battletower.gui.tasks.claimed": {
+    "en": "Claimed"
+  },
+  "battletower.gui.tasks.ready": {
+    "en": "Ready"
+  },
+  "battletower.gui.tasks.in_progress": {
+    "en": "Progress"
+  },
+  "battletower.gui.tasks.page": {
+    "en": "Page %d/%d"
+  },
+  "battletower.gui.tasks.rewards": {
+    "en": "Rewards:"
+  },
+  "battletower.gui.tasks.custom_reward": {
+    "en": "Custom Reward"
+  },
+  "battletower.task.lock_team_first.title": {
+    "en": "Tower Registration"
+  },
+  "battletower.task.lock_team_first.description": {
+    "en": "Lock in a team for the Battle Tower."
+  },
+  "battletower.task.start_run_first.title": {
+    "en": "First Ascent"
+  },
+  "battletower.task.start_run_first.description": {
+    "en": "Start your first Battle Tower run."
+  },
+  "battletower.task.win_any_5.title": {
+    "en": "Warm-Up Wins"
+  },
+  "battletower.task.win_any_5.description": {
+    "en": "Win 5 Battle Tower battles."
+  },
+  "battletower.task.win_any_15.title": {
+    "en": "Tower Contender"
+  },
+  "battletower.task.win_any_15.description": {
+    "en": "Win 15 Battle Tower battles."
+  },
+  "battletower.task.win_any_30.title": {
+    "en": "Tower Veteran"
+  },
+  "battletower.task.win_any_30.description": {
+    "en": "Win 30 Battle Tower battles."
+  },
+  "battletower.task.floor_any_5.title": {
+    "en": "Fifth Floor"
+  },
+  "battletower.task.floor_any_5.description": {
+    "en": "Reach floor 5 in the Battle Tower."
+  },
+  "battletower.task.floor_any_10.title": {
+    "en": "Double Digits"
+  },
+  "battletower.task.floor_any_10.description": {
+    "en": "Reach floor 10 in the Battle Tower."
+  },
+  "battletower.task.floor_any_20.title": {
+    "en": "Tower Climber"
+  },
+  "battletower.task.floor_any_20.description": {
+    "en": "Reach floor 20 in the Battle Tower."
+  },
+  "battletower.task.floor_any_33.title": {
+    "en": "Apex Challenger"
+  },
+  "battletower.task.floor_any_33.description": {
+    "en": "Reach floor 33 in the Battle Tower."
+  },
+  "battletower.task.streak_any_5.title": {
+    "en": "Win Streak"
+  },
+  "battletower.task.streak_any_5.description": {
+    "en": "Reach a 5-win streak in a single run."
+  },
+  "battletower.task.streak_any_10.title": {
+    "en": "Unbroken Momentum"
+  },
+  "battletower.task.streak_any_10.description": {
+    "en": "Reach a 10-win streak in a single run."
+  },
+  "battletower.task.streak_any_20.title": {
+    "en": "Endless Pressure"
+  },
+  "battletower.task.streak_any_20.description": {
+    "en": "Reach a 20-win streak in a single run."
+  },
+  "battletower.task.singles_floor_10.title": {
+    "en": "Singles Specialist"
+  },
+  "battletower.task.singles_floor_10.description": {
+    "en": "Reach floor 10 in Singles."
+  },
+  "battletower.task.doubles_floor_10.title": {
+    "en": "Doubles Specialist"
+  },
+  "battletower.task.doubles_floor_10.description": {
+    "en": "Reach floor 10 in Doubles."
+  },
+  "battletower.task.coop_floor_5.title": {
+    "en": "Co-Op Pairing"
+  },
+  "battletower.task.coop_floor_5.description": {
+    "en": "Reach floor 5 in Co-Op Doubles."
+  },
+  "battletower.task.boss_floor_5.title": {
+    "en": "Boss Climber"
+  },
+  "battletower.task.boss_floor_5.description": {
+    "en": "Reach floor 5 in Boss mode."
+  },
+  "battletower.task.random_wins_5.title": {
+    "en": "Random Resolve"
+  },
+  "battletower.task.random_wins_5.description": {
+    "en": "Win 5 battles using Random team mode."
+  },
+  "battletower.task.open_level_wins_5.title": {
+    "en": "Open Level Expert"
+  },
+  "battletower.task.open_level_wins_5.description": {
+    "en": "Win 5 battles in Level 100 mode."
+  },
+  "battletower.task.clean_rules_wins_10.title": {
+    "en": "Clean Rulebook"
+  },
+  "battletower.task.clean_rules_wins_10.description": {
+    "en": "Win 10 battles with restricted Pokemon disabled."
+  },
+  "battletower.task.boss_queue_three_player.title": {
+    "en": "Full Squad"
+  },
+  "battletower.task.boss_queue_three_player.description": {
+    "en": "Start a 3-player Boss run."
+  },
+  "battletower.task.tower_runs_3.title": {
+    "en": "Tower Habit"
+  },
+  "battletower.task.tower_runs_3.description": {
+    "en": "Complete 3 Battle Tower runs."
+  },
+  "battletower.task.tower_runs_10.title": {
+    "en": "Tower Regular"
+  },
+  "battletower.task.tower_runs_10.description": {
+    "en": "Complete 10 Battle Tower runs."
+  },
+  "battletower.gui.tasks.battle_points": {
+    "en": "%d BP"
+  },
+  "battletower.gui.tab.leaderboard": {
+    "en": "Leaderboard"
+  },
+  "battletower.gui.leaderboard.highest_floor": {
+    "en": "Highest Floor"
+  },
+  "battletower.gui.leaderboard.best_streak": {
+    "en": "Best Streak"
+  },
+  "battletower.gui.leaderboard.no_entries": {
+    "en": "No entries yet"
+  },
+  "battletower.gui.leaderboard.your_rank": {
+    "en": "Your Rank: #%d - %d"
+  },
+  "battletower.gui.leaderboard.mode.singles": {
+    "en": "Singles"
+  },
+  "battletower.gui.leaderboard.mode.doubles": {
+    "en": "Doubles"
+  },
+  "battletower.gui.leaderboard.mode.coop": {
+    "en": "Co-Op"
+  },
+  "battletower.gui.team": {
+    "en": "Team:"
+  },
+  "battletower.gui.button.close": {
+    "en": "Close"
+  },
+  "battletower.gui.tooltip.lock_team": {
+    "en": "Please lock in your team to start"
+  },
+  "battletower.gui.stats.floor": {
+    "en": "Floor: %d"
+  },
+  "battletower.gui.stats.streak": {
+    "en": "Streak: %d"
+  },
+  "battletower.gui.stats.best": {
+    "en": "Best: %d"
+  },
+  "battletower.gui.button.lock_in": {
+    "en": "Lock In"
+  },
+  "battletower.gui.button.locked": {
+    "en": "✓ Locked"
+  },
+  "battletower.gui.button.battle": {
+    "en": "Battle"
+  },
+  "battletower.gui.button.forfeit": {
+    "en": "Forfeit"
+  },
+  "battletower.gui.warning.need_pokemon": {
+    "en": "Need at least 1 Pokemon!"
+  },
+  "battletower.gui.tooltip.lock_in.boss.one": {
+    "en": "1-Player Boss mode requires 6 Pokemon."
+  },
+  "battletower.gui.tooltip.lock_in.boss.two": {
+    "en": "2-Player boss mode requires 3 pokemon."
+  },
+  "battletower.gui.tooltip.lock_in.boss.three": {
+    "en": "3-Player boss mode requires 2 pokemon."
+  },
+  "battletower.gui.tooltip.lock_in.current_party": {
+    "en": "Current party: %d"
+  },
+  "battletower.gui.tooltip.lock_in.mode_range": {
+    "en": "This mode requires %d-%d Pokemon."
+  },
+  "battletower.gui.tooltip.lock_in.mode_exact": {
+    "en": "This mode requires exactly %d Pokemon."
+  },
+  "battletower.gui.settings.level.label": {
+    "en": "Level:"
+  },
+  "battletower.gui.settings.level": {
+    "en": "Level: %s"
+  },
+  "battletower.gui.settings.level.50": {
+    "en": "Lv50"
+  },
+  "battletower.gui.settings.level.100": {
+    "en": "Lv100"
+  },
+  "battletower.gui.settings.legends.label": {
+    "en": "Legends:"
+  },
+  "battletower.gui.settings.legends": {
+    "en": "Legends: %s"
+  },
+  "battletower.gui.settings.on": {
+    "en": "ON"
+  },
+  "battletower.gui.settings.off": {
+    "en": "OFF"
+  },
+  "battletower.gui.settings.format.label": {
+    "en": "Format:"
+  },
+  "battletower.gui.settings.format": {
+    "en": "Format: %s"
+  },
+  "battletower.gui.settings.mode.label": {
+    "en": "Mode:"
+  },
+  "battletower.gui.settings.mode": {
+    "en": "Mode: %s"
+  },
+  "battletower.gui.settings.mode.normal": {
+    "en": "Normal"
+  },
+  "battletower.gui.settings.mode.random": {
+    "en": "Random"
+  },
+  "battletower.gui.settings.mode.singles": {
+    "en": "Singles"
+  },
+  "battletower.gui.settings.mode.doubles": {
+    "en": "Doubles"
+  },
+  "battletower.gui.settings.mode.coop": {
+    "en": "Co-Op"
+  },
+  "battletower.gui.settings.mode.solo": {
+    "en": "Solo"
+  },
+  "battletower.gui.settings.mode.boss": {
+    "en": "Boss"
+  },
+  "battletower.gui.settings.bp_warning": {
+    "en": "BP: 1/win"
+  },
+  "battletower.gui.shop.title": {
+    "en": "BP Shop"
+  },
+  "battletower.gui.shop.hint": {
+    "en": "Click to buy"
+  },
+  "battletower.gui.shop.cart": {
+    "en": "Cart:"
+  },
+  "battletower.gui.shop.items": {
+    "en": "items"
+  },
+  "battletower.gui.shop.item": {
+    "en": "item"
+  },
+  "battletower.gui.shop.total": {
+    "en": "Total:"
+  },
+  "battletower.gui.shop.purchase": {
+    "en": "Purchase"
+  },
+  "battletower.gui.shop.clear": {
+    "en": "Clear"
+  },
+  "battletower.gui.stats.items": {
+    "en": "Items:"
+  },
+  "battletower.command.reload.success": {
+    "en": "Battle Tower config reloaded successfully!"
+  },
+  "battletower.command.reload.failed": {
+    "en": "Failed to reload config: %s"
+  },
+  "battletower.command.bp.player_only": {
+    "en": "This command can only be used by players!"
+  },
+  "battletower.command.bp.failed": {
+    "en": "Failed to give BP: %s"
+  },
+  "battletower.command.bp.added": {
+    "en": "+%d BP (Total: %d BP)"
+  },
+  "battletower.command.bp.removed": {
+    "en": "%d BP (Total: %d BP)"
+  },
+  "battletower.command.bp.gave": {
+    "en": "Gave %d BP to %s"
+  },
+  "battletower.command.bp.took": {
+    "en": "Removed %d BP from %s"
+  },
+  "battletower.command.tasks.reset.player_required": {
+    "en": "This command needs a player target when run from console."
+  },
+  "battletower.command.tasks.reset.failed": {
+    "en": "Failed to reset tasks: %s"
+  },
+  "battletower.command.tasks.reset.none": {
+    "en": "No completed or claimed Battle Tower tasks were eligible for reset."
+  },
+  "battletower.command.tasks.reset.self": {
+    "en": "Reset your completed Battle Tower tasks."
+  },
+  "battletower.command.tasks.reset.player": {
+    "en": "Your completed Battle Tower tasks were reset (%d tasks)."
+  },
+  "battletower.command.tasks.reset.target": {
+    "en": "Reset %d completed Battle Tower tasks for %s."
+  },
+  "battletower.command.runcooldown.disabled": {
+    "en": "Run cooldown is currently disabled (0 seconds)"
+  },
+  "battletower.command.runcooldown.current": {
+    "en": "Run cooldown is currently set to %s (%d seconds)"
+  },
+  "battletower.command.runcooldown.set_disabled": {
+    "en": "Run cooldown disabled"
+  },
+  "battletower.command.runcooldown.set": {
+    "en": "Run cooldown set to %s (%d seconds)"
+  },
+  "battletower.command.setfloor.player_only": {
+    "en": "This command can only be used by players"
+  },
+  "battletower.command.setfloor.need_pokemon": {
+    "en": "You need at least one non-fainted Pokemon"
+  },
+  "battletower.command.setfloor.success": {
+    "en": "Set Battle Tower floor to %d (run activated with current team)"
+  },
+  "battletower.command.setfloor.failed": {
+    "en": "Failed to set floor: %s"
+  },
+  "battletower.command.resetleaderboard.success": {
+    "en": "Reset leaderboard data for %d players."
+  },
+  "battletower.command.resetleaderboard.failed": {
+    "en": "Failed to reset leaderboard: %s"
+  },
+  "battletower.command.resetleaderboard.player_success": {
+    "en": "Reset leaderboard data for player: %s"
+  },
+  "battletower.command.resetleaderboard.player_failed": {
+    "en": "Failed to reset player leaderboard: %s"
+  },
+  "battletower.command.leaderboard.title": {
+    "en": "  Battle Tower Leaderboard - %s (Top %d)\n"
+  },
+  "battletower.command.leaderboard.floor_header": {
+    "en": "▶ Highest Floor Reached:\n"
+  },
+  "battletower.command.leaderboard.streak_header": {
+    "en": "▶ Best Win Streak:\n"
+  },
+  "battletower.command.leaderboard.no_records": {
+    "en": "  No records yet for this mode.\n"
+  },
+  "battletower.command.leaderboard.value.floor": {
+    "en": "Floor"
+  },
+  "battletower.command.leaderboard.value.wins": {
+    "en": "Wins"
+  },
+  "battletower.command.leaderboard.failed": {
+    "en": "Failed to display leaderboard: %s"
+  },
+  "battletower.command.leaderboard.mode.singles": {
+    "en": "Singles"
+  },
+  "battletower.command.leaderboard.mode.doubles": {
+    "en": "Doubles"
+  },
+  "battletower.command.leaderboard.mode.coop_doubles": {
+    "en": "Co-Op Doubles"
+  },
+  "battletower.command.leaderboard.mode.boss": {
+    "en": "Boss"
+  },
+  "battletower.coop.already_queued": {
+    "en": "You are already in the matchmaking queue!"
+  },
+  "battletower.coop.waiting": {
+    "en": "Waiting for other player..."
+  },
+  "battletower.coop.timeout": {
+    "en": "Matchmaking timed out. Please try again."
+  },
+  "battletower.boss.already_queued": {
+    "en": "You are already in the Boss queue!"
+  },
+  "battletower.boss.waiting": {
+    "en": "Waiting for 2 more players on the same floor..."
+  },
+  "battletower.boss.waiting.two": {
+    "en": "Boss queue: waiting for 1 more player with matching settings..."
+  },
+  "battletower.boss.waiting.three": {
+    "en": "Boss queue: waiting for 2 more players with matching settings..."
+  },
+  "battletower.boss.timeout": {
+    "en": "Boss matchmaking timed out. Please try again."
+  },
+  "battletower.boss.requires_mega_showdown": {
+    "en": "Boss mode requires Cobblemon: Mega Showdown to be installed."
+  },
+  "battletower.boss.requirements.one_player_exact": {
+    "en": "1-Player Boss mode requires 6 Pokemon."
+  },
+  "battletower.boss.requirements.two_player_exact": {
+    "en": "2-Player boss mode requires 3 pokemon."
+  },
+  "battletower.boss.requirements.three_player_exact": {
+    "en": "3-Player boss mode requires 2 pokemon."
+  },
+  "battletower.gui.settings.boss.players.1": {
+    "en": "1 Player"
+  },
+  "battletower.gui.settings.boss.players.2": {
+    "en": "2 Players"
+  },
+  "battletower.gui.settings.boss.players.3": {
+    "en": "3 Players"
+  },
+  "battletower.team.locked": {
+    "en": "Team locked in! Click 'Battle' to start your run."
+  },
+  "battletower.team.mode": {
+    "en": "Level: %s | Format: %s | Mode: %s"
+  },
+  "battletower.team.already_locked": {
+    "en": "You already have a team locked in! Forfeit first to start a new run."
+  },
+  "battletower.team.not_locked": {
+    "en": "You need to lock in your team first!"
+  },
+  "battletower.team.changed": {
+    "en": "Your party has changed from the locked-in team!"
+  },
+  "battletower.team.restore": {
+    "en": "Please restore your original Pokemon (species, held items, and abilities must match) to continue your run."
+  },
+  "battletower.team.need_pokemon": {
+    "en": "You need at least one healthy Pokemon!"
+  },
+  "battletower.team.min_required": {
+    "en": "You need at least %d Pokemon for %s!"
+  },
+  "battletower.team.max_required": {
+    "en": "You can have at most %d Pokemon for %s!"
+  },
+  "battletower.team.restricted": {
+    "en": "%s is restricted (%s)!"
+  },
+  "battletower.team.legendary_warning": {
+    "en": "Enable 'Allow Legendaries' to use restricted Pokemon (reduces BP to 1 per win)"
+  },
+  "battletower.team.legendary_limit_exceeded": {
+    "en": "Your team has %d restricted Pokemon but the limit is %d!"
+  },
+  "battletower.team.legendary_limit_info": {
+    "en": "Either reduce your restricted Pokemon count or enable 'Allow Legendaries' (reduces BP to 1 per win)"
+  },
+  "battletower.team.legendary_limit_ok": {
+    "en": "Using %d/%d restricted Pokemon (within limit - no leaderboard penalty)"
+  },
+  "battletower.team.duplicate_species": {
+    "en": "Your team has duplicate species! Each Pokemon must be a different species."
+  },
+  "battletower.team.duplicate_species.found": {
+    "en": "Duplicate found: %s"
+  },
+  "battletower.team.duplicate_items": {
+    "en": "Your team has duplicate held items! Each Pokemon must hold a different item."
+  },
+  "battletower.team.duplicate_items.found": {
+    "en": "Duplicate item found: %s"
+  },
+  "battletower.team.banned_pokemon": {
+    "en": "%s is banned from Battle Tower!"
+  },
+  "battletower.team.banned_pokemon_info": {
+    "en": "This Pokemon cannot be used in Battle Tower (server configuration)"
+  },
+  "battletower.team.unlock.not_locked": {
+    "en": "Your team is not locked in."
+  },
+  "battletower.team.unlock.run_active": {
+    "en": "Cannot unlock team - run is already active. Use /bt forfeit to end your run."
+  },
+  "battletower.team.unlock.success": {
+    "en": "Team unlocked! You can now change your party or settings."
+  },
+  "battletower.run.no_active": {
+    "en": "You don't have an active run!"
+  },
+  "battletower.run.forfeited": {
+    "en": "Run forfeited. You reached floor %d."
+  },
+  "battletower.run.cooldown": {
+    "en": "You must wait %s before starting a new run"
+  },
+  "battletower.battle.floor": {
+    "en": "Battle Tower - Floor %d"
+  },
+  "battletower.battle.coop_floor": {
+    "en": "Battle Tower Co-op - Floor %d"
+  },
+  "battletower.battle.partner": {
+    "en": "Partner: %s"
+  },
+  "battletower.battle.already_in_battle": {
+    "en": "You are already in a battle!"
+  },
+  "battletower.battle.initiation_cooldown": {
+    "en": "Please wait a moment before starting another battle."
+  },
+  "battletower.result.victory": {
+    "en": "Victory!"
+  },
+  "battletower.result.defeat": {
+    "en": "Defeat!"
+  },
+  "battletower.result.floor_streak": {
+    "en": "Floor %d | Streak: %d"
+  },
+  "battletower.result.reached_floor": {
+    "en": "You reached floor %d"
+  },
+  "battletower.result.bp_earned": {
+    "en": "+%d BP earned from this run!"
+  },
+  "battletower.error.failed_party": {
+    "en": "Failed to access your Pokemon party!"
+  },
+  "battletower.error.failed_team": {
+    "en": "Failed to create opponent team!"
+  },
+  "battletower.error.failed_trainer": {
+    "en": "Failed to create trainer!"
+  },
+  "battletower.error.failed_battle": {
+    "en": "Failed to start battle!"
+  },
+  "battletower.error.failed_coop": {
+    "en": "Failed to start Co-op battle!"
+  },
+  "battletower.error.rct_unavailable": {
+    "en": "RCT API not available!"
+  },
+  "battletower.mode.level50": {
+    "en": "Level 50"
+  },
+  "battletower.mode.level100": {
+    "en": "Level 100"
+  },
+  "battletower.mode.open_level": {
+    "en": "Open Level"
+  },
+  "battletower.mode.singles": {
+    "en": "Singles"
+  },
+  "battletower.mode.doubles": {
+    "en": "Doubles"
+  },
+  "battletower.mode.coop_doubles": {
+    "en": "Co-op Doubles"
+  },
+  "battletower.mode.boss": {
+    "en": "Boss"
+  },
+  "battletower.gui.stats.bp": {
+    "en": "BP:"
+  },
+  "battletower.gui.stats.items.none": {
+    "en": "None"
+  },
+  "battletower.gui.tooltip.party.shiny": {
+    "en": "✦ Shiny"
+  },
+  "battletower.gui.tooltip.party.held_item": {
+    "en": "Held Item: %s"
+  },
+  "battletower.gui.tooltip.party.ball": {
+    "en": "Ball: %s"
+  },
+  "battletower.gui.tooltip.party.level_short": {
+    "en": "Lv%s"
+  },
+  "battletower.gui.badge.mega": {
+    "en": "Mega"
+  },
+  "battletower.gui.badge.tera": {
+    "en": "Tera"
+  },
+  "battletower.gui.badge.dyna": {
+    "en": "Dyna"
+  },
+  "battletower.gui.tooltip.tower.floor_active": {
+    "en": "Floor %d - Active Players:"
+  },
+  "battletower.gui.tooltip.tower.more_players": {
+    "en": "...and %d more"
+  },
+  "battletower.arena.teleport": {
+    "en": "Teleporting to arena: %s"
+  },
+  "battletower.arena.fallback_terminal": {
+    "en": "All arenas busy or unavailable. Using terminal battle location."
+  },
+  "cobblemon.battle.sidestart.ally.gmaxvinelash": {
+    "en": "Vines spread around your side of the field!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxvinelash": {
+    "en": "Vines spread around the opposing side of the field!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxwildfire": {
+    "en": "A sea of fire surrounds your side of the field!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxwildfire": {
+    "en": "A sea of fire surrounds the opposing side of the field!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxcannonade": {
+    "en": "A storm of water surrounds your side of the field!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxcannonade": {
+    "en": "A storm of water surrounds the opposing side of the field!"
+  },
+  "cobblemon.battle.sidestart.ally.gmaxvolcalith": {
+    "en": "Rocks blaze around your side of the field!"
+  },
+  "cobblemon.battle.sidestart.opponent.gmaxvolcalith": {
+    "en": "Rocks blaze around the opposing side of the field!"
+  },
+  "cobblemon.battle.sidestart.gmaxvinelash": {
+    "en": "Vines spread around the field!"
+  },
+  "cobblemon.battle.sidestart.gmaxwildfire": {
+    "en": "A sea of fire surrounds the field!"
+  },
+  "cobblemon.battle.sidestart.gmaxcannonade": {
+    "en": "A storm of water surrounds the field!"
+  },
+  "cobblemon.battle.sidestart.gmaxvolcalith": {
+    "en": "Rocks blaze around the field!"
+  },
+  "battletower.gui.tab.tips": {
+    "en": "Guide"
+  },
+  "battletower.gui.tips.subtitle": {
+    "en": "Mode explanations and progression advice from the server config."
+  },
+  "battletower.gui.tips.no_entries": {
+    "en": "No guide entries are currently configured."
+  },
+  "screen.cobblemon_battle_tower.tips": {
+    "en": "Battle Tower Guide"
+  },
+  "battletower.guide.category.sustain": {
+    "en": "Sustain:"
+  },
+  "battletower.guide.category.damage": {
+    "en": "Damage:"
+  },
+  "battletower.guide.category.utility": {
+    "en": "Utility:"
+  },
+  "battletower.guide.section.climbing_basics.title": {
+    "en": "Climbing Basics"
+  },
+  "battletower.guide.section.climbing_basics.line1": {
+    "en": "Lock your team in only after checking format and team mode, because changing settings after that can invalidate the run."
+  },
+  "battletower.guide.section.climbing_basics.line2": {
+    "en": "Normal mode uses curated full trainer teams for each floor range, so steady progress comes from covering common threats instead of hard-countering one matchup."
+  },
+  "battletower.guide.section.climbing_basics.line3": {
+    "en": "Use the first floors to build streak momentum, scout which gimmicks start appearing, and save risky experimental teams for lower stakes attempts."
+  },
+  "battletower.guide.section.singles.title": {
+    "en": "Singles"
+  },
+  "battletower.guide.section.singles.line1": {
+    "en": "Singles is the safest place to learn the tower because you can bring anywhere from 1 to 6 Pokemon and play around one threat at a time."
+  },
+  "battletower.guide.section.singles.line2": {
+    "en": "Reliable pivoting, recovery, hazard control, and at least one speed control option usually matter more here than flashy combo lines."
+  },
+  "battletower.guide.section.singles.line3": {
+    "en": "If you are trying to push a deep floor record, prioritize consistency and broad defensive coverage over narrow anti-meta picks."
+  },
+  "battletower.guide.section.doubles.title": {
+    "en": "Doubles"
+  },
+  "battletower.guide.section.doubles.line1": {
+    "en": "Doubles requires 2 to 6 Pokemon and rewards immediate pressure, board control, and move synergy much more than raw individual bulk."
+  },
+  "battletower.guide.section.doubles.line2": {
+    "en": "Bring tools like speed control, spread damage, fake out pressure, redirection, or protect cycling so your team can survive bad leads."
+  },
+  "battletower.guide.section.doubles.line3": {
+    "en": "Test whether your pairs can function even if one lead gets forced out early, because tower doubles punishes fragile two-mon cores."
+  },
+  "battletower.guide.section.coop_doubles.title": {
+    "en": "Co-Op Doubles"
+  },
+  "battletower.guide.section.coop_doubles.line1": {
+    "en": "Co-Op Doubles uses teams of exactly 3 Pokemon per player, so each slot needs to contribute without assuming perfect support from a fourth reserve slot."
+  },
+  "battletower.guide.section.coop_doubles.line2": {
+    "en": "Coordinate roles with your partner before locking in: one player can focus on speed control or utility while the other handles damage and cleanup."
+  },
+  "battletower.guide.section.coop_doubles.line3": {
+    "en": "Shared planning matters more than greedy set-up. Choose coverage focused moves and avoid stacking the same weaknesses across pokemon from both players for maximum benefit."
+  },
+  "battletower.guide.section.boss_mode.title": {
+    "en": "Boss Mode"
+  },
+  "battletower.guide.section.boss_mode.line1": {
+    "en": "Boss mode is a separate shared battle mode that requires Cobblemon: Mega Showdown and always uses the co-op boss rules instead of normal trainer battles."
+  },
+  "battletower.guide.section.boss_mode.line2": {
+    "en": "Party size is exact in boss mode: 6 Pokemon for 1-player, 3 pokemon each for 2-player, and 2 pokemon each for 3-player runs respectively."
+  },
+  "battletower.guide.section.boss_mode.line3": {
+    "en": "Draining and health recovery moves are paramount in boss mode, because the goal is lasting as long as you can while surviving for long-term damage output instead of basic burst damage. Bring moves such as Drain Punch, Giga Drain, Draining Kiss, and similar sustain options."
+  },
+  "battletower.guide.section.boss_mode.line4": {
+    "en": "Boss progress is smoother when each player specializes. Mix survival tools, guaranteed chip, and status or support options so the group can keep pressure on the boss every turn."
+  },
+  "battletower.guide.section.boss_mode_hold_items.title": {
+    "en": "Boss Mode Hold Items"
+  },
+  "battletower.guide.section.boss_mode_hold_items.line1": {
+    "en": "Sustain: Big Root - Only use this with draining moves; it adds a consistently useful amount of extra healing."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line2": {
+    "en": "Sustain: Assault Vest - Helps cover a lower base special defense stat and works well with four coverage moves."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line3": {
+    "en": "Sustain: Bright Powder - Bosses sometimes rely on already low accuracy moves, so cutting accuracy by another 10 percent can swing long fights."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line4": {
+    "en": "Sustain: Leftovers - This heals based on a percentage of max HP, so it is strongest on Pokemon with base HP above 100 and tank or stall builds."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line5": {
+    "en": "Damage: Expert Belt - Great for Pokemon using a variety of coverage moves because it adds extra damage with no drawback."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line6": {
+    "en": "Damage: Weakness Policy - This can effectively double your damage output if you survive a super-effective hit, especially on tankier Pokemon that answer back with a draining move."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line7": {
+    "en": "Damage: Punching Glove - Excellent with Drain Punch because it boosts the move's damage and prevents contact effects."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line8": {
+    "en": "Utility: Clear Amulet - Prevents your Pokemon's stats from being lowered."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line9": {
+    "en": "Utility: Covert Cloak - Blocks additional move effects like Body Slam paralysis or Garbodor flinch builds using Stench."
+  },
+  "battletower.guide.section.boss_mode_hold_items.line10": {
+    "en": "Utility: Protective Pads - Prevents contact-based side effects."
+  },
+  "battletower.guide.section.team_modes_and_rewards.title": {
+    "en": "Team Modes And Rewards"
+  },
+  "battletower.guide.section.team_modes_and_rewards.line1": {
+    "en": "Random mode builds a team by sampling from the floor's available Pokemon pool, which is useful when you want variety or to play around the tower's normal repeat protection."
+  },
+  "battletower.guide.section.team_modes_and_rewards.line2": {
+    "en": "From floor 30 onward, random teams try to include a restricted Pokemon when possible, so prepare answers for stronger late-floor power spikes."
+  },
+  "battletower.guide.section.team_modes_and_rewards.line3": {
+    "en": "Allowing legendaries can make runs easier, but it also reduces BP rewards and marks leaderboard entries, so use it when progression matters more than ranking."
+  }
+}

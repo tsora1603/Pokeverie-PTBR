@@ -1,0 +1,26 @@
+{
+  "cobbleworkers.ui.interact.rest": {
+    "en": "Rest"
+  },
+  "cobbleworkers.ui.rest.started": {
+    "en": "Your Pokémon is now resting"
+  },
+  "cobbleworkers.ui.rest.stopped": {
+    "en": "Your Pokémon is no longer resting"
+  },
+  "item.cobbleworkers.worker_inventory_selector.tooltip.use": {
+    "en": "Right-click an inventory to select or deselect it as a worker drop-off"
+  },
+  "item.cobbleworkers.worker_inventory_selector.tooltip.fallback": {
+    "en": "Pastures with no selected inventory in range use any nearby one"
+  },
+  "cobbleworkers.inventory_selector.added": {
+    "en": "Inventory selected as a worker drop-off"
+  },
+  "cobbleworkers.inventory_selector.removed": {
+    "en": "Inventory deselected as a worker drop-off"
+  },
+  "cobbleworkers.inventory_selector.out_of_range": {
+    "en": "Outside of pasture range: inventories must be within %s blocks horizontally and %s vertically of a pasture"
+  }
+}

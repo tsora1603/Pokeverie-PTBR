@@ -1,0 +1,38 @@
+{
+  "tooltip.hoverboards_pocket.move": {
+    "en": "Controls: [%s] forward / [%s] reverse; release to slow down gradually"
+  },
+  "tooltip.hoverboards_pocket.steer": {
+    "en": "Steering: turn your view horizontally (no sideways strafing)"
+  },
+  "tooltip.hoverboards_pocket.rise": {
+    "en": "Height: hold [%s] to rise (original height limit applies); release to descend"
+  },
+  "tooltip.hoverboards_pocket.mount": {
+    "en": "Mount: aim at an unoccupied board and use [%s] without sneaking"
+  },
+  "tooltip.hoverboards_pocket.dismount": {
+    "en": "Dismount: use your sneak key [%s] while riding"
+  },
+  "tooltip.hoverboards_pocket.deploy": {
+    "en": "Pocket: hold a board, sneak [%s] + use [%s] aimed at air to deploy and ride"
+  },
+  "tooltip.hoverboards_pocket.place": {
+    "en": "Placement: aim at a block and use [%s]; costs one board, including Creative"
+  },
+  "tooltip.hoverboards_pocket.release": {
+    "en": "After mounting: release sneak [%s], then sneak again to dismount"
+  },
+  "tooltip.hoverboards_pocket.store": {
+    "en": "Auto-store: the placing player gets the board back in its original slot if empty (hotbar or offhand)"
+  },
+  "tooltip.hoverboards_pocket.full": {
+    "en": "Occupied origin or another player: use main inventory/hotbar instead; no room leaves the entity intact"
+  },
+  "tooltip.hoverboards_pocket.recover": {
+    "en": "Direct recovery: attack [%s] an unoccupied board; same empty-origin priority, otherwise inventory or stay in world"
+  },
+  "tooltip.hoverboards_pocket.components": {
+    "en": "Boards placed by Pocket keep item components; death does not return a board to the dying inventory"
+  }
+}

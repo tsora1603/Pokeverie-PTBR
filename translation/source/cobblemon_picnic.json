@@ -1,0 +1,191 @@
+{
+  "container.cobblemon_picnic.basic_picnic_table": {
+    "en": "Basic Picnic Table"
+  },
+  "container.cobblemon_picnic.advanced_picnic_table": {
+    "en": "Advanced Picnic Table"
+  },
+  "container.cobblemon_picnic.expert_picnic_table": {
+    "en": "Expert Picnic Table"
+  },
+  "container.cobblemon_picnic.diving_picnic_table": {
+    "en": "Diving Picnic Table"
+  },
+  "container.cobblemon_picnic.hot_picnic_table": {
+    "en": "Hot Picnic Table"
+  },
+  "container.cobblemon_picnic.strange_picnic_table": {
+    "en": "Strange Picnic Table"
+  },
+  "category.cobblemon_picnic": {
+    "en": "Cobblemon Picnic"
+  },
+  "gui.cobblemon_picnic.count": {
+    "en": "Pokémon per reroll"
+  },
+  "gui.cobblemon_picnic.fuel_hint": {
+    "en": "Bread"
+  },
+  "gui.cobblemon_picnic.alpha_tooltip": {
+    "en": "Alpha Basket: each Pokémon has a %s chance to be an alpha, but only %s of your %s spawn."
+  },
+  "gui.cobblemon_picnic.seeker_hint": {
+    "en": "Seeker"
+  },
+  "gui.cobblemon_picnic.fuel_cost": {
+    "en": "Costs %s bread per re-roll"
+  },
+  "gui.cobblemon_picnic.fuel_free": {
+    "en": "Free"
+  },
+  "hud.cobblemon_picnic.shiny_aura": {
+    "en": "Shiny Aura ✦ %s odds"
+  },
+  "hud.cobblemon_picnic.shiny_aura_seats": {
+    "en": "Shiny Aura ✦ %s seated"
+  },
+  "hud.cobblemon_picnic.shiny_aura_detail": {
+    "en": "%s/%s seated · 1 in %s"
+  },
+  "category.cobblemon_picnic.general": {
+    "en": "General"
+  },
+  "category.cobblemon_picnic.tiers": {
+    "en": "Tiers"
+  },
+  "category.cobblemon_picnic.aura": {
+    "en": "Shiny Aura"
+  },
+  "category.cobblemon_picnic.interactions": {
+    "en": "Interactions"
+  },
+  "category.cobblemon_picnic.baskets": {
+    "en": "Baskets"
+  },
+  "message.cobblemon_picnic.rerolled": {
+    "en": "Picnic! Despawned %s wild Pokemon, spawned %s fresh."
+  },
+  "message.cobblemon_picnic.no_fuel": {
+    "en": "Out of bread! This table needs %s per reroll."
+  },
+  "message.cobblemon_picnic.needs_clear_3x3": {
+    "en": "Not enough space for the picnic table (needs a clear 3x3 area)."
+  },
+  "message.cobblemon_picnic.no_water": {
+    "en": "Can't place this underwater."
+  },
+  "message.cobblemon_picnic.drifted": {
+    "en": "The End will not hold a picnic still. Your table is somewhere else now."
+  },
+  "message.cobblemon_picnic.reroll_nowhere": {
+    "en": "Despawned %s wild Pokémon, but there was nowhere around here to spawn any."
+  },
+  "message.cobblemon_picnic.reroll_unnatural_ground": {
+    "en": "Despawned %s wild Pokémon, but nothing spawns on built ground. Wild Pokémon need a natural surface — grass, dirt, stone or sand."
+  },
+  "gui.cobblemon_picnic.wash": {
+    "en": "Wash"
+  },
+  "message.cobblemon_picnic.washed": {
+    "en": "You washed your Pokémon! (+friendship)"
+  },
+  "message.cobblemon_picnic.wash_not_yours": {
+    "en": "You can only wash your own Pokémon."
+  },
+  "message.cobblemon_picnic.wash_no_sponge": {
+    "en": "You need a wet sponge to wash."
+  },
+  "message.cobblemon_picnic.wash_disabled": {
+    "en": "Washing is turned off in this world."
+  },
+  "message.cobblemon_picnic.play_disabled": {
+    "en": "Playing fetch is turned off in this world."
+  },
+  "message.cobblemon_picnic.wash_cooldown": {
+    "en": "This Pokémon is still drying off. (%ss)"
+  },
+  "message.cobblemon_picnic.play_cooldown": {
+    "en": "This Pokémon needs a breather. (%ss)"
+  },
+  "gui.cobblemon_picnic.play": {
+    "en": "Play"
+  },
+  "message.cobblemon_picnic.slimeball_caught": {
+    "en": "Your Pokémon caught the slime! (+friendship)"
+  },
+  "message.cobblemon_picnic.slimeball_broke": {
+    "en": "The slime ball splattered..."
+  },
+  "message.cobblemon_picnic.slimeball_none": {
+    "en": "You need a slime ball to play."
+  },
+  "message.cobblemon_picnic.slimeball_not_yours": {
+    "en": "You can only play with your own Pokémon."
+  },
+  "message.cobblemon_picnic.trainer_summoned": {
+    "en": "A trainer approaches!"
+  },
+  "message.cobblemon_picnic.basket_stored": {
+    "en": "Bread stored (basket: %s)"
+  },
+  "message.cobblemon_picnic.basket_count": {
+    "en": "Basket: %s bread"
+  },
+  "message.cobblemon_picnic.reroll_cooldown": {
+    "en": "The table is still resting… %ss"
+  },
+  "message.cobblemon_picnic.reroll_disabled": {
+    "en": "Spawn re-rolls are switched off here."
+  },
+  "message.cobblemon_picnic.tm_taught": {
+    "en": "%s picked up %s from a picnic friend! Swap it in from the summary screen."
+  },
+  "message.cobblemon_picnic.aura_changed": {
+    "en": "Shiny Aura ✦ %s shiny odds — %s of %s seats filled (about %s)."
+  },
+  "message.cobblemon_picnic.aura_faded": {
+    "en": "The Shiny Aura fades — your shiny odds are back to normal."
+  },
+  "tooltip.cobblemon_picnic.hold_shift": {
+    "en": "Hold Shift for what it is made of"
+  },
+  "tooltip.cobblemon_picnic.built_from": {
+    "en": "Made of:"
+  },
+  "tooltip.cobblemon_picnic.seat": {
+    "en": "  Seat %s: %s"
+  },
+  "message.cobblemon_picnic.fetch_lava": {
+    "en": "Your Pokemon backed off — the ball landed in lava."
+  },
+  "message.cobblemon_picnic.fetch_returned": {
+    "en": "Your Pokemon brought the fetchball back!"
+  },
+  "message.cobblemon_picnic.wash_no_table": {
+    "en": "You need an Advanced picnic table nearby to wash — a Basic one won't do."
+  },
+  "message.cobblemon_picnic.slimeball_no_table": {
+    "en": "You need an Advanced picnic table nearby to play — a Basic one won't do."
+  },
+  "gui.cobblemon_picnic.basket_hint": {
+    "en": "Basket: water, fire or strange make an Expert table at home underwater, in the Nether or in the End; Alpha brings alphas; Combat (Expert) brings trainers"
+  },
+  "gui.cobblemon_picnic.basket_locked": {
+    "en": "Locked: Basic and Advanced tables keep their basket."
+  },
+  "item.cobblemon_picnic.basket.water": {
+    "en": "Water Basket"
+  },
+  "item.cobblemon_picnic.basket.fire": {
+    "en": "Fire Basket"
+  },
+  "item.cobblemon_picnic.basket.strange": {
+    "en": "Strange Basket"
+  },
+  "item.cobblemon_picnic.basket.alpha": {
+    "en": "Alpha Basket"
+  },
+  "item.cobblemon_picnic.basket.combat": {
+    "en": "Combat Basket"
+  }
+}

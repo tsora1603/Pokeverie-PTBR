@@ -1,0 +1,20 @@
+{
+  "gui.badgebox.badge_box_gui.label": {
+    "en": "League Badges"
+  },
+  "item_group.badgebox.badge_box_tab": {
+    "en": "Badges"
+  },
+  "item.badgebox.ribbon.tooltip": {
+    "en": "A testament to your unrivaled might among legends"
+  },
+  "item.badgebox.ribbon.tooltip2": {
+    "en": "A symbol that you stand above all"
+  },
+  "item.badgebox.ribbon.tooltip3": {
+    "en": "The ultimate proof that you are the very best"
+  },
+  "item.badgebox.ribbon.tooltip4": {
+    "en": "Like no one ever was."
+  }
+}

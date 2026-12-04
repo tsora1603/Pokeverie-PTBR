@@ -1,0 +1,287 @@
+{
+  "charta.blackjack": {
+    "en": "Blackjack"
+  },
+  "charta.texas_holdem": {
+    "en": "Texas Hold'em"
+  },
+  "charta.durak": {
+    "en": "Durak"
+  },
+  "rule.charta_casino.blackjack.starting_chips": {
+    "en": "Starting Chips"
+  },
+  "rule.charta_casino.blackjack.starting_chips.description": {
+    "en": "Starting chips for each player (×100)."
+  },
+  "rule.charta_casino.blackjack.min_bet": {
+    "en": "Min Bet"
+  },
+  "rule.charta_casino.blackjack.min_bet.description": {
+    "en": "Minimum bet per round."
+  },
+  "button.charta_casino.blackjack.hit": {
+    "en": "Hit"
+  },
+  "button.charta_casino.blackjack.stand": {
+    "en": "Stand"
+  },
+  "button.charta_casino.blackjack.double": {
+    "en": "Double"
+  },
+  "message.charta_casino.blackjack.place_bets": {
+    "en": "Place your bets!"
+  },
+  "message.charta_casino.blackjack.bet_placed": {
+    "en": "Bet placed: %s chips"
+  },
+  "message.charta_casino.blackjack.blackjack": {
+    "en": "BLACKJACK! 🃏"
+  },
+  "message.charta_casino.blackjack.bust": {
+    "en": "BUST! Over 21!"
+  },
+  "message.charta_casino.blackjack.stand": {
+    "en": "Stand."
+  },
+  "message.charta_casino.blackjack.doubled": {
+    "en": "Doubled down! Bet: %s"
+  },
+  "message.charta_casino.blackjack.dealer_reveals": {
+    "en": "Dealer reveals hand!"
+  },
+  "message.charta_casino.blackjack.dealer_hits": {
+    "en": "Dealer hits. Total: %s"
+  },
+  "message.charta_casino.blackjack.dealer_busts": {
+    "en": "Dealer busts! Everyone wins!"
+  },
+  "message.charta_casino.blackjack.won": {
+    "en": "You win %s chips!"
+  },
+  "message.charta_casino.blackjack.lost": {
+    "en": "You lose %s chips."
+  },
+  "message.charta_casino.blackjack.push": {
+    "en": "Push — bet returned."
+  },
+  "message.charta_casino.blackjack.reshuffled": {
+    "en": "Deck reshuffled."
+  },
+  "rule.charta_casino.texas_holdem.starting_chips": {
+    "en": "Starting Chips (×100)"
+  },
+  "rule.charta_casino.texas_holdem.starting_chips.description": {
+    "en": "Starting chips per player. Value × 100 (e.g. 10 = 1000 chips)."
+  },
+  "rule.charta_casino.texas_holdem.big_blind": {
+    "en": "Big Blind"
+  },
+  "rule.charta_casino.texas_holdem.big_blind.description": {
+    "en": "The big blind bet amount (chips)."
+  },
+  "button.charta_casino.texas_holdem.fold": {
+    "en": "Fold"
+  },
+  "button.charta_casino.texas_holdem.call": {
+    "en": "Call"
+  },
+  "button.charta_casino.texas_holdem.check": {
+    "en": "Check"
+  },
+  "button.charta_casino.texas_holdem.raise": {
+    "en": "Raise"
+  },
+  "button.charta_casino.texas_holdem.allin": {
+    "en": "All-In"
+  },
+  "message.charta_casino.texas_holdem.pot": {
+    "en": "Pot: %s"
+  },
+  "message.charta_casino.texas_holdem.preflop": {
+    "en": "Pre-Flop"
+  },
+  "message.charta_casino.texas_holdem.flop": {
+    "en": "Flop"
+  },
+  "message.charta_casino.texas_holdem.turn": {
+    "en": "Turn"
+  },
+  "message.charta_casino.texas_holdem.river": {
+    "en": "River"
+  },
+  "message.charta_casino.texas_holdem.showdown": {
+    "en": "Showdown!"
+  },
+  "message.charta_casino.texas_holdem.folded": {
+    "en": "Folded"
+  },
+  "message.charta_casino.texas_holdem.checked": {
+    "en": "Checked"
+  },
+  "message.charta_casino.texas_holdem.called": {
+    "en": "Called %s"
+  },
+  "message.charta_casino.texas_holdem.raised": {
+    "en": "Raised to %s"
+  },
+  "message.charta_casino.texas_holdem.all_in": {
+    "en": "All-In! (%s)"
+  },
+  "message.charta_casino.texas_holdem.wins_pot": {
+    "en": "Wins the pot of %s chips!"
+  },
+  "message.charta_casino.texas_holdem.refunded": {
+    "en": "Refunded %s chips (unmatched bet)"
+  },
+  "message.charta_casino.texas_holdem.showdown_result": {
+    "en": "%s won %s♦"
+  },
+  "message.charta_casino.texas_holdem.chips_remaining": {
+    "en": "Chips: %s"
+  },
+  "message.charta_casino.texas_holdem.posted_blind": {
+    "en": "Posted blind: %s"
+  },
+  "message.charta_casino.durak.game_started": {
+    "en": "Game started! Shuffle up and deal."
+  },
+  "message.charta_casino.durak.trump_is": {
+    "en": "Trump suit: %s"
+  },
+  "message.charta_casino.durak.attacked": {
+    "en": "Attacks!"
+  },
+  "message.charta_casino.durak.defended": {
+    "en": "Defends!"
+  },
+  "message.charta_casino.durak.takes": {
+    "en": "Takes the cards!"
+  },
+  "message.charta_casino.durak.pass": {
+    "en": "Pass — defense successful!"
+  },
+  "message.charta_casino.durak.out": {
+    "en": "Leaves the game — not the Durak!"
+  },
+  "message.charta_casino.durak.you_are_durak": {
+    "en": "DURAK!"
+  },
+  "message.charta_casino.durak.durak_subtitle": {
+    "en": "You are the fool!"
+  },
+  "message.charta_casino.durak.not_durak": {
+    "en": "%s is the Durak!"
+  },
+  "message.charta_casino.durak.durak_is": {
+    "en": "Game over! Durak: %s"
+  },
+  "message.charta_casino.durak.throws_in": {
+    "en": "Throws in!"
+  },
+  "button.charta_casino.durak.pass": {
+    "en": "Pass"
+  },
+  "button.charta_casino.durak.take": {
+    "en": "Take"
+  },
+  "button.charta_casino.durak.throw_in": {
+    "en": "Throw In"
+  },
+  "message.charta_casino.blackjack.choose_bet": {
+    "en": "Choose your bet!"
+  },
+  "message.charta_casino.blackjack.bet_waiting": {
+    "en": "Bet placed: %s ♦  Waiting for others..."
+  },
+  "message.charta_casino.blackjack.dealer_playing": {
+    "en": "Dealer is playing..."
+  },
+  "message.charta_casino.texas_holdem.current_bet": {
+    "en": "Bet: %s"
+  },
+  "message.charta_casino.texas_holdem.next_hand": {
+    "en": "Next hand starting..."
+  },
+  "message.charta_casino.durak.deck_size": {
+    "en": "🂠 %s"
+  },
+  "message.charta_casino.durak.durak_label": {
+    "en": "🃏 Durak: %s"
+  },
+  "message.charta_casino.durak.trump_label": {
+    "en": "Trump: %s %s"
+  },
+  "message.charta_casino.durak.hint_attack": {
+    "en": "Click a card in your hand to attack"
+  },
+  "message.charta_casino.durak.hint_all_defended": {
+    "en": "All defended — press Pass or throw more cards"
+  },
+  "message.charta_casino.durak.hint_wait_defense": {
+    "en": "Wait for defense, or throw more cards of same rank"
+  },
+  "message.charta_casino.durak.hint_click_attack_card": {
+    "en": "Click an attack card, then your card to beat it"
+  },
+  "message.charta_casino.durak.hint_beat_from_hand": {
+    "en": "Now click a card from your hand to beat it"
+  },
+  "message.charta_casino.durak.hint_click_attack": {
+    "en": "Now click the attack card to beat"
+  },
+  "message.charta_casino.durak.hint_throw_in": {
+    "en": "You can throw in a card of the same rank!"
+  },
+  "message.charta_casino.texas_holdem.wins_pot_uncontested": {
+    "en": "%s wins the pot of %s chips (everyone else folded)"
+  },
+  "message.charta_casino.texas_holdem.lost_with": {
+    "en": "Lost with %s"
+  },
+  "message.charta_casino.texas_holdem.hand_result_gain": {
+    "en": "This hand: +%s"
+  },
+  "message.charta_casino.texas_holdem.hand_result_loss": {
+    "en": "This hand: -%s"
+  },
+  "message.charta_casino.texas_holdem.hand_result_even": {
+    "en": "This hand: even"
+  },
+  "hand.charta_casino.high_card": {
+    "en": "High Card"
+  },
+  "hand.charta_casino.one_pair": {
+    "en": "One Pair"
+  },
+  "hand.charta_casino.two_pair": {
+    "en": "Two Pair"
+  },
+  "hand.charta_casino.three_of_a_kind": {
+    "en": "Three of a Kind"
+  },
+  "hand.charta_casino.straight": {
+    "en": "Straight"
+  },
+  "hand.charta_casino.flush": {
+    "en": "Flush"
+  },
+  "hand.charta_casino.full_house": {
+    "en": "Full House"
+  },
+  "hand.charta_casino.four_of_a_kind": {
+    "en": "Four of a Kind"
+  },
+  "hand.charta_casino.straight_flush": {
+    "en": "Straight Flush"
+  },
+  "hand.charta_casino.royal_flush": {
+    "en": "Royal Flush"
+  },
+  "charta_md:charta.how_to_play_blackjack": {
+    "en": "charta_casino:en_us/how_to_play_blackjack"
+  },
+  "charta_md:charta.how_to_play_texas_holdem": {
+    "en": "charta_casino:en_us/how_to_play_texas_holdem"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "item.horizoncobblemonitems.axiom_berry.tooltip": {
+    "en": "Resets all of the Pokémon's EVs to %s"
+  },
+  "item.horizoncobblemonitems.basket_ball.tooltip": {
+    "en": "Turns the Pokémon into a shiny Pokémon"
+  },
+  "item.horizoncobblemonitems.battle_glove.tooltip": {
+    "en": "Forces a Pokémon battle with the player hit"
+  },
+  "item.horizoncobblemonitems.battle_glove.tooltip.unknown_error": {
+    "en": "Battle could not be initiated."
+  },
+  "item.horizoncobblemonitems.bitter_mac_and_cheese.tooltip": {
+    "en": "Sets the Pokémon's %s stat to the max"
+  },
+  "item.horizoncobblemonitems.black_hole_ponigiri.tooltip": {
+    "en": "Resets a Pokémon's fullness to %s"
+  },
+  "item.horizoncobblemonitems.blue_carat.tooltip": {
+    "en": "Transforms a Pokémon's effective IV Defense stat into their actual IV Defense stat"
+  },
+  "item.horizoncobblemonitems.brittle_bottle_cap.tooltip": {
+    "en": "Resets the Pokémon's effective Defense IV stat to %s"
+  },
+  "item.horizoncobblemonitems.clever_phoenix_feather.tooltip": {
+    "en": "Sets the Pokémon's Sp. Defense EVs to %s"
+  },
+  "item.horizoncobblemonitems.common_candy.tooltip": {
+    "en": "Resets a Pokémon's level to %s"
+  },
+  "item.horizoncobblemonitems.courage_bottle_cap.tooltip": {
+    "en": "Sets the Pokémon's effective Special Defense IV stat to %s"
+  },
+  "item.horizoncobblemonitems.coward_bottle_cap.tooltip": {
+    "en": "Resets the Pokémon's effective Special Defense IV stat to %s"
+  },
+  "item.horizoncobblemonitems.cyan_carat.tooltip": {
+    "en": "Transforms a Pokémon's effective IV Speed stat into their actual IV Speed stat"
+  },
+  "item.horizoncobblemonitems.dawn_ball.empty": {
+    "en": "Seems like this %s is empty..."
+  },
+  "item.horizoncobblemonitems.dawn_ball.fail": {
+    "en": "Something is preventing this %s from working..."
+  },
+  "item.horizoncobblemonitems.dawn_ball.success": {
+    "en": "%s was added to your party!"
+  },
+  "item.horizoncobblemonitems.dawn_ball.tooltip.contains": {
+    "en": "Contains"
+  },
+  "item.horizoncobblemonitems.dawn_ball.tooltip.empty": {
+    "en": "Seems like this %s is empty..."
+  },
+  "item.horizoncobblemonitems.dawn_ball.tooltip.error": {
+    "en": "MissingNo."
+  },
+  "item.horizoncobblemonitems.dawn_ball.tooltip.level": {
+    "en": "Level"
+  },
+  "item.horizoncobblemonitems.dawn_ball.tooltip.min_perfect_ivs": {
+    "en": "Min Perfect IVs"
+  },
+  "item.horizoncobblemonitems.devolution_spray.tooltip": {
+    "en": "Devolves a Pokémon into their previous evolution"
+  },
+  "item.horizoncobblemonitems.distorted_grepa_berry.tooltip": {
+    "en": "Resets the Pokémon's Special Defense EVs to %s"
+  },
+  "item.horizoncobblemonitems.distorted_hondew_berry.tooltip": {
+    "en": "Resets the Pokémon's Special Attack EVs to %s"
+  },
+  "item.horizoncobblemonitems.distorted_kelpsy_berry.tooltip": {
+    "en": "Resets the Pokémon's Attack EVs to %s"
+  },
+  "item.horizoncobblemonitems.distorted_pomeg_berry.tooltip": {
+    "en": "Resets the Pokémon's HP EVs to %s"
+  },
+  "item.horizoncobblemonitems.distorted_qualot_berry.tooltip": {
+    "en": "Resets the Pokémon's Defense EVs to %s"
+  },
+  "item.horizoncobblemonitems.distorted_tamato_berry.tooltip": {
+    "en": "Resets the Pokémon's HP Speed to %s"
+  },
+  "item.horizoncobblemonitems.dry_mac_and_cheese.tooltip": {
+    "en": "Sets the Pokémon's %s stat to the max"
+  },
+  "item.horizoncobblemonitems.egg_hidden_machine.tooltip": {
+    "en": "Teaches the Pokémon all of their egg moves"
+  },
+  "item.horizoncobblemonitems.evil_basket_ball.tooltip": {
+    "en": "Turns a shiny Pokémon into a regular Pokémon"
+  },
+  "item.horizoncobblemonitems.gender_change_potion.tooltip": {
+    "en": "Changes the Pokémon's gender"
+  },
+  "item.horizoncobblemonitems.genius_phoenix_feather.tooltip": {
+    "en": "Sets the Pokémon's Sp. Atk EVs to %s"
+  },
+  "item.horizoncobblemonitems.golden_bottle_cap.tooltip": {
+    "en": "Sets all of the Pokémon's effective IV stats to %s"
+  },
+  "item.horizoncobblemonitems.green_carat.tooltip": {
+    "en": "Transforms a Pokémon's effective IV Special Defense stat into their actual IV Special Defense stat"
+  },
+  "item.horizoncobblemonitems.health_bottle_cap.tooltip": {
+    "en": "Sets the Pokémon's effective HP IV stat to %s"
+  },
+  "item.horizoncobblemonitems.health_phoenix_feather.tooltip": {
+    "en": "Sets the Pokémon's HP EVs to %s"
+  },
+  "item.horizoncobblemonitems.legacy_hidden_machine.tooltip": {
+    "en": "Teaches the Pokémon all of their legacy moves"
+  },
+  "item.horizoncobblemonitems.magic_8_ball.fail": {
+    "en": "You're not holding a Poké Ball in your offhand"
+  },
+  "item.horizoncobblemonitems.magic_8_ball.tooltip": {
+    "en": "Swaps the Pokémon's current ball to the ball in the player's offhand"
+  },
+  "item.horizoncobblemonitems.mighty_bottle_cap.tooltip": {
+    "en": "Sets the Pokémon's effective Attack IV stat to %s"
+  },
+  "item.horizoncobblemonitems.muscle_phoenix_feather.tooltip": {
+    "en": "Sets the Pokémon's Attack EVs to %s"
+  },
+  "item.horizoncobblemonitems.numb_bottle_cap.tooltip": {
+    "en": "Resets the Pokémon's effective Special Attack IV stat to %s"
+  },
+  "item.horizoncobblemonitems.obsidian_bottle_cap.tooltip": {
+    "en": "Resets one of the Pokémon's effective IV stat to %s"
+  },
+  "item.horizoncobblemonitems.omnipotent_hidden_machine.tooltip": {
+    "en": "Teaches the Pokémon all of their moves"
+  },
+  "item.horizoncobblemonitems.pink_carat.tooltip": {
+    "en": "Transforms a Pokémon's effective IV Special Attack stat into their actual IV Special Attack stat"
+  },
+  "item.horizoncobblemonitems.poke_treat.tooltip": {
+    "en": "Maxes a Pokémon's friendship"
+  },
+  "item.horizoncobblemonitems.poryphone.tooltip": {
+    "en": "Brings the Pokémon model in the player's offhand to life"
+  },
+  "item.horizoncobblemonitems.poryphone2.tooltip": {
+    "en": "Adds the Pokémon model in the player's offhand to the player's party"
+  },
+  "item.horizoncobblemonitems.prismatic_carat.tooltip": {
+    "en": "Transforms a Pokémon's effective IV stats into their actual IV stats"
+  },
+  "item.horizoncobblemonitems.quick_bottle_cap.tooltip": {
+    "en": "Sets the Pokémon's effective Speed IV stat to %s"
+  },
+  "item.horizoncobblemonitems.red_carat.tooltip": {
+    "en": "Transforms a Pokémon's effective IV Attack stat into their actual IV Attack stat"
+  },
+  "item.horizoncobblemonitems.resist_phoenix_feather.tooltip": {
+    "en": "Sets the Pokémon's Defense EVs to %s"
+  },
+  "item.horizoncobblemonitems.shadow_clever_feather.tooltip": {
+    "en": "Lowers the Pokémon's Sp. Defense EVs by %s"
+  },
+  "item.horizoncobblemonitems.shadow_genius_feather.tooltip": {
+    "en": "Lowers the Pokémon's Sp. Atk EVs by %s"
+  },
+  "item.horizoncobblemonitems.shadow_health_feather.tooltip": {
+    "en": "Lowers the Pokémon's HP EVs by %s"
+  },
+  "item.horizoncobblemonitems.shadow_muscle_feather.tooltip": {
+    "en": "Lowers the Pokémon's Attack EVs by %s"
+  },
+  "item.horizoncobblemonitems.shadow_resist_feather.tooltip": {
+    "en": "Lowers the Pokémon's Defense EVs by %s"
+  },
+  "item.horizoncobblemonitems.shadow_swift_feather.tooltip": {
+    "en": "Lowers the Pokémon's Speed EVs by %s"
+  },
+  "item.horizoncobblemonitems.sickly_bottle_cap.tooltip": {
+    "en": "Resets the Pokémon's effective HP IV stat to %s"
+  },
+  "item.horizoncobblemonitems.silver_bottle_cap.tooltip": {
+    "en": "Sets one of the Pokémon's effective IV stat to %s"
+  },
+  "item.horizoncobblemonitems.slow_bottle_cap.tooltip": {
+    "en": "Resets the Pokémon's effective Speed IV stat to %s"
+  },
+  "item.horizoncobblemonitems.smart_bottle_cap.tooltip": {
+    "en": "Sets the Pokémon's effective Special Attack IV stat to %s"
+  },
+  "item.horizoncobblemonitems.sour_mac_and_cheese.tooltip": {
+    "en": "Sets the Pokémon's %s stat to the max"
+  },
+  "item.horizoncobblemonitems.special_hidden_machine.tooltip": {
+    "en": "Teaches the Pokémon all of their special moves"
+  },
+  "item.horizoncobblemonitems.spicy_mac_and_cheese.tooltip": {
+    "en": "Sets the Pokémon's %s stat to the max"
+  },
+  "item.horizoncobblemonitems.stale_poke_treat.tooltip": {
+    "en": "Resets a Pokémon's friendship to %s"
+  },
+  "item.horizoncobblemonitems.sweet_mac_and_cheese.tooltip": {
+    "en": "Sets the Pokémon's %s stat to the max"
+  },
+  "item.horizoncobblemonitems.swift_phoenix_feather.tooltip": {
+    "en": "Sets the Pokémon's Speed EVs to %s"
+  },
+  "item.horizoncobblemonitems.tm_hidden_machine.tooltip": {
+    "en": "Teaches the Pokémon all of their TM moves"
+  },
+  "item.horizoncobblemonitems.tough_bottle_cap.tooltip": {
+    "en": "Sets the Pokémon's effective Defense IV stat to %s"
+  },
+  "item.horizoncobblemonitems.tutor_hidden_machine.tooltip": {
+    "en": "Teaches the Pokémon all of their tutor moves"
+  },
+  "item.horizoncobblemonitems.ultimate_mac_and_cheese.tooltip": {
+    "en": "Sets all of the Pokémon's riding stat to the max"
+  },
+  "item.horizoncobblemonitems.ultra_rare_candy.tooltip": {
+    "en": "Increases a Pokémon's level to the max"
+  },
+  "item.horizoncobblemonitems.uncommon_candy.tooltip": {
+    "en": "Lowers a Pokémon's level by one"
+  },
+  "item.horizoncobblemonitems.void_bottle_cap.tooltip": {
+    "en": "Resets all of the Pokémon's effective IV stats to %s"
+  },
+  "item.horizoncobblemonitems.weak_bottle_cap.tooltip": {
+    "en": "Resets the Pokémon's effective Attack IV stat to %s"
+  },
+  "item.horizoncobblemonitems.wooden_bottle_cap.tooltip": {
+    "en": "Randomizes all of the Pokémon's effective IV stats"
+  },
+  "item.horizoncobblemonitems.yellow_carat.tooltip": {
+    "en": "Transforms a Pokémon's effective HP IV stat into their actual IV HP stat"
+  },
+  "item.infinite": {
+    "en": "Infinite"
+  }
+}

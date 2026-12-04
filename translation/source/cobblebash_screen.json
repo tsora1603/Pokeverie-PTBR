@@ -1,0 +1,134 @@
+{
+  "screen.cobblebash_screen.simulator.title": {
+    "en": "Training Simulator"
+  },
+  "screen.cobblebash_screen.simulator.subtitle": {
+    "en": "League Challenges"
+  },
+  "screen.cobblebash_screen.simulator.tab.gyms": {
+    "en": "Gyms"
+  },
+  "screen.cobblebash_screen.simulator.tab.elite_four": {
+    "en": "Elite Four"
+  },
+  "screen.cobblebash_screen.simulator.gym_target": {
+    "en": "%s Gym"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.bug": {
+    "en": "Bug"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.dark": {
+    "en": "Dark"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.dragon": {
+    "en": "Dragon"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.electric": {
+    "en": "Electric"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.fairy": {
+    "en": "Fairy"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.fighting": {
+    "en": "Fighting"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.fire": {
+    "en": "Fire"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.flying": {
+    "en": "Flying"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.ghost": {
+    "en": "Ghost"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.grass": {
+    "en": "Grass"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.ground": {
+    "en": "Ground"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.ice": {
+    "en": "Ice"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.normal": {
+    "en": "Normal"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.poison": {
+    "en": "Poison"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.psychic": {
+    "en": "Psychic"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.rock": {
+    "en": "Rock"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.steel": {
+    "en": "Steel"
+  },
+  "screen.cobblebash_screen.simulator.gym_name.water": {
+    "en": "Water"
+  },
+  "screen.cobblebash_screen.simulator.unlocked": {
+    "en": "Unlocked"
+  },
+  "screen.cobblebash_screen.simulator.no_elite_disc": {
+    "en": "Elite Four disc required"
+  },
+  "screen.cobblebash_screen.simulator.clear_count": {
+    "en": "W:%s"
+  },
+  "screen.cobblebash_screen.simulator.elite_title": {
+    "en": "Elite Four Gauntlet"
+  },
+  "screen.cobblebash_screen.simulator.elite_member.electric_ground": {
+    "en": "1  Electric / Ground"
+  },
+  "screen.cobblebash_screen.simulator.elite_member.water_steel": {
+    "en": "2  Water / Steel"
+  },
+  "screen.cobblebash_screen.simulator.elite_member.grass_ghost": {
+    "en": "3  Grass / Ghost"
+  },
+  "screen.cobblebash_screen.simulator.elite_member.fire_fairy": {
+    "en": "4  Fire / Fairy"
+  },
+  "screen.cobblebash_screen.simulator.requires_gyms": {
+    "en": "Clear all %s gyms"
+  },
+  "screen.cobblebash_screen.simulator.completed_count": {
+    "en": "Gyms cleared: %s / %s"
+  },
+  "screen.cobblebash_screen.simulator.challenge_count": {
+    "en": "Challenges started: %s"
+  },
+  "screen.cobblebash_screen.simulator.active": {
+    "en": "Challenge active"
+  },
+  "screen.cobblebash_screen.simulator.standby": {
+    "en": "No active challenge"
+  },
+  "screen.cobblebash_screen.simulator.confirm_title": {
+    "en": "Confirm Challenge"
+  },
+  "screen.cobblebash_screen.simulator.confirm_enter": {
+    "en": "Enter this challenge now?"
+  },
+  "screen.cobblebash_screen.simulator.enter": {
+    "en": "Enter"
+  },
+  "screen.cobblebash_screen.simulator.disc_ready": {
+    "en": "Elite Four disc ready"
+  },
+  "screen.cobblebash_screen.simulator.challenge": {
+    "en": "Challenge"
+  },
+  "screen.cobblebash_screen.simulator.unlock": {
+    "en": "Unlock"
+  },
+  "screen.cobblebash_screen.simulator.locked": {
+    "en": "Locked"
+  },
+  "screen.cobblebash_screen.simulator.no_disc": {
+    "en": "Disc required"
+  }
+}

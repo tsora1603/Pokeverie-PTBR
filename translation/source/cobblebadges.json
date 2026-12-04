@@ -1,0 +1,200 @@
+{
+  "badge.cobblebadges.bug": {
+    "en": "Bug Badge"
+  },
+  "badge.cobblebadges.dark": {
+    "en": "Dark Badge"
+  },
+  "badge.cobblebadges.dragon": {
+    "en": "Dragon Badge"
+  },
+  "badge.cobblebadges.electric": {
+    "en": "Electric Badge"
+  },
+  "badge.cobblebadges.fairy": {
+    "en": "Fairy Badge"
+  },
+  "badge.cobblebadges.fighting": {
+    "en": "Fighting Badge"
+  },
+  "badge.cobblebadges.fire": {
+    "en": "Fire Badge"
+  },
+  "badge.cobblebadges.flying": {
+    "en": "Flying Badge"
+  },
+  "badge.cobblebadges.ghost": {
+    "en": "Ghost Badge"
+  },
+  "badge.cobblebadges.grass": {
+    "en": "Grass Badge"
+  },
+  "badge.cobblebadges.ground": {
+    "en": "Ground Badge"
+  },
+  "badge.cobblebadges.ice": {
+    "en": "Ice Badge"
+  },
+  "badge.cobblebadges.normal": {
+    "en": "Normal Badge"
+  },
+  "badge.cobblebadges.poison": {
+    "en": "Poison Badge"
+  },
+  "badge.cobblebadges.psychic": {
+    "en": "Psychic Badge"
+  },
+  "badge.cobblebadges.rock": {
+    "en": "Rock Badge"
+  },
+  "badge.cobblebadges.steel": {
+    "en": "Steel Badge"
+  },
+  "badge.cobblebadges.water": {
+    "en": "Water Badge"
+  },
+  "badge.cobblebadges.capture": {
+    "en": "Capture Badge"
+  },
+  "badge_category.cobblebadges.elemental_types": {
+    "en": "Elemental Types"
+  },
+  "badge_category.cobblebadges.misc": {
+    "en": "Miscellaneous"
+  },
+  "badge_effect.cobblebadges.bypass_invulnerability_frames": {
+    "en": "Bypass Invulnerability Frames"
+  },
+  "badge_effect.cobblebadges.retry_capture": {
+    "en": "If a Capture Fails, Retry %s Time(s)"
+  },
+  "badge_effect.cobblebadges.damage_type_immunity": {
+    "en": "Immunity to Damage of Type [%s]"
+  },
+  "badge_effect.cobblebadges.elytra_flight": {
+    "en": "Enable Elytra Flight"
+  },
+  "badge_effect.cobblebadges.creative_flight": {
+    "en": "Enable Creative Flight"
+  },
+  "badge_effect.cobblebadges.exp_all": {
+    "en": "Effect of the Exp. All"
+  },
+  "badge_effect.cobblebadges.freezing_immunity": {
+    "en": "Freezing Immunity"
+  },
+  "badge_effect.cobblebadges.ignite_on_attack": {
+    "en": "Ignite Targets for %s Seconds on Attack"
+  },
+  "badge_effect.cobblebadges.keep_inventory": {
+    "en": "Keep Inventory on Death"
+  },
+  "badge_effect.cobblebadges.mob_effect": {
+    "en": "Permanent %s"
+  },
+  "badge_effect.cobblebadges.mob_effect_immunity": {
+    "en": "%s Immunity"
+  },
+  "badge_effect.cobblebadges.mob_effect_on_attack": {
+    "en": "Inflicts %s on Attack"
+  },
+  "badge_effect.cobblebadges.walk_on_powder_snow": {
+    "en": "Ability to Walk on Powder Snow"
+  },
+  "chat.type.cobblebadges.badge.earn": {
+    "en": "%s has obtained the %s"
+  },
+  "chat.type.cobblebadges.badge.lose": {
+    "en": "%s has obtained the %s"
+  },
+  "chat.type.cobblebadges.point.single": {
+    "en": "+%s %s point!"
+  },
+  "chat.type.cobblebadges.point.multiple": {
+    "en": "+%s %s points!"
+  },
+  "criterion.cobblebadges.diamond_block_placed": {
+    "en": "Place a Diamond Block"
+  },
+  "point.cobblebadges.bug": {
+    "en": "Bug"
+  },
+  "point.cobblebadges.dark": {
+    "en": "Dark"
+  },
+  "point.cobblebadges.dragon": {
+    "en": "Dragon"
+  },
+  "point.cobblebadges.electric": {
+    "en": "Electric"
+  },
+  "point.cobblebadges.fairy": {
+    "en": "Fairy"
+  },
+  "point.cobblebadges.fighting": {
+    "en": "Fighting"
+  },
+  "point.cobblebadges.fire": {
+    "en": "Fire"
+  },
+  "point.cobblebadges.flying": {
+    "en": "Flying"
+  },
+  "point.cobblebadges.ghost": {
+    "en": "Ghost"
+  },
+  "point.cobblebadges.grass": {
+    "en": "Grass"
+  },
+  "point.cobblebadges.ground": {
+    "en": "Ground"
+  },
+  "point.cobblebadges.ice": {
+    "en": "Ice"
+  },
+  "point.cobblebadges.normal": {
+    "en": "Normal"
+  },
+  "point.cobblebadges.poison": {
+    "en": "Poison"
+  },
+  "point.cobblebadges.psychic": {
+    "en": "Psychic"
+  },
+  "point.cobblebadges.rock": {
+    "en": "Rock"
+  },
+  "point.cobblebadges.steel": {
+    "en": "Steel"
+  },
+  "point.cobblebadges.water": {
+    "en": "Water"
+  },
+  "point.cobblebadges.capture": {
+    "en": "Capture"
+  },
+  "point.cobblebadges.shiny": {
+    "en": "Shiny"
+  },
+  "tier.cobblebadges.poke": {
+    "en": "Poké"
+  },
+  "tier.cobblebadges.great": {
+    "en": "Great"
+  },
+  "tier.cobblebadges.ultra": {
+    "en": "Ultra"
+  },
+  "tier.cobblebadges.master": {
+    "en": "Master"
+  },
+  "tier.cobblebadges.shiny": {
+    "en": "Shiny"
+  },
+  "tooltip.cobblebadges.next_tier": {
+    "en": "Next Tier"
+  },
+  "tooltip.cobblebadges.current_effects": {
+    "en": "Current Effects"
+  }
+}
