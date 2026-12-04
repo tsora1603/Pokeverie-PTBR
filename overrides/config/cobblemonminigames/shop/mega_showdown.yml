@@ -5,11 +5,11 @@ requires-mods:
 categories:
   - id: mega_showdown
     enabled: true
-    name: "Mega对决"
+    name: "Mega Showdown"
     icon: "mega_showdown:mega_bracelet"
     subcategories:
 
-      - name: "太晶碎块"
+      - name: "Tera Shards"
         items:
           - type: item
             id: "mega_showdown:normal_tera_shard"
@@ -88,7 +88,7 @@ categories:
             price: 50
             rarity: uncommon
 
-      - name: "洛托姆"
+      - name: "Rotom"
         items:
           - type: item
             id: "mega_showdown:rotom_catalogue"
@@ -115,7 +115,7 @@ categories:
             price: 500
             rarity: rare
 
-      - name: "花舞鸟花蜜"
+      - name: "Néctares de Oricorio"
         items:
           - type: item
             id: "mega_showdown:pink_nectar"
@@ -134,7 +134,7 @@ categories:
             price: 375
             rarity: rare
 
-      - name: "记忆碟"
+      - name: "Memories"
         items:
           - type: item
             id: "mega_showdown:bug_memory"
@@ -205,7 +205,7 @@ categories:
             price: 200
             rarity: uncommon
 
-      - name: "卡带"
+      - name: "Drives"
         items:
           - type: item
             id: "mega_showdown:burn_drive"
@@ -224,7 +224,7 @@ categories:
             price: 300
             rarity: rare
 
-      - name: "携带道具"
+      - name: "Itens Segurados"
         items:
           - type: item
             id: "mega_showdown:soul_dew"
@@ -239,7 +239,7 @@ categories:
             price: 150
             rarity: rare
 
-      - name: "太晶收纳包"
+      - name: "Tera Pouches"
         items:
           - type: item
             id: "mega_showdown:tera_pouch_white"
@@ -306,7 +306,7 @@ categories:
             price: 75
             rarity: uncommon
 
-      - name: "消耗品"
+      - name: "Consumíveis"
         items:
           - type: item
             id: "mega_showdown:max_honey"

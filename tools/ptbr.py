@@ -375,7 +375,7 @@ def cmd_build(a):
         names = jload(trp)
         cat = jload(os.path.join(CACHE, 'catalog.json'))
         dfiles = {'pack.mcmeta': json.dumps({'pack': {'pack_format': 48,
-                  'description': 'Pokéverie PT-BR: nomes dos treinadores'}}, ensure_ascii=False, indent=2).encode()}
+                  'description': 'Pokéverie PT-BR: nomes de treinadores e lojas'}}, ensure_ascii=False, indent=2).encode()}
         mods = os.path.join(CACHE, 'mods')
         cache = {}
         for tid, nm in names.items():
@@ -385,9 +385,39 @@ def cmd_build(a):
             obj['name'] = nm
             rel = re.sub(r'^.*?(data/rctmod/trainers/)', r'\1', parts[-1])
             dfiles[rel] = json.dumps(obj, ensure_ascii=False, indent=1).encode('utf-8')
-        out2 = os.path.join(ROOT, 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Treinadores.zip')
+        # arquivos de dados fixos (lojas etc.) em translation/datapack/
+        static = os.path.join(TR, 'datapack')
+        nstatic = 0
+        for base, _, fs in os.walk(static):
+            for fn in fs:
+                full = os.path.join(base, fn)
+                dfiles[os.path.relpath(full, static).replace(os.sep, '/')] = open(full, 'rb').read()
+                nstatic += 1
+        out2 = os.path.join(ROOT, 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip')
+        old = os.path.join(ROOT, 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Treinadores.zip')
+        if os.path.exists(old):
+            os.remove(old)
         zip_dir(dfiles, out2)
-        print(f'datapack: {len(names)} treinadores -> {os.path.relpath(out2, ROOT)}')
+        print(f'datapack: {len(names)} treinadores + {nstatic} arquivos fixos -> {os.path.relpath(out2, ROOT)}')
+
+
+def cmd_export(a):
+    """Gera dist/Pokeverie-PTBR-<versão>.zip, importável no CurseForge (manifest + overrides)."""
+    cmd_build(a)
+    man = jload(os.path.join(ROOT, 'manifest.json'))
+    man['name'] = 'Pokéverie PT-BR'
+    man['version'] = str(man.get('version', '1.0.0')) + '-ptbr'
+    os.makedirs(os.path.join(ROOT, 'dist'), exist_ok=True)
+    out = os.path.join(ROOT, 'dist', f"Pokeverie-PTBR-{man['version']}.zip")
+    with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
+        z.writestr('manifest.json', json.dumps(man, ensure_ascii=False, indent=2))
+        if os.path.exists(os.path.join(ROOT, 'modlist.html')):
+            z.write(os.path.join(ROOT, 'modlist.html'), 'modlist.html')
+        for base, _, fs in os.walk(os.path.join(ROOT, 'overrides')):
+            for fn in fs:
+                full = os.path.join(base, fn)
+                z.write(full, os.path.relpath(full, ROOT).replace(os.sep, '/'))
+    print(f'modpack: {os.path.relpath(out, ROOT)} ({os.path.getsize(out) // 1048576} MB)')
 
 
 def main():
@@ -402,6 +432,7 @@ def main():
     p = sp.add_parser('apply'); p.add_argument('ns'); p.add_argument('file')
     p = sp.add_parser('validate'); p.add_argument('ns', nargs='?'); p.add_argument('--strict', action='store_true')
     sp.add_parser('build')
+    sp.add_parser('export')
     a = ap.parse_args()
     sys.exit(globals()['cmd_' + a.cmd](a) or 0)
 
