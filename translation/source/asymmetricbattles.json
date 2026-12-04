@@ -1,0 +1,41 @@
+{
+  "asymmetricbattles.battle.types.horde": {
+    "en": "Horde Battle"
+  },
+  "asymmetricbattles.battle.types.quadruples": {
+    "en": "Quadruple Battle"
+  },
+  "asymmetricbattles.battle.types.pentuples": {
+    "en": "Pentuple Battle"
+  },
+  "asymmetricbattles.battle.types.sextuples": {
+    "en": "Sextuple Battle"
+  },
+  "asymmetricbattles.battle.types.raid": {
+    "en": "Raid Battle"
+  },
+  "asymmetricbattles.battle.types.raid_singles": {
+    "en": "Single Battle"
+  },
+  "asymmetricbattles.battle.types.raid_doubles": {
+    "en": "Double Battle"
+  },
+  "asymmetricbattles.battle.types.raid_triples": {
+    "en": "Triple Battle"
+  },
+  "asymmetricbattles.battle.types.raid_quadruples": {
+    "en": "Quadruple Battle"
+  },
+  "asymmetricbattles.battle.types.raid_pentuples": {
+    "en": "Pentuple Battle"
+  },
+  "asymmetricbattles.battle.types.raid_sextuples": {
+    "en": "Sextuple Battle"
+  },
+  "cobblemon.battle.invalid_dummy": {
+    "en": "Attempted to start a battle without at least one valid actor on one side."
+  },
+  "cobblemon.battle.pokeball_not_alone": {
+    "en": "You can only capture wild Pokémon when it's alone!"
+  }
+}

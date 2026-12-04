@@ -1,0 +1,29 @@
+{
+  "cobblemon_move_filter.search": {
+    "en": "Search"
+  },
+  "cobblemon_move_filter.drag": {
+    "en": "Drag to move the filter bar"
+  },
+  "cobblemon_move_filter.type": {
+    "en": "Type"
+  },
+  "cobblemon_move_filter.type.short": {
+    "en": "Type"
+  },
+  "cobblemon_move_filter.category": {
+    "en": "Category"
+  },
+  "cobblemon_move_filter.category.short": {
+    "en": "Cat."
+  },
+  "cobblemon_move_filter.all": {
+    "en": "All"
+  },
+  "cobblemon_move_filter.empty": {
+    "en": "No matching moves"
+  },
+  "cobblemon_move_filter.selection": {
+    "en": "%1$s: %2$s"
+  }
+}

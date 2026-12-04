@@ -1,0 +1,26 @@
+{
+  "tooltip.cobblerods.shift_for_bonuses": {
+    "en": "Shift to view bonuses"
+  },
+  "tooltip.cobblerods.bonuses_header": {
+    "en": "CobbleRods Bonuses:"
+  },
+  "tooltip.cobblerods.pokemon_chance": {
+    "en": "Pokémon chance: +%s%%"
+  },
+  "tooltip.cobblerods.rarity_tier": {
+    "en": "Rarity tier: +%s"
+  },
+  "tooltip.cobblerods.bait_save": {
+    "en": "Bait save chance: %s%%"
+  },
+  "tooltip.cobblerods.bite_time": {
+    "en": "Bite time multiplier: %s"
+  },
+  "tooltip.cobblerods.item_loot_luck": {
+    "en": "Item loot luck: %s"
+  },
+  "tooltip.cobblerods.item_loot_rolls": {
+    "en": "Item loot rolls: +%s"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "cobblemon_hug.ui.hug": "Abraço",
+  "cobblemon_hug.message.already_hugging": "Você já está abraçando um Pokémon.",
+  "cobblemon_hug.message.pokemon_gone": "Que Pokémon já não está aqui.",
+  "cobblemon_hug.message.too_far": "Aproxima-te um pouco antes de te abraçares.",
+  "cobblemon_hug.message.pokemon_busy": "Isso Pokémon está ocupado agora.",
+  "cobblemon_hug.message.fainted": "Deixe isso Pokémon recuperar antes de abraçá-lo.",
+  "cobblemon_hug.message.not_owner": "Só este Pokémon treinador pode abraçá-lo.",
+  "cobblemon_hug.message.cooldown": "Seu Pokémon precisa de uma pausa antes do próximo abraço.",
+  "cobblemon_hug.message.no_room": "Não há espaço seguro suficiente para um abraço aqui.",
+  "cobblemon_hug.message.friendship_gained": "%1$s gostei do abraço! Amizade +%2$s",
+  "cobblemon_hug.message.hug_complete": "%1$s gostava de passar tempo com você."
+}

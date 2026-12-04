@@ -1967,6 +1967,9 @@
   "cobblesafari.item.ticket_gts.at_max": {
     "en": "You already have the maximum of %s simultaneous offers - the ticket was not used."
   },
+  "effect.cobblesafari.red_shackled.description": {
+    "en": "Immobilized by red chains. Shackled wild Pokémon have a guaranteed catch."
+  },
   "cobblesafari.red_shackled.action_blocked": {
     "en": "You cannot move or act while immobilized by red chains"
   },

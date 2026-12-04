@@ -1,0 +1,15 @@
+{
+  "asymmetricbattles.battle.types.horde": "Batalha de Hordas",
+  "asymmetricbattles.battle.types.quadruples": "Batalha quádrupla",
+  "asymmetricbattles.battle.types.pentuples": "Batalha Pentupla",
+  "asymmetricbattles.battle.types.sextuples": "Batalha Sextupla",
+  "asymmetricbattles.battle.types.raid": "Raid Batalha",
+  "asymmetricbattles.battle.types.raid_singles": "Batalha Simples",
+  "asymmetricbattles.battle.types.raid_doubles": "Batalha em Dupla",
+  "asymmetricbattles.battle.types.raid_triples": "Batalha em Trio",
+  "asymmetricbattles.battle.types.raid_quadruples": "Batalha quádrupla",
+  "asymmetricbattles.battle.types.raid_pentuples": "Batalha Pentupla",
+  "asymmetricbattles.battle.types.raid_sextuples": "Batalha Sextupla",
+  "cobblemon.battle.invalid_dummy": "Tentou começar uma batalha sem pelo menos um ator válido de um lado.",
+  "cobblemon.battle.pokeball_not_alone": "Você só pode capturar selvagem Pokémon quando está sozinho!"
+}

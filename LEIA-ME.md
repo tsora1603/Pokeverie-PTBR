@@ -8,42 +8,34 @@ O **Minecraft continua em inglês**. Também ficam em inglês os nomes de Pokém
 
 | Parte | Onde fica | Como chega ao jogo |
 |---|---|---|
-| Textos do Pokéverie (história, missões, guias, menus, NPCs) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Resource pack carregado pelo próprio modpack |
-| Nomes dos treinadores do RCT e loja grátis do restaurante | `overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip` | Datapack. Precisa ser copiado para cada mundo (veja abaixo) |
+| Textos catalogados do RPG, incluindo as descrições da Pokédex e as interfaces do Arc Quest e do CobbleDex no JEI | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Resource pack carregado pelo próprio modpack |
+| Guias de Oito Maluco, Diversão, Paciência, Blackjack e Texas Hold'em | `translation/resources/assets/` | Guias do Charta incluídos no resource pack |
+| 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.0.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
 | Idioma do jogo e ordem dos packs | `overrides/options.txt` | `lang:en_us`, com o pack PT-BR por último (acima dos outros) |
 | Títulos das tarefas da Battle Tower e categorias da loja do minigame | `overrides/config/...` | Arquivos de configuração editados |
 
-Para ver quanto de cada mod já está traduzido, rode `python3 tools/ptbr.py status`.
+O catálogo em `translation/source/` está coberto. A tradução combina lotes manuais, adaptações de traduções distribuídas pelos mods e rascunhos gerados localmente e revisados em lotes. Use `python3 tools/ptbr.py status` para conferir a cobertura por mod. [Créditos e licenças](translation/resources/CREDITOS-TRADUCAO.txt)
 
 ## Instalação
 
-### Instalação nova (recomendado)
+### Prism Launcher
 
-1. Gere o modpack com `python3 tools/ptbr.py export`. O arquivo sai em `dist/Pokeverie-PTBR-1.0.0-ptbr.zip`.
-2. No app do CurseForge, vá em **Create Custom Profile → Import** e escolha esse zip.
-3. Abra o jogo uma vez. O idioma já vem como **English (US)** e o pack **Pokeverie-PTBR** já vem ativo, no topo da lista.
+1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.0-ptbr.zip`.
+2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.0.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
+3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
+4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.0-ptbr**.
 
-### Instalação existente do Pokéverie
+O perfil já inclui **English (US)** e o resource pack ativo. O complemento carrega os guias e os dados traduzidos automaticamente. Em um servidor dedicado, os textos dos treinadores e da loja dependem do complemento instalado também no servidor.
 
-1. Copie `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` para a pasta `global_packs/resourcepacks/` da instância.
-2. No jogo, em **Options → Language**, escolha **English (US)**.
-3. Em **Options → Resource Packs**, deixe o **Pokeverie-PTBR** no **topo** da lista de ativos.
-
-### Nomes dos treinadores (datapack, uma vez por mundo)
-
-O Pokéverie troca os nomes dos treinadores do RCT por nomes em chinês direto nos arquivos de dados. Por isso essa parte não funciona por resource pack e precisa de um datapack:
-
-- **Mundo que já existe:** copie `Pokeverie-PTBR-Dados.zip` (está na pasta `pokeverie-ptbr/` da instância) para `saves/<seu mundo>/datapacks/` e reabra o mundo. O Minecraft ativa sozinho packs novos dessa pasta e os coloca acima dos outros.
-- **Mundo novo:** na tela **Create New World → More → Data Packs**, arraste o arquivo para a janela e confirme que ele ficou em **Selected**, no topo.
-- **Servidor:** copie para `world/datapacks/` e reinicie o servidor.
+O mesmo ZIP usa o formato de perfil do CurseForge. No app oficial, a opção é **Create Custom Profile → Import**. Os bloqueios de download acima são específicos de launchers de terceiros.
 
 Treinadores que já tinham aparecido no mundo podem manter o nome antigo até sumirem e surgirem de novo.
 
 ## Limitações conhecidas
 
-- **Textos fixos no código:** cerca de 300 frases em chinês estão escritas direto no código Java do Pokéverie, sem arquivo de idioma. Nenhum resource pack consegue alterá-las. Boa parte é só texto reserva de falas que já têm tradução, mas algumas podem aparecer em chinês no jogo.
-- **Entradas da Pokédex** (`species.*.desc`) ainda não foram traduzidas.
-- **Outros mods** (Cobblemon, RCT, Arc Quest, Mega Showdown, Smartphone, Safari…) estão sendo traduzidos aos poucos. Veja `tools/ptbr.py status`.
+- **Textos fixos no código:** o Core ainda contém literais e textos de reserva em chinês. A tela de créditos é um exemplo de texto embutido no Java. Esses casos precisam de chaves de idioma na origem para atingir zero chinês na interface com este escopo de edição.
+- **Downloads no Prism:** no teste com Prism 12, oito mods desta versão só estavam disponíveis pelo fluxo manual do CurseForge. Uma release do ZIP no GitHub mantém os mesmos requisitos.
+- **Verificação dentro do jogo:** o catálogo, os arquivos dos packs e a integridade do ZIP de importação foram verificados. Ainda falta conferir a exibição dos textos em uma instância iniciada pelo launcher, incluindo textos cortados e a ordem dos packs.
 - Placas, livros e nomes de baús colocados no mapa da cidade ficam dentro dos arquivos do mundo e não foram alterados.
 
 ## Como contribuir / atualizar
@@ -71,6 +63,19 @@ python3 tools/ptbr.py apply cobblemon arquivo.tsv   # aplica o lote traduzido e 
 ```bash
 python3 tools/ptbr.py build       # gera o resource pack e o datapack
 ```
+
+Quando o lote só alterar textos de idioma, o resource pack pode ser gerado a partir dos arquivos versionados, sem baixar os mods:
+
+```bash
+python3 tools/ptbr.py validate --strict --complete
+python3 tools/ptbr.py build --resource-only
+```
+
+O `build` completo e o `export` usam o catálogo e os JARs em `.cache/` para reconstruir o datapack de treinadores. Em um checkout novo, rode `fetch` e `catalog` antes desses comandos. Use `sources` ao atualizar o catálogo de textos do modpack.
+
+`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.0-ptbr.zip`. O comando usa Java 21 e, na primeira execução, baixa o compilador e prepara as bibliotecas do NeoForge. O ZIP leva o complemento já compilado.
+
+Use `validate --strict --complete` para verificar a cobertura antes de exportar. Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivos de tradução. O build grava uma única entrada para essa chave.
 
 ```bash
 python3 tools/gen_rct.py          # regenera os nomes dos treinadores RCT (classes em tools/data/rct_classes.json)

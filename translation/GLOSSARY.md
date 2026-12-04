@@ -8,7 +8,8 @@
   - nomes de **itens e blocos** (Poké Ball, Rare Candy, Old Sea Map, Red Chain, Tera Shard…);
   - nomes canônicos de lugares, grupos e mecânicas de Pokémon (Kitakami, Sky Pillar, Spear Pillar, Sootopolis, Ultra Space, Loyal Three, Forces of Nature, Ultra Beasts, Mega Evolution, Dynamax, Terastallization, Z-Move, Shiny, IVs, EVs, Raid);
   - termos do Minecraft (Overworld, Nether, End, Creeper…).
-- **É traduzido:** diálogos, narração, quests, guias, menus, dicas (tooltips), descrições de itens, moves e habilidades, conquistas e mensagens.
+- **É traduzido no RPG:** diálogos, narração, missões, guias, menus, dicas (tooltips), descrições da Pokédex, descrições de itens, moves e habilidades, conquistas e mensagens.
+- **Interface geral:** preserve o inglês do Minecraft e dos mods de construção, inventário, controles e ferramentas. Textos de requisitos, recompensas e Pokédex no JEI pertencem ao RPG.
 - Tipos em frases: "Pokémon do tipo **Fire**", "Ginásio do tipo **Dark**", "Líder do Ginásio **Ghost**".
 - Status em frases: "%s ficou com **Burn**!", "curou o **Paralysis**".
 - Gênero: use formas neutras quando o gênero do jogador ou NPC for desconhecido ("Boas-vindas", "pessoa treinadora" só se ficar natural; prefira reescrever a frase).

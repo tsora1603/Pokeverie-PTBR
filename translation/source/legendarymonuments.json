@@ -415,5 +415,8 @@
   },
   "item.legendarymonuments.love_letter.summon.failed": {
     "en": "The Love Letter had no love in it."
+  },
+  "effect.legendarymonuments.lucid_dreaming.description": {
+    "en": "When sleeping, 10% chance to drop one of a Nightmare Essence or Lunar Feather, but never both."
   }
 }
