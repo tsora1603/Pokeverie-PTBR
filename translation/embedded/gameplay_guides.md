@@ -218,8 +218,8 @@ Fora de batalha, envie o Pokémon e interaja com ele segurando o item. O uso dur
 <!-- guide: smartphone | cobblemon_smartphone:red_smartphone -->
 > Mapas, chats, Pokémon dados e várias ferramentas de aventura são embalados em sacos.
 
-#### 1 Liga o telefone.
-Smartphones são um ponto de entrada para uma variedade de conveniências. Quando um telefone celular é tomado, por favor, confirme o botão que abriu o telefone celular nas configurações de controle e selecione-o a partir do aplicativo desktop.
+#### 1. Abra o celular
+O celular dá acesso a vários serviços. Depois de obtê-lo, confira nos controles a tecla para abrir o celular e escolha um app na tela inicial.
 
 Está a vender telefones inteligentes na loja móvel Lui City, e está a vender ao preço atual. 1000 Pokémon Dinheiro.
 
@@ -253,8 +253,8 @@ As regras para o destino, arrefecimento e transdimensionalidade da transmissão 
 
 A linha principal após a desobstrução do túnel de rocha será dada um cartão SD de reporte, que será fornecido para instalação por um atendente de telefone móvel em Ruizhou City.
 
-#### 4 Tratamento
-Tratamento SD Preço de venda de cartão 8000 Pokémon Dinheiro. Uma vez instalada, a função terapêutica pode ser ativada a partir do celular.
+#### 4. Cura
+O cartão SD de cura custa 8.000 Pokédollars. Depois de instalá-lo, você pode acessar a função de cura pelo celular.
 
 A linha principal após o desembaraço aduaneiro nas ervas fornecerá cartões SD de tratamento.
 
@@ -364,8 +364,8 @@ Conclusão da linha principal no Rock Hall e instalação de transmissões de ce
 
 A missão de teste abrirá todas as dezoito propriedades e não exigirá coleta ou consumo dos CD-ROMs de treinamento. Para o primeiro teste, selecione o corredor de rochas, conforme exigido pelo médico.
 
-#### 2 Registos de desalfandegamento
-O número de emblemas de simuladores está incluído no primeiro desembaraço aduaneiro de cada túnel virtual com propriedades diferentes. The growing mission will be 1 、 3 、 5 、 8 、 10 、 12 、 14 、 16 、 18 The corresponding phase of settlement at the customs clearance of a tunnel.
+#### 2. Registro de vitórias
+A primeira vitória em cada tipo de ginásio virtual conta para o total de insígnias do simulador. A missão de progresso tem etapas ao concluir 1, 3, 5, 8, 10, 12, 14, 16 e 18 ginásios.
 
 A mesma biblioteca pode repetir o desafio. Após cada derrota, a intensidade do desafio de acompanhamento continuará a aumentar e será adequada para equipes de teste que já estão em forma.
 
@@ -413,8 +413,8 @@ Ao obter o primeiro crachá e completar o alimentador relacionado, a cidade de R
 
 Por favor, verifique Pokémon antes da troca com o transporte. Uma vez confirmado, não há garantia de retorno dos parceiros.
 
-#### 2 Como trocar
-Perto do botão direito, abra-o. Rotom Miracle interface de troca no telefone. Selecione um Pokémon da equipe e confirme que um novo parceiro será recebido na interface após a troca ter sido concluída.
+#### 2. Como trocar
+Clique com o botão direito na máquina de troca para abrir a interface do Wonder Trade no celular Rotom. Escolha um Pokémon da equipe, confirme a troca e receba seu novo parceiro na interface.
 
 Cada troca consome o número de vezes no dia. Uma vez esgotado o número de vezes, pode-se usar um voucher milagroso para completá-lo uma vez, e o número adicional não desaparecerá como resultado da substituição diária, que pode ser acumulada até 64 vezes. Os cupons podem ser trocados em Ruilong City. Pokémon O centro está à procura de enfermeira Joey para comprar cada um deles. 2000 Pokémon Dinheiro.
 
@@ -764,15 +764,15 @@ Alola fedor ( Grimer ) evolui para Alola Muk ( Muk; tipicamente a forma evolui a
 <!-- guide: growlithe_regional_evolution | cobblemon:fire_stone -->
 > Confira as formas e as condições de evolução regional de Growlithe.
 
-#### 1 Lavandaria Arcanine
-Latrell. Growlithe Use Fire Stone Ele vai evoluir para um latte. Arcanine; geral Growlithe Use a mesma pedra da evolução Ele evolui para o normal. Arcanine.
+#### 1. Hisuian Arcanine
+Use uma Fire Stone em Hisuian Growlithe para evoluí-lo para Hisuian Arcanine. A mesma pedra evolui Growlithe comum para Arcanine comum.
 
 ### Evolução regional de Koffing
 <!-- guide: koffing_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Koffing.
 
-#### 1 Galle Weezing
-Galelle Koffing atualizações evoluem para Galle Weezing, e normalmente Koffing evoluem para normal Weezing.
+#### 1. Galarian Weezing
+Galarian Koffing evolui para Galarian Weezing ao atingir o nível necessário. Koffing comum evolui para Weezing comum.
 
 ### Evolução regional de Meowth
 <!-- guide: meowth_regional_evolution | cobblemon:ice_stone -->
@@ -792,8 +792,8 @@ Pikachu Quando utilizado Thunder Stone, o agrupamento da área decide evoluir pa
 <!-- guide: ponyta_regional_evolution | cobblemon:fire_stone -->
 > Confira as formas e as condições de evolução regional de Ponyta.
 
-#### 1 Galle Rapidash
-Galle Ponyta evolui para Galle Rapidash; ordinário Ponyta evolui para normal Rapidash.
+#### 1. Galarian Rapidash
+Galarian Ponyta evolui para Galarian Rapidash ao atingir o nível necessário. Ponyta comum evolui para Rapidash comum.
 
 ### Evolução regional de Rattata
 <!-- guide: rattata_regional_evolution | cobblemon:ice_stone -->
@@ -820,8 +820,8 @@ Galle Slowpoke com o fim da Galle Slowpoke ou a coroa da Galle Slowpoke pode evo
 <!-- guide: voltorb_regional_evolution | cobblemon:leaf_stone -->
 > Confira as formas e as condições de evolução regional de Voltorb.
 
-#### 1 Lavandaria Electrode
-O uso do Voltorb Leaf Stone evoluirá para um batismo Electrode; os resultados gerais da evolução Voltorb são normais Electrode.
+#### 1. Hisuian Electrode
+Use uma Leaf Stone em Hisuian Voltorb para evoluí-lo para Hisuian Electrode. Voltorb comum evolui para Electrode comum.
 
 ### Evolução regional de Vulpix
 <!-- guide: vulpix_regional_evolution | cobblemon:ice_stone -->
@@ -834,106 +834,106 @@ Allora Six Ends Ice Stone evoluirá para nove Ends de Allora; normalmente, seis 
 <!-- guide: quilava_regional_evolution | cobblemon:fire_stone -->
 > Confira as formas e as condições de evolução regional de Quilava.
 
-#### 1 Lavandaria Typhlosion
-Latrell. Quilava Se você está até o grau, você vai evoluir para um enxaguamento. Typhlosion; Cidades Quilava Ele evolui para o normal. Typhlosion.
+#### 1. Hisuian Typhlosion
+Hisuian Quilava evolui para Hisuian Typhlosion ao atingir o nível necessário. Quilava de Johto evolui para Typhlosion comum.
 
 ### Evolução regional de Zigzagoon
 <!-- guide: zigzagoon_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Zigzagoon.
 
-#### 1 Galle Linoone
-Galle Zigzagoon a obtenção de condições de grau evoluirá para Galle Linoone; ordinário Zigzagoon evoluirá para Linoone.
+#### 1. Galarian Linoone
+Galarian Zigzagoon evolui para Galarian Linoone ao atingir o nível necessário. Zigzagoon comum evolui para Linoone comum.
 
 ### Evolução regional de Mime Jr.
 <!-- guide: mimejr_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Mime Jr..
 
-#### 1 Galle Mr. Mime
-Galle Mime Jr. aprende a imitar e atualizar e evolui para Galle Mr. Mime; normalmente Mime Jr. evolui para normal Mr. Mime.
+#### 1. Galarian Mr. Mime
+Galarian Mime Jr. evolui para Galarian Mr. Mime ao subir de nível sabendo Mimic. Mime Jr. comum evolui para Mr. Mime comum.
 
 ### Evolução regional de Mr. Mime
 <!-- guide: mrmime_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Mr. Mime.
 
-#### 1 Galle Mr. Rime
-Galle. Mr. Mime Uma vez alcançado o nível de grau, você evoluirá para Mr. Rime;normalmente Mr. Mime Ele não evoluirá ao longo dos ramos da região.
+#### 1. Mr. Rime
+Galarian Mr. Mime evolui para Mr. Rime ao atingir o nível necessário. Essa evolução é exclusiva da forma de Galar.
 
 ### Evolução regional de Darumaka
 <!-- guide: darumaka_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Darumaka.
 
-#### 1 Galle Darmanitan
-A utilização do Galileo Darumaka Ice Stone evoluirá para uma Galle Darmanitan e manterá a sua forma regional e o mecanismo Zen Mode.
+#### 1. Galarian Darmanitan
+Use uma Ice Stone em Galarian Darumaka para evoluí-lo para Galarian Darmanitan, que tem sua própria forma regional e a mecânica de Zen Mode.
 
 ### Evolução regional de Dewott
 <!-- guide: dewott_regional_evolution | cobblemon:water_stone -->
 > Confira as formas e as condições de evolução regional de Dewott.
 
-#### 1 Lavandaria Samurott
-Os requisitos para atingir um grau de 91000 Dewott evoluirão para o nível de lavagem Samurott; Dewott normal evoluirão para o nível normal Samurott.
+#### 1. Hisuian Samurott
+Hisuian Dewott evolui para Hisuian Samurott ao atingir o nível necessário. Dewott comum evolui para Samurott comum.
 
 ### Evolução regional de Petilil
 <!-- guide: petilil_regional_evolution | cobblemon:sun_stone -->
 > Confira as formas e as condições de evolução regional de Petilil.
 
-#### 1 Lavandaria Lilligant
-Latrell. Petilil O uso da Pedra do Sol evoluirá para um purificador. Lilligant; geral Petilil Ele evolui para o normal. Lilligant.
+#### 1. Hisuian Lilligant
+Use uma Sun Stone em Hisuian Petilil para evoluí-lo para Hisuian Lilligant. Petilil comum evolui para Lilligant comum.
 
 ### Evolução regional de Rufflet
 <!-- guide: rufflet_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Rufflet.
 
-#### 1 Lavandaria Braviary
-Os requisitos para atingir um grau de 91000 Rufflet evoluirão para o nível de lavagem Braviary; Rufflet normal evoluirão para o nível normal Braviary.
+#### 1. Hisuian Braviary
+Hisuian Rufflet evolui para Hisuian Braviary ao atingir o nível necessário. Rufflet comum evolui para Braviary comum.
 
 ### Evolução regional de Zorua
 <!-- guide: zorua_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Zorua.
 
-#### 1 Lavandaria Zoroark
-Os requisitos para atingir um grau de 91000 Zorua evoluirão para o nível de lavagem Zoroark; Zorua normal evoluirão para o nível normal Zoroark.
+#### 1. Hisuian Zoroark
+Hisuian Zorua evolui para Hisuian Zoroark ao atingir o nível necessário. Zorua comum evolui para Zoroark comum.
 
 ### Evolução regional de Goomy
 <!-- guide: goomy_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Goomy.
 
-#### 1 Lavandaria Goodra
-Latrell. Goomy Sob o grau correspondente e condições de chuva, evolui ao longo do círculo para o circa. Goodra.
+#### 1. Hisuian Goodra
+Hisuian Goomy segue a linha evolutiva de Hisui até Hisuian Goodra. Confira o nível necessário e a condição de chuva.
 
 ### Evolução regional de Sliggoo
 <!-- guide: sliggoo_regional_evolution | cobblemon:ice_stone -->
 > Confira as formas e as condições de evolução regional de Sliggoo.
 
-#### 1 Lavandaria Goodra
-Latrell. Sliggoo A obtenção de condições de classe na chuva ou trovoadas evoluirá para ser purificado. Goodra; geral Sliggoo Ele evolui para o normal. Goodra.
+#### 1. Hisuian Goodra
+Hisuian Sliggoo evolui para Hisuian Goodra ao atingir o nível necessário durante chuva ou tempestade. Sliggoo comum evolui para Goodra comum.
 
 ### Evolução regional de Dartrix
 <!-- guide: dartrix_regional_evolution | cobblemon:leaf_stone -->
 > Confira as formas e as condições de evolução regional de Dartrix.
 
-#### 1 Lavandaria Decidueye
-Os requisitos para atingir um grau de 91000 Dartrix evoluirão para o nível de lavagem Decidueye; Dartrix normal evoluirão para o nível normal Decidueye.
+#### 1. Hisuian Decidueye
+Hisuian Dartrix evolui para Hisuian Decidueye ao atingir o nível necessário. Dartrix comum evolui para Decidueye comum.
 
 ### Evolução regional de Farfetch'd
 <!-- guide: farfetchd_regional_evolution | cobblemon:link_cable -->
 > Confira as formas e as condições de evolução regional de Farfetch'd.
 
-#### 1 Galle Sirfetch'd
-Galle. Farfetch'd Após três greves antes de uma promoção, evolui para Sirfetch'd;Mudança Farfetch'd Não existe tal ramo da evolução.
+#### 1. Sirfetch'd
+Galarian Farfetch'd evolui para Sirfetch'd após acertar três golpes críticos antes de subir de nível. Essa evolução é exclusiva da forma de Galar.
 
 ### Evolução regional de Corsola
 <!-- guide: corsola_regional_evolution | cobblemon:rare_candy -->
 > Confira as formas e as condições de evolução regional de Corsola.
 
-#### 1 Galle Cursola
-Galle Corsola evoluirá para Cursola após atingir a condição de grau; normalmente Corsola não evoluirá ao longo do ramo.
+#### 1. Cursola
+Galarian Corsola evolui para Cursola ao atingir o nível necessário. Essa evolução é exclusiva da forma de Galar.
 
 ### Evolução regional de Qwilfish
 <!-- guide: qwilfish_regional_evolution | cobblemon:link_cable -->
 > Confira as formas e as condições de evolução regional de Qwilfish.
 
-#### 1 Lavandaria Qwilfish
-Latrell. Qwilfish Aprenda. Barb Barrage E quando você encontrar o número de vezes que você usá-lo, evolui para Overqwil ( Overqwil ). Essa evolução requer uma lavagem da forma.
+#### 1. Overqwil
+Hisuian Qwilfish evolui para Overqwil após aprender Barb Barrage e usar o golpe o número de vezes exigido.
 
 ### Evolução regional de Sneasel
 <!-- guide: sneasel_regional_evolution | cobblemon:razor_claw -->
@@ -946,8 +946,8 @@ A lira carrega Razor Claw e melhora durante o dia, e evolui para Sneasler; a lir
 <!-- guide: wooper_regional_evolution | cobblemon:rare_candy -->
 > Confira as formas e as condições de evolução regional de Wooper.
 
-#### 1 Padia Ubo.
-Parte Ubo 's obtenção de condições de grau evoluirá em um rei da terra; Ubo comum evoluirá em um rei de pântanos.
+#### 1. Paldean Wooper
+Paldean Wooper evolui para Clodsire ao atingir o nível necessário. Wooper comum evolui para Quagsire.
 
 ### Evolução regional de Linoone
 <!-- guide: linoone_regional_evolution | cobblemon:rare_candy -->
@@ -1114,8 +1114,8 @@ Os prêmios da missão consistem em Ancient Great Ball, três pedras 3 cada uma 
 #### 1. Desbloquear o passeio
 Alguns deles suportam montar. Pokémon Os nativos podem montar. O método mais rápido de obtenção de um passeio Pokémon no período anterior é através da conclusão do passeio da segunda insígnia e da aquisição de Koraidon ou Miraidon gravemente feridos, Miraidon e Koraidon podem ser transportados como passeio.
 
-#### 2 Para cima e para baixo.
-Mexir e interagir com Pokémon que suporta montar, escolhendo "Ride". Operando a chave pode ser modificada em configurações.
+#### 2. Montar e desmontar
+Agache e interaja com um Pokémon que aceite montaria, depois escolha «Ride». Você pode mudar as teclas de montaria nas configurações de controle.
 
 #### 3. golpe e voo
 O ensino padrão do enredo é WASD Move, Ctrl Speed up, space jump, double-click space flight, Alt Free perspective.
@@ -1324,8 +1324,8 @@ O progresso dos mosteiros afectará igualmente a elegibilidade de alguns dos mec
 Depois de derrotar o dono da 8a Avenida e obter o distintivo completo, ele pode desafiar os Quatro Reis, cujo desafio não está em uma ordem fixa e o jogador pode decidir sobre a ordem do desafio.
 Os Quatro Reis usarão Dynamax e sistemas super habilitados.
 
-#### 5 Championship.
-Vencendo todos os quatro Queens, você pode desafiar os campeões, que podem usar todos os quatro sistemas.
+#### 5. Campeão
+Após derrotar os quatro membros da Elite Four, você pode desafiar o Campeão, que pode usar as quatro mecânicas especiais de batalha.
 
 
 <!-- group: world_challenges | Desafios do mundo -->

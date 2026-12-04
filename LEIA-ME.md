@@ -10,7 +10,7 @@ O **Minecraft continua em inglês**. Também ficam em inglês os nomes de Pokém
 |---|---|---|
 | Textos catalogados do RPG, incluindo as descrições da Pokédex e as interfaces do Arc Quest e do CobbleDex no JEI | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Resource pack carregado pelo próprio modpack |
 | Guias de Oito Maluco, Diversão, Paciência, Blackjack e Texas Hold'em | `translation/resources/assets/` | Guias do Charta incluídos no resource pack |
-| 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.0.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
+| 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.1.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
 | Idioma do jogo e ordem dos packs | `overrides/options.txt` | `lang:en_us`, com o pack PT-BR por último (acima dos outros) |
 | Títulos das tarefas da Battle Tower e categorias da loja do minigame | `overrides/config/...` | Arquivos de configuração editados |
 
@@ -20,10 +20,12 @@ O catálogo em `translation/source/` está coberto. A tradução combina lotes m
 
 ### Prism Launcher
 
-1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.0-ptbr.zip`.
-2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.0.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
+1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.1-ptbr.zip`.
+2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.1.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
-4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.0-ptbr**.
+4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.1-ptbr**.
+
+Para atualizar uma instância da versão 1.0.0, feche o jogo e abra **Editar → Mods** no Prism. Remova `pokeverie-ptbr-1.0.0.jar` e use **Adicionar arquivo** para instalar `pokeverie-ptbr-1.0.1.jar` da release.
 
 O perfil já inclui **English (US)** e o resource pack ativo. O complemento carrega os guias e os dados traduzidos automaticamente. Em um servidor dedicado, os textos dos treinadores e da loja dependem do complemento instalado também no servidor.
 
@@ -73,7 +75,7 @@ python3 tools/ptbr.py build --resource-only
 
 O `build` completo e o `export` usam o catálogo e os JARs em `.cache/` para reconstruir o datapack de treinadores. Em um checkout novo, rode `fetch` e `catalog` antes desses comandos. Use `sources` ao atualizar o catálogo de textos do modpack.
 
-`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.0-ptbr.zip`. O comando usa Java 21 e, na primeira execução, baixa o compilador e prepara as bibliotecas do NeoForge. O ZIP leva o complemento já compilado.
+`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.1-ptbr.zip`. O comando confere a estrutura dos guias com o manuscrito original no Pokéverie Core. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge e compilar o complemento incluído no ZIP.
 
 Use `validate --strict --complete` para verificar a cobertura antes de exportar. Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivos de tradução. O build grava uma única entrada para essa chave.
 

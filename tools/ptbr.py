@@ -441,9 +441,9 @@ def cmd_build(a):
 def cmd_export(a):
     """Gera o ZIP de instalação, com o complemento carregado pelo NeoForge."""
     if __package__:
-        from .build_launcher_addon import ADDON_NAME, NEOFORGE, build_files
+        from .build_launcher_addon import ADDON_NAME, ADDON_VERSION, NEOFORGE, build_files
     else:
-        from build_launcher_addon import ADDON_NAME, NEOFORGE, build_files
+        from build_launcher_addon import ADDON_NAME, ADDON_VERSION, NEOFORGE, build_files
 
     man = jload(os.path.join(ROOT, 'manifest.json'))
     if not any(loader['id'] == f'neoforge-{NEOFORGE}' for loader in man['minecraft']['modLoaders']):
@@ -473,7 +473,7 @@ def cmd_export(a):
                     if file['fileID'] not in bundled
                     or not (global_packs / bundled[file['fileID']]).is_file()]
     man['name'] = 'Pokéverie PT-BR'
-    man['version'] = str(man.get('version', '1.0.0')) + '-ptbr'
+    man['version'] = f'{ADDON_VERSION}-ptbr'
     out = root / 'dist' / f"Pokeverie-PTBR-{man['version']}.zip"
     out.parent.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=out.parent) as temporary:

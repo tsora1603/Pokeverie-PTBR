@@ -1,8 +1,11 @@
 """Compile the small NeoForge add-on included in the launcher export."""
 
 import hashlib
+from io import BytesIO
+from itertools import zip_longest
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 from tempfile import NamedTemporaryFile, TemporaryDirectory
@@ -11,7 +14,12 @@ from urllib.request import getproxies, urlopen
 from zipfile import ZipFile
 
 NEOFORGE = '21.1.268'
-ADDON_NAME = 'pokeverie-ptbr-1.0.0.jar'
+ADDON_VERSION = '1.0.1'
+ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
+CORE_FILE = '1841225__pokeverie-1.0.0.jar'
+MANUSCRIPT = 'assets/pokeverie/guide/gameplay_guides.md'
+GROUP = re.compile(r'<!--\s*group:\s*([^|]+?)\s*\|\s*(.+?)\s*-->')
+PAGE = re.compile(r'^####\s+(\d+)\s*\.\s*(.+?)\s*$')
 NEOFORGE_COORDINATE = f'net/neoforged/neoforge/{NEOFORGE}/neoforge-{NEOFORGE}'
 INSTALLER_URL = f'https://maven.neoforged.net/releases/{NEOFORGE_COORDINATE}-installer.jar'
 INSTALLER_SHA256 = '6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb5a80086c8ff'
@@ -60,8 +68,56 @@ def java_proxy_options():
     return options
 
 
+def guide_structure(manuscript):
+    """Record the delimiters and metadata the Pokéverie guide parser consumes."""
+    page_line = None
+    has_page_text = False
+    for line_number, line in enumerate(manuscript.decode('utf-8').splitlines(), 1):
+        if not line.strip():
+            continue
+        if line.startswith('#') or line.startswith(('<!-- category:', '<!-- group:')):
+            if page_line is not None and not has_page_text:
+                raise ValueError(f'Guia sem texto na página da linha {page_line}')
+            page_line = None
+        if line.startswith('####'):
+            match = PAGE.fullmatch(line)
+            if not match:
+                raise ValueError(f'Página de guia com título inválido na linha {line_number}: {line}')
+            page_line = line_number
+            has_page_text = False
+            yield line_number, ('page', match[1])
+        elif line.startswith('#'):
+            yield line_number, ('heading', line.split(maxsplit=1)[0])
+        elif line.startswith('<!--'):
+            group = GROUP.fullmatch(line)
+            yield line_number, ('group', group[1]) if group else ('metadata', line)
+        elif page_line is None and line.startswith('>'):
+            yield line_number, ('summary',)
+        elif page_line is not None:
+            has_page_text = True
+    if page_line is not None and not has_page_text:
+        raise ValueError(f'Guia sem texto na página da linha {page_line}')
+
+
+def validate_guides(core_jar, translated):
+    with ZipFile(core_jar) as wrapper, ZipFile(BytesIO(wrapper.read('pokeverie-core/core.jar'))) as core:
+        original_structure = list(guide_structure(core.read(MANUSCRIPT)))
+    translated_structure = list(guide_structure(translated))
+    missing = (None, None)
+    for (source_line, original), (translation_line, target) in zip_longest(
+        original_structure, translated_structure, fillvalue=missing
+    ):
+        if original != target:
+            raise ValueError(
+                f'Estrutura de guia alterada na linha {translation_line} do manuscrito traduzido '
+                f'(original na linha {source_line}): {original!r} → {target!r}'
+            )
+
+
 def build_files(root, cache, data_pack):
     source = root / 'launcher-addon'
+    guides = (root / 'translation/embedded/gameplay_guides.md').read_bytes()
+    validate_guides(cache.parent / 'mods' / CORE_FILE, guides)
     cache.mkdir(parents=True, exist_ok=True)
     compiler = cache / 'ecj.jar'
     verified_download(compiler, COMPILER_URL, COMPILER_SHA256)
@@ -95,9 +151,7 @@ def build_files(root, cache, data_pack):
         files.update({path.relative_to(classes).as_posix(): path.read_bytes()
                       for path in classes.rglob('*.class')})
 
-    files['assets/pokeverie_ptbr/guide/gameplay_guides.md'] = (
-        root / 'translation/embedded/gameplay_guides.md'
-    ).read_bytes()
+    files['assets/pokeverie_ptbr/guide/gameplay_guides.md'] = guides
     with ZipFile(data_pack) as archive:
         files.update({f'packs/translation_data/{entry}': archive.read(entry)
                       for entry in archive.namelist()})
