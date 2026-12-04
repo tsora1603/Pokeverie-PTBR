@@ -1,0 +1,260 @@
+{
+  "screen.cobblemon_party_extras.team_analyzer.button": {
+    "en": "Analyze"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.title": {
+    "en": "Team Analyzer"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.close_hint": {
+    "en": "Press ESC or click outside to close"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.overview.title": {
+    "en": "Team Overview"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.overview.description": {
+    "en": "Analyzes your team's types and active moves to calculate coverage, weaknesses, and resistances."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.overview.pokemon_count": {
+    "en": "Pokemon: %s/6"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.overview.types": {
+    "en": "Types:"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.pokemon.title": {
+    "en": "Pokemon Roles & Coverage"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.pokemon.none": {
+    "en": "No Pokemon summaries available"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.pokemon.hits_se": {
+    "en": "Hits SE:"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.pokemon.no_coverage": {
+    "en": "No damaging move coverage"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.roles.tank": {
+    "en": "Tank"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.roles.bulky_attacker": {
+    "en": "Bulky Attacker"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.roles.physical_sweeper": {
+    "en": "Physical Sweeper"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.roles.special_sweeper": {
+    "en": "Special Sweeper"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.roles.mixed_sweeper": {
+    "en": "Mixed Sweeper"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.roles.fast_attacker": {
+    "en": "Fast Attacker"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.roles.balanced": {
+    "en": "Balanced"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.coverage.title": {
+    "en": "Offensive Coverage"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.coverage.none": {
+    "en": "No super-effective coverage"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.coverage.hits_se": {
+    "en": "Hits SE:"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.coverage.missing": {
+    "en": "No SE vs:"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.weaknesses.title": {
+    "en": "Team Weaknesses"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.weaknesses.hover": {
+    "en": "(hover for details)"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.weaknesses.none": {
+    "en": "No major shared weaknesses!"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.weaknesses.count": {
+    "en": "%s (%s weak)"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.weaknesses.weak_label": {
+    "en": "weak"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.weaknesses.tooltip.title": {
+    "en": "Weak to %s:"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.resistances.title": {
+    "en": "Team Resistances & Immunities"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.resistances.immune": {
+    "en": "✦ Immune:"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.resistances.resist": {
+    "en": "▸ Resists:"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.resistances.none": {
+    "en": "No notable resistances"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.title": {
+    "en": "Suggestions"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.balanced": {
+    "en": "Your team looks well-balanced!"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.critical_weakness": {
+    "en": "Critical: %s Pokemon weak to %s!"
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.add_resist_type": {
+    "en": "→ Add a %s type to resist %s attacks."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.warning_weakness": {
+    "en": "Warning: %s Pokemon weak to %s."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.add_move_type": {
+    "en": "→ Teach a %s move for better coverage."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.add_type_for_resist": {
+    "en": "→ Add a %s type Pokemon to resist %s."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.missing_coverage": {
+    "en": "Your team lacks coverage against many types."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.no_immunities": {
+    "en": "Team has no type immunities."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.add_flying_ground": {
+    "en": "→ Add Flying (immune to Ground) or Ground (immune to Electric)."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.add_ghost_dark": {
+    "en": "→ Add Ghost (immune to Normal/Fighting) or Dark (immune to Psychic)."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.team_size": {
+    "en": "Team has only %s Pokemon."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.low_diversity": {
+    "en": "Low type diversity on team."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.type_overlap": {
+    "en": "Many Pokemon share the same types."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.add_dual_type": {
+    "en": "→ Consider adding a %s/%s type to cover weaknesses."
+  },
+  "screen.cobblemon_party_extras.team_analyzer.suggestions.no_pokemon": {
+    "en": "No Pokemon in party!"
+  },
+  "tooltip.cobblemon_party_extras.type_matchups.title": {
+    "en": "Type Matchups"
+  },
+  "tooltip.cobblemon_party_extras.type_matchups.x4_weak": {
+    "en": "x4"
+  },
+  "tooltip.cobblemon_party_extras.type_matchups.x2_weak": {
+    "en": "x2"
+  },
+  "tooltip.cobblemon_party_extras.type_matchups.x2_resist": {
+    "en": "x½"
+  },
+  "tooltip.cobblemon_party_extras.type_matchups.x4_resist": {
+    "en": "x¼"
+  },
+  "tooltip.cobblemon_party_extras.type_matchups.immune": {
+    "en": "x0"
+  },
+  "tooltip.cobblemon_party_extras.ability.hidden": {
+    "en": "Hidden Ability:"
+  },
+  "tooltip.cobblemon_party_extras.ability.regular": {
+    "en": "Regular Abilities:"
+  },
+  "tooltip.cobblemon_party_extras.move.power": {
+    "en": "⚔ Power:"
+  },
+  "tooltip.cobblemon_party_extras.move.accuracy": {
+    "en": "◎ Accuracy:"
+  },
+  "tooltip.cobblemon_party_extras.move.effect": {
+    "en": "✦ Effect:"
+  },
+  "tooltip.cobblemon_party_extras.species.legendary": {
+    "en": "Legendary Pokémon"
+  },
+  "tooltip.cobblemon_party_extras.species.mythical": {
+    "en": "Mythical Pokémon"
+  },
+  "tooltip.cobblemon_party_extras.species.ultra_beast": {
+    "en": "Ultra Beast"
+  },
+  "tooltip.cobblemon_party_extras.species.paradox": {
+    "en": "Paradox Pokémon"
+  },
+  "tooltip.cobblemon_party_extras.species.pseudo_legendary": {
+    "en": "Pseudo-Legendary"
+  },
+  "tooltip.cobblemon_party_extras.species.fossil": {
+    "en": "Fossil Pokémon"
+  },
+  "tooltip.cobblemon_party_extras.species.baby": {
+    "en": "Baby Pokémon"
+  },
+  "tooltip.cobblemon_party_extras.species.alolan_form": {
+    "en": "Alolan Form"
+  },
+  "tooltip.cobblemon_party_extras.species.galarian_form": {
+    "en": "Galarian Form"
+  },
+  "tooltip.cobblemon_party_extras.species.hisuian_form": {
+    "en": "Hisuian Form"
+  },
+  "tooltip.cobblemon_party_extras.species.paldean_form": {
+    "en": "Paldean Form"
+  },
+  "tooltip.cobblemon_party_extras.species.mega": {
+    "en": "Mega Evolution"
+  },
+  "tooltip.cobblemon_party_extras.species.primal": {
+    "en": "Primal Reversion"
+  },
+  "tooltip.cobblemon_party_extras.species.gmax": {
+    "en": "Gigantamax Form"
+  },
+  "tooltip.cobblemon_party_extras.species.generation": {
+    "en": "Generation %s"
+  },
+  "tooltip.cobblemon_party_extras.species.generation_legends": {
+    "en": "Generation %s (Legends)"
+  },
+  "tooltip.cobblemon_party_extras.species.generation_lets_go": {
+    "en": "Generation %s (Let's Go)"
+  },
+  "screen.cobblemon_party_extras.presets.title": {
+    "en": "Party Preset"
+  },
+  "screen.cobblemon_party_extras.presets.save": {
+    "en": "Save"
+  },
+  "screen.cobblemon_party_extras.presets.load": {
+    "en": "Load"
+  },
+  "message.cobblemon_party_extras.preset.saved": {
+    "en": "Saved preset %s."
+  },
+  "message.cobblemon_party_extras.preset.missing": {
+    "en": "No saved data for preset %s."
+  },
+  "message.cobblemon_party_extras.preset.loaded": {
+    "en": "Loaded preset %s."
+  },
+  "message.cobblemon_party_extras.preset.load_missing_pokemon": {
+    "en": "Cannot load preset. Pokemon in slot(s) %s are no longer in your party/PC."
+  },
+  "message.cobblemon_party_extras.preset.loaded_recreated": {
+    "en": "Loaded preset with %s recreated Pokemon (not found in PC)."
+  },
+  "message.cobblemon_party_extras.preset.pc_full": {
+    "en": "Not enough PC space to move your current party (%s more slots needed)."
+  },
+  "message.cobblemon_party_extras.preset.load_failed": {
+    "en": "Failed to load party preset."
+  }
+}

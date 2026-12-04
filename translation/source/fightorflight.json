@@ -1,0 +1,68 @@
+{
+  "client.fightorflight.hud.change_move": {
+    "en": "%s switched to:\n%s"
+  },
+  "item.fightorflight.pokestaff.desc1": {
+    "en": "Mode: "
+  },
+  "item.fightorflight.pokestaff.desc2": {
+    "en": "Move slot: %d"
+  },
+  "item.fightorflight.pokestaff.desc3": {
+    "en": "Command Mode: %s"
+  },
+  "item.fightorflight.pokestaff.mode.send": {
+    "en": "Send command to your Pokémon"
+  },
+  "item.fightorflight.pokestaff.mode.selectmoveslot": {
+    "en": "Select move slot"
+  },
+  "item.fightorflight.pokestaff.mode.selectcommand": {
+    "en": "Choose the command mode of this staff"
+  },
+  "item.fightorflight.pokestaff.command.move_attack": {
+    "en": "Move Attack"
+  },
+  "item.fightorflight.pokestaff.command.move": {
+    "en": "Move"
+  },
+  "item.fightorflight.pokestaff.command.stay": {
+    "en": "Hold Position"
+  },
+  "item.fightorflight.pokestaff.command.attack_target": {
+    "en": "Attack Target"
+  },
+  "item.fightorflight.pokestaff.command.attack_position": {
+    "en": "Attack Position(W.I.P.)"
+  },
+  "item.fightorflight.pokestaff.command.auto_battle": {
+    "en": "Auto Battle"
+  },
+  "item.fightorflight.pokestaff.command.no_cmd": {
+    "en": "No Command"
+  },
+  "item.fightorflight.pokestaff.command.clear_cmd": {
+    "en": "Clear All Command"
+  },
+  "item.fightorflight.pokestaff.move": {
+    "en": "[ %s ] Selected move: %s"
+  },
+  "item.fightorflight.pokestaff.move.failed.choice_item": {
+    "en": "[ %s ] Current held item only allows the use of a single move."
+  },
+  "item.fightorflight.pokestaff.move.failed.busy": {
+    "en": "[ %s ] is using a move. You can't change its move now."
+  },
+  "item.fightorflight.pokestaff.command": {
+    "en": "[ %s ] Selected Command: %s"
+  },
+  "item.fightorflight.oran_lucky_egg.tooltip": {
+    "en": "Increases the amount of experience earned by the holder after defeating without a battle. The amount is the same as the Lucky Egg"
+  },
+  "fightorflight.behaviour.fights_range.name": {
+    "en": "Range Attack(FOF)"
+  },
+  "fightorflight.behaviour.fights_range.desc": {
+    "en": "Range attack behaviour from FOF, please don't apply this behaviour manually."
+  }
+}

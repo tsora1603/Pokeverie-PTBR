@@ -1,0 +1,269 @@
+{
+  "cobblemonpcplus.terminal.filterLabel": {
+    "en": "Filter:"
+  },
+  "cobblemonpcplus.terminal.sortLabel": {
+    "en": "Sort:"
+  },
+  "cobblemonpcplus.terminal.markFavorites": {
+    "en": "Mark Favorites"
+  },
+  "cobblemonpcplus.terminal.markFavorites.tooltip": {
+    "en": "Click Pokémon to favorite them"
+  },
+  "cobblemonpcplus.terminal.viewList": {
+    "en": "View: List"
+  },
+  "cobblemonpcplus.terminal.viewBox": {
+    "en": "View: Box"
+  },
+  "cobblemonpcplus.terminal.hideFilters": {
+    "en": "Hide Filters"
+  },
+  "cobblemonpcplus.terminal.showFilters": {
+    "en": "Show Filters"
+  },
+  "cobblemonpcplus.filter.type": {
+    "en": "Type"
+  },
+  "cobblemonpcplus.filter.gender": {
+    "en": "Gender"
+  },
+  "cobblemonpcplus.filter.level": {
+    "en": "Level"
+  },
+  "cobblemonpcplus.filter.shiny": {
+    "en": "Shiny"
+  },
+  "cobblemonpcplus.filter.nature": {
+    "en": "Nature"
+  },
+  "cobblemonpcplus.filter.ability": {
+    "en": "Ability"
+  },
+  "cobblemonpcplus.filter.takesNone": {
+    "en": "Takes 0×"
+  },
+  "cobblemonpcplus.filter.takesNone.tooltip": {
+    "en": "Immune: the chosen type has no effect at all"
+  },
+  "cobblemonpcplus.filter.takesHalfOrLess": {
+    "en": "Takes 0.5× or less"
+  },
+  "cobblemonpcplus.filter.takesHalfOrLess.tooltip": {
+    "en": "The chosen type is not very effective; includes 0.25× and immunities"
+  },
+  "cobblemonpcplus.filter.takesFull": {
+    "en": "Takes 1×"
+  },
+  "cobblemonpcplus.filter.takesFull.tooltip": {
+    "en": "Full damage: neither resisted nor super effective"
+  },
+  "cobblemonpcplus.filter.takesFullOrLess": {
+    "en": "Takes 1× or less"
+  },
+  "cobblemonpcplus.filter.takesFullOrLess.tooltip": {
+    "en": "Anything the chosen type is never super effective against"
+  },
+  "cobblemonpcplus.filter.takesDoubleOrMore": {
+    "en": "Takes 2× or more"
+  },
+  "cobblemonpcplus.filter.takesDoubleOrMore.tooltip": {
+    "en": "The chosen type is super effective; includes 4× weaknesses"
+  },
+  "cobblemonpcplus.filter.ivTotal": {
+    "en": "IV total"
+  },
+  "cobblemonpcplus.filter.ivOf": {
+    "en": "%s IV"
+  },
+  "cobblemonpcplus.filter.evTotal": {
+    "en": "EV total"
+  },
+  "cobblemonpcplus.filter.evOf": {
+    "en": "%s EV"
+  },
+  "cobblemonpcplus.filter.statTotal": {
+    "en": "Stat total"
+  },
+  "cobblemonpcplus.filter.statOf": {
+    "en": "%s stat"
+  },
+  "cobblemonpcplus.filter.bucket.perfect": {
+    "en": "Perfect"
+  },
+  "cobblemonpcplus.filter.bucket.untrained": {
+    "en": "Untrained"
+  },
+  "cobblemonpcplus.filter.bucket.maxed": {
+    "en": "Maxed"
+  },
+  "cobblemonpcplus.filter.bucket.fullyTrained": {
+    "en": "Fully trained"
+  },
+  "cobblemonpcplus.filter.any": {
+    "en": "Any"
+  },
+  "cobblemonpcplus.filter.or": {
+    "en": "or"
+  },
+  "cobblemonpcplus.filter.and": {
+    "en": "and"
+  },
+  "cobblemonpcplus.filter.matchAll": {
+    "en": "AND"
+  },
+  "cobblemonpcplus.filter.matchAny": {
+    "en": "OR"
+  },
+  "cobblemonpcplus.filter.matchAll.tooltip": {
+    "en": "Match every type you pick for type effectiveness"
+  },
+  "cobblemonpcplus.filter.matchAny.tooltip": {
+    "en": "Match any type you pick for type effectiveness"
+  },
+  "cobblemonpcplus.filter.yes": {
+    "en": "Yes"
+  },
+  "cobblemonpcplus.filter.no": {
+    "en": "No"
+  },
+  "cobblemonpcplus.filter.allPokemon": {
+    "en": "All Pokémon"
+  },
+  "cobblemonpcplus.filter.favoritesOnly": {
+    "en": "Favorites only"
+  },
+  "cobblemonpcplus.gender.male": {
+    "en": "Male"
+  },
+  "cobblemonpcplus.gender.female": {
+    "en": "Female"
+  },
+  "cobblemonpcplus.gender.genderless": {
+    "en": "Genderless"
+  },
+  "cobblemonpcplus.sort.none": {
+    "en": "None"
+  },
+  "cobblemonpcplus.sort.none.tooltip": {
+    "en": "No sorting (box order)"
+  },
+  "cobblemonpcplus.sort.level": {
+    "en": "Level"
+  },
+  "cobblemonpcplus.sort.level.tooltip": {
+    "en": "Sort by level (click again to flip)"
+  },
+  "cobblemonpcplus.sort.dex": {
+    "en": "Pokédex"
+  },
+  "cobblemonpcplus.sort.dex.tooltip": {
+    "en": "Sort by Pokédex # (click again to flip)"
+  },
+  "cobblemonpcplus.sort.stat.tooltip": {
+    "en": "Sort by %s (click again to flip)"
+  },
+  "cobblemonpcplus.sort.favoritesFirst": {
+    "en": "Favorites First"
+  },
+  "cobblemonpcplus.sort.favoritesFirst.tooltip": {
+    "en": "Pin favorites to the top"
+  },
+  "cobblemonpcplus.sort.locked.tooltip": {
+    "en": "Switch to List view to sort"
+  },
+  "cobblemonpcplus.button.clear": {
+    "en": "Clear"
+  },
+  "cobblemonpcplus.button.clear.tooltip": {
+    "en": "Clear all filters and sorting"
+  },
+  "cobblemonpcplus.button.clear.disabledTooltip": {
+    "en": "No filters or sorting to clear"
+  },
+  "cobblemonpcplus.catalog.title": {
+    "en": "Filters"
+  },
+  "cobblemonpcplus.catalog.heading": {
+    "en": "Filter Catalog"
+  },
+  "cobblemonpcplus.catalog.section.filters": {
+    "en": "Filters"
+  },
+  "cobblemonpcplus.catalog.section.typeEffectiveness": {
+    "en": "Type effectiveness"
+  },
+  "cobblemonpcplus.catalog.section.stats": {
+    "en": "Stats"
+  },
+  "cobblemonpcplus.catalog.section.sort": {
+    "en": "Sort"
+  },
+  "cobblemonpcplus.catalog.section.sortBy": {
+    "en": "Sort by %s"
+  },
+  "cobblemonpcplus.catalog.section.filterBy": {
+    "en": "Filter by %s"
+  },
+  "cobblemonpcplus.catalog.sortNone": {
+    "en": "No sorting"
+  },
+  "cobblemonpcplus.catalog.sortAscending": {
+    "en": "Ascending"
+  },
+  "cobblemonpcplus.catalog.sortDescending": {
+    "en": "Descending"
+  },
+  "cobblemonpcplus.catalog.on": {
+    "en": "On"
+  },
+  "cobblemonpcplus.catalog.off": {
+    "en": "Off"
+  },
+  "cobblemonpcplus.catalog.favorites": {
+    "en": "Favorites"
+  },
+  "cobblemonpcplus.catalog.pinTooltip": {
+    "en": "Pin to the terminal"
+  },
+  "cobblemonpcplus.catalog.unpinTooltip": {
+    "en": "Remove from the terminal"
+  },
+  "cobblemonpcplus.catalog.pinSectionTooltip": {
+    "en": "Pin this whole section to the terminal"
+  },
+  "cobblemonpcplus.catalog.unpinSectionTooltip": {
+    "en": "Remove this whole section from the terminal"
+  },
+  "cobblemonpcplus.catalog.clearConfirm": {
+    "en": "Click again to clear"
+  },
+  "cobblemonpcplus.catalog.openTooltip": {
+    "en": "Open its options"
+  },
+  "cobblemonpcplus.catalog.sortTooltip": {
+    "en": "Use this sort"
+  },
+  "cobblemonpcplus.catalog.sortListOnlyTooltip": {
+    "en": "Sorting only works in List view"
+  },
+  "cobblemonpcplus.catalog.searchHint": {
+    "en": "Type to search…"
+  },
+  "cobblemonpcplus.catalog.rangeHint": {
+    "en": "Custom range, e.g. 20-45"
+  },
+  "cobblemonpcplus.catalog.drillHint": {
+    "en": "Click an option to choose it"
+  },
+  "cobblemonpcplus.catalog.drillHintMulti": {
+    "en": "Click to pick one · Shift+click to pick more"
+  },
+  "cobblemonpcplus.header.list": {
+    "en": "List"
+  },
+  "cobblemonpcplus.favoriteStar.tooltip": {
+    "en": "Click to favorite this Pokémon — or use Favorite mode to mark them in the grid"
+  }
+}

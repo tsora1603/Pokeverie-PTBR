@@ -1,0 +1,332 @@
+{
+  "container.cobblemon_incubator.egg_incubator": {
+    "en": "Egg Incubator"
+  },
+  "item.cobblemon_incubator.speed_upgrade.description": {
+    "en": "Multiplies the incubator speed by %sx."
+  },
+  "item.cobblemon_incubator.upgrade.disabled": {
+    "en": "This upgrade is disabled in the server config."
+  },
+  "item.cobblemon_incubator.pc_upgrade.description": {
+    "en": "Sends hatched Pokemon directly to the linked PC."
+  },
+  "item.cobblemon_incubator.filter_upgrade.description": {
+    "en": "Filters eggs by species, Nature, Ability, and IVs."
+  },
+  "item.cobblemon_incubator.analyse_upgrade.description": {
+    "en": "Disables incubation. With Filter Upgrade, routes matched eggs to an adjacent Gene Fusion Machine."
+  },
+  "item.cobblemon_incubator.breeding_scanner.description": {
+    "en": "Use on a Pasture Block to preview every possible Cobbreeding egg."
+  },
+  "item.cobblemon_incubator.filter_upgrade.empty": {
+    "en": "No filter criteria configured"
+  },
+  "item.cobblemon_incubator.filter_upgrade.reject": {
+    "en": "Rejected eggs: %s"
+  },
+  "item.cobblemon_incubator.pc_upgrade.bound": {
+    "en": "PC Upgrade bound to %s"
+  },
+  "item.cobblemon_incubator.pc_upgrade.owner": {
+    "en": "Owner: %s"
+  },
+  "item.cobblemon_incubator.pc_upgrade.unbound": {
+    "en": "Right-click to bind this upgrade"
+  },
+  "message.cobblemon_incubator.sent_to_pc": {
+    "en": "%s hatched and was automatically sent to your PC!"
+  },
+  "message.cobblemon_incubator.pc_full": {
+    "en": "Your PC is full. The ready egg was moved to the output slot."
+  },
+  "message.cobblemon_incubator.breeding_scanner.use_on_pasture": {
+    "en": "Use the Breeding Scanner on a Pasture Block."
+  },
+  "message.cobblemon_incubator.breeding_scanner.no_pasture": {
+    "en": "Could not read that Pasture Block."
+  },
+  "message.cobblemon_incubator.breeding_scanner.error": {
+    "en": "An error occurred while scanning that pasture."
+  },
+  "message.cobblemon_incubator.breeding_scanner.no_cobbreeding": {
+    "en": "Cobbreeding is not loaded, so egg previews are unavailable."
+  },
+  "message.cobblemon_incubator.breeding_scanner.not_enough_pokemon": {
+    "en": "This pasture needs at least two Pokemon."
+  },
+  "message.cobblemon_incubator.breeding_scanner.none": {
+    "en": "No possible Cobbreeding eggs found in this pasture."
+  },
+  "message.cobblemon_incubator.breeding_scanner.header": {
+    "en": "Possible eggs: %s species/forms from %s parent pairs"
+  },
+  "message.cobblemon_incubator.breeding_scanner.egg": {
+    "en": "Egg: %s (%s pair(s))"
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.ivs": {
+    "en": "Individual Values. These are the inherited stat genes used by Cobblemon."
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.inherited_ivs": {
+    "en": "Cobbreeding inherits 3 IVs from the parents, or 5 if either parent holds a Destiny Knot."
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.f_m": {
+    "en": "Father/Mother values for each stat. Example: HP 11/3 means father HP IV 11 and mother HP IV 3."
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.nature": {
+    "en": "Nature changes stat growth. Without an Everstone, the egg nature is random."
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.everstone": {
+    "en": "If a parent holds an Everstone, Cobbreeding can inherit that parent's Nature."
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.ability": {
+    "en": "Ability inheritance uses the mother, or the non-Ditto parent. Normal abilities have an 80% inheritance chance; hidden abilities use 60%."
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.ball": {
+    "en": "The egg usually inherits the mother's ball. Same-species parents can pass either ball; Ditto pairs use the non-Ditto parent."
+  },
+  "tooltip.cobblemon_incubator.breeding_scanner.egg_moves": {
+    "en": "Moves the child can hatch with if either parent knows or can access them."
+  },
+  "tooltip.cobblemon_incubator.nature": {
+    "en": "Nature: %s"
+  },
+  "tooltip.cobblemon_incubator.ability": {
+    "en": "Ability: %s"
+  },
+  "tooltip.cobblemon_incubator.ivs": {
+    "en": "IVs: HP %s | Atk %s | Def %s | SpA %s | SpD %s | Spe %s"
+  },
+  "tooltip.cobblemon_incubator.ivs_unknown": {
+    "en": "Unknown IVs"
+  },
+  "container.cobblemon_incubator.gene_fusion": {
+    "en": "Gene Fusion"
+  },
+  "item.cobblemon_incubator.stem_cell_syringe.description": {
+    "en": "Absorbs cells from defeated wild Pokemon per type. Used to power the Gene Fusion Machine."
+  },
+  "item.cobblemon_incubator.stem_cell_syringe.empty": {
+    "en": "No cells stored"
+  },
+  "gui.cobblemon_incubator.gene_fusion.fuse": {
+    "en": "Fuse"
+  },
+  "gui.cobblemon_incubator.gene_fusion.fuse.tooltip": {
+    "en": "Combine eggs into a single egg with the best stats"
+  },
+  "item.cobblemon_incubator.gene_fusion.disabled": {
+    "en": "Gene Fusion is disabled in the server config."
+  },
+  "gui.cobblemon_incubator.filter.clear.tooltip": {
+    "en": "Clear all filter criteria"
+  },
+  "gui.cobblemon_incubator.filter.reject.tooltip": {
+    "en": "Action for rejected eggs:\nOutput = place in output slot\nDelete = destroy the egg"
+  },
+  "gui.cobblemon_incubator.filter.species.tooltip": {
+    "en": "Filter eggs by Pokemon species.\n'Use Egg' reads from the egg in the input slot."
+  },
+  "gui.cobblemon_incubator.filter.nature.tooltip": {
+    "en": "Filter eggs by Nature.\nAffects stat growth."
+  },
+  "gui.cobblemon_incubator.filter.ability.tooltip": {
+    "en": "Filter eggs by Ability."
+  },
+  "gui.cobblemon_incubator.filter.gender.tooltip": {
+    "en": "Filter eggs by Gender.\nSome species have gender variants."
+  },
+  "gui.cobblemon_incubator.filter.min_perfect_ivs.tooltip": {
+    "en": "Minimum number of perfect (31) IVs.\nSet to None to disable."
+  },
+  "gui.cobblemon_incubator.filter.iv_prev.tooltip": {
+    "en": "Previous IV stat"
+  },
+  "gui.cobblemon_incubator.filter.iv_next.tooltip": {
+    "en": "Next IV stat"
+  },
+  "gui.cobblemon_incubator.filter.iv_operator.tooltip": {
+    "en": "Comparison operator:\n>= at least\n<= at most\n= exactly"
+  },
+  "gui.cobblemon_incubator.filter.iv_decrease.tooltip": {
+    "en": "Decrease IV value"
+  },
+  "gui.cobblemon_incubator.filter.iv_increase.tooltip": {
+    "en": "Increase IV value"
+  },
+  "gui.cobblemon_incubator.filter.iv_clear.tooltip": {
+    "en": "Remove this IV rule"
+  },
+  "gui.cobblemon_incubator.filter.title": {
+    "en": "Filter"
+  },
+  "gui.cobblemon_incubator.no_egg": {
+    "en": "No Egg"
+  },
+  "gui.cobblemon_incubator.no_upgrade": {
+    "en": "No upgrade"
+  },
+  "gui.cobblemon_incubator.ivs_unknown": {
+    "en": "IVs unknown"
+  },
+  "gui.cobblemon_incubator.label.species": {
+    "en": "Species"
+  },
+  "gui.cobblemon_incubator.label.nature": {
+    "en": "Nature"
+  },
+  "gui.cobblemon_incubator.label.ability": {
+    "en": "Ability"
+  },
+  "gui.cobblemon_incubator.search_hint": {
+    "en": "Search %s"
+  },
+  "gui.cobblemon_incubator.value.any": {
+    "en": "Any"
+  },
+  "gui.cobblemon_incubator.value.none": {
+    "en": "None"
+  },
+  "gui.cobblemon_incubator.value.unknown": {
+    "en": "Unknown"
+  },
+  "gui.cobblemon_incubator.gender.male": {
+    "en": "Male"
+  },
+  "gui.cobblemon_incubator.gender.female": {
+    "en": "Female"
+  },
+  "gui.cobblemon_incubator.gender.genderless": {
+    "en": "Genderless"
+  },
+  "gui.cobblemon_incubator.gender.male_short": {
+    "en": "MAL"
+  },
+  "gui.cobblemon_incubator.gender.female_short": {
+    "en": "FEM"
+  },
+  "gui.cobblemon_incubator.gender.genderless_short": {
+    "en": "GEN"
+  },
+  "gui.cobblemon_incubator.filter.clear": {
+    "en": "Clear"
+  },
+  "gui.cobblemon_incubator.filter.species.value": {
+    "en": "Species: %s"
+  },
+  "gui.cobblemon_incubator.filter.species.use_egg": {
+    "en": "Use Egg"
+  },
+  "gui.cobblemon_incubator.filter.nature.value": {
+    "en": "Nature: %s"
+  },
+  "gui.cobblemon_incubator.filter.ability.value": {
+    "en": "Ability: %s"
+  },
+  "gui.cobblemon_incubator.filter.gender.value": {
+    "en": "Gender: %s"
+  },
+  "gui.cobblemon_incubator.filter.min_perfect_ivs.value": {
+    "en": "Min Pf. IVs: %s"
+  },
+  "gui.cobblemon_incubator.filter.reject.output": {
+    "en": "Output"
+  },
+  "gui.cobblemon_incubator.filter.reject.delete": {
+    "en": "Delete"
+  },
+  "item.cobblemon_incubator.filter_upgrade.summary.species": {
+    "en": "Species %s"
+  },
+  "item.cobblemon_incubator.filter_upgrade.summary.nature": {
+    "en": "Nature %s"
+  },
+  "item.cobblemon_incubator.filter_upgrade.summary.ability": {
+    "en": "Ability %s"
+  },
+  "item.cobblemon_incubator.filter_upgrade.summary.gender": {
+    "en": "Gender %s"
+  },
+  "item.cobblemon_incubator.filter_upgrade.summary.min_perfect_ivs": {
+    "en": "Min %s perfect IVs"
+  },
+  "item.cobblemon_incubator.stem_cell_syringe.charge_line": {
+    "en": "%s: %s / %s"
+  },
+  "tooltip.cobblemon_incubator.unknown_pokemon": {
+    "en": "Pokemon"
+  },
+  "item.cobblemon_incubator.egg_pouch.count": {
+    "en": "Stored Eggs: %s"
+  },
+  "item.cobblemon_incubator.advanced_egg_pouch.scanner_badge": {
+    "en": "Built-in Scanner"
+  },
+  "container.cobblemon_incubator.egg_pouch": {
+    "en": "Egg Pouch"
+  },
+  "container.cobblemon_incubator.egg_pouch.title": {
+    "en": "Pouch"
+  },
+  "gui.cobblemon_incubator.pouch.search": {
+    "en": "Search"
+  },
+  "gui.cobblemon_incubator.pouch.search_hint": {
+    "en": "Species..."
+  },
+  "gui.cobblemon_incubator.pouch.search_advanced_hint": {
+    "en": "Filter..."
+  },
+  "gui.cobblemon_incubator.pouch.search_tooltip": {
+    "en": "Search eggs by species name"
+  },
+  "gui.cobblemon_incubator.pouch.search_advanced_tooltip": {
+    "en": "Search filters:\nt:<type> (e.g. t:water)\na:<ability> (e.g. a:blaze)\nn:<nature> (e.g. n:jolly)\ng:<gender> (e.g. g:female)\niv:<stat>=<val> (e.g. iv:spe=31)\n5iv / 6iv (min perfect IVs)\nshiny / !shiny"
+  },
+  "gui.cobblemon_incubator.pouch.deposit": {
+    "en": "Deposit"
+  },
+  "gui.cobblemon_incubator.pouch.deposit.tooltip": {
+    "en": "Deposit all eggs from inventory"
+  },
+  "gui.cobblemon_incubator.pouch.types": {
+    "en": "Types"
+  },
+  "gui.cobblemon_incubator.pouch.timer": {
+    "en": "Hatch timer: %s steps"
+  },
+  "gui.cobblemon_incubator.pouch.guide.title": {
+    "en": "Advanced Search Guide"
+  },
+  "gui.cobblemon_incubator.pouch.guide.subtitle": {
+    "en": "Combine filters separated by spaces:"
+  },
+  "gui.cobblemon_incubator.pouch.guide.species": {
+    "en": "• Species: Pokemon name (e.g. pikachu, eevee)"
+  },
+  "gui.cobblemon_incubator.pouch.guide.type": {
+    "en": "• Type (t:): t:fire, t:water, t:dragon, t:fairy"
+  },
+  "gui.cobblemon_incubator.pouch.guide.ability": {
+    "en": "• Ability (a:): a:blaze, a:intimidate"
+  },
+  "gui.cobblemon_incubator.pouch.guide.nature": {
+    "en": "• Nature (n:): n:jolly, n:adamant, n:modest"
+  },
+  "gui.cobblemon_incubator.pouch.guide.gender": {
+    "en": "• Gender (g:): g:male, g:female, g:genderless"
+  },
+  "gui.cobblemon_incubator.pouch.guide.ivs_min": {
+    "en": "• Perfect IVs: 5iv, 6iv or iv>=5"
+  },
+  "gui.cobblemon_incubator.pouch.guide.ivs_stat": {
+    "en": "• Specific IV: iv:spe=31, iv:atk<=0, iv:hp>=30"
+  },
+  "gui.cobblemon_incubator.pouch.guide.shiny": {
+    "en": "• Shiny: shiny or !shiny"
+  },
+  "gui.cobblemon_incubator.pouch.guide.example": {
+    "en": "Example: charmander t:fire 5iv shiny"
+  }
+}

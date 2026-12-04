@@ -1,0 +1,452 @@
+{
+  "advancement.cobblemonraiddens.great_friend.title": {
+    "en": "The Great Friend"
+  },
+  "advancement.cobblemonraiddens.great_friend.description": {
+    "en": "Use one of each Cheer."
+  },
+  "advancement.cobblemonraiddens.join_raid.title": {
+    "en": "Cobblemon Raid Dens"
+  },
+  "advancement.cobblemonraiddens.join_raid.description": {
+    "en": "Join your first raid."
+  },
+  "advancement.cobblemonraiddens.raid_adventure.title": {
+    "en": "I'm Going on an Adventure!"
+  },
+  "advancement.cobblemonraiddens.raid_adventure.description": {
+    "en": "Complete a raid adventure."
+  },
+  "advancement.cobblemonraiddens.raid_dynamax.title": {
+    "en": "A Dynamax Adventure"
+  },
+  "advancement.cobblemonraiddens.raid_dynamax.description": {
+    "en": "Defeat a dynamax raid."
+  },
+  "advancement.cobblemonraiddens.raid_mega.title": {
+    "en": "Overflowing With Power"
+  },
+  "advancement.cobblemonraiddens.raid_mega.description": {
+    "en": "Defeat a mega raid."
+  },
+  "advancement.cobblemonraiddens.raid_shard_charge.title": {
+    "en": "Now You're Thinking With Raid Dens"
+  },
+  "advancement.cobblemonraiddens.raid_shard_charge.description": {
+    "en": "Fully charge a Raid Shard."
+  },
+  "advancement.cobblemonraiddens.raid_shiny.title": {
+    "en": "A Sparkling Success"
+  },
+  "advancement.cobblemonraiddens.raid_shiny.description": {
+    "en": "Receive a shiny from a raid."
+  },
+  "advancement.cobblemonraiddens.raid_tera.title": {
+    "en": "The Treasure of Area Zero"
+  },
+  "advancement.cobblemonraiddens.raid_tera.description": {
+    "en": "Defeat a tera raid."
+  },
+  "advancement.cobblemonraiddens.tier_one.title": {
+    "en": "First Steps"
+  },
+  "advancement.cobblemonraiddens.tier_one.description": {
+    "en": "Defeat a tier one raid."
+  },
+  "advancement.cobblemonraiddens.tier_two.title": {
+    "en": "Raid Buddy"
+  },
+  "advancement.cobblemonraiddens.tier_two.description": {
+    "en": "Defeat a tier two raid."
+  },
+  "advancement.cobblemonraiddens.tier_three.title": {
+    "en": "A Formidable Foe"
+  },
+  "advancement.cobblemonraiddens.tier_three.description": {
+    "en": "Defeat a tier three raid."
+  },
+  "advancement.cobblemonraiddens.tier_four.title": {
+    "en": "Raid Veteran"
+  },
+  "advancement.cobblemonraiddens.tier_four.description": {
+    "en": "Defeat a tier four raid."
+  },
+  "advancement.cobblemonraiddens.tier_five.title": {
+    "en": "Raid Master"
+  },
+  "advancement.cobblemonraiddens.tier_five.description": {
+    "en": "Defeat a tier five raid."
+  },
+  "advancement.cobblemonraiddens.tier_six.title": {
+    "en": "Even Further Beyond"
+  },
+  "advancement.cobblemonraiddens.tier_six.description": {
+    "en": "Defeat a tier six raid."
+  },
+  "advancement.cobblemonraiddens.tier_seven.title": {
+    "en": "The Mightiest"
+  },
+  "advancement.cobblemonraiddens.tier_seven.description": {
+    "en": "Defeat a tier seven raid."
+  },
+  "battle.cobblemonraiddens.cheer.cannot": {
+    "en": "You have no more cheers left."
+  },
+  "battle.cobblemonraiddens.cheer.cheer_attack": {
+    "en": "%1$s cheered with \"Go All Out\"!"
+  },
+  "battle.cobblemonraiddens.cheer.cheer_defense": {
+    "en": "%1$s cheered with \"Hang tough\"!"
+  },
+  "battle.cobblemonraiddens.cheer.cheer_heal": {
+    "en": "%1$s cheered with \"Heal up\"!"
+  },
+  "battle.cobblemonraiddens.log.used_move": {
+    "en": "%1$s used %2$s!"
+  },
+  "battle.cobblemonraiddens.player_join": {
+    "en": "%1$s has joined the raid!"
+  },
+  "battle.cobblemonraiddens.raid_energy": {
+    "en": "A burst of energy was released from %1$s!"
+  },
+  "battle.cobblemonraiddens.reset.boss": {
+    "en": "%1$s cleared its own negative effects!"
+  },
+  "battle.cobblemonraiddens.reset.player": {
+    "en": "%1$s cleared your positive stat changes!"
+  },
+  "category.cobblemonraiddens.raid_dens": {
+    "en": "Raid Dens"
+  },
+  "cobblemon.battle.heal.bagitemcheerheal": {
+    "en": "%1$s restored HP from the Heal Cheer!"
+  },
+  "cobblemon.battle.start.dragoncheer": {
+    "en": "%1$s is getting pumped!"
+  },
+  "cobblemon.ui.status.shield": {
+    "en": "SHD"
+  },
+  "cobblemonraiddens.status.shield.apply": {
+    "en": "Energy has begun to gather around %1$s!"
+  },
+  "cobblemonraiddens.status.shield.cure": {
+    "en": "%1$s succumbed to the onslaught and broke its stance!"
+  },
+  "error.cobblemonraiddens.command_blacklist": {
+    "en": "You cannot use that command in a raid."
+  },
+  "error.cobblemonraiddens.dimension_exist": {
+    "en": "You are already hosting another raid. If this is an error, use /crd refresh or contact an admin."
+  },
+  "error.cobblemonraiddens.invalid_dimension": {
+    "en": "Invalid dimension."
+  },
+  "error.cobblemonraiddens.missing_boss_for_tier": {
+    "en": "No raid bosses for that tier could be found. Rolling random tier."
+  },
+  "error.cobblemonraiddens.players_in_dimension": {
+    "en": "There are still players in that dimension."
+  },
+  "error.cobblemonraiddens.player_in_raid": {
+    "en": "You cannot refresh a player that's in the middle of a raid."
+  },
+  "error.cobblemonraiddens.raid_boss_not_found": {
+    "en": "Failed to build raid pouch due to missing raid boss."
+  },
+  "error.cobblemonraiddens.raid_boss_spawn_fail": {
+    "en": "Failed to create raid. Check logs for error."
+  },
+  "error.cobblemonraiddens.reset_mode_not_global": {
+    "en": "Reset Mode must be a global mode."
+  },
+  "feature.cobblemonraiddens.adventure": {
+    "en": "Adventure"
+  },
+  "feature.cobblemonraiddens.default": {
+    "en": "Regular"
+  },
+  "feature.cobblemonraiddens.dynamax": {
+    "en": "Dynamax"
+  },
+  "feature.cobblemonraiddens.gigantamax": {
+    "en": "Gigantamax"
+  },
+  "feature.cobblemonraiddens.eternamax": {
+    "en": "Eternamax"
+  },
+  "feature.cobblemonraiddens.mega": {
+    "en": "Mega"
+  },
+  "feature.cobblemonraiddens.mega_x": {
+    "en": "Mega X"
+  },
+  "feature.cobblemonraiddens.mega_y": {
+    "en": "Mega Y"
+  },
+  "feature.cobblemonraiddens.primal": {
+    "en": "Primal"
+  },
+  "feature.cobblemonraiddens.tera": {
+    "en": "Tera"
+  },
+  "feature.cobblemonraiddens.shadow": {
+    "en": "Shadow"
+  },
+  "feature.cobblemonraiddens.stellar": {
+    "en": "Stellar"
+  },
+  "item.cobblemonraiddens.catching_charm.tooltip.1": {
+    "en": "Hold in your offhand to increase the"
+  },
+  "item.cobblemonraiddens.catching_charm.tooltip.2": {
+    "en": "catch rate of a raid boss by %d%%"
+  },
+  "item.cobblemonraiddens.cheer.tooltip": {
+    "en": "Can only be used in Raid Battles"
+  },
+  "item.cobblemonraiddens.cheer_attack.tooltip": {
+    "en": "Raise your party's Atk and Sp. Atk by 50%"
+  },
+  "item.cobblemonraiddens.cheer_defense.tooltip": {
+    "en": "Raise your party's Def and Sp. Def by 50%"
+  },
+  "item.cobblemonraiddens.cheer_heal.tooltip": {
+    "en": "Restores 50% HP for your party"
+  },
+  "item.cobblemonraiddens.raid_shard.tooltip": {
+    "en": "Clear raids to gain raid energy"
+  },
+  "item.cobblemonraiddens.wishing_piece.cannot": {
+    "en": "You cannot use a Wishing Piece on this Raid Den yet!"
+  },
+  "item.cobblemonraiddens.wishing_piece.tooltip": {
+    "en": "Use this on a Raid Den to reroll it"
+  },
+  "item.cobblemonraiddens.wishing_piece.tooltip.min": {
+    "en": "Min: %s"
+  },
+  "item.cobblemonraiddens.wishing_piece.tooltip.max": {
+    "en": "Max: %s"
+  },
+  "itemgroup.cobblemonraiddens.raid_den_tab": {
+    "en": "Raid Dens"
+  },
+  "jade.cobblemonraiddens.player_count": {
+    "en": "%s Inside"
+  },
+  "jade.cobblemonraiddens.max_catches": {
+    "en": "Max Catchable: %s"
+  },
+  "jade.cobblemonraiddens.not_catchable": {
+    "en": "Cannot Be Caught"
+  },
+  "jade.cobblemonraiddens.catch_rate": {
+    "en": "%d%% Catch Rate"
+  },
+  "message.cobblemonraiddens.command.cycle_raids": {
+    "en": "All raids have been successfully cycled."
+  },
+  "message.cobblemonraiddens.command.refresh_player": {
+    "en": "%s has been refreshed."
+  },
+  "message.cobblemonraiddens.command.reset_clears": {
+    "en": "Successfully reset clears."
+  },
+  "message.cobblemonraiddens.command.reset_clears_not_found": {
+    "en": "Could not find raid crystal at that location."
+  },
+  "message.cobblemonraiddens.command.remove_dimension": {
+    "en": "The raid dimension has been removed."
+  },
+  "message.cobblemonraiddens.raid.accepted_request": {
+    "en": "Your request has been accepted."
+  },
+  "message.cobblemonraiddens.raid.adventure_started": {
+    "en": "The raid adventure has already started."
+  },
+  "message.cobblemonraiddens.raid.already_hosting": {
+    "en": "You are already hosting another raid."
+  },
+  "message.cobblemonraiddens.raid.already_in_queue": {
+    "en": "You are already waiting to join a raid."
+  },
+  "message.cobblemonraiddens.raid.already_participating": {
+    "en": "You are already participating in another raid."
+  },
+  "message.cobblemonraiddens.raid.boss_spawn_failed": {
+    "en": "The raid boss or raid den failed to spawn."
+  },
+  "message.cobblemonraiddens.raid.confirm_accept_request": {
+    "en": "You have accepted the join request."
+  },
+  "message.cobblemonraiddens.raid.confirm_deny_request": {
+    "en": "You have rejected the join request."
+  },
+  "message.cobblemonraiddens.raid.fainted_lead": {
+    "en": "Your %s has already fainted!"
+  },
+  "message.cobblemonraiddens.raid.forbidden_ability": {
+    "en": "You cannot use a Pokemon with %s in a raid battle."
+  },
+  "message.cobblemonraiddens.raid.forbidden_held_item": {
+    "en": "You cannot use a %s in a raid battle."
+  },
+  "message.cobblemonraiddens.raid.forbidden_item": {
+    "en": "You cannot use items in a raid battle."
+  },
+  "message.cobblemonraiddens.raid.forbidden_move": {
+    "en": "%s cannot be selected in a raid battle."
+  },
+  "message.cobblemonraiddens.raid.forbidden_pokemon": {
+    "en": "You cannot use %s in raid battles."
+  },
+  "message.cobblemonraiddens.raid.has_fainted": {
+    "en": "You have already fainted!"
+  },
+  "message.cobblemonraiddens.raid.is_not_active": {
+    "en": "The raid den is not active right now."
+  },
+  "message.cobblemonraiddens.raid.lobby_is_full": {
+    "en": "This lobby is already full!"
+  },
+  "message.cobblemonraiddens.raid.no_host": {
+    "en": "The host could not be reached..."
+  },
+  "message.cobblemonraiddens.raid.no_key": {
+    "en": "You do not have a Raid Den Key!"
+  },
+  "message.cobblemonraiddens.raid.no_unique_key": {
+    "en": "You need %s to join this raid!"
+  },
+  "message.cobblemonraiddens.raid.no_unique_key_with_component": {
+    "en": "You need a special %s to join this raid!"
+  },
+  "message.cobblemonraiddens.raid.not_enough_damage": {
+    "en": "You did not deal enough damage!"
+  },
+  "message.cobblemonraiddens.raid.not_participating": {
+    "en": "You have not registered for the raid. Leave and rejoin the lobby."
+  },
+  "message.cobblemonraiddens.raid.pending_removal": {
+    "en": "Please wait before hosting another raid."
+  },
+  "message.cobblemonraiddens.raid.player_cleared": {
+    "en": "You have already cleared this raid."
+  },
+  "message.cobblemonraiddens.raid.raid_fail": {
+    "en": "The raid boss was too strong!"
+  },
+  "message.cobblemonraiddens.raid.raid_start": {
+    "en": "A powerful %1$s has appeared!"
+  },
+  "message.cobblemonraiddens.raid.rejected_request": {
+    "en": "%s has rejected your join request."
+  },
+  "message.cobblemonraiddens.raid.request_time_out": {
+    "en": "The join request has timed out."
+  },
+  "message.cobblemonraiddens.raid_shard.not_fully_charged": {
+    "en": "You have not gathered enough raid energy."
+  },
+  "message.cobblemonraiddens.reward.already_received_reward": {
+    "en": "You have already claimed the rewards."
+  },
+  "message.cobblemonraiddens.reward.failed_catch_rate": {
+    "en": "The Pokemon broke free!"
+  },
+  "message.cobblemonraiddens.reward.reward_item": {
+    "en": "You have received the reward!"
+  },
+  "message.cobblemonraiddens.reward.reward_not_pokeball": {
+    "en": "You need to hold a Pokeball to claim the Pokemon."
+  },
+  "message.cobblemonraiddens.reward.reward_pokemon": {
+    "en": "You have received the Pokemon!"
+  },
+  "screen.cobblemonraiddens.adventure.title": {
+    "en": "Choose Your Path"
+  },
+  "screen.cobblemonraiddens.raid.title": {
+    "en": "Raid In Progress"
+  },
+  "screen.cobblemonraiddens.raid.title.1": {
+    "en": "Raid In"
+  },
+  "screen.cobblemonraiddens.raid.title.2": {
+    "en": "Progress"
+  },
+  "screen.cobblemonraiddens.raid.button": {
+    "en": "Leave"
+  },
+  "screen.cobblemonraiddens.request.title": {
+    "en": "New Join Request!"
+  },
+  "screen.cobblemonraiddens.request.description": {
+    "en": "%s has requested to join the raid."
+  },
+  "screen.cobblemonraiddens.request.accept": {
+    "en": "Accept"
+  },
+  "screen.cobblemonraiddens.request.deny": {
+    "en": "Deny"
+  },
+  "screen.cobblemonraiddens.reward.title": {
+    "en": "Raid Success!"
+  },
+  "screen.cobblemonraiddens.reward.description.1": {
+    "en": "Would you like to catch %s?"
+  },
+  "screen.cobblemonraiddens.reward.description.2": {
+    "en": "%s disappeared somewhere..."
+  },
+  "screen.cobblemonraiddens.reward.pokemon": {
+    "en": "Catch"
+  },
+  "screen.cobblemonraiddens.reward.item": {
+    "en": "Pass"
+  },
+  "screen.cobblemonraiddens.reward.force_item": {
+    "en": "Claim Rewards"
+  },
+  "screen.cobblemonraiddens.footer": {
+    "en": "%s: Mouse Mode"
+  },
+  "stat.cobblemonraiddens.raids_hosted": {
+    "en": "Raid Dens Hosted"
+  },
+  "stat.cobblemonraiddens.raids_joined": {
+    "en": "Raid Dens Joined"
+  },
+  "stat.cobblemonraiddens.raids_completed": {
+    "en": "Raid Dens Completed"
+  },
+  "stat.cobblemonraiddens.tier_one_completed": {
+    "en": "Tier One Raids Completed"
+  },
+  "stat.cobblemonraiddens.tier_two_completed": {
+    "en": "Tier Two Raids Completed"
+  },
+  "stat.cobblemonraiddens.tier_three_completed": {
+    "en": "Tier Three Raids Completed"
+  },
+  "stat.cobblemonraiddens.tier_four_completed": {
+    "en": "Tier Four Raids Completed"
+  },
+  "stat.cobblemonraiddens.tier_five_completed": {
+    "en": "Tier Five Raids Completed"
+  },
+  "stat.cobblemonraiddens.tier_six_completed": {
+    "en": "Tier Six Raids Completed"
+  },
+  "stat.cobblemonraiddens.tier_seven_completed": {
+    "en": "Tier Seven Raids Completed"
+  },
+  "stat.cobblemonraiddens.adventure_completed": {
+    "en": "Raid Adventures Completed"
+  },
+  "xei.cobblemonraiddens.raid_shard": {
+    "en": "Clear raids with this in your inventory to slowly gain Raid Energy. Once the raid shard is full, right clicking it will transform it into a Raid Den Crystal, which can be placed in the world."
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "simpletms.success.learned": {
+    "en": "%1$s learned %2$s!"
+  },
+  "simpletms.error.not_learnable.not_valid_move": {
+    "en": "Not a valid move -- move does not exist!"
+  },
+  "simpletms.error.not_learnable.already_knows_move": {
+    "en": "%1$s already knows %2$s"
+  },
+  "simpletms.error.not_learnable.not_in_learnable_moves": {
+    "en": "%1$s can't learn %2$s"
+  },
+  "simpletms.error.not_usable.tms_disabled": {
+    "en": "TM's have been disabled in this world"
+  },
+  "simpletms.error.not_usable.trs_disabled": {
+    "en": "TR's have been disabled in this world"
+  },
+  "simpletms.error.not_usable.blank_trs_disabled": {
+    "en": "Blank TR's have been disabled in this world"
+  },
+  "simpletms.error.not_usable.blank_tms_disabled": {
+    "en": "Blank TM's have been disabled in this world"
+  },
+  "simpletms.error.not_learnable.on_cooldown": {
+    "en": "%1$s is on cooldown for %2$s"
+  },
+  "simpletms.error.no_moves_to_drop": {
+    "en": "%1$s has no moves to drop"
+  },
+  "simpletms.message.select_move_to_drop": {
+    "en": "%1$s has dropped a TM/TR. Select a move from the list to gain it's item!"
+  },
+  "simpletms.item.tooltip.blank_item.description": {
+    "en": "Copies a Pokémon's move into a %1$s"
+  },
+  "simpletms.item.tooltip.uses_left": {
+    "en": "Uses Left: "
+  },
+  "simpletms.item.move_learn_item.description_start": {
+    "en": "Teaches the move "
+  },
+  "simpletms.item.move_learn_item.description_end": {
+    "en": " to a Pokémon that can learn it"
+  },
+  "simpletms.item.tooltip.move_learn_item.hold_start": {
+    "en": "Hold"
+  },
+  "simpletms.item.tooltip.move_learn_item.hold_shift": {
+    "en": " §oSHIFT§r "
+  },
+  "simpletms.item.tooltip.move_learn_item.hold_alt": {
+    "en": " §oALT§r "
+  },
+  "simpletms.item.tooltip.move_learn_item.hold_shift_info": {
+    "en": "for move info"
+  },
+  "simpletms.item.tooltip.move_learn_item.hold_alt_info": {
+    "en": "to see Pokémon that can learn this move"
+  },
+  "simpletms.item.move_learn_item.move_type": {
+    "en": "Type: "
+  },
+  "simpletms.item.move_learn_item.move_category": {
+    "en": "Category: "
+  },
+  "simpletms.item.move_learn_item.move_power": {
+    "en": "Power: "
+  },
+  "simpletms.item.move_learn_item.move_accuracy": {
+    "en": "Accuracy: "
+  },
+  "simpletms.item.move_learn_item.move_pp": {
+    "en": "PP: "
+  },
+  "simpletms.item.move_learn_item.move_pp_max": {
+    "en": ", Max PP: "
+  },
+  "simpletms.item.move_learn_item.move_crit_ratio": {
+    "en": "Crit Ratio: "
+  },
+  "simpletms.item.move_learn_item.all_pokemon_can_learn": {
+    "en": "All Pokémon can learn this move"
+  },
+  "simpletms.item.move_learn_item.can_learn_base": {
+    "en": " Pokémon can learn this move, they are: "
+  },
+  "simpletms.item.move_learn_item.pokemon_ways": {
+    "en": "Pokemon  - Ways they can learn it"
+  },
+  "simpletms.item.move_learn_item.level_up": {
+    "en": "Level Up"
+  },
+  "simpletms.item.move_learn_item.tm": {
+    "en": "TM"
+  },
+  "simpletms.item.move_learn_item.tutor": {
+    "en": "Tutor"
+  },
+  "simpletms.item.move_learn_item.egg": {
+    "en": "Egg"
+  },
+  "simpletms.item.move_learn_item.scroll_wheel": {
+    "en": "Use the scroll wheel to navigate the list"
+  },
+  "simpletms.item.move_learn_item.end_of_list": {
+    "en": "End of list"
+  },
+  "simpletms.item.move_learn_item.no_pokemon": {
+    "en": "No Pokémon can learn this move"
+  },
+  "simpletms.item.move_learn_item.activated": {
+    "en": "The move list of this item has been updated"
+  },
+  "simpletms.item.tr_move": {
+    "en": "TR: %1$s"
+  },
+  "simpletms.item.tm_move": {
+    "en": "TM: %1$s"
+  },
+  "container.simpletms.tm_case": {
+    "en": "TM Case"
+  },
+  "container.simpletms.tr_case": {
+    "en": "TR Case"
+  },
+  "gui.simpletms.search": {
+    "en": "Search"
+  },
+  "gui.simpletms.search.hint": {
+    "en": "Search..."
+  },
+  "gui.simpletms.filter.all": {
+    "en": "Filter: All"
+  },
+  "gui.simpletms.filter.owned": {
+    "en": "Filter: Stored Only"
+  },
+  "gui.simpletms.filter.missing": {
+    "en": "Filter: Missing Only"
+  },
+  "tooltip.simpletms.case.storage": {
+    "en": "Stored: %d/%d (%d%%)"
+  },
+  "tooltip.simpletms.case.capacity": {
+    "en": "Capacity: %d"
+  },
+  "tooltip.simpletms.case.complete": {
+    "en": "Complete!"
+  },
+  "tooltip.simpletms.case.shift_hint": {
+    "en": "Shift+use to select Pokémon"
+  },
+  "gui.simpletms.filter.pokemon": {
+    "en": "Filter: %s"
+  },
+  "gui.simpletms.filter.pokemon.learnable": {
+    "en": "Can learn %d moves"
+  },
+  "gui.simpletms.filter.pokemon.enabled": {
+    "en": "Click to disable filter"
+  },
+  "gui.simpletms.filter.pokemon.disabled": {
+    "en": "Click to enable filter"
+  },
+  "gui.simpletms.filter.pokemon.none": {
+    "en": "No Pokémon Filter"
+  },
+  "gui.simpletms.filter.pokemon.shift_hint": {
+    "en": "Shift-click to select Pokémon"
+  },
+  "container.simpletms.tm_machine": {
+    "en": "TM Machine"
+  },
+  "gui.simpletms.machine.filter.all": {
+    "en": "Show All (TMs & TRs)"
+  },
+  "gui.simpletms.machine.filter.tm": {
+    "en": "Show TMs Only"
+  },
+  "gui.simpletms.machine.filter.tr": {
+    "en": "Show TRs Only"
+  },
+  "gui.simpletms.machine.ownership.all": {
+    "en": "Show All Moves"
+  },
+  "gui.simpletms.machine.ownership.owned": {
+    "en": "Show Stored Only"
+  },
+  "gui.simpletms.machine.ownership.missing": {
+    "en": "Show Missing Only"
+  },
+  "gui.simpletms.machine.pokemon_filter.none": {
+    "en": "No Pokémon Filter"
+  },
+  "gui.simpletms.machine.pokemon_filter.active": {
+    "en": "Filtering by: %s"
+  },
+  "gui.simpletms.machine.pokemon_filter.inactive": {
+    "en": "Filter disabled: %s"
+  },
+  "gui.simpletms.machine.pokemon_filter.shift_hint": {
+    "en": "Shift-click to select Pokémon"
+  },
+  "gui.simpletms.machine.stored": {
+    "en": "Stored: %d"
+  },
+  "gui.simpletms.machine.tm_count": {
+    "en": "TMs: %d"
+  },
+  "gui.simpletms.machine.tr_count": {
+    "en": "TRs: %d"
+  },
+  "simpletms.search.type.normal": {
+    "en": "normal"
+  },
+  "simpletms.search.type.fighting": {
+    "en": "fighting"
+  },
+  "simpletms.search.type.flying": {
+    "en": "flying"
+  },
+  "simpletms.search.type.poison": {
+    "en": "poison"
+  },
+  "simpletms.search.type.ground": {
+    "en": "ground"
+  },
+  "simpletms.search.type.rock": {
+    "en": "rock"
+  },
+  "simpletms.search.type.bug": {
+    "en": "bug"
+  },
+  "simpletms.search.type.ghost": {
+    "en": "ghost"
+  },
+  "simpletms.search.type.steel": {
+    "en": "steel"
+  },
+  "simpletms.search.type.fire": {
+    "en": "fire"
+  },
+  "simpletms.search.type.water": {
+    "en": "water"
+  },
+  "simpletms.search.type.grass": {
+    "en": "grass"
+  },
+  "simpletms.search.type.electric": {
+    "en": "electric"
+  },
+  "simpletms.search.type.psychic": {
+    "en": "psychic"
+  },
+  "simpletms.search.type.ice": {
+    "en": "ice"
+  },
+  "simpletms.search.type.dragon": {
+    "en": "dragon"
+  },
+  "simpletms.search.type.dark": {
+    "en": "dark"
+  },
+  "simpletms.search.type.fairy": {
+    "en": "fairy"
+  },
+  "simpletms.search.type.cosmic": {
+    "en": "cosmic"
+  },
+  "simpletms.search.type.crystal": {
+    "en": "crystal"
+  },
+  "simpletms.search.type.digital": {
+    "en": "digital"
+  },
+  "simpletms.search.type.light": {
+    "en": "light"
+  },
+  "simpletms.search.type.nuclear": {
+    "en": "nuclear"
+  },
+  "simpletms.search.type.plastic": {
+    "en": "plastic"
+  },
+  "simpletms.search.type.unknown": {
+    "en": "unknown"
+  },
+  "simpletms.search.type.shadow": {
+    "en": "shadow"
+  },
+  "simpletms.search.type.slime": {
+    "en": "slime"
+  },
+  "simpletms.search.type.sound": {
+    "en": "sound"
+  },
+  "simpletms.search.type.wind": {
+    "en": "wind"
+  },
+  "simpletms.search.category.physical": {
+    "en": "physical"
+  },
+  "simpletms.search.category.special": {
+    "en": "special"
+  },
+  "simpletms.search.category.status": {
+    "en": "status"
+  }
+}

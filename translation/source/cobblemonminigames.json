@@ -1,0 +1,470 @@
+{
+  "itemgroup.cobblemonminigames.arcade_items": {
+    "en": "MiniGames Mod Items"
+  },
+  "text.cobblemonminigames.home": {
+    "en": "Home"
+  },
+  "text.cobblemonminigames.home.title": {
+    "en": "Arcade"
+  },
+  "text.cobblemonminigames.shop.title": {
+    "en": "Shop"
+  },
+  "text.cobblemonminigames.coin_case.title": {
+    "en": "Coin Case"
+  },
+  "text.cobblemonminigames.coin_case.stored": {
+    "en": "Stored"
+  },
+  "text.cobblemonminigames.coin_case.inventory": {
+    "en": "Inventory"
+  },
+  "text.cobblemonminigames.coin_case.deposit_all": {
+    "en": "Deposit all"
+  },
+  "text.cobblemonminigames.coin_case.withdraw_stack": {
+    "en": "Withdraw %1$s"
+  },
+  "text.cobblemonminigames.coin_case.collected": {
+    "en": "Moved %1$s Arcade Coins into your Coin Case."
+  },
+  "text.cobblemonminigames.coin_case.collect_none": {
+    "en": "There are no Arcade Coins in this container."
+  },
+  "text.cobblemonminigames.coin_case.collect_full": {
+    "en": "Your Coin Case is full."
+  },
+  "text.cobblemonminigames.coin_case.total": {
+    "en": "Total"
+  },
+  "text.cobblemonminigames.pokemon_added": {
+    "en": "Pokémon was added to your team!"
+  },
+  "text.cobblemonminigames.pokemon_added_to_pc": {
+    "en": "Pokémon was sent to your PC because your team is full!"
+  },
+  "text.cobblemonminigames.pokemon_obtained": {
+    "en": "You obtained a: "
+  },
+  "text.cobblemonminigames.no_coins": {
+    "en": "No Coins!"
+  },
+  "text.cobblemonminigames.no_coins.cost": {
+    "en": "Cost: %1$s Arcade Coins."
+  },
+  "text.cobblemonminigames.config_reloaded_success": {
+    "en": "Configuration loaded successfully!"
+  },
+  "text.cobblemonminigames.config_reloaded_failed": {
+    "en": "Failed to load configuration: %1$s"
+  },
+  "text.cobblemonminigames.command.givecoins.received": {
+    "en": "You received %1$s Arcade Coins."
+  },
+  "text.cobblemonminigames.command.givecoins.success": {
+    "en": "Gave %1$s Arcade Coins to %2$s."
+  },
+  "text.cobblemonminigames.command.givecoins.no_space.no_coin_case": {
+    "en": "You could not receive %1$s Arcade Coins because your inventory is full. You need a Coin Case. No coins were delivered."
+  },
+  "text.cobblemonminigames.command.givecoins.no_space": {
+    "en": "You could not receive %1$s Arcade Coins because your Coin Cases and inventory do not have enough space. You need another Coin Case or more inventory space. No coins were delivered."
+  },
+  "text.cobblemonminigames.keybinds_reloaded_success": {
+    "en": "Keybinds reloaded! Changes are now active."
+  },
+  "text.cobblemonminigames.keybinds_reloaded_failed": {
+    "en": "Failed to reload keybinds: %1$s"
+  },
+  "text.cobblemonminigames.client_config_reloaded_success": {
+    "en": "Client settings reloaded! Changes are now active."
+  },
+  "text.cobblemonminigames.client_config_reloaded_failed": {
+    "en": "Failed to reload client settings: %1$s"
+  },
+  "text.cobblemonminigames.roulette.title": {
+    "en": "Roulette"
+  },
+  "text.cobblemonminigames.roulette.no_coins.1": {
+    "en": "You do not have"
+  },
+  "text.cobblemonminigames.roulette.no_coins.2": {
+    "en": "Arcade Coins."
+  },
+  "text.cobblemonminigames.roulette.table_select.title": {
+    "en": "Choose a table"
+  },
+  "text.cobblemonminigames.roulette.table_select.hint": {
+    "en": "Click a table to choose. Left/Right changes, A confirms."
+  },
+  "text.cobblemonminigames.roulette.service_day": {
+    "en": "Service day: right table wager is 6."
+  },
+  "text.cobblemonminigames.roulette.wager": {
+    "en": "Wager %1$s"
+  },
+  "text.cobblemonminigames.roulette.table.left": {
+    "en": "Left Table"
+  },
+  "text.cobblemonminigames.roulette.table.right": {
+    "en": "Right Table"
+  },
+  "text.cobblemonminigames.roulette.table.special": {
+    "en": "Special Table"
+  },
+  "text.cobblemonminigames.roulette.message.jackpot": {
+    "en": "Jackpot!"
+  },
+  "text.cobblemonminigames.roulette.message.hit": {
+    "en": "It's a hit!"
+  },
+  "text.cobblemonminigames.roulette.message.miss": {
+    "en": "Nothing doing!"
+  },
+  "text.cobblemonminigames.roulette.message.board_cleared": {
+    "en": "The board was cleared."
+  },
+  "text.cobblemonminigames.slot.title": {
+    "en": "Slot Machine"
+  },
+  "text.cobblemonminigames.slot_machine.no_coins.1": {
+    "en": "You do not have"
+  },
+  "text.cobblemonminigames.slot_machine.no_coins.2": {
+    "en": "Arcade Coins."
+  },
+  "text.cobblemonminigames.slot_machine.button.bet": {
+    "en": "Bet"
+  },
+  "text.cobblemonminigames.slot_machine.button.max": {
+    "en": "Max"
+  },
+  "text.cobblemonminigames.slot_machine.button.info": {
+    "en": "Info"
+  },
+  "text.cobblemonminigames.slot_machine.button.quit": {
+    "en": "Quit"
+  },
+  "text.cobblemonminigames.slot_machine.button.back": {
+    "en": "Back"
+  },
+  "text.cobblemonminigames.slot_machine.info.title": {
+    "en": "REEL TIME"
+  },
+  "text.cobblemonminigames.slot_machine.info.1": {
+    "en": "Take aim and nail marks!"
+  },
+  "text.cobblemonminigames.slot_machine.info.2": {
+    "en": "Reel Time continues"
+  },
+  "text.cobblemonminigames.slot_machine.info.3": {
+    "en": "for awarded spins."
+  },
+  "text.cobblemonminigames.slot_machine.info.4": {
+    "en": "It all ends on"
+  },
+  "text.cobblemonminigames.slot_machine.info.5": {
+    "en": "a Big Bonus."
+  },
+  "text.cobblemonminigames.derby.title": {
+    "en": "Derby"
+  },
+  "text.cobblemonminigames.derby.no_coins.1": {
+    "en": "You do not have"
+  },
+  "text.cobblemonminigames.derby.no_coins.2": {
+    "en": "enough Arcade Coins."
+  },
+  "text.cobblemonminigames.derby.no_bet.1": {
+    "en": "Place a bet"
+  },
+  "text.cobblemonminigames.derby.no_bet.2": {
+    "en": "before starting the race."
+  },
+  "text.cobblemonminigames.derby.result.win": {
+    "en": "You Win"
+  },
+  "text.cobblemonminigames.derby.result.lose": {
+    "en": "You Lose"
+  },
+  "text.cobblemonminigames.snake.title": {
+    "en": "Snake"
+  },
+  "text.cobblemonminigames.snake.no_coins.1": {
+    "en": "You do not have"
+  },
+  "text.cobblemonminigames.snake.no_coins.2": {
+    "en": "Arcade Coins."
+  },
+  "text.cobblemonminigames.flappybird.title": {
+    "en": "Flappy Bird"
+  },
+  "text.cobblemonminigames.flappybird.no_coins.1": {
+    "en": "You do not have"
+  },
+  "text.cobblemonminigames.flappybird.no_coins.2": {
+    "en": "Arcade Coins."
+  },
+  "text.cobblemonminigames.block_stacker.title": {
+    "en": "Block Stacker"
+  },
+  "text.cobblemonminigames.block_stacker.no_coins.1": {
+    "en": "You do not have"
+  },
+  "text.cobblemonminigames.block_stacker.no_coins.2": {
+    "en": "Arcade Coins."
+  },
+  "text.cobblemonminigames.voltorb_flip.title": {
+    "en": "Voltorb Flip"
+  },
+  "text.cobblemonminigames.voltorb_flip.no_coins.1": {
+    "en": "You do not have enough"
+  },
+  "text.cobblemonminigames.voltorb_flip.no_coins.2": {
+    "en": "Arcade Coins."
+  },
+  "text.cobblemonminigames.voltorb_flip.win": {
+    "en": "Board cleared!"
+  },
+  "text.cobblemonminigames.voltorb_flip.lose": {
+    "en": "Voltorb!"
+  },
+  "text.cobblemonminigames.voltorb_flip.cashout": {
+    "en": "Collect"
+  },
+  "text.cobblemonminigames.voltorb_flip.continue": {
+    "en": "Continue"
+  },
+  "text.cobblemonminigames.voltorb_flip.quit": {
+    "en": "Quit"
+  },
+  "text.cobblemonminigames.voltorb_flip.open_memo": {
+    "en": "Open\nMemo"
+  },
+  "text.cobblemonminigames.voltorb_flip.close_memo": {
+    "en": "Close\nMemo"
+  },
+  "text.cobblemonminigames.voltorb_flip.level": {
+    "en": "Level %1$s"
+  },
+  "text.cobblemonminigames.voltorb_flip.round_coins": {
+    "en": "Round: %1$s"
+  },
+  "text.cobblemonminigames.voltorb_flip.rules": {
+    "en": "Find every x2 and x3. Avoid Voltorb!"
+  },
+  "text.cobblemonminigames.voltorb_flip.entry_cost": {
+    "en": "Entry: %1$s Arcade Coins"
+  },
+  "text.cobblemonminigames.voltorb_flip.next_level": {
+    "en": "Next level: %1$s"
+  },
+  "text.cobblemonminigames.voltorb_flip.start": {
+    "en": "Play"
+  },
+  "text.cobblemonminigames.voltorb_flip.close": {
+    "en": "Close"
+  },
+  "text.cobblemonminigames.voltorb_flip.retire_confirm": {
+    "en": "Collect %1$s Arcade Coins and end this round?"
+  },
+  "text.cobblemonminigames.voltorb_flip.retire_warning": {
+    "en": "Your next level depends on the cards you flipped."
+  },
+  "text.cobblemonminigames.voltorb_flip.retired": {
+    "en": "Round finished"
+  },
+  "text.cobblemonminigames.voltorb_flip.paid": {
+    "en": "Collected: %1$s Arcade Coins"
+  },
+  "text.cobblemonminigames.voltorb_flip.lost_round": {
+    "en": "Only this round's coins were lost."
+  },
+  "text.cobblemonminigames.blackjack.title": {
+    "en": "Blackjack"
+  },
+  "text.cobblemonminigames.blackjack.no_coins.1": {
+    "en": "You do not have enough"
+  },
+  "text.cobblemonminigames.blackjack.no_coins.2": {
+    "en": "Arcade Coins."
+  },
+  "text.cobblemonminigames.blackjack.message.place_bet": {
+    "en": "Minimum bet: %1$s"
+  },
+  "text.cobblemonminigames.blackjack.message.bet": {
+    "en": "Current bet: %1$s"
+  },
+  "text.cobblemonminigames.blackjack.message.minimum": {
+    "en": "Bet at least %1$s"
+  },
+  "text.cobblemonminigames.blackjack.message.turn": {
+    "en": "Your move"
+  },
+  "text.cobblemonminigames.blackjack.message.dealer": {
+    "en": "Dealer's turn"
+  },
+  "text.cobblemonminigames.blackjack.message.insured": {
+    "en": "Insurance placed"
+  },
+  "text.cobblemonminigames.blackjack.message.win": {
+    "en": "You win! Pays %1$s"
+  },
+  "text.cobblemonminigames.blackjack.message.lose": {
+    "en": "You lose!"
+  },
+  "text.cobblemonminigames.blackjack.message.bust": {
+    "en": "Bust!"
+  },
+  "text.cobblemonminigames.blackjack.message.push": {
+    "en": "Push!"
+  },
+  "text.cobblemonminigames.blackjack.message.blackjack": {
+    "en": "Blackjack! Pays %1$s"
+  },
+  "text.cobblemonminigames.blackjack.insurance": {
+    "en": "INSURED"
+  },
+  "text.cobblemonminigames.blackjack.panel.min_bet": {
+    "en": "Minimum bet"
+  },
+  "text.cobblemonminigames.blackjack.panel.wager": {
+    "en": "Bet"
+  },
+  "text.cobblemonminigames.blackjack.panel.turn": {
+    "en": "Turn"
+  },
+  "text.cobblemonminigames.blackjack.panel.turn.betting": {
+    "en": "Betting"
+  },
+  "text.cobblemonminigames.blackjack.panel.turn.player": {
+    "en": "You"
+  },
+  "text.cobblemonminigames.blackjack.panel.turn.dealer": {
+    "en": "Dealer"
+  },
+  "text.cobblemonminigames.blackjack.panel.turn.result": {
+    "en": "Hand over"
+  },
+  "text.cobblemonminigames.gacha.title": {
+    "en": "Pokémon Gacha"
+  },
+  "text.cobblemonminigames.gacha.disabled": {
+    "en": "This gacha machine is disabled."
+  },
+  "text.cobblemonminigames.gacha.unavailable": {
+    "en": "No Pokémon are available for this machine."
+  },
+  "text.cobblemonminigames.gacha.empty_pool": {
+    "en": "The configured Pokémon pool is empty."
+  },
+  "text.cobblemonminigames.gacha.no_coins": {
+    "en": "Not enough Arcade Coins"
+  },
+  "text.cobblemonminigames.gacha.award_failed": {
+    "en": "The pull failed. Your coins were returned."
+  },
+  "text.cobblemonminigames.gacha.spinning": {
+    "en": "Dispensing..."
+  },
+  "text.cobblemonminigames.gacha.result": {
+    "en": "Pokémon obtained!"
+  },
+  "text.cobblemonminigames.gacha.ready": {
+    "en": "Wager: %1$s–%2$s"
+  },
+  "text.cobblemonminigames.gacha.ready_fixed": {
+    "en": "Wager: %1$s"
+  },
+  "text.cobblemonminigames.gacha.new_chance": {
+    "en": "New: %1$s"
+  },
+  "text.cobblemonminigames.gacha.new": {
+    "en": "NEW"
+  },
+  "text.cobblemonminigames.gacha.shiny": {
+    "en": "SHINY"
+  },
+  "text.cobblemonminigames.gacha.aspect": {
+    "en": "SPECIAL ASPECT"
+  },
+  "text.cobblemonminigames.gacha.no_items": {
+    "en": "No items are available for this machine."
+  },
+  "text.cobblemonminigames.gacha.conflicting_lists": {
+    "en": "This gacha machine is not configured correctly."
+  },
+  "text.cobblemonminigames.gacha.item_result": {
+    "en": "Item obtained!"
+  },
+  "text.cobblemonminigames.gacha.item_obtained": {
+    "en": "You obtained: %1$s"
+  },
+  "text.cobblemonminigames.command.open.success": {
+    "en": "Opened %1$s for %2$s player(s)."
+  },
+  "text.cobblemonminigames.command.open.failed": {
+    "en": "Could not open %1$s. It may be disabled or unavailable."
+  },
+  "text.cobblemonminigames.pinball.title": {
+    "en": "Pinball"
+  },
+  "text.cobblemonminigames.pinball.coins": {
+    "en": "Coins: %s"
+  },
+  "text.cobblemonminigames.pinball.cost": {
+    "en": "Play: %s"
+  },
+  "text.cobblemonminigames.pinball.score": {
+    "en": "Score: %s"
+  },
+  "text.cobblemonminigames.pinball.prize": {
+    "en": "Prize: %s"
+  },
+  "text.cobblemonminigames.pinball.time": {
+    "en": "Time: %s"
+  },
+  "text.cobblemonminigames.pinball.one_ball": {
+    "en": "One ball"
+  },
+  "text.cobblemonminigames.pinball.controls": {
+    "en": "A/Z: left flipper   D/X: right flipper   Esc: exit"
+  },
+  "text.cobblemonminigames.pinball.win": {
+    "en": "Table cleared!"
+  },
+  "text.cobblemonminigames.pinball.no_coins": {
+    "en": "Not enough coins"
+  },
+  "text.cobblemonminigames.pinball.goal.meowth": {
+    "en": "Hit Meowth, then collect jewels. Reach 20 points."
+  },
+  "text.cobblemonminigames.pinball.goal.diglett": {
+    "en": "One ball: hit all 31 Diglett, then Dugtrio three times."
+  },
+  "text.cobblemonminigames.pinball.goal.seel": {
+    "en": "Hit Seel when it surfaces. Reach 20 points."
+  },
+  "text.cobblemonminigames.pinball.goal.gengar": {
+    "en": "Hit Gastly 10 times, Haunter 10 times, then Gengar 5 times."
+  },
+  "text.cobblemonminigames.pinball.table.meowth": {
+    "en": "Pinball Meowth"
+  },
+  "text.cobblemonminigames.pinball.table.diglett": {
+    "en": "Pinball Diglett"
+  },
+  "text.cobblemonminigames.pinball.table.seel": {
+    "en": "Pinball Seel"
+  },
+  "text.cobblemonminigames.pinball.table.gengar": {
+    "en": "Pinball Gengar"
+  },
+  "text.cobblemonminigames.blackjack.panel.bet_step": {
+    "en": "Bet step"
+  },
+  "text.cobblemonminigames.blackjack.continue_hint": {
+    "en": "Confirm to continue"
+  }
+}

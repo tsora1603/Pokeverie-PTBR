@@ -1,0 +1,23 @@
+{
+  "item.cobblemontrialsedition.mysterious_tablet.tooltip": {
+    "en": "An ancient stone tool to help you Create or Test Cobblemon Trial Spawners."
+  },
+  "sounds.cobblemontrialsedition.cobblemon_trial_spawner_ambient_ominous": {
+    "en": "Ominous cobblemon trial spawner unown cries"
+  },
+  "sounds.cobblemontrialsedition.cobblemon_trial_spawner_ambient": {
+    "en": "cobblemon trial spawner radio cutouts"
+  },
+  "item.minecraft.potion.effect.trial_potion": {
+    "en": "Trial Potion"
+  },
+  "item.minecraft.splash_potion.effect.trial_potion": {
+    "en": "Trial Splash Potion"
+  },
+  "item.minecraft.lingering_potion.effect.trial_potion": {
+    "en": "Trial Lingering Potion"
+  },
+  "item.minecraft.tipped_arrow.effect.trial_potion": {
+    "en": "Arrow of Trial"
+  }
+}

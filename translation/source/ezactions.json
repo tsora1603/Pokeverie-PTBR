@@ -1,0 +1,335 @@
+{
+  "ezactions.common.root": {
+    "en": "Root"
+  },
+  "ezactions.common.unnamed": {
+    "en": "Unnamed"
+  },
+  "ezactions.common.invalid": {
+    "en": "Invalid"
+  },
+  "ezactions.menu.type.bundle": {
+    "en": "BUNDLE"
+  },
+  "ezactions.menu.type.action": {
+    "en": "ACTION"
+  },
+  "ezactions.action.type.action": {
+    "en": "Action"
+  },
+  "ezactions.action.type.key": {
+    "en": "KEY"
+  },
+  "ezactions.action.type.command": {
+    "en": "COMMAND"
+  },
+  "ezactions.action.type.item_equip": {
+    "en": "ITEM EQUIP"
+  },
+  "ezactions.action.command.empty": {
+    "en": "(empty)"
+  },
+  "ezactions.gui.common.save": {
+    "en": "Save"
+  },
+  "ezactions.gui.common.cancel": {
+    "en": "Cancel"
+  },
+  "ezactions.gui.common.back": {
+    "en": "Back"
+  },
+  "ezactions.gui.common.close": {
+    "en": "Close"
+  },
+  "ezactions.gui.common.preview": {
+    "en": "Preview"
+  },
+  "ezactions.gui.common.cycle_format": {
+    "en": "%s: %s"
+  },
+  "ezactions.gui.common.toggle.on": {
+    "en": "ON"
+  },
+  "ezactions.gui.common.toggle.off": {
+    "en": "OFF"
+  },
+  "ezactions.gui.common.delivery_mode.auto": {
+    "en": "AUTO"
+  },
+  "ezactions.gui.common.delivery_mode.input": {
+    "en": "INPUT"
+  },
+  "ezactions.gui.common.delivery_mode.tick": {
+    "en": "TICK"
+  },
+  "ezactions.gui.field.title": {
+    "en": "Title"
+  },
+  "ezactions.gui.field.note": {
+    "en": "Note"
+  },
+  "ezactions.gui.field.icon": {
+    "en": "Icon"
+  },
+  "ezactions.gui.field.mapping_name": {
+    "en": "Mapping Name"
+  },
+  "ezactions.gui.field.filter": {
+    "en": "Filter"
+  },
+  "ezactions.gui.field.command": {
+    "en": "Command"
+  },
+  "ezactions.gui.hint.note_optional": {
+    "en": "Optional note"
+  },
+  "ezactions.gui.menu_editor.title": {
+    "en": "EZ Actions - Menu Editor"
+  },
+  "ezactions.gui.menu_editor.hint.filter": {
+    "en": "Filter..."
+  },
+  "ezactions.gui.menu_editor.tooltip.filter": {
+    "en": "Filter by title, note, or action type..."
+  },
+  "ezactions.gui.menu_editor.add_key_action": {
+    "en": "Add Key Action"
+  },
+  "ezactions.gui.menu_editor.add_command": {
+    "en": "Add Command"
+  },
+  "ezactions.gui.menu_editor.add_item_equip": {
+    "en": "Add Item Equip"
+  },
+  "ezactions.gui.menu_editor.add_bundle": {
+    "en": "Add Bundle"
+  },
+  "ezactions.gui.menu_editor.edit_selected": {
+    "en": "Edit Selected"
+  },
+  "ezactions.gui.menu_editor.remove_selected": {
+    "en": "Remove Selected"
+  },
+  "ezactions.gui.menu_editor.import": {
+    "en": "⇩ Import"
+  },
+  "ezactions.gui.menu_editor.export": {
+    "en": "⇧ Export"
+  },
+  "ezactions.gui.menu_editor.back_to_root": {
+    "en": "Back to root"
+  },
+  "ezactions.gui.menu_editor.back_to_parent": {
+    "en": "Back to %s"
+  },
+  "ezactions.gui.menu_editor.rmb_open_prefix": {
+    "en": "(RMB to open) "
+  },
+  "ezactions.gui.key_action.title.add": {
+    "en": "Add Key Action"
+  },
+  "ezactions.gui.key_action.title.edit": {
+    "en": "Edit Key Action"
+  },
+  "ezactions.gui.key_action.hint.title": {
+    "en": "Title (e.g., Inventory)"
+  },
+  "ezactions.gui.key_action.hint.mapping": {
+    "en": "KeyMapping id (e.g., key.inventory)"
+  },
+  "ezactions.gui.key_action.pick_keybind": {
+    "en": "Pick from Keybinds"
+  },
+  "ezactions.gui.key_action.delivery": {
+    "en": "Delivery"
+  },
+  "ezactions.gui.key_action.toggle": {
+    "en": "Toggle"
+  },
+  "ezactions.gui.command_action.title.add": {
+    "en": "Add Command"
+  },
+  "ezactions.gui.command_action.title.edit": {
+    "en": "Edit Command"
+  },
+  "ezactions.gui.command_action.hint.title": {
+    "en": "Title (e.g., Say Time)"
+  },
+  "ezactions.gui.command_action.field.delay_ticks": {
+    "en": "Delay (ticks)"
+  },
+  "ezactions.gui.command_action.field.multi_delay_ticks": {
+    "en": "Multi-command delay (ticks)"
+  },
+  "ezactions.gui.command_action.cycle_commands": {
+    "en": "Cycle commands (one per use)"
+  },
+  "ezactions.gui.bundle.title.add": {
+    "en": "Add Bundle"
+  },
+  "ezactions.gui.bundle.title.edit": {
+    "en": "Edit Bundle"
+  },
+  "ezactions.gui.bundle.hint.title": {
+    "en": "Bundle title (e.g., Utilities)"
+  },
+  "ezactions.gui.bundle.hide_from_main": {
+    "en": "Hide from main radial"
+  },
+  "ezactions.gui.bundle.enable_keybind": {
+    "en": "Enable keybind"
+  },
+  "ezactions.gui.item_equip.title.add": {
+    "en": "Add Item Equip"
+  },
+  "ezactions.gui.item_equip.title.edit": {
+    "en": "Edit Item Equip"
+  },
+  "ezactions.gui.item_equip.hint.title": {
+    "en": "Title (e.g., Combat Gear)"
+  },
+  "ezactions.gui.item_equip.refresh_items": {
+    "en": "Refresh Items"
+  },
+  "ezactions.gui.item_equip.card.targets": {
+    "en": "Equip Targets"
+  },
+  "ezactions.gui.item_equip.card.source": {
+    "en": "Source Items"
+  },
+  "ezactions.gui.item_equip.tooltip.slot_filled": {
+    "en": "%s: %s [%s]"
+  },
+  "ezactions.gui.item_equip.tooltip.slot_empty": {
+    "en": "%s slot (empty, ignored)"
+  },
+  "ezactions.gui.item_equip.rows": {
+    "en": "Rows %s/%s"
+  },
+  "ezactions.gui.item_equip.tooltip.source_item": {
+    "en": "%s (Count: %s)"
+  },
+  "ezactions.gui.item_equip.slot.mainhand": {
+    "en": "Mainhand"
+  },
+  "ezactions.gui.item_equip.slot.offhand": {
+    "en": "Offhand"
+  },
+  "ezactions.gui.item_equip.slot.helmet": {
+    "en": "Helmet"
+  },
+  "ezactions.gui.item_equip.slot.chestplate": {
+    "en": "Chestplate"
+  },
+  "ezactions.gui.item_equip.slot.leggings": {
+    "en": "Leggings"
+  },
+  "ezactions.gui.item_equip.slot.boots": {
+    "en": "Boots"
+  },
+  "ezactions.gui.icon_picker.title": {
+    "en": "Choose Icon"
+  },
+  "ezactions.gui.icon_picker.hint.filter": {
+    "en": "Filter by item id, name, or custom id..."
+  },
+  "ezactions.gui.icon_picker.tooltip.custom": {
+    "en": "Custom icon [%s]"
+  },
+  "ezactions.gui.icon_picker.tooltip.item": {
+    "en": "%s [%s]"
+  },
+  "ezactions.gui.keybind_picker.title": {
+    "en": "Choose Keybinding"
+  },
+  "ezactions.gui.keybind_picker.hint.filter": {
+    "en": "Filter by mod / key id / label..."
+  },
+  "ezactions.gui.keybind_picker.use": {
+    "en": "Use"
+  },
+  "ezactions.gui.color_picker.title": {
+    "en": "Pick Color"
+  },
+  "ezactions.gui.color_picker.hex": {
+    "en": "Hex"
+  },
+  "ezactions.gui.color_picker.alpha": {
+    "en": "Alpha"
+  },
+  "ezactions.gui.color_picker.alpha_percent": {
+    "en": "Alpha: %s%%"
+  },
+  "ezactions.gui.radial.title": {
+    "en": "EZ Actions Radial"
+  },
+  "ezactions.gui.radial_preview.title": {
+    "en": "Radial Preview"
+  },
+  "ezactions.gui.radial_preview.loops": {
+    "en": "Preview (loops with 1s pauses)"
+  },
+  "ezactions.gui.radial_preview.sample.sword": {
+    "en": "Sword"
+  },
+  "ezactions.gui.radial_preview.sample.bow": {
+    "en": "Bow"
+  },
+  "ezactions.gui.radial_preview.sample.torch": {
+    "en": "Torch"
+  },
+  "ezactions.gui.radial_preview.sample.pickaxe": {
+    "en": "Pickaxe"
+  },
+  "ezactions.gui.radial_preview.sample.apple": {
+    "en": "Apple"
+  },
+  "ezactions.gui.radial_preview.sample.shield": {
+    "en": "Shield"
+  },
+  "ezactions.gui.radial_preview.sample.pearl": {
+    "en": "Pearl"
+  },
+  "ezactions.gui.radial_preview.sample.potion": {
+    "en": "Potion"
+  },
+  "ezactions.message.restart_required_short": {
+    "en": "Applied on next restart"
+  },
+  "ezactions.message.restart_required_bundles_one": {
+    "en": "[EZActions] New bundle keybind(s) are applied on restart: %s"
+  },
+  "ezactions.message.restart_required_bundles_more": {
+    "en": "[EZActions] New bundle keybind(s) are applied on restart: %s (+%s more)"
+  },
+  "ezactions.message.export_success": {
+    "en": "Exported %s items to clipboard."
+  },
+  "ezactions.message.export_failed": {
+    "en": "Export failed (see log)."
+  },
+  "ezactions.message.clipboard_empty": {
+    "en": "Clipboard is empty."
+  },
+  "ezactions.message.clipboard_not_json": {
+    "en": "Clipboard doesn't contain JSON."
+  },
+  "ezactions.message.import_root_not_array": {
+    "en": "Import failed: root JSON is not an array."
+  },
+  "ezactions.message.import_entry_not_object": {
+    "en": "Import failed: entry #%s not an object."
+  },
+  "ezactions.message.import_entry_invalid": {
+    "en": "Import failed: entry #%s invalid."
+  },
+  "ezactions.message.import_failed_saving": {
+    "en": "Import failed while saving."
+  },
+  "ezactions.message.import_success": {
+    "en": "Imported %s items from clipboard."
+  },
+  "ezactions.message.import_failed": {
+    "en": "Import failed (see log)."
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "category.cobblenav.general": {
+    "en": "CobbleNav"
+  },
+  "gui.cobblenav.edit.context": {
+    "en": "Edit %1$s"
+  },
+  "gui.cobblenav.search.context": {
+    "en": "Search %1$s"
+  },
+  "gui.cobblenav.reset": {
+    "en": "Reset"
+  },
+  "gui.cobblenav.client_config.option.screen_scale": {
+    "en": "Screen Scale"
+  },
+  "gui.cobblenav.client_config.option.enable_blur_effect": {
+    "en": "Enable Blur Effect"
+  },
+  "gui.cobblenav.client_config.option.send_error_messages_to_chat": {
+    "en": "Send Error Messages to Chat"
+  },
+  "gui.cobblenav.client_config.option.pokefinder_screen_scale": {
+    "en": "PokéFinder Screen Scale"
+  },
+  "gui.cobblenav.client_config.option.pokefinder_overlay_scale": {
+    "en": "PokéFinder Overlay Scale"
+  },
+  "gui.cobblenav.client_config.option.pokefinder_overlay_offset_x": {
+    "en": "PokéFinder Overlay Offset X"
+  },
+  "gui.cobblenav.client_config.option.pokefinder_overlay_offset_y": {
+    "en": "PokéFinder Overlay Offset Y"
+  },
+  "gui.cobblenav.client_config.option.enable_display_of_names_on_radar": {
+    "en": "Enable Display of Names on Radar"
+  },
+  "gui.cobblenav.client_config.option.track_arrow_y_offset": {
+    "en": "Track Arrow Y Offset"
+  },
+  "gui.cobblenav.client_config.option.max_cloud_number": {
+    "en": "Max Cloud Number"
+  },
+  "gui.cobblenav.client_config.option.max_cloud_velocity": {
+    "en": "Max Cloud Velocity"
+  },
+  "gui.cobblenav.client_config.option.enable_item_shaking": {
+    "en": "Enable Item Shaking"
+  },
+  "gui.cobblenav.client_config.option.enable_multiple_model_items": {
+    "en": "Enable Multiple Model Items"
+  },
+  "gui.cobblenav.client_config.option.obscure_uncaught_pokemon": {
+    "en": "Show Uncaught Pokémon as Silhouettes"
+  },
+  "gui.cobblenav.server_config.option.hide_unknown_pokemon": {
+    "en": "Hide Unknown Pokémon"
+  },
+  "gui.cobblenav.server_config.option.hide_conditions_of_unknown_spawns": {
+    "en": "Hide Conditions of Unknown Spawns"
+  },
+  "gui.cobblenav.server_config.option.hide_natural_block_conditions": {
+    "en": "Hide Natural Block Conditions"
+  },
+  "gui.cobblenav.server_config.option.percentage_for_known_herd": {
+    "en": "Percentage for Known Herd"
+  },
+  "gui.cobblenav.server_config.option.sync_labels_with_client": {
+    "en": "Sync Labels with Client"
+  },
+  "gui.cobblenav.server_config.option.sync_ev_yield_with_client": {
+    "en": "Sync EV Yield with Client"
+  },
+  "gui.cobblenav.server_config.option.search_area_width": {
+    "en": "Search Area Width"
+  },
+  "gui.cobblenav.server_config.option.search_area_height": {
+    "en": "Search Area Height"
+  },
+  "item.cobblenav.fishingnav_item.tooltip": {
+    "en": "Press SHIFT and Right Click to open while fishing"
+  },
+  "item.cobblenav.pokenav_item.base": {
+    "en": "Base"
+  },
+  "item.cobblenav.pokenav_item.custom": {
+    "en": "Custom"
+  },
+  "item.cobblenav.pokenav_item.white": {
+    "en": "White"
+  },
+  "item.cobblenav.pokenav_item.light_gray": {
+    "en": "Light Gray"
+  },
+  "item.cobblenav.pokenav_item.gray": {
+    "en": "Gray"
+  },
+  "item.cobblenav.pokenav_item.black": {
+    "en": "Black"
+  },
+  "item.cobblenav.pokenav_item.brown": {
+    "en": "Brown"
+  },
+  "item.cobblenav.pokenav_item.red": {
+    "en": "Red"
+  },
+  "item.cobblenav.pokenav_item.orange": {
+    "en": "Orange"
+  },
+  "item.cobblenav.pokenav_item.yellow": {
+    "en": "Yellow"
+  },
+  "item.cobblenav.pokenav_item.lime": {
+    "en": "Lime"
+  },
+  "item.cobblenav.pokenav_item.green": {
+    "en": "Green"
+  },
+  "item.cobblenav.pokenav_item.cyan": {
+    "en": "Cyan"
+  },
+  "item.cobblenav.pokenav_item.light_blue": {
+    "en": "Light Blue"
+  },
+  "item.cobblenav.pokenav_item.blue": {
+    "en": "Blue"
+  },
+  "item.cobblenav.pokenav_item.purple": {
+    "en": "Purple"
+  },
+  "item.cobblenav.pokenav_item.magenta": {
+    "en": "Magenta"
+  },
+  "item.cobblenav.pokenav_item.pink": {
+    "en": "Pink"
+  },
+  "item.cobblenav.pokenav_item.gholdengo": {
+    "en": "Gholdengo"
+  },
+  "item.cobblenav.pokenav_item.invisible_gholdengo": {
+    "en": "Gholdengo 1.5.1"
+  },
+  "item.cobblenav.pokenav_item.netherite": {
+    "en": "Netherite"
+  },
+  "item.cobblenav.pokenav_item.wanderer": {
+    "en": "Wanderer"
+  },
+  "__comment": {
+    "en": "maybe remove?"
+  },
+  "gui.cobblenav.menu.location.screen": {
+    "en": "The location screen displays all possible Pokémon that can spawn in your area, separated by buckets. Tooltips that appear when you hover over a Pokémon display more detailed information, as well as the conditions that affected the chance of spawning in your particular case."
+  },
+  "gui.cobblenav.menu.location.bucket_checkbox": {
+    "en": "The checkbox at the bottom allows you to decide whether the probability of triggering a bucket should be considered when calculating the odds. If checked, your actual chance of spawning will be displayed. If not, the chance of a Pokémon spawning when a specific bucket is triggered will be shown instead."
+  },
+  "gui.cobblenav.support_button.header.location_screen": {
+    "en": "Location - Support"
+  },
+  "gui.cobblenav.support.finder_screen": {
+    "en": "The finder screen shows the best Pokémon in the area. Pokémon are ranked by the number of perfect stats, the presence of a hidden ability and egg move, and whether they are shiny. If there is no Pokémon on the screen, then there are none in the area."
+  },
+  "gui.cobblenav.support.potential_stars": {
+    "en": "The stars that appear on the top left represent the number of perfect stats."
+  },
+  "gui.cobblenav.support.stats_table": {
+    "en": "The Pokémon's species name, elemental type, ability, and egg move, if present, are displayed in the table at the bottom right."
+  },
+  "gui.cobblenav.support.track_button": {
+    "en": "Pressing the “Let's track it down!” button will switch the PokéNav into tracking mode. By following the arrow, you will be able to track the Pokémon you have found. Re-opening the PokéNav will automatically end the tracking."
+  },
+  "gui.cobblenav.support.pokefinder_button": {
+    "en": "Clicking the adjacent button will set your PokéFinder to track this species of Pokémon."
+  },
+  "gui.cobblenav.info_button.header.name": {
+    "en": "Name"
+  },
+  "gui.cobblenav.info_button.body.name": {
+    "en": "Name of the species of Pokémon found"
+  },
+  "gui.cobblenav.info_button.header.type": {
+    "en": "Type"
+  },
+  "gui.cobblenav.info_button.body.type": {
+    "en": "Elemental type of the form of Pokémon found"
+  },
+  "gui.cobblenav.info_button.header.ability": {
+    "en": "Ability"
+  },
+  "gui.cobblenav.info_button.body.ability": {
+    "en": "Ability of the Pokémon found. Marked with an exclamation mark if the ability is hidden"
+  },
+  "gui.cobblenav.info_button.header.egg_move": {
+    "en": "Egg Move"
+  },
+  "gui.cobblenav.info_button.body.egg_move": {
+    "en": "Egg move of the Pokémon found. Marked with an exclamation mark if present"
+  },
+  "gui.cobblenav.notification.pokefinder_updated": {
+    "en": "Pokémon added to PokéFinder"
+  },
+  "gui.cobblenav.notification.newly_catalogued": {
+    "en": "Newly catalogued spawns: %s"
+  },
+  "gui.cobblenav.notification.pokesnack": {
+    "en": "PokéSnack effect taken into account!"
+  },
+  "gui.cobblenav.notification.catalogue_updated": {
+    "en": "The spawn catalogue has been updated with %s"
+  },
+  "gui.cobblenav.species": {
+    "en": "Species"
+  },
+  "gui.cobblenav.aspects": {
+    "en": "Aspects"
+  },
+  "gui.cobblenav.labels": {
+    "en": "Labels"
+  },
+  "gui.cobblenav.level": {
+    "en": "%s lvl"
+  },
+  "gui.cobblenav.unknown_biome": {
+    "en": "Unknown Biome"
+  },
+  "gui.cobblenav.apply_bucket": {
+    "en": "Apply Bucket Chance"
+  },
+  "gui.cobblenav.strict_aspect_check": {
+    "en": "Strict Aspect Check"
+  },
+  "gui.cobblenav.strict_label_check": {
+    "en": "Strict Label Check"
+  },
+  "gui.cobblenav.shiny_only": {
+    "en": "Shiny Only"
+  },
+  "gui.cobblenav.empty_spawns_message": {
+    "en": "There doesn't seem to be anyone living here"
+  },
+  "gui.cobblenav.spawn_data.title.result": {
+    "en": "Result"
+  },
+  "gui.cobblenav.spawn_data.title.rarity": {
+    "en": "Rarity"
+  },
+  "gui.cobblenav.spawn_data.title.conditions": {
+    "en": "Conditions"
+  },
+  "gui.cobblenav.spawn_data.title.anticonditions": {
+    "en": "Anti-Conditions"
+  },
+  "gui.cobblenav.spawn_data.pokemon": {
+    "en": "Pokemon: "
+  },
+  "gui.cobblenav.spawn_data.pokemon_herd": {
+    "en": "Pokemon: "
+  },
+  "gui.cobblenav.spawn_data.level": {
+    "en": "Level: %s"
+  },
+  "gui.cobblenav.spawn_data.bucket": {
+    "en": "Bucket: "
+  },
+  "gui.cobblenav.spawn_data.herd": {
+    "en": "%s Herd"
+  },
+  "gui.cobblenav.spawn_data.spawn_chance": {
+    "en": "Chance: %s%%"
+  },
+  "gui.cobblenav.spawn_data.weight": {
+    "en": "Weight: %s"
+  },
+  "gui.cobblenav.spawn_data.encountered": {
+    "en": "Encountered: "
+  },
+  "gui.cobblenav.spawn_data.id": {
+    "en": "ID: %s"
+  },
+  "gui.cobblenav.spawn_data.position_type": {
+    "en": "Position Type: %s"
+  },
+  "gui.cobblenav.spawn_data.unknown": {
+    "en": "Not Enough Knowledge"
+  },
+  "gui.cobblenav.spawn_data.biomes": {
+    "en": "Biomes: "
+  },
+  "gui.cobblenav.spawn_data.structures": {
+    "en": "Structures: "
+  },
+  "gui.cobblenav.spawn_data.fluid_surface": {
+    "en": "Fluid: "
+  },
+  "gui.cobblenav.spawn_data.fluid_submerged": {
+    "en": "Fluid: "
+  },
+  "gui.cobblenav.spawn_data.depth": {
+    "en": "Depth: "
+  },
+  "gui.cobblenav.spawn_data.depth_surface": {
+    "en": "Depth: "
+  },
+  "gui.cobblenav.spawn_data.y_height": {
+    "en": "Height: "
+  },
+  "gui.cobblenav.spawn_data.coordinates.x": {
+    "en": "x: %s"
+  },
+  "gui.cobblenav.spawn_data.coordinates.z": {
+    "en": "z: %s"
+  },
+  "gui.cobblenav.spawn_data.light": {
+    "en": "Light: "
+  },
+  "gui.cobblenav.spawn_data.sky_light": {
+    "en": "Sky Light: "
+  },
+  "gui.cobblenav.spawn_data.under_open_sky": {
+    "en": "Under Open Sky: "
+  },
+  "gui.cobblenav.spawn_data.time_range": {
+    "en": "Time Period: "
+  },
+  "gui.cobblenav.spawn_data.weather": {
+    "en": "Weather: "
+  },
+  "gui.cobblenav.spawn_data.moon_phase": {
+    "en": "Moon Phase: "
+  },
+  "gui.cobblenav.spawn_data.slime_chunk": {
+    "en": "Slime Chunk: "
+  },
+  "gui.cobblenav.spawn_data.bait": {
+    "en": "Bait: "
+  },
+  "gui.cobblenav.spawn_data.lure_level": {
+    "en": "Lure Level: "
+  },
+  "gui.cobblenav.spawn_data.rod": {
+    "en": "Rod: "
+  },
+  "gui.cobblenav.spawn_data.rod_type": {
+    "en": "Rod Type: "
+  },
+  "gui.cobblenav.spawn_data.mal.key_item": {
+    "en": "Key Item: "
+  },
+  "gui.cobblenav.spawn_data.mal.items": {
+    "en": "Items: "
+  },
+  "gui.cobblenav.spawn_data.mal.pokemon": {
+    "en": "Party: "
+  },
+  "gui.cobblenav.spawn_data.mal.zygarde_cube": {
+    "en": "Zygarde Cube Charge: %s Cells, %s Cores"
+  },
+  "gui.cobblenav.spawn_data.counter.overall_counts": {
+    "en": "Captures: %s, KO: %s"
+  },
+  "gui.cobblenav.spawn_data.counter.streak_counts": {
+    "en": "Capture Streak: %s, KO Streak: %s"
+  },
+  "gui.cobblenav.spawn_data_counter.streak_appendage": {
+    "en": " (%s Streak)"
+  },
+  "gui.cobblenav.spawn_data.counter.fish": {
+    "en": "Fishing Count: %s"
+  },
+  "gui.cobblenav.spawn_data.counter.count_condition.capture": {
+    "en": "Capture: %s"
+  },
+  "gui.cobblenav.spawn_data.counter.count_condition.ko": {
+    "en": "KO: %s"
+  },
+  "gui.cobblenav.spawn_data.counter.count_condition.resurrection": {
+    "en": "Resurrect: %s"
+  },
+  "gui.cobblenav.spawn_data.counter.count_condition.fish": {
+    "en": "Fish: %s"
+  },
+  "gui.cobblenav.spawn_data.counter.count_condition.hatch": {
+    "en": "Hatch: %s"
+  },
+  "gui.cobblenav.spawn_data.counter.streak_condition.capture": {
+    "en": "Capture (Streak): %s"
+  },
+  "gui.cobblenav.spawn_data.counter.streak_condition.ko": {
+    "en": "KO (Streak): %s"
+  },
+  "gui.cobblenav.spawn_data.counter.streak_condition.resurrection": {
+    "en": "Resurrect (Streak): %s"
+  },
+  "gui.cobblenav.spawn_data.counter.streak_condition.fish": {
+    "en": "Fish (Streak): %s"
+  },
+  "gui.cobblenav.spawn_data.counter.streak_condition.hatch": {
+    "en": "Hatch (Streak): %s"
+  },
+  "gui.cobblenav.finder.find_button": {
+    "en": "Let's track it down!"
+  },
+  "gui.cobblenav.finder.no_egg_move": {
+    "en": "No Egg Move"
+  },
+  "gui.cobblenav.finder.pokemon_not_found": {
+    "en": "No luck finding anything"
+  },
+  "gui.cobblenav.finder.distance": {
+    "en": "%s Blocks"
+  },
+  "bucket.cobblenav.common": {
+    "en": "common"
+  },
+  "bucket.cobblenav.uncommon": {
+    "en": "uncommon"
+  },
+  "bucket.cobblenav.rare": {
+    "en": "rare"
+  },
+  "bucket.cobblenav.ultra-rare": {
+    "en": "ultra-rare"
+  },
+  "bucket.cobblenav.boss": {
+    "en": "boss"
+  },
+  "gui.cobblenav.true": {
+    "en": "Yes"
+  },
+  "gui.cobblenav.false": {
+    "en": "No"
+  },
+  "weather.cobblenav.rain": {
+    "en": "Raining"
+  },
+  "weather.cobblenav.thunder": {
+    "en": "Thundering"
+  },
+  "weather.cobblenav.clear": {
+    "en": "Clear"
+  },
+  "moon.cobblenav.full_moon": {
+    "en": "Full Moon"
+  },
+  "moon.cobblenav.waning_gibbous": {
+    "en": "Waning Gibbous"
+  },
+  "moon.cobblenav.third_quarter": {
+    "en": "Third Quarter"
+  },
+  "moon.cobblenav.waning_crescent": {
+    "en": "Waning Crescent"
+  },
+  "moon.cobblenav.new_moon": {
+    "en": "New Moon"
+  },
+  "moon.cobblenav.waxing_crescent": {
+    "en": "Waxing Crescent"
+  },
+  "moon.cobblenav.first_quarter": {
+    "en": "First Quarter"
+  },
+  "moon.cobblenav.waxing_gibbous": {
+    "en": "Waxing Gibbous"
+  },
+  "gui.cobblenav.pokemon_rendering_exception": {
+    "en": "An exception occurred when trying to render %s. The cause could be a conflict between several resource packs that add %s or an outdated version of one. Make sure your resource packs do not contain any pokémon assets that are in another resource pack or in the main mod. If this does not work, report an exception."
+  },
+  "gui.cobblenav.pokefinder.filter.name": {
+    "en": "Translated Pokémon Names"
+  },
+  "gui.cobblenav.pokefinder.filter.properties": {
+    "en": "Pokémon Properties"
+  },
+  "gui.cobblenav.pokefinder.filter.label": {
+    "en": "Pokémon Labels"
+  },
+  "gui.cobblenav.pokefinder.filter.ev_yield": {
+    "en": "EV Yield"
+  },
+  "gui.cobblenav.pokefinder.filter.uncaught": {
+    "en": "Uncaught Pokémon"
+  },
+  "gui.cobblenav.pokefinder.filter.size": {
+    "en": "Pokémon Size (e.g. >1.2, 0.5-0.8)"
+  },
+  "gui.cobblenav.pokefinder.uncaught": {
+    "en": "Uncaught: %s%%"
+  },
+  "gui.cobblenav.pokefinder.ignore_owned": {
+    "en": "Ignore owned & pastured Pokémon"
+  },
+  "gui.cobblenav.pokefinder.ignore_owned.description": {
+    "en": "Hides Pokémon that belong to a player from the radar"
+  },
+  "gui.cobblenav.pokefidner.ev_yield.hp": {
+    "en": "HP"
+  },
+  "gui.cobblenav.pokefidner.ev_yield.atk": {
+    "en": "ATK"
+  },
+  "gui.cobblenav.pokefidner.ev_yield.def": {
+    "en": "DEF"
+  },
+  "gui.cobblenav.pokefidner.ev_yield.spa": {
+    "en": "SPA"
+  },
+  "gui.cobblenav.pokefidner.ev_yield.spd": {
+    "en": "SPD"
+  },
+  "gui.cobblenav.pokefidner.ev_yield.spe": {
+    "en": "SPE"
+  },
+  "structure.cobblenav.ancient_city": {
+    "en": "Ancient City"
+  },
+  "structure.cobblenav.bastion_remnant": {
+    "en": "Bastion Remnant"
+  },
+  "structure.cobblenav.buried_treasure": {
+    "en": "Buried Treasure"
+  },
+  "structure.cobblenav.end_city": {
+    "en": "End City"
+  },
+  "structure.cobblenav.fortress": {
+    "en": "Nether Fortress"
+  },
+  "structure.cobblenav.mansion": {
+    "en": "Woodland Mansion"
+  },
+  "structure.cobblenav.mineshaft_mesa": {
+    "en": "Mesa Mineshaft"
+  },
+  "structure.cobblenav.monument": {
+    "en": "Ocean Monument"
+  },
+  "structure.cobblenav.nether_fossil": {
+    "en": "Nether Fossil"
+  },
+  "structure.cobblenav.ocean_ruin_cold": {
+    "en": "Cold Ocean Ruin"
+  },
+  "structure.cobblenav.ocean_ruin_warm": {
+    "en": "Warm Ocean Ruin"
+  },
+  "structure.cobblenav.pillager_outpost": {
+    "en": "Pillager Outpost"
+  },
+  "structure.cobblenav.ruined_portal_desert": {
+    "en": "Ruined Portal in Desert"
+  },
+  "structure.cobblenav.ruined_portal_jungle": {
+    "en": "Ruined Portal in Jungle"
+  },
+  "structure.cobblenav.ruined_portal_mountain": {
+    "en": "Ruined Portal in Mountain"
+  },
+  "structure.cobblenav.ruined_portal_nether": {
+    "en": "Ruined Portal in Nether"
+  },
+  "structure.cobblenav.ruined_portal_ocean": {
+    "en": "Ruined Portal in Ocean"
+  },
+  "structure.cobblenav.ruined_portal_swamp": {
+    "en": "Ruined Portal in Swamp"
+  },
+  "structure.cobblenav.shipwreck_beached": {
+    "en": "Beached Shipwreck"
+  },
+  "structure.cobblenav.stronghold": {
+    "en": "Stronghold"
+  },
+  "structure.cobblenav.desert_pyramid": {
+    "en": "Desert Pyramid"
+  },
+  "structure.cobblenav.igloo": {
+    "en": "Igloo"
+  },
+  "structure.cobblenav.jungle_pyramid": {
+    "en": "Jungle Pyramid"
+  },
+  "structure.cobblenav.swamp_hut": {
+    "en": "Swamp Hut"
+  },
+  "structure.cobblenav.trail_ruins": {
+    "en": "Trail Ruins"
+  },
+  "structure.cobblenav.village_desert": {
+    "en": "Desert Village"
+  },
+  "structure.cobblenav.village_plains": {
+    "en": "Plains Village"
+  },
+  "structure.cobblenav.village_savanna": {
+    "en": "Savanna Village"
+  },
+  "structure.cobblenav.village_snowy": {
+    "en": "Snowy Village"
+  },
+  "structure.cobblenav.village_taiga": {
+    "en": "Taiga Village"
+  },
+  "structure.cobblenav.cats_spawn_as_black": {
+    "en": "Cats Spawn as Black"
+  },
+  "structure.cobblenav.cats_spawn_in": {
+    "en": "Cats Spawn In"
+  },
+  "structure.cobblenav.dolphin_located": {
+    "en": "Dolphin Located"
+  },
+  "structure.cobblenav.eye_of_ender_located": {
+    "en": "Eye of Ender Located"
+  },
+  "structure.cobblenav.mineshaft": {
+    "en": "Mineshaft"
+  },
+  "structure.cobblenav.ocean_ruin": {
+    "en": "Ocean Ruin"
+  },
+  "structure.cobblenav.on_ocean_explorer_maps": {
+    "en": "On Ocean Explorer Maps"
+  },
+  "structure.cobblenav.on_treasure_maps": {
+    "en": "On Treasure Maps"
+  },
+  "structure.cobblenav.on_woodland_explorer_maps": {
+    "en": "On Woodland Explorer Maps"
+  },
+  "structure.cobblenav.ruined_portal": {
+    "en": "Ruined Portal"
+  },
+  "structure.cobblenav.shipwreck": {
+    "en": "Shipwreck"
+  },
+  "structure.cobblenav.village": {
+    "en": "Village"
+  },
+  "structure.cobblenav.fishing_boat": {
+    "en": "Fishing Boat"
+  },
+  "structure.cobblenav.fossil": {
+    "en": "Fossil"
+  },
+  "structure.cobblenav.gimmi_tower": {
+    "en": "Gimmi Tower"
+  },
+  "structure.cobblenav.ruin": {
+    "en": "Ruin"
+  },
+  "structure.cobblenav.shipwreck_cove": {
+    "en": "Shipwreck Cove"
+  },
+  "structure.cobblenav.fossils/den": {
+    "en": "Den"
+  },
+  "structure.cobblenav.fossils/misc": {
+    "en": "Miscellaneous"
+  },
+  "structure.cobblenav.fossils/pit": {
+    "en": "Pit"
+  },
+  "structure.cobblenav.fossils/pond": {
+    "en": "Pond"
+  },
+  "structure.cobblenav.fossils/tree": {
+    "en": "Tree"
+  },
+  "structure.cobblenav.fossils/vent": {
+    "en": "Vent"
+  },
+  "structure.cobblenav.ruins/arch": {
+    "en": "Arch"
+  },
+  "structure.cobblenav.ruins/misc": {
+    "en": "Miscellaneous"
+  },
+  "structure.cobblenav.ruins/henges": {
+    "en": "Henges"
+  },
+  "structure.cobblenav.ruins/tower": {
+    "en": "Tower"
+  },
+  "structure.cobblenav.fishing_boat/warm_ocean": {
+    "en": "Fishing Boat in Warm Ocean"
+  },
+  "structure.cobblenav.fishing_boat/beach": {
+    "en": "Fishing Boat on Beach"
+  },
+  "structure.cobblenav.fishing_boat/deep_ocean": {
+    "en": "Fishing Boat in Deep Ocean"
+  },
+  "structure.cobblenav.shipwreck_coves/submerged_shipwreck_cove": {
+    "en": "Submerged Shipwreck Cove"
+  },
+  "structure.cobblenav.shipwreck_coves/lush_shipwreck_cove": {
+    "en": "Lush Shipwreck Cove"
+  },
+  "structure.cobblenav.fossils/prehistoric_birch_tree": {
+    "en": "Prehistoric Birch Tree"
+  },
+  "structure.cobblenav.fossils/prehistoric_dripstone_oasis": {
+    "en": "Prehistoric Dripstone Oasis"
+  },
+  "structure.cobblenav.fossils/prehistoric_enhydro_agate": {
+    "en": "Prehistoric Enhydro Agate"
+  },
+  "structure.cobblenav.fossils/prehistoric_eroded_pillar": {
+    "en": "Prehistoric Eroded Pillar"
+  },
+  "structure.cobblenav.fossils/prehistoric_frozen_pond": {
+    "en": "Prehistoric Frozen Pond"
+  },
+  "structure.cobblenav.fossils/prehistoric_frozen_spike": {
+    "en": "Prehistoric Frozen Spike"
+  },
+  "structure.cobblenav.fossils/prehistoric_hydrothermal_vents": {
+    "en": "Prehistoric Hydrothermal Vents"
+  },
+  "structure.cobblenav.fossils/prehistoric_lush_den": {
+    "en": "Prehistoric Lush Den"
+  },
+  "structure.cobblenav.fossils/prehistoric_mossy_pond": {
+    "en": "Prehistoric Mossy Pond"
+  },
+  "structure.cobblenav.fossils/prehistoric_mud_pit": {
+    "en": "Prehistoric Mud Pit"
+  },
+  "structure.cobblenav.fossils/prehistoric_oak_tree": {
+    "en": "Prehistoric Oak Tree"
+  },
+  "structure.cobblenav.fossils/prehistoric_powdered_deposit": {
+    "en": "Prehistoric Powdered Deposit"
+  },
+  "structure.cobblenav.fossils/prehistoric_preserved_skeleton": {
+    "en": "Preserved Skeleton"
+  },
+  "structure.cobblenav.fossils/prehistoric_rooted_pit": {
+    "en": "Rooted Pit"
+  },
+  "structure.cobblenav.fossils/prehistoric_sandy_den": {
+    "en": "Sandy Den"
+  },
+  "structure.cobblenav.fossils/prehistoric_spruce_tree": {
+    "en": "Prehistoric Spruce Tree"
+  },
+  "structure.cobblenav.fossils/prehistoric_submerged_impact": {
+    "en": "Submerged Impact"
+  },
+  "structure.cobblenav.fossils/prehistoric_submerged_spike": {
+    "en": "Submerged Spike"
+  },
+  "structure.cobblenav.fossils/prehistoric_sunscorched_den": {
+    "en": "Sunscorched Den"
+  },
+  "structure.cobblenav.fossils/prehistoric_sunscorched_remains": {
+    "en": "Sunscorched Remains"
+  },
+  "structure.cobblenav.fossils/prehistoric_suspicious_mound": {
+    "en": "Suspicious Mound"
+  },
+  "structure.cobblenav.fossils/prehistoric_underwater_fissure": {
+    "en": "Underwater Fissure"
+  },
+  "structure.cobblenav.fossils/prehistoric_vibrant_hydrothermal_vents": {
+    "en": "Vibrant Hydrothermal Vents"
+  },
+  "structure.cobblenav.ruins/crumbling_arch_ruins": {
+    "en": "Crumbling Arch"
+  },
+  "structure.cobblenav.ruins/decaying_crypt_ruins": {
+    "en": "Decaying Crypt"
+  },
+  "structure.cobblenav.ruins/deserted_gimmi_tower": {
+    "en": "Deserted Gimmi Tower"
+  },
+  "structure.cobblenav.ruins/deserted_house_ruins": {
+    "en": "Deserted House"
+  },
+  "structure.cobblenav.ruins/deserted_tower_ruins": {
+    "en": "Deserted Tower"
+  },
+  "structure.cobblenav.ruins/deserted_town_center_ruins": {
+    "en": "Deserted Town Center"
+  },
+  "structure.cobblenav.ruins/fallen_statue_ruins": {
+    "en": "Fallen Statue"
+  },
+  "structure.cobblenav.ruins/frozen_gimmi_tower": {
+    "en": "Frozen Gimmi Tower"
+  },
+  "structure.cobblenav.ruins/hidden_bunker_ruins": {
+    "en": "Hidden Bunker"
+  },
+  "structure.cobblenav.ruins/lunatone_henge_ruins": {
+    "en": "Lunatone Henge"
+  },
+  "structure.cobblenav.ruins/lush_gimmi_tower": {
+    "en": "Lush Gimmi Tower"
+  },
+  "structure.cobblenav.ruins/mossy_oubliette_ruins": {
+    "en": "Mossy Oubliette"
+  },
+  "structure.cobblenav.ruins/rooted_arch_ruins": {
+    "en": "Rooted Arch"
+  },
+  "structure.cobblenav.ruins/rooted_gimmi_tower": {
+    "en": "Rooted Gimmi Tower"
+  },
+  "structure.cobblenav.ruins/solrock_henge_ruins": {
+    "en": "Solrock Henge"
+  },
+  "structure.cobblenav.ruins/stonjourner_henge_ruins": {
+    "en": "Stonjourner Henge"
+  },
+  "structure.cobblenav.ruins/sunscorched_gimmi_tower": {
+    "en": "Sunscorched Gimmi Tower"
+  },
+  "structure.cobblenav.ruins/temperate_gimmi_tower": {
+    "en": "Temperate Gimmi Tower"
+  },
+  "structure.cobblenav.ruins/toppled_pillars_ruins": {
+    "en": "Toppled Pillars"
+  },
+  "structure.cobblenav.ruins/unstable_cave_ruins": {
+    "en": "Unstable Cave"
+  }
+}

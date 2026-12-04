@@ -1,0 +1,389 @@
+{
+  "move.battleinfo.power": {
+    "en": "⚔ Power: %d"
+  },
+  "move.battleinfo.power.none": {
+    "en": "⚔ Power: —"
+  },
+  "move.battleinfo.accuracy": {
+    "en": "◎ Accuracy: %d%%"
+  },
+  "move.battleinfo.accuracy.none": {
+    "en": "◎ Accuracy: —"
+  },
+  "move.battleinfo.priority": {
+    "en": "⚡ Priority: %s"
+  },
+  "move.battleinfo.speed": {
+    "en": "⚡ Speed: %s"
+  },
+  "move.battleinfo.pp": {
+    "en": "✦ PP: %d/%d"
+  },
+  "move.battleinfo.effect": {
+    "en": "★ Effect: %d%%"
+  },
+  "move.battleinfo.power.stab": {
+    "en": "⚔ Power: %d → %d (STAB)"
+  },
+  "move.battleinfo.accuracy.boost": {
+    "en": "◎ Accuracy: %d%% → %d%%"
+  },
+  "move.battleinfo.crit": {
+    "en": "★ Crit Chance: %s"
+  },
+  "move.battleinfo.ability": {
+    "en": "Ability: %s"
+  },
+  "move.battleinfo.immune": {
+    "en": "Immune (%s)"
+  },
+  "move.battleinfo.mostly_ineffective": {
+    "en": "Mostly ineffective (%s)"
+  },
+  "move.battleinfo.not_effective": {
+    "en": "Not very effective (%s)"
+  },
+  "move.battleinfo.normal_effective": {
+    "en": "Effective (%s)"
+  },
+  "move.battleinfo.super_effective": {
+    "en": "Super effective! (%s)"
+  },
+  "move.battleinfo.extremely_effective": {
+    "en": "Extremely effective! (%s)"
+  },
+  "move.battleinfo.ko.one_hit": {
+    "en": "1-Hit KO"
+  },
+  "move.battleinfo.ko.possible": {
+    "en": "Possible KO"
+  },
+  "move.battleinfo.ko.two_hit_range": {
+    "en": "2HKO range"
+  },
+  "move.battleinfo.ko.unlikely": {
+    "en": "Unlikely KO"
+  },
+  "move.battleinfo.preview.vs": {
+    "en": "vs"
+  },
+  "battle.panel.weakness": {
+    "en": "Weakness:"
+  },
+  "battle.panel.ability": {
+    "en": "Ability:"
+  },
+  "battle.panel.moves": {
+    "en": "Moves:"
+  },
+  "battle.panel.held_item": {
+    "en": "Held Item:"
+  },
+  "switch.tooltip.matchup.vs": {
+    "en": "vs"
+  },
+  "switch.tooltip.matchup.mixed": {
+    "en": "Mixed"
+  },
+  "switch.tooltip.matchup.very_weak": {
+    "en": "Very Weak"
+  },
+  "switch.tooltip.matchup.weak": {
+    "en": "Weak"
+  },
+  "switch.tooltip.matchup.immune": {
+    "en": "Immune"
+  },
+  "switch.tooltip.matchup.resists": {
+    "en": "Resists"
+  },
+  "switch.tooltip.matchup.neutral": {
+    "en": "Neutral"
+  },
+  "category.cobblemon-battle-extras": {
+    "en": "Cobblemon Battle Extras"
+  },
+  "category.cobblemon-battle-extras.controller": {
+    "en": "Controller Settings"
+  },
+  "gui.cobblemon-battle-extras.battle_logs.title": {
+    "en": "Battle Logs"
+  },
+  "gui.cobblemon-battle-extras.battle_logs.open_folder": {
+    "en": "Open Folder"
+  },
+  "gui.cobblemon-battle-extras.battle_logs.delete": {
+    "en": "Delete"
+  },
+  "gui.cobblemon-battle-extras.battle_logs.close": {
+    "en": "Close"
+  },
+  "gui.cobblemon-battle-extras.battle_logs.path_copied": {
+    "en": "§ePath copied to clipboard: %s"
+  },
+  "message.cobblemon-battle-extras.battle_log.saved": {
+    "en": "§a[Battle Log] §7Saved: §f%s"
+  },
+  "confirm.cobblemon-battle-extras.forfeit.title": {
+    "en": "Forfeit Battle?"
+  },
+  "confirm.cobblemon-battle-extras.forfeit.message": {
+    "en": "Forfeiting makes you lose the battle. Are you sure?"
+  },
+  "weather.sandstorm": {
+    "en": "Sandstorm"
+  },
+  "weather.harsh_sunlight": {
+    "en": "Harsh Sunlight"
+  },
+  "weather.rain": {
+    "en": "Rain"
+  },
+  "weather.snow": {
+    "en": "Snow"
+  },
+  "weather.hail": {
+    "en": "Hail"
+  },
+  "terrain.electric_terrain": {
+    "en": "Electric Terrain"
+  },
+  "terrain.grassy_terrain": {
+    "en": "Grassy Terrain"
+  },
+  "terrain.psychic_terrain": {
+    "en": "Psychic Terrain"
+  },
+  "terrain.misty_terrain": {
+    "en": "Misty Terrain"
+  },
+  "field.trick_room": {
+    "en": "Trick Room"
+  },
+  "field.gravity": {
+    "en": "Gravity"
+  },
+  "field.wonder_room": {
+    "en": "Wonder Room"
+  },
+  "field.magic_room": {
+    "en": "Magic Room"
+  },
+  "field.water_sport": {
+    "en": "Water Sport"
+  },
+  "field.mud_sport": {
+    "en": "Mud Sport"
+  },
+  "ability.popup.header": {
+    "en": "⚡ ABILITY ⚡"
+  },
+  "ability.popup.activated": {
+    "en": "%s's %s!"
+  },
+  "ability.popup.message": {
+    "en": "%s's %s!"
+  },
+  "battle.turn_counter": {
+    "en": "Turn %d"
+  },
+  "move.status.leech_seed": {
+    "en": "Leech Seed"
+  },
+  "move.status.leech_seed.description": {
+    "en": "Drains HP each turn"
+  },
+  "move.status.ingrain": {
+    "en": "Ingrain"
+  },
+  "move.status.ingrain.description": {
+    "en": "Restores HP each turn, prevents switching"
+  },
+  "move.status.aqua_ring": {
+    "en": "Aqua Ring"
+  },
+  "move.status.aqua_ring.description": {
+    "en": "Restores HP each turn"
+  },
+  "move.status.substitute": {
+    "en": "Substitute"
+  },
+  "move.status.substitute.description": {
+    "en": "Takes damage in place of the user"
+  },
+  "move.status.soak": {
+    "en": "Soaked"
+  },
+  "move.status.soak.description": {
+    "en": "Changed to Water type"
+  },
+  "move.status.heal_block": {
+    "en": "Heal Block"
+  },
+  "move.status.heal_block.description": {
+    "en": "Cannot recover HP"
+  },
+  "move.status.embargo": {
+    "en": "Embargo"
+  },
+  "move.status.embargo.description": {
+    "en": "Cannot use held items"
+  },
+  "move.status.safeguard": {
+    "en": "Safeguard"
+  },
+  "move.status.safeguard.description": {
+    "en": "Protected from status conditions"
+  },
+  "move.status.mist": {
+    "en": "Mist"
+  },
+  "move.status.mist.description": {
+    "en": "Stats cannot be lowered"
+  },
+  "move.status.lucky_chant": {
+    "en": "Lucky Chant"
+  },
+  "move.status.lucky_chant.description": {
+    "en": "Protected from critical hits"
+  },
+  "tooltip.cobblemon-battle-extras.gimmick.mega": {
+    "en": "Mega Evolve!"
+  },
+  "tooltip.cobblemon-battle-extras.gimmick.tera": {
+    "en": "Terastallize!"
+  },
+  "tooltip.cobblemon-battle-extras.gimmick.dynamax": {
+    "en": "Dynamax!"
+  },
+  "tooltip.cobblemon-battle-extras.gimmick.zmove": {
+    "en": "Z-Move!"
+  },
+  "tooltip.cobblemon-battle-extras.gimmick.ultra": {
+    "en": "Ultra Burst!"
+  },
+  "tooltip.cobblemon-battle-extras.gimmick.generic": {
+    "en": "Gimmick!"
+  },
+  "tooltip.cobblemon-battle-extras.back": {
+    "en": "Go Back"
+  },
+  "tooltip.cobblemon-battle-extras.battle_speed.title": {
+    "en": "Battle Speed Control"
+  },
+  "tooltip.cobblemon-battle-extras.battle_speed.client_animation": {
+    "en": "Client Animation"
+  },
+  "tooltip.cobblemon-battle-extras.battle_speed.server_turn_speed": {
+    "en": "Server Turn Speed"
+  },
+  "tooltip.cobblemon-battle-extras.weakness.multiplier.x4": {
+    "en": "x4:"
+  },
+  "tooltip.cobblemon-battle-extras.weakness.multiplier.x2": {
+    "en": "x2:"
+  },
+  "tooltip.cobblemon-battle-extras.weakness.multiplier.x05": {
+    "en": "x1/2:"
+  },
+  "tooltip.cobblemon-battle-extras.weakness.multiplier.x025": {
+    "en": "x1/4:"
+  },
+  "tooltip.cobblemon-battle-extras.weakness.multiplier.x0": {
+    "en": "x0:"
+  },
+  "tooltip.cobblemon-battle-extras.classic_stat.power": {
+    "en": "Power"
+  },
+  "tooltip.cobblemon-battle-extras.classic_stat.accuracy": {
+    "en": "Accuracy"
+  },
+  "tooltip.cobblemon-battle-extras.classic_stat.priority": {
+    "en": "Priority"
+  },
+  "tooltip.cobblemon-battle-extras.classic_stat.effect": {
+    "en": "Effect"
+  },
+  "tooltip.cobblemon-battle-extras.classic_stat.crit_chance": {
+    "en": "Crit Chance"
+  },
+  "battlelog.cobblemon-battle-extras.side.player": {
+    "en": "PLAYER:"
+  },
+  "battlelog.cobblemon-battle-extras.side.opponent": {
+    "en": "OPPONENT:"
+  },
+  "battle.stat.attack": {
+    "en": "Attack"
+  },
+  "battle.stat.defense": {
+    "en": "Defense"
+  },
+  "battle.stat.special_attack": {
+    "en": "Sp. Atk"
+  },
+  "battle.stat.special_defense": {
+    "en": "Sp. Def"
+  },
+  "battle.stat.speed": {
+    "en": "Speed"
+  },
+  "battle.stat.accuracy": {
+    "en": "Accuracy"
+  },
+  "battle.stat.evasion": {
+    "en": "Evasion"
+  },
+  "battle.stat.crit": {
+    "en": "Crit"
+  },
+  "battle.edge_tab.section.stats": {
+    "en": "Stats"
+  },
+  "battle.edge_tab.section.moves": {
+    "en": "Moves"
+  },
+  "battle.edge_tab.section.abilities": {
+    "en": "Abilities"
+  },
+  "battle.edge_tab.section.held_item": {
+    "en": "Held Item"
+  },
+  "battle.edge_tab.section.weaknesses": {
+    "en": "Weaknesses"
+  },
+  "battle.edge_tab.section.resistances": {
+    "en": "Resistances"
+  },
+  "battle.common.unknown": {
+    "en": "Unknown"
+  },
+  "battle.common.none": {
+    "en": "None"
+  },
+  "battle.stat.abbr.attack": {
+    "en": "ATK"
+  },
+  "battle.stat.abbr.defense": {
+    "en": "DEF"
+  },
+  "battle.stat.abbr.special_attack": {
+    "en": "SPA"
+  },
+  "battle.stat.abbr.special_defense": {
+    "en": "SPD"
+  },
+  "battle.stat.abbr.speed": {
+    "en": "SPE"
+  },
+  "battle.stat.abbr.accuracy": {
+    "en": "ACC"
+  },
+  "battle.stat.abbr.evasion": {
+    "en": "EVA"
+  },
+  "battle.stat.abbr.crit": {
+    "en": "CRT"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tooltip.structure_rewind_watch.watch": {
+    "en": "Rewind the clock; restore the structure."
+  },
+  "message.structure_rewind_watch.started": {
+    "en": "Time rewinds; the structure is being restored..."
+  },
+  "message.structure_rewind_watch.complete": {
+    "en": "The structure has been restored."
+  },
+  "message.structure_rewind_watch.failed": {
+    "en": "Rewind failed. See the server log for details."
+  },
+  "message.structure_rewind_watch.busy": {
+    "en": "A structure is already being restored."
+  },
+  "message.structure_rewind_watch.no_structure": {
+    "en": "No permitted structure nearby."
+  },
+  "message.structure_rewind_watch.too_large": {
+    "en": "This structure exceeds the configured size limit."
+  },
+  "tooltip.structure_rewind_watch.inhibitor_range": {
+    "en": "Blocks Structure Rewind Watch use within %s blocks (including owner and operators)."
+  },
+  "tooltip.structure_rewind_watch.inhibitor_default": {
+    "en": "Blocks watch use nearby. Default radius: 100 blocks; server configurable."
+  },
+  "tooltip.structure_rewind_watch.inhibitor_owner": {
+    "en": "Only the placer or an operator (level 2+) can break this block."
+  },
+  "tooltip.structure_rewind_watch.inhibitor_tick": {
+    "en": "Active while ticking; checks every second. Blast-proof and immovable by pistons."
+  },
+  "message.structure_rewind_watch.inhibited": {
+    "en": "A nearby Rewind Inhibitor prevents the watch from rewinding time."
+  },
+  "message.structure_rewind_watch.inhibitor_owner_only": {
+    "en": "Only the placer or a server operator can break this inhibitor."
+  }
+}

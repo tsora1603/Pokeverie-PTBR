@@ -1,0 +1,23 @@
+{
+  "cobbleeffortvr.ui.pool": {
+    "en": "EV Pool: %s"
+  },
+  "cobbleeffortvr.ui.total": {
+    "en": "Total: %s/510"
+  },
+  "cobbleeffortvr.cmd.pool": {
+    "en": "%s's EV pool: %s"
+  },
+  "cobbleeffortvr.cmd.evs": {
+    "en": "%s's %s %s EVs: %s"
+  },
+  "cobbleeffortvr.cmd.evs.cleared": {
+    "en": "Cleared all EVs of %s's %s"
+  },
+  "cobbleeffortvr.cmd.noslot": {
+    "en": "No Pokémon in party slot %s"
+  },
+  "cobbleeffortvr.cmd.badstat": {
+    "en": "Unknown stat \"%s\", available: %s"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "cobbreeding.msg.egg_hatch.fail": {
+    "en": "Failed to hatch pokemon egg."
+  },
+  "cobbreeding.msg.neuter_button.not_ot": {
+    "en": "Only the original trainer can do this."
+  },
+  "cobbreeding.msg.neuter_button.pokemon_not_found": {
+    "en": "The Pokémon couldn't be found in the party. Its breedable status may be desynced with the server."
+  },
+  "cobbreeding.msg.pasture_button.tooltip": {
+    "en": "Toggle breeding"
+  },
+  "cobbreeding.msg.add_pasture.fail": {
+    "en": "Failed to activate this pasture."
+  },
+  "cobbreeding.msg.add_pasture.too_many_pastures": {
+    "en": "Too many pastures are activated for you."
+  },
+  "cobbreeding.msg.decrypt.success": {
+    "en": "Egg data successfully decrypted"
+  },
+  "cobbreeding.msg.decrypt.fail": {
+    "en": "Failed to decrypt egg data"
+  },
+  "cobbreeding.msg.command.info": {
+    "en": "Cobbreeding (%1$s) is installed!"
+  },
+  "cobbreeding.msg.command.reload": {
+    "en": "Cobbreeding configuration reloaded."
+  },
+  "cobbreeding.msg.command.decrypt.success": {
+    "en": "Pokémon egg held by %1$s successfully decrypted."
+  },
+  "cobbreeding.msg.command.give.no_species": {
+    "en": "A Pokémon species must be specified."
+  },
+  "cobbreeding.msg.command.give.success": {
+    "en": "Successfully gave an egg to %1$s."
+  },
+  "cobbreeding.msg.command.hatch.success": {
+    "en": "Pokémon egg held by %1$s successfully hatched."
+  },
+  "cobbreeding.msg.command.error": {
+    "en": "An error occurred while running the command."
+  },
+  "cobbreeding.msg.command.error.no_egg": {
+    "en": "The target of this command must hold a Pokémon egg in their main hand."
+  },
+  "cobbreeding.config_screen.title": {
+    "en": "Cobbreeding"
+  },
+  "cobbreeding.config_screen.core": {
+    "en": "Core breeding mechanics"
+  },
+  "cobbreeding.config_screen.core.timing": {
+    "en": "Timing settings"
+  },
+  "cobbreeding.config_screen.core.timing.min": {
+    "en": "Minimum amount of ticks in-between eggs"
+  },
+  "cobbreeding.config_screen.core.timing.min.tip": {
+    "en": "Avoid setting this value too low (above 600 ticks to be safe). By default and with the game running properly 20 ticks = 1 second."
+  },
+  "cobbreeding.config_screen.core.timing.max": {
+    "en": "Maximum amount of ticks in-between eggs"
+  },
+  "cobbreeding.config_screen.core.timing.max.tip": {
+    "en": "By default and with the game running properly 20 ticks = 1 second."
+  },
+  "cobbreeding.config_screen.core.timing.hatch_multiplier": {
+    "en": "Egg hatching time multiplier (lower = faster)"
+  },
+  "cobbreeding.config_screen.core.timing.hatch_multiplier.tip": {
+    "en": "Multiplier applied directly to the egg hatching countdown: lowering the multiplier speeds up egg hatching."
+  },
+  "cobbreeding.config_screen.core.timing.mirror_herb": {
+    "en": "Amount of ticks between mirror herb checks"
+  },
+  "cobbreeding.config_screen.core.timing.mirror_herb.tip": {
+    "en": "By default and with the game running properly 20 ticks = 1 second."
+  },
+  "cobbreeding.config_screen.core.shiny": {
+    "en": "Shiny hunting"
+  },
+  "cobbreeding.config_screen.core.shiny.tip": {
+    "en": "Shiny hunting methods and multiplier per method. The multipliers are multiplicative: if two or more are applied then the effects are much greater."
+  },
+  "cobbreeding.config_screen.core.shiny.tip2": {
+    "en": "Example: if two multipliers 4 and 6 are applied, the combined multiplier is not 10 (4+6) but 24 (4×6)."
+  },
+  "cobbreeding.config_screen.core.shiny.method.masuda": {
+    "en": "“Masuda” method"
+  },
+  "cobbreeding.config_screen.core.shiny.method.masuda.tip": {
+    "en": "Applied when the original trainers (OT) of both parent Pokémon are different."
+  },
+  "cobbreeding.config_screen.core.shiny.method.crystal": {
+    "en": "“Crystal” method"
+  },
+  "cobbreeding.config_screen.core.shiny.method.crystal.tip": {
+    "en": "Applied once per shiny parent Pokémon."
+  },
+  "cobbreeding.config_screen.core.shiny.method.always": {
+    "en": "“Always” method"
+  },
+  "cobbreeding.config_screen.core.shiny.method.always.tip": {
+    "en": "Always applied."
+  },
+  "cobbreeding.config_screen.core.hidden_abilities": {
+    "en": "Random hidden abilities"
+  },
+  "cobbreeding.config_screen.core.hidden_abilities.tip": {
+    "en": "Enables getting hidden abilities through breeding without the parent having it (different from main series games)"
+  },
+  "cobbreeding.config_screen.core.forced_abilities": {
+    "en": "Forced mismatched abilities"
+  },
+  "cobbreeding.config_screen.core.forced_abilities.tip": {
+    "en": "Forces the inheritance of abilities that the egg species should not be able to get. These will be marked as forced and won't be changed during evolution."
+  },
+  "cobbreeding.config_screen.core.pasture_inventory_size": {
+    "en": "Pasture inventory size"
+  },
+  "cobbreeding.config_screen.core.pasture_inventory_size.tip": {
+    "en": "How many eggs can a pasture block hold before it's full."
+  },
+  "cobbreeding.config_screen.core.feature_whitelist": {
+    "en": "Inherited features (ADVANCED)"
+  },
+  "cobbreeding.config_screen.core.feature_whitelist.tip": {
+    "en": "Species features that should be passed down to the eggs."
+  },
+  "cobbreeding.config_screen.extra": {
+    "en": "Extra mechanics"
+  },
+  "cobbreeding.config_screen.extra.custom_eggs": {
+    "en": "Custom egg colours"
+  },
+  "cobbreeding.config_screen.extra.custom_eggs.tip": {
+    "en": "Replaces the default egg texture with type based alternatives."
+  },
+  "cobbreeding.config_screen.extra.hoppers": {
+    "en": "Hopper extraction"
+  },
+  "cobbreeding.config_screen.extra.hoppers.tip": {
+    "en": "Enables hoppers to pull eggs out of pasture block inventories."
+  },
+  "cobbreeding.config_screen.extra.encryption": {
+    "en": "Egg encryption"
+  },
+  "cobbreeding.config_screen.extra.encryption.tip": {
+    "en": "Enables egg contents encryption to prevent access to information."
+  },
+  "cobbreeding.config_screen.extra.encryption.tip2": {
+    "en": "Disable if you are using mods that read the egg contents to display more information. (only for single player mode)"
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto": {
+    "en": "Ditto + Ditto breeding mechanics"
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.random_egg": {
+    "en": "Ditto + Ditto breeding giving random eggs"
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.random_egg.tip": {
+    "en": "Random eggs do not carry any species or form data and are instead resolved when the egg hatches."
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_legendary": {
+    "en": "Ditto + Ditto breeding allows legendary (and mythical) Pokémon in eggs"
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_legendary.tip": {
+    "en": "Enables random eggs to hatch into legendary (and mythical) Pokémon."
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_paradox": {
+    "en": "Ditto + Ditto breeding allows paradox Pokémon in eggs"
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_paradox.tip": {
+    "en": "Enables random eggs to hatch into paradox Pokémon."
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_ultra_beast": {
+    "en": "Ditto + Ditto breeding allows ultra beasts in eggs"
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_ultra_beast.tip": {
+    "en": "Enables random eggs to hatch into ultra beasts."
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_undiscovered": {
+    "en": "Ditto + Ditto breeding allows unbreedable Pokémon in eggs (that are not legendary/mythical, paradox, or ultra beasts)"
+  },
+  "cobbreeding.config_screen.extra.ditto_ditto.allow_undiscovered.tip": {
+    "en": "Enables random eggs to hatch into Pokémon from the undiscovered egg group (that are not legendary/mythical, paradox, or ultra beasts)."
+  },
+  "cobbreeding.config_screen.extra.compat": {
+    "en": "Compatibility patches settings"
+  },
+  "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations": {
+    "en": "Cobblemon Size Variations"
+  },
+  "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations.tip": {
+    "en": "Toggles the compatibility patch on or off."
+  }
+}

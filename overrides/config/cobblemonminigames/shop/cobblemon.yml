@@ -5,10 +5,10 @@ requires-mods:
 categories:
   - id: pokeballs
     enabled: true
-    name: "精灵球"
+    name: "Poké Balls"
     icon: "cobblemon:poke_ball"
     subcategories:
-      - name: "标准球"
+      - name: "Balls Comuns"
         items:
           - type: item
             id: "cobblemon:poke_ball"
@@ -35,7 +35,7 @@ categories:
             price: 25
             rarity: uncommon
 
-      - name: "特殊球"
+      - name: "Balls Especiais"
         items:
           - type: item
             id: "cobblemon:safari_ball"
@@ -78,7 +78,7 @@ categories:
             price: 40
             rarity: rare
 
-      - name: "柑果球"
+      - name: "Apricorn Balls"
         items:
           - type: item
             id: "cobblemon:friend_ball"
@@ -109,7 +109,7 @@ categories:
             price: 45
             rarity: rare
 
-      - name: "制作材料"
+      - name: "Materiais de Fabricação"
         items:
           - type: item
             id: "cobblemon:tumblestone"
@@ -124,7 +124,7 @@ categories:
             price: 40
             rarity: uncommon
 
-      - name: "传说球"
+      - name: "Balls Lendárias"
         items:
           - type: item
             id: "cobblemon:master_ball"
@@ -141,10 +141,10 @@ categories:
 
   - id: medicine
     enabled: true
-    name: "药品"
+    name: "Remédios"
     icon: "cobblemon:potion"
     subcategories:
-      - name: "伤药"
+      - name: "Potions"
         items:
           - type: item
             id: "cobblemon:potion"
@@ -167,7 +167,7 @@ categories:
             price: 160
             rarity: rare
 
-      - name: "复活与回复"
+      - name: "Reviver e Recuperar"
         items:
           - type: item
             id: "cobblemon:revive"
@@ -186,7 +186,7 @@ categories:
             price: 120
             rarity: rare
 
-      - name: "状态治疗"
+      - name: "Cura de Status"
         items:
           - type: item
             id: "cobblemon:antidote"
@@ -213,7 +213,7 @@ categories:
             price: 20
             rarity: common
 
-      - name: "草药与小食"
+      - name: "Ervas e Petiscos"
         items:
           - type: item
             id: "cobblemon:heal_powder"
@@ -266,10 +266,10 @@ categories:
 
   - id: evolution
     enabled: true
-    name: "进化"
+    name: "Evolução"
     icon: "cobblemon:fire_stone"
     subcategories:
-      - name: "进化之石"
+      - name: "Pedras Evolutivas"
         items:
           - type: item
             id: "cobblemon:fire_stone"
@@ -312,7 +312,7 @@ categories:
             price: 200
             rarity: rare
 
-      - name: "通讯进化道具"
+      - name: "Itens de Evolução por Troca"
         items:
           - type: item
             id: "cobblemon:link_cable"
@@ -379,7 +379,7 @@ categories:
             price: 300
             rarity: rare
 
-      - name: "糖饰"
+      - name: "Sweets"
         items:
           - type: item
             id: "cobblemon:berry_sweet"
@@ -411,7 +411,7 @@ categories:
             rarity: uncommon
 
 
-      - name: "古代钓竿"
+      - name: "Varas de Pescar Antigas"
         items:
           - type: item
             id: "cobblemon:ancient_origin_rod"
@@ -440,10 +440,10 @@ categories:
 
   - id: battle_training
     enabled: true
-    name: "对战与培养"
+    name: "Batalha e Treino"
     icon: "cobblemon:rare_candy"
     subcategories:
-      - name: "对战携带道具"
+      - name: "Itens Segurados de Batalha"
         items:
           - type: item
             id: "cobblemon:leftovers"
@@ -506,7 +506,7 @@ categories:
             price: 60
             rarity: uncommon
 
-      - name: "功能携带道具"
+      - name: "Itens Segurados Utilitários"
         items:
           - type: item
             id: "cobblemon:exp_share"
@@ -541,7 +541,7 @@ categories:
             price: 80
             rarity: uncommon  
 
-      - name: "经验糖果"
+      - name: "Exp. Candies"
         items:
           - type: item
             id: "cobblemon:exp_candy_xs"
@@ -575,7 +575,7 @@ categories:
             price: 200
             rarity: rare  
 
-      - name: "增强剂"
+      - name: "Vitaminas"
         items:
           - type: item
             id: "cobblemon:protein"
@@ -602,7 +602,7 @@ categories:
             price: 300
             rarity: rare
 
-      - name: "PP与特性"
+      - name: "PP e Habilidades"
         items:
           - type: item
             id: "cobblemon:pp_up"
@@ -621,7 +621,7 @@ categories:
             price: 800
             rarity: ultra-rare
 
-      - name: "薄荷"
+      - name: "Mints"
         items:
           - type: item
             id: "cobblemon:adamant_mint"

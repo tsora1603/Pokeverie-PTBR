@@ -1,0 +1,17 @@
+{
+  "cobblemonnpcarcquestcompat.dialogue.input": {
+    "en": "Dialogue input"
+  },
+  "cobblemonnpcarcquestcompat.dialogue.input_hint": {
+    "en": "Enter text and press Enter"
+  },
+  "cobblemonnpcarcquestcompat.rct.offer": {
+    "en": "How about a Pokémon battle?"
+  },
+  "cobblemonnpcarcquestcompat.rct.battle": {
+    "en": "Let's battle!"
+  },
+  "cobblemonnpcarcquestcompat.rct.later": {
+    "en": "I need more time to prepare."
+  }
+}

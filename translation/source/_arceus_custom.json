@@ -1,0 +1,30 @@
+{
+  "cobblemon.species.arceuslegendary.name": {
+    "en": "",
+    "zh": "§e§l传说阿尔宙斯"
+  },
+  "cobblemon.move.sanction": {
+    "en": "",
+    "zh": "§e§l§o制裁光砾"
+  },
+  "cobblemon.move.sanction.desc": {
+    "en": "",
+    "zh": "§e§l§o使用石板的力量向对手放出无数克制其属性的光弹   §e§l§o【该攻击必定效果绝佳】"
+  },
+  "cobblemon.ability.genesisbody": {
+    "en": "",
+    "zh": "§e§l§o【创世之躯】"
+  },
+  "cobblemon.ability.godfavorite": {
+    "en": "",
+    "zh": "§e§l§o【神灵的宠爱】"
+  },
+  "cobblemon.battle.activate.genesisbody": {
+    "en": "",
+    "zh": "§e§l§o阿尔宙斯的威压，以自身为中心向四周散开。祂的神力显化为十八属性的石板，不会被任何属性所克制，被祂所使用的一般属性技能将不会被抵抗和免疫！"
+  },
+  "cobblemon.ability.genesisbody.desc": {
+    "en": "",
+    "zh": "宇宙诞生之初便存在的创世之神，祂的神力显化为十八属性的石板，不会被任何属性所克制，被祂所使用的一般属性技能将不会被抵抗和免疫。【该特性无法被破除、模仿、交换、压制】"
+  }
+}

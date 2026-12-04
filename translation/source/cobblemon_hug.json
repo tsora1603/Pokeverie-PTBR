@@ -1,0 +1,35 @@
+{
+  "cobblemon_hug.ui.hug": {
+    "en": "Hug"
+  },
+  "cobblemon_hug.message.already_hugging": {
+    "en": "You are already hugging a Pokémon."
+  },
+  "cobblemon_hug.message.pokemon_gone": {
+    "en": "That Pokémon is no longer here."
+  },
+  "cobblemon_hug.message.too_far": {
+    "en": "Move a little closer before hugging."
+  },
+  "cobblemon_hug.message.pokemon_busy": {
+    "en": "That Pokémon is busy right now."
+  },
+  "cobblemon_hug.message.fainted": {
+    "en": "Let this Pokémon recover before hugging it."
+  },
+  "cobblemon_hug.message.not_owner": {
+    "en": "Only this Pokémon's trainer can hug it."
+  },
+  "cobblemon_hug.message.cooldown": {
+    "en": "Your Pokémon needs a little break before the next hug."
+  },
+  "cobblemon_hug.message.no_room": {
+    "en": "There is not enough safe space for a hug here."
+  },
+  "cobblemon_hug.message.friendship_gained": {
+    "en": "%1$s enjoyed the hug! Friendship +%2$s"
+  },
+  "cobblemon_hug.message.hug_complete": {
+    "en": "%1$s enjoyed spending time with you."
+  }
+}

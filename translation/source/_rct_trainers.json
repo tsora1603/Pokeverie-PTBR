@@ -1,0 +1,6238 @@
+{
+  "ace_trainer_abel_04a5": {
+    "en": "Ace Trainer Abel",
+    "zh": "精英训练家·阿贝尔"
+  },
+  "ace_trainer_alexa_0194": {
+    "en": "Ace Trainer Alexa",
+    "zh": "精英训练家·亚历克莎"
+  },
+  "ace_trainer_alexa_05d7": {
+    "en": "Ace Trainer Alexa",
+    "zh": "精英训练家·亚历克莎"
+  },
+  "ace_trainer_alexa_0603": {
+    "en": "Ace Trainer Alexa",
+    "zh": "精英训练家·亚历克莎"
+  },
+  "ace_trainer_alicia_03a9": {
+    "en": "Ace Trainer Alicia",
+    "zh": "精英训练家·艾丽西亚"
+  },
+  "ace_trainer_allen_03b2": {
+    "en": "Ace Trainer Allen",
+    "zh": "精英训练家·艾伦"
+  },
+  "ace_trainer_alyssa_031c": {
+    "en": "Ace Trainer Alyssa",
+    "zh": "精英训练家·阿丽莎"
+  },
+  "ace_trainer_andrew_0002": {
+    "en": "Ace Trainer Andrew",
+    "zh": "精英训练家·安德鲁"
+  },
+  "ace_trainer_anton_0573": {
+    "en": "Ace Trainer Anton",
+    "zh": "精英训练家·安东"
+  },
+  "ace_trainer_ariana_04a7": {
+    "en": "Ace Trainer Ariana",
+    "zh": "精英训练家·阿丽亚娜"
+  },
+  "ace_trainer_ariana_0506": {
+    "en": "Ace Trainer Ariana",
+    "zh": "精英训练家·阿丽亚娜"
+  },
+  "ace_trainer_arthur_040f": {
+    "en": "Ace Trainer Arthur",
+    "zh": "精英训练家·亚瑟"
+  },
+  "ace_trainer_austina_0198": {
+    "en": "Ace Trainer Austina",
+    "zh": "精英训练家·奥斯汀娜"
+  },
+  "ace_trainer_barry_0058": {
+    "en": "Ace Trainer Barry",
+    "zh": "精英训练家·巴里"
+  },
+  "ace_trainer_berke_018f": {
+    "en": "Ace Trainer Berke",
+    "zh": "精英训练家·伯克"
+  },
+  "ace_trainer_blake_034b": {
+    "en": "Ace Trainer Blake",
+    "zh": "精英训练家·布莱克"
+  },
+  "ace_trainer_brandi_0411": {
+    "en": "Ace Trainer Brandi",
+    "zh": "精英训练家·布兰迪"
+  },
+  "ace_trainer_breanna_03b5": {
+    "en": "Ace Trainer Breanna",
+    "zh": "精英训练家·布里安娜"
+  },
+  "ace_trainer_brenda_0410": {
+    "en": "Ace Trainer Brenda",
+    "zh": "精英训练家·布伦达"
+  },
+  "ace_trainer_brenna_0574": {
+    "en": "Ace Trainer Brenna",
+    "zh": "精英训练家·布伦娜"
+  },
+  "ace_trainer_brooke_0197": {
+    "en": "Ace Trainer Brooke",
+    "zh": "精英训练家·布鲁克"
+  },
+  "ace_trainer_caroline_0193": {
+    "en": "Ace Trainer Caroline",
+    "zh": "精英训练家·卡罗琳"
+  },
+  "ace_trainer_catherine_03b6": {
+    "en": "Ace Trainer Catherine",
+    "zh": "精英训练家·凯瑟琳"
+  },
+  "ace_trainer_cesar_03b1": {
+    "en": "Ace Trainer Cesar",
+    "zh": "精英训练家·塞萨尔"
+  },
+  "ace_trainer_clarice_0412": {
+    "en": "Ace Trainer Clarice",
+    "zh": "精英训练家·克拉丽丝"
+  },
+  "ace_trainer_colby_018a": {
+    "en": "Ace Trainer Colby",
+    "zh": "精英训练家·科尔比"
+  },
+  "ace_trainer_dalton_0353": {
+    "en": "Ace Trainer Dalton",
+    "zh": "精英训练家·道尔顿"
+  },
+  "ace_trainer_dalton_04f0": {
+    "en": "Ace Trainer Dalton",
+    "zh": "精英训练家·道尔顿"
+  },
+  "ace_trainer_dana_04a8": {
+    "en": "Ace Trainer Dana",
+    "zh": "精英训练家·黛娜"
+  },
+  "ace_trainer_deanna_04a6": {
+    "en": "Ace Trainer Deanna",
+    "zh": "精英训练家·迪安娜"
+  },
+  "ace_trainer_deanna_0505": {
+    "en": "Ace Trainer Deanna",
+    "zh": "精英训练家·迪安娜"
+  },
+  "ace_trainer_dennis_03b0": {
+    "en": "Ace Trainer Dennis",
+    "zh": "精英训练家·丹尼斯"
+  },
+  "ace_trainer_dennis_04fe": {
+    "en": "Ace Trainer Dennis",
+    "zh": "精英训练家·丹尼斯"
+  },
+  "ace_trainer_dennis_04ff": {
+    "en": "Ace Trainer Dennis",
+    "zh": "精英训练家·丹尼斯"
+  },
+  "ace_trainer_destiny_03b7": {
+    "en": "Ace Trainer Destiny",
+    "zh": "精英训练家·德斯蒂妮"
+  },
+  "ace_trainer_ernest_031b": {
+    "en": "Ace Trainer Ernest",
+    "zh": "精英训练家·欧内斯特"
+  },
+  "ace_trainer_felix_049f": {
+    "en": "Ace Trainer Felix",
+    "zh": "精英训练家·菲利克斯"
+  },
+  "ace_trainer_garrett_034c": {
+    "en": "Ace Trainer Garrett",
+    "zh": "精英训练家·加勒特"
+  },
+  "ace_trainer_george_0189": {
+    "en": "Ace Trainer George",
+    "zh": "精英训练家·乔治"
+  },
+  "ace_trainer_gilbert_018d": {
+    "en": "Ace Trainer Gilbert",
+    "zh": "精英训练家·吉尔伯特"
+  },
+  "ace_trainer_graham_04a1": {
+    "en": "Ace Trainer Graham",
+    "zh": "精英训练家·格雷厄姆"
+  },
+  "ace_trainer_henry_0383": {
+    "en": "Ace Trainer Henry",
+    "zh": "精英训练家·亨利"
+  },
+  "ace_trainer_isaiah_03a7": {
+    "en": "Ace Trainer Isaiah",
+    "zh": "精英训练家·以赛亚"
+  },
+  "ace_trainer_jake_0367": {
+    "en": "Ace Trainer Jake",
+    "zh": "精英训练家·杰克"
+  },
+  "ace_trainer_jake_04fd": {
+    "en": "Ace Trainer Jake",
+    "zh": "精英训练家·杰克"
+  },
+  "ace_trainer_jamie_03b8": {
+    "en": "Ace Trainer Jamie",
+    "zh": "精英训练家·杰米"
+  },
+  "ace_trainer_janny_00af": {
+    "en": "Ace Trainer Janny",
+    "zh": "精英训练家·珍妮"
+  },
+  "ace_trainer_jasmin_04ad": {
+    "en": "Ace Trainer Jasmin",
+    "zh": "精英训练家·贾斯敏"
+  },
+  "ace_trainer_jonah_040d": {
+    "en": "Ace Trainer Jonah",
+    "zh": "精英训练家·乔纳"
+  },
+  "ace_trainer_jose_049e": {
+    "en": "Ace Trainer Jose",
+    "zh": "精英训练家·何塞"
+  },
+  "ace_trainer_julie_0199": {
+    "en": "Ace Trainer Julie",
+    "zh": "精英训练家·朱莉"
+  },
+  "ace_trainer_kassandra_04ac": {
+    "en": "Ace Trainer Kassandra",
+    "zh": "精英训练家·卡珊德拉"
+  },
+  "ace_trainer_keenan_04a2": {
+    "en": "Ace Trainer Keenan",
+    "zh": "精英训练家·基南"
+  },
+  "ace_trainer_laura_034d": {
+    "en": "Ace Trainer Laura",
+    "zh": "精英训练家·劳拉"
+  },
+  "ace_trainer_leroy_0257": {
+    "en": "Ace Trainer Leroy",
+    "zh": "精英训练家·勒罗伊"
+  },
+  "ace_trainer_leroy_02d6": {
+    "en": "Ace Trainer Leroy",
+    "zh": "精英训练家·勒罗伊"
+  },
+  "ace_trainer_maria_034e": {
+    "en": "Ace Trainer Maria",
+    "zh": "精英训练家·玛丽亚"
+  },
+  "ace_trainer_mariah_0384": {
+    "en": "Ace Trainer Mariah",
+    "zh": "精英训练家·玛丽亚"
+  },
+  "ace_trainer_mary_0192": {
+    "en": "Ace Trainer Mary",
+    "zh": "精英训练家·玛丽"
+  },
+  "ace_trainer_maya_03b9": {
+    "en": "Ace Trainer Maya",
+    "zh": "精英训练家·玛雅"
+  },
+  "ace_trainer_maya_0503": {
+    "en": "Ace Trainer Maya",
+    "zh": "精英训练家·玛雅"
+  },
+  "ace_trainer_maya_0504": {
+    "en": "Ace Trainer Maya",
+    "zh": "精英训练家·玛雅"
+  },
+  "ace_trainer_meagan_04aa": {
+    "en": "Ace Trainer Meagan",
+    "zh": "精英训练家·米根"
+  },
+  "ace_trainer_micah_040e": {
+    "en": "Ace Trainer Micah",
+    "zh": "精英训练家·迈卡"
+  },
+  "ace_trainer_michelle_0258": {
+    "en": "Ace Trainer Michelle",
+    "zh": "精英训练家·米歇尔"
+  },
+  "ace_trainer_michelle_02d7": {
+    "en": "Ace Trainer Michelle",
+    "zh": "精英训练家·米歇尔"
+  },
+  "ace_trainer_mikayla_04a9": {
+    "en": "Ace Trainer Mikayla",
+    "zh": "精英训练家·米凯拉"
+  },
+  "ace_trainer_monique_04af": {
+    "en": "Ace Trainer Monique",
+    "zh": "精英训练家·莫妮克"
+  },
+  "ace_trainer_naomi_0196": {
+    "en": "Ace Trainer Naomi",
+    "zh": "精英训练家·娜奥米"
+  },
+  "ace_trainer_natasha_04ae": {
+    "en": "Ace Trainer Natasha",
+    "zh": "精英训练家·娜塔莎"
+  },
+  "ace_trainer_nick_0055": {
+    "en": "Ace Trainer Nick",
+    "zh": "精英训练家·尼克"
+  },
+  "ace_trainer_olivia_0354": {
+    "en": "Ace Trainer Olivia",
+    "zh": "精英训练家·奥莉维亚"
+  },
+  "ace_trainer_olivia_04f1": {
+    "en": "Ace Trainer Olivia",
+    "zh": "精英训练家·奥莉维亚"
+  },
+  "ace_trainer_omar_0382": {
+    "en": "Ace Trainer Omar",
+    "zh": "精英训练家·奥马尔"
+  },
+  "ace_trainer_owen_018e": {
+    "en": "Ace Trainer Owen",
+    "zh": "精英训练家·欧文"
+  },
+  "ace_trainer_paul_018b": {
+    "en": "Ace Trainer Paul",
+    "zh": "精英训练家·保罗"
+  },
+  "ace_trainer_quinn_04a0": {
+    "en": "Ace Trainer Quinn",
+    "zh": "精英训练家·奎恩"
+  },
+  "ace_trainer_rodolfo_049c": {
+    "en": "Ace Trainer Rodolfo",
+    "zh": "精英训练家·罗多尔福"
+  },
+  "ace_trainer_rodolfo_0500": {
+    "en": "Ace Trainer Rodolfo",
+    "zh": "精英训练家·罗多尔福"
+  },
+  "ace_trainer_rolando_018c": {
+    "en": "Ace Trainer Rolando",
+    "zh": "精英训练家·罗兰多"
+  },
+  "ace_trainer_ruben_03b4": {
+    "en": "Ace Trainer Ruben",
+    "zh": "精英训练家·鲁本"
+  },
+  "ace_trainer_runan_007c": {
+    "en": "Ace Trainer Runan",
+    "zh": "精英训练家·鲁南"
+  },
+  "ace_trainer_samantha_0052": {
+    "en": "Ace Trainer Samantha",
+    "zh": "精英训练家·萨曼莎"
+  },
+  "ace_trainer_samuel_0188": {
+    "en": "Ace Trainer Samuel",
+    "zh": "精英训练家·塞缪尔"
+  },
+  "ace_trainer_sandra_04ab": {
+    "en": "Ace Trainer Sandra",
+    "zh": "精英训练家·桑德拉"
+  },
+  "ace_trainer_saul_049d": {
+    "en": "Ace Trainer Saul",
+    "zh": "精英训练家·索尔"
+  },
+  "ace_trainer_saul_0501": {
+    "en": "Ace Trainer Saul",
+    "zh": "精英训练家·索尔"
+  },
+  "ace_trainer_savannah_03a8": {
+    "en": "Ace Trainer Savannah",
+    "zh": "精英训练家·萨凡纳"
+  },
+  "ace_trainer_sergio_03a6": {
+    "en": "Ace Trainer Sergio",
+    "zh": "精英训练家·塞尔吉奥"
+  },
+  "ace_trainer_shannon_0195": {
+    "en": "Ace Trainer Shannon",
+    "zh": "精英训练家·香农"
+  },
+  "ace_trainer_shannon_0368": {
+    "en": "Ace Trainer Shannon",
+    "zh": "精英训练家·香农"
+  },
+  "ace_trainer_shannon_0502": {
+    "en": "Ace Trainer Shannon",
+    "zh": "精英训练家·香农"
+  },
+  "ace_trainer_sharon_00ae": {
+    "en": "Ace Trainer Sharon",
+    "zh": "精英训练家·莎伦"
+  },
+  "ace_trainer_skyler_04a4": {
+    "en": "Ace Trainer Skyler",
+    "zh": "精英训练家·斯凯勒"
+  },
+  "ace_trainer_stefan_04a3": {
+    "en": "Ace Trainer Stefan",
+    "zh": "精英训练家·斯特凡"
+  },
+  "ace_trainer_sydney_0385": {
+    "en": "Ace Trainer Sydney",
+    "zh": "精英训练家·西德尼"
+  },
+  "ace_trainer_symes_0071": {
+    "en": "Ace Trainer Symes",
+    "zh": "精英训练家·赛姆斯"
+  },
+  "ace_trainer_warren_0191": {
+    "en": "Ace Trainer Warren",
+    "zh": "精英训练家·沃伦"
+  },
+  "ace_trainer_wilton_0133": {
+    "en": "Ace Trainer Wilton",
+    "zh": "精英训练家·威尔顿"
+  },
+  "ace_trainer_yuji_0190": {
+    "en": "Ace Trainer Yuji",
+    "zh": "精英训练家·雄二"
+  },
+  "ace_trainer_zachery_03b3": {
+    "en": "Ace Trainer Zachery",
+    "zh": "精英训练家·扎卡里"
+  },
+  "aroma_lady_alison_0480": {
+    "en": "Aroma Lady Alison",
+    "zh": "香氛小姐·艾莉森"
+  },
+  "aroma_lady_angela_039e": {
+    "en": "Aroma Lady Angela",
+    "zh": "香氛小姐·安吉拉"
+  },
+  "aroma_lady_elizabeth_02f7": {
+    "en": "Aroma Lady Elizabeth",
+    "zh": "香氛小姐·伊丽莎白"
+  },
+  "aroma_lady_elizabeth_04db": {
+    "en": "Aroma Lady Elizabeth",
+    "zh": "香氛小姐·伊丽莎白"
+  },
+  "aroma_lady_elizabeth_04dc": {
+    "en": "Aroma Lady Elizabeth",
+    "zh": "香氛小姐·伊丽莎白"
+  },
+  "aroma_lady_elizabeth_04dd": {
+    "en": "Aroma Lady Elizabeth",
+    "zh": "香氛小姐·伊丽莎白"
+  },
+  "aroma_lady_hannah_030e": {
+    "en": "Aroma Lady Hannah",
+    "zh": "香氛小姐·汉娜"
+  },
+  "aroma_lady_jenna_039d": {
+    "en": "Aroma Lady Jenna",
+    "zh": "香氛小姐·珍娜"
+  },
+  "aroma_lady_miah_024c": {
+    "en": "Aroma Lady Miah",
+    "zh": "香氛小姐·米娅"
+  },
+  "aroma_lady_nikki_020b": {
+    "en": "Aroma Lady Nikki",
+    "zh": "香氛小姐·妮基"
+  },
+  "aroma_lady_rose_0241": {
+    "en": "Aroma Lady Rose",
+    "zh": "香氛小姐·罗丝"
+  },
+  "aroma_lady_teighler_02ef": {
+    "en": "Aroma Lady Teighler",
+    "zh": "香氛小姐·泰格勒"
+  },
+  "aroma_lady_violet_022e": {
+    "en": "Aroma Lady Violet",
+    "zh": "香氛小姐·维奥莱特"
+  },
+  "artist_ismael_0481": {
+    "en": "Artist Ismael",
+    "zh": "艺术家·伊斯梅尔"
+  },
+  "artist_kevin_04de": {
+    "en": "Artist Kevin",
+    "zh": "艺术家·凯文"
+  },
+  "artist_kevin_04df": {
+    "en": "Artist Kevin",
+    "zh": "艺术家·凯文"
+  },
+  "artist_kevin_04e0": {
+    "en": "Artist Kevin",
+    "zh": "艺术家·凯文"
+  },
+  "artist_william_030f": {
+    "en": "Artist William",
+    "zh": "艺术家·威廉"
+  },
+  "battle_girl_helen_0308": {
+    "en": "Battle Girl Helen",
+    "zh": "对战女孩·海伦"
+  },
+  "battle_girl_helen_04e1": {
+    "en": "Battle Girl Helen",
+    "zh": "对战女孩·海伦"
+  },
+  "battle_girl_helen_04e2": {
+    "en": "Battle Girl Helen",
+    "zh": "对战女孩·海伦"
+  },
+  "battle_girl_helen_04e3": {
+    "en": "Battle Girl Helen",
+    "zh": "对战女孩·海伦"
+  },
+  "battle_girl_kelsey_02f6": {
+    "en": "Battle Girl Kelsey",
+    "zh": "对战女孩·凯尔西"
+  },
+  "battle_girl_tylor_0403": {
+    "en": "Battle Girl Tylor",
+    "zh": "对战女孩·泰勒"
+  },
+  "battleground_alice_05f4": {
+    "en": "Battleground Alice",
+    "zh": "对战殿堂爱丽丝"
+  },
+  "battleground_benjamin_05f9": {
+    "en": "Battleground Benjamin",
+    "zh": "对战殿堂本杰明"
+  },
+  "battleground_big_mo_05f7": {
+    "en": "Battleground Big Mo",
+    "zh": "对战殿堂大莫"
+  },
+  "battleground_mel_05f5": {
+    "en": "Battleground Mel",
+    "zh": "对战殿堂梅尔"
+  },
+  "battleground_mirskle_05f2": {
+    "en": "Leader Mirskle",
+    "zh": "馆主·米尔斯克"
+  },
+  "battleground_tessy_05f8": {
+    "en": "Battleground Tessy",
+    "zh": "对战殿堂泰茜"
+  },
+  "battleground_vega_05f3": {
+    "en": "Battleground Vega",
+    "zh": "对战殿堂维加"
+  },
+  "beauty_bridget_0109": {
+    "en": "Beauty Bridget",
+    "zh": "大姐姐·布丽奇特"
+  },
+  "beauty_cyndy_03f2": {
+    "en": "Beauty Cyndy",
+    "zh": "大姐姐·辛迪"
+  },
+  "beauty_cyndy_0555": {
+    "en": "Beauty Cyndy",
+    "zh": "大姐姐·辛迪"
+  },
+  "beauty_cyndy_0556": {
+    "en": "Beauty Cyndy",
+    "zh": "大姐姐·辛迪"
+  },
+  "beauty_devon_0457": {
+    "en": "Beauty Devon",
+    "zh": "大姐姐·德文"
+  },
+  "beauty_gabriella_048f": {
+    "en": "Beauty Gabriella",
+    "zh": "大姐姐·加布里埃拉"
+  },
+  "beauty_grace_0111": {
+    "en": "Beauty Grace",
+    "zh": "大姐姐·格蕾丝"
+  },
+  "beauty_grace_029a": {
+    "en": "Beauty Grace",
+    "zh": "大姐姐·格蕾丝"
+  },
+  "beauty_harley_0490": {
+    "en": "Beauty Harley",
+    "zh": "大姐姐·哈利"
+  },
+  "beauty_lauren_0113": {
+    "en": "Beauty Lauren",
+    "zh": "大姐姐·劳伦"
+  },
+  "beauty_lindsay_03f3": {
+    "en": "Beauty Lindsay",
+    "zh": "大姐姐·林赛"
+  },
+  "beauty_lola_010c": {
+    "en": "Beauty Lola",
+    "zh": "大姐姐·萝拉"
+  },
+  "beauty_lori_010b": {
+    "en": "Beauty Lori",
+    "zh": "大姐姐·洛莉"
+  },
+  "beauty_nicola_0458": {
+    "en": "Beauty Nicola",
+    "zh": "大姐姐·妮可拉"
+  },
+  "beauty_olivia_0112": {
+    "en": "Beauty Olivia",
+    "zh": "大姐姐·奥莉维亚"
+  },
+  "beauty_sheila_010d": {
+    "en": "Beauty Sheila",
+    "zh": "大姐姐·希拉"
+  },
+  "beauty_sheila_028f": {
+    "en": "Beauty Sheila",
+    "zh": "大姐姐·希拉"
+  },
+  "beauty_tamia_010a": {
+    "en": "Beauty Tamia",
+    "zh": "大姐姐·塔米娅"
+  },
+  "biker_0212": {
+    "en": "Biker",
+    "zh": "暴走族"
+  },
+  "biker_alex_00c6": {
+    "en": "Biker Alex",
+    "zh": "暴走族·亚历克斯"
+  },
+  "biker_billy_00cb": {
+    "en": "Biker Billy",
+    "zh": "暴走族·比利"
+  },
+  "biker_ernest_00c5": {
+    "en": "Biker Ernest",
+    "zh": "暴走族·欧内斯特"
+  },
+  "biker_gerald_00d1": {
+    "en": "Biker Gerald",
+    "zh": "暴走族·杰拉德"
+  },
+  "biker_goon_020f": {
+    "en": "Biker Goon",
+    "zh": "暴走族·打手"
+  },
+  "biker_goon_0210": {
+    "en": "Biker Goon",
+    "zh": "暴走族·打手"
+  },
+  "biker_goon_0211": {
+    "en": "Biker Goon",
+    "zh": "暴走族·打手"
+  },
+  "biker_hideo_00c9": {
+    "en": "Biker Hideo",
+    "zh": "暴走族·秀夫"
+  },
+  "biker_isaac_00d0": {
+    "en": "Biker Isaac",
+    "zh": "暴走族·艾萨克"
+  },
+  "biker_jared_00c3": {
+    "en": "Biker Jared",
+    "zh": "暴走族·贾里德"
+  },
+  "biker_jaren_0218": {
+    "en": "Biker Jaren",
+    "zh": "暴走族·杰伦"
+  },
+  "biker_jaren_028c": {
+    "en": "Biker Jaren",
+    "zh": "暴走族·杰伦"
+  },
+  "biker_jaxon_00cd": {
+    "en": "Biker Jaxon",
+    "zh": "暴走族·贾克森"
+  },
+  "biker_jaxon_02a5": {
+    "en": "Biker Jaxon",
+    "zh": "暴走族·贾克森"
+  },
+  "biker_lao_00c7": {
+    "en": "Biker Lao",
+    "zh": "暴走族·劳"
+  },
+  "biker_lukas_00cf": {
+    "en": "Biker Lukas",
+    "zh": "暴走族·卢卡斯"
+  },
+  "biker_lukas_0295": {
+    "en": "Biker Lukas",
+    "zh": "暴走族·卢卡斯"
+  },
+  "biker_malik_00c4": {
+    "en": "Biker Malik",
+    "zh": "暴走族·马利克"
+  },
+  "biker_nikolas_00cc": {
+    "en": "Biker Nikolas",
+    "zh": "暴走族·尼古拉斯"
+  },
+  "biker_ricardo_0217": {
+    "en": "Biker Ricardo",
+    "zh": "暴走族·里卡多"
+  },
+  "biker_ruben_00ca": {
+    "en": "Biker Ruben",
+    "zh": "暴走族·鲁本"
+  },
+  "biker_ruben_02a3": {
+    "en": "Biker Ruben",
+    "zh": "暴走族·鲁本"
+  },
+  "biker_virgil_01d6": {
+    "en": "Biker Virgil",
+    "zh": "暴走族·维吉尔"
+  },
+  "biker_william_00ce": {
+    "en": "Biker William",
+    "zh": "暴走族·威廉"
+  },
+  "bird_keeper_alexandra_0326": {
+    "en": "Bird Keeper Alexandra",
+    "zh": "养鸟人·亚历山德拉"
+  },
+  "bird_keeper_audrey_0493": {
+    "en": "Bird Keeper Audrey",
+    "zh": "养鸟人·奥黛丽"
+  },
+  "bird_keeper_audrey_04e6": {
+    "en": "Bird Keeper Audrey",
+    "zh": "养鸟人·奥黛丽"
+  },
+  "bird_keeper_autumn_0404": {
+    "en": "Bird Keeper Autumn",
+    "zh": "养鸟人·奥特姆"
+  },
+  "bird_keeper_beck_013b": {
+    "en": "Bird Keeper Beck",
+    "zh": "养鸟人·贝克"
+  },
+  "bird_keeper_benny_0130": {
+    "en": "Bird Keeper Benny",
+    "zh": "养鸟人·本尼"
+  },
+  "bird_keeper_benny_0296": {
+    "en": "Bird Keeper Benny",
+    "zh": "养鸟人·本尼"
+  },
+  "bird_keeper_benny_0297": {
+    "en": "Bird Keeper Benny",
+    "zh": "养鸟人·本尼"
+  },
+  "bird_keeper_brianna_0323": {
+    "en": "Bird Keeper Brianna",
+    "zh": "养鸟人·布里安娜"
+  },
+  "bird_keeper_brianna_04e4": {
+    "en": "Bird Keeper Brianna",
+    "zh": "养鸟人·布里安娜"
+  },
+  "bird_keeper_brianna_04e5": {
+    "en": "Bird Keeper Brianna",
+    "zh": "养鸟人·布里安娜"
+  },
+  "bird_keeper_carter_0139": {
+    "en": "Bird Keeper Carter",
+    "zh": "养鸟人·卡特"
+  },
+  "bird_keeper_chaz_023b": {
+    "en": "Bird Keeper Chaz",
+    "zh": "养鸟人·查兹"
+  },
+  "bird_keeper_chaz_02c5": {
+    "en": "Bird Keeper Chaz",
+    "zh": "养鸟人·查兹"
+  },
+  "bird_keeper_chester_0132": {
+    "en": "Bird Keeper Chester",
+    "zh": "养鸟人·切斯特"
+  },
+  "bird_keeper_chester_029b": {
+    "en": "Bird Keeper Chester",
+    "zh": "养鸟人·切斯特"
+  },
+  "bird_keeper_chester_029c": {
+    "en": "Bird Keeper Chester",
+    "zh": "养鸟人·切斯特"
+  },
+  "bird_keeper_donald_012f": {
+    "en": "Bird Keeper Donald",
+    "zh": "养鸟人·唐纳德"
+  },
+  "bird_keeper_edwin_0131": {
+    "en": "Bird Keeper Edwin",
+    "zh": "养鸟人·埃德温"
+  },
+  "bird_keeper_geneva_0494": {
+    "en": "Bird Keeper Geneva",
+    "zh": "养鸟人·吉妮瓦"
+  },
+  "bird_keeper_hana_038b": {
+    "en": "Bird Keeper Hana",
+    "zh": "养鸟人·哈娜"
+  },
+  "bird_keeper_harold_023c": {
+    "en": "Bird Keeper Harold",
+    "zh": "养鸟人·哈罗德"
+  },
+  "bird_keeper_harold_02c6": {
+    "en": "Bird Keeper Harold",
+    "zh": "养鸟人·哈罗德"
+  },
+  "bird_keeper_jacob_0135": {
+    "en": "Bird Keeper Jacob",
+    "zh": "养鸟人·雅各布"
+  },
+  "bird_keeper_jacob_02a8": {
+    "en": "Bird Keeper Jacob",
+    "zh": "养鸟人·雅各布"
+  },
+  "bird_keeper_jacob_02a9": {
+    "en": "Bird Keeper Jacob",
+    "zh": "养鸟人·雅各布"
+  },
+  "bird_keeper_katherine_032a": {
+    "en": "Bird Keeper Katherine",
+    "zh": "养鸟人·凯瑟琳"
+  },
+  "bird_keeper_keith_0138": {
+    "en": "Bird Keeper Keith",
+    "zh": "养鸟人·基思"
+  },
+  "bird_keeper_krystal_0495": {
+    "en": "Bird Keeper Krystal",
+    "zh": "养鸟人·克丽丝托"
+  },
+  "bird_keeper_marlon_013c": {
+    "en": "Bird Keeper Marlon",
+    "zh": "养鸟人·玛隆"
+  },
+  "bird_keeper_marlon_0298": {
+    "en": "Bird Keeper Marlon",
+    "zh": "养鸟人·玛隆"
+  },
+  "bird_keeper_marlon_0299": {
+    "en": "Bird Keeper Marlon",
+    "zh": "养鸟人·玛隆"
+  },
+  "bird_keeper_milo_023a": {
+    "en": "Bird Keeper Milo",
+    "zh": "养鸟人·米洛"
+  },
+  "bird_keeper_milo_02c4": {
+    "en": "Bird Keeper Milo",
+    "zh": "养鸟人·米洛"
+  },
+  "bird_keeper_mitch_013a": {
+    "en": "Bird Keeper Mitch",
+    "zh": "养鸟人·米奇"
+  },
+  "bird_keeper_perry_012d": {
+    "en": "Bird Keeper Perry",
+    "zh": "养鸟人·佩里"
+  },
+  "bird_keeper_reed_0137": {
+    "en": "Bird Keeper Reed",
+    "zh": "养鸟人·里德"
+  },
+  "bird_keeper_robert_012e": {
+    "en": "Bird Keeper Robert",
+    "zh": "养鸟人·罗伯特"
+  },
+  "bird_keeper_robert_0290": {
+    "en": "Bird Keeper Robert",
+    "zh": "养鸟人·罗伯特"
+  },
+  "bird_keeper_robert_0291": {
+    "en": "Bird Keeper Robert",
+    "zh": "养鸟人·罗伯特"
+  },
+  "bird_keeper_roger_0136": {
+    "en": "Bird Keeper Roger",
+    "zh": "养鸟人·罗杰"
+  },
+  "bird_keeper_sebastian_012c": {
+    "en": "Bird Keeper Sebastian",
+    "zh": "养鸟人·塞巴斯蒂安"
+  },
+  "black_belt_aaron_0140": {
+    "en": "Black Belt Aaron",
+    "zh": "空手道王·阿龙"
+  },
+  "black_belt_adam_031e": {
+    "en": "Black Belt Adam",
+    "zh": "空手道王·亚当"
+  },
+  "black_belt_atsushi_0142": {
+    "en": "Black Belt Atsushi",
+    "zh": "空手道王·阿津"
+  },
+  "black_belt_carl_03d4": {
+    "en": "Black Belt Carl",
+    "zh": "空手道王·卡尔"
+  },
+  "black_belt_colby_03d0": {
+    "en": "Black Belt Colby",
+    "zh": "空手道王·科尔比"
+  },
+  "black_belt_daisuke_0145": {
+    "en": "Black Belt Daisuke",
+    "zh": "空手道王·大辅"
+  },
+  "black_belt_darren_03d1": {
+    "en": "Black Belt Darren",
+    "zh": "空手道王·达伦"
+  },
+  "black_belt_david_038a": {
+    "en": "Black Belt David",
+    "zh": "空手道王·大卫"
+  },
+  "black_belt_davon_04b4": {
+    "en": "Black Belt Davon",
+    "zh": "空手道王·戴文"
+  },
+  "black_belt_davon_0524": {
+    "en": "Black Belt Davon",
+    "zh": "空手道王·戴文"
+  },
+  "black_belt_derek_0348": {
+    "en": "Black Belt Derek",
+    "zh": "空手道王·德里克"
+  },
+  "black_belt_eddie_0437": {
+    "en": "Black Belt Eddie",
+    "zh": "空手道王·埃迪"
+  },
+  "black_belt_gregory_0347": {
+    "en": "Black Belt Gregory",
+    "zh": "空手道王·格雷戈里"
+  },
+  "black_belt_griffin_04b5": {
+    "en": "Black Belt Griffin",
+    "zh": "空手道王·格里芬"
+  },
+  "black_belt_hideki_013f": {
+    "en": "Black Belt Hideki",
+    "zh": "空手道王·秀树"
+  },
+  "black_belt_hitoshi_0141": {
+    "en": "Black Belt Hitoshi",
+    "zh": "空手道王·仁志"
+  },
+  "black_belt_hugh_022a": {
+    "en": "Black Belt Hugh",
+    "zh": "空手道王·休"
+  },
+  "black_belt_hugh_02b9": {
+    "en": "Black Belt Hugh",
+    "zh": "空手道王·休"
+  },
+  "black_belt_hugh_02ba": {
+    "en": "Black Belt Hugh",
+    "zh": "空手道王·休"
+  },
+  "black_belt_jarrett_04b7": {
+    "en": "Black Belt Jarrett",
+    "zh": "空手道王·贾勒特"
+  },
+  "black_belt_jeffery_03d3": {
+    "en": "Black Belt Jeffery",
+    "zh": "空手道王·杰弗里"
+  },
+  "black_belt_kendal_0436": {
+    "en": "Black Belt Kendal",
+    "zh": "空手道王·肯德尔"
+  },
+  "black_belt_kiyo_0143": {
+    "en": "Black Belt Kiyo",
+    "zh": "空手道王·清"
+  },
+  "black_belt_kyle_030c": {
+    "en": "Black Belt Kyle",
+    "zh": "空手道王·凯尔"
+  },
+  "black_belt_luke_035b": {
+    "en": "Black Belt Luke",
+    "zh": "空手道王·卢克"
+  },
+  "black_belt_mike_013e": {
+    "en": "Black Belt Mike",
+    "zh": "空手道王·迈克"
+  },
+  "black_belt_miles_0435": {
+    "en": "Black Belt Miles",
+    "zh": "空手道王·迈尔斯"
+  },
+  "black_belt_nathaniel_0349": {
+    "en": "Black Belt Nathaniel",
+    "zh": "空手道王·纳撒尼尔"
+  },
+  "black_belt_philip_039c": {
+    "en": "Black Belt Philip",
+    "zh": "空手道王·菲利普"
+  },
+  "black_belt_philip_0523": {
+    "en": "Black Belt Philip",
+    "zh": "空手道王·菲利普"
+  },
+  "black_belt_rafael_03d2": {
+    "en": "Black Belt Rafael",
+    "zh": "空手道王·拉斐尔"
+  },
+  "black_belt_ray_04b6": {
+    "en": "Black Belt Ray",
+    "zh": "空手道王·雷"
+  },
+  "black_belt_ricky_03d5": {
+    "en": "Black Belt Ricky",
+    "zh": "空手道王·瑞奇"
+  },
+  "black_belt_sean_0328": {
+    "en": "Black Belt Sean",
+    "zh": "空手道王·肖恩"
+  },
+  "black_belt_shea_0229": {
+    "en": "Black Belt Shea",
+    "zh": "空手道王·谢伊"
+  },
+  "black_belt_shea_02b7": {
+    "en": "Black Belt Shea",
+    "zh": "空手道王·谢伊"
+  },
+  "black_belt_shea_02b8": {
+    "en": "Black Belt Shea",
+    "zh": "空手道王·谢伊"
+  },
+  "black_belt_takashi_0144": {
+    "en": "Black Belt Takashi",
+    "zh": "空手道王·隆"
+  },
+  "black_belt_willie_0438": {
+    "en": "Black Belt Willie",
+    "zh": "空手道王·威利"
+  },
+  "black_emboar_james_05d9": {
+    "en": "Black Emboar James",
+    "zh": "黑色炎武王·詹姆斯"
+  },
+  "black_ferrothorn_barbs_05e8": {
+    "en": "Black Ferrothorn Barbs",
+    "zh": "黑色坚果哑铃·芭布斯"
+  },
+  "black_ferrothorn_bullo_05e1": {
+    "en": "Black Ferrothorn Bullo",
+    "zh": "黑色坚果哑铃·布洛"
+  },
+  "black_ferrothorn_chad_05dd": {
+    "en": "Black Ferrothorn Chad",
+    "zh": "黑色坚果哑铃·查德"
+  },
+  "black_ferrothorn_rory_05dc": {
+    "en": "Black Ferrothorn Rory",
+    "zh": "黑色坚果哑铃·罗里"
+  },
+  "boss_giovanni_0045": {
+    "en": "Boss Giovanni",
+    "zh": "首领·坂木"
+  },
+  "boss_giovanni_015c": {
+    "en": "Boss Giovanni",
+    "zh": "首领·坂木"
+  },
+  "boss_giovanni_015d": {
+    "en": "Boss Giovanni",
+    "zh": "首领·坂木"
+  },
+  "boss_thug_0017": {
+    "en": "Boss Thug",
+    "zh": "首领·恶棍"
+  },
+  "boss_zeph_1_05bb": {
+    "en": "Boss Zeph",
+    "zh": "首领·泽夫"
+  },
+  "boss_zeph_2_05bf": {
+    "en": "Boss Zeph",
+    "zh": "首领·泽夫"
+  },
+  "breeder_alize_0208": {
+    "en": "Breeder Alize",
+    "zh": "培育家·阿莉泽"
+  },
+  "breeder_alize_02c1": {
+    "en": "Breeder Alize",
+    "zh": "培育家·阿莉泽"
+  },
+  "breeder_allison_0262": {
+    "en": "Breeder Allison",
+    "zh": "培育家·艾莉森"
+  },
+  "breeder_annie_05a9": {
+    "en": "Breeder Annie",
+    "zh": "培育家·安妮"
+  },
+  "breeder_annie_05d8": {
+    "en": "Breeder Annie",
+    "zh": "培育家·安妮"
+  },
+  "breeder_annie_0604": {
+    "en": "Breeder Annie",
+    "zh": "培育家·安妮"
+  },
+  "breeder_bethany_0261": {
+    "en": "Breeder Bethany",
+    "zh": "培育家·贝瑟妮"
+  },
+  "bug_catcher_01ec": {
+    "en": "Bug Catcher",
+    "zh": "捕虫少年"
+  },
+  "bug_catcher_01ed": {
+    "en": "Bug Catcher",
+    "zh": "捕虫少年"
+  },
+  "bug_catcher_01ee": {
+    "en": "Bug Catcher",
+    "zh": "捕虫少年"
+  },
+  "bug_catcher_01ef": {
+    "en": "Bug Catcher",
+    "zh": "捕虫少年"
+  },
+  "bug_catcher_01f0": {
+    "en": "Bug Catcher",
+    "zh": "捕虫少年"
+  },
+  "bug_catcher_01f1": {
+    "en": "Bug Catcher",
+    "zh": "捕虫少年"
+  },
+  "bug_catcher_anthony_0213": {
+    "en": "Bug Catcher Anthony",
+    "zh": "捕虫少年·安东尼"
+  },
+  "bug_catcher_brandon_02ee": {
+    "en": "Bug Catcher Brandon",
+    "zh": "捕虫少年·布兰登"
+  },
+  "bug_catcher_brandon_0530": {
+    "en": "Bug Catcher Brandon",
+    "zh": "捕虫少年·布兰登"
+  },
+  "bug_catcher_brandon_0531": {
+    "en": "Bug Catcher Brandon",
+    "zh": "捕虫少年·布兰登"
+  },
+  "bug_catcher_brandon_0532": {
+    "en": "Bug Catcher Brandon",
+    "zh": "捕虫少年·布兰登"
+  },
+  "bug_catcher_brent_0072": {
+    "en": "Bug Catcher Brent",
+    "zh": "捕虫少年·布伦特"
+  },
+  "bug_catcher_cale_006e": {
+    "en": "Bug Catcher Cale",
+    "zh": "捕虫少年·凯尔"
+  },
+  "bug_catcher_charlie_0214": {
+    "en": "Bug Catcher Charlie",
+    "zh": "捕虫少年·查理"
+  },
+  "bug_catcher_colton_0069": {
+    "en": "Bug Catcher Colton",
+    "zh": "捕虫少年·科尔顿"
+  },
+  "bug_catcher_colton_02d9": {
+    "en": "Bug Catcher Colton",
+    "zh": "捕虫少年·科尔顿"
+  },
+  "bug_catcher_colton_02da": {
+    "en": "Bug Catcher Colton",
+    "zh": "捕虫少年·科尔顿"
+  },
+  "bug_catcher_colton_02db": {
+    "en": "Bug Catcher Colton",
+    "zh": "捕虫少年·科尔顿"
+  },
+  "bug_catcher_conner_0073": {
+    "en": "Bug Catcher Conner",
+    "zh": "捕虫少年·康纳"
+  },
+  "bug_catcher_donald_037e": {
+    "en": "Bug Catcher Donald",
+    "zh": "捕虫少年·唐纳德"
+  },
+  "bug_catcher_doug_0067": {
+    "en": "Bug Catcher Doug",
+    "zh": "捕虫少年·道格"
+  },
+  "bug_catcher_elijah_0070": {
+    "en": "Bug Catcher Elijah",
+    "zh": "捕虫少年·伊莱贾"
+  },
+  "bug_catcher_garret_0263": {
+    "en": "Bug Catcher Garret",
+    "zh": "捕虫少年·加勒特"
+  },
+  "bug_catcher_greg_006a": {
+    "en": "Bug Catcher Greg",
+    "zh": "捕虫少年·格雷格"
+  },
+  "bug_catcher_jack_037c": {
+    "en": "Bug Catcher Jack",
+    "zh": "捕虫少年·杰克"
+  },
+  "bug_catcher_james_006b": {
+    "en": "Bug Catcher James",
+    "zh": "捕虫少年·詹姆斯"
+  },
+  "bug_catcher_jonah_0264": {
+    "en": "Bug Catcher Jonah",
+    "zh": "捕虫少年·乔纳"
+  },
+  "bug_catcher_keigo_006f": {
+    "en": "Bug Catcher Keigo",
+    "zh": "捕虫少年·圭吾"
+  },
+  "bug_catcher_kent_006c": {
+    "en": "Bug Catcher Kent",
+    "zh": "捕虫少年·肯特"
+  },
+  "bug_catcher_phillip_037d": {
+    "en": "Bug Catcher Phillip",
+    "zh": "捕虫少年·菲利普"
+  },
+  "bug_catcher_rick_0066": {
+    "en": "Bug Catcher Rick",
+    "zh": "捕虫少年·瑞克"
+  },
+  "bug_catcher_robby_006d": {
+    "en": "Bug Catcher Robby",
+    "zh": "捕虫少年·罗比"
+  },
+  "bug_catcher_sammy_0068": {
+    "en": "Bug Catcher Sammy",
+    "zh": "捕虫少年·萨米"
+  },
+  "bug_catcher_vance_0265": {
+    "en": "Bug Catcher Vance",
+    "zh": "捕虫少年·万斯"
+  },
+  "burglar_00d3": {
+    "en": "Burglar",
+    "zh": "盗贼"
+  },
+  "burglar_00d4": {
+    "en": "Burglar",
+    "zh": "盗贼"
+  },
+  "burglar_00d9": {
+    "en": "Burglar",
+    "zh": "盗贼"
+  },
+  "burglar_arnie_00d8": {
+    "en": "Burglar Arnie",
+    "zh": "盗贼·阿尼"
+  },
+  "burglar_dusty_00d7": {
+    "en": "Burglar Dusty",
+    "zh": "盗贼·达斯提"
+  },
+  "burglar_lewis_00db": {
+    "en": "Burglar Lewis",
+    "zh": "盗贼·刘易斯"
+  },
+  "burglar_quinn_00d5": {
+    "en": "Burglar Quinn",
+    "zh": "盗贼·奎恩"
+  },
+  "burglar_ramon_00d6": {
+    "en": "Burglar Ramon",
+    "zh": "盗贼·拉蒙"
+  },
+  "burglar_simon_00da": {
+    "en": "Burglar Simon",
+    "zh": "盗贼·西蒙"
+  },
+  "burglar_switzer_05e0": {
+    "en": "Burglar Switzer",
+    "zh": "盗贼·斯威策"
+  },
+  "cameraman_darryl_0483": {
+    "en": "Cameraman Darryl",
+    "zh": "摄影师·达里尔"
+  },
+  "cameraman_tevin_0400": {
+    "en": "Cameraman Tevin",
+    "zh": "摄影师·特文"
+  },
+  "camper_anthony_0304": {
+    "en": "Camper Anthony",
+    "zh": "露营少年·安东尼"
+  },
+  "camper_bryce_022b": {
+    "en": "Camper Bryce",
+    "zh": "露营少年·布莱斯"
+  },
+  "camper_chris_0094": {
+    "en": "Camper Chris",
+    "zh": "露营少年·克里斯"
+  },
+  "camper_chris_027d": {
+    "en": "Camper Chris",
+    "zh": "露营少年·克里斯"
+  },
+  "camper_chris_027e": {
+    "en": "Camper Chris",
+    "zh": "露营少年·克里斯"
+  },
+  "camper_chris_027f": {
+    "en": "Camper Chris",
+    "zh": "露营少年·克里斯"
+  },
+  "camper_curtis_03a3": {
+    "en": "Camper Curtis",
+    "zh": "露营少年·柯蒂斯"
+  },
+  "camper_diego_0407": {
+    "en": "Camper Diego",
+    "zh": "露营少年·迭戈"
+  },
+  "camper_drew_0095": {
+    "en": "Camper Drew",
+    "zh": "露营少年·德鲁"
+  },
+  "camper_drew_03a4": {
+    "en": "Camper Drew",
+    "zh": "露营少年·德鲁"
+  },
+  "camper_ethan_0090": {
+    "en": "Camper Ethan",
+    "zh": "露营少年·阿响"
+  },
+  "camper_flint_01d7": {
+    "en": "Camper Flint",
+    "zh": "露营少年·大叶"
+  },
+  "camper_jacob_02f2": {
+    "en": "Camper Jacob",
+    "zh": "露营少年·雅各布"
+  },
+  "camper_jeff_0092": {
+    "en": "Camper Jeff",
+    "zh": "露营少年·杰夫"
+  },
+  "camper_jeff_0273": {
+    "en": "Camper Jeff",
+    "zh": "露营少年·杰夫"
+  },
+  "camper_jeff_0274": {
+    "en": "Camper Jeff",
+    "zh": "露营少年·杰夫"
+  },
+  "camper_jeff_0275": {
+    "en": "Camper Jeff",
+    "zh": "露营少年·杰夫"
+  },
+  "camper_justin_01dd": {
+    "en": "Camper Justin",
+    "zh": "露营少年·贾斯汀"
+  },
+  "camper_lawrence_0406": {
+    "en": "Camper Lawrence",
+    "zh": "露营少年·劳伦斯"
+  },
+  "camper_liam_008e": {
+    "en": "Camper Liam",
+    "zh": "露营少年·利亚姆"
+  },
+  "camper_parker_0408": {
+    "en": "Camper Parker",
+    "zh": "露营少年·帕克"
+  },
+  "camper_ricky_0091": {
+    "en": "Camper Ricky",
+    "zh": "露营少年·瑞奇"
+  },
+  "camper_ricky_0270": {
+    "en": "Camper Ricky",
+    "zh": "露营少年·瑞奇"
+  },
+  "camper_ricky_0271": {
+    "en": "Camper Ricky",
+    "zh": "露营少年·瑞奇"
+  },
+  "camper_ricky_0272": {
+    "en": "Camper Ricky",
+    "zh": "露营少年·瑞奇"
+  },
+  "camper_riley_026a": {
+    "en": "Camper Riley",
+    "zh": "露营少年·亚玄"
+  },
+  "camper_shane_008f": {
+    "en": "Camper Shane",
+    "zh": "露营少年·肖恩"
+  },
+  "camper_zackary_0405": {
+    "en": "Camper Zackary",
+    "zh": "露营少年·扎卡里"
+  },
+  "camper_zackary_04ed": {
+    "en": "Camper Zackary",
+    "zh": "露营少年·扎卡里"
+  },
+  "camper_zackary_04ee": {
+    "en": "Camper Zackary",
+    "zh": "露营少年·扎卡里"
+  },
+  "camper_zackary_04ef": {
+    "en": "Camper Zackary",
+    "zh": "露营少年·扎卡里"
+  },
+  "champion_cynthia_03a5": {
+    "en": "Champion Cynthia",
+    "zh": "冠军·竹兰"
+  },
+  "champion_cynthia_05a2": {
+    "en": "Cynthia",
+    "zh": "竹兰"
+  },
+  "champion_cynthia_05a7": {
+    "en": "Cynthia",
+    "zh": "竹兰"
+  },
+  "champion_jax_05b7": {
+    "en": "Champion Jax",
+    "zh": "冠军·贾克斯"
+  },
+  "champion_lance_0027": {
+    "en": "Lance",
+    "zh": "渡"
+  },
+  "champion_terry_01b6": {
+    "en": "Champion Terry",
+    "zh": "冠军·泰瑞"
+  },
+  "champion_terry_01b7": {
+    "en": "Champion Terry",
+    "zh": "冠军·泰瑞"
+  },
+  "champion_terry_01b8": {
+    "en": "Champion Terry",
+    "zh": "冠军·泰瑞"
+  },
+  "champion_terry_02e3": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "champion_terry_02e4": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "champion_terry_02e5": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "channeler_01c6": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_01c7": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_01c8": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_01c9": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_01ca": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_01cb": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_01cc": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_01cd": {
+    "en": "Channeler",
+    "zh": "灵媒"
+  },
+  "channeler_amanda_01ce": {
+    "en": "Channeler Amanda",
+    "zh": "灵媒·阿曼达"
+  },
+  "channeler_angelica_01c3": {
+    "en": "Channeler Angelica",
+    "zh": "灵媒·安吉莉卡"
+  },
+  "channeler_carly_01ba": {
+    "en": "Channeler Carly",
+    "zh": "灵媒·卡莉"
+  },
+  "channeler_emilia_01c4": {
+    "en": "Channeler Emilia",
+    "zh": "灵媒·艾米莉亚"
+  },
+  "channeler_hope_01bb": {
+    "en": "Channeler Hope",
+    "zh": "灵媒·霍普"
+  },
+  "channeler_janae_01c2": {
+    "en": "Channeler Janae",
+    "zh": "灵媒·贾奈"
+  },
+  "channeler_jennifer_01c5": {
+    "en": "Channeler Jennifer",
+    "zh": "灵媒·珍妮弗"
+  },
+  "channeler_jody_01be": {
+    "en": "Channeler Jody",
+    "zh": "灵媒·乔迪"
+  },
+  "channeler_karina_01c1": {
+    "en": "Channeler Karina",
+    "zh": "灵媒·卡丽娜"
+  },
+  "channeler_laurel_01bd": {
+    "en": "Channeler Laurel",
+    "zh": "灵媒·劳蕾尔"
+  },
+  "channeler_patricia_01b9": {
+    "en": "Channeler Patricia",
+    "zh": "灵媒·帕特里夏"
+  },
+  "channeler_paula_01bc": {
+    "en": "Channeler Paula",
+    "zh": "灵媒·宝拉"
+  },
+  "channeler_rachel_0093": {
+    "en": "Channeler Rachel",
+    "zh": "灵媒·蕾切尔"
+  },
+  "channeler_ruth_01c0": {
+    "en": "Channeler Ruth",
+    "zh": "灵媒·露丝"
+  },
+  "channeler_stacy_01cf": {
+    "en": "Channeler Stacy",
+    "zh": "灵媒·斯泰西"
+  },
+  "channeler_tammy_01bf": {
+    "en": "Channeler Tammy",
+    "zh": "灵媒·塔米"
+  },
+  "channeler_tasha_01d0": {
+    "en": "Channeler Tasha",
+    "zh": "灵媒·塔莎"
+  },
+  "clown_lee_0443": {
+    "en": "Clown Lee",
+    "zh": "小丑·李"
+  },
+  "collector_brady_03ab": {
+    "en": "Collector Brady",
+    "zh": "收藏家·布雷迪"
+  },
+  "collector_dominique_0409": {
+    "en": "Collector Dominique",
+    "zh": "收藏家·多米妮克"
+  },
+  "collector_douglas_03aa": {
+    "en": "Collector Douglas",
+    "zh": "收藏家·道格拉斯"
+  },
+  "collector_edwin_03ae": {
+    "en": "Collector Edwin",
+    "zh": "收藏家·埃德温"
+  },
+  "collector_eugene_0484": {
+    "en": "Collector Eugene",
+    "zh": "收藏家·尤金"
+  },
+  "collector_fernando_03ad": {
+    "en": "Collector Fernando",
+    "zh": "收藏家·费尔南多"
+  },
+  "collector_ivan_03ac": {
+    "en": "Collector Ivan",
+    "zh": "收藏家·伊凡"
+  },
+  "collector_ivan_04f2": {
+    "en": "Collector Ivan",
+    "zh": "收藏家·伊凡"
+  },
+  "collector_jamal_040a": {
+    "en": "Collector Jamal",
+    "zh": "收藏家·贾马尔"
+  },
+  "collector_terry_040b": {
+    "en": "Collector Terry",
+    "zh": "收藏家·泰瑞"
+  },
+  "commander_jupiter_041d": {
+    "en": "Commander Jupiter",
+    "zh": "干部·朱庇特"
+  },
+  "commander_jupiter_041e": {
+    "en": "Commander Jupiter",
+    "zh": "干部·朱庇特"
+  },
+  "commander_mars_03c2": {
+    "en": "Commander Mars",
+    "zh": "干部·玛尔斯"
+  },
+  "commander_mars_041c": {
+    "en": "Commander Mars",
+    "zh": "干部·玛尔斯"
+  },
+  "commander_mars_0477": {
+    "en": "Commander Mars",
+    "zh": "干部·玛尔斯"
+  },
+  "commander_mars_jupiter_m009": {
+    "en": "Commanders Mars & Jupiter",
+    "zh": "干部·玛尔斯＆朱庇特"
+  },
+  "commander_saturn_041f": {
+    "en": "Commander Saturn",
+    "zh": "干部·土星"
+  },
+  "commander_saturn_0420": {
+    "en": "Commander Saturn",
+    "zh": "干部·土星"
+  },
+  "cool_couple_lex_and_nya_0259": {
+    "en": "Cool Couple Lex & Nya",
+    "zh": "帅气情侣·莱克斯＆妮雅"
+  },
+  "cool_couple_lex_and_nya_02d8": {
+    "en": "Cool Couple Lex & Nya",
+    "zh": "帅气情侣·莱克斯＆妮雅"
+  },
+  "cool_couple_ray_and_tyra_01e5": {
+    "en": "Cool Couple Ray & Tyra",
+    "zh": "帅气情侣·雷＆泰拉"
+  },
+  "cowgirl_shelley_0312": {
+    "en": "Cowgirl Shelley",
+    "zh": "牛仔女孩·雪莉"
+  },
+  "crush_girl_cyndy_024f": {
+    "en": "Crush Girl Cyndy",
+    "zh": "空手道少女·辛迪"
+  },
+  "crush_girl_cyndy_02d2": {
+    "en": "Crush Girl Cyndy",
+    "zh": "空手道少女·辛迪"
+  },
+  "crush_girl_jocelyn_0250": {
+    "en": "Crush Girl Jocelyn",
+    "zh": "空手道少女·乔斯林"
+  },
+  "crush_girl_sharon_0206": {
+    "en": "Crush Girl Sharon",
+    "zh": "空手道少女·莎伦"
+  },
+  "crush_girl_sharon_02b3": {
+    "en": "Crush Girl Sharon",
+    "zh": "空手道少女·莎伦"
+  },
+  "crush_girl_sharon_02b4": {
+    "en": "Crush Girl Sharon",
+    "zh": "空手道少女·莎伦"
+  },
+  "crush_girl_tanya_0228": {
+    "en": "Crush Girl Tanya",
+    "zh": "空手道少女·塔尼娅"
+  },
+  "crush_girl_tanya_02b5": {
+    "en": "Crush Girl Tanya",
+    "zh": "空手道少女·塔尼娅"
+  },
+  "crush_girl_tanya_02b6": {
+    "en": "Crush Girl Tanya",
+    "zh": "空手道少女·塔尼娅"
+  },
+  "crush_kin_mik_and_kia_022d": {
+    "en": "Crush Kin Mik & Kia",
+    "zh": "空手道兄妹·米克＆琪亚"
+  },
+  "crush_kin_mik_and_kia_02bb": {
+    "en": "Crush Kin Mik & Kia",
+    "zh": "空手道兄妹·米克＆琪亚"
+  },
+  "crush_kin_mik_and_kia_02bc": {
+    "en": "Crush Kin Mik & Kia",
+    "zh": "空手道兄妹·米克＆琪亚"
+  },
+  "crush_kin_ron_and_mya_01e8": {
+    "en": "Crush Kin Ron & Mya",
+    "zh": "空手道兄妹·罗恩＆玛雅"
+  },
+  "crush_kin_ron_and_mya_02a0": {
+    "en": "Crush Kin Ron & Mya",
+    "zh": "空手道兄妹·罗恩＆玛雅"
+  },
+  "crush_kin_ron_and_mya_02a1": {
+    "en": "Crush Kin Ron & Mya",
+    "zh": "空手道兄妹·罗恩＆玛雅"
+  },
+  "crush_kin_ron_and_mya_02a2": {
+    "en": "Crush Kin Ron & Mya",
+    "zh": "空手道兄妹·罗恩＆玛雅"
+  },
+  "cue_ball_camron_00fb": {
+    "en": "Cue Ball Camron",
+    "zh": "光头党·卡梅伦"
+  },
+  "cue_ball_camron_02a4": {
+    "en": "Cue Ball Camron",
+    "zh": "光头党·卡梅伦"
+  },
+  "cue_ball_chase_0101": {
+    "en": "Cue Ball Chase",
+    "zh": "光头党·蔡斯"
+  },
+  "cue_ball_corey_0100": {
+    "en": "Cue Ball Corey",
+    "zh": "光头党·科里"
+  },
+  "cue_ball_corey_02a7": {
+    "en": "Cue Ball Corey",
+    "zh": "光头党·科里"
+  },
+  "cue_ball_isaiah_00fd": {
+    "en": "Cue Ball Isaiah",
+    "zh": "光头党·以赛亚"
+  },
+  "cue_ball_isaiah_02a6": {
+    "en": "Cue Ball Isaiah",
+    "zh": "光头党·以赛亚"
+  },
+  "cue_ball_jamal_00ff": {
+    "en": "Cue Ball Jamal",
+    "zh": "光头党·贾马尔"
+  },
+  "cue_ball_koji_00f9": {
+    "en": "Cue Ball Koji",
+    "zh": "光头党·浩二"
+  },
+  "cue_ball_luke_00fa": {
+    "en": "Cue Ball Luke",
+    "zh": "光头党·卢克"
+  },
+  "cue_ball_raul_00fc": {
+    "en": "Cue Ball Raul",
+    "zh": "光头党·劳尔"
+  },
+  "cue_ball_zeek_00fe": {
+    "en": "Cue Ball Zeek",
+    "zh": "光头党·吉克"
+  },
+  "cyclist_axel_02fb": {
+    "en": "Cyclist Axel",
+    "zh": "自行车手·阿克塞尔"
+  },
+  "cyclist_james_02fc": {
+    "en": "Cyclist James",
+    "zh": "自行车手·詹姆斯"
+  },
+  "cyclist_john_02fd": {
+    "en": "Cyclist John",
+    "zh": "自行车手·约翰"
+  },
+  "cyclist_john_04f3": {
+    "en": "Cyclist John",
+    "zh": "自行车手·约翰"
+  },
+  "cyclist_john_04f4": {
+    "en": "Cyclist John",
+    "zh": "自行车手·约翰"
+  },
+  "cyclist_john_04f5": {
+    "en": "Cyclist John",
+    "zh": "自行车手·约翰"
+  },
+  "cyclist_kayla_0301": {
+    "en": "Cyclist Kayla",
+    "zh": "自行车手·凯拉"
+  },
+  "cyclist_kayla_04f6": {
+    "en": "Cyclist Kayla",
+    "zh": "自行车手·凯拉"
+  },
+  "cyclist_kayla_04f7": {
+    "en": "Cyclist Kayla",
+    "zh": "自行车手·凯拉"
+  },
+  "cyclist_kayla_04f8": {
+    "en": "Cyclist Kayla",
+    "zh": "自行车手·凯拉"
+  },
+  "cyclist_megan_02ff": {
+    "en": "Cyclist Megan",
+    "zh": "自行车手·梅根"
+  },
+  "cyclist_nicole_0300": {
+    "en": "Cyclist Nicole",
+    "zh": "自行车手·妮可"
+  },
+  "cyclist_rachel_0302": {
+    "en": "Cyclist Rachel",
+    "zh": "自行车手·蕾切尔"
+  },
+  "cyclist_ryan_02fe": {
+    "en": "Cyclist Ryan",
+    "zh": "自行车手·瑞安"
+  },
+  "double_team_al_0390": {
+    "en": "Double Team Al",
+    "zh": "双人组·阿尔"
+  },
+  "double_team_jen_0325": {
+    "en": "Double Team Jen",
+    "zh": "双人组·珍"
+  },
+  "double_team_jen_zac_m004": {
+    "en": "Double Team Jen & Zac",
+    "zh": "双人组·珍＆扎克"
+  },
+  "double_team_jo_038e": {
+    "en": "Double Team Jo",
+    "zh": "双人组·乔"
+  },
+  "double_team_jo_pat_m005": {
+    "en": "Double Team Jo & Pat",
+    "zh": "双人组·乔＆帕特"
+  },
+  "double_team_kay_0391": {
+    "en": "Double Team Kay",
+    "zh": "双人组·凯"
+  },
+  "double_team_pat_038f": {
+    "en": "Double Team Pat",
+    "zh": "双人组·帕特"
+  },
+  "double_team_zac_0324": {
+    "en": "Double Team Zac",
+    "zh": "双人组·扎克"
+  },
+  "dragon_tamer_andre_0388": {
+    "en": "Dragon Tamer Andre",
+    "zh": "驯龙师·安德烈"
+  },
+  "dragon_tamer_clinton_0389": {
+    "en": "Dragon Tamer Clinton",
+    "zh": "驯龙师·克林顿"
+  },
+  "dragon_tamer_darien_0497": {
+    "en": "Dragon Tamer Darien",
+    "zh": "驯龙师·达里恩"
+  },
+  "dragon_tamer_drake_049a": {
+    "en": "Dragon Tamer Drake",
+    "zh": "驯龙师·德雷克"
+  },
+  "dragon_tamer_geoffrey_0496": {
+    "en": "Dragon Tamer Geoffrey",
+    "zh": "驯龙师·杰弗里"
+  },
+  "dragon_tamer_geoffrey_04fc": {
+    "en": "Dragon Tamer Geoffrey",
+    "zh": "驯龙师·杰弗里"
+  },
+  "dragon_tamer_hayden_03af": {
+    "en": "Dragon Tamer Hayden",
+    "zh": "驯龙师·海登"
+  },
+  "dragon_tamer_hayden_04fb": {
+    "en": "Dragon Tamer Hayden",
+    "zh": "驯龙师·海登"
+  },
+  "dragon_tamer_joe_040c": {
+    "en": "Dragon Tamer Joe",
+    "zh": "驯龙师·乔"
+  },
+  "dragon_tamer_keegan_0498": {
+    "en": "Dragon Tamer Keegan",
+    "zh": "驯龙师·基根"
+  },
+  "dragon_tamer_kenny_049b": {
+    "en": "Dragon Tamer Kenny",
+    "zh": "驯龙师·肯尼"
+  },
+  "dragon_tamer_patrick_0322": {
+    "en": "Dragon Tamer Patrick",
+    "zh": "驯龙师·帕特里克"
+  },
+  "dragon_tamer_patrick_04f9": {
+    "en": "Dragon Tamer Patrick",
+    "zh": "驯龙师·帕特里克"
+  },
+  "dragon_tamer_patrick_04fa": {
+    "en": "Dragon Tamer Patrick",
+    "zh": "驯龙师·帕特里克"
+  },
+  "dragon_tamer_ramiro_0134": {
+    "en": "Dragon Tamer Ramiro",
+    "zh": "驯龙师·拉米罗"
+  },
+  "dragon_tamer_stanley_0499": {
+    "en": "Dragon Tamer Stanley",
+    "zh": "驯龙师·斯坦利"
+  },
+  "dumbass_creator_0018": {
+    "en": "Silly Creator",
+    "zh": "搞笑·创作者"
+  },
+  "dumbass_gambler_000e": {
+    "en": "Silly Gambler",
+    "zh": "搞笑·赌徒"
+  },
+  "dumbass_gian_0023": {
+    "en": "Silly Gian",
+    "zh": "搞笑·吉安"
+  },
+  "dumbass_jojo_fan_0028": {
+    "en": "Silly Jojo Fan",
+    "zh": "搞笑乔乔·粉丝"
+  },
+  "dumbass_jojo_fan_0042": {
+    "en": "Silly Jojo Fan",
+    "zh": "搞笑乔乔·粉丝"
+  },
+  "dumbass_kid_0019": {
+    "en": "Silly Kid",
+    "zh": "搞笑·小子"
+  },
+  "elite_four_aaron_039f": {
+    "en": "Elite Four Aaron",
+    "zh": "四天王·阿龙"
+  },
+  "elite_four_aaron_059e": {
+    "en": "Aaron",
+    "zh": "阿龙"
+  },
+  "elite_four_aaron_05a3": {
+    "en": "Aaron",
+    "zh": "阿龙"
+  },
+  "elite_four_agatha_0053": {
+    "en": "Elite Four Agatha",
+    "zh": "四天王·阿加莎"
+  },
+  "elite_four_agatha_0054": {
+    "en": "Elite Four Agatha",
+    "zh": "四天王·阿加莎"
+  },
+  "elite_four_agatha_019c": {
+    "en": "Agatha",
+    "zh": "阿加莎"
+  },
+  "elite_four_agatha_02e1": {
+    "en": "Agatha",
+    "zh": "阿加莎"
+  },
+  "elite_four_arabella_05b5": {
+    "en": "Elite Four Arabella",
+    "zh": "四天王·阿拉贝拉"
+  },
+  "elite_four_bertha_03a0": {
+    "en": "Elite Four Bertha",
+    "zh": "四天王·贝尔莎"
+  },
+  "elite_four_bertha_059f": {
+    "en": "Bertha",
+    "zh": "贝尔莎"
+  },
+  "elite_four_bertha_05a4": {
+    "en": "Bertha",
+    "zh": "贝尔莎"
+  },
+  "elite_four_bruno_0050": {
+    "en": "Elite Four Bruno",
+    "zh": "四天王·布鲁诺"
+  },
+  "elite_four_bruno_0051": {
+    "en": "Elite Four Bruno",
+    "zh": "四天王·布鲁诺"
+  },
+  "elite_four_bruno_019b": {
+    "en": "Bruno",
+    "zh": "布鲁诺"
+  },
+  "elite_four_bruno_02e0": {
+    "en": "Bruno",
+    "zh": "布鲁诺"
+  },
+  "elite_four_elias_05b4": {
+    "en": "Elite Four Elias",
+    "zh": "四天王·伊莱亚斯"
+  },
+  "elite_four_flint_03a1": {
+    "en": "Elite Four Flint",
+    "zh": "四天王·大叶"
+  },
+  "elite_four_flint_05a0": {
+    "en": "Flint",
+    "zh": "大叶"
+  },
+  "elite_four_flint_05a5": {
+    "en": "Flint",
+    "zh": "大叶"
+  },
+  "elite_four_lance_0056": {
+    "en": "Elite Four Lance",
+    "zh": "四天王·渡"
+  },
+  "elite_four_lance_0057": {
+    "en": "Elite Four Lance",
+    "zh": "四天王·渡"
+  },
+  "elite_four_lance_019d": {
+    "en": "Lance",
+    "zh": "渡"
+  },
+  "elite_four_lance_02e2": {
+    "en": "Lance",
+    "zh": "渡"
+  },
+  "elite_four_lorelei_004d": {
+    "en": "Elite Four Lorelei",
+    "zh": "四天王·科拿"
+  },
+  "elite_four_lorelei_004e": {
+    "en": "Elite Four Lorelei",
+    "zh": "四天王·科拿"
+  },
+  "elite_four_lorelei_019a": {
+    "en": "Lorelei",
+    "zh": "科拿"
+  },
+  "elite_four_lorelei_02df": {
+    "en": "Lorelei",
+    "zh": "科拿"
+  },
+  "elite_four_lucian_03a2": {
+    "en": "Elite Four Lucian",
+    "zh": "四天王·悟松"
+  },
+  "elite_four_lucian_05a1": {
+    "en": "Lucian",
+    "zh": "悟松"
+  },
+  "elite_four_lucian_05a6": {
+    "en": "Lucian",
+    "zh": "悟松"
+  },
+  "elite_four_moleman_05b3": {
+    "en": "Elite Four Moleman",
+    "zh": "四天王·鼹鼠人"
+  },
+  "elite_four_penny_05b6": {
+    "en": "Elite Four Penny",
+    "zh": "四天王·潘妮"
+  },
+  "engineer_baily_00dc": {
+    "en": "Engineer Baily",
+    "zh": "工程师·贝莉"
+  },
+  "engineer_bernie_00de": {
+    "en": "Engineer Bernie",
+    "zh": "工程师·伯尼"
+  },
+  "engineer_bernie_027b": {
+    "en": "Engineer Bernie",
+    "zh": "工程师·伯尼"
+  },
+  "engineer_braxton_00dd": {
+    "en": "Engineer Braxton",
+    "zh": "工程师·布拉克斯顿"
+  },
+  "expert_kenlawa_mimikyu_1_05e5": {
+    "en": "Expert Kenlawa",
+    "zh": "达人·肯拉瓦"
+  },
+  "expert_kenlawa_mimikyu_2_05e6": {
+    "en": "Expert Kenlawa",
+    "zh": "达人·肯拉瓦"
+  },
+  "expert_kenlawa_mimikyu_3_05e7": {
+    "en": "Expert Kenlawa",
+    "zh": "达人·肯拉瓦"
+  },
+  "expert_lancere_0024": {
+    "en": "Expert LanceRe",
+    "zh": "达人·渡"
+  },
+  "expert_ryuzoji_mimikyu_1_05e2": {
+    "en": "Expert Ryuzoji",
+    "zh": "达人·龙造寺"
+  },
+  "expert_ryuzoji_mimikyu_2_05e3": {
+    "en": "Expert Ryuzoji",
+    "zh": "达人·龙造寺"
+  },
+  "expert_ryuzoji_mimikyu_3_05e4": {
+    "en": "Expert Ryuzoji",
+    "zh": "达人·龙造寺"
+  },
+  "fisher_alec_036a": {
+    "en": "Fisher Alec",
+    "zh": "钓客·亚历克"
+  },
+  "fisher_alec_0514": {
+    "en": "Fisher Alec",
+    "zh": "钓客·亚历克"
+  },
+  "fisher_andrew_02f8": {
+    "en": "Fisher Andrew",
+    "zh": "钓客·安德鲁"
+  },
+  "fisher_brett_0369": {
+    "en": "Fisher Brett",
+    "zh": "钓客·布雷特"
+  },
+  "fisher_cameron_0333": {
+    "en": "Fisher Cameron",
+    "zh": "钓客·卡梅伦"
+  },
+  "fisher_cody_030d": {
+    "en": "Fisher Cody",
+    "zh": "钓客·科迪"
+  },
+  "fisher_cole_036c": {
+    "en": "Fisher Cole",
+    "zh": "钓客·科尔"
+  },
+  "fisher_cory_0366": {
+    "en": "Fisher Cory",
+    "zh": "钓客·科里"
+  },
+  "fisher_erick_03bf": {
+    "en": "Fisher Erick",
+    "zh": "钓客·埃里克"
+  },
+  "fisher_george_036b": {
+    "en": "Fisher George",
+    "zh": "钓客·乔治"
+  },
+  "fisher_joseph_02f9": {
+    "en": "Fisher Joseph",
+    "zh": "钓客·约瑟夫"
+  },
+  "fisher_joseph_0511": {
+    "en": "Fisher Joseph",
+    "zh": "钓客·约瑟夫"
+  },
+  "fisher_joseph_0512": {
+    "en": "Fisher Joseph",
+    "zh": "钓客·约瑟夫"
+  },
+  "fisher_juan_0332": {
+    "en": "Fisher Juan",
+    "zh": "钓客·胡安"
+  },
+  "fisher_kenneth_0341": {
+    "en": "Fisher Kenneth",
+    "zh": "钓客·肯尼思"
+  },
+  "fisher_luc_035d": {
+    "en": "Fisher Luc",
+    "zh": "钓客·卢克"
+  },
+  "fisher_miguel_035c": {
+    "en": "Fisher Miguel",
+    "zh": "钓客·米格尔"
+  },
+  "fisher_miguel_0513": {
+    "en": "Fisher Miguel",
+    "zh": "钓客·米格尔"
+  },
+  "fisher_travis_0334": {
+    "en": "Fisher Travis",
+    "zh": "钓客·特拉维斯"
+  },
+  "fisher_walter_0419": {
+    "en": "Fisher Walter",
+    "zh": "钓客·沃尔特"
+  },
+  "fisher_zachary_02fa": {
+    "en": "Fisher Zachary",
+    "zh": "钓客·扎卡里"
+  },
+  "fisherman_andrew_00e9": {
+    "en": "Fisherman Andrew",
+    "zh": "渔夫·安德鲁"
+  },
+  "fisherman_barny_00e0": {
+    "en": "Fisherman Barny",
+    "zh": "渔夫·巴尼"
+  },
+  "fisherman_chip_00e2": {
+    "en": "Fisherman Chip",
+    "zh": "渔夫·奇普"
+  },
+  "fisherman_claude_00e6": {
+    "en": "Fisherman Claude",
+    "zh": "渔夫·克劳德"
+  },
+  "fisherman_dale_00df": {
+    "en": "Fisherman Dale",
+    "zh": "渔夫·戴尔"
+  },
+  "fisherman_elliot_00e4": {
+    "en": "Fisherman Elliot",
+    "zh": "渔夫·埃利奥特"
+  },
+  "fisherman_elliot_028d": {
+    "en": "Fisherman Elliot",
+    "zh": "渔夫·埃利奥特"
+  },
+  "fisherman_hank_00e3": {
+    "en": "Fisherman Hank",
+    "zh": "渔夫·汉克"
+  },
+  "fisherman_ned_00e1": {
+    "en": "Fisherman Ned",
+    "zh": "渔夫·内德"
+  },
+  "fisherman_nolan_00e8": {
+    "en": "Fisherman Nolan",
+    "zh": "渔夫·诺兰"
+  },
+  "fisherman_ronald_00e5": {
+    "en": "Fisherman Ronald",
+    "zh": "渔夫·罗纳德"
+  },
+  "fisherman_tommy_0227": {
+    "en": "Fisherman Tommy",
+    "zh": "渔夫·汤米"
+  },
+  "fisherman_tylor_023d": {
+    "en": "Fisherman Tylor",
+    "zh": "渔夫·泰勒"
+  },
+  "fisherman_wade_00e7": {
+    "en": "Fisherman Wade",
+    "zh": "渔夫·韦德"
+  },
+  "fisherman_wade_02ae": {
+    "en": "Fisherman Wade",
+    "zh": "渔夫·韦德"
+  },
+  "friendly_coach_0009": {
+    "en": "Friendly Coach (Spe)",
+    "zh": "友善教练（速度）"
+  },
+  "friendly_coach_000a": {
+    "en": "Friendly Coach (Atk)",
+    "zh": "友善教练（物攻）"
+  },
+  "friendly_coach_000b": {
+    "en": "Friendly Coach (Def)",
+    "zh": "友善教练（物防）"
+  },
+  "friendly_coach_000c": {
+    "en": "Friendly Coach (Spa)",
+    "zh": "友善教练（特攻）"
+  },
+  "friendly_coach_000d": {
+    "en": "Friendly Coach (Spd)",
+    "zh": "友善教练（特防）"
+  },
+  "friendly_coach_001b": {
+    "en": "Friendly Coach (Hp)",
+    "zh": "友善教练（体力）"
+  },
+  "friendly_maniac_0006": {
+    "en": "Friendly Maniac",
+    "zh": "友善狂人"
+  },
+  "friendly_teacher_0007": {
+    "en": "Friendly Teacher",
+    "zh": "友善教师"
+  },
+  "friendly_thug_0015": {
+    "en": "Friendly Thug",
+    "zh": "友善恶棍"
+  },
+  "friendly_thug_0016": {
+    "en": "Friendly Thug",
+    "zh": "友善恶棍"
+  },
+  "gambler_0107": {
+    "en": "Gambler",
+    "zh": "赌徒"
+  },
+  "gambler_darian_0105": {
+    "en": "Gambler Darian",
+    "zh": "赌徒·达里安"
+  },
+  "gambler_darian_027c": {
+    "en": "Gambler Darian",
+    "zh": "赌徒·达里安"
+  },
+  "gambler_dirk_0104": {
+    "en": "Gambler Dirk",
+    "zh": "赌徒·德克"
+  },
+  "gambler_hugo_0102": {
+    "en": "Gambler Hugo",
+    "zh": "赌徒·雨果"
+  },
+  "gambler_jasper_0103": {
+    "en": "Gambler Jasper",
+    "zh": "赌徒·贾斯珀"
+  },
+  "gambler_rich_0108": {
+    "en": "Gambler Rich",
+    "zh": "赌徒·里奇"
+  },
+  "gambler_rich_028b": {
+    "en": "Gambler Rich",
+    "zh": "赌徒·里奇"
+  },
+  "gambler_stan_0106": {
+    "en": "Gambler Stan",
+    "zh": "赌徒·斯坦"
+  },
+  "game_freaks_morimoto_05a8": {
+    "en": "GAME FREAK’s Morimoto",
+    "zh": "森本"
+  },
+  "gatekeeper_logan_0253": {
+    "en": "Gatekeeper Logan",
+    "zh": "门卫·洛根"
+  },
+  "gatekeeper_owen_00b0": {
+    "en": "Gatekeeper Owen",
+    "zh": "门卫·欧文"
+  },
+  "gentleman_arthur_01a6": {
+    "en": "Gentleman Arthur",
+    "zh": "绅士·亚瑟"
+  },
+  "gentleman_brooks_01e2": {
+    "en": "Gentleman Brooks",
+    "zh": "绅士·布鲁克斯"
+  },
+  "gentleman_clifford_025d": {
+    "en": "Gentleman Clifford",
+    "zh": "绅士·克利福德"
+  },
+  "gentleman_jeremy_032d": {
+    "en": "Gentleman Jeremy",
+    "zh": "绅士·杰瑞米"
+  },
+  "gentleman_jeremy_051b": {
+    "en": "Gentleman Jeremy",
+    "zh": "绅士·杰瑞米"
+  },
+  "gentleman_jeremy_051c": {
+    "en": "Gentleman Jeremy",
+    "zh": "绅士·杰瑞米"
+  },
+  "gentleman_jeremy_051d": {
+    "en": "Gentleman Jeremy",
+    "zh": "绅士·杰瑞米"
+  },
+  "gentleman_komodo_0005": {
+    "en": "Gentleman Komodo",
+    "zh": "绅士·科莫多"
+  },
+  "gentleman_lamar_01e3": {
+    "en": "Gentleman Lamar",
+    "zh": "绅士·拉马尔"
+  },
+  "gentleman_leonardo_0487": {
+    "en": "Gentleman Leonardo",
+    "zh": "绅士·莱昂纳多"
+  },
+  "gentleman_norton_01a8": {
+    "en": "Gentleman Norton",
+    "zh": "绅士·诺顿"
+  },
+  "gentleman_thomas_01a5": {
+    "en": "Gentleman Thomas",
+    "zh": "绅士·托马斯"
+  },
+  "gentleman_tucker_01a7": {
+    "en": "Gentleman Tucker",
+    "zh": "绅士·塔克"
+  },
+  "gentleman_walter_01a9": {
+    "en": "Gentleman Walter",
+    "zh": "绅士·沃尔特"
+  },
+  "guitarist_arturo_0432": {
+    "en": "Guitarist Arturo",
+    "zh": "吉他手·阿图罗"
+  },
+  "guitarist_jerry_03c8": {
+    "en": "Guitarist Jerry",
+    "zh": "吉他手·杰瑞"
+  },
+  "guitarist_lonnie_03ca": {
+    "en": "Guitarist Lonnie",
+    "zh": "吉他手·朗尼"
+  },
+  "guitarist_preston_03c9": {
+    "en": "Guitarist Preston",
+    "zh": "吉他手·普雷斯顿"
+  },
+  "guitarist_tony_03c7": {
+    "en": "Guitarist Tony",
+    "zh": "吉他手·托尼"
+  },
+  "guitarist_tony_051e": {
+    "en": "Guitarist Tony",
+    "zh": "吉他手·托尼"
+  },
+  "gym_leader_byron_0399": {
+    "en": "Gym Leader Byron",
+    "zh": "道馆馆主·东钢"
+  },
+  "gym_leader_byron_0590": {
+    "en": "Byron",
+    "zh": "东钢"
+  },
+  "gym_leader_candice_03da": {
+    "en": "Gym Leader Candice",
+    "zh": "道馆馆主·小菘"
+  },
+  "gym_leader_candice_058f": {
+    "en": "Candice",
+    "zh": "小菘"
+  },
+  "gym_leader_fantina_03d9": {
+    "en": "Gym Leader Fantina",
+    "zh": "道馆馆主·梅丽莎"
+  },
+  "gym_leader_fantina_058e": {
+    "en": "Fantina",
+    "zh": "梅丽莎"
+  },
+  "gym_leader_gardenia_03d6": {
+    "en": "Gym Leader Gardenia",
+    "zh": "道馆馆主·菜种"
+  },
+  "gym_leader_gardenia_058b": {
+    "en": "Gardenia",
+    "zh": "菜种"
+  },
+  "gym_leader_maylene_03d8": {
+    "en": "Gym Leader Maylene",
+    "zh": "道馆馆主·阿李"
+  },
+  "gym_leader_maylene_058d": {
+    "en": "Maylene",
+    "zh": "阿李"
+  },
+  "gym_leader_roark_0395": {
+    "en": "Gym Leader Roark",
+    "zh": "道馆馆主·瓢太"
+  },
+  "gym_leader_roark_058a": {
+    "en": "Roark",
+    "zh": "瓢太"
+  },
+  "gym_leader_volkner_03db": {
+    "en": "Gym Leader Volkner",
+    "zh": "道馆馆主·电次"
+  },
+  "gym_leader_volkner_0591": {
+    "en": "Volkner",
+    "zh": "电次"
+  },
+  "gym_leader_wake_03d7": {
+    "en": "Gym Leader Wake",
+    "zh": "道馆馆主·吉宪"
+  },
+  "gym_leader_wake_058c": {
+    "en": "Wake",
+    "zh": "吉宪"
+  },
+  "hiker_alan_00b9": {
+    "en": "Hiker Alan",
+    "zh": "登山男·艾伦"
+  },
+  "hiker_alexander_030a": {
+    "en": "Hiker Alexander",
+    "zh": "登山男·亚历山大"
+  },
+  "hiker_allen_00be": {
+    "en": "Hiker Allen",
+    "zh": "登山男·艾伦"
+  },
+  "hiker_brice_00ba": {
+    "en": "Hiker Brice",
+    "zh": "登山男·布莱斯"
+  },
+  "hiker_clark_00bb": {
+    "en": "Hiker Clark",
+    "zh": "登山男·克拉克"
+  },
+  "hiker_damon_043b": {
+    "en": "Hiker Damon",
+    "zh": "登山男·戴蒙"
+  },
+  "hiker_daniel_02f4": {
+    "en": "Hiker Daniel",
+    "zh": "登山男·丹尼尔"
+  },
+  "hiker_daryl_0248": {
+    "en": "Hiker Daryl",
+    "zh": "登山男·达里尔"
+  },
+  "hiker_dudley_00bd": {
+    "en": "Hiker Dudley",
+    "zh": "登山男·达德利"
+  },
+  "hiker_earl_0245": {
+    "en": "Hiker Earl",
+    "zh": "登山男·厄尔"
+  },
+  "hiker_earl_02ca": {
+    "en": "Hiker Earl",
+    "zh": "登山男·厄尔"
+  },
+  "hiker_eric_00bf": {
+    "en": "Hiker Eric",
+    "zh": "登山男·埃里克"
+  },
+  "hiker_franklin_00b6": {
+    "en": "Hiker Franklin",
+    "zh": "登山男·富兰克林"
+  },
+  "hiker_franklin_01fe": {
+    "en": "Hiker Franklin",
+    "zh": "登山男·富兰克林"
+  },
+  "hiker_jeremy_01d1": {
+    "en": "Hiker Jeremy",
+    "zh": "登山男·杰瑞米"
+  },
+  "hiker_jeremy_0283": {
+    "en": "Hiker Jeremy",
+    "zh": "登山男·杰瑞米"
+  },
+  "hiker_jonathan_030b": {
+    "en": "Hiker Jonathan",
+    "zh": "登山男·乔纳森"
+  },
+  "hiker_justin_0307": {
+    "en": "Hiker Justin",
+    "zh": "登山男·贾斯汀"
+  },
+  "hiker_kevyn_0306": {
+    "en": "Hiker Kevyn",
+    "zh": "登山男·凯文"
+  },
+  "hiker_lenny_00c0": {
+    "en": "Hiker Lenny",
+    "zh": "登山男·莱尼"
+  },
+  "hiker_lorenzo_043e": {
+    "en": "Hiker Lorenzo",
+    "zh": "登山男·洛伦佐"
+  },
+  "hiker_louis_03e0": {
+    "en": "Hiker Louis",
+    "zh": "登山男·路易"
+  },
+  "hiker_lucas_00c2": {
+    "en": "Hiker Lucas",
+    "zh": "登山男·卢卡斯"
+  },
+  "hiker_marcos_00b5": {
+    "en": "Hiker Marcos",
+    "zh": "登山男·马科斯"
+  },
+  "hiker_maurice_043c": {
+    "en": "Hiker Maurice",
+    "zh": "登山男·莫里斯"
+  },
+  "hiker_nicholas_02f5": {
+    "en": "Hiker Nicholas",
+    "zh": "登山男·尼古拉斯"
+  },
+  "hiker_nob_00b7": {
+    "en": "Hiker Nob",
+    "zh": "登山男·诺布"
+  },
+  "hiker_oliver_00c1": {
+    "en": "Hiker Oliver",
+    "zh": "登山男·奥利弗"
+  },
+  "hiker_reginald_043d": {
+    "en": "Hiker Reginald",
+    "zh": "登山男·雷金纳德"
+  },
+  "hiker_robert_0309": {
+    "en": "Hiker Robert",
+    "zh": "登山男·罗伯特"
+  },
+  "hiker_theodore_043a": {
+    "en": "Hiker Theodore",
+    "zh": "登山男·西奥多"
+  },
+  "hiker_theodore_052d": {
+    "en": "Hiker Theodore",
+    "zh": "登山男·西奥多"
+  },
+  "hiker_theodore_052e": {
+    "en": "Hiker Theodore",
+    "zh": "登山男·西奥多"
+  },
+  "hiker_theodore_052f": {
+    "en": "Hiker Theodore",
+    "zh": "登山男·西奥多"
+  },
+  "hiker_trent_00bc": {
+    "en": "Hiker Trent",
+    "zh": "登山男·特伦特"
+  },
+  "hiker_trent_0287": {
+    "en": "Hiker Trent",
+    "zh": "登山男·特伦特"
+  },
+  "hiker_wayne_00b8": {
+    "en": "Hiker Wayne",
+    "zh": "登山男·韦恩"
+  },
+  "idol_grace_0402": {
+    "en": "Idol Grace",
+    "zh": "偶像·格蕾丝"
+  },
+  "interviewers_oli_03ff": {
+    "en": "Interviewers Oli",
+    "zh": "采访者·奥利"
+  },
+  "interviewers_oli_roxy_m008": {
+    "en": "Interviewers Oli & Roxy",
+    "zh": "采访者·奥利＆萝克西"
+  },
+  "interviewers_roxy_03fe": {
+    "en": "Interviewers Roxy",
+    "zh": "采访者·萝克西"
+  },
+  "jogger_craig_03ce": {
+    "en": "Jogger Craig",
+    "zh": "慢跑者·克雷格"
+  },
+  "jogger_craig_0521": {
+    "en": "Jogger Craig",
+    "zh": "慢跑者·克雷格"
+  },
+  "jogger_craig_0522": {
+    "en": "Jogger Craig",
+    "zh": "慢跑者·克雷格"
+  },
+  "jogger_raul_03cf": {
+    "en": "Jogger Raul",
+    "zh": "慢跑者·劳尔"
+  },
+  "jogger_richard_0313": {
+    "en": "Jogger Richard",
+    "zh": "慢跑者·理查德"
+  },
+  "jogger_scott_034a": {
+    "en": "Jogger Scott",
+    "zh": "慢跑者·斯科特"
+  },
+  "jogger_wyatt_03cd": {
+    "en": "Jogger Wyatt",
+    "zh": "慢跑者·怀亚特"
+  },
+  "juggler_dalton_011e": {
+    "en": "Juggler Dalton",
+    "zh": "杂耍艺人·道尔顿"
+  },
+  "juggler_edward_0123": {
+    "en": "Juggler Edward",
+    "zh": "杂耍艺人·爱德华"
+  },
+  "juggler_gregory_0122": {
+    "en": "Juggler Gregory",
+    "zh": "杂耍艺人·格雷戈里"
+  },
+  "juggler_kayden_0124": {
+    "en": "Juggler Kayden",
+    "zh": "杂耍艺人·凯登"
+  },
+  "juggler_kirk_0120": {
+    "en": "Juggler Kirk",
+    "zh": "杂耍艺人·柯克"
+  },
+  "juggler_mason_024e": {
+    "en": "Juggler Mason",
+    "zh": "杂耍艺人·梅森"
+  },
+  "juggler_mason_02cf": {
+    "en": "Juggler Mason",
+    "zh": "杂耍艺人·梅森"
+  },
+  "juggler_nate_0125": {
+    "en": "Juggler Nate",
+    "zh": "杂耍艺人·内特"
+  },
+  "juggler_nelson_011f": {
+    "en": "Juggler Nelson",
+    "zh": "杂耍艺人·纳尔逊"
+  },
+  "juggler_shawn_0121": {
+    "en": "Juggler Shawn",
+    "zh": "杂耍艺人·肖恩"
+  },
+  "lady_gillian_0234": {
+    "en": "Lady Gillian",
+    "zh": "大小姐·吉莉安"
+  },
+  "lady_jacki_020d": {
+    "en": "Lady Jacki",
+    "zh": "大小姐·杰基"
+  },
+  "lady_kylie_048b": {
+    "en": "Lady Kylie",
+    "zh": "大小姐·凯莉"
+  },
+  "lady_melissa_032c": {
+    "en": "Lady Melissa",
+    "zh": "大小姐·梅丽莎"
+  },
+  "lady_melissa_0541": {
+    "en": "Lady Melissa",
+    "zh": "大小姐·梅丽莎"
+  },
+  "lady_melissa_0542": {
+    "en": "Lady Melissa",
+    "zh": "大小姐·梅丽莎"
+  },
+  "lady_melissa_0543": {
+    "en": "Lady Melissa",
+    "zh": "大小姐·梅丽莎"
+  },
+  "lady_selphy_025e": {
+    "en": "Lady Selphy",
+    "zh": "大小姐·赛尔菲"
+  },
+  "lass_ali_007b": {
+    "en": "Lass Ali",
+    "zh": "短裤少女·阿里"
+  },
+  "lass_andrea_0081": {
+    "en": "Lass Andrea",
+    "zh": "短裤少女·安德莉亚"
+  },
+  "lass_ann_007e": {
+    "en": "Lass Ann",
+    "zh": "短裤少女·安"
+  },
+  "lass_anne_0004": {
+    "en": "Lass Anne",
+    "zh": "短裤少女·安妮"
+  },
+  "lass_blythe_0489": {
+    "en": "Lass Blythe",
+    "zh": "短裤少女·布莱斯"
+  },
+  "lass_briana_037f": {
+    "en": "Lass Briana",
+    "zh": "短裤少女·布里安娜"
+  },
+  "lass_caroline_03de": {
+    "en": "Lass Caroline",
+    "zh": "短裤少女·卡罗琳"
+  },
+  "lass_cassidy_0439": {
+    "en": "Lass Cassidy",
+    "zh": "短裤少女·卡西迪"
+  },
+  "lass_crissy_0077": {
+    "en": "Lass Crissy",
+    "zh": "短裤少女·克莉西"
+  },
+  "lass_dalia_0268": {
+    "en": "Lass Dalia",
+    "zh": "短裤少女·达莉亚"
+  },
+  "lass_dawn_007f": {
+    "en": "Lass Dawn",
+    "zh": "短裤少女·小光"
+  },
+  "lass_haley_007d": {
+    "en": "Lass Haley",
+    "zh": "短裤少女·海莉"
+  },
+  "lass_iris_0079": {
+    "en": "Lass Iris",
+    "zh": "短裤少女·艾莉丝"
+  },
+  "lass_janice_0074": {
+    "en": "Lass Janice",
+    "zh": "短裤少女·珍妮丝"
+  },
+  "lass_janice_01fb": {
+    "en": "Lass Janice",
+    "zh": "短裤少女·珍妮丝"
+  },
+  "lass_janice_01fc": {
+    "en": "Lass Janice",
+    "zh": "短裤少女·珍妮丝"
+  },
+  "lass_joana_0269": {
+    "en": "Lass Joana",
+    "zh": "短裤少女·乔安娜"
+  },
+  "lass_julia_0083": {
+    "en": "Lass Julia",
+    "zh": "短裤少女·茱莉亚"
+  },
+  "lass_kaitlin_03dd": {
+    "en": "Lass Kaitlin",
+    "zh": "短裤少女·凯特琳"
+  },
+  "lass_kay_0084": {
+    "en": "Lass Kay",
+    "zh": "短裤少女·凯"
+  },
+  "lass_lisa_0085": {
+    "en": "Lass Lisa",
+    "zh": "短裤少女·丽莎"
+  },
+  "lass_madeline_03dc": {
+    "en": "Lass Madeline",
+    "zh": "短裤少女·玛德琳"
+  },
+  "lass_madeline_052a": {
+    "en": "Lass Madeline",
+    "zh": "短裤少女·玛德琳"
+  },
+  "lass_madeline_052b": {
+    "en": "Lass Madeline",
+    "zh": "短裤少女·玛德琳"
+  },
+  "lass_madeline_052c": {
+    "en": "Lass Madeline",
+    "zh": "短裤少女·玛德琳"
+  },
+  "lass_megan_0082": {
+    "en": "Lass Megan",
+    "zh": "短裤少女·梅根"
+  },
+  "lass_megan_0288": {
+    "en": "Lass Megan",
+    "zh": "短裤少女·梅根"
+  },
+  "lass_megan_0289": {
+    "en": "Lass Megan",
+    "zh": "短裤少女·梅根"
+  },
+  "lass_miriam_0078": {
+    "en": "Lass Miriam",
+    "zh": "短裤少女·米丽亚姆"
+  },
+  "lass_molly_03df": {
+    "en": "Lass Molly",
+    "zh": "短裤少女·莫莉"
+  },
+  "lass_natalie_02e9": {
+    "en": "Lass Natalie",
+    "zh": "短裤少女·娜塔莉"
+  },
+  "lass_paige_0080": {
+    "en": "Lass Paige",
+    "zh": "短裤少女·佩姬"
+  },
+  "lass_reli_007a": {
+    "en": "Lass Reli",
+    "zh": "短裤少女·雷利"
+  },
+  "lass_reli_01f5": {
+    "en": "Lass Reli",
+    "zh": "短裤少女·雷利"
+  },
+  "lass_reli_01f6": {
+    "en": "Lass Reli",
+    "zh": "短裤少女·雷利"
+  },
+  "lass_robin_0076": {
+    "en": "Lass Robin",
+    "zh": "短裤少女·罗宾"
+  },
+  "lass_sally_0075": {
+    "en": "Lass Sally",
+    "zh": "短裤少女·莎莉"
+  },
+  "lass_samantha_02ec": {
+    "en": "Lass Samantha",
+    "zh": "短裤少女·萨曼莎"
+  },
+  "lass_samantha_0527": {
+    "en": "Lass Samantha",
+    "zh": "短裤少女·萨曼莎"
+  },
+  "lass_samantha_0528": {
+    "en": "Lass Samantha",
+    "zh": "短裤少女·萨曼莎"
+  },
+  "lass_samantha_0529": {
+    "en": "Lass Samantha",
+    "zh": "短裤少女·萨曼莎"
+  },
+  "lass_sarah_02ed": {
+    "en": "Lass Sarah",
+    "zh": "短裤少女·莎拉"
+  },
+  "leader_alice_05ac": {
+    "en": "Leader Alice",
+    "zh": "馆主·爱丽丝"
+  },
+  "leader_benjamin_05b2": {
+    "en": "Leader Benjamin",
+    "zh": "馆主·本杰明"
+  },
+  "leader_big_mo_05b0": {
+    "en": "Leader Big Mo",
+    "zh": "馆主·大莫"
+  },
+  "leader_blaine_01a3": {
+    "en": "Leader Blaine",
+    "zh": "馆主·夏伯"
+  },
+  "leader_brock_0038": {
+    "en": "Brock",
+    "zh": "小刚"
+  },
+  "leader_brock_019e": {
+    "en": "Leader Brock",
+    "zh": "馆主·小刚"
+  },
+  "leader_bugsy_0008": {
+    "en": "Bugsy",
+    "zh": "阿笔"
+  },
+  "leader_bugsy_002f": {
+    "en": "Bugsy",
+    "zh": "阿笔"
+  },
+  "leader_bugsy_004b": {
+    "en": "Bugsy",
+    "zh": "阿笔"
+  },
+  "leader_chuck_013d": {
+    "en": "Chuck",
+    "zh": "阿四"
+  },
+  "leader_clair_0026": {
+    "en": "Clair",
+    "zh": "小椿"
+  },
+  "leader_clair_004a": {
+    "en": "Leader Clair",
+    "zh": "馆主·小椿"
+  },
+  "leader_erika_0041": {
+    "en": "Erika",
+    "zh": "莉佳"
+  },
+  "leader_erika_01a1": {
+    "en": "Leader Erika",
+    "zh": "馆主·莉佳"
+  },
+  "leader_falkner_002b": {
+    "en": "Falkner",
+    "zh": "阿速"
+  },
+  "leader_falkner_002d": {
+    "en": "Falkner",
+    "zh": "阿速"
+  },
+  "leader_galavan_05af": {
+    "en": "Leader Galavan",
+    "zh": "馆主·加拉万"
+  },
+  "leader_giovanni_015e": {
+    "en": "Giovanni",
+    "zh": "坂木"
+  },
+  "leader_jasmine_001d": {
+    "en": "Jasmine",
+    "zh": "阿蜜"
+  },
+  "leader_jasmine_003e": {
+    "en": "Jasmine",
+    "zh": "阿蜜"
+  },
+  "leader_jasmine_003f": {
+    "en": "Jasmine",
+    "zh": "阿蜜"
+  },
+  "leader_jasmine_0040": {
+    "en": "Jasmine",
+    "zh": "阿蜜"
+  },
+  "leader_koga_01a2": {
+    "en": "Leader Koga",
+    "zh": "馆主·阿桔"
+  },
+  "leader_lt_surge_0033": {
+    "en": "Lt. Surge",
+    "zh": "马志士"
+  },
+  "leader_lt_surge_01a0": {
+    "en": "Leader Lt. Surge",
+    "zh": "馆主马志士"
+  },
+  "leader_mel_05ad": {
+    "en": "Leader Mel",
+    "zh": "馆主·梅尔"
+  },
+  "leader_mirskle_05aa": {
+    "en": "Leader Mirskle",
+    "zh": "馆主·米尔斯克"
+  },
+  "leader_misty_0020": {
+    "en": "Misty",
+    "zh": "小霞"
+  },
+  "leader_misty_0030": {
+    "en": "Misty",
+    "zh": "小霞"
+  },
+  "leader_misty_019f": {
+    "en": "Leader Misty",
+    "zh": "馆主·小霞"
+  },
+  "leader_morty_001c": {
+    "en": "Morty",
+    "zh": "阿松"
+  },
+  "leader_morty_0034": {
+    "en": "Morty",
+    "zh": "阿松"
+  },
+  "leader_pryce_003a": {
+    "en": "Pryce",
+    "zh": "柳伯"
+  },
+  "leader_pryce_003b": {
+    "en": "Pryce",
+    "zh": "柳伯"
+  },
+  "leader_pryce_003c": {
+    "en": "Pryce",
+    "zh": "柳伯"
+  },
+  "leader_pryce_004f": {
+    "en": "Pryce",
+    "zh": "柳伯"
+  },
+  "leader_sabrina_01a4": {
+    "en": "Leader Sabrina",
+    "zh": "馆主·娜姿"
+  },
+  "leader_tessy_05b1": {
+    "en": "Leader Tessy",
+    "zh": "馆主·泰茜"
+  },
+  "leader_vega_05ab": {
+    "en": "Leader Vega",
+    "zh": "馆主·维加"
+  },
+  "leader_whitney_0031": {
+    "en": "Whitney",
+    "zh": "小茜"
+  },
+  "leader_whitney_004c": {
+    "en": "Whitney",
+    "zh": "小茜"
+  },
+  "light_of_ruin_admin_ivory_3_05c3": {
+    "en": "Ruin Admin Ivory",
+    "zh": "毁灭队干部·艾沃里"
+  },
+  "light_of_ruin_aklove_1_05c2": {
+    "en": "Ruin Leader Aklove",
+    "zh": "毁灭队首领·阿克莱夫"
+  },
+  "light_of_ruin_aklove_2_05c4": {
+    "en": "Ruin Leader Aklove",
+    "zh": "毁灭队首领·阿克莱夫"
+  },
+  "light_of_ruin_aklove_3_05c5": {
+    "en": "Ruin Leader Aklove",
+    "zh": "毁灭队首领·阿克莱夫"
+  },
+  "light_of_ruin_vega_05c1": {
+    "en": "Light of Ruin Vega",
+    "zh": "毁灭之光·维加"
+  },
+  "madame_rebecca_0488": {
+    "en": "Madame Rebecca",
+    "zh": "贵妇·丽贝卡"
+  },
+  "madame_reina_032e": {
+    "en": "Madame Reina",
+    "zh": "贵妇·蕾娜"
+  },
+  "madame_reina_0525": {
+    "en": "Madame Reina",
+    "zh": "贵妇·蕾娜"
+  },
+  "madame_reina_0526": {
+    "en": "Madame Reina",
+    "zh": "贵妇·蕾娜"
+  },
+  "mega_trainer_aloysius_05cc": {
+    "en": "Mega Trainer Aloysius",
+    "zh": "超级训练家·阿洛伊修斯"
+  },
+  "mega_trainer_ernesto_05ca": {
+    "en": "Mega Trainer Ernesto",
+    "zh": "超级训练家·埃内斯托"
+  },
+  "mega_trainer_krystal_05d0": {
+    "en": "Mega Trainer Krystal",
+    "zh": "超级训练家·克丽丝托"
+  },
+  "mega_trainer_lily_05c6": {
+    "en": "Mega Trainer Lily",
+    "zh": "超级训练家·莉莉"
+  },
+  "mega_trainer_mathis_05c8": {
+    "en": "Mega Trainer Mathis",
+    "zh": "超级训练家·马蒂斯"
+  },
+  "mega_trainer_osean_05cd": {
+    "en": "Mega Trainer Osean",
+    "zh": "超级训练家·奥西安"
+  },
+  "mega_trainer_portia_05d2": {
+    "en": "Mega Trainer Portia",
+    "zh": "超级训练家·波西娅"
+  },
+  "mega_trainer_ravonna_kangaskhan_1_05d3": {
+    "en": "Mega Trainer Ravonna",
+    "zh": "超级训练家·拉沃娜"
+  },
+  "mega_trainer_ravonna_kangaskhan_2_05d4": {
+    "en": "Mega Trainer Ravonna",
+    "zh": "超级训练家·拉沃娜"
+  },
+  "mega_trainer_ravonna_kangaskhan_3_05d5": {
+    "en": "Mega Trainer Ravonna",
+    "zh": "超级训练家·拉沃娜"
+  },
+  "mega_trainer_ravonna_kangaskhan_4_05d6": {
+    "en": "Mega Trainer Ravonna",
+    "zh": "超级训练家·拉沃娜"
+  },
+  "mega_trainer_reena_05cf": {
+    "en": "Mega Trainer Reena",
+    "zh": "超级训练家·丽娜"
+  },
+  "mega_trainer_sterling_05d1": {
+    "en": "Mega Trainer Sterling",
+    "zh": "超级训练家·斯特林"
+  },
+  "mega_trainer_timothy_05cb": {
+    "en": "Mega Trainer Timothy",
+    "zh": "超级训练家·蒂莫西"
+  },
+  "mega_trainer_travon_05ce": {
+    "en": "Mega Trainer Travon",
+    "zh": "超级训练家·特拉文"
+  },
+  "mega_trainer_vivian_05c7": {
+    "en": "Mega Trainer Vivian",
+    "zh": "超级训练家·薇薇安"
+  },
+  "mega_trainer_yale_05c9": {
+    "en": "Mega Trainer Yale",
+    "zh": "超级训练家·耶鲁"
+  },
+  "ninja_boy_antonio_0359": {
+    "en": "Ninja Boy Antonio",
+    "zh": "忍者少年·安东尼奥"
+  },
+  "ninja_boy_brennan_0455": {
+    "en": "Ninja Boy Brennan",
+    "zh": "忍者少年·布伦南"
+  },
+  "ninja_boy_bruce_0456": {
+    "en": "Ninja Boy Bruce",
+    "zh": "忍者少年·布鲁斯"
+  },
+  "ninja_boy_davey_0321": {
+    "en": "Ninja Boy Davey",
+    "zh": "忍者少年·戴维"
+  },
+  "ninja_boy_ethan_035a": {
+    "en": "Ninja Boy Ethan",
+    "zh": "忍者少年·阿响"
+  },
+  "ninja_boy_fabian_0454": {
+    "en": "Ninja Boy Fabian",
+    "zh": "忍者少年·法比安"
+  },
+  "ninja_boy_joel_031f": {
+    "en": "Ninja Boy Joel",
+    "zh": "忍者少年·乔尔"
+  },
+  "ninja_boy_nathan_0320": {
+    "en": "Ninja Boy Nathan",
+    "zh": "忍者少年·内森"
+  },
+  "ninja_boy_nick_0329": {
+    "en": "Ninja Boy Nick",
+    "zh": "忍者少年·尼克"
+  },
+  "ninja_boy_zach_0327": {
+    "en": "Ninja Boy Zach",
+    "zh": "忍者少年·扎克"
+  },
+  "ninja_boy_zach_0552": {
+    "en": "Ninja Boy Zach",
+    "zh": "忍者少年·扎克"
+  },
+  "ninja_boy_zach_0553": {
+    "en": "Ninja Boy Zach",
+    "zh": "忍者少年·扎克"
+  },
+  "ninja_boy_zach_0554": {
+    "en": "Ninja Boy Zach",
+    "zh": "忍者少年·扎克"
+  },
+  "painter_celina_0232": {
+    "en": "Painter Celina",
+    "zh": "画家·塞琳娜"
+  },
+  "painter_daisy_020e": {
+    "en": "Painter Daisy",
+    "zh": "画家·黛西"
+  },
+  "painter_edna_025c": {
+    "en": "Painter Edna",
+    "zh": "画家·埃德娜"
+  },
+  "painter_rayna_0233": {
+    "en": "Painter Rayna",
+    "zh": "画家·蕾娜"
+  },
+  "painter_rayna_02bf": {
+    "en": "Painter Rayna",
+    "zh": "画家·蕾娜"
+  },
+  "parasol_lady_alexa_03e1": {
+    "en": "Parasol Lady Alexa",
+    "zh": "阳伞小姐·亚历克莎"
+  },
+  "parasol_lady_alexa_0533": {
+    "en": "Parasol Lady Alexa",
+    "zh": "阳伞小姐·亚历克莎"
+  },
+  "parasol_lady_alexa_0534": {
+    "en": "Parasol Lady Alexa",
+    "zh": "阳伞小姐·亚历克莎"
+  },
+  "parasol_lady_alexa_0535": {
+    "en": "Parasol Lady Alexa",
+    "zh": "阳伞小姐·亚历克莎"
+  },
+  "parasol_lady_sabrina_03e2": {
+    "en": "Parasol Lady Sabrina",
+    "zh": "阳伞小姐·娜姿"
+  },
+  "pi_carlos_0346": {
+    "en": "PI Carlos",
+    "zh": "侦探·卡洛斯"
+  },
+  "pi_carlos_0519": {
+    "en": "PI Carlos",
+    "zh": "侦探·卡洛斯"
+  },
+  "pi_carlos_051a": {
+    "en": "PI Carlos",
+    "zh": "侦探·卡洛斯"
+  },
+  "pi_kendrick_0486": {
+    "en": "PI Kendrick",
+    "zh": "侦探·肯德里克"
+  },
+  "picnicker_alicia_009a": {
+    "en": "Picnicker Alicia",
+    "zh": "野餐少女·艾丽西亚"
+  },
+  "picnicker_alicia_0280": {
+    "en": "Picnicker Alicia",
+    "zh": "野餐少女·艾丽西亚"
+  },
+  "picnicker_alicia_0281": {
+    "en": "Picnicker Alicia",
+    "zh": "野餐少女·艾丽西亚"
+  },
+  "picnicker_alicia_0282": {
+    "en": "Picnicker Alicia",
+    "zh": "野餐少女·艾丽西亚"
+  },
+  "picnicker_alma_01d2": {
+    "en": "Picnicker Alma",
+    "zh": "野餐少女·阿尔玛"
+  },
+  "picnicker_ana_0442": {
+    "en": "Picnicker Ana",
+    "zh": "野餐少女·安娜"
+  },
+  "picnicker_ariana_01db": {
+    "en": "Picnicker Ariana",
+    "zh": "野餐少女·阿丽亚娜"
+  },
+  "picnicker_becky_01e0": {
+    "en": "Picnicker Becky",
+    "zh": "野餐少女·贝基"
+  },
+  "picnicker_becky_029d": {
+    "en": "Picnicker Becky",
+    "zh": "野餐少女·贝基"
+  },
+  "picnicker_becky_029e": {
+    "en": "Picnicker Becky",
+    "zh": "野餐少女·贝基"
+  },
+  "picnicker_becky_029f": {
+    "en": "Picnicker Becky",
+    "zh": "野餐少女·贝基"
+  },
+  "picnicker_caitlin_009b": {
+    "en": "Picnicker Caitlin",
+    "zh": "野餐少女·嘉德丽雅"
+  },
+  "picnicker_carol_009d": {
+    "en": "Picnicker Carol",
+    "zh": "野餐少女·卡罗尔"
+  },
+  "picnicker_celia_01e1": {
+    "en": "Picnicker Celia",
+    "zh": "野餐少女·西莉亚"
+  },
+  "picnicker_cheyenne_03e4": {
+    "en": "Picnicker Cheyenne",
+    "zh": "野餐少女·夏延"
+  },
+  "picnicker_claire_022c": {
+    "en": "Picnicker Claire",
+    "zh": "野餐少女·克莱尔"
+  },
+  "picnicker_dana_01da": {
+    "en": "Picnicker Dana",
+    "zh": "野餐少女·黛娜"
+  },
+  "picnicker_diana_0096": {
+    "en": "Picnicker Diana",
+    "zh": "野餐少女·黛安娜"
+  },
+  "picnicker_diana_03e3": {
+    "en": "Picnicker Diana",
+    "zh": "野餐少女·黛安娜"
+  },
+  "picnicker_gwen_01d5": {
+    "en": "Picnicker Gwen",
+    "zh": "野餐少女·格温"
+  },
+  "picnicker_hannah_00a1": {
+    "en": "Picnicker Hannah",
+    "zh": "野餐少女·汉娜"
+  },
+  "picnicker_heidi_009c": {
+    "en": "Picnicker Heidi",
+    "zh": "野餐少女·海蒂"
+  },
+  "picnicker_irene_01d9": {
+    "en": "Picnicker Irene",
+    "zh": "野餐少女·艾琳"
+  },
+  "picnicker_isabelle_0098": {
+    "en": "Picnicker Isabelle",
+    "zh": "野餐少女·伊莎贝尔"
+  },
+  "picnicker_isabelle_0276": {
+    "en": "Picnicker Isabelle",
+    "zh": "野餐少女·伊莎贝尔"
+  },
+  "picnicker_isabelle_0277": {
+    "en": "Picnicker Isabelle",
+    "zh": "野餐少女·伊莎贝尔"
+  },
+  "picnicker_isabelle_0278": {
+    "en": "Picnicker Isabelle",
+    "zh": "野餐少女·伊莎贝尔"
+  },
+  "picnicker_karina_043f": {
+    "en": "Picnicker Karina",
+    "zh": "野餐少女·卡丽娜"
+  },
+  "picnicker_karina_0536": {
+    "en": "Picnicker Karina",
+    "zh": "野餐少女·卡丽娜"
+  },
+  "picnicker_karina_0537": {
+    "en": "Picnicker Karina",
+    "zh": "野餐少女·卡丽娜"
+  },
+  "picnicker_karina_0538": {
+    "en": "Picnicker Karina",
+    "zh": "野餐少女·卡丽娜"
+  },
+  "picnicker_kelsey_0099": {
+    "en": "Picnicker Kelsey",
+    "zh": "野餐少女·凯尔西"
+  },
+  "picnicker_kelsey_026d": {
+    "en": "Picnicker Kelsey",
+    "zh": "野餐少女·凯尔西"
+  },
+  "picnicker_kelsey_026e": {
+    "en": "Picnicker Kelsey",
+    "zh": "野餐少女·凯尔西"
+  },
+  "picnicker_kelsey_026f": {
+    "en": "Picnicker Kelsey",
+    "zh": "野餐少女·凯尔西"
+  },
+  "picnicker_kindra_01df": {
+    "en": "Picnicker Kindra",
+    "zh": "野餐少女·金德拉"
+  },
+  "picnicker_lauren_0305": {
+    "en": "Picnicker Lauren",
+    "zh": "野餐少女·劳伦"
+  },
+  "picnicker_leah_01dc": {
+    "en": "Picnicker Leah",
+    "zh": "野餐少女·莉亚"
+  },
+  "picnicker_marcy_026b": {
+    "en": "Picnicker Marcy",
+    "zh": "野餐少女·玛西"
+  },
+  "picnicker_martha_009f": {
+    "en": "Picnicker Martha",
+    "zh": "野餐少女·玛莎"
+  },
+  "picnicker_missy_01d8": {
+    "en": "Picnicker Missy",
+    "zh": "野餐少女·米西"
+  },
+  "picnicker_missy_02ac": {
+    "en": "Picnicker Missy",
+    "zh": "野餐少女·米西"
+  },
+  "picnicker_missy_02ad": {
+    "en": "Picnicker Missy",
+    "zh": "野餐少女·米西"
+  },
+  "picnicker_nancy_0097": {
+    "en": "Picnicker Nancy",
+    "zh": "野餐少女·南希"
+  },
+  "picnicker_siena_02f3": {
+    "en": "Picnicker Siena",
+    "zh": "野餐少女·西耶娜"
+  },
+  "picnicker_sofia_009e": {
+    "en": "Picnicker Sofia",
+    "zh": "野餐少女·索菲亚"
+  },
+  "picnicker_summer_0440": {
+    "en": "Picnicker Summer",
+    "zh": "野餐少女·萨默"
+  },
+  "picnicker_susie_01d3": {
+    "en": "Picnicker Susie",
+    "zh": "野餐少女·苏西"
+  },
+  "picnicker_susie_0292": {
+    "en": "Picnicker Susie",
+    "zh": "野餐少女·苏西"
+  },
+  "picnicker_susie_0293": {
+    "en": "Picnicker Susie",
+    "zh": "野餐少女·苏西"
+  },
+  "picnicker_susie_0294": {
+    "en": "Picnicker Susie",
+    "zh": "野餐少女·苏西"
+  },
+  "picnicker_tina_00a0": {
+    "en": "Picnicker Tina",
+    "zh": "野餐少女·蒂娜"
+  },
+  "picnicker_tori_0441": {
+    "en": "Picnicker Tori",
+    "zh": "野餐少女·托莉"
+  },
+  "picnicker_valerie_01d4": {
+    "en": "Picnicker Valerie",
+    "zh": "野餐少女·瓦莱丽"
+  },
+  "picnicker_yazmin_01de": {
+    "en": "Picnicker Yazmin",
+    "zh": "野餐少女·亚兹敏"
+  },
+  "player_brendan_0200": {
+    "en": "Player Brendan",
+    "zh": "玩家·布伦丹"
+  },
+  "player_leaf_0203": {
+    "en": "Player Leaf",
+    "zh": "玩家·叶"
+  },
+  "player_may_0201": {
+    "en": "Player May",
+    "zh": "玩家·小遥"
+  },
+  "player_red_0202": {
+    "en": "Player Red",
+    "zh": "玩家·赤红"
+  },
+  "poke_fan_leonard_0479": {
+    "en": "Poké Fan Leonard",
+    "zh": "宝可梦迷·伦纳德"
+  },
+  "poke_fan_meredith_0485": {
+    "en": "Poké Fan Meredith",
+    "zh": "宝可梦迷·梅雷迪斯"
+  },
+  "poke_fan_rebekah_047a": {
+    "en": "Poké Fan Rebekah",
+    "zh": "宝可梦迷·丽贝卡"
+  },
+  "poke_kid_ariel_0444": {
+    "en": "Poké Kid Ariel",
+    "zh": "宝可梦儿童·爱丽儿"
+  },
+  "poke_kid_danielle_0314": {
+    "en": "Poké Kid Danielle",
+    "zh": "宝可梦儿童·丹妮尔"
+  },
+  "poke_kid_danielle_0539": {
+    "en": "Poké Kid Danielle",
+    "zh": "宝可梦儿童·丹妮尔"
+  },
+  "poke_kid_danielle_053a": {
+    "en": "Poké Kid Danielle",
+    "zh": "宝可梦儿童·丹妮尔"
+  },
+  "poke_kid_danielle_053b": {
+    "en": "Poké Kid Danielle",
+    "zh": "宝可梦儿童·丹妮尔"
+  },
+  "poke_kid_janet_0578": {
+    "en": "Poké Kid Janet",
+    "zh": "宝可梦儿童·珍妮特"
+  },
+  "poke_kid_meghan_03e5": {
+    "en": "Poké Kid Meghan",
+    "zh": "宝可梦儿童·梅根"
+  },
+  "pokefan_agathare_0021": {
+    "en": "Pokéfan AgathaRe",
+    "zh": "宝可梦迷·阿加莎"
+  },
+  "pokefan_agathare_0022": {
+    "en": "Pokéfan AgathaRe",
+    "zh": "宝可梦迷·阿加莎"
+  },
+  "pokemaniac_ashton_00a8": {
+    "en": "Pokémaniac Ashton",
+    "zh": "宝可梦狂·阿什顿"
+  },
+  "pokemaniac_cooprt_00a4": {
+    "en": "Pokémaniac Cooprt",
+    "zh": "宝可梦狂·库珀"
+  },
+  "pokemaniac_dawson_00a7": {
+    "en": "Pokémaniac Dawson",
+    "zh": "宝可梦狂·道森"
+  },
+  "pokemaniac_hector_0249": {
+    "en": "Pokémaniac Hector",
+    "zh": "宝可梦狂·赫克托"
+  },
+  "pokemaniac_hector_02cc": {
+    "en": "Pokémaniac Hector",
+    "zh": "宝可梦狂·赫克托"
+  },
+  "pokemaniac_herman_00a3": {
+    "en": "Pokémaniac Herman",
+    "zh": "宝可梦狂·赫尔曼"
+  },
+  "pokemaniac_herman_0285": {
+    "en": "Pokémaniac Herman",
+    "zh": "宝可梦狂·赫尔曼"
+  },
+  "pokemaniac_herman_0286": {
+    "en": "Pokémaniac Herman",
+    "zh": "宝可梦狂·赫尔曼"
+  },
+  "pokemaniac_mark_00a2": {
+    "en": "Pokémaniac Mark",
+    "zh": "宝可梦狂·马克"
+  },
+  "pokemaniac_mark_0252": {
+    "en": "Pokémaniac Mark",
+    "zh": "宝可梦狂·马克"
+  },
+  "pokemaniac_mark_0284": {
+    "en": "Pokémaniac Mark",
+    "zh": "宝可梦狂·马克"
+  },
+  "pokemaniac_steve_00a5": {
+    "en": "Pokémaniac Steve",
+    "zh": "宝可梦狂·史蒂夫"
+  },
+  "pokemaniac_winston_00a6": {
+    "en": "Pokémaniac Winston",
+    "zh": "宝可梦狂·温斯顿"
+  },
+  "pokemon_breeder_albert_0310": {
+    "en": "Pokémon Breeder Albert",
+    "zh": "宝可梦培育家·阿尔伯特"
+  },
+  "pokemon_breeder_albert_04e7": {
+    "en": "Pokémon Breeder Albert",
+    "zh": "宝可梦培育家·阿尔伯特"
+  },
+  "pokemon_breeder_albert_04e8": {
+    "en": "Pokémon Breeder Albert",
+    "zh": "宝可梦培育家·阿尔伯特"
+  },
+  "pokemon_breeder_albert_04e9": {
+    "en": "Pokémon Breeder Albert",
+    "zh": "宝可梦培育家·阿尔伯特"
+  },
+  "pokemon_breeder_amber_0318": {
+    "en": "Pokémon Breeder Amber",
+    "zh": "宝可梦培育家·安柏"
+  },
+  "pokemon_breeder_jennifer_0311": {
+    "en": "Pokémon Breeder Jennifer",
+    "zh": "宝可梦培育家·珍妮弗"
+  },
+  "pokemon_breeder_jennifer_04ea": {
+    "en": "Pokémon Breeder Jennifer",
+    "zh": "宝可梦培育家·珍妮弗"
+  },
+  "pokemon_breeder_jennifer_04eb": {
+    "en": "Pokémon Breeder Jennifer",
+    "zh": "宝可梦培育家·珍妮弗"
+  },
+  "pokemon_breeder_jennifer_04ec": {
+    "en": "Pokémon Breeder Jennifer",
+    "zh": "宝可梦培育家·珍妮弗"
+  },
+  "pokemon_breeder_kahlil_0317": {
+    "en": "Pokémon Breeder Kahlil",
+    "zh": "宝可梦培育家·卡利尔"
+  },
+  "pokemon_breeder_kaylee_0482": {
+    "en": "Pokémon Breeder Kaylee",
+    "zh": "宝可梦培育家·凯莉"
+  },
+  "pokemon_ranger_allison_0337": {
+    "en": "Pokémon Ranger Allison",
+    "zh": "宝可梦保育家·艾莉森"
+  },
+  "pokemon_ranger_allison_0548": {
+    "en": "Pokémon Ranger Allison",
+    "zh": "宝可梦保育家·艾莉森"
+  },
+  "pokemon_ranger_allison_0549": {
+    "en": "Pokémon Ranger Allison",
+    "zh": "宝可梦保育家·艾莉森"
+  },
+  "pokemon_ranger_allison_054a": {
+    "en": "Pokémon Ranger Allison",
+    "zh": "宝可梦保育家·艾莉森"
+  },
+  "pokemon_ranger_ashlee_04bb": {
+    "en": "Pokémon Ranger Ashlee",
+    "zh": "宝可梦保育家·阿什莉"
+  },
+  "pokemon_ranger_ashlee_054b": {
+    "en": "Pokémon Ranger Ashlee",
+    "zh": "宝可梦保育家·阿什莉"
+  },
+  "pokemon_ranger_deshawn_04b9": {
+    "en": "Pokémon Ranger Deshawn",
+    "zh": "宝可梦保育家·德肖恩"
+  },
+  "pokemon_ranger_dwayne_04ba": {
+    "en": "Pokémon Ranger Dwayne",
+    "zh": "宝可梦保育家·德韦恩"
+  },
+  "pokemon_ranger_felicia_04bc": {
+    "en": "Pokémon Ranger Felicia",
+    "zh": "宝可梦保育家·菲丽西亚"
+  },
+  "pokemon_ranger_jeffrey_0336": {
+    "en": "Pokémon Ranger Jeffrey",
+    "zh": "宝可梦保育家·杰弗里"
+  },
+  "pokemon_ranger_krista_04bd": {
+    "en": "Pokémon Ranger Krista",
+    "zh": "宝可梦保育家·克丽丝塔"
+  },
+  "pokemon_ranger_kyler_04b8": {
+    "en": "Pokémon Ranger Kyler",
+    "zh": "宝可梦保育家·凯勒"
+  },
+  "pokemon_ranger_kyler_0547": {
+    "en": "Pokémon Ranger Kyler",
+    "zh": "宝可梦保育家·凯勒"
+  },
+  "pokemon_ranger_taylor_0335": {
+    "en": "Pokémon Ranger Taylor",
+    "zh": "宝可梦保育家·泰勒"
+  },
+  "pokemon_ranger_taylor_0544": {
+    "en": "Pokémon Ranger Taylor",
+    "zh": "宝可梦保育家·泰勒"
+  },
+  "pokemon_ranger_taylor_0545": {
+    "en": "Pokémon Ranger Taylor",
+    "zh": "宝可梦保育家·泰勒"
+  },
+  "pokemon_ranger_taylor_0546": {
+    "en": "Pokémon Ranger Taylor",
+    "zh": "宝可梦保育家·泰勒"
+  },
+  "pokemon_trainer_buck_04cb": {
+    "en": "Pokémon Trainer Buck",
+    "zh": "宝可梦训练家·巴库"
+  },
+  "pokemon_trainer_cedric_0396": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0397": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0398": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0445": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0446": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0447": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0448": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0449": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_044a": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_044b": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_044c": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_044d": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_044e": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_044f": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0450": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_04c7": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_04d3": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_04d4": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_057d": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_057e": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_057f": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0580": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0581": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cedric_0582": {
+    "en": "Pokémon Trainer Cedric",
+    "zh": "宝可梦训练家·塞德里克"
+  },
+  "pokemon_trainer_cheryl_04c8": {
+    "en": "Pokémon Trainer Cheryl",
+    "zh": "宝可梦训练家·雪莉"
+  },
+  "pokemon_trainer_dawn_04d0": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_04d1": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_04d2": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_04d8": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_04d9": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_04da": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_0598": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_0599": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_059a": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_059b": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_059c": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_dawn_059d": {
+    "en": "Pokémon Trainer Dawn",
+    "zh": "宝可梦训练家·小光"
+  },
+  "pokemon_trainer_lucas_04cd": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_04ce": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_04cf": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_04d5": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_04d6": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_04d7": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_0592": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_0593": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_0594": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_0595": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_0596": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_lucas_0597": {
+    "en": "Pokémon Trainer Lucas",
+    "zh": "宝可梦训练家·卢卡斯"
+  },
+  "pokemon_trainer_marley_04ca": {
+    "en": "Pokémon Trainer Marley",
+    "zh": "宝可梦训练家·玛蕾"
+  },
+  "pokemon_trainer_mira_04cc": {
+    "en": "Pokémon Trainer Mira",
+    "zh": "宝可梦训练家·米拉"
+  },
+  "pokemon_trainer_riley_04c9": {
+    "en": "Pokémon Trainer Riley",
+    "zh": "宝可梦训练家·亚玄"
+  },
+  "police_officer_alex_0330": {
+    "en": "Police Officer Alex",
+    "zh": "警察·亚历克斯"
+  },
+  "police_officer_bobby_032f": {
+    "en": "Police Officer Bobby",
+    "zh": "警察·鲍比"
+  },
+  "police_officer_caleb_0339": {
+    "en": "Police Officer Caleb",
+    "zh": "警察·卡勒布"
+  },
+  "police_officer_danny_03e6": {
+    "en": "Police Officer Danny",
+    "zh": "警察·丹尼"
+  },
+  "police_officer_danny_053c": {
+    "en": "Police Officer Danny",
+    "zh": "警察·丹尼"
+  },
+  "police_officer_danny_053d": {
+    "en": "Police Officer Danny",
+    "zh": "警察·丹尼"
+  },
+  "police_officer_danny_053e": {
+    "en": "Police Officer Danny",
+    "zh": "警察·丹尼"
+  },
+  "police_officer_dylan_0331": {
+    "en": "Police Officer Dylan",
+    "zh": "警察·迪伦"
+  },
+  "police_officer_thomas_03e7": {
+    "en": "Police Officer Thomas",
+    "zh": "警察·托马斯"
+  },
+  "prof_prof_oak_01ff": {
+    "en": "Prof. Prof. Oak",
+    "zh": "大木博士"
+  },
+  "professor_oak_00c8": {
+    "en": "Professor Oak",
+    "zh": "大木博士"
+  },
+  "professor_oak_00d2": {
+    "en": "Professor Oak",
+    "zh": "大木博士"
+  },
+  "psychic_abigail_0345": {
+    "en": "Psychic Abigail",
+    "zh": "超能力者·阿比盖尔"
+  },
+  "psychic_abigail_050b": {
+    "en": "Psychic Abigail",
+    "zh": "超能力者·阿比盖尔"
+  },
+  "psychic_abigail_050c": {
+    "en": "Psychic Abigail",
+    "zh": "超能力者·阿比盖尔"
+  },
+  "psychic_brittney_03bb": {
+    "en": "Psychic Brittney",
+    "zh": "超能力者·布兰妮"
+  },
+  "psychic_brittney_050d": {
+    "en": "Psychic Brittney",
+    "zh": "超能力者·布兰妮"
+  },
+  "psychic_bryce_038c": {
+    "en": "Psychic Bryce",
+    "zh": "超能力者·布莱斯"
+  },
+  "psychic_cameron_011a": {
+    "en": "Psychic Cameron",
+    "zh": "超能力者·卡梅伦"
+  },
+  "psychic_chelsey_04b3": {
+    "en": "Psychic Chelsey",
+    "zh": "超能力者·切尔西"
+  },
+  "psychic_corbin_04b0": {
+    "en": "Psychic Corbin",
+    "zh": "超能力者·科尔宾"
+  },
+  "psychic_corbin_050a": {
+    "en": "Psychic Corbin",
+    "zh": "超能力者·科尔宾"
+  },
+  "psychic_daisy_04b2": {
+    "en": "Psychic Daisy",
+    "zh": "超能力者·黛西"
+  },
+  "psychic_daisy_050e": {
+    "en": "Psychic Daisy",
+    "zh": "超能力者·黛西"
+  },
+  "psychic_dario_024a": {
+    "en": "Psychic Dario",
+    "zh": "超能力者·达里奥"
+  },
+  "psychic_dario_02cd": {
+    "en": "Psychic Dario",
+    "zh": "超能力者·达里奥"
+  },
+  "psychic_deandre_0415": {
+    "en": "Psychic Deandre",
+    "zh": "超能力者·德安德烈"
+  },
+  "psychic_desiree_0417": {
+    "en": "Psychic Desiree",
+    "zh": "超能力者·德西蕾"
+  },
+  "psychic_elijah_0380": {
+    "en": "Psychic Elijah",
+    "zh": "超能力者·伊莱贾"
+  },
+  "psychic_jaclyn_0205": {
+    "en": "Psychic Jaclyn",
+    "zh": "超能力者·杰奎琳"
+  },
+  "psychic_jaclyn_02c8": {
+    "en": "Psychic Jaclyn",
+    "zh": "超能力者·杰奎琳"
+  },
+  "psychic_johan_0118": {
+    "en": "Psychic Johan",
+    "zh": "超能力者·约翰"
+  },
+  "psychic_kendra_0418": {
+    "en": "Psychic Kendra",
+    "zh": "超能力者·肯德拉"
+  },
+  "psychic_kody_0413": {
+    "en": "Psychic Kody",
+    "zh": "超能力者·科迪"
+  },
+  "psychic_landon_0414": {
+    "en": "Psychic Landon",
+    "zh": "超能力者·兰登"
+  },
+  "psychic_laura_0260": {
+    "en": "Psychic Laura",
+    "zh": "超能力者·劳拉"
+  },
+  "psychic_lindsey_0381": {
+    "en": "Psychic Lindsey",
+    "zh": "超能力者·林赛"
+  },
+  "psychic_maxwell_03ba": {
+    "en": "Psychic Maxwell",
+    "zh": "超能力者·马克斯韦尔"
+  },
+  "psychic_maxwell_0509": {
+    "en": "Psychic Maxwell",
+    "zh": "超能力者·马克斯韦尔"
+  },
+  "psychic_mitchell_0344": {
+    "en": "Psychic Mitchell",
+    "zh": "超能力者·米切尔"
+  },
+  "psychic_mitchell_0507": {
+    "en": "Psychic Mitchell",
+    "zh": "超能力者·米切尔"
+  },
+  "psychic_mitchell_0508": {
+    "en": "Psychic Mitchell",
+    "zh": "超能力者·米切尔"
+  },
+  "psychic_preston_011b": {
+    "en": "Psychic Preston",
+    "zh": "超能力者·普雷斯顿"
+  },
+  "psychic_rachael_0416": {
+    "en": "Psychic Rachael",
+    "zh": "超能力者·蕾切尔"
+  },
+  "psychic_rodette_024b": {
+    "en": "Psychic Rodette",
+    "zh": "超能力者·罗黛特"
+  },
+  "psychic_rodette_02ce": {
+    "en": "Psychic Rodette",
+    "zh": "超能力者·罗黛特"
+  },
+  "psychic_sterling_04b1": {
+    "en": "Psychic Sterling",
+    "zh": "超能力者·斯特林"
+  },
+  "psychic_tyron_0119": {
+    "en": "Psychic Tyron",
+    "zh": "超能力者·泰伦"
+  },
+  "psychic_valencia_038d": {
+    "en": "Psychic Valencia",
+    "zh": "超能力者·瓦伦西亚"
+  },
+  "rancher_marco_03be": {
+    "en": "Rancher Marco",
+    "zh": "牧场主·马尔科"
+  },
+  "rancher_marco_050f": {
+    "en": "Rancher Marco",
+    "zh": "牧场主·马尔科"
+  },
+  "rancher_marco_0510": {
+    "en": "Rancher Marco",
+    "zh": "牧场主·马尔科"
+  },
+  "ranchers_ava_03bc": {
+    "en": "Ranchers Ava",
+    "zh": "牧场主·艾娃"
+  },
+  "ranchers_ava_matt_m006": {
+    "en": "Ranchers Ava & Matt",
+    "zh": "牧场主·艾娃＆马特"
+  },
+  "ranchers_beth_047c": {
+    "en": "Ranchers Beth",
+    "zh": "牧场主·贝丝"
+  },
+  "ranchers_beth_bob_m00a": {
+    "en": "Ranchers Beth & Bob",
+    "zh": "牧场主·贝丝＆鲍勃"
+  },
+  "ranchers_bob_047d": {
+    "en": "Ranchers Bob",
+    "zh": "牧场主·鲍勃"
+  },
+  "ranchers_matt_03bd": {
+    "en": "Ranchers Matt",
+    "zh": "牧场主·马特"
+  },
+  "ranger_beth_0255": {
+    "en": "Ranger Beth",
+    "zh": "保育家·贝丝"
+  },
+  "ranger_jackson_0254": {
+    "en": "Ranger Jackson",
+    "zh": "保育家·杰克逊"
+  },
+  "ranger_jackson_02d4": {
+    "en": "Ranger Jackson",
+    "zh": "保育家·杰克逊"
+  },
+  "ranger_katelyn_0256": {
+    "en": "Ranger Katelyn",
+    "zh": "保育家·凯特琳"
+  },
+  "ranger_katelyn_02d5": {
+    "en": "Ranger Katelyn",
+    "zh": "保育家·凯特琳"
+  },
+  "ranger_madeline_020a": {
+    "en": "Ranger Madeline",
+    "zh": "保育家·玛德琳"
+  },
+  "ranger_madeline_02d1": {
+    "en": "Ranger Madeline",
+    "zh": "保育家·玛德琳"
+  },
+  "ranger_nicolas_0209": {
+    "en": "Ranger Nicolas",
+    "zh": "保育家·尼古拉斯"
+  },
+  "ranger_nicolas_02d0": {
+    "en": "Ranger Nicolas",
+    "zh": "保育家·尼古拉斯"
+  },
+  "reporter_kinsey_0401": {
+    "en": "Reporter Kinsey",
+    "zh": "记者·金西"
+  },
+  "reporter_valerie_048c": {
+    "en": "Reporter Valerie",
+    "zh": "记者·瓦莱丽"
+  },
+  "rich_boy_jason_032b": {
+    "en": "Rich Boy Jason",
+    "zh": "富家少爷·杰森"
+  },
+  "rich_boy_roman_048a": {
+    "en": "Rich Boy Roman",
+    "zh": "富家少爷·罗曼"
+  },
+  "rich_boy_trey_03e8": {
+    "en": "Rich Boy Trey",
+    "zh": "富家少爷·特雷"
+  },
+  "rich_boy_trey_053f": {
+    "en": "Rich Boy Trey",
+    "zh": "富家少爷·特雷"
+  },
+  "rich_boy_trey_0540": {
+    "en": "Rich Boy Trey",
+    "zh": "富家少爷·特雷"
+  },
+  "rival_1_player_chose_beldum_0607": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_1_player_chose_gible_0606": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_1_player_chose_larvitar_0608": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_2_player_chose_beldum_060a": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_2_player_chose_gible_0609": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_2_player_chose_larvitar_060b": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_3_player_chose_beldum_05fb": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_3_player_chose_gible_05fa": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_3_player_chose_larvitar_05fc": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_4_player_chose_beldum_05fe": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_4_player_chose_gible_05fd": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_4_player_chose_larvitar_05ff": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_5_player_chose_beldum_0601": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_5_player_chose_gible_0600": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_5_player_chose_larvitar_0602": {
+    "en": "Rival Wayne",
+    "zh": "劲敌·韦恩"
+  },
+  "rival_terry_0146": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_0147": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_0148": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_0149": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_014a": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_014b": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_014c": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_014d": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_014e": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01aa": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01ab": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01ac": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01ad": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01ae": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01af": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01b0": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01b1": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01b2": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01b3": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01b4": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rival_terry_01b5": {
+    "en": "Rival Terry",
+    "zh": "劲敌·泰瑞"
+  },
+  "rocker_luca_011d": {
+    "en": "Rocker Luca",
+    "zh": "摇滚乐手·卢卡"
+  },
+  "rocker_luca_028e": {
+    "en": "Rocker Luca",
+    "zh": "摇滚乐手·卢卡"
+  },
+  "rocker_randall_011c": {
+    "en": "Rocker Randall",
+    "zh": "摇滚乐手·兰德尔"
+  },
+  "rocket_admin_archer_002a": {
+    "en": "Rocket Admin Archer",
+    "zh": "火箭队干部·阿切尔"
+  },
+  "rocket_admin_archer_002e": {
+    "en": "Rocket Admin Archer",
+    "zh": "火箭队干部·阿切尔"
+  },
+  "rocket_admin_archer_0035": {
+    "en": "Rocket Admin Archer",
+    "zh": "火箭队干部·阿切尔"
+  },
+  "rocket_admin_archer_0043": {
+    "en": "Rocket Admin Archer",
+    "zh": "火箭队干部·阿切尔"
+  },
+  "rocket_admin_archer_ariana_m000": {
+    "en": "Rocket Admins Archer & Ariana",
+    "zh": "火箭队干部·阿切尔＆阿丽亚娜"
+  },
+  "rocket_admin_ariana_0029": {
+    "en": "Rocket Admin Ariana",
+    "zh": "火箭队干部·阿丽亚娜"
+  },
+  "rocket_admin_ariana_0036": {
+    "en": "Rocket Admin Ariana",
+    "zh": "火箭队干部·阿丽亚娜"
+  },
+  "rocket_admin_ariana_0044": {
+    "en": "Rocket Admin Ariana",
+    "zh": "火箭队干部·阿丽亚娜"
+  },
+  "roughneck_kirby_0478": {
+    "en": "Roughneck Kirby",
+    "zh": "混混·卡比"
+  },
+  "ruin_mamoac_benjamin_025b": {
+    "en": "Ruin Mamoac Benjamin",
+    "zh": "遗迹狂·本杰明"
+  },
+  "ruin_mamoac_brandon_025a": {
+    "en": "Ruin Mamoac Brandon",
+    "zh": "遗迹狂·布兰登"
+  },
+  "ruin_mamoac_foster_0246": {
+    "en": "Ruin Mamoac Foster",
+    "zh": "遗迹狂·福斯特"
+  },
+  "ruin_mamoac_larry_0247": {
+    "en": "Ruin Mamoac Larry",
+    "zh": "遗迹狂·拉里"
+  },
+  "ruin_mamoac_larry_02cb": {
+    "en": "Ruin Mamoac Larry",
+    "zh": "遗迹狂·拉里"
+  },
+  "ruin_mamoac_lawson_025f": {
+    "en": "Ruin Mamoac Lawson",
+    "zh": "遗迹狂·劳森"
+  },
+  "ruin_mamoac_layton_026c": {
+    "en": "Ruin Mamoac Layton",
+    "zh": "遗迹狂·雷顿"
+  },
+  "ruin_mamoac_stanly_020c": {
+    "en": "Ruin Mamoac Stanly",
+    "zh": "遗迹狂·斯坦利"
+  },
+  "ruin_maniac_bryan_0342": {
+    "en": "Ruin Maniac Bryan",
+    "zh": "遗迹狂·布莱恩"
+  },
+  "ruin_maniac_calvin_03cb": {
+    "en": "Ruin Maniac Calvin",
+    "zh": "遗迹狂·卡尔文"
+  },
+  "ruin_maniac_gerald_0434": {
+    "en": "Ruin Maniac Gerald",
+    "zh": "遗迹狂·杰拉德"
+  },
+  "ruin_maniac_harry_0433": {
+    "en": "Ruin Maniac Harry",
+    "zh": "遗迹狂·哈利"
+  },
+  "ruin_maniac_harry_051f": {
+    "en": "Ruin Maniac Harry",
+    "zh": "遗迹狂·哈利"
+  },
+  "ruin_maniac_harry_0520": {
+    "en": "Ruin Maniac Harry",
+    "zh": "遗迹狂·哈利"
+  },
+  "ruin_maniac_hunter_0343": {
+    "en": "Ruin Maniac Hunter",
+    "zh": "遗迹狂·亨特"
+  },
+  "ruin_maniac_karl_0492": {
+    "en": "Ruin Maniac Karl",
+    "zh": "遗迹狂·卡尔"
+  },
+  "ruin_maniac_larry_03cc": {
+    "en": "Ruin Maniac Larry",
+    "zh": "遗迹狂·拉里"
+  },
+  "sailor_damian_03eb": {
+    "en": "Sailor Damian",
+    "zh": "水手·达米安"
+  },
+  "sailor_duncan_0089": {
+    "en": "Sailor Duncan",
+    "zh": "水手·邓肯"
+  },
+  "sailor_dwayne_008d": {
+    "en": "Sailor Dwayne",
+    "zh": "水手·德韦恩"
+  },
+  "sailor_dylan_008b": {
+    "en": "Sailor Dylan",
+    "zh": "水手·迪伦"
+  },
+  "sailor_edmond_0086": {
+    "en": "Sailor Edmond",
+    "zh": "水手·埃德蒙"
+  },
+  "sailor_huey_008a": {
+    "en": "Sailor Huey",
+    "zh": "水手·休伊"
+  },
+  "sailor_leonard_0088": {
+    "en": "Sailor Leonard",
+    "zh": "水手·伦纳德"
+  },
+  "sailor_luther_036d": {
+    "en": "Sailor Luther",
+    "zh": "水手·路德"
+  },
+  "sailor_marc_03e9": {
+    "en": "Sailor Marc",
+    "zh": "水手·马克"
+  },
+  "sailor_marc_054c": {
+    "en": "Sailor Marc",
+    "zh": "水手·马克"
+  },
+  "sailor_marc_054d": {
+    "en": "Sailor Marc",
+    "zh": "水手·马克"
+  },
+  "sailor_paul_0340": {
+    "en": "Sailor Paul",
+    "zh": "水手·保罗"
+  },
+  "sailor_phillip_008c": {
+    "en": "Sailor Phillip",
+    "zh": "水手·菲利普"
+  },
+  "sailor_samson_0452": {
+    "en": "Sailor Samson",
+    "zh": "水手·萨姆森"
+  },
+  "sailor_skyler_03ea": {
+    "en": "Sailor Skyler",
+    "zh": "水手·斯凯勒"
+  },
+  "sailor_trevor_0087": {
+    "en": "Sailor Trevor",
+    "zh": "水手·特雷弗"
+  },
+  "sailor_zachariah_0451": {
+    "en": "Sailor Zachariah",
+    "zh": "水手·扎卡里亚"
+  },
+  "sailor_zachariah_054e": {
+    "en": "Sailor Zachariah",
+    "zh": "水手·扎卡里亚"
+  },
+  "school_kid_brunore_001e": {
+    "en": "School Kid BrunoRe",
+    "zh": "学生·布鲁诺"
+  },
+  "school_kid_brunore_001f": {
+    "en": "School Kid BrunoRe",
+    "zh": "学生·布鲁诺"
+  },
+  "school_kid_chance_03ec": {
+    "en": "School Kid Chance",
+    "zh": "学生·钱斯"
+  },
+  "school_kid_christine_03f1": {
+    "en": "School Kid Christine",
+    "zh": "学生·克里斯汀"
+  },
+  "school_kid_esteban_048d": {
+    "en": "School Kid Esteban",
+    "zh": "学生·埃斯特班"
+  },
+  "school_kid_forrest_03ed": {
+    "en": "School Kid Forrest",
+    "zh": "学生·福雷斯特"
+  },
+  "school_kid_harrison_03ee": {
+    "en": "School Kid Harrison",
+    "zh": "学生·哈里森"
+  },
+  "school_kid_mackenzie_03ef": {
+    "en": "School Kid Mackenzie",
+    "zh": "学生·麦肯齐"
+  },
+  "school_kid_tiera_03f0": {
+    "en": "School Kid Tiera",
+    "zh": "学生·蒂埃拉"
+  },
+  "science_society_scientist_rogue_electivire_05df": {
+    "en": "Science Society Scientist",
+    "zh": "科学社科学家"
+  },
+  "science_society_scientist_supply_and_demand_05de": {
+    "en": "Science Society Scientist",
+    "zh": "科学社科学家"
+  },
+  "scientist_beau_0154": {
+    "en": "Scientist Beau",
+    "zh": "科学家·波"
+  },
+  "scientist_braydon_015a": {
+    "en": "Scientist Braydon",
+    "zh": "科学家·布雷登"
+  },
+  "scientist_connor_0150": {
+    "en": "Scientist Connor",
+    "zh": "科学家·康纳"
+  },
+  "scientist_darrius_0575": {
+    "en": "Scientist Darrius",
+    "zh": "科学家·达里乌斯"
+  },
+  "scientist_ed_0158": {
+    "en": "Scientist Ed",
+    "zh": "科学家·埃德"
+  },
+  "scientist_emilio_048e": {
+    "en": "Scientist Emilio",
+    "zh": "科学家·埃米利奥"
+  },
+  "scientist_fredrick_0576": {
+    "en": "Scientist Fredrick",
+    "zh": "科学家·弗雷德里克"
+  },
+  "scientist_gideon_0221": {
+    "en": "Scientist Gideon",
+    "zh": "科学家·吉迪恩"
+  },
+  "scientist_ivan_015b": {
+    "en": "Scientist Ivan",
+    "zh": "科学家·伊凡"
+  },
+  "scientist_jerry_0151": {
+    "en": "Scientist Jerry",
+    "zh": "科学家·杰瑞"
+  },
+  "scientist_jose_0152": {
+    "en": "Scientist Jose",
+    "zh": "科学家·何塞"
+  },
+  "scientist_joshua_0156": {
+    "en": "Scientist Joshua",
+    "zh": "科学家·乔舒亚"
+  },
+  "scientist_parkker_0157": {
+    "en": "Scientist Parkker",
+    "zh": "科学家·帕克"
+  },
+  "scientist_rodney_0153": {
+    "en": "Scientist Rodney",
+    "zh": "科学家·罗德尼"
+  },
+  "scientist_shaun_0453": {
+    "en": "Scientist Shaun",
+    "zh": "科学家·肖恩"
+  },
+  "scientist_shaun_054f": {
+    "en": "Scientist Shaun",
+    "zh": "科学家·肖恩"
+  },
+  "scientist_shaun_0550": {
+    "en": "Scientist Shaun",
+    "zh": "科学家·肖恩"
+  },
+  "scientist_shaun_0551": {
+    "en": "Scientist Shaun",
+    "zh": "科学家·肖恩"
+  },
+  "scientist_stefano_0338": {
+    "en": "Scientist Stefano",
+    "zh": "科学家·斯特凡诺"
+  },
+  "scientist_taylor_0155": {
+    "en": "Scientist Taylor",
+    "zh": "科学家·泰勒"
+  },
+  "scientist_ted_014f": {
+    "en": "Scientist Ted",
+    "zh": "科学家·泰德"
+  },
+  "scientist_travis_0159": {
+    "en": "Scientist Travis",
+    "zh": "科学家·特拉维斯"
+  },
+  "scientist_travon_0577": {
+    "en": "Scientist Travon",
+    "zh": "科学家·特拉文"
+  },
+  "shadow_admin_ivory_1_05ba": {
+    "en": "Shadow Admin Ivory",
+    "zh": "暗影干部·艾沃里"
+  },
+  "shadow_admin_ivory_2_05bc": {
+    "en": "Shadow Admin Ivory",
+    "zh": "暗影干部·艾沃里"
+  },
+  "shadow_admin_ivory_grunt_m00f": {
+    "en": "Shadow Admin Ivory & Grunt",
+    "zh": "暗影干部·艾沃里＆手下"
+  },
+  "shadow_admin_marlon_1_05b8": {
+    "en": "Shadow Admin Marlon",
+    "zh": "暗影干部·玛隆"
+  },
+  "shadow_admin_marlon_2_05be": {
+    "en": "Shadow Admin Marlon",
+    "zh": "暗影干部·玛隆"
+  },
+  "shadow_admin_marlon_3_05c0": {
+    "en": "Ex-Shadow Admin Marlon",
+    "zh": "前暗影干部·玛隆"
+  },
+  "shadow_admin_marlon_grunt_m00e": {
+    "en": "Shadow Admin Marlon & Grunt",
+    "zh": "暗影干部·玛隆＆手下"
+  },
+  "shadow_grunt_w_ivory_2_05bd": {
+    "en": "Shadow Grunt",
+    "zh": "暗影手下"
+  },
+  "shadow_grunt_w_marlon_1_05b9": {
+    "en": "Shadow Grunt",
+    "zh": "暗影手下"
+  },
+  "sinnoh_leader_candice_05da": {
+    "en": "Sinnoh Leader Candice",
+    "zh": "神奥馆主·小菘"
+  },
+  "sinnoh_leader_candice_rematch_05e9": {
+    "en": "Sinnoh Leader Candice",
+    "zh": "神奥馆主·小菘"
+  },
+  "sis_and_bro_ava_and_geb_0240": {
+    "en": "Sis And Bro Ava & Geb",
+    "zh": "姐弟·艾娃＆盖布"
+  },
+  "sis_and_bro_lia_and_luc_01ea": {
+    "en": "Sis And Bro Lia & Luc",
+    "zh": "姐弟·莉亚＆卢克"
+  },
+  "sis_and_bro_lil_and_ian_01eb": {
+    "en": "Sis And Bro Lil & Ian",
+    "zh": "姐弟·莉莉＆伊恩"
+  },
+  "sis_and_bro_lil_and_ian_02b0": {
+    "en": "Sis And Bro Lil & Ian",
+    "zh": "姐弟·莉莉＆伊恩"
+  },
+  "sis_and_bro_lil_and_ian_02b1": {
+    "en": "Sis And Bro Lil & Ian",
+    "zh": "姐弟·莉莉＆伊恩"
+  },
+  "skier_andrea_0352": {
+    "en": "Skier Andrea",
+    "zh": "滑雪者·安德莉亚"
+  },
+  "skier_andrea_055b": {
+    "en": "Skier Andrea",
+    "zh": "滑雪者·安德莉亚"
+  },
+  "skier_andrea_055c": {
+    "en": "Skier Andrea",
+    "zh": "滑雪者·安德莉亚"
+  },
+  "skier_bjorn_0356": {
+    "en": "Skier Bjorn",
+    "zh": "滑雪者·比约恩"
+  },
+  "skier_bjorn_0559": {
+    "en": "Skier Bjorn",
+    "zh": "滑雪者·比约恩"
+  },
+  "skier_bjorn_055a": {
+    "en": "Skier Bjorn",
+    "zh": "滑雪者·比约恩"
+  },
+  "skier_bradley_034f": {
+    "en": "Skier Bradley",
+    "zh": "滑雪者·布拉德利"
+  },
+  "skier_edward_0350": {
+    "en": "Skier Edward",
+    "zh": "滑雪者·爱德华"
+  },
+  "skier_edward_0557": {
+    "en": "Skier Edward",
+    "zh": "滑雪者·爱德华"
+  },
+  "skier_edward_0558": {
+    "en": "Skier Edward",
+    "zh": "滑雪者·爱德华"
+  },
+  "skier_kaitlyn_0351": {
+    "en": "Skier Kaitlyn",
+    "zh": "滑雪者·凯特琳"
+  },
+  "skier_lexie_0357": {
+    "en": "Skier Lexie",
+    "zh": "滑雪者·莱克西"
+  },
+  "skier_madison_0358": {
+    "en": "Skier Madison",
+    "zh": "滑雪者·麦迪逊"
+  },
+  "skier_madison_055d": {
+    "en": "Skier Madison",
+    "zh": "滑雪者·麦迪逊"
+  },
+  "skier_madison_055e": {
+    "en": "Skier Madison",
+    "zh": "滑雪者·麦迪逊"
+  },
+  "skier_shawn_0355": {
+    "en": "Skier Shawn",
+    "zh": "滑雪者·肖恩"
+  },
+  "sucessor_maxima_05ae": {
+    "en": "Sucessor Maxima",
+    "zh": "继承者·玛克西玛"
+  },
+  "super_nerd_aavery_00b2": {
+    "en": "Super Nerd Aavery",
+    "zh": "超级书呆·阿弗里"
+  },
+  "super_nerd_aidan_00ab": {
+    "en": "Super Nerd Aidan",
+    "zh": "超级书呆·艾丹"
+  },
+  "super_nerd_derek_00b3": {
+    "en": "Super Nerd Derek",
+    "zh": "超级书呆·德里克"
+  },
+  "super_nerd_erik_00b1": {
+    "en": "Super Nerd Erik",
+    "zh": "超级书呆·埃里克"
+  },
+  "super_nerd_glenn_00ac": {
+    "en": "Super Nerd Glenn",
+    "zh": "超级书呆·格伦"
+  },
+  "super_nerd_glenn_028a": {
+    "en": "Super Nerd Glenn",
+    "zh": "超级书呆·格伦"
+  },
+  "super_nerd_jovan_00a9": {
+    "en": "Super Nerd Jovan",
+    "zh": "超级书呆·乔万"
+  },
+  "super_nerd_leslie_00ad": {
+    "en": "Super Nerd Leslie",
+    "zh": "超级书呆·莱斯利"
+  },
+  "super_nerd_miguel_00aa": {
+    "en": "Super Nerd Miguel",
+    "zh": "超级书呆·米格尔"
+  },
+  "super_nerd_zac_00b4": {
+    "en": "Super Nerd Zac",
+    "zh": "超级书呆·扎克"
+  },
+  "swimmer_adrian_035e": {
+    "en": "Swimmer Adrian",
+    "zh": "泳者·阿德里安"
+  },
+  "swimmer_aubree_0375": {
+    "en": "Swimmer Aubree",
+    "zh": "泳者·奥布里"
+  },
+  "swimmer_cassandra_0378": {
+    "en": "Swimmer Cassandra",
+    "zh": "泳者·卡珊德拉"
+  },
+  "swimmer_claire_0459": {
+    "en": "Swimmer Claire",
+    "zh": "泳者·克莱尔"
+  },
+  "swimmer_colton_0371": {
+    "en": "Swimmer Colton",
+    "zh": "泳者·科尔顿"
+  },
+  "swimmer_crystal_0377": {
+    "en": "Swimmer Crystal",
+    "zh": "泳者·克丽丝"
+  },
+  "swimmer_crystal_0563": {
+    "en": "Swimmer Crystal",
+    "zh": "泳者·克丽丝"
+  },
+  "swimmer_dillon_0364": {
+    "en": "Swimmer Dillon",
+    "zh": "泳者·迪伦"
+  },
+  "swimmer_erica_0362": {
+    "en": "Swimmer Erica",
+    "zh": "泳者·艾丽卡"
+  },
+  "swimmer_erik_035f": {
+    "en": "Swimmer Erik",
+    "zh": "泳者·埃里克"
+  },
+  "swimmer_evan_033b": {
+    "en": "Swimmer Evan",
+    "zh": "泳者·埃文"
+  },
+  "swimmer_francisco_0370": {
+    "en": "Swimmer Francisco",
+    "zh": "泳者·弗朗西斯科"
+  },
+  "swimmer_francisco_0560": {
+    "en": "Swimmer Francisco",
+    "zh": "泳者·弗朗西斯科"
+  },
+  "swimmer_gabrielle_0379": {
+    "en": "Swimmer Gabrielle",
+    "zh": "泳者·加布里埃尔"
+  },
+  "swimmer_glenn_04be": {
+    "en": "Swimmer Glenn",
+    "zh": "泳者·格伦"
+  },
+  "swimmer_glenn_0561": {
+    "en": "Swimmer Glenn",
+    "zh": "泳者·格伦"
+  },
+  "swimmer_haley_033c": {
+    "en": "Swimmer Haley",
+    "zh": "泳者·海莉"
+  },
+  "swimmer_jessica_0361": {
+    "en": "Swimmer Jessica",
+    "zh": "泳者·杰西卡"
+  },
+  "swimmer_joanna_04c2": {
+    "en": "Swimmer Joanna",
+    "zh": "泳者·乔安娜"
+  },
+  "swimmer_joanna_0564": {
+    "en": "Swimmer Joanna",
+    "zh": "泳者·乔安娜"
+  },
+  "swimmer_katelyn_0363": {
+    "en": "Swimmer Katelyn",
+    "zh": "泳者·凯特琳"
+  },
+  "swimmer_kurt_04bf": {
+    "en": "Swimmer Kurt",
+    "zh": "泳者·库尔特"
+  },
+  "swimmer_lydia_04c5": {
+    "en": "Swimmer Lydia",
+    "zh": "泳者·莉迪亚"
+  },
+  "swimmer_mallory_04c4": {
+    "en": "Swimmer Mallory",
+    "zh": "泳者·马洛里"
+  },
+  "swimmer_mary_033d": {
+    "en": "Swimmer Mary",
+    "zh": "泳者·玛丽"
+  },
+  "swimmer_miranda_0374": {
+    "en": "Swimmer Miranda",
+    "zh": "泳者·米兰达"
+  },
+  "swimmer_miranda_0562": {
+    "en": "Swimmer Miranda",
+    "zh": "泳者·米兰达"
+  },
+  "swimmer_oscar_0373": {
+    "en": "Swimmer Oscar",
+    "zh": "泳者·奥斯卡"
+  },
+  "swimmer_paige_0376": {
+    "en": "Swimmer Paige",
+    "zh": "泳者·佩姬"
+  },
+  "swimmer_ricardo_036f": {
+    "en": "Swimmer Ricardo",
+    "zh": "泳者·里卡多"
+  },
+  "swimmer_sam_04c0": {
+    "en": "Swimmer Sam",
+    "zh": "泳者·山姆"
+  },
+  "swimmer_shelton_033a": {
+    "en": "Swimmer Shelton",
+    "zh": "泳者·谢尔顿"
+  },
+  "swimmer_sophia_04c3": {
+    "en": "Swimmer Sophia",
+    "zh": "泳者·索菲亚"
+  },
+  "swimmer_troy_0372": {
+    "en": "Swimmer Troy",
+    "zh": "泳者·特洛伊"
+  },
+  "swimmer_vanessa_0365": {
+    "en": "Swimmer Vanessa",
+    "zh": "泳者·凡妮莎"
+  },
+  "swimmer_vincent_0360": {
+    "en": "Swimmer Vincent",
+    "zh": "泳者·文森特"
+  },
+  "swimmer_wade_04c1": {
+    "en": "Swimmer Wade",
+    "zh": "泳者·韦德"
+  },
+  "swimmer_wesley_036e": {
+    "en": "Swimmer Wesley",
+    "zh": "泳者·韦斯利"
+  },
+  "swimmer_wesley_055f": {
+    "en": "Swimmer Wesley",
+    "zh": "泳者·韦斯利"
+  },
+  "swimmerf_abigail_0224": {
+    "en": "Swimmer♀ Abigail",
+    "zh": "女泳者·阿比盖尔"
+  },
+  "swimmerf_alice_0115": {
+    "en": "Swimmer♀ Alice",
+    "zh": "女泳者·爱丽丝"
+  },
+  "swimmerf_alice_02aa": {
+    "en": "Swimmer♀ Alice",
+    "zh": "女泳者·爱丽丝"
+  },
+  "swimmerf_amara_0222": {
+    "en": "Swimmer♀ Amara",
+    "zh": "女泳者·阿玛拉"
+  },
+  "swimmerf_anya_0114": {
+    "en": "Swimmer♀ Anya",
+    "zh": "女泳者·安雅"
+  },
+  "swimmerf_connie_0116": {
+    "en": "Swimmer♀ Connie",
+    "zh": "女泳者·康妮"
+  },
+  "swimmerf_denise_0243": {
+    "en": "Swimmer♀ Denise",
+    "zh": "女泳者·丹妮丝"
+  },
+  "swimmerf_maria_0223": {
+    "en": "Swimmer♀ Maria",
+    "zh": "女泳者·玛丽亚"
+  },
+  "swimmerf_melissa_0110": {
+    "en": "Swimmer♀ Melissa",
+    "zh": "女泳者·梅丽莎"
+  },
+  "swimmerf_melissa_02de": {
+    "en": "Swimmer♀ Melissa",
+    "zh": "女泳者·梅丽莎"
+  },
+  "swimmerf_nicole_023f": {
+    "en": "Swimmer♀ Nicole",
+    "zh": "女泳者·妮可"
+  },
+  "swimmerf_nicole_02c7": {
+    "en": "Swimmer♀ Nicole",
+    "zh": "女泳者·妮可"
+  },
+  "swimmerf_nora_010f": {
+    "en": "Swimmer♀ Nora",
+    "zh": "女泳者·诺拉"
+  },
+  "swimmerf_shirley_0117": {
+    "en": "Swimmer♀ Shirley",
+    "zh": "女泳者·雪莉"
+  },
+  "swimmerf_tiffany_010e": {
+    "en": "Swimmer♀ Tiffany",
+    "zh": "女泳者·蒂法妮"
+  },
+  "swimmerf_tisha_0231": {
+    "en": "Swimmer♀ Tisha",
+    "zh": "女泳者·蒂莎"
+  },
+  "swimmerm_axle_00f1": {
+    "en": "Swimmer♂ Axle",
+    "zh": "男泳者·阿克斯尔"
+  },
+  "swimmerm_barry_00f2": {
+    "en": "Swimmer♂ Barry",
+    "zh": "男泳者·巴里"
+  },
+  "swimmerm_darrin_00f4": {
+    "en": "Swimmer♂ Darrin",
+    "zh": "男泳者·达林"
+  },
+  "swimmerm_darrin_02ab": {
+    "en": "Swimmer♂ Darrin",
+    "zh": "男泳者·达林"
+  },
+  "swimmerm_david_00ef": {
+    "en": "Swimmer♂ David",
+    "zh": "男泳者·大卫"
+  },
+  "swimmerm_dean_00f3": {
+    "en": "Swimmer♂ Dean",
+    "zh": "男泳者·迪恩"
+  },
+  "swimmerm_douglas_00ee": {
+    "en": "Swimmer♂ Douglas",
+    "zh": "男泳者·道格拉斯"
+  },
+  "swimmerm_finn_0225": {
+    "en": "Swimmer♂ Finn",
+    "zh": "男泳者·芬恩"
+  },
+  "swimmerm_finn_02b2": {
+    "en": "Swimmer♂ Finn",
+    "zh": "男泳者·芬恩"
+  },
+  "swimmerm_garrett_0226": {
+    "en": "Swimmer♂ Garrett",
+    "zh": "男泳者·加勒特"
+  },
+  "swimmerm_jack_00f6": {
+    "en": "Swimmer♂ Jack",
+    "zh": "男泳者·杰克"
+  },
+  "swimmerm_jack_02af": {
+    "en": "Swimmer♂ Jack",
+    "zh": "男泳者·杰克"
+  },
+  "swimmerm_jerome_00f7": {
+    "en": "Swimmer♂ Jerome",
+    "zh": "男泳者·杰罗姆"
+  },
+  "swimmerm_luis_00ea": {
+    "en": "Swimmer♂ Luis",
+    "zh": "男泳者·路易斯"
+  },
+  "swimmerm_matthew_00ed": {
+    "en": "Swimmer♂ Matthew",
+    "zh": "男泳者·马修"
+  },
+  "swimmerm_matthew_02dc": {
+    "en": "Swimmer♂ Matthew",
+    "zh": "男泳者·马修"
+  },
+  "swimmerm_mymo_023e": {
+    "en": "Swimmer♂ Mymo",
+    "zh": "男泳者·米莫"
+  },
+  "swimmerm_reece_00ec": {
+    "en": "Swimmer♂ Reece",
+    "zh": "男泳者·里斯"
+  },
+  "swimmerm_richard_00eb": {
+    "en": "Swimmer♂ Richard",
+    "zh": "男泳者·理查德"
+  },
+  "swimmerm_roland_00f8": {
+    "en": "Swimmer♂ Roland",
+    "zh": "男泳者·罗兰"
+  },
+  "swimmerm_samir_0242": {
+    "en": "Swimmer♂ Samir",
+    "zh": "男泳者·萨米尔"
+  },
+  "swimmerm_samir_02c9": {
+    "en": "Swimmer♂ Samir",
+    "zh": "男泳者·萨米尔"
+  },
+  "swimmerm_spencer_00f5": {
+    "en": "Swimmer♂ Spencer",
+    "zh": "男泳者·斯宾塞"
+  },
+  "swimmerm_toby_0236": {
+    "en": "Swimmer♂ Toby",
+    "zh": "男泳者·托比"
+  },
+  "swimmerm_tony_00f0": {
+    "en": "Swimmer♂ Tony",
+    "zh": "男泳者·托尼"
+  },
+  "swimmerm_tony_02dd": {
+    "en": "Swimmer♂ Tony",
+    "zh": "男泳者·托尼"
+  },
+  "tamer_cole_0129": {
+    "en": "Tamer Cole",
+    "zh": "驯兽师·科尔"
+  },
+  "tamer_edgar_0127": {
+    "en": "Tamer Edgar",
+    "zh": "驯兽师·埃德加"
+  },
+  "tamer_evan_0251": {
+    "en": "Tamer Evan",
+    "zh": "驯兽师·埃文"
+  },
+  "tamer_evan_02d3": {
+    "en": "Tamer Evan",
+    "zh": "驯兽师·埃文"
+  },
+  "tamer_jason_0128": {
+    "en": "Tamer Jason",
+    "zh": "驯兽师·杰森"
+  },
+  "tamer_john_012b": {
+    "en": "Tamer John",
+    "zh": "驯兽师·约翰"
+  },
+  "tamer_phil_0126": {
+    "en": "Tamer Phil",
+    "zh": "驯兽师·菲尔"
+  },
+  "tamer_vincent_012a": {
+    "en": "Tamer Vincent",
+    "zh": "驯兽师·文森特"
+  },
+  "team_galactic_boss_cyrus_041a": {
+    "en": "Team Galactic Boss Cyrus",
+    "zh": "银河队首领·赤日"
+  },
+  "team_galactic_boss_cyrus_041b": {
+    "en": "Team Galactic Boss Cyrus",
+    "zh": "银河队首领·赤日"
+  },
+  "team_galactic_grunt_03c3": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_03c4": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_03c5": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_03c6": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0421": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0422": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0423": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0424": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0425": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0426": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0427": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0428": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_042a": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_042b": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_042c": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_042d": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_042e": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_042f": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0430": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0431": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0463": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0464": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0465": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0466": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0467": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0468": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0469": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_046a": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_046b": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_046c": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_046d": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_046e": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_046f": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0470": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0471": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0472": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0473": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0474": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0475": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0476": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0579": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_057a": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_057b": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_057c": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0583": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0587": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0588": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_galactic_grunt_0589": {
+    "en": "Team Galactic Grunt",
+    "zh": "银河队手下"
+  },
+  "team_rocket_admin_021f": {
+    "en": "Team Rocket Admin",
+    "zh": "火箭队干部"
+  },
+  "team_rocket_admin_0220": {
+    "en": "Team Rocket Admin",
+    "zh": "火箭队干部"
+  },
+  "team_rocket_grunt_0046": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0047": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0048": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0049": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_015f": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0160": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0161": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0162": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0163": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0164": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0165": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0166": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0167": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0168": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0169": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_016a": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_016b": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_016c": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_016d": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_016e": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_016f": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0170": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0171": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0172": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0173": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0174": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0175": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0176": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0177": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0178": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0179": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_017a": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_017b": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_017c": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_017d": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_017e": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_017f": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0180": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0181": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0182": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0183": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0184": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0185": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0186": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0187": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0204": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0219": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_021a": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_021b": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_021c": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_021d": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_021e": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0237": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0238": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "team_rocket_grunt_0239": {
+    "en": "Team Rocket Grunt",
+    "zh": "火箭队手下"
+  },
+  "terror_granbull_gruff_05db": {
+    "en": "Terror Granbull Gruff",
+    "zh": "恐怖布鲁·格拉夫"
+  },
+  "title_defense_jax_05ee": {
+    "en": "Title Defense Jax",
+    "zh": "冠军防卫战·贾克斯"
+  },
+  "title_defense_marlon_05eb": {
+    "en": "Title Defense Marlon",
+    "zh": "冠军防卫战·玛隆"
+  },
+  "title_defense_milo_05ed": {
+    "en": "Title Defense Milo",
+    "zh": "冠军防卫战·米洛"
+  },
+  "title_defense_rival_player_chose_beldum_05f0": {
+    "en": "Title Defense Rival Wayne",
+    "zh": "冠军防卫战·劲敌韦恩"
+  },
+  "title_defense_rival_player_chose_gible_05ef": {
+    "en": "Title Defense Rival Wayne",
+    "zh": "冠军防卫战·劲敌韦恩"
+  },
+  "title_defense_rival_player_chose_larvitar_05f1": {
+    "en": "Title Defense Rival Wayne",
+    "zh": "冠军防卫战·劲敌韦恩"
+  },
+  "title_defense_solenk_05ec": {
+    "en": "Title Defense Solenk",
+    "zh": "冠军防卫战·索伦克"
+  },
+  "title_defense_zeph_05ea": {
+    "en": "Title Defense Zeph",
+    "zh": "冠军防卫战·泽夫"
+  },
+  "trainer_77_05f6": {
+    "en": "Trainer Blue",
+    "zh": "训练家·青绿"
+  },
+  "trainer_92_0605": {
+    "en": "Trainer Blue",
+    "zh": "训练家·青绿"
+  },
+  "trainer_brendan_001a": {
+    "en": "Trainer Brendan",
+    "zh": "训练家·布伦丹"
+  },
+  "trainer_brendan_002c": {
+    "en": "Trainer Brendan",
+    "zh": "训练家·布伦丹"
+  },
+  "trainer_brendan_0032": {
+    "en": "Trainer Brendan",
+    "zh": "训练家·布伦丹"
+  },
+  "trainer_brendan_0037": {
+    "en": "Trainer Brendan",
+    "zh": "训练家·布伦丹"
+  },
+  "trainer_brendan_0039": {
+    "en": "Trainer Brendan",
+    "zh": "训练家·布伦丹"
+  },
+  "trainer_cole_0012": {
+    "en": "Trainer Cole",
+    "zh": "训练家·科尔"
+  },
+  "trainer_haley_000f": {
+    "en": "Trainer Haley",
+    "zh": "训练家·海莉"
+  },
+  "trainer_ketchup_0013": {
+    "en": "Trainer Ketchup",
+    "zh": "训练家·番茄酱"
+  },
+  "trainer_ketchup_0014": {
+    "en": "Trainer Ketchup",
+    "zh": "训练家·番茄酱"
+  },
+  "trainer_may_003d": {
+    "en": "Trainer May",
+    "zh": "训练家·小遥"
+  },
+  "trainer_red_0003": {
+    "en": "Trainer Red",
+    "zh": "训练家·赤红"
+  },
+  "trainer_sam_0010": {
+    "en": "Trainer Sam",
+    "zh": "训练家·山姆"
+  },
+  "trainer_shelly_0011": {
+    "en": "Trainer Shelly",
+    "zh": "训练家·雪莉"
+  },
+  "tuber_alexis_022f": {
+    "en": "Tuber Alexis",
+    "zh": "泳圈族·亚历克西斯"
+  },
+  "tuber_amira_0207": {
+    "en": "Tuber Amira",
+    "zh": "泳圈族·阿米拉"
+  },
+  "tuber_amira_02bd": {
+    "en": "Tuber Amira",
+    "zh": "泳圈族·阿米拉"
+  },
+  "tuber_caitlyn_045c": {
+    "en": "Tuber Caitlyn",
+    "zh": "泳圈族·凯特琳"
+  },
+  "tuber_chelsea_033f": {
+    "en": "Tuber Chelsea",
+    "zh": "泳圈族·切尔西"
+  },
+  "tuber_chelsea_056d": {
+    "en": "Tuber Chelsea",
+    "zh": "泳圈族·切尔西"
+  },
+  "tuber_chelsea_056f": {
+    "en": "Tuber Chelsea",
+    "zh": "泳圈族·切尔西"
+  },
+  "tuber_conner_03f8": {
+    "en": "Tuber Conner",
+    "zh": "泳圈族·康纳"
+  },
+  "tuber_holly_03fa": {
+    "en": "Tuber Holly",
+    "zh": "泳圈族·霍莉"
+  },
+  "tuber_jacky_045b": {
+    "en": "Tuber Jacky",
+    "zh": "泳圈族·杰基"
+  },
+  "tuber_jared_033e": {
+    "en": "Tuber Jared",
+    "zh": "泳圈族·贾里德"
+  },
+  "tuber_jared_056b": {
+    "en": "Tuber Jared",
+    "zh": "泳圈族·贾里德"
+  },
+  "tuber_jared_056c": {
+    "en": "Tuber Jared",
+    "zh": "泳圈族·贾里德"
+  },
+  "tuber_mariel_03f9": {
+    "en": "Tuber Mariel",
+    "zh": "泳圈族·玛丽尔"
+  },
+  "tuber_trenton_03f7": {
+    "en": "Tuber Trenton",
+    "zh": "泳圈族·特伦顿"
+  },
+  "twins_eli_and_anne_01e4": {
+    "en": "Twins Eli & Anne",
+    "zh": "双胞胎·伊莱＆安妮"
+  },
+  "twins_eli_and_anne_0215": {
+    "en": "Twins Eli & Anne",
+    "zh": "双胞胎·伊莱＆安妮"
+  },
+  "twins_emma_03c0": {
+    "en": "Twin Emma",
+    "zh": "双胞胎·艾玛"
+  },
+  "twins_emma_lil_m007": {
+    "en": "Twins Emma & Lil",
+    "zh": "双胞胎·艾玛＆莉莉"
+  },
+  "twins_joy_and_meg_0230": {
+    "en": "Twins Joy & Meg",
+    "zh": "双胞胎·乔伊＆梅格"
+  },
+  "twins_joy_and_meg_02be": {
+    "en": "Twins Joy & Meg",
+    "zh": "双胞胎·乔伊＆梅格"
+  },
+  "twins_kiri_and_jan_01e7": {
+    "en": "Twins Kiri & Jan",
+    "zh": "双胞胎·琪莉＆简"
+  },
+  "twins_lil_03c1": {
+    "en": "Twin Lil",
+    "zh": "双胞胎·莉莉"
+  },
+  "twins_liv_02f0": {
+    "en": "Twin Liv",
+    "zh": "双胞胎·丽芙"
+  },
+  "twins_liv_liz_m001": {
+    "en": "Twins Liv & Liz",
+    "zh": "双胞胎·丽芙＆莉兹"
+  },
+  "twins_liz_02f1": {
+    "en": "Twin Liz",
+    "zh": "双胞胎·莉兹"
+  },
+  "twins_miu_and_mia_0244": {
+    "en": "Twins Miu & Mia",
+    "zh": "双胞胎·米乌＆米娅"
+  },
+  "twins_teri_0319": {
+    "en": "Twin Teri",
+    "zh": "双胞胎·泰瑞"
+  },
+  "twins_teri_0515": {
+    "en": "Twin Teri",
+    "zh": "双胞胎·泰瑞"
+  },
+  "twins_teri_0517": {
+    "en": "Twin Teri",
+    "zh": "双胞胎·泰瑞"
+  },
+  "twins_teri_tia_m003": {
+    "en": "Twins Teri & Tia",
+    "zh": "双胞胎·泰瑞＆蒂娅"
+  },
+  "twins_teri_tia_m00c": {
+    "en": "Twins Teri & Tia",
+    "zh": "双胞胎·泰瑞＆蒂娅"
+  },
+  "twins_teri_tia_m00d": {
+    "en": "Twins Teri & Tia",
+    "zh": "双胞胎·泰瑞＆蒂娅"
+  },
+  "twins_tia_031a": {
+    "en": "Twin Tia",
+    "zh": "双胞胎·蒂娅"
+  },
+  "twins_tia_0516": {
+    "en": "Twin Tia",
+    "zh": "双胞胎·蒂娅"
+  },
+  "twins_tia_0518": {
+    "en": "Twin Tia",
+    "zh": "双胞胎·蒂娅"
+  },
+  "veteran_armando_03fb": {
+    "en": "Veteran Armando",
+    "zh": "老练训练家·阿曼多"
+  },
+  "veteran_armando_0571": {
+    "en": "Veteran Armando",
+    "zh": "老练训练家·阿曼多"
+  },
+  "veteran_brenden_045e": {
+    "en": "Veteran Brenden",
+    "zh": "老练训练家·布伦登"
+  },
+  "veteran_brian_031d": {
+    "en": "Veteran Brian",
+    "zh": "老练训练家·布莱恩"
+  },
+  "veteran_brian_056e": {
+    "en": "Veteran Brian",
+    "zh": "老练训练家·布莱恩"
+  },
+  "veteran_brian_0570": {
+    "en": "Veteran Brian",
+    "zh": "老练训练家·布莱恩"
+  },
+  "veteran_clayton_0387": {
+    "en": "Veteran Clayton",
+    "zh": "老练训练家·克莱顿"
+  },
+  "veteran_edgar_0386": {
+    "en": "Veteran Edgar",
+    "zh": "老练训练家·埃德加"
+  },
+  "veteran_emanuel_0491": {
+    "en": "Veteran Emanuel",
+    "zh": "老练训练家·伊曼纽尔"
+  },
+  "veteran_grant_0392": {
+    "en": "Veteran Grant",
+    "zh": "老练训练家·格兰特"
+  },
+  "veteran_harlan_04c6": {
+    "en": "Veteran Harlan",
+    "zh": "老练训练家·哈兰"
+  },
+  "veteran_terrell_045d": {
+    "en": "Veteran Terrell",
+    "zh": "老练训练家·特雷尔"
+  },
+  "waitress_kati_03fc": {
+    "en": "Waitress Kati",
+    "zh": "女服务生·凯蒂"
+  },
+  "worker_braden_0460": {
+    "en": "Worker Braden",
+    "zh": "工人·布雷登"
+  },
+  "worker_brendon_0461": {
+    "en": "Worker Brendon",
+    "zh": "工人·布伦登"
+  },
+  "worker_colin_037a": {
+    "en": "Worker Colin",
+    "zh": "工人·科林"
+  },
+  "worker_conrad_0586": {
+    "en": "Worker Conrad",
+    "zh": "工人·康拉德"
+  },
+  "worker_dillan_0584": {
+    "en": "Worker Dillan",
+    "zh": "工人·迪兰"
+  },
+  "worker_gary_039b": {
+    "en": "Worker Gary",
+    "zh": "工人·小茂"
+  },
+  "worker_gerardo_03fd": {
+    "en": "Worker Gerardo",
+    "zh": "工人·赫拉尔多"
+  },
+  "worker_holden_0585": {
+    "en": "Worker Holden",
+    "zh": "工人·霍尔登"
+  },
+  "worker_jackson_039a": {
+    "en": "Worker Jackson",
+    "zh": "工人·杰克逊"
+  },
+  "worker_mason_037b": {
+    "en": "Worker Mason",
+    "zh": "工人·梅森"
+  },
+  "worker_quentin_0462": {
+    "en": "Worker Quentin",
+    "zh": "工人·昆汀"
+  },
+  "worker_willy_045f": {
+    "en": "Worker Willy",
+    "zh": "工人·威利"
+  },
+  "young_couple_eve_and_jon_024d": {
+    "en": "Young Couple Eve & Jon",
+    "zh": "年轻情侣·伊芙＆乔恩"
+  },
+  "young_couple_gia_and_jes_01e6": {
+    "en": "Young Couple Gia & Jes",
+    "zh": "年轻情侣·吉娅＆杰斯"
+  },
+  "young_couple_gia_and_jes_02c2": {
+    "en": "Young Couple Gia & Jes",
+    "zh": "年轻情侣·吉娅＆杰斯"
+  },
+  "young_couple_gia_and_jes_02c3": {
+    "en": "Young Couple Gia & Jes",
+    "zh": "年轻情侣·吉娅＆杰斯"
+  },
+  "young_couple_lea_and_jed_01e9": {
+    "en": "Young Couple Lea & Jed",
+    "zh": "年轻情侣·莉亚＆杰德"
+  },
+  "young_couple_mike_047e": {
+    "en": "Mike",
+    "zh": "迈克"
+  },
+  "young_couple_mike_nat_m00b": {
+    "en": "Young Couple Mike & Nat",
+    "zh": "年轻情侣·迈克＆纳特"
+  },
+  "young_couple_nat_047f": {
+    "en": "Nat",
+    "zh": "纳特"
+  },
+  "young_couple_sue_0316": {
+    "en": "Sue",
+    "zh": "苏"
+  },
+  "young_couple_sue_ty_m002": {
+    "en": "Young Couple Sue & Ty",
+    "zh": "年轻情侣·苏＆泰"
+  },
+  "young_couple_ty_0315": {
+    "en": "Ty",
+    "zh": "泰"
+  },
+  "youngster_austin_0303": {
+    "en": "Youngster Austin",
+    "zh": "短裤小子·奥斯汀"
+  },
+  "youngster_ben_0059": {
+    "en": "Youngster Ben",
+    "zh": "短裤小子·本"
+  },
+  "youngster_ben_0065": {
+    "en": "Youngster Ben",
+    "zh": "短裤小子·本"
+  },
+  "youngster_ben_01f2": {
+    "en": "Youngster Ben",
+    "zh": "短裤小子·本"
+  },
+  "youngster_ben_01f3": {
+    "en": "Youngster Ben",
+    "zh": "短裤小子·本"
+  },
+  "youngster_calvin_005a": {
+    "en": "Youngster Calvin",
+    "zh": "短裤小子·卡尔文"
+  },
+  "youngster_chad_005f": {
+    "en": "Youngster Chad",
+    "zh": "短裤小子·查德"
+  },
+  "youngster_chad_01f4": {
+    "en": "Youngster Chad",
+    "zh": "短裤小子·查德"
+  },
+  "youngster_chad_01fa": {
+    "en": "Youngster Chad",
+    "zh": "短裤小子·查德"
+  },
+  "youngster_chad_01fd": {
+    "en": "Youngster Chad",
+    "zh": "短裤小子·查德"
+  },
+  "youngster_cordell_0267": {
+    "en": "Youngster Cordell",
+    "zh": "短裤小子·科德尔"
+  },
+  "youngster_dallas_03f4": {
+    "en": "Youngster Dallas",
+    "zh": "短裤小子·达拉斯"
+  },
+  "youngster_dallas_0568": {
+    "en": "Youngster Dallas",
+    "zh": "短裤小子·达拉斯"
+  },
+  "youngster_dallas_0569": {
+    "en": "Youngster Dallas",
+    "zh": "短裤小子·达拉斯"
+  },
+  "youngster_dallas_056a": {
+    "en": "Youngster Dallas",
+    "zh": "短裤小子·达拉斯"
+  },
+  "youngster_dan_005e": {
+    "en": "Youngster Dan",
+    "zh": "短裤小子·丹"
+  },
+  "youngster_darius_0394": {
+    "en": "Youngster Darius",
+    "zh": "短裤小子·达里乌斯"
+  },
+  "youngster_dave_0064": {
+    "en": "Youngster Dave",
+    "zh": "短裤小子·戴夫"
+  },
+  "youngster_destin_0235": {
+    "en": "Youngster Destin",
+    "zh": "短裤小子·德斯汀"
+  },
+  "youngster_destin_02c0": {
+    "en": "Youngster Destin",
+    "zh": "短裤小子·德斯汀"
+  },
+  "youngster_dillon_0062": {
+    "en": "Youngster Dillon",
+    "zh": "短裤小子·迪伦"
+  },
+  "youngster_donny_03f6": {
+    "en": "Youngster Donny",
+    "zh": "短裤小子·唐尼"
+  },
+  "youngster_eddie_0061": {
+    "en": "Youngster Eddie",
+    "zh": "短裤小子·埃迪"
+  },
+  "youngster_joey_005d": {
+    "en": "Youngster Joey",
+    "zh": "短裤小子·乔伊"
+  },
+  "youngster_johnson_0216": {
+    "en": "Youngster Johnson",
+    "zh": "短裤小子·约翰逊"
+  },
+  "youngster_jonathon_0393": {
+    "en": "Youngster Jonathon",
+    "zh": "短裤小子·乔纳森"
+  },
+  "youngster_josh_005b": {
+    "en": "Youngster Josh",
+    "zh": "短裤小子·乔什"
+  },
+  "youngster_lancere_0025": {
+    "en": "Youngster LanceRe",
+    "zh": "短裤小子·渡"
+  },
+  "youngster_logan_02e8": {
+    "en": "Youngster Logan",
+    "zh": "短裤小子·洛根"
+  },
+  "youngster_michael_02ea": {
+    "en": "Youngster Michael",
+    "zh": "短裤小子·迈克尔"
+  },
+  "youngster_nash_0266": {
+    "en": "Youngster Nash",
+    "zh": "短裤小子·纳什"
+  },
+  "youngster_oliver_047b": {
+    "en": "Youngster Oliver",
+    "zh": "短裤小子·奥利弗"
+  },
+  "youngster_sebastian_03f5": {
+    "en": "Youngster Sebastian",
+    "zh": "短裤小子·塞巴斯蒂安"
+  },
+  "youngster_timmy_005c": {
+    "en": "Youngster Timmy",
+    "zh": "短裤小子·蒂米"
+  },
+  "youngster_timmy_01f7": {
+    "en": "Youngster Timmy",
+    "zh": "短裤小子·蒂米"
+  },
+  "youngster_timmy_01f8": {
+    "en": "Youngster Timmy",
+    "zh": "短裤小子·蒂米"
+  },
+  "youngster_timmy_01f9": {
+    "en": "Youngster Timmy",
+    "zh": "短裤小子·蒂米"
+  },
+  "youngster_tristan_02e7": {
+    "en": "Youngster Tristan",
+    "zh": "短裤小子·特里斯坦"
+  },
+  "youngster_tristan_0565": {
+    "en": "Youngster Tristan",
+    "zh": "短裤小子·特里斯坦"
+  },
+  "youngster_tristan_0566": {
+    "en": "Youngster Tristan",
+    "zh": "短裤小子·特里斯坦"
+  },
+  "youngster_tristan_0567": {
+    "en": "Youngster Tristan",
+    "zh": "短裤小子·特里斯坦"
+  },
+  "youngster_tyler_0060": {
+    "en": "Youngster Tyler",
+    "zh": "短裤小子·泰勒"
+  },
+  "youngster_tyler_02eb": {
+    "en": "Youngster Tyler",
+    "zh": "短裤小子·泰勒"
+  },
+  "youngster_wayne_045a": {
+    "en": "Youngster Wayne",
+    "zh": "短裤小子·韦恩"
+  },
+  "youngster_yasu_0063": {
+    "en": "Youngster Yasu",
+    "zh": "短裤小子·安"
+  },
+  "youngster_yasu_0279": {
+    "en": "Youngster Yasu",
+    "zh": "短裤小子·安"
+  },
+  "youngster_yasu_027a": {
+    "en": "Youngster Yasu",
+    "zh": "短裤小子·安"
+  }
+}

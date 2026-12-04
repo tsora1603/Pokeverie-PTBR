@@ -1,0 +1,1622 @@
+{
+  "lmcn.calyrex.ah_sense_ancient_seeds_possession": {
+    "en": "Ah... I sense ancient seeds in your possession."
+  },
+  "lmcn.calyrex.ah_sense_one_two_kinds_ancient_seeds": {
+    "en": "Ah... I sense not one, but two kinds of ancient seeds in your possession."
+  },
+  "lmcn.calyrex.am_worthy_now": {
+    "en": "Am I worthy now?"
+  },
+  "lmcn.calyrex.are_seeds_need": {
+    "en": "Are these the seeds you need?"
+  },
+  "lmcn.calyrex.bring_summoning_place_glastrier_answer_scent": {
+    "en": "Bring it to the summoning place. Glastrier shall answer its scent."
+  },
+  "lmcn.calyrex.bring_summoning_place_spectrier_answer_scent": {
+    "en": "Bring it to the summoning place. Spectrier shall answer its scent."
+  },
+  "lmcn.calyrex.calyrex": {
+    "en": "Calyrex: "
+  },
+  "lmcn.calyrex.calyrex_2": {
+    "en": "Calyrex:"
+  },
+  "lmcn.calyrex.can_summon_both_steeds": {
+    "en": "Can I summon both steeds?"
+  },
+  "lmcn.calyrex.choose_carefully_human_carrot_offer_decide_which": {
+    "en": "Choose carefully, human. The carrot you offer shall decide which steed returns to me."
+  },
+  "lmcn.calyrex.each_seed_carries_different_nature_one_call": {
+    "en": "Each seed carries a different nature. One will call Glastrier. The other will call Spectrier."
+  },
+  "lmcn.calyrex.find_ancient_carrot_seeds_structures": {
+    "en": "Find ancient carrot seeds in structures."
+  },
+  "lmcn.calyrex.have_one_steeds_party_recover_what_i've": {
+    "en": "Have one of my steeds in your party so I can recover what I've lost."
+  },
+  "lmcn.calyrex.human_stand_before_calyrex_king_bountiful_harvests": {
+    "en": "Human... you stand before Calyrex, the King of Bountiful Harvests."
+  },
+  "lmcn.calyrex.i_choose_glastrier": {
+    "en": "I choose Glastrier."
+  },
+  "lmcn.calyrex.i_choose_spectrier": {
+    "en": "I choose Spectrier."
+  },
+  "lmcn.calyrex.i_require_seeds_ancient_carrot_seeds_hidden": {
+    "en": "I require seeds. Ancient carrot seeds, hidden within old structures."
+  },
+  "lmcn.calyrex.is_enough_summon_glastrier": {
+    "en": "Is this enough to summon Glastrier?"
+  },
+  "lmcn.calyrex.is_enough_summon_spectrier": {
+    "en": "Is this enough to summon Spectrier?"
+  },
+  "lmcn.calyrex.my_power_has_faded_loyal_steed_has": {
+    "en": "My power has faded, and my loyal steed has left my side."
+  },
+  "lmcn.calyrex.my_steed_lured_special_carrot_grown_ancient": {
+    "en": "My steed can be lured by a special carrot, grown from ancient seeds."
+  },
+  "lmcn.calyrex.no_only_one_steed_answer_call": {
+    "en": "No. Only one steed may answer my call."
+  },
+  "lmcn.calyrex.plant_icy_seeds_cold_biome_grow_iceroot": {
+    "en": "Plant the icy seeds in a cold biome, and they shall grow into an Iceroot Carrot. That carrot will lure Glastrier."
+  },
+  "lmcn.calyrex.plant_icy_seeds_cold_biome_grow_iceroot_2": {
+    "en": "Plant the icy seeds in a cold biome and grow an Iceroot Carrot."
+  },
+  "lmcn.calyrex.plant_icy_seeds_cold_biome_let_frozen": {
+    "en": "Plant the icy seeds in a cold biome. Let the frozen earth shape them."
+  },
+  "lmcn.calyrex.plant_seeds_cold_biome_grow_iceroot_carrot": {
+    "en": "Plant the seeds in a cold biome and grow an Iceroot Carrot."
+  },
+  "lmcn.calyrex.plant_seeds_cold_biome_let_frozen_earth": {
+    "en": "Plant those seeds in a cold biome. Let the frozen earth shape them."
+  },
+  "lmcn.calyrex.plant_seeds_thalic_dirt_grow_shaderoot_carrot": {
+    "en": "Plant the seeds in Thalic Dirt and grow a Shaderoot Carrot."
+  },
+  "lmcn.calyrex.plant_seeds_thalic_dirt_let_strange_soil": {
+    "en": "Plant those seeds in Thalic Dirt. Let the strange soil shape them."
+  },
+  "lmcn.calyrex.plant_shadowed_seeds_thalic_dirt_grow_shaderoot": {
+    "en": "Plant the shadowed seeds in Thalic Dirt, and they shall grow into a Shaderoot Carrot. That carrot will lure Spectrier."
+  },
+  "lmcn.calyrex.plant_shadowed_seeds_thalic_dirt_grow_shaderoot_2": {
+    "en": "Plant the shadowed seeds in Thalic Dirt and grow a Shaderoot Carrot."
+  },
+  "lmcn.calyrex.plant_shadowed_seeds_thalic_dirt_let_strange": {
+    "en": "Plant the shadowed seeds in Thalic Dirt. Let the strange soil shape them."
+  },
+  "lmcn.calyrex.search_old_structures_recover_seeds_bring_them": {
+    "en": "Search old structures and recover those seeds. Bring them to me, and I shall tell you how they must be grown."
+  },
+  "lmcn.calyrex.spawned_calyrex_npc": {
+    "en": "Spawned Calyrex NPC."
+  },
+  "lmcn.calyrex.summon_calyrex": {
+    "en": "Summon Calyrex"
+  },
+  "lmcn.calyrex.summon_glastrier": {
+    "en": "Summon Glastrier"
+  },
+  "lmcn.calyrex.summon_spectrier": {
+    "en": "Summon Spectrier"
+  },
+  "lmcn.calyrex.that_calyrex_longer_here": {
+    "en": "That Calyrex is no longer here."
+  },
+  "lmcn.calyrex.that_carrot_key_luring_icy_steed": {
+    "en": "That carrot is the key to luring my icy steed."
+  },
+  "lmcn.calyrex.that_carrot_key_luring_spectral_steed": {
+    "en": "That carrot is the key to luring my spectral steed."
+  },
+  "lmcn.calyrex.that_choice_yours_human_know_seed_grow": {
+    "en": "That choice is yours, human. But know this: the seed you grow shall decide which steed returns to me."
+  },
+  "lmcn.calyrex.the_choice_yours_iceroot_carrot_call_glastrier": {
+    "en": "The choice is yours. The Iceroot Carrot shall call Glastrier. The Shaderoot Carrot shall call Spectrier."
+  },
+  "lmcn.calyrex.the_king_bountiful_harvests": {
+    "en": "The King of Bountiful Harvests?"
+  },
+  "lmcn.calyrex.the_king_bountiful_harvests_2": {
+    "en": "The King of Bountiful Harvests"
+  },
+  "lmcn.calyrex.then_seek_frozen_lands_let_cold_shape": {
+    "en": "Then seek frozen lands. Let the cold shape the crop, and bring me the carrot when it has grown."
+  },
+  "lmcn.calyrex.then_seek_thalic_dirt_let_strange_soil": {
+    "en": "Then seek Thalic Dirt. Let the strange soil shape the crop, and bring me the carrot when it has grown."
+  },
+  "lmcn.calyrex.to_restore_strength_must_reunite_one_steeds": {
+    "en": "To restore my strength, I must reunite with one of my steeds: Glastrier or Spectrier."
+  },
+  "lmcn.calyrex.use_iceroot_carrot_summon_glastrier": {
+    "en": "Use the Iceroot Carrot to summon Glastrier."
+  },
+  "lmcn.calyrex.use_shaderoot_carrot_summon_spectrier": {
+    "en": "Use the Shaderoot Carrot to summon Spectrier."
+  },
+  "lmcn.calyrex.yes_accept_worthy": {
+    "en": "Yes. I accept you as worthy."
+  },
+  "lmcn.calyrex.yes_scent_should_call_glastrier_us": {
+    "en": "Yes. Its scent should call Glastrier to us."
+  },
+  "lmcn.calyrex.yes_scent_should_call_spectrier_us": {
+    "en": "Yes. Its scent should call Spectrier to us."
+  },
+  "lmcn.calyrex.yes_seeds_grow_crop_needed_lure_glastrier": {
+    "en": "Yes. Those seeds may grow the crop needed to lure Glastrier."
+  },
+  "lmcn.calyrex.yes_seeds_grow_crop_needed_lure_spectrier": {
+    "en": "Yes. Those seeds may grow the crop needed to lure Spectrier."
+  },
+  "lmcn.calyrex.you're_calyrex": {
+    "en": "You're Calyrex?"
+  },
+  "lmcn.calyrex.you_too_far_away_talk_calyrex": {
+    "en": "You are too far away to talk to Calyrex."
+  },
+  "lmcn.msg.16_aurora_essence_jars_offered": {
+    "en": "%s/16 Aurora Essence Jars offered"
+  },
+  "lmcn.msg.16_soul_jars_offered": {
+    "en": "%s/16 soul jars offered"
+  },
+  "lmcn.msg.500_galar_particles_consumed": {
+    "en": "%s/500 galar particles consumed"
+  },
+  "lmcn.msg.50_galar_particle_blocks_used_grow_giant": {
+    "en": "%s/50 Galar Particle Blocks used to grow a Giant Dyna Tree"
+  },
+  "lmcn.msg.50_metal_value_stored": {
+    "en": "%s/50 metal value stored"
+  },
+  "lmcn.msg.50_metal_value_stored_2": {
+    "en": "%s/50 metal value stored."
+  },
+  "lmcn.msg.a_beautiful_red_mirage_appears": {
+    "en": "A beautiful red mirage appears! "
+  },
+  "lmcn.msg.a_blizzard_surges_pedestal": {
+    "en": "A blizzard surges from the pedestal! "
+  },
+  "lmcn.msg.a_cold_empty_husk": {
+    "en": "A Cold Empty Husk"
+  },
+  "lmcn.msg.a_cosmog_has_emerged_void": {
+    "en": "A Cosmog has emerged from the void!"
+  },
+  "lmcn.msg.a_cresselia_appears": {
+    "en": "A Cresselia appears!"
+  },
+  "lmcn.msg.a_darkrai_appears": {
+    "en": "A Darkrai appears!"
+  },
+  "lmcn.msg.a_dimensional_portal_opens": {
+    "en": "A dimensional portal opens! "
+  },
+  "lmcn.msg.a_gentle_aura_radiates": {
+    "en": "A gentle aura radiates! "
+  },
+  "lmcn.msg.a_gentle_aura_radiates_brightly": {
+    "en": "A gentle aura radiates brightly! "
+  },
+  "lmcn.msg.a_gentle_red_mist_forms": {
+    "en": "A gentle red mist forms! "
+  },
+  "lmcn.msg.a_has_appeared": {
+    "en": "A %s has appeared!"
+  },
+  "lmcn.msg.a_haunted_chill_tears_through_pedestal": {
+    "en": "A haunted chill tears through the pedestal! "
+  },
+  "lmcn.msg.a_keldeo_appears": {
+    "en": "A Keldeo appears!"
+  },
+  "lmcn.msg.a_medallion_required_reuse_pedestals_server": {
+    "en": "This pedestal can be used again."
+  },
+  "lmcn.msg.a_meltan_has_appeared_box": {
+    "en": "A Meltan has appeared from the box!"
+  },
+  "lmcn.msg.a_mesprit_appears": {
+    "en": "A Mesprit appears!"
+  },
+  "lmcn.msg.a_mighty_wind_whips_around": {
+    "en": "A mighty wind whips around you! "
+  },
+  "lmcn.msg.a_mysterious_blue_mirage_appears": {
+    "en": "A mysterious blue mirage appears! "
+  },
+  "lmcn.msg.a_powerful_dimensional_rift_appears": {
+    "en": "A powerful dimensional rift appears! "
+  },
+  "lmcn.msg.a_primal_frost_engulfs_area": {
+    "en": "A primal frost engulfs the area! "
+  },
+  "lmcn.msg.a_radiant_presence_fills_air": {
+    "en": "A radiant presence fills the air! "
+  },
+  "lmcn.msg.a_rainbow_forms_sky": {
+    "en": "A rainbow forms in the sky! "
+  },
+  "lmcn.msg.a_shiny_appears": {
+    "en": "A SHINY %s appears!"
+  },
+  "lmcn.msg.a_shiny_azelf_appears": {
+    "en": "A SHINY Azelf appears!"
+  },
+  "lmcn.msg.a_shiny_cosmog_has_emerged_void": {
+    "en": "A SHINY Cosmog has emerged from the void!"
+  },
+  "lmcn.msg.a_shiny_cresselia_appears": {
+    "en": "A SHINY Cresselia appears!"
+  },
+  "lmcn.msg.a_shiny_darkrai_appears": {
+    "en": "A SHINY Darkrai appears!"
+  },
+  "lmcn.msg.a_shiny_dialga_appears": {
+    "en": "A SHINY Dialga appears!"
+  },
+  "lmcn.msg.a_shiny_entei_appears": {
+    "en": "A SHINY Entei appears!"
+  },
+  "lmcn.msg.a_shiny_giratina_appears": {
+    "en": "A SHINY Giratina appears!"
+  },
+  "lmcn.msg.a_shiny_has_appeared": {
+    "en": "A SHINY %s has appeared!"
+  },
+  "lmcn.msg.a_shiny_has_awakened": {
+    "en": "A shiny %s has awakened!"
+  },
+  "lmcn.msg.a_shiny_heatran_appears": {
+    "en": "A SHINY Heatran appears!"
+  },
+  "lmcn.msg.a_shiny_ho_oh_appears": {
+    "en": "A SHINY Ho-Oh appears!"
+  },
+  "lmcn.msg.a_shiny_keldeo_appears": {
+    "en": "A SHINY Keldeo appears!"
+  },
+  "lmcn.msg.a_shiny_latias_appears": {
+    "en": "A SHINY Latias appears!"
+  },
+  "lmcn.msg.a_shiny_latios_appears": {
+    "en": "A SHINY Latios appears!"
+  },
+  "lmcn.msg.a_shiny_lugia_appears": {
+    "en": "A SHINY Lugia appears!"
+  },
+  "lmcn.msg.a_shiny_marshadow_has_emerged_shadows": {
+    "en": "A SHINY Marshadow has emerged from the shadows!"
+  },
+  "lmcn.msg.a_shiny_meltan_has_appeared_box": {
+    "en": "A SHINY Meltan has appeared from the box!"
+  },
+  "lmcn.msg.a_shiny_mesprit_appears": {
+    "en": "A SHINY Mesprit appears!"
+  },
+  "lmcn.msg.a_shiny_mew_appears": {
+    "en": "A SHINY Mew appears!"
+  },
+  "lmcn.msg.a_shiny_palkia_appears": {
+    "en": "A SHINY Palkia appears!"
+  },
+  "lmcn.msg.a_shiny_raikou_appears": {
+    "en": "A SHINY Raikou appears!"
+  },
+  "lmcn.msg.a_shiny_suicune_appears": {
+    "en": "A SHINY Suicune appears!"
+  },
+  "lmcn.msg.a_shiny_uxie_appears": {
+    "en": "A SHINY Uxie appears!"
+  },
+  "lmcn.msg.a_shiny_victini_appears": {
+    "en": "A SHINY Victini appears!"
+  },
+  "lmcn.msg.a_strong_wind_surrounds": {
+    "en": "A strong wind surrounds you! "
+  },
+  "lmcn.msg.a_super_hot_cave": {
+    "en": "A Super Hot Cave"
+  },
+  "lmcn.msg.a_swirling_blue_mist_forms": {
+    "en": "A swirling blue mist forms! "
+  },
+  "lmcn.msg.a_uxie_appears": {
+    "en": "A Uxie appears!"
+  },
+  "lmcn.msg.an_azelf_appears": {
+    "en": "An Azelf appears!"
+  },
+  "lmcn.msg.ancient_ice_begins_form": {
+    "en": "Ancient ice begins to form! "
+  },
+  "lmcn.msg.anyone_got_lint_roller": {
+    "en": "Anyone got a Lint Roller?"
+  },
+  "lmcn.msg.appears": {
+    "en": "%s appears!"
+  },
+  "lmcn.msg.arctic_stone": {
+    "en": "Arctic Stone"
+  },
+  "lmcn.msg.blade_resolve": {
+    "en": "Blade of Resolve"
+  },
+  "lmcn.msg.blue_eyes_white_dragon": {
+    "en": "Blue Eyes White Dragon"
+  },
+  "lmcn.msg.breaking": {
+    "en": "Breaking: %s"
+  },
+  "lmcn.msg.brilliant_diamond": {
+    "en": "Brilliant Diamond"
+  },
+  "lmcn.msg.can't_wait_adventures_together": {
+    "en": "Can't wait for our adventures together"
+  },
+  "lmcn.msg.changes_validated_before_saving": {
+    "en": "%s\nChanges are validated before saving."
+  },
+  "lmcn.msg.choose_different_platform_destination": {
+    "en": "Choose a different platform as the destination."
+  },
+  "lmcn.msg.chrysalis_cosmos": {
+    "en": "Chrysalis of the Cosmos"
+  },
+  "lmcn.msg.cooldown": {
+    "en": "Cooldown"
+  },
+  "lmcn.msg.coords_d_d_d": {
+    "en": "Coords: %s, %s, %s"
+  },
+  "lmcn.msg.crown_shrine": {
+    "en": "Crown Shrine"
+  },
+  "lmcn.msg.dark_side_moon": {
+    "en": "Dark Side of the Moon"
+  },
+  "lmcn.msg.defeat_pok_mon_type": {
+    "en": "Defeat Pokémon of %s type"
+  },
+  "lmcn.msg.dialga_appears": {
+    "en": "Dialga appears!"
+  },
+  "lmcn.msg.distance_0f_blocks": {
+    "en": "Distance: %s blocks"
+  },
+  "lmcn.msg.distorted_space_ripples": {
+    "en": "Distorted space ripples! "
+  },
+  "lmcn.msg.distorted_space_ripples_intensely": {
+    "en": "Distorted space ripples intensely! "
+  },
+  "lmcn.msg.distortion_world_floating_islands": {
+    "en": "Distortion World — Floating Islands"
+  },
+  "lmcn.msg.distortion_world_floating_islands_2": {
+    "en": "Distortion World - Floating Islands"
+  },
+  "lmcn.msg.dragon_orb_unbound": {
+    "en": "Dragon Orb Unbound"
+  },
+  "lmcn.msg.dragonspiral_tower": {
+    "en": "Dragonspiral Tower"
+  },
+  "lmcn.msg.dyna_tree": {
+    "en": "Dyna Tree"
+  },
+  "lmcn.msg.echoes_ice_titan": {
+    "en": "Echoes of the Ice Titan"
+  },
+  "lmcn.msg.echoes_iron_titan": {
+    "en": "Echoes of the Iron Titan"
+  },
+  "lmcn.msg.echoes_stone_titan": {
+    "en": "Echoes of the Stone Titan"
+  },
+  "lmcn.msg.ecruteak_village": {
+    "en": "Ecruteak Village"
+  },
+  "lmcn.msg.emissary_moon": {
+    "en": "Emissary of the Moon"
+  },
+  "lmcn.msg.emissary_sun": {
+    "en": "Emissary of the Sun"
+  },
+  "lmcn.msg.ender_chest": {
+    "en": "Ender Chest"
+  },
+  "lmcn.msg.ender_chest_upgrade": {
+    "en": "Ender Chest Upgrade"
+  },
+  "lmcn.msg.entei_appears": {
+    "en": "Entei appears!"
+  },
+  "lmcn.msg.eternatus_cocoon": {
+    "en": "Eternatus Cocoon"
+  },
+  "lmcn.msg.eternatus_here_brace_yourself_annihilation": {
+    "en": "Eternatus is here, brace yourself for annihilation"
+  },
+  "lmcn.msg.explosions": {
+    "en": "Explosions: %s"
+  },
+  "lmcn.msg.final_island": {
+    "en": "Final Island"
+  },
+  "lmcn.msg.firescourge_shrine": {
+    "en": "Firescourge Shrine"
+  },
+  "lmcn.msg.fix_red_values_before_saving": {
+    "en": "Fix the red values before saving"
+  },
+  "lmcn.msg.footprints": {
+    "en": " • %s: %s/%s footprints"
+  },
+  "lmcn.msg.footprints_found": {
+    "en": "%s/%s %s footprints found"
+  },
+  "lmcn.msg.forged_liquid_metal": {
+    "en": "Forged in Liquid Metal"
+  },
+  "lmcn.msg.frozen_wing_omen": {
+    "en": "Frozen Wing Omen"
+  },
+  "lmcn.msg.galarian": {
+    "en": "Galarian %s"
+  },
+  "lmcn.msg.generation": {
+    "en": "Generation %s"
+  },
+  "lmcn.msg.giratina_appears": {
+    "en": "Giratina appears!"
+  },
+  "lmcn.msg.giratina_island": {
+    "en": "Giratina Island"
+  },
+  "lmcn.msg.gotta_save_em'_all": {
+    "en": "Gotta Save Em' All!"
+  },
+  "lmcn.msg.grace_justice": {
+    "en": "Grace of Justice"
+  },
+  "lmcn.msg.grasswither_shrine": {
+    "en": "Grasswither Shrine"
+  },
+  "lmcn.msg.groundblight_shrine": {
+    "en": "Groundblight Shrine"
+  },
+  "lmcn.msg.guardian_deep": {
+    "en": "Guardian of the Deep"
+  },
+  "lmcn.msg.h_radius": {
+    "en": "H-Radius: %s"
+  },
+  "lmcn.msg.has_awakened": {
+    "en": "%s has awakened!"
+  },
+  "lmcn.msg.heal_upgrade": {
+    "en": "Heal Upgrade"
+  },
+  "lmcn.msg.heart_gold": {
+    "en": "Heart of Gold"
+  },
+  "lmcn.msg.heatran_appears": {
+    "en": "Heatran appears!"
+  },
+  "lmcn.msg.heatran_cave": {
+    "en": "Heatran Cave"
+  },
+  "lmcn.msg.ho_oh_appears": {
+    "en": "Ho-Oh appears!"
+  },
+  "lmcn.msg.ho_oh_holding_sacred_ash": {
+    "en": "Ho-Oh is holding Sacred Ash!"
+  },
+  "lmcn.msg.hoopa_boss": {
+    "en": "Hoopa Boss"
+  },
+  "lmcn.msg.hoopa_pyramid": {
+    "en": "Hoopa Pyramid"
+  },
+  "lmcn.msg.horn_justice": {
+    "en": "Horn of Justice"
+  },
+  "lmcn.msg.how_find_them": {
+    "en": "How do I find them?"
+  },
+  "lmcn.msg.human_have_restored_what_had_lost": {
+    "en": "Human, you have restored what I had lost."
+  },
+  "lmcn.msg.i'll_grow_iceroot_carrot": {
+    "en": "I'll grow the Iceroot Carrot."
+  },
+  "lmcn.msg.i'll_grow_shaderoot_carrot": {
+    "en": "I'll grow the Shaderoot Carrot."
+  },
+  "lmcn.msg.i_accept": {
+    "en": "I accept."
+  },
+  "lmcn.msg.i_found_already": {
+    "en": "I found it already."
+  },
+  "lmcn.msg.i_need_more_time": {
+    "en": "I need more time."
+  },
+  "lmcn.msg.i_won": {
+    "en": "I won."
+  },
+  "lmcn.msg.icerend_shrine": {
+    "en": "Icerend Shrine"
+  },
+  "lmcn.msg.iceroot_carrot_seeds_shaderoot_carrot_seeds": {
+    "en": "Iceroot Carrot Seeds or Shaderoot Carrot Seeds"
+  },
+  "lmcn.msg.icy_wind_gathers_around_pedestal": {
+    "en": "Icy wind gathers around the pedestal! "
+  },
+  "lmcn.msg.if_planted_correctly_grow_iceroot_carrot": {
+    "en": "If planted correctly, they shall grow into an Iceroot Carrot."
+  },
+  "lmcn.msg.if_planted_correctly_grow_shaderoot_carrot": {
+    "en": "If planted correctly, they shall grow into a Shaderoot Carrot."
+  },
+  "lmcn.msg.if_wish_command_power_face_battle": {
+    "en": "If you wish to command my power, face me in battle."
+  },
+  "lmcn.msg.indeed_long_ago_brought_life_abundance_lands": {
+    "en": "Indeed. Long ago, I brought life and abundance to these lands."
+  },
+  "lmcn.msg.inferno_sky": {
+    "en": "Inferno in the Sky"
+  },
+  "lmcn.msg.key_item_check_request_failed": {
+    "en": "Key item check request failed"
+  },
+  "lmcn.msg.key_items": {
+    "en": "Key Items"
+  },
+  "lmcn.msg.key_items_storage": {
+    "en": "Key Items Storage"
+  },
+  "lmcn.msg.knightly_heroes": {
+    "en": "Knightly Heroes"
+  },
+  "lmcn.msg.kyurem_cave": {
+    "en": "Kyurem Cave"
+  },
+  "lmcn.msg.lake_acuity": {
+    "en": "Lake Acuity"
+  },
+  "lmcn.msg.lake_valor": {
+    "en": "Lake Valor"
+  },
+  "lmcn.msg.lake_verity": {
+    "en": "Lake Verity"
+  },
+  "lmcn.msg.latias_appears": {
+    "en": "Latias appears!"
+  },
+  "lmcn.msg.latios_appears": {
+    "en": "Latios appears!"
+  },
+  "lmcn.msg.legendary_monuments_config": {
+    "en": "Legendary Monuments Config"
+  },
+  "lmcn.msg.legendary_tracking": {
+    "en": "Legendary Tracking"
+  },
+  "lmcn.msg.liberty_island": {
+    "en": "Liberty Island"
+  },
+  "lmcn.msg.light_side_moon": {
+    "en": "Light Side of the Moon"
+  },
+  "lmcn.msg.lightning_strikes": {
+    "en": "Lightning strikes! "
+  },
+  "lmcn.msg.lightning_strikes_intensely": {
+    "en": "Lightning strikes intensely! "
+  },
+  "lmcn.msg.linked_platform_ready": {
+    "en": "Linked platform ready."
+  },
+  "lmcn.msg.love_air": {
+    "en": "Love is in the Air"
+  },
+  "lmcn.msg.lugia_appears": {
+    "en": "Lugia appears!"
+  },
+  "lmcn.msg.lugia_temple": {
+    "en": "Lugia Temple"
+  },
+  "lmcn.msg.malice_dusk": {
+    "en": "Malice at Dusk"
+  },
+  "lmcn.msg.managed_connected_server": {
+    "en": "%s\nManaged by the connected server."
+  },
+  "lmcn.msg.managed_server_settings_read_only": {
+    "en": "Managed by server — settings are read-only"
+  },
+  "lmcn.msg.marshadow_has_emerged_shadows": {
+    "en": "Marshadow has emerged from the shadows!"
+  },
+  "lmcn.msg.meltan_candy_64": {
+    "en": "Meltan Candy: %s/64"
+  },
+  "lmcn.msg.meltan_ready_evolve": {
+    "en": "Meltan is ready to evolve!"
+  },
+  "lmcn.msg.mew_appears": {
+    "en": "Mew appears!"
+  },
+  "lmcn.msg.mind_blizzard": {
+    "en": "Mind in the Blizzard"
+  },
+  "lmcn.msg.mob_spawning": {
+    "en": "Mob Spawning: %s"
+  },
+  "lmcn.msg.molten_stone": {
+    "en": "Molten Stone"
+  },
+  "lmcn.msg.no_one_final_trial_remains": {
+    "en": "No. One final trial remains."
+  },
+  "lmcn.msg.no_valid_configured_tracking_item": {
+    "en": "No valid configured tracking item"
+  },
+  "lmcn.msg.north_wind's_grace": {
+    "en": "North Wind's Grace"
+  },
+  "lmcn.msg.not_saved": {
+    "en": "Not saved: %s"
+  },
+  "lmcn.msg.not_yet_king_lend_power_unproven": {
+    "en": "Not yet. A king does not lend his power to the unproven."
+  },
+  "lmcn.msg.objective": {
+    "en": "Objective: %s"
+  },
+  "lmcn.msg.oh_already_carry_iceroot_carrot": {
+    "en": "Oh... you already carry an Iceroot Carrot."
+  },
+  "lmcn.msg.oh_already_carry_shaderoot_carrot": {
+    "en": "Oh... you already carry a Shaderoot Carrot."
+  },
+  "lmcn.msg.palkia_appears": {
+    "en": "Palkia appears!"
+  },
+  "lmcn.msg.particles": {
+    "en": " • %s: %s/%s particles"
+  },
+  "lmcn.msg.particles_collected": {
+    "en": "%s/%s %s particles collected"
+  },
+  "lmcn.msg.pc_upgrade": {
+    "en": "PC Upgrade"
+  },
+  "lmcn.msg.placement": {
+    "en": "Placement: %s"
+  },
+  "lmcn.msg.platforms_linked_one_way_travel": {
+    "en": "Platforms linked for one-way travel."
+  },
+  "lmcn.msg.platforms_linked_two_way_travel": {
+    "en": "Platforms linked for two-way travel."
+  },
+  "lmcn.msg.pok_dex": {
+    "en": "Pokédex"
+  },
+  "lmcn.msg.pok_dex_upgrade": {
+    "en": "Pokédex Upgrade"
+  },
+  "lmcn.msg.prepare_yourself_wait_until_ready": {
+    "en": "Prepare yourself. I shall wait until you are ready."
+  },
+  "lmcn.msg.problem_prevention_device": {
+    "en": "Problem Prevention Device"
+  },
+  "lmcn.msg.problem_solving_device": {
+    "en": "Problem Solving Device"
+  },
+  "lmcn.msg.quest_reward_claimed": {
+    "en": "Quest reward claimed: %s"
+  },
+  "lmcn.msg.raikou_appears": {
+    "en": "Raikou appears!"
+  },
+  "lmcn.msg.reality_distorts": {
+    "en": "Reality distorts! "
+  },
+  "lmcn.msg.reality_distorts_violently": {
+    "en": "Reality distorts violently! "
+  },
+  "lmcn.msg.red_eyes_black_dragon": {
+    "en": "Red Eyes Black Dragon"
+  },
+  "lmcn.msg.refreshed_all_structure_locations": {
+    "en": "Refreshed all structure locations"
+  },
+  "lmcn.msg.regi_statue": {
+    "en": "Regi Statue"
+  },
+  "lmcn.msg.remarkable_carry_both_iceroot_carrot_shaderoot_carrot": {
+    "en": "Remarkable... you carry both the Iceroot Carrot and the Shaderoot Carrot."
+  },
+  "lmcn.msg.renegade_platinum": {
+    "en": "Renegade Platinum"
+  },
+  "lmcn.msg.reward": {
+    "en": "Reward: %s"
+  },
+  "lmcn.msg.reward_unknown": {
+    "en": "Reward: Unknown"
+  },
+  "lmcn.msg.rider_frozen_crown": {
+    "en": "Rider of the Frozen Crown"
+  },
+  "lmcn.msg.rider_shadowed_crown": {
+    "en": "Rider of the Shadowed Crown"
+  },
+  "lmcn.msg.ring_delivery_service": {
+    "en": "Ring Delivery Service"
+  },
+  "lmcn.msg.roar_volcano": {
+    "en": "Roar of the Volcano"
+  },
+  "lmcn.msg.sanctuary_configuration": {
+    "en": "Sanctuary Configuration"
+  },
+  "lmcn.msg.sanctum_collapses": {
+    "en": "Sanctum collapses in %s"
+  },
+  "lmcn.msg.save_done": {
+    "en": "Save & Done"
+  },
+  "lmcn.msg.search_configurations": {
+    "en": "Search Configurations"
+  },
+  "lmcn.msg.searching_structure": {
+    "en": "Searching for structure..."
+  },
+  "lmcn.msg.seconds_left_until_heal_pok_mon_again": {
+    "en": "%s seconds left until you can heal your Pokémon again"
+  },
+  "lmcn.msg.select_structure": {
+    "en": "Select Structure"
+  },
+  "lmcn.msg.shadow_firelight": {
+    "en": "Shadow in the Firelight"
+  },
+  "lmcn.msg.shadowy_frost_spills_pedestal": {
+    "en": "Shadowy frost spills from the pedestal! "
+  },
+  "lmcn.msg.shining_pearl": {
+    "en": "Shining Pearl"
+  },
+  "lmcn.msg.shiny_eternatus_here_brace_yourself_annihilation": {
+    "en": "Shiny Eternatus is here, brace yourself for annihilation"
+  },
+  "lmcn.msg.shiny_yveltal_has_awakened_harbinger_destruction": {
+    "en": "Shiny Yveltal has awakened, the harbinger of destruction!"
+  },
+  "lmcn.msg.small_victory": {
+    "en": "Small Victory"
+  },
+  "lmcn.msg.snowpoint_temple": {
+    "en": "Snowpoint Temple"
+  },
+  "lmcn.msg.so_it's_over": {
+    "en": "So it's over?"
+  },
+  "lmcn.msg.something_obstructs_bond_between_us_make_room": {
+    "en": "Something obstructs the bond between us. Make room, and speak to me again."
+  },
+  "lmcn.msg.song_relic_hall": {
+    "en": "Song of the Relic Hall"
+  },
+  "lmcn.msg.southern_island": {
+    "en": "Southern Island"
+  },
+  "lmcn.msg.spear_pillar": {
+    "en": "Spear Pillar"
+  },
+  "lmcn.msg.spirit_emotion": {
+    "en": "Spirit of Emotion"
+  },
+  "lmcn.msg.spirit_knowledge": {
+    "en": "Spirit of Knowledge"
+  },
+  "lmcn.msg.spirit_willpower": {
+    "en": "Spirit of Willpower"
+  },
+  "lmcn.msg.static_titan_awakened": {
+    "en": "Static Titan Awakened"
+  },
+  "lmcn.msg.structure_found_range": {
+    "en": "Structure not found in range"
+  },
+  "lmcn.msg.suicune_appears": {
+    "en": "Suicune appears!"
+  },
+  "lmcn.msg.system_upgrades": {
+    "en": "System Upgrades"
+  },
+  "lmcn.msg.tapu_bulu": {
+    "en": "Tapu Bulu"
+  },
+  "lmcn.msg.tapu_fini": {
+    "en": "Tapu Fini"
+  },
+  "lmcn.msg.tapu_koko": {
+    "en": "Tapu Koko"
+  },
+  "lmcn.msg.tapu_lele": {
+    "en": "Tapu Lele"
+  },
+  "lmcn.msg.teleport_platform_connector": {
+    "en": "Teleport Platform Connector"
+  },
+  "lmcn.msg.teleport_platform_source_selected_use_connector_another": {
+    "en": "Teleport platform source selected. Use the connector on another platform."
+  },
+  "lmcn.msg.teleport_platforms_must_linked_same_dimension": {
+    "en": "Teleport platforms must be linked in the same dimension."
+  },
+  "lmcn.msg.teleport_platforms_must_within_50_blocks_connect": {
+    "en": "Teleport platforms must be within 50 blocks to connect."
+  },
+  "lmcn.msg.that_answer_asked": {
+    "en": "That is not the answer I asked of you."
+  },
+  "lmcn.msg.the_arc_phone_ender_chest_upgrade_disabled": {
+    "en": "The Arc Phone Ender Chest upgrade is disabled by the server."
+  },
+  "lmcn.msg.the_arc_phone_healing_upgrade_disabled_server": {
+    "en": "The Arc Phone healing upgrade is disabled by the server."
+  },
+  "lmcn.msg.the_arc_phone_pc_upgrade_disabled_server": {
+    "en": "The Arc Phone PC upgrade is disabled by the server."
+  },
+  "lmcn.msg.the_aria_sparkles_shiny_meloetta_appears": {
+    "en": "The aria sparkles! A SHINY Meloetta appears!"
+  },
+  "lmcn.msg.the_aria_takes_form_meloetta_appears": {
+    "en": "The aria takes form... Meloetta appears!"
+  },
+  "lmcn.msg.the_aurora_wood_awakens": {
+    "en": "The aurora wood awakens."
+  },
+  "lmcn.msg.the_beads_ruin": {
+    "en": "The Beads of Ruin"
+  },
+  "lmcn.msg.the_blinding_light_truth_shines": {
+    "en": "The blinding light of truth shines! "
+  },
+  "lmcn.msg.the_blue_jet": {
+    "en": "The Blue Jet"
+  },
+  "lmcn.msg.the_cat_out_bag": {
+    "en": "The Cat Is Out Of The Bag"
+  },
+  "lmcn.msg.the_cocoon_ready_break": {
+    "en": "The cocoon is ready to break"
+  },
+  "lmcn.msg.the_colossal_colossus": {
+    "en": "The Colossal Colossus"
+  },
+  "lmcn.msg.the_connector_lost_source_start_again_first": {
+    "en": "The connector lost its source. Start again from the first platform."
+  },
+  "lmcn.msg.the_curry_justice_fizzles_out_unsuccessfully": {
+    "en": "The Curry of Justice fizzles out unsuccessfully."
+  },
+  "lmcn.msg.the_curry_justice_tasted_amazingly": {
+    "en": "The Curry of Justice tasted amazingly! "
+  },
+  "lmcn.msg.the_curry_justice_tasted_great": {
+    "en": "The Curry of Justice tasted great! "
+  },
+  "lmcn.msg.the_dark_wings_descend": {
+    "en": "The Dark Wings Descend"
+  },
+  "lmcn.msg.the_darkest_day": {
+    "en": "The Darkest Day"
+  },
+  "lmcn.msg.the_essence_truth_resonates": {
+    "en": "The essence of truth resonates! "
+  },
+  "lmcn.msg.the_flames_ignite": {
+    "en": "The flames ignite! "
+  },
+  "lmcn.msg.the_flames_roar_intensely": {
+    "en": "The flames roar intensely! "
+  },
+  "lmcn.msg.the_fullmoon_whistle's_melody_resonates": {
+    "en": "The Fullmoon Whistle's melody resonates! "
+  },
+  "lmcn.msg.the_fullmoon_whistle's_sound_fades_away_unsuccessfully": {
+    "en": "The Fullmoon Whistle's sound fades away unsuccessfully."
+  },
+  "lmcn.msg.the_fullmoon_whistle_echoes_lunar_beauty": {
+    "en": "The Fullmoon Whistle echoes with lunar beauty! "
+  },
+  "lmcn.msg.the_fullmoon_whistle_only_used_during_full": {
+    "en": "The Fullmoon Whistle can only be used during a full moon."
+  },
+  "lmcn.msg.the_giant_dyna_tree_grows_before": {
+    "en": "The Giant Dyna Tree grows before you."
+  },
+  "lmcn.msg.the_hero_shield_radiates_protective_energy": {
+    "en": "The Hero Shield radiates protective energy! "
+  },
+  "lmcn.msg.the_hero_shield_shines_brilliant_light": {
+    "en": "The Hero Shield shines with brilliant light! "
+  },
+  "lmcn.msg.the_hero_sword_glows_brilliant_light": {
+    "en": "The Hero Sword glows with brilliant light! "
+  },
+  "lmcn.msg.the_hero_sword_resonates_ancient_power": {
+    "en": "The Hero Sword resonates with ancient power! "
+  },
+  "lmcn.msg.the_ideals_manifest_intense_power": {
+    "en": "The ideals manifest with intense power! "
+  },
+  "lmcn.msg.the_ilex_shrine_crumbles_celebi_emerges_flow": {
+    "en": "The Ilex Shrine crumbles as Celebi emerges from the flow of time!"
+  },
+  "lmcn.msg.the_ilex_shrine_crumbles_shiny_celebi_emerges": {
+    "en": "The Ilex Shrine crumbles as a SHINY Celebi emerges from the flow of time!"
+  },
+  "lmcn.msg.the_life_tree_stirs": {
+    "en": "The Life Tree Stirs"
+  },
+  "lmcn.msg.the_magma_begins_bubble": {
+    "en": "The magma begins to bubble! "
+  },
+  "lmcn.msg.the_magma_churns_violently": {
+    "en": "The magma churns violently! "
+  },
+  "lmcn.msg.the_medallion_glows_brightly": {
+    "en": "The Medallion glows brightly! "
+  },
+  "lmcn.msg.the_melodies_seem_incomplete_need_pigstep_5": {
+    "en": "The melodies seem incomplete... You need Pigstep, 5, Creator and Relic in nearby jukeboxes."
+  },
+  "lmcn.msg.the_meltan_box_condensed_meltan_candy": {
+    "en": "The Meltan Box condensed a Meltan Candy."
+  },
+  "lmcn.msg.the_meltan_box_quiets_down_after_releasing": {
+    "en": "The Meltan Box quiets down after releasing Meltan."
+  },
+  "lmcn.msg.the_meltan_box_ready_summon_meltan": {
+    "en": "The Meltan Box is ready to summon Meltan!"
+  },
+  "lmcn.msg.the_newmoon_whistle's_darkness_dissipates_unsuccessfully": {
+    "en": "The Newmoon Whistle's darkness dissipates unsuccessfully."
+  },
+  "lmcn.msg.the_newmoon_whistle_creates_eerie_void": {
+    "en": "The Newmoon Whistle creates an eerie void! "
+  },
+  "lmcn.msg.the_newmoon_whistle_only_used_during_new": {
+    "en": "The Newmoon Whistle can only be used during a new moon."
+  },
+  "lmcn.msg.the_newmoon_whistle_summons_shadows": {
+    "en": "The Newmoon Whistle summons shadows! "
+  },
+  "lmcn.msg.the_original_one_beckons": {
+    "en": "The Original One Beckons"
+  },
+  "lmcn.msg.the_original_platform_longer_valid": {
+    "en": "The original platform is no longer valid."
+  },
+  "lmcn.msg.the_power_ideals_surges": {
+    "en": "The power of ideals surges! "
+  },
+  "lmcn.msg.the_proof_conquest's_wisdom_fades_away": {
+    "en": "The Proof of Conquest's wisdom fades away."
+  },
+  "lmcn.msg.the_proof_conquest_blazes_determination": {
+    "en": "The Proof of Conquest blazes with determination! "
+  },
+  "lmcn.msg.the_proof_conquest_fails_resonate": {
+    "en": "The Proof of Conquest fails to resonate."
+  },
+  "lmcn.msg.the_proof_conquest_glows_ancient_wisdom": {
+    "en": "The Proof of Conquest glows with ancient wisdom! "
+  },
+  "lmcn.msg.the_proof_conquest_loses_resolve": {
+    "en": "The Proof of Conquest loses its resolve."
+  },
+  "lmcn.msg.the_proof_conquest_overflows_psychic_energy": {
+    "en": "The Proof of Conquest overflows with psychic energy! "
+  },
+  "lmcn.msg.the_proof_conquest_radiates_infinite_knowledge": {
+    "en": "The Proof of Conquest radiates infinite knowledge! "
+  },
+  "lmcn.msg.the_proof_conquest_resonates_emotion": {
+    "en": "The Proof of Conquest resonates with emotion! "
+  },
+  "lmcn.msg.the_proof_conquest_surges_willpower": {
+    "en": "The Proof of Conquest surges with willpower! "
+  },
+  "lmcn.msg.the_rainbow_shines_brilliant_colors": {
+    "en": "The rainbow shines with brilliant colors! "
+  },
+  "lmcn.msg.the_red_jet": {
+    "en": "The Red Jet"
+  },
+  "lmcn.msg.the_sanctuary_has_activated_area_now_protected": {
+    "en": "The Sanctuary has been activated. Area is now protected."
+  },
+  "lmcn.msg.the_sanctuary_has_deactivated_area_protection_removed": {
+    "en": "The Sanctuary has been deactivated. Area protection removed."
+  },
+  "lmcn.msg.the_seal_weakens_progress_8": {
+    "en": "The %s Seal Weakens. Progress: %s/8"
+  },
+  "lmcn.msg.the_shrine_has_summoned": {
+    "en": "The %s Shrine has summoned a %s!"
+  },
+  "lmcn.msg.the_shrine_has_summoned_shiny": {
+    "en": "The %s Shrine has summoned a SHINY %s!"
+  },
+  "lmcn.msg.the_sword_ruin": {
+    "en": "The Sword of Ruin"
+  },
+  "lmcn.msg.the_tablet_remains_dormant_complete_legendary_mythical": {
+    "en": "The tablet remains dormant. Complete a legendary or mythical summoning quest first."
+  },
+  "lmcn.msg.the_tablet_ruin": {
+    "en": "The Tablet of Ruin"
+  },
+  "lmcn.msg.the_unicorn's_out_bag": {
+    "en": "The Unicorn's out of the bag"
+  },
+  "lmcn.msg.the_vessel_ruin": {
+    "en": "The Vessel of Ruin"
+  },
+  "lmcn.msg.the_waters_surge": {
+    "en": "The waters surge! "
+  },
+  "lmcn.msg.the_waters_surge_intensely": {
+    "en": "The waters surge intensely! "
+  },
+  "lmcn.msg.then_come_human_prove_worth": {
+    "en": "Then come, human. Prove your worth."
+  },
+  "lmcn.msg.then_fate_has_spared_us_some_time": {
+    "en": "Then fate has spared us some time."
+  },
+  "lmcn.msg.then_let_catch": {
+    "en": "Then let me catch you."
+  },
+  "lmcn.msg.then_offer_iceroot_carrot_summoning_place": {
+    "en": "Then offer the Iceroot Carrot at the summoning place."
+  },
+  "lmcn.msg.then_offer_shaderoot_carrot_summoning_place": {
+    "en": "Then offer the Shaderoot Carrot at the summoning place."
+  },
+  "lmcn.msg.this_ancient_ilex_shrine_seems_awaiting_special": {
+    "en": "This ancient Ilex Shrine seems to be awaiting a special pokeball..."
+  },
+  "lmcn.msg.this_arc_phone_upgrade_disabled_server": {
+    "en": "This Arc Phone upgrade is disabled by the server."
+  },
+  "lmcn.msg.this_area_protected_sanctuary_block_cannot_break": {
+    "en": "This area is protected by a Sanctuary Block. You cannot break blocks here."
+  },
+  "lmcn.msg.this_area_protected_sanctuary_block_cannot_place": {
+    "en": "This area is protected by a Sanctuary Block. You cannot place blocks here."
+  },
+  "lmcn.msg.this_box_only_accepts_metal_ingots": {
+    "en": "This box only accepts metal ingots"
+  },
+  "lmcn.msg.this_item_only_used_legendary_pedestals": {
+    "en": "This item can only be used on legendary pedestals."
+  },
+  "lmcn.msg.this_lock_has_already_responded_liberty_pass": {
+    "en": "This lock has already responded to your Liberty Pass."
+  },
+  "lmcn.msg.this_meltan_already_ready_evolve": {
+    "en": "This Meltan is already ready to evolve."
+  },
+  "lmcn.msg.this_pedestal_has_already_used": {
+    "en": "This pedestal has already been used by you."
+  },
+  "lmcn.msg.this_platform's_destination_longer_valid": {
+    "en": "This platform's destination is no longer valid."
+  },
+  "lmcn.msg.this_platform's_destination_missing": {
+    "en": "This platform's destination is missing."
+  },
+  "lmcn.msg.this_platform_already_linked_another_platform": {
+    "en": "This platform is already linked to another platform."
+  },
+  "lmcn.msg.this_teleport_platform_linked": {
+    "en": "This teleport platform is not linked."
+  },
+  "lmcn.msg.thunder_across_plains": {
+    "en": "Thunder Across the Plains"
+  },
+  "lmcn.msg.thunder_two_legs": {
+    "en": "Thunder on Two Legs"
+  },
+  "lmcn.msg.time_fractures": {
+    "en": "Time fractures! "
+  },
+  "lmcn.msg.time_fractures_intensely": {
+    "en": "Time fractures intensely! "
+  },
+  "lmcn.msg.tree_life": {
+    "en": "Tree of Life"
+  },
+  "lmcn.msg.trial_started_defeat_pokemon": {
+    "en": "Trial Started! Defeat the Pokemon!"
+  },
+  "lmcn.msg.turnback_cave": {
+    "en": "Turnback Cave"
+  },
+  "lmcn.msg.type_null": {
+    "en": "Type: Null"
+  },
+  "lmcn.msg.v_radius": {
+    "en": "V-Radius: %s"
+  },
+  "lmcn.msg.victini_appears": {
+    "en": "Victini appears!"
+  },
+  "lmcn.msg.victory_burns_bright": {
+    "en": "Victory burns bright! "
+  },
+  "lmcn.msg.we_were_speaking_something_else": {
+    "en": "We were speaking of something else."
+  },
+  "lmcn.msg.what_grow": {
+    "en": "What can they grow?"
+  },
+  "lmcn.msg.what_grow_2": {
+    "en": "What do they grow?"
+  },
+  "lmcn.msg.what_need": {
+    "en": "What do you need from me?"
+  },
+  "lmcn.msg.when_mature_harvest_iceroot_carrot_bring": {
+    "en": "When they mature, harvest the Iceroot Carrot and bring it to me."
+  },
+  "lmcn.msg.when_mature_harvest_shaderoot_carrot_bring": {
+    "en": "When they mature, harvest the Shaderoot Carrot and bring it to me."
+  },
+  "lmcn.msg.which_one_should_plant": {
+    "en": "Which one should I plant?"
+  },
+  "lmcn.msg.which_one_should_use": {
+    "en": "Which one should I use?"
+  },
+  "lmcn.msg.xerneas_answers_aurora": {
+    "en": "Xerneas answers the aurora."
+  },
+  "lmcn.msg.you've_received_antimatter_globe": {
+    "en": "You've received an Antimatter Globe!"
+  },
+  "lmcn.msg.you've_received_azelf's_fang": {
+    "en": "You've received an Azelf's Fang!"
+  },
+  "lmcn.msg.you've_received_mesprit's_plume": {
+    "en": "You've received a Mesprit's Plume!"
+  },
+  "lmcn.msg.you've_received_space_globe": {
+    "en": "You've received a Space Globe!"
+  },
+  "lmcn.msg.you've_received_time_globe": {
+    "en": "You've received a Time Globe!"
+  },
+  "lmcn.msg.you've_received_tuft_mew_hair": {
+    "en": "You've received a Tuft of Mew Hair!"
+  },
+  "lmcn.msg.you've_received_uxie's_claw": {
+    "en": "You've received a Uxie's Claw!"
+  },
+  "lmcn.msg.you_cannot_access_pc_while_battle": {
+    "en": "You cannot access your PC while in battle!"
+  },
+  "lmcn.msg.you_cannot_heal_pok_mon_while_battle": {
+    "en": "You cannot heal your Pokémon while in battle!"
+  },
+  "lmcn.msg.you_did_victory_has_meaning_earned": {
+    "en": "You did. And victory has meaning when earned."
+  },
+  "lmcn.msg.you_don't_have": {
+    "en": "You don't have %s"
+  },
+  "lmcn.msg.you_don't_have_any_galar_particles": {
+    "en": "You don't have any galar particles"
+  },
+  "lmcn.msg.you_had_terrible_nightmare_found_nightmare_essence": {
+    "en": "You had a terrible nightmare and found a Nightmare Essence!"
+  },
+  "lmcn.msg.you_had_very_pleasant_dream_found_lunar": {
+    "en": "You had a very pleasant dream and found a Lunar Feather!"
+  },
+  "lmcn.msg.you_have_collected_all_footprints": {
+    "en": "You have collected all %s footprints! "
+  },
+  "lmcn.msg.you_have_collected_all_particles": {
+    "en": "You have collected all %s particles! "
+  },
+  "lmcn.msg.you_have_reached_pedestal's_configured_reuse_limit": {
+    "en": "You have reached this pedestal's configured reuse limit."
+  },
+  "lmcn.msg.you_have_shown_courage_strength_resolve": {
+    "en": "You have shown courage, strength, and resolve."
+  },
+  "lmcn.msg.you_haven't_used_pedestal_yet": {
+    "en": "You haven't used this pedestal yet."
+  },
+  "lmcn.msg.you_know_name_perhaps_legend_has_fully": {
+    "en": "You know my name? Then perhaps my legend has not fully faded."
+  },
+  "lmcn.msg.you_need_collect_more_power_stakes_current": {
+    "en": "You need to collect more power from %s stakes. Current progress: %s/%s"
+  },
+  "lmcn.msg.you_need_cosmic_catalyst_collect_cosmic_dust": {
+    "en": "You need a Cosmic Catalyst to collect this cosmic dust."
+  },
+  "lmcn.msg.you_need_empty_jar_capture_aurora_essence": {
+    "en": "You need an empty jar to capture this aurora essence."
+  },
+  "lmcn.msg.you_need_empty_jar_capture_soul": {
+    "en": "You need an empty jar to capture this soul."
+  },
+  "lmcn.msg.you_need_fill_box_metals_summon_meltan": {
+    "en": "You need to fill the box with metals to summon Meltan!"
+  },
+  "lmcn.msg.you_received_blue_feather": {
+    "en": "You received a Blue Feather!"
+  },
+  "lmcn.msg.you_received_ideals_bottle": {
+    "en": "You received an Ideals Bottle!"
+  },
+  "lmcn.msg.you_received_lugia_key": {
+    "en": "You received a Lugia Key!"
+  },
+  "lmcn.msg.you_received_prison_bottle": {
+    "en": "You received a Prison Bottle!"
+  },
+  "lmcn.msg.you_received_red_feather": {
+    "en": "You received a Red Feather!"
+  },
+  "lmcn.msg.you_received_rusted_shield": {
+    "en": "You received a Rusted Shield!"
+  },
+  "lmcn.msg.you_received_rusted_sword": {
+    "en": "You received a Rusted Sword!"
+  },
+  "lmcn.msg.you_received_special_ingredient": {
+    "en": "\nYou received a special ingredient from %s!"
+  },
+  "lmcn.msg.you_received_truth_bottle": {
+    "en": "You received a Truth Bottle!"
+  },
+  "lmcn.msg.you_received_yellow_feather": {
+    "en": "You received a Yellow Feather!"
+  },
+  "lmcn.msg.you_sense_another_pedestal_must_activated_nearby": {
+    "en": "You sense that another pedestal must be activated nearby..."
+  },
+  "lmcn.msg.you_use_pedestal_again": {
+    "en": "You may use this pedestal again."
+  },
+  "lmcn.msg.your_cosmic_catalyst_empty_find_cosmic_dust": {
+    "en": "Your Cosmic Catalyst is empty. Find cosmic dust to fill it!"
+  },
+  "lmcn.msg.your_pok_mon_have_healed": {
+    "en": "Your Pokémon have been healed!"
+  },
+  "lmcn.msg.yveltal_cocoon": {
+    "en": "Yveltal Cocoon"
+  },
+  "lmcn.msg.yveltal_has_awakened_harbinger_destruction": {
+    "en": "Yveltal has awakened, the harbinger of destruction!"
+  },
+  "lmcn.msg.zap_stone": {
+    "en": "Zap Stone"
+  },
+  "lmcn.quest.have_cosmoem_party": {
+    "en": "Have Cosmoem in your party"
+  },
+  "lmcn.quest.have_lunala_party": {
+    "en": "Have Lunala in your party"
+  },
+  "lmcn.quest.have_melmetal_party": {
+    "en": "Have Melmetal in your party"
+  },
+  "lmcn.quest.have_solgaleo_party": {
+    "en": "Have Solgaleo in your party"
+  },
+  "lmcn.quest.summon": {
+    "en": "Summon "
+  },
+  "lmcn.quest.summon_arceus": {
+    "en": "Summon Arceus"
+  },
+  "lmcn.quest.summon_articuno": {
+    "en": "Summon Articuno"
+  },
+  "lmcn.quest.summon_azelf": {
+    "en": "Summon Azelf"
+  },
+  "lmcn.quest.summon_celebi": {
+    "en": "Summon Celebi"
+  },
+  "lmcn.quest.summon_chi_yu": {
+    "en": "Summon Chi-Yu"
+  },
+  "lmcn.quest.summon_chien_pao": {
+    "en": "Summon Chien-Pao"
+  },
+  "lmcn.quest.summon_cobalion": {
+    "en": "Summon Cobalion"
+  },
+  "lmcn.quest.summon_cosmog": {
+    "en": "Summon Cosmog"
+  },
+  "lmcn.quest.summon_cresselia": {
+    "en": "Summon Cresselia"
+  },
+  "lmcn.quest.summon_darkrai": {
+    "en": "Summon Darkrai"
+  },
+  "lmcn.quest.summon_dialga": {
+    "en": "Summon Dialga"
+  },
+  "lmcn.quest.summon_enamorus": {
+    "en": "Summon Enamorus"
+  },
+  "lmcn.quest.summon_entei": {
+    "en": "Summon Entei"
+  },
+  "lmcn.quest.summon_eternatus": {
+    "en": "Summon Eternatus"
+  },
+  "lmcn.quest.summon_galarian_articuno": {
+    "en": "Summon Galarian Articuno"
+  },
+  "lmcn.quest.summon_galarian_moltres": {
+    "en": "Summon Galarian Moltres"
+  },
+  "lmcn.quest.summon_galarian_zapdos": {
+    "en": "Summon Galarian Zapdos"
+  },
+  "lmcn.quest.summon_giratina": {
+    "en": "Summon Giratina"
+  },
+  "lmcn.quest.summon_heatran": {
+    "en": "Summon Heatran"
+  },
+  "lmcn.quest.summon_ho_oh": {
+    "en": "Summon Ho-Oh"
+  },
+  "lmcn.quest.summon_hoopa": {
+    "en": "Summon Hoopa"
+  },
+  "lmcn.quest.summon_keldeo": {
+    "en": "Summon Keldeo"
+  },
+  "lmcn.quest.summon_kyurem": {
+    "en": "Summon Kyurem"
+  },
+  "lmcn.quest.summon_latias": {
+    "en": "Summon Latias"
+  },
+  "lmcn.quest.summon_latios": {
+    "en": "Summon Latios"
+  },
+  "lmcn.quest.summon_lugia": {
+    "en": "Summon Lugia"
+  },
+  "lmcn.quest.summon_marshadow": {
+    "en": "Summon Marshadow"
+  },
+  "lmcn.quest.summon_meloetta": {
+    "en": "Summon Meloetta"
+  },
+  "lmcn.quest.summon_meltan": {
+    "en": "Summon Meltan"
+  },
+  "lmcn.quest.summon_mesprit": {
+    "en": "Summon Mesprit"
+  },
+  "lmcn.quest.summon_mew": {
+    "en": "Summon Mew"
+  },
+  "lmcn.quest.summon_moltres": {
+    "en": "Summon Moltres"
+  },
+  "lmcn.quest.summon_palkia": {
+    "en": "Summon Palkia"
+  },
+  "lmcn.quest.summon_raikou": {
+    "en": "Summon Raikou"
+  },
+  "lmcn.quest.summon_regice": {
+    "en": "Summon Regice"
+  },
+  "lmcn.quest.summon_regidrago": {
+    "en": "Summon Regidrago"
+  },
+  "lmcn.quest.summon_regieleki": {
+    "en": "Summon Regieleki"
+  },
+  "lmcn.quest.summon_regigigas": {
+    "en": "Summon Regigigas"
+  },
+  "lmcn.quest.summon_regirock": {
+    "en": "Summon Regirock"
+  },
+  "lmcn.quest.summon_registeel": {
+    "en": "Summon Registeel"
+  },
+  "lmcn.quest.summon_reshiram": {
+    "en": "Summon Reshiram"
+  },
+  "lmcn.quest.summon_suicune": {
+    "en": "Summon Suicune"
+  },
+  "lmcn.quest.summon_terrakion": {
+    "en": "Summon Terrakion"
+  },
+  "lmcn.quest.summon_ting_lu": {
+    "en": "Summon Ting-Lu"
+  },
+  "lmcn.quest.summon_uxie": {
+    "en": "Summon Uxie"
+  },
+  "lmcn.quest.summon_victini": {
+    "en": "Summon Victini"
+  },
+  "lmcn.quest.summon_virizion": {
+    "en": "Summon Virizion"
+  },
+  "lmcn.quest.summon_wo_chien": {
+    "en": "Summon Wo-Chien"
+  },
+  "lmcn.quest.summon_xerneas": {
+    "en": "Summon Xerneas"
+  },
+  "lmcn.quest.summon_yveltal": {
+    "en": "Summon Yveltal"
+  },
+  "lmcn.quest.summon_zacian": {
+    "en": "Summon Zacian"
+  },
+  "lmcn.quest.summon_zamazenta": {
+    "en": "Summon Zamazenta"
+  },
+  "lmcn.quest.summon_zapdos": {
+    "en": "Summon Zapdos"
+  },
+  "lmcn.quest.summon_zekrom": {
+    "en": "Summon Zekrom"
+  },
+  "lmcn.quest.travel_join_party": {
+    "en": "Travel with me, then. I shall join your party."
+  },
+  "lmcn.quest.travel_join_party_radiant_form": {
+    "en": "Travel with me, then. I shall join your party in radiant form."
+  },
+  "lmcn.quest.work_progress": {
+    "en": "Work in Progress..."
+  },
+  "lmcn.quest.your_party_full_have_gone_instead_pc": {
+    "en": "Your party is full. I have gone instead to your PC in radiant form."
+  },
+  "lmcn.quest.your_party_full_have_gone_instead_pc_2": {
+    "en": "Your party is full. I have gone instead to your PC."
+  },
+  "lmcn.quest.your_party_pc_full_make_room_speak": {
+    "en": "Your party and PC are full. Make room, and speak to me again."
+  },
+  "lmcn.term.bug": {
+    "en": "Bug"
+  },
+  "lmcn.term.cobalion": {
+    "en": "Cobalion"
+  },
+  "lmcn.term.cosmic_dust": {
+    "en": "Cosmic Dust"
+  },
+  "lmcn.term.dark": {
+    "en": "Dark"
+  },
+  "lmcn.term.dragon": {
+    "en": "Dragon"
+  },
+  "lmcn.term.electric": {
+    "en": "Electric"
+  },
+  "lmcn.term.fairy": {
+    "en": "Fairy"
+  },
+  "lmcn.term.fighting": {
+    "en": "Fighting"
+  },
+  "lmcn.term.fire": {
+    "en": "Fire"
+  },
+  "lmcn.term.firescourge": {
+    "en": "Firescourge"
+  },
+  "lmcn.term.flying": {
+    "en": "Flying"
+  },
+  "lmcn.term.ghost": {
+    "en": "Ghost"
+  },
+  "lmcn.term.grass": {
+    "en": "Grass"
+  },
+  "lmcn.term.grasswither": {
+    "en": "Grasswither"
+  },
+  "lmcn.term.ground": {
+    "en": "Ground"
+  },
+  "lmcn.term.groundblight": {
+    "en": "Groundblight"
+  },
+  "lmcn.term.ice": {
+    "en": "Ice"
+  },
+  "lmcn.term.icerend": {
+    "en": "Icerend"
+  },
+  "lmcn.term.normal": {
+    "en": "Normal"
+  },
+  "lmcn.term.poison": {
+    "en": "Poison"
+  },
+  "lmcn.term.psychic": {
+    "en": "Psychic"
+  },
+  "lmcn.term.rock": {
+    "en": "Rock"
+  },
+  "lmcn.term.steel": {
+    "en": "Steel"
+  },
+  "lmcn.term.terrakion": {
+    "en": "Terrakion"
+  },
+  "lmcn.term.virizion": {
+    "en": "Virizion"
+  },
+  "lmcn.term.water": {
+    "en": "Water"
+  },
+  "lmcn.ui.continue": {
+    "en": "(continue)"
+  },
+  "lmcn.dialogue.speaker": {
+    "en": "%s:"
+  },
+  "lmcn.dialogue.option": {
+    "en": "[%s]"
+  }
+}
