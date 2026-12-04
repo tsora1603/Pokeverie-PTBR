@@ -1,0 +1,20 @@
+{
+  "enableEVYield": true,
+  "enableXPGain": true,
+  "cooldownTicks": 20,
+  "allowLegendary": false,
+  "allowMythical": false,
+  "allowUltraBeast": false,
+  "allowParadox": false,
+  "showOverlay": true,
+  "showReticle": true,
+  "showBattleMessages": true,
+  "victorySoundVolume": 15,
+  "disablePPUsage": true,
+  "disableFaintingAtLowHP": true,
+  "autoTargetMode": true,
+  "quickBattleKey": 86,
+  "controllerButton": 3,
+  "overlayPosition": 0,
+  "targetDistance": 8.0
+}

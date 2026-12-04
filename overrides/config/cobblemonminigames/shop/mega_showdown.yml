@@ -1,0 +1,350 @@
+catalog-id: mega_showdown_shop
+enabled: true
+requires-mods:
+  - mega_showdown
+categories:
+  - id: mega_showdown
+    enabled: true
+    name: "Mega对决"
+    icon: "mega_showdown:mega_bracelet"
+    subcategories:
+
+      - name: "太晶碎块"
+        items:
+          - type: item
+            id: "mega_showdown:normal_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:fire_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:water_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:electric_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:grass_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:ice_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:fighting_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:poison_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:ground_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:flying_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:psychic_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:bug_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:rock_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:ghost_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:dragon_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:dark_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:steel_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:fairy_tera_shard"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:stellar_tera_shard"
+            price: 50
+            rarity: uncommon
+
+      - name: "洛托姆"
+        items:
+          - type: item
+            id: "mega_showdown:rotom_catalogue"
+            price: 625
+            rarity: rare
+          - type: item
+            id: "mega_showdown:rotom_fan"
+            price: 500
+            rarity: rare
+          - type: item
+            id: "mega_showdown:rotom_washing_machine"
+            price: 500
+            rarity: rare
+          - type: item
+            id: "mega_showdown:rotom_fridge"
+            price: 500
+            rarity: rare
+          - type: item
+            id: "mega_showdown:rotom_mow"
+            price: 500
+            rarity: rare
+          - type: item
+            id: "mega_showdown:rotom_oven"
+            price: 500
+            rarity: rare
+
+      - name: "花舞鸟花蜜"
+        items:
+          - type: item
+            id: "mega_showdown:pink_nectar"
+            price: 375
+            rarity: rare
+          - type: item
+            id: "mega_showdown:purple_nectar"
+            price: 375
+            rarity: rare
+          - type: item
+            id: "mega_showdown:red_nectar"
+            price: 375
+            rarity: rare
+          - type: item
+            id: "mega_showdown:yellow_nectar"
+            price: 375
+            rarity: rare
+
+      - name: "记忆碟"
+        items:
+          - type: item
+            id: "mega_showdown:bug_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:dark_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:dragon_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:electric_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:fairy_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:fighting_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:fire_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:flying_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:ghost_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:grass_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:ground_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:ice_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:poison_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:psychic_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:rock_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:steel_memory"
+            price: 200
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:water_memory"
+            price: 200
+            rarity: uncommon
+
+      - name: "卡带"
+        items:
+          - type: item
+            id: "mega_showdown:burn_drive"
+            price: 300
+            rarity: rare
+          - type: item
+            id: "mega_showdown:chill_drive"
+            price: 300
+            rarity: rare
+          - type: item
+            id: "mega_showdown:douse_drive"
+            price: 300
+            rarity: rare
+          - type: item
+            id: "mega_showdown:shock_drive"
+            price: 300
+            rarity: rare
+
+      - name: "携带道具"
+        items:
+          - type: item
+            id: "mega_showdown:soul_dew"
+            price: 625
+            rarity: ultra-rare
+          - type: item
+            id: "mega_showdown:booster_energy"
+            price: 200
+            rarity: rare
+          - type: item
+            id: "mega_showdown:adrenaline_orb"
+            price: 150
+            rarity: rare
+
+      - name: "太晶收纳包"
+        items:
+          - type: item
+            id: "mega_showdown:tera_pouch_white"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_black"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_red"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_blue"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_green"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_yellow"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_orange"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_pink"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_purple"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_magenta"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_cyan"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_lime"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_brown"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_gray"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_light_gray"
+            price: 75
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:tera_pouch_light_blue"
+            price: 75
+            rarity: uncommon
+
+      - name: "消耗品"
+        items:
+          - type: item
+            id: "mega_showdown:max_honey"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:max_mushroom"
+            price: 25
+            rarity: common
+          - type: item
+            id: "mega_showdown:dynamax_candy"
+            price: 150
+            rarity: uncommon
+          - type: item
+            id: "mega_showdown:max_soup"
+            price: 200
+            rarity: rare
+          - type: item
+            id: "mega_showdown:sweet_max_soup"
+            price: 250
+            rarity: rare
+          - type: item
+            id: "mega_showdown:ash_cap"
+            price: 200
+            rarity: rare
+          - type: item
+            id: "mega_showdown:zygarde_core"
+            price: 250
+            rarity: rare
+          - type: item
+            id: "mega_showdown:zygarde_cell"
+            price: 50
+            rarity: common
+          - type: item
+            id: "mega_showdown:mega_stone"
+            price: 200
+            rarity: common
+          - type: item
+            id: "mega_showdown:blank_z"
+            price: 200
+            rarity: common

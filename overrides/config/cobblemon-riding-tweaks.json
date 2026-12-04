@@ -1,0 +1,101 @@
+{
+  "configVersion": "1.0.0",
+  "enabled": true,
+  "debugLogging": false,
+  "stamina": {
+    "enabled": true,
+    "stackingMode": "additive",
+    "levelScalingEnabled": true,
+    "ridingMultipliersEnabled": true,
+    "labelMultipliersEnabled": true,
+    "labelMode": "highest",
+    "speciesOverridesEnabled": true,
+    "speciesMode": "override",
+    "minFinalMultiplier": 0.01,
+    "maxFinalMultiplier": 25.0,
+    "levelScaling": {
+      "level1Multiplier": 1.0,
+      "level100Multiplier": 1.0
+    },
+    "rideStyleMultipliers": {
+      "land": 1.25,
+      "liquid": 1.25,
+      "air": 1.25
+    },
+    "behaviourMultipliers": {
+      "horse": 1.25,
+      "minekart": 1.25,
+      "vehicle": 1.25,
+      "bird": 1.25,
+      "glider": 1.25,
+      "helicopter": 1.25,
+      "hover": 1.25,
+      "jet": 1.25,
+      "rocket": 1.25,
+      "boat": 1.25,
+      "burst": 1.25,
+      "dolphin": 1.25,
+      "submarine": 1.25
+    },
+    "defaultLabelMultiplier": 1.0,
+    "labelMultipliers": {
+      "legendary": 1.0,
+      "restricted": 1.0,
+      "mythical": 1.0,
+      "ultra_beast": 1.0,
+      "powerhouse": 1.0,
+      "mega": 1.0,
+      "primal": 1.0,
+      "gmax": 1.0
+    },
+    "speciesOverrides": {}
+  },
+  "speed": {
+    "enabled": true,
+    "stackingMode": "additive",
+    "levelScalingEnabled": true,
+    "ridingMultipliersEnabled": true,
+    "labelMultipliersEnabled": true,
+    "labelMode": "highest",
+    "speciesOverridesEnabled": true,
+    "speciesMode": "override",
+    "minFinalMultiplier": 0.01,
+    "maxFinalMultiplier": 5.0,
+    "levelScaling": {
+      "level1Multiplier": 1.0,
+      "level100Multiplier": 1.0
+    },
+    "rideStyleMultipliers": {
+      "land": 1.25,
+      "liquid": 1.25,
+      "air": 1.25
+    },
+    "behaviourMultipliers": {
+      "horse": 1.25,
+      "minekart": 1.25,
+      "vehicle": 1.25,
+      "bird": 1.25,
+      "glider": 1.25,
+      "helicopter": 1.25,
+      "hover": 1.25,
+      "jet": 1.25,
+      "rocket": 1.25,
+      "boat": 1.25,
+      "burst": 1.25,
+      "dolphin": 1.25,
+      "submarine": 1.25
+    },
+    "defaultLabelMultiplier": 1.0,
+    "labelMultipliers": {
+      "legendary": 1.0,
+      "restricted": 1.0,
+      "mythical": 1.0,
+      "ultra_beast": 1.0,
+      "powerhouse": 1.0,
+      "mega": 1.0,
+      "primal": 1.0,
+      "gmax": 1.0
+    },
+    "speciesOverrides": {}
+  }
+}

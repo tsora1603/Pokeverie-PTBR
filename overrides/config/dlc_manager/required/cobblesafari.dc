@@ -1,0 +1,13 @@
+[download]
+modrinth_projectid = "zj3GsKts"
+modrinth_versionid = "wWeznN5R"
+directUrl = ["https://cdn.modrinth.com/data/zj3GsKts/versions/wWeznN5R/cobblesafari-neoforge-1.21.1-0.4.1.jar"]
+priority = ["modrinth", "directUrl"]
+
+[basic]
+identifier = "cobblesafari"
+source = "cobblesafari-neoforge-1.21.1-0.4.1.jar"
+target = "mods"
+file_name = "cobblesafari-neoforge-1.21.1-0.4.1.jar"
+appliedTarget = "mods"
+RedirectUrl = "https://modrinth.com/mod/cobblesafari/version/wWeznN5R"

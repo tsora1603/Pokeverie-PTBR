@@ -1,0 +1,13 @@
+[download]
+modrinth_projectid = "W2pr9jyL"
+modrinth_versionid = "NVitD9gY"
+directUrl = ["https://cdn.modrinth.com/data/W2pr9jyL/versions/NVitD9gY/cobblemon-additions-4.3.0.jar"]
+priority = ["modrinth", "directUrl"]
+
+[basic]
+identifier = "cobblemon-additions"
+source = "cobblemon-additions-4.3.0.jar"
+target = "mods"
+file_name = "cobblemon-additions-4.3.0.jar"
+appliedTarget = "mods"
+RedirectUrl = "https://modrinth.com/datapack/cobblemon-additions/version/4.3.0"

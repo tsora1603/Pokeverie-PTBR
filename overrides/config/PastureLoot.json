@@ -1,0 +1,9 @@
+{
+  "tick_per_minute": 1200,
+  "drop_chance_per_minute": 0.25,
+  "item_blacklist": [
+    "legendarymonuments:darkstone_shard",
+    "legendarymonuments:lightstone_shard"
+  ],
+  "flatten_item_quantity": false
+}

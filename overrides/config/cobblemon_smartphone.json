@@ -1,0 +1,75 @@
+{
+  "ignoreUpgrades": [],
+  "cooldowns": {
+    "healButton": 60,
+    "pcButton": 5,
+    "cloudButton": 5,
+    "waystoneButton": 5,
+    "tomsStorageButton": 3,
+    "refinedStorageButton": 3,
+    "ae2Button": 3,
+    "pokedexButton": 1,
+    "socialPost": 30,
+    "socialMessage": 1
+  },
+  "features": {
+    "enableHeal": true,
+    "enablePC": true,
+    "enableCloud": true,
+    "enablePokenav": true,
+    "enableFishingnav": false,
+    "enableCobbleDollars": true,
+    "enableWaystone": true,
+    "enableTomsStorage": false,
+    "enableRefinedStorage": false,
+    "enableAE2": false,
+    "enableRctTrainerCard": false,
+    "enablePokedex": true,
+    "enablePokeInfo": true,
+    "enableGps": false,
+    "enableStructureCompass": false,
+    "enableScanner": true,
+    "enableCrafting": false,
+    "enableQuickActions": false,
+    "enableSocial": true,
+    "enableCalls": false,
+    "enableAppStore": true,
+    "enableCalculator": true,
+    "enableNotes": true,
+    "enableCalendar": true,
+    "enableRotom": true
+  },
+  "pokeInfo": {
+    "showBaseStats": true,
+    "showAbilities": true,
+    "showEvolution": true,
+    "showTraining": true,
+    "showSpawning": true,
+    "showBreeding": true,
+    "showTypeDefenses": true,
+    "showLevelMoves": true,
+    "showLearnableMoves": true
+  },
+  "gps": {
+    "maxSearchRadius": 10000
+  },
+  "structureCompass": {
+    "searchRadiusChunks": 100,
+    "skipKnownStructures": false
+  },
+  "social": {
+    "maxPosts": 1000,
+    "maxPostLength": 280,
+    "feedPageSize": 20,
+    "maxMessagesPerThread": 500,
+    "maxMessageLength": 280,
+    "messagePageSize": 30,
+    "threadPageSize": 30,
+    "callRingTimeoutSeconds": 30,
+    "enableRemoteBattle": true,
+    "enableRemoteTrade": true
+  },
+  "energy": {
+    "enableEnergy": false
+  }
+}

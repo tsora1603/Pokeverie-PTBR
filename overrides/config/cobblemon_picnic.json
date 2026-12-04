@@ -1,0 +1,33 @@
+{
+  "spawnCaps": {
+    "BASIC": 5,
+    "CAMPING": 8,
+    "GLAMPING": 12,
+    "DIVING": 12
+  },
+  "fuelCosts": {
+    "BASIC": 5,
+    "CAMPING": 1,
+    "GLAMPING": 0,
+    "DIVING": 0
+  },
+  "lightLevel": 14,
+  "auraBaseProbability": 0.0025,
+  "auraMaxProbability": 0.01,
+  "shinyAuraEnabled": true,
+  "deployPartyOnSit": true,
+  "actionDistance": 25.0,
+  "washFriendship": 50,
+  "washRequiresTable": true,
+  "slimeballFriendship": 5,
+  "slimeballBreakChance": 0.25,
+  "slimeballRequiresTable": true,
+  "spawnAppropriateLvlTrainer": true,
+  "trainerLevelGap": 8,
+  "protectShiny": true,
+  "protectLegendary": true,
+  "protectMythical": true,
+  "protectUltraBeast": true,
+  "disableSeatedAggro": true,
+  "seatedRepelRadius": 30.0
+}

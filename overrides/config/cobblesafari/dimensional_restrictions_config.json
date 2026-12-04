@@ -1,0 +1,41 @@
+{
+  "CONFIG_VERSION": 1,
+  "dimensions": {
+    "cobblesafari:dungeon_jump": {
+      "bannedItems": [],
+      "bannedBlocks": [],
+      "allowBattle": false,
+      "allowBlockBreaking": true,
+      "allowBlockPlacing": false,
+      "forbidMounting": false
+    },
+    "cobblesafari:dungeon_underground": {
+      "bannedItems": [
+        "minecraft:bone_meal"
+      ],
+      "bannedBlocks": [],
+      "allowBattle": true,
+      "allowBlockBreaking": false,
+      "allowBlockPlacing": false,
+      "forbidMounting": false
+    },
+    "cobblesafari:domedimension": {
+      "bannedItems": [],
+      "bannedBlocks": [],
+      "allowBattle": false,
+      "allowBlockBreaking": true,
+      "allowBlockPlacing": true,
+      "forbidMounting": false
+    },
+    "cobblesafari:dungeon_distortion": {
+      "bannedItems": [
+        "minecraft:firework_rocket"
+      ],
+      "bannedBlocks": [],
+      "allowBattle": true,
+      "allowBlockBreaking": false,
+      "allowBlockPlacing": false,
+      "forbidMounting": true
+    }
+  }
+}

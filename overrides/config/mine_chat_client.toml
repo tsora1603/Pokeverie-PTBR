@@ -1,0 +1,17 @@
+[display_settings]
+	display_recent_messages = true
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	recent_messages_size = 1.0
+	# Default: 0.0
+	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+	recent_messages_offset_x = 0.0
+	# Default: -60.0
+	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+	recent_messages_offset_y = -60.0
+	# Default: 3
+	# Range: 0 ~ 20
+	max_displayed_message = 5
+	mirrored = true
+	#Allowed Values: TOP, CENTER, BOTTOM
+	align_position = "CENTER"

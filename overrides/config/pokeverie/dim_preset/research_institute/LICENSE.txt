@@ -1,0 +1,11 @@
+COPYRIGHT NOTICE FOR RESEARCH_INSTITUTE MAP
+
+Copyright (c) 2026 P1nero Team. All Rights Reserved.
+
+This map, titled "research_institute" (the "Map"), was created by El_mal. All rights, title, and interest in and to the Map, including all copyrights and intellectual property rights, are exclusively owned by P1nero Team.
+
+No person or entity other than P1nero Team is permitted to use, copy, reproduce, modify, adapt, translate, reverse‑engineer, decompile, disassemble, create derivative works from, or distribute the Map, in whole or in part, for any purpose whatsoever, without the prior express written consent of P1nero Team.
+
+In particular, any extraction of the Map from any compilation, modpack, or other package for independent use, redistribution, or incorporation into other projects is strictly forbidden. Unauthorized use will be enforced to the fullest extent of the law.
+
+By accessing or possessing the Map, you acknowledge and agree to these terms.

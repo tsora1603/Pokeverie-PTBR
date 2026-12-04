@@ -1,0 +1,6 @@
+{
+  "cobbreedingHatchSpeedMultiplier": 1.0,
+  "defaultWildEggHatchTimeTicks": 14400,
+  "eggNestMinRefillTicks": 12000,
+  "eggNestMaxRefillTicks": 36000
+}

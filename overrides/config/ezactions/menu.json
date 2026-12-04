@@ -1,0 +1,110 @@
+[
+  {
+    "id": "key_19f32638294",
+    "title": {"translate": "pokeverie.ezactions.berry_pouch.title"},
+    "icon": "berrypouch:berry_pouch",
+    "note": {"translate": "pokeverie.ezactions.berry_pouch.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.berrypouch.open_pouch",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_19f32689744",
+    "title": {"translate": "pokeverie.ezactions.net_magnet.title"},
+    "icon": "beyonddimensions:net_magnet_item",
+    "note": {"translate": "pokeverie.ezactions.net_magnet.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.beyonddimensions.open_magnet_gui_key",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_19f3269f23d",
+    "title": {"translate": "pokeverie.ezactions.smartphone.title"},
+    "icon": "cobblemon_smartphone:red_smartphone",
+    "note": {"translate": "pokeverie.ezactions.smartphone.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.cobblemon_smartphone.open",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_19f3273dc83",
+    "title": {"translate": "pokeverie.ezactions.picnic_recall.title"},
+    "icon": "cobblemon_picnic:advanced_picnic_table",
+    "note": {"translate": "pokeverie.ezactions.picnic_recall.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.cobblemon_picnic.recall_party",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_19f3267b620",
+    "title": {"translate": "pokeverie.ezactions.shaders.title"},
+    "icon": "chipped:edged_glowstone_lantern",
+    "note": {"translate": "pokeverie.ezactions.shaders.note"},
+    "action": {
+      "type": "KEY",
+      "name": "iris.keybind.toggleShaders",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_19f32810f92",
+    "title": {"translate": "pokeverie.ezactions.follow_me.title"},
+    "icon": "artifacts:running_shoes",
+    "note": {"translate": "pokeverie.ezactions.follow_me.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.followme.toggle",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_19f326d48bd",
+    "title": {"translate": "pokeverie.ezactions.freecam.title"},
+    "icon": "minecraft:spyglass",
+    "note": {"translate": "pokeverie.ezactions.freecam.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.freecam.toggle",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_19f65a13b2f",
+    "title": {"translate": "pokeverie.ezactions.autobattle.title"},
+    "icon": "minecraft:iron_sword",
+    "note": {"translate": "pokeverie.ezactions.autobattle.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.autobattle.toggle",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_1a0050fa2b7",
+    "title": {"translate": "pokeverie.ezactions.badge_case.title"},
+    "icon": "cobblebash:champion_ribbon",
+    "note": {"translate": "pokeverie.ezactions.badge_case.note"},
+    "action": {
+      "type": "KEY",
+      "name": "key.cobblebadges.badge_case",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  }
+]
