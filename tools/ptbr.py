@@ -23,7 +23,7 @@ from tempfile import TemporaryDirectory
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.cache')
 TR = os.path.join(ROOT, 'translation')
-PACK_VERSION = '1.0.3'
+PACK_VERSION = '1.0.4'
 CJK = re.compile(r'[\u3400-\u9fff]')
 
 

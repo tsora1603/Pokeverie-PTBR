@@ -1,0 +1,30 @@
+{
+  "cobblemon-battle-extras": {
+    "move.battleinfo.power": "⚔ Potência: %d",
+    "move.battleinfo.power.none": "⚔ Potência: —",
+    "move.battleinfo.power.stab": "⚔ Potência: %d → %d (STAB)",
+    "move.battleinfo.accuracy": "◎ Precisão: %d%%",
+    "move.battleinfo.accuracy.none": "◎ Precisão: —",
+    "move.battleinfo.accuracy.boost": "◎ Precisão: %d%% → %d%%",
+    "move.battleinfo.pp": "✦ PP: %d/%d"
+  },
+  "cobbledex-rei-emi-jei": {
+    "cobbledex-rei-emi-jei.obtainment.required_items": "✦ Itens necessários",
+    "cobbledex-rei-emi-jei.typechart.weak": "⬇ Fraquezas",
+    "cobbledex-rei-emi-jei.typechart.resist": "⬆ Resistências",
+    "cobbledex-rei-emi-jei.typechart.immune": "⛔ Imunidades"
+  },
+  "cobblemon_battle_tower": {
+    "battletower.gui.tooltip.party.shiny": "✦ Shiny"
+  },
+  "cobblemon_picnic": {
+    "hud.cobblemon_picnic.shiny_aura": "Shiny Aura ✦ %s de chance",
+    "hud.cobblemon_picnic.shiny_aura_seats": "Shiny Aura ✦ %s sentados",
+    "hud.cobblemon_picnic.shiny_aura_detail": "%s/%s sentados · 1 em %s",
+    "message.cobblemon_picnic.aura_changed": "Shiny Aura ✦ %s de chance de Shiny — %s de %s lugares ocupados (cerca de %s).",
+    "message.cobblemon_picnic.aura_faded": "A Shiny Aura se dissipa — sua chance de Shiny voltou ao normal."
+  },
+  "ezactions": {
+    "ezactions.gui.menu_editor.export": "⇧ Exportar"
+  }
+}

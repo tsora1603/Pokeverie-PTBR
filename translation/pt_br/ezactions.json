@@ -37,7 +37,7 @@
   "ezactions.gui.menu_editor.edit_selected": "Editar Seleccionado",
   "ezactions.gui.menu_editor.remove_selected": "Remover os Seleccionados",
   "ezactions.gui.menu_editor.import": "⇩ Importar",
-  "ezactions.gui.menu_editor.export": "□ Exportar",
+  "ezactions.gui.menu_editor.export": "⇧ Exportar",
   "ezactions.gui.menu_editor.back_to_root": "Voltar ao root",
   "ezactions.gui.menu_editor.back_to_parent": "Voltar para %s",
   "ezactions.gui.menu_editor.rmb_open_prefix": "(RMB para abrir) ",

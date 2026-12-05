@@ -213,7 +213,7 @@
   "battletower.mode.boss": "Chefe.",
   "battletower.gui.stats.bp": "BP:",
   "battletower.gui.stats.items.none": "Nenhum",
-  "battletower.gui.tooltip.party.shiny": "Shiny",
+  "battletower.gui.tooltip.party.shiny": "✦ Shiny",
   "battletower.gui.tooltip.party.held_item": "Número de ordem: %s",
   "battletower.gui.tooltip.party.ball": "Bola: %s",
   "battletower.gui.tooltip.party.level_short": "Lv%s",
