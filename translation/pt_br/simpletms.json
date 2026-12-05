@@ -106,5 +106,8 @@
   "simpletms.search.category.physical": "físico",
   "simpletms.search.category.special": "especial",
   "simpletms.search.category.status": "status",
-  "itemGroup.simpletms.tm_storage_items": "Armazenamento de TM/TR"
+  "itemGroup.simpletms.tm_storage_items": "Armazenamento de TM/TR",
+  "item.simpletms.tm_blank": "TM Vazia",
+  "item.simpletms.case_tm": "Estojo de TM",
+  "block.simpletms.machine_tm": "Máquina de TM"
 }

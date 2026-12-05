@@ -621,7 +621,7 @@ categories:
             price: 800
             rarity: ultra-rare
 
-      - name: "Hortelãs"
+      - name: "Mentas"
         items:
           - type: item
             id: "cobblemon:adamant_mint"

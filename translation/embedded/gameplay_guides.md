@@ -189,7 +189,7 @@ Um Pokémon que ataca com golpes físicos geralmente não depende de Ataque Espe
 #### 5. Modificadores de nature
 O stat favorecido pela nature geralmente é multiplicado por 1,1, e o prejudicado, por 0,9. O PV nunca é afetado pela nature.
 
-As Hortelãs mudam o modificador de nature usado no cálculo dos stats, mas não alteram a nature exibida no Pokémon. Antes de usar uma Hortelã, confira na descrição qual stat ela aumenta e qual diminui.
+As Mentas mudam o modificador de nature usado no cálculo dos stats, mas não alteram a nature exibida no Pokémon. Antes de usar uma Menta, confira na descrição qual stat ela aumenta e qual diminui.
 
 #### 6. Habilidades e itens de habilidade
 As habilidades afetam a batalha quando o Pokémon entra em campo, sofre um ataque, usa um golpe ou cumpre outra condição. Pokémon da mesma espécie podem ter habilidades comuns diferentes, e alguns raros têm a Habilidade Oculta.
@@ -204,7 +204,7 @@ A Cápsula de Habilidade troca entre as habilidades comuns disponíveis, e o Ade
 > Aprenda a recuperar PV e PP, curar problemas de status e reanimar Pokémon.
 
 #### 1. Escolher o item certo
-Poções e itens parecidos recuperam o PV de Pokémon que ainda podem batalhar. Itens como Antídoto e Antiqueimadura curam o problema de status correspondente. Reanimador e Reanimador Máximo só funcionam em Pokémon nocauteados. Itens de PP restauram os usos dos golpes.
+Poções e itens parecidos recuperam o PV de Pokémon que ainda podem batalhar. Itens como Antídoto e Antiqueimadura curam o problema de status correspondente. Reviver e Reviver Máximo só funcionam em Pokémon nocauteados. Itens de PP restauram os usos dos golpes.
 
 Envie seu Pokémon e interaja com ele segurando o item. Em batalha, o uso de itens também depende da dificuldade e das regras dos locais oficiais de desafio. Se não for possível usar, confira o aviso na tela.
 
@@ -450,14 +450,14 @@ As chances, da menor para a maior, são: mínima, muito baixa, baixa, média, al
 #### 2. Itens garantidos e combinados
 Tampinha do Vazio: garantido, 10.000.
 
-Quilates (seis tipos): dois tipos sorteados por rodada. Fruta Axioma: garantida, 50.000. Penas de Fênix (seis tipos): dois tipos sorteados por rodada. Macarrão com Queijo de sabor: um sabor sorteado por rodada, 20.000. Máquina Oculta de Tutor: garantido, 100.000.
+Quilates (seis tipos): dois tipos sorteados por rodada. Fruta Axioma: garantida, 50.000. Penas de Fênix (seis tipos): dois tipos sorteados por rodada. Macarrão com Queijo de sabor: um sabor sorteado por rodada, 20.000. Tutor Hidden Machine: garantido, 100.000.
 
 A versão 1.2 do Horizon Cobblemon Items registra só cinco sabores de Macarrão com Queijo (Apimentado, Seco, Doce, Amargo e Azedo), então o sorteio usa esses cinco. Um sexto sabor só entra quando o mod o adicionar.
 
 #### 3. Itens raros
-Tampinha Dourada: garantido, 500.000. Tampinha Prateada de qualquer tipo: garantido, 100.000. Quilate Prismático: chance muito baixa, 250.000. Macarrão com Queijo Supremo: chance baixa, 100.000. Máquina Oculta Onipotente: chance muito baixa, 400.000.
+Tampinha Dourada: garantido, 500.000. Tampinha Prateada de qualquer tipo: garantido, 100.000. Quilate Prismático: chance muito baixa, 250.000. Macarrão com Queijo Supremo: chance baixa, 100.000. Omnipotent Hidden Machine: chance muito baixa, 400.000.
 
-Máquina Oculta de TM, Máquina Oculta de Ovo, Máquina Oculta de Legado e Máquina Oculta Especial: chance baixa, 100.000 cada. Bola Basquete: chance muito baixa, 1.000.000. Bola Mestra e Ancient Origin Ball: chance muito baixa, 100.000 cada.
+TM Hidden Machine, Egg Hidden Machine, Legacy Hidden Machine e Special Hidden Machine: chance baixa, 100.000 cada. Bola Basquete: chance muito baixa, 1.000.000. Bola Mestra e Ancient Origin Ball: chance muito baixa, 100.000 cada.
 
 #### 4. Itens comuns
 Poké Petisco: chance média, 50.000. Poké Petisco Velho: chance média, 50. Spray de Involução: chance baixa, 100.000. Poção de Troca de Gênero e Bola 8 Mágica: chance média, 10.000 cada.
@@ -536,35 +536,35 @@ Depois de conseguir a segunda insígnia e avançar na história do Professor, vo
 Antes de dar o item ao Pokémon, decida como quer treiná-lo, para não espalhar EVs valiosos em stats de que ele não precisa.
 
 
-### Máquinas Ocultas
+### Hidden Machines
 <!-- guide: hidden_machines | horizoncobblemonitems:tm_hidden_machine -->
 > Libere de uma vez todos os golpes válidos de uma fonte para um Pokémon e adicione-os à lista de golpes disponíveis.
 
-#### 1. Máquina Oculta de TM
+#### 1. TM Hidden Machine
 Quando usada em um Pokémon, adiciona à lista de golpes disponíveis todos os golpes que ele pode aprender por TM e ainda não conhece.
 
 O item é gasto quando o uso dá certo. Ele não substitui à força os quatro golpes em uso. Você escolhe os golpes de novo no resumo do Pokémon.
 
-#### 2. Máquina Oculta de Tutor
-A Máquina Oculta de Tutor cobre os golpes ensinados por Tutores de Golpes. Quando usada, libera de uma vez todos os golpes de tutor que a forma atual do Pokémon pode aprender.
+#### 2. Tutor Hidden Machine
+A Tutor Hidden Machine cobre os golpes ensinados por Tutores de Golpes. Quando usada, libera de uma vez todos os golpes de tutor que a forma atual do Pokémon pode aprender.
 
-#### 3. Máquina Oculta de Legado
-A Máquina Oculta de Legado libera golpes antigos que o Pokémon podia aprender em gerações passadas, mas que não estão mais disponíveis pelos meios normais.
+#### 3. Legacy Hidden Machine
+A Legacy Hidden Machine libera golpes antigos que o Pokémon podia aprender em gerações passadas, mas que não estão mais disponíveis pelos meios normais.
 
 Cada espécie e cada forma têm sua própria lista de golpes válidos. Se não houver golpes correspondentes, o item não tem efeito.
 
-#### 4. Máquina Oculta de Ovo
-A Máquina Oculta de Ovo libera todos os golpes de ovo da forma atual do Pokémon, isto é, os golpes normalmente herdados na reprodução.
+#### 4. Egg Hidden Machine
+A Egg Hidden Machine libera todos os golpes de ovo da forma atual do Pokémon, isto é, os golpes normalmente herdados na reprodução.
 
-#### 5. Máquina Oculta Especial
-A Máquina Oculta Especial libera todos os golpes especiais listados nos dados atuais do Pokémon.
+#### 5. Special Hidden Machine
+A Special Hidden Machine libera todos os golpes especiais listados nos dados atuais do Pokémon.
 
 Ela só usa a lista de golpes especiais que a espécie realmente tem e não permite que o Pokémon ignore as próprias condições de aprendizado.
 
-#### 6. Máquina Oculta Onipotente
-A Máquina Oculta Onipotente libera todos os golpes que o Pokémon pode aprender no momento, incluindo as categorias cobertas pelas outras Máquinas Ocultas.
+#### 6. Omnipotent Hidden Machine
+A Omnipotent Hidden Machine libera todos os golpes que o Pokémon pode aprender no momento, incluindo as categorias cobertas pelas outras Hidden Machines.
 
-Antes de usar uma Máquina Oculta, confira o Pokémon e a fonte dos golpes, para não gastar um item raro no parceiro errado. Depois de liberar os golpes, você ainda precisa escolher no resumo do Pokémon os quatro que ele vai usar em batalha.
+Antes de usar uma Hidden Machine, confira o Pokémon e a fonte dos golpes, para não gastar um item raro no parceiro errado. Depois de liberar os golpes, você ainda precisa escolher no resumo do Pokémon os quatro que ele vai usar em batalha.
 
 
 <!-- category: gameplay | #f0c75e -->

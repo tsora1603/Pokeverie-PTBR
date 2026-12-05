@@ -9,7 +9,8 @@
   - nomes de **golpes** (moves) — a descrição do golpe é traduzida;
   - nomes de **natures** (a seta de atributos ao lado é traduzida: `Adamant §7(§c↑Atq§9↓At.Esp§7)`);
   - nomes próprios de personagens, de equipes (Equipe **Shadow**) e de mods;
-  - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid.
+  - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid;
+  - **Technical Machine (TM)** e **Hidden Machine (HM)**, com as abreviações em inglês (TM Vazia, Estojo de TM, Egg Hidden Machine).
 - **É traduzido:** todo o resto — tipos, habilidades, itens, blocos, status, atributos, interface, configurações, comandos que o jogador vê, diálogos, missões e guias.
 - **Minecraft:** use os nomes do pt_br oficial do jogo (Superfície, O Nether, O End, Ovo gerador de X, Disco musical, Supersalto, Exaustão…).
 - **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), itens (Pokébola, Bola Grande, Doce Raro) e atributos (PV, Ataque, Atq. Esp.).
@@ -82,6 +83,9 @@
 | bookmark (JEI) / cheat mode | favorito / modo trapaça |
 | Stock Keeper (Create) | Administrador de Estoque |
 | Apricorn (madeira) / Saccharine | Azinheira / Sacarina |
+| Mint | Menta (Menta Adamant, Mentas) |
+| Revive / Max Revive | Reviver / Reviver Máximo |
+| Technical Machine / Hidden Machine (TM / HM) | mantidos em inglês |
 | Berry | Fruta (Fruta Oran, Frutas Vermelhas…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
 | Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
 | Smartphone / App | Smartphone / App |

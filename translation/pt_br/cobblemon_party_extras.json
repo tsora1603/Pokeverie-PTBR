@@ -103,5 +103,7 @@
   "message.cobblemon_party_extras.preset.load_missing_pokemon": "Não foi possível carregar a predefinição. Os Pokémon das posições %s não estão mais na sua equipe/PC.",
   "message.cobblemon_party_extras.preset.loaded_recreated": "Predefinição carregada com %s Pokémon recriados (não encontrados no PC).",
   "message.cobblemon_party_extras.preset.pc_full": "Não há espaço suficiente no PC para mover sua equipe atual (faltam %s espaços).",
-  "message.cobblemon_party_extras.preset.load_failed": "Não foi possível carregar a predefinição de equipe."
+  "message.cobblemon_party_extras.preset.load_failed": "Não foi possível carregar a predefinição de equipe.",
+  "screen.cobblemon_party_extras.config.show_tm_moves": "Mostrar golpes de TM",
+  "screen.cobblemon_party_extras.config.show_tm_moves.tooltip": "Mostrar golpes de TM na tela de troca de golpes."
 }
