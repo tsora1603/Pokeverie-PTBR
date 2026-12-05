@@ -12,4 +12,4 @@ Nomes de Pokémon, golpes (moves), habilidades, natures, tipos, status e itens
 ficam em inglês de propósito.
 
 Os nomes dos treinadores do RCT precisam do datapack Pokeverie-PTBR-Dados.zip
-na pasta datapacks/ do mundo. Veja o LEIA-ME.md do projeto.
+na pasta datapacks/ do mundo. Veja o README.md do projeto.
