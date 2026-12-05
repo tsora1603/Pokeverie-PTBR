@@ -14,7 +14,7 @@ from urllib.request import getproxies, urlopen
 from zipfile import ZipFile
 
 NEOFORGE = '21.1.268'
-ADDON_VERSION = '1.0.1'
+ADDON_VERSION = '1.0.2'
 ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
 CORE_FILE = '1841225__pokeverie-1.0.0.jar'
 MANUSCRIPT = 'assets/pokeverie/guide/gameplay_guides.md'
