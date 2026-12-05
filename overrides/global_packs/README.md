@@ -8,6 +8,8 @@ When players import Pokeverie through the CurseForge app, CurseForge-hosted rele
 
 The audited Pokeverie 1.0.0 export duplicated several managed downloads under `overrides/global_packs/`. **Manifest** below means the exact upstream file is already listed for download. **Manifest entry pending** means the CurseForge file is currently supplied only through the old override and still needs a manifest entry for managed import. Where a row describes a local patch, the manifest downloads the named upstream file separately.
 
+[Cobblemon Cafe 5.0](https://modrinth.com/datapack/cobble-caf-forms/version/SM2gUSAQ) by rinkablu1 is All Rights Reserved. The DLC loader downloads the author's ZIP directly from Modrinth on first launch and installs it as `both/cobble-caf-forms-5.0.0.zip`.
+
 ## `both/` — client resources and server data
 
 | Local archive | Source, license, and installation |
