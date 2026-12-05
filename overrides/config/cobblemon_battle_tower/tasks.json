@@ -7,7 +7,7 @@
     {
       "id": "lock_team_first",
       "title": "Inscrição na Torre",
-      "description": "Registre um time para a Battle Tower.",
+      "description": "Registre um time para a Torre de Batalha.",
       "trigger": {
         "type": "LOCK_IN_TEAM",
         "amount": 1
@@ -25,7 +25,7 @@
     {
       "id": "start_run_first",
       "title": "Primeira Subida",
-      "description": "Comece sua primeira tentativa na Battle Tower.",
+      "description": "Comece sua primeira tentativa na Torre de Batalha.",
       "trigger": {
         "type": "START_RUN",
         "amount": 1
@@ -43,7 +43,7 @@
     {
       "id": "win_any_5",
       "title": "Vitórias de Aquecimento",
-      "description": "Vença 5 batalhas na Battle Tower.",
+      "description": "Vença 5 batalhas na Torre de Batalha.",
       "trigger": {
         "type": "WIN_BATTLE",
         "amount": 5
@@ -61,7 +61,7 @@
     {
       "id": "win_any_15",
       "title": "Competidor da Torre",
-      "description": "Vença 15 batalhas na Battle Tower.",
+      "description": "Vença 15 batalhas na Torre de Batalha.",
       "trigger": {
         "type": "WIN_BATTLE",
         "amount": 15
@@ -79,7 +79,7 @@
     {
       "id": "win_any_30",
       "title": "Veterano da Torre",
-      "description": "Vença 30 batalhas na Battle Tower.",
+      "description": "Vença 30 batalhas na Torre de Batalha.",
       "trigger": {
         "type": "WIN_BATTLE",
         "amount": 30
@@ -101,7 +101,7 @@
     {
       "id": "floor_any_5",
       "title": "Quinto Andar",
-      "description": "Chegue ao andar 5 da Battle Tower.",
+      "description": "Chegue ao andar 5 da Torre de Batalha.",
       "trigger": {
         "type": "REACH_FLOOR",
         "amount": 5
@@ -119,7 +119,7 @@
     {
       "id": "floor_any_10",
       "title": "Dois Dígitos",
-      "description": "Chegue ao andar 10 da Battle Tower.",
+      "description": "Chegue ao andar 10 da Torre de Batalha.",
       "trigger": {
         "type": "REACH_FLOOR",
         "amount": 10
@@ -137,7 +137,7 @@
     {
       "id": "floor_any_20",
       "title": "Escalador da Torre",
-      "description": "Chegue ao andar 20 da Battle Tower.",
+      "description": "Chegue ao andar 20 da Torre de Batalha.",
       "trigger": {
         "type": "REACH_FLOOR",
         "amount": 20
@@ -155,7 +155,7 @@
     {
       "id": "floor_any_33",
       "title": "Desafiante do Topo",
-      "description": "Chegue ao andar 33 da Battle Tower.",
+      "description": "Chegue ao andar 33 da Torre de Batalha.",
       "trigger": {
         "type": "REACH_FLOOR",
         "amount": 33
@@ -391,7 +391,7 @@
     {
       "id": "tower_runs_3",
       "title": "Hábito da Torre",
-      "description": "Conclua 3 tentativas na Battle Tower.",
+      "description": "Conclua 3 tentativas na Torre de Batalha.",
       "trigger": {
         "type": "COMPLETE_RUN",
         "amount": 3
@@ -409,7 +409,7 @@
     {
       "id": "tower_runs_10",
       "title": "Frequentador da Torre",
-      "description": "Conclua 10 tentativas na Battle Tower.",
+      "description": "Conclua 10 tentativas na Torre de Batalha.",
       "trigger": {
         "type": "COMPLETE_RUN",
         "amount": 10
