@@ -258,7 +258,7 @@
   "cobblemon.move.ztearfullook.desc": "Aumenta Defense em 1 estágio.",
   "cobblemon.battle.formechange.default.temporary.end": "%1$s revertida!",
   "cobblemon.battle.activate.battlebond": "%1$s estatísticas foram levantadas!",
-  "cobblemon.battle.activate.protosynthesis": "A luz do sol intensa ativou o Protosynthesis de %1$s!",
+  "cobblemon.battle.activate.protosynthesis": "%1$s ativou Protosynthesis!",
   "cobblemon.battle.activate.quarkdrive": "A Booster Energy ativou Quark Drive de %1$s!",
   "cobblemon.battle.start.protosynthesisatk": "%1$s Attack aumentado!",
   "cobblemon.battle.start.protosynthesisdef": "%1$s Defense aumentado!",
