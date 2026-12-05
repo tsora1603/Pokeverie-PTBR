@@ -9,7 +9,7 @@
     "^cobblemon\\.(command|commands)\\.",
     "^commands?\\.",
     "^gamerule\\.",
-    "^_comment"
+    "^_+comment"
   ],
   "skip_namespaces": [
     "minecraft",

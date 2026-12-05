@@ -52,7 +52,6 @@
   "item.cobblenav.pokenav_item.invisible_gholdengo": "Gholdengo 1.5.1",
   "item.cobblenav.pokenav_item.netherite": "Netherita",
   "item.cobblenav.pokenav_item.wanderer": "Andarilho",
-  "__comment": "talvez remover?",
   "gui.cobblenav.menu.location.screen": "A tela de localização mostra todos os Pokémon que podem aparecer na sua área, separados por grupos de raridade. As dicas que surgem ao passar o mouse sobre um Pokémon mostram informações mais detalhadas e as condições que afetaram a chance de aparição no seu caso.",
   "gui.cobblenav.menu.location.bucket_checkbox": "A caixa de seleção embaixo define se a chance de sortear um grupo de raridade entra no cálculo. Marcada, mostra sua chance real de aparição. Desmarcada, mostra a chance de um Pokémon aparecer quando aquele grupo específico é sorteado.",
   "gui.cobblenav.support_button.header.location_screen": "Localização - Suporte",

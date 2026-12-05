@@ -2,7 +2,7 @@
 
 Tradução para PT-BR das partes de RPG do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge). Isso cobre diálogos, narração, missões, guias, menus e descrições.
 
-O **Minecraft continua em inglês**. Também ficam em inglês os nomes de Pokémon, golpes (moves), habilidades, natures, tipos, status e itens, que é como os jogadores já conhecem esses termos. As regras completas estão em [`translation/GLOSSARY.md`](translation/GLOSSARY.md).
+Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. O resource pack mantém em inglês os nomes de Pokémon e golpes marcados para preservação.
 
 ## O que vem traduzido
 
@@ -10,8 +10,8 @@ O **Minecraft continua em inglês**. Também ficam em inglês os nomes de Pokém
 |---|---|---|
 | Textos catalogados do RPG, incluindo as descrições da Pokédex e as interfaces do Arc Quest e do CobbleDex no JEI | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Resource pack carregado pelo próprio modpack |
 | Guias de Oito Maluco, Diversão, Paciência, Blackjack e Texas Hold'em | `translation/resources/assets/` | Guias do Charta incluídos no resource pack |
-| 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.2.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
-| Idioma do jogo e ordem dos packs | `overrides/options.txt` | `lang:en_us`, com o pack PT-BR por último (acima dos outros) |
+| 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.3.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
+| Idioma do jogo e ordem dos packs | `overrides/options.txt` | `lang:pt_br`, com o pack PT-BR por último (acima dos outros) |
 | Títulos das tarefas da Battle Tower e categorias da loja do minigame | `overrides/config/...` | Arquivos de configuração editados |
 
 O catálogo em `translation/source/` está coberto. A tradução combina lotes manuais, adaptações de traduções distribuídas pelos mods e rascunhos gerados localmente e revisados em lotes. Use `python3 tools/ptbr.py status` para conferir a cobertura por mod. [Créditos e licenças](translation/resources/CREDITOS-TRADUCAO.txt)
@@ -21,15 +21,15 @@ O catálogo em `translation/source/` está coberto. A tradução combina lotes m
 ### Prism Launcher
 
 1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.7-ptbr.zip`.
-2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.2.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
+2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.3.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
 4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.7-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
 
-Para atualizar uma instância anterior à 1.0.6, feche o jogo e abra **Editar → Mods** no Prism. Remova o `pokeverie-ptbr-1.0.x.jar` antigo e use **Adicionar arquivo** para instalar `pokeverie-ptbr-1.0.2.jar` da release. Depois substitua `minecraft/global_packs/resourcepacks/Pokeverie-PTBR.zip` pelo anexo **Pokeverie-PTBR.zip**.
+Para atualizar uma instância existente, siga os passos para trocar o complemento, atualizar os packs e configurar o idioma. [Notas da versão 1.0.7](releases/1.0.7.md)
 
 Para adicionar o Cobblemon Cafe a uma instância da versão 1.0.0 ou 1.0.1, copie `cobble-caf-forms.dc` da release para `minecraft/config/dlc_manager/required/` com o jogo fechado. O modpack baixa o ZIP oficial para `minecraft/global_packs/both/` na próxima inicialização. Essa pasta fornece os recursos visuais e os dados do pack para os mundos da instância.
 
-O perfil já inclui **English (US)** e o resource pack ativo. O complemento carrega os guias e os dados traduzidos automaticamente. Em um servidor dedicado, os textos dos treinadores e da loja dependem do complemento instalado também no servidor.
+O perfil já inclui **Português (Brasil)** e o resource pack ativo. O complemento carrega os guias e os dados traduzidos automaticamente. Em um servidor dedicado, os textos dos treinadores e da loja dependem do complemento instalado também no servidor.
 
 O mesmo ZIP usa o formato de perfil do CurseForge. No app oficial, a opção é **Create Custom Profile → Import**. Os bloqueios de download acima são específicos de launchers de terceiros.
 

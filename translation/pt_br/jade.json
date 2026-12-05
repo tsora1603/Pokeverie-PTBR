@@ -172,7 +172,6 @@
   "jade.block_ignite_odds": "Chance de pegar fogo: %s",
   "jade.block_burn_odds": "Chance de queimar: %s",
   "jade.ignore_list.comment": "Esta é uma lista de itens ignorados como alvo do Jade. Você pode adicionar IDs de registro à lista \"values\".",
-  "__comment": "Só para testes:",
   "jade.modName.cpp": "Crafting++",
   "config.jade.plugin_debug.furnace_fuel.str_cfg": "Test Str"
 }

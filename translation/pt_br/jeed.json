@@ -7,11 +7,11 @@
   "effect.minecraft.weaving.description": "Faz as entidades afetadas espalharem blocos de teia de aranha ao morrer.",
   "effect.minecraft.oozing.description": "Faz as entidades afetadas gerarem dois slimes ao morrer.",
   "effect.minecraft.infested.description": "Dá às entidades afetadas 10% de chance de gerar de 1 a 2 traças ao sofrerem dano.",
-  "effect.mowziesmobs.frozen.description": "Congela e imobiliza a entidade afetada, além de causar um pouco de dano ao longo do tempo.",
-  "effect.mowziesmobs.geomancy.description": "Clique com o botão direito em chão de terra com a mão vazia para gerar um rochedo. Segure o clique direito para gerar rochedos maiores. Soque o rochedo para dispará-lo como projétil. No ar, toque duas vezes e segure Agachar para começar a cavar um túnel, olhando na direção em que quer cavar. Solte Agachar para parar e voltar à superfície.",
-  "effect.mowziesmobs.poison_resist.description": "Concede imunidade a veneno.",
-  "effect.mowziesmobs.suns_blessing.description": "Clique com o botão direito com a mão vazia para chamar um golpe solar; Shift + clique direito com a mão vazia para disparar um raio solar.",
+  "effect.mowziesmobs.frozen.description": "Impede todas as ações por um curto tempo. Dano de fogo remove o efeito antes.",
+  "effect.mowziesmobs.geomancy.description": "Permite comandar o poder da terra.",
+  "effect.mowziesmobs.poison_resist.description": "Impede o efeito de status Veneno.",
+  "effect.mowziesmobs.suns_blessing.description": "Permite comandar o poder do sol.",
   "effect.quark.danger_sight.description": "Destaca as áreas onde criaturas hostis podem surgir.",
   "effect.quark.resilience.description": "Concede 50% de resistência a repulsão.",
-  "effect.mowziesmobs.sunblock.description": "Os Umvuthana estão protegendo o chefe!  Detenha-os antes de ser sobrepujado!"
+  "effect.mowziesmobs.sunblock.description": "Um pequeno aumento de regeneração e resistência a dano."
 }

@@ -1434,9 +1434,6 @@
   "jade.ignore_list.comment": {
     "en": "This is an ignore list for the target of Jade. You can add registry ids to the \"values\" list."
   },
-  "__comment": {
-    "en": "Only for testing:"
-  },
   "jade.modName.cpp": {
     "en": "Crafting++"
   },

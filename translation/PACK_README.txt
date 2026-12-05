@@ -2,15 +2,14 @@ Pokéverie em Português Brasileiro
 ===================================
 
 Este resource pack traduz para PT-BR as partes de RPG do Pokéverie (diálogos,
-missões, guias, menus e descrições). O Minecraft continua em inglês.
+missões, guias, menus e descrições).
 
 Na instância importada pelo Prism Launcher, o idioma e o resource pack já
 vêm configurados. Para conferir as opções no jogo:
-  1. Options > Language: English (US)
-  2. Options > Resource Packs: deixe "Pokeverie-PTBR" no TOPO da lista de ativos.
+  1. Em Idioma, selecione Português (Brasil).
+  2. Em Pacotes de recursos, deixe "Pokeverie-PTBR" no topo da lista de ativos.
 
-Nomes de Pokémon, golpes (moves), habilidades, natures, tipos, status e itens
-ficam em inglês de propósito.
+O pack mantém em inglês os nomes de Pokémon e golpes marcados para preservação.
 
 O complemento Pokéverie PT-BR que acompanha o modpack carrega os guias internos,
 os nomes dos treinadores e o rótulo da loja na inicialização.
