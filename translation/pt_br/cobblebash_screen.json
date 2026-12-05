@@ -33,7 +33,7 @@
   "screen.cobblebash_screen.simulator.requires_gyms": "Limpar todas as academias %s",
   "screen.cobblebash_screen.simulator.completed_count": "Ginásio cancelado: %s / %s",
   "screen.cobblebash_screen.simulator.challenge_count": "Desafios iniciados: %s",
-  "screen.cobblebash_screen.simulator.active": "Desafio activo",
+  "screen.cobblebash_screen.simulator.active": "Desafio ativo",
   "screen.cobblebash_screen.simulator.standby": "Sem desafio ativo",
   "screen.cobblebash_screen.simulator.confirm_title": "Confirmar desafio",
   "screen.cobblebash_screen.simulator.confirm_enter": "Entrar neste desafio agora?",

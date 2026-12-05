@@ -1,0 +1,102 @@
+{
+ "charta_casino": {
+  "message.charta_casino.durak.takes": "Pegou as cartas!",
+  "button.charta_casino.durak.take": "Pegar"
+ },
+ "cobbledex-rei-emi-jei": {
+  "cobbledex-rei-emi-jei.tooltip.spawn_count": "%d local(is) de aparição",
+  "cobbledex-rei-emi-jei.obtainment.use": "Uso: %s"
+ },
+ "cobblemon": {
+  "cobblemon.species.munchlax-snowman.desc": "Munchlax come avidamente neve e frutas congeladas, moldando o corpo em um boneco de neve redondo e brincalhão. Ele rola ladeira abaixo para juntar mais neve e fica maior quanto mais brinca.",
+  "cobblemon.ability.honeygather.desc": "O Pokémon pode coletar Honey depois de uma batalha.",
+  "cobblemon.ability.pickup.desc": "O Pokémon pode pegar um item que outro Pokémon usou na batalha. Também pode encontrar itens fora de batalha.",
+  "cobblemon.battle.fail.grassknot": "%1$s balançou a cabeça. Parece que não consegue usar este golpe...",
+  "cobblemon.ui.pasture.recall_all": "Chamar todos de volta",
+  "item.cobblemon.masterpiece_teacup.tooltip": "Evolui Poltchageist Artisan em Sinistcha Masterpiece",
+  "cobblemon.species.meowth.desc": "Meowth recolhe as garras afiadas nas patas para andar furtivamente sem deixar pegadas que o denunciem. Por algum motivo, este Pokémon adora moedas brilhantes que reluzem com a luz.",
+  "advancements.cobblemon.cook_poke_snack.description": "Asse um Poké Snack, um bolo delicioso que pode atrair certos Pokémon de acordo com as Berries usadas"
+ },
+ "cobblemon_battle_tower": {
+  "battletower.error.failed_party": "Não foi possível acessar sua equipe Pokémon!"
+ },
+ "cobblemon_dreamweaving_prism_ball": {
+  "item.cobblemon_dreamweaving_prism_ball.dreamweaving_prism_ball.tooltip": "Uma Poké Ball que sempre captura Pokémon selvagens. Incontáveis mundos se refratam dentro do prisma, e os Pokémon capturados com uma Dreamweaving Prism Ball se tornam Shiny com todos os seis IVs no máximo."
+ },
+ "cobblemon_picnic": {
+  "gui.cobblemon_picnic.alpha_tooltip": "Cesta Alpha: cada Pokémon tem %s de chance de ser Alpha, mas só %s dos seus %s aparecem.",
+  "message.cobblemon_picnic.rerolled": "Piquenique! %s Pokémon selvagens sumiram e %s novos apareceram.",
+  "message.cobblemon_picnic.reroll_nowhere": "%s Pokémon selvagens sumiram, mas não havia lugar por perto para novos aparecerem."
+ },
+ "cobblemonintegrations": {
+  "cobblemonintegrations.jei.evo_items.use_move": "Use %s %s vezes"
+ },
+ "cobblemonminigames": {
+  "text.cobblemonminigames.voltorb_flip.retire_confirm": "Pegar %1$s Arcade Coins e encerrar esta rodada?",
+  "text.cobblemonminigames.pinball.goal.meowth": "Acerte o Meowth e depois pegue as joias. Faça 20 pontos."
+ },
+ "cobblemontrialsedition": {
+  "sounds.cobblemontrialsedition.cobblemon_trial_spawner_ambient_ominous": "Gritos de Unown do Trial Spawner sinistro do Cobblemon",
+  "sounds.cobblemontrialsedition.cobblemon_trial_spawner_ambient": "Chiados de rádio do Trial Spawner do Cobblemon"
+ },
+ "cobblenav": {
+  "gui.cobblenav.menu.location.screen": "A tela de localização mostra todos os Pokémon que podem aparecer na sua área, separados por grupos de raridade. As dicas que surgem ao passar o mouse sobre um Pokémon mostram informações mais detalhadas e as condições que afetaram a chance de aparição no seu caso.",
+  "gui.cobblenav.menu.location.bucket_checkbox": "A caixa de seleção embaixo define se a chance de sortear um grupo de raridade entra no cálculo. Marcada, mostra sua chance real de aparição. Desmarcada, mostra a chance de um Pokémon aparecer quando aquele grupo específico é sorteado.",
+  "gui.cobblenav.notification.newly_catalogued": "Aparições catalogadas recentemente: %s",
+  "gui.cobblenav.notification.catalogue_updated": "O catálogo de aparições foi atualizado com %s"
+ },
+ "cobblesafari": {
+  "gui.cobblesafari.auspiciouspokeball_gold.title": "Poké Ball Auspiciosa Dourada",
+  "gui.cobblesafari.rotomphone.chat.task.gather.title": "Coletar itens",
+  "gui.cobblesafari.rotomphone.gts.error.no_matching_pokemon": "Nenhum Pokémon correspondente na equipe ou no PC",
+  "gui.cobblesafari.rotomphone.gts.error.inventory_full": "A equipe e o PC estão cheios",
+  "gui.cobblesafari.warpride.tutorial.page4": "Use [%1$s] e [%2$s] para virar no corredor do warp.",
+  "cobblesafari.dungeon.teleport.exit.failsafe": "Pokémon selvagens destruíram o portal; você foi teleportado para o ponto de spawn.",
+  "cobblesafari.ban.item_banned": "Este item não pode ser usado nesta dimensão.",
+  "cobblesafari.ban.fishing_banned": "Duvido que eu consiga pescar alguma coisa aqui...",
+  "cobblesafari.ban.liquid_breaking_banned": "Não é possível coletar líquidos nesta dimensão.",
+  "cobblesafari.ban.parkour_banned": "Este item não pode ser usado nesta dimensão.",
+  "cobblesafari.rotomphone.no_rotom": "Você precisa de um Rotom na sua equipe!",
+  "cobblemon.mark.cobblesafari.safari.desc": "A marca de um Pokémon capturado no Safari.",
+  "stat.cobblesafari.pokemon_caught_safari": "Pokémon capturados no Safari",
+  "advancements.cobblesafari.rookie_catcher.title": "Caçador Novato do Safari",
+  "advancements.cobblesafari.seasoned_catcher.title": "Caçador Experiente do Safari",
+  "advancements.cobblesafari.safari_champion.title": "Caçador Campeão do Safari",
+  "advancements.cobblesafari.safari_legend.title": "Caçador Lendário do Safari",
+  "advancements.cobblesafari.safari_mythic.title": "Caçador Mítico do Safari",
+  "advancements.cobblesafari.party_popper.title": "Estraga-Prazeres",
+  "cobblesafari.dimensional_objectives.task.task_loot_shining_item": "Pegue %1$s itens brilhantes"
+ },
+ "cobbreeding": {
+  "cobbreeding.msg.neuter_button.pokemon_not_found": "O Pokémon não foi encontrado na equipe. O status de reprodução dele pode estar dessincronizado com o servidor."
+ },
+ "ezactions": {
+  "ezactions.gui.keybind_picker.use": "Usar"
+ },
+ "horizoncobblemonitems": {
+  "item.horizoncobblemonitems.poryphone2.tooltip": "Adiciona à equipe do jogador o modelo de Pokémon na mão secundária"
+ },
+ "legendarymonuments": {
+  "item.legendarymonuments.sacred_ash.drop": "Você coletou as cinzas do Pokémon e recebeu uma bolsa de Sacred Ash"
+ },
+ "lmcn": {
+  "lmcn.msg.particles_collected": "%s/%s partículas de %s coletadas",
+  "lmcn.msg.the_cat_out_bag": "O gato saiu do saco",
+  "lmcn.msg.the_tablet_ruin": "Tablets of Ruin",
+  "lmcn.msg.the_unicorn's_out_bag": "O unicórnio saiu do saco",
+  "lmcn.msg.then_let_catch": "Então deixe-me capturar você.",
+  "lmcn.msg.you_have_collected_all_footprints": "Você coletou todas as %s pegadas! ",
+  "lmcn.msg.you_have_collected_all_particles": "Você coletou todas as %s partículas! ",
+  "lmcn.msg.the_beads_ruin": "Beads of Ruin",
+  "lmcn.msg.the_sword_ruin": "Sword of Ruin",
+  "lmcn.msg.the_vessel_ruin": "Vessel of Ruin"
+ },
+ "mega_showdown": {
+  "tooltip.mega_showdown.reassembly_unit.tooltip": "§7A Reassembly Unit pode montar um Zygarde usando as Cells e os Cores do Zygarde Cube",
+  "advancement.mega_showdown.ash_pikachu.description": "Use 10,000,000 Volt Thunderbolt com Pikachu",
+  "advancement.mega_showdown.rotom_form_change.description": "Use qualquer Rotom Appliance no Rotom",
+  "advancement.mega_showdown.craft_mega_stones.title": "Temos que pegar... no estilo Mega!",
+  "advancement.mega_showdown.craft_mega_bracelets.description": "Colete todas as variantes de Mega Acessórios",
+  "message.mega_showdown.machine_being_used": "A máquina está em uso no momento"
+ }
+}

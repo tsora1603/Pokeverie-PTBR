@@ -1,10 +1,10 @@
 {
   "cobbreeding.msg.egg_hatch.fail": "Não eclodiu o ovo de Pokémon.",
   "cobbreeding.msg.neuter_button.not_ot": "Só o treinador original pode fazer isso.",
-  "cobbreeding.msg.neuter_button.pokemon_not_found": "O Pokémon não foi encontrado na festa. Seu status de reprodução pode ser dessincronizado com o servidor.",
+  "cobbreeding.msg.neuter_button.pokemon_not_found": "O Pokémon não foi encontrado na equipe. O status de reprodução dele pode estar dessincronizado com o servidor.",
   "cobbreeding.msg.pasture_button.tooltip": "Alternar a reprodução",
-  "cobbreeding.msg.add_pasture.fail": "Não foi possível activar este pasto.",
-  "cobbreeding.msg.add_pasture.too_many_pastures": "Demasiados pastos são activados para ti.",
+  "cobbreeding.msg.add_pasture.fail": "Não foi possível ativar este pasto.",
+  "cobbreeding.msg.add_pasture.too_many_pastures": "Você já tem pastos ativados demais.",
   "cobbreeding.msg.decrypt.success": "Dados do ovo descriptografados com sucesso",
   "cobbreeding.msg.decrypt.fail": "Não foi possível descodificar os dados dos ovos",
   "cobbreeding.msg.command.info": "Cobreeding (%1$s) está instalado!",
@@ -32,7 +32,7 @@
   "cobbreeding.config_screen.core.shiny.method.masuda": "Método “Masuda”",
   "cobbreeding.config_screen.core.shiny.method.masuda.tip": "Aplicado quando os treinadores originais (OT) de ambos os pais Pokémon são diferentes.",
   "cobbreeding.config_screen.core.shiny.method.crystal": "Método “Cristal”",
-  "cobbreeding.config_screen.core.shiny.method.crystal.tip": "Aplicado uma vez por pai Shiny Pokémon.",
+  "cobbreeding.config_screen.core.shiny.method.crystal.tip": "Aplicado uma vez para cada Pokémon pai Shiny.",
   "cobbreeding.config_screen.core.shiny.method.always": "Método “Sempre”",
   "cobbreeding.config_screen.core.shiny.method.always.tip": "Sempre aplicado.",
   "cobbreeding.config_screen.core.hidden_abilities": "Capacidades ocultas aleatórias",
@@ -50,7 +50,7 @@
   "cobbreeding.config_screen.extra.hoppers.tip": "Permite que os saltadores retirem ovos dos inventários de blocos de pasto.",
   "cobbreeding.config_screen.extra.encryption": "Criptografia de ovos",
   "cobbreeding.config_screen.extra.encryption.tip": "Ativa a encriptação do conteúdo do ovo para impedir o acesso à informação.",
-  "cobbreeding.config_screen.extra.encryption.tip2": "Desactivar se estiver a usar mods que leram o conteúdo do ovo para mostrar mais informações. (apenas para o modo de jogador único)",
+  "cobbreeding.config_screen.extra.encryption.tip2": "Desative se estiver usando mods que leem o conteúdo do ovo para mostrar mais informações. (apenas no modo um jogador)",
   "cobbreeding.config_screen.extra.ditto_ditto": "Ditto + Ditto Mecânica de reprodução",
   "cobbreeding.config_screen.extra.ditto_ditto.random_egg": "Ditto + Ditto criação de ovos aleatórios",
   "cobbreeding.config_screen.extra.ditto_ditto.random_egg.tip": "Os ovos aleatórios não carregam quaisquer dados de espécies ou formulários e são, em vez disso, resolvidos quando os ovos eclodem.",
@@ -64,5 +64,5 @@
   "cobbreeding.config_screen.extra.ditto_ditto.allow_undiscovered.tip": "Permite que ovos aleatórios entrem em Pokémon do grupo de ovos não descobertos (que não são lendários/míticos, paradoxos ou ultra bestas).",
   "cobbreeding.config_screen.extra.compat": "Configurações de patches de compatibilidade",
   "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations": "Cobblemon Variações de tamanho",
-  "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations.tip": "Ativa ou desactiva o patch de compatibilidade."
+  "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations.tip": "Ativa ou desativa o patch de compatibilidade."
 }

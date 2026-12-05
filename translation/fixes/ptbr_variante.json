@@ -1,0 +1,136 @@
+{
+"cobblebadges": {
+"badge_effect.cobblebadges.elytra_flight": "Ativar voo de Elytra",
+"badge_effect.cobblebadges.ignite_on_attack": "Incendeia alvos por %s segundos ao atacar"
+},
+"cobblebash": {
+"cobblebash.dialogue.bug.boss.line_1": "Cada pequena brecha vira um enxame. Mostre que você consegue sobreviver a um.",
+"cobblebash.dialogue.bug.trainer_2.line_1": "Asas pequenas, instintos afiados. Vamos ver se você consegue acompanhar.",
+"cobblebash.dialogue.dark.boss.line_1": "Chega de avisos. Dê um passo à frente e traga sua coragem junto.",
+"cobblebash.dialogue.dragon.trainer_1.line_1": "O ginásio Dragon começa aqui. Mostre a coragem por trás do seu rugido.",
+"cobblebash.dialogue.electric.boss.line_1": "Quero ver se a sua faísca sobrevive a uma tempestade.",
+"cobblebash.dialogue.fighting.boss.line_1": "Chega de conversa. Mostre a força por trás do seu treino.",
+"cobblebash.dialogue.fighting.trainer_1.line_1": "O ginásio Fighting começa aqui. Mostre seu primeiro golpe.",
+"cobblebash.dialogue.fighting.trainer_2.line_1": "Firme os pés. Se a sua postura quebrar, sua equipe também quebra.",
+"cobblebash.dialogue.flying.boss.line_1": "Venha me encontrar na beira do céu e prove que não vai cair.",
+"cobblebash.dialogue.ghost.trainer_1.line_1": "O ginásio Ghost começa aqui. Não deixe o silêncio enganar você.",
+"cobblebash.dialogue.poison.boss.line_1": "Aguente o veneno, leia o padrão e talvez você ganhe a insígnia.",
+"cobblebash.dialogue.psychic.trainer_2.line_1": "Se eu sei sua jogada antes de você fazê-la, ela ainda é sua?",
+"cobblebash.dialogue.rock.boss.line_1": "Se a sua equipe aguentar isto, a insígnia é sua.",
+"cobblebash.dialogue.steel.boss.line_1": "Forjei esta equipe para desafiantes como você.",
+"cobblebash.dialogue.fire.boss.line_1": "Se a sua determinação arder limpa, você pode sair daqui com a minha insígnia.",
+"cobblebash.dialogue.electric.trainer_1.line_1": "O ginásio Electric começa aqui. Basta uma faísca.",
+"cobblebash.dialogue.flying.trainer_1.line_1": "O ginásio Flying começa aqui. Fiquem firmes quando o vento subir.",
+"cobblebash.dialogue.ice.trainer_1.line_1": "O ginásio Ice começa aqui. Mantenha a calma ou vai rachar.",
+"cobblebash.dialogue.water.trainer_1.line_1": "O ginásio Water começa aqui. Flua com a batalha ou seja levado pela correnteza.",
+"cobblebash.dialogue.elite4_water_steel.boss.line_1": "O aço se curva nas profundezas. A maré, não.",
+"cobblebash.dialogue.steel.trainer_2.line_1": "O aço não tem pressa. O aço espera o golpe perfeito."
+},
+"cobblebash_screen": {"screen.cobblebash_screen.simulator.active": "Desafio ativo"},
+"cobbledollars_villagers_overhaul_rca": {"gui.cobbledollars_villagers_overhaul_rca.trade_give": "Dar..."},
+"cobblemon-battle-extras": {"confirm.cobblemon-battle-extras.forfeit.message": "Desistir faz você perder a batalha. Tem certeza?"},
+"cobblemon": {
+"cobblemon.battle.weather.deltastream.upkeep": "Os ventos fortes continuam protegendo os Pokémon do tipo Flying!",
+"cobblemon.battle.activate.terashell": "%1$s fez a carapaça brilhar! Ela está distorcendo as vantagens de tipo!",
+"cobblemon.move.gmaxvolcalith.desc": "Um ataque do tipo Rock usado pelo Coalossal Gigantamax. Este golpe continua causando dano aos adversários por quatro turnos.",
+"cobblemon.move.gmaxwildfire.desc": "Um ataque do tipo Fire usado pelo Charizard Gigantamax. Este golpe continua causando dano aos adversários por quatro turnos.",
+"cobblemon.species.cosmoem.desc": "À medida que absorve luz, Cosmoem continua crescendo. Sua casca dourada é surpreendentemente sólida."
+},
+"mega_showdown": {
+"cobblemon.battle.weather.deltastream.upkeep": "Os ventos fortes continuam protegendo os Pokémon do tipo Flying!",
+"cobblemon.battle.activate.terashell": "%1$s fez a carapaça brilhar! Ela está distorcendo as vantagens de tipo!",
+"message.mega_showdown.zygarde_missing": "Coloque seu Zygarde no cubo",
+"message.mega_showdown.gmax_not_possible": "Seu Pokémon não pode mais usar Gigantamax",
+"message.mega_showdown.gmax_possible": "Seu Pokémon agora pode usar Gigantamax",
+"message.mega_showdown.dmax_level_cap": "Seu Pokémon está no nível máximo de Dynamax",
+"advancement.mega_showdown.obtained_rotom_appliance.description": "Rotom, conheça seu novo emprego!",
+"advancement.mega_showdown.rotom_form_change.title": "Rotom, conheça seu novo emprego!",
+"message.mega_showdown.same_tera": "Seu Pokémon já tem este Tera Type"
+},
+"cobblemon_battle_tower": {
+"battletower.task.lock_team_first.title": "Registro na Torre",
+"battletower.task.start_run_first.description": "Comece sua primeira sequência na Torre de Batalha.",
+"battletower.command.runcooldown.disabled": "O tempo de espera entre sequências está desativado (0 segundos)",
+"battletower.command.runcooldown.set_disabled": "Tempo de espera entre sequências desativado"
+},
+"cobblemon_party_extras": {"screen.cobblemon_party_extras.team_analyzer.suggestions.balanced": "Sua equipe parece bem equilibrada!"},
+"cobblemon_picnic": {
+"message.cobblemon_picnic.slimeball_caught": "Seu Pokémon pegou a bola de slime! (+amizade)",
+"message.cobblemon_picnic.slimeball_none": "Você precisa de uma bola de slime para brincar.",
+"message.cobblemon_picnic.fetch_returned": "Seu Pokémon trouxe a bola de volta!"
+},
+"cobblemonexpall": {"message.cobblemonexpall.ev_sharing.disabled": "Compartilhamento de EVs desativado"},
+"cobblemonminigames": {
+"text.cobblemonminigames.command.givecoins.no_space.no_coin_case": "Você não pôde receber %1$s Arcade Coins porque seu inventário está cheio. Você precisa de um Coin Case. Nenhuma moeda foi entregue.",
+"text.cobblemonminigames.keybinds_reloaded_success": "Atalhos recarregados! As mudanças já estão ativas.",
+"text.cobblemonminigames.client_config_reloaded_success": "Configurações do cliente recarregadas! As mudanças já estão ativas.",
+"text.cobblemonminigames.voltorb_flip.no_coins.1": "Você não tem o suficiente.",
+"text.cobblemonminigames.blackjack.no_coins.1": "Você não tem o suficiente.",
+"text.cobblemonminigames.blackjack.message.turn": "Sua vez.",
+"text.cobblemonminigames.blackjack.message.win": "Você venceu! Paga %1$s",
+"text.cobblemonminigames.gacha.disabled": "Esta máquina de gacha está desativada.",
+"text.cobblemonminigames.command.open.failed": "Não foi possível abrir %1$s. Pode estar desativado ou indisponível."
+},
+"cobblenav": {
+"gui.cobblenav.client_config.option.enable_blur_effect": "Ativar efeito de desfoque",
+"gui.cobblenav.client_config.option.enable_display_of_names_on_radar": "Mostrar nomes no radar",
+"gui.cobblenav.client_config.option.enable_item_shaking": "Ativar tremor do item"
+},
+"cobblesafari": {
+"gui.cobblesafari.basepc.status_active": "Ativo",
+"gui.cobblesafari.basepc.activate": "Ativar",
+"gui.cobblesafari.basepc.deactivate": "Desativar",
+"gui.cobblesafari.rotomphone.gts.confirmation": "Tem certeza?",
+"gui.cobblesafari.rotomphone.gts.nomatch": "Você não tem um Pokémon que corresponda a esta oferta.",
+"gui.cobblesafari.rotomphone.gts.error.offer_own": "Você não pode negociar com a sua própria oferta.",
+"gui.cobblesafari.rotomphone.gts.error.not_owner": "Esta oferta não é sua.",
+"gui.cobblesafari.warpride.tutorial.page6": "Você precisa de energia para voar por um Ultra Wormhole.",
+"cobblesafari.teleport_pad.broken": "Algo está bloqueando o teletransportador.",
+"cobblesafari.teleporter.no_time": "Você não tem mais tempo de Safari hoje. Volte em %s",
+"cobblesafari.dungeon.error.no_time_remaining": "Você já esgotou seu tempo nesta masmorra.",
+"cobblesafari.dungeon.returned_after_disconnect": "Sua masmorra fechou enquanto você estava fora: você foi trazido de volta.",
+"cobblesafari.chat.cyrus.s1.a1": "Não sei quem você é nem o que fez, mas as coisas se acalmaram.",
+"cobblesafari.chat.hayley.rep.unique.phione.b17": "Enquanto isso, não vou incomodar você com missões diárias enquanto ainda estiver trabalhando nisso.",
+"cobblesafari.chat.hayley.rep.unique.phione.a3": "Enviei a oferta de troca no GTS; como sempre, só você pode vê-la.",
+"cobblesafari.reset.grace.started": "O Safari está reiniciando! Você será retirado em %s. Termine o que está fazendo.",
+"cobblesafari.reset.entry_denied": "O Safari está reiniciando no momento. Tente novamente em %s.",
+"cobblesafari.waila.basepc.status_active": "Ativo (%s)",
+"cobblesafari.dungeon_donut.not_hoopa": "Seu Pokémon não parece interessado neste donut... Que tal tentar dar para o Hoopa?",
+"cobblesafari.rotomphone.block_busy": "Outra pessoa já está usando este telefone!",
+"cobblesafari.wormhole.panic_warning": "O tempo da sua masmorra está acabando: o portal está desabando!",
+"cobblesafari.wormhole.refused.in_battle": "Você não pode entrar em um Ultra Wormhole agora.",
+"cobblesafari.obstacle.no_pokemon": "Envie um dos seus Pokémon aqui perto para liberar isto.",
+"cobblesafari.obstacle.no_move.boulder": "Seu Pokémon não conhece um golpe que quebre esta rocha. Qualquer golpe do tipo Fighting, Steel ou Ground serve.",
+"cobblesafari.obstacle.no_move.brambles": "Seu Pokémon não conhece um golpe que limpe estes espinheiros. Qualquer golpe do tipo Fire ou Flying serve.",
+"cobblesafari.obstacle.no_move.sludge": "Seu Pokémon não conhece um golpe que limpe esta lama. Qualquer golpe do tipo Water serve.",
+"cobblesafari.obstacle.no_move.shardcluster": "Seu Pokémon precisa de um golpe de ataque.",
+"tooltip.cobblesafari.recon_armor.line2": "Com o traje completo, dá um impulso durante o Warp Dive."
+},
+"cobbreeding": {
+"cobbreeding.msg.add_pasture.fail": "Não foi possível ativar este pasto.",
+"cobbreeding.msg.add_pasture.too_many_pastures": "Você já tem pastos ativados demais.",
+"cobbreeding.config_screen.extra.encryption.tip2": "Desative se estiver usando mods que leem o conteúdo do ovo para mostrar mais informações. (apenas no modo um jogador)",
+"cobbreeding.config_screen.extra.compat.cobblemonSizeVariations.tip": "Ativa ou desativa o patch de compatibilidade."
+},
+"ezactions": {"ezactions.gui.bundle.enable_keybind": "Ativar atalho"},
+"fightorflight": {"item.fightorflight.pokestaff.move.failed.busy": "[ %s ] está usando um golpe. Você não pode trocar o golpe dele agora."},
+"lmcn": {
+"lmcn.msg.a_mighty_wind_whips_around": "Um vento poderoso sopra ao seu redor! ",
+"lmcn.msg.if_wish_command_power_face_battle": "Se quer comandar o meu poder, enfrente-me em batalha.",
+"lmcn.msg.oh_already_carry_shaderoot_carrot": "Ah... você já carrega uma Shaderoot Carrot.",
+"lmcn.msg.then_come_human_prove_worth": "Então venha, humano. Prove o seu valor.",
+"lmcn.msg.this_arc_phone_upgrade_disabled_server": "Esta melhoria do Arc Phone está desativada pelo servidor.",
+"lmcn.msg.this_area_protected_sanctuary_block_cannot_break": "Esta área é protegida por um Sanctuary Block. Você não pode quebrar blocos aqui.",
+"lmcn.msg.what_need": "Do que você precisa?",
+"lmcn.msg.you_did_victory_has_meaning_earned": "Conseguiu. E a vitória tem significado quando é conquistada.",
+"lmcn.msg.you_don't_have_any_galar_particles": "Você não tem nenhuma Galar Particle.",
+"lmcn.msg.you_know_name_perhaps_legend_has_fully": "Você sabe o meu nome? Então talvez a minha lenda não tenha desaparecido por completo.",
+"lmcn.msg.you_need_cosmic_catalyst_collect_cosmic_dust": "Você precisa de um Cosmic Catalyst para coletar esta poeira cósmica.",
+"lmcn.msg.you_need_empty_jar_capture_soul": "Você precisa de um pote vazio para capturar esta alma."
+},
+"mine_chat": {
+"text.mine_chat.recent_disabled": "Mensagens recentes desativadas",
+"text.mine_chat.network_picture_disabled": "O recebimento de imagens pela rede está desativado no arquivo de configuração. As mudanças valem depois de entrar no mundo de novo."
+},
+"structure_rewind_watch": {"tooltip.structure_rewind_watch.inhibitor_tick": "Ativo enquanto marca o tempo; verifica a cada segundo. À prova de explosões e imóvel por pistões."}
+}
