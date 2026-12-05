@@ -50,6 +50,7 @@
   "create.gui.stock_keeper.jei_sync.sync_from_stock_keeper.description": "Buscas no Administrador de Estoque serão espelhadas pelo visualizador de receitas",
   "create.gui.threshold_switch.pulley_y_level": "%1$sy",
   "create.item_attributes.astralsorcery_perk_gem": "%1$s tem um atributo de benefício",
+  "create.item_attributes.blastable": "É fundível no alto-forno",
   "create.item_attributes.max_enchanted.inverted": "Não está encantado no nível máximo",
   "create.keyinfo.alt_modifier": "Modificador Alt",
   "create.keyinfo.ctrl_modifier": "Modificador Ctrl",

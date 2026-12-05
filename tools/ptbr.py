@@ -311,7 +311,7 @@ STYLE_RULES = [
     (r'Reanima', None, 'use Reviver (Revive)'),
     (r'M[áa]quinas? (?:Oculta|Técnica)', None, 'TM/HM ficam em inglês'),
     (r'\b(?:MT|DT)s?\b', r'\bMT\b', 'TM/TR ficam em inglês'),
-    (r'Mega[ -]Evolu', None, 'use Megaevolução / megaevoluir'),
+    (r'Mega[ -]Evol', None, 'use Megaevolução / megaevoluir'),
     (r'Z-Crystal', None, 'use Cristal Z'),
     (r'Golpes? Z\b', None, 'use Z-Move'),
     (r'(?<![<\w])stats?\b', None, 'use atributos (stats)'),
