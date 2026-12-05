@@ -1,8 +1,8 @@
-"""Monta o ZIP de instalação sem recompilar o complemento PT-BR.
+"""Monta o ZIP de instalação de uma versão que só altera textos.
 
-Faz o mesmo que `ptbr.py export`, mas reaproveita da release anterior o
-complemento (.jar), que só é aceito se o código, os guias e o datapack que ele
-embute não mudaram. Se mudaram, use `ptbr.py export`.
+Parte do ZIP de instalação da release anterior e troca apenas o manifest.json
+e o resource pack de tradução. Antes, confere que todo o resto do ZIP anterior
+continua igual ao repositório; se algo mais mudou, use `ptbr.py export`.
 
     python3 tools/release_zip.py ZIP_ANTERIOR COMPLEMENTO.jar SAIDA.zip
 
@@ -22,6 +22,7 @@ import ptbr  # noqa: E402
 from build_launcher_addon import ADDON_NAME, ADDON_VERSION  # noqa: E402
 
 ROOT = Path(ptbr.ROOT)
+RESOURCE_PACK = 'overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip'
 DATA_PACK = 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip'
 LFS_HEADER = b'version https://git-lfs.github.com/spec/v1'
 
@@ -70,44 +71,65 @@ def check_addon(addon_path):
 def main(base_path, addon_path, out_path):
     check_addon(addon_path)
     manifest = ptbr.export_manifest(ROOT)
-    files = sorted(p for p in (ROOT / 'overrides').rglob('*')
-                   if p.is_file() and p.relative_to(ROOT).as_posix() != DATA_PACK)
+    resource_pack = (ROOT / RESOURCE_PACK).read_bytes()
 
-    with zipfile.ZipFile(base_path) as base, zipfile.ZipFile(out_path, 'w', zipfile.ZIP_DEFLATED) as out:
-        base_names = set(base.namelist())
+    with zipfile.ZipFile(base_path) as base:
+        entries = [i for i in base.infolist() if not i.is_dir()]
+        names = {i.filename for i in entries}
+
+        expected = {'manifest.json', 'modlist.html', f'overrides/mods/{ADDON_NAME}'}
+        for full in (ROOT / 'overrides').rglob('*'):
+            rel = full.relative_to(ROOT).as_posix()
+            if full.is_file() and rel != DATA_PACK:
+                expected.add(rel)
+        if names != expected:
+            fail(f'lista de arquivos diferente da release anterior: {sorted(names ^ expected)[:10]}')
+
+        old_manifest = json.loads(base.read('manifest.json'))
+        if {**old_manifest, 'version': manifest['version']} != manifest:
+            fail('manifest.json mudou além da versão; gere o ZIP com ptbr.py export')
+        if base.read('modlist.html') != (ROOT / 'modlist.html').read_bytes():
+            fail('modlist.html mudou; gere o ZIP com ptbr.py export')
         if base.read(f'overrides/mods/{ADDON_NAME}') != Path(addon_path).read_bytes():
             fail('o complemento informado não é o mesmo do ZIP anterior')
-        out.writestr('manifest.json', json.dumps(manifest, ensure_ascii=False, indent=2))
-        out.write(ROOT / 'modlist.html', 'modlist.html')
-        for full in files:
-            name = full.relative_to(ROOT).as_posix()
-            oid = lfs_oid(full.read_bytes()[:200])
-            if not oid:
-                out.write(full, name)
-                continue
-            # Arquivo do Git LFS sem conteúdo no checkout: vem do ZIP anterior.
-            if name not in base_names:
-                fail(f'{name} está no LFS e não existe no ZIP anterior')
-            digest = hashlib.sha256()
-            with base.open(name) as src, out.open(name, 'w') as dst:
-                for chunk in iter(lambda: src.read(1 << 20), b''):
-                    digest.update(chunk)
-                    dst.write(chunk)
-            if digest.hexdigest() != oid:
-                fail(f'{name}: o arquivo do ZIP anterior não corresponde ao ponteiro LFS')
-        out.write(addon_path, f'overrides/mods/{ADDON_NAME}')
 
-    with zipfile.ZipFile(out_path) as new, zipfile.ZipFile(base_path) as base:
-        bad = new.testzip()
+        changed = []
+        for info in entries:
+            name = info.filename
+            if not name.startswith('overrides/') or name.startswith('overrides/mods/'):
+                continue
+            local = (ROOT / name).read_bytes()
+            oid = lfs_oid(local)
+            if oid:
+                with base.open(info) as f:
+                    digest = hashlib.sha256()
+                    for chunk in iter(lambda: f.read(1 << 20), b''):
+                        digest.update(chunk)
+                if digest.hexdigest() != oid:
+                    fail(f'{name}: o arquivo LFS mudou desde a release anterior')
+            elif base.read(name) != local:
+                changed.append(name)
+        if changed != [RESOURCE_PACK] and changed:
+            fail(f'arquivos alterados além do resource pack: {[c for c in changed if c != RESOURCE_PACK]}')
+
+        with zipfile.ZipFile(out_path, 'w', zipfile.ZIP_DEFLATED) as out:
+            for info in entries:
+                name = info.filename
+                if name == 'manifest.json':
+                    out.writestr(info, json.dumps(manifest, ensure_ascii=False, indent=2))
+                elif name == RESOURCE_PACK:
+                    out.writestr(info, resource_pack)
+                else:
+                    with base.open(info) as src, out.open(info, 'w') as dst:
+                        for chunk in iter(lambda: src.read(1 << 20), b''):
+                            dst.write(chunk)
+
+    with zipfile.ZipFile(out_path) as check:
+        bad = check.testzip()
         if bad:
             fail(f'ZIP gerado corrompido em {bad}')
-        old = {i.filename: i.CRC for i in base.infolist() if not i.is_dir()}
-        cur = {i.filename: i.CRC for i in new.infolist()}
-    print(f'{out_path}: versão {manifest["version"]}')
-    for label, names in (('adicionados', sorted(cur.keys() - old.keys())),
-                         ('removidos', sorted(old.keys() - cur.keys())),
-                         ('alterados', sorted(n for n in cur.keys() & old.keys() if cur[n] != old[n]))):
-        print(f'  {label} ({len(names)}):', *names, sep='\n    ')
+    print(f'{out_path}: versão {manifest["version"]}, alterados: manifest.json'
+          + (f', {RESOURCE_PACK}' if changed else ''))
 
 
 if __name__ == '__main__':
