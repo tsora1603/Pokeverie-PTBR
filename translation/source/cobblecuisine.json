@@ -1,0 +1,266 @@
+{
+  "effect.cobblecuisine.normal_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Normal type."
+  },
+  "effect.cobblecuisine.fire_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Fire type."
+  },
+  "effect.cobblecuisine.water_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Water type."
+  },
+  "effect.cobblecuisine.grass_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Grass type."
+  },
+  "effect.cobblecuisine.electric_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Electric type."
+  },
+  "effect.cobblecuisine.ice_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Ice type."
+  },
+  "effect.cobblecuisine.fighting_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Fighting type."
+  },
+  "effect.cobblecuisine.poison_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Poison type."
+  },
+  "effect.cobblecuisine.ground_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Ground type."
+  },
+  "effect.cobblecuisine.flying_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Flying type."
+  },
+  "effect.cobblecuisine.psychic_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Psychic type."
+  },
+  "effect.cobblecuisine.bug_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Bug type."
+  },
+  "effect.cobblecuisine.rock_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Rock type."
+  },
+  "effect.cobblecuisine.ghost_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Ghost type."
+  },
+  "effect.cobblecuisine.dragon_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Dragon type."
+  },
+  "effect.cobblecuisine.dark_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Dark type."
+  },
+  "effect.cobblecuisine.steel_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Steel type."
+  },
+  "effect.cobblecuisine.fairy_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be Fairy type."
+  },
+  "effect.cobblecuisine.tera_normal_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Normal."
+  },
+  "effect.cobblecuisine.tera_fire_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Fire."
+  },
+  "effect.cobblecuisine.tera_water_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Water."
+  },
+  "effect.cobblecuisine.tera_grass_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Grass."
+  },
+  "effect.cobblecuisine.tera_electric_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Electric."
+  },
+  "effect.cobblecuisine.tera_ice_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Ice."
+  },
+  "effect.cobblecuisine.tera_fighting_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Fighting."
+  },
+  "effect.cobblecuisine.tera_poison_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Poison."
+  },
+  "effect.cobblecuisine.tera_ground_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Ground."
+  },
+  "effect.cobblecuisine.tera_flying_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Flying."
+  },
+  "effect.cobblecuisine.tera_psychic_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Psychic."
+  },
+  "effect.cobblecuisine.tera_bug_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Bug."
+  },
+  "effect.cobblecuisine.tera_rock_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Rock."
+  },
+  "effect.cobblecuisine.tera_ghost_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Ghost."
+  },
+  "effect.cobblecuisine.tera_dragon_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Dragon."
+  },
+  "effect.cobblecuisine.tera_dark_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Dark."
+  },
+  "effect.cobblecuisine.tera_steel_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Steel."
+  },
+  "effect.cobblecuisine.tera_fairy_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Fairy."
+  },
+  "effect.cobblecuisine.nature_adamant_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Adamant."
+  },
+  "effect.cobblecuisine.nature_bashful_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Bashful."
+  },
+  "effect.cobblecuisine.nature_bold_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Bold."
+  },
+  "effect.cobblecuisine.nature_brave_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Brave."
+  },
+  "effect.cobblecuisine.nature_calm_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Calm."
+  },
+  "effect.cobblecuisine.nature_careful_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Careful."
+  },
+  "effect.cobblecuisine.nature_docile_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Docile."
+  },
+  "effect.cobblecuisine.nature_gentle_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Gentle."
+  },
+  "effect.cobblecuisine.nature_hardy_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Hardy."
+  },
+  "effect.cobblecuisine.nature_hasty_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Hasty."
+  },
+  "effect.cobblecuisine.nature_impish_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Impish."
+  },
+  "effect.cobblecuisine.nature_jolly_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Jolly."
+  },
+  "effect.cobblecuisine.nature_lax_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Lax."
+  },
+  "effect.cobblecuisine.nature_lonely_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Lonely."
+  },
+  "effect.cobblecuisine.nature_mild_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Mild."
+  },
+  "effect.cobblecuisine.nature_modest_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Modest."
+  },
+  "effect.cobblecuisine.nature_naive_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Naive."
+  },
+  "effect.cobblecuisine.nature_naughty_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Naughty."
+  },
+  "effect.cobblecuisine.nature_quiet_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Quiet."
+  },
+  "effect.cobblecuisine.nature_quirky_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Quirky."
+  },
+  "effect.cobblecuisine.nature_rash_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Rash."
+  },
+  "effect.cobblecuisine.nature_relaxed_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Relaxed."
+  },
+  "effect.cobblecuisine.nature_sassy_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Sassy."
+  },
+  "effect.cobblecuisine.nature_serious_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Serious."
+  },
+  "effect.cobblecuisine.nature_timid_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Nature be Timid."
+  },
+  "effect.cobblecuisine.tera_stellar_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Tera type be Stellar."
+  },
+  "effect.cobblecuisine.atkyieldspawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be species that when defeated give EVs for Attack."
+  },
+  "effect.cobblecuisine.defyieldspawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be species that when defeated give EVs for Defense."
+  },
+  "effect.cobblecuisine.hpyieldspawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be species that when defeated give EVs for HP."
+  },
+  "effect.cobblecuisine.iv_modify.description": {
+    "en": "Pokémon that spawn around you are more likely to have higher IVs overall."
+  },
+  "effect.cobblecuisine.spayieldspawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be species that when defeated give EVs for Special Attack."
+  },
+  "effect.cobblecuisine.spdyieldspawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be species that when defeated give EVs for Special Defense."
+  },
+  "effect.cobblecuisine.speyieldspawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be species that when defeated give EVs for Speed."
+  },
+  "effect.cobblecuisine.dubious_spawn.description": {
+    "en": "Pokémon are less likely to spawn around you overall."
+  },
+  "effect.cobblecuisine.exp_boost.description": {
+    "en": "Your Pokémon gain more EXP from battling."
+  },
+  "effect.cobblecuisine.hidden_ability.description": {
+    "en": "Pokémon that spawn around you are more likely to have their Hidden Ability."
+  },
+  "effect.cobblecuisine.catch_boost.description": {
+    "en": "Your Pokémon Catch Rate is increased."
+  },
+  "effect.cobblecuisine.giant_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be on the larger side for their species."
+  },
+  "effect.cobblecuisine.tiny_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to be on the tinier side for their species."
+  },
+  "effect.cobblecuisine.shinyspawn.description": {
+    "en": "Pokémon that spawn around you are slightly more likely to be Shiny."
+  },
+  "effect.cobblecuisine.amorphous_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Amorphous\"."
+  },
+  "effect.cobblecuisine.bug_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Bug\"."
+  },
+  "effect.cobblecuisine.dragon_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Dragon\"."
+  },
+  "effect.cobblecuisine.fairy_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Fairy\"."
+  },
+  "effect.cobblecuisine.flying_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Flying\"."
+  },
+  "effect.cobblecuisine.grass_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Grass\"."
+  },
+  "effect.cobblecuisine.humanlike_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Humanlike\"."
+  },
+  "effect.cobblecuisine.mineral_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Mineral\"."
+  },
+  "effect.cobblecuisine.monster_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Monster\"."
+  },
+  "effect.cobblecuisine.undiscovered_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Undiscovered\"."
+  },
+  "effect.cobblecuisine.water1_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Water 1\"."
+  },
+  "effect.cobblecuisine.water23_eg_spawn.description": {
+    "en": "Pokémon that spawn around you are more likely to belong to the egg group \"Water 2\" or \"Water 3\"."
+  }
+}

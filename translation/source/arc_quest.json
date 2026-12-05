@@ -1010,6 +1010,195 @@
   "arc_quest.hud.trade.trade_data": {
     "en": "Trade details [A]"
   },
+  "arc_quest.jei.amount": {
+    "en": "Quantity: %s"
+  },
+  "arc_quest.jei.category.gacha": {
+    "en": "ArcQ Prize Pools"
+  },
+  "arc_quest.jei.category.guide": {
+    "en": "ArcQ Guides"
+  },
+  "arc_quest.jei.category.quest_requirement": {
+    "en": "ArcQ Quest Requirements"
+  },
+  "arc_quest.jei.category.quest_reward": {
+    "en": "ArcQ Quest Rewards"
+  },
+  "arc_quest.jei.category.trade": {
+    "en": "ArcQ Trading"
+  },
+  "arc_quest.jei.consumed": {
+    "en": "Consumed when this action is performed"
+  },
+  "arc_quest.jei.cooldown_after_quota": {
+    "en": "Cooldown starts only when the quota is exhausted."
+  },
+  "arc_quest.jei.cooldown_day": {
+    "en": "Cooldown: until the next game day"
+  },
+  "arc_quest.jei.cooldown_remaining_game": {
+    "en": "Ready in %s game seconds"
+  },
+  "arc_quest.jei.cooldown_remaining_real": {
+    "en": "Ready in %s s"
+  },
+  "arc_quest.jei.cooldown_seconds": {
+    "en": "Cooldown: %s s"
+  },
+  "arc_quest.jei.cooldown_tick": {
+    "en": "Cooldown: game-day reset tick %s"
+  },
+  "arc_quest.jei.cost_detail": {
+    "en": "Cost: %s"
+  },
+  "arc_quest.jei.empty_tag": {
+    "en": "No matching items in the current tags"
+  },
+  "arc_quest.jei.gacha_alternative": {
+    "en": "One possible result per draw; other catalog outcomes are alternatives, not additional rewards."
+  },
+  "arc_quest.jei.gacha_next_chance": {
+    "en": "Current chance: ≈%s%%"
+  },
+  "arc_quest.jei.gacha_no_cooldown_quota_reset": {
+    "en": "Uses do not recover automatically"
+  },
+  "arc_quest.jei.gacha_no_outcome": {
+    "en": "No available rewards"
+  },
+  "arc_quest.jei.gacha_offer_once": {
+    "en": "If selected, the reward offer runs once with its own quantities."
+  },
+  "arc_quest.jei.gacha_ordinary_chance": {
+    "en": "Normal chance: ≈%s%%"
+  },
+  "arc_quest.jei.gacha_pity_active": {
+    "en": "Next draw: guaranteed pool"
+  },
+  "arc_quest.jei.gacha_pity_counter": {
+    "en": "Pity: %s / %s"
+  },
+  "arc_quest.jei.gacha_pity_early_reset": {
+    "en": "An ordinary result of the configured pity rarity resets the pity counter."
+  },
+  "arc_quest.jei.gacha_pity_reset": {
+    "en": "A triggered pity result resets the counter after the paid draw is recorded."
+  },
+  "arc_quest.jei.gacha_quantity": {
+    "en": "Quantity: %s–%s"
+  },
+  "arc_quest.jei.gacha_rarity": {
+    "en": "Rarity: %s"
+  },
+  "arc_quest.jei.gacha_snapshot": {
+    "en": "Server-calculated snapshot. Draw events and later state changes can change the final probabilities."
+  },
+  "arc_quest.jei.gacha_source": {
+    "en": "Prize pool: %s"
+  },
+  "arc_quest.jei.gacha_weights": {
+    "en": "Base weight: %s; current server weight: %s"
+  },
+  "arc_quest.jei.guide.page": {
+    "en": "Page %s of %s"
+  },
+  "arc_quest.jei.guide.subject": {
+    "en": "Guide subject — this entry does not produce or consume items"
+  },
+  "arc_quest.jei.inputs": {
+    "en": "Inputs / requirements"
+  },
+  "arc_quest.jei.limit_remaining": {
+    "en": "Remaining uses: %s / %s"
+  },
+  "arc_quest.jei.nbt": {
+    "en": "Configured item data is shown; matching follows the original action"
+  },
+  "arc_quest.jei.not_consumed": {
+    "en": "Requirement or subject; not consumed by viewing"
+  },
+  "arc_quest.jei.open_source": {
+    "en": "Open source page"
+  },
+  "arc_quest.jei.outputs": {
+    "en": "Outputs"
+  },
+  "arc_quest.jei.qualification_met": {
+    "en": "Additional conditions: met"
+  },
+  "arc_quest.jei.qualification_unmet": {
+    "en": "Conditions not met"
+  },
+  "arc_quest.jei.quest.branch": {
+    "en": "Reached branch only; phase conditions and choices still apply"
+  },
+  "arc_quest.jei.quest.chapter_shop": {
+    "en": "Chapter shop: %s"
+  },
+  "arc_quest.jei.quest.claimed": {
+    "en": "Already claimed"
+  },
+  "arc_quest.jei.quest.completion_reward": {
+    "en": "Quest completion reward"
+  },
+  "arc_quest.jei.quest.grant_mode": {
+    "en": "Grant mode: %s"
+  },
+  "arc_quest.jei.quest.milestone": {
+    "en": "Collection reward"
+  },
+  "arc_quest.jei.quest.npc": {
+    "en": "Associated NPC: %s"
+  },
+  "arc_quest.jei.quest.optional": {
+    "en": "Optional objective"
+  },
+  "arc_quest.jei.quest.phase": {
+    "en": "Phase: %s"
+  },
+  "arc_quest.jei.quest.phase_reward": {
+    "en": "Phase completion reward"
+  },
+  "arc_quest.jei.quest.phase_shop": {
+    "en": "Phase shop: %s"
+  },
+  "arc_quest.jei.quest.prerequisites": {
+    "en": "Quest prerequisites apply; see the quest journal"
+  },
+  "arc_quest.jei.quest.source": {
+    "en": "Quest: %s"
+  },
+  "arc_quest.jei.quest.transaction": {
+    "en": "Progress, submission and rewards are validated by the server"
+  },
+  "arc_quest.jei.quest.unlocked": {
+    "en": "Reward unlocked"
+  },
+  "arc_quest.jei.random_output": {
+    "en": "Possible outcome of a random draw, not a guaranteed crafting output."
+  },
+  "arc_quest.jei.readonly_payment": {
+    "en": "Read-only snapshot. Payment, eligibility and events are checked again by the server."
+  },
+  "arc_quest.jei.refreshing": {
+    "en": "Updating available sources…"
+  },
+  "arc_quest.jei.reset_due": {
+    "en": "A due reset will be applied when the shop validates the next action."
+  },
+  "arc_quest.jei.reward_detail": {
+    "en": "Reward: %s"
+  },
+  "arc_quest.jei.shop_source": {
+    "en": "Shop: %s"
+  },
+  "arc_quest.jei.state_unavailable": {
+    "en": "Currently unavailable because of conditions, quota, or cooldown."
+  },
+  "arc_quest.jei.sync_failed": {
+    "en": "ArcQ JEI data could not be read; retrying shortly."
+  },
   "arc_quest.marker.epic_prologue.nearest_tree": {
     "en": "Nearest Tree"
   },
@@ -3244,6 +3433,60 @@
   },
   "arc_quest.hud.journal.quest_group": {
     "en": "QUEST GROUP"
+  },
+  "arc_quest.jei.costs": {
+    "en": "Cost"
+  },
+  "arc_quest.jei.goods": {
+    "en": "Goods"
+  },
+  "arc_quest.jei.draw_costs": {
+    "en": "Cost per draw"
+  },
+  "arc_quest.jei.possible_rewards": {
+    "en": "Possible rewards"
+  },
+  "arc_quest.jei.requirements": {
+    "en": "Required items"
+  },
+  "arc_quest.jei.rewards": {
+    "en": "Rewards"
+  },
+  "arc_quest.jei.related_items": {
+    "en": "Related items"
+  },
+  "arc_quest.jei.read_guide": {
+    "en": "Read guide"
+  },
+  "arc_quest.jei.view_quest": {
+    "en": "View quest"
+  },
+  "arc_quest.jei.exact_data": {
+    "en": "Matching item data required"
+  },
+  "arc_quest.jei.submitted": {
+    "en": "Consumed on submission"
+  },
+  "arc_quest.jei.missing_items": {
+    "en": "No matching items: %s"
+  },
+  "arc_quest.jei.cooldown_time": {
+    "en": "Cooldown: until %s in game"
+  },
+  "arc_quest.jei.cooldown_after_limit": {
+    "en": "After all uses: %s"
+  },
+  "arc_quest.jei.quest.discovery_reward": {
+    "en": "Discovery reward"
+  },
+  "arc_quest.jei.quest.research_reward": {
+    "en": "Research reward"
+  },
+  "arc_quest.jei.quest.investigation_reward": {
+    "en": "Investigation reward"
+  },
+  "arc_quest.jei.quest.outcome_reward": {
+    "en": "Result reward: %s"
   },
   "arc_quest.gacha.rarity.common": {
     "en": "Common"

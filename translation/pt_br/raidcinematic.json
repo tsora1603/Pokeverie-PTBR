@@ -1,0 +1,12 @@
+{
+  "screen.raidcinematic.team.title": "Preparar Raid",
+  "screen.raidcinematic.team.boss_label": "BOSS RAID",
+  "screen.raidcinematic.team.tiers": "CATEGORIAS",
+  "screen.raidcinematic.team.select": "Escolha sua equipe",
+  "screen.raidcinematic.team.rules.party": "Até %s Pokémon",
+  "screen.raidcinematic.team.rules.lives": "%s desmaio permitido",
+  "screen.raidcinematic.team.rules.lives_shared": "%s desmaios (compartilhados)",
+  "screen.raidcinematic.team.players": "%s/%s jogadores",
+  "screen.raidcinematic.team.start": "Início Raid",
+  "screen.raidcinematic.team.leave": "Sair"
+}

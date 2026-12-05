@@ -49,10 +49,10 @@ The Run & Bun AI release JAR matches the Modrinth SHA-512. Its internal NeoForge
 | `berrypouch-interface.zip` | MIT. den1s64. Pack metadata credits VinnyStalck and JoallBlue130. [Project](https://modrinth.com/resourcepack/cobblemon-interface-berry-pouch). |
 | `EeveelutionsReimagined.zip` | CC-BY-NC-4.0. SK4N. See `LICENSE.txt` in the ZIP. [Project](https://modrinth.com/resourcepack/eeveelutions-reimagined). |
 | `PokeverieSoundtrack.zip` | Pokestir authorized use of the arrangements in Pokéverie and Cobblemon Rumble with attribution. Track credits, source links, and the permission screenshot are in the ZIP. [Artist](https://pokestir.com/). |
-| `Z神+【Zygarde】.zip` | ARR. Author-authorized for Pokéverie. [Author](https://space.bilibili.com/23342266). |
-| `铁武者+【ironvaliant】.zip` | ARR. Author-authorized for Pokéverie. [Author](https://space.bilibili.com/23342266). |
-| `[K][晓辈ai改]RCT Trainers+ [1.6] v2.1.zip` | Author-authorized for Pokéverie. Local edit of phoenixforest’s RCT Trainers+ v2.1. [Upstream project](https://www.curseforge.com/minecraft/texture-packs/rct-trainer-textures-plus). |
-| `[L][晓辈ai改]马了个马自制路线npc补充.zip` | Author-authorized for Pokéverie. See `Disclaimer and Credits.txt` in the ZIP for the individual skin creators. |
+| `Zygarde Model and Effects.zip` | ARR. Author-authorized for Pokéverie. [Author](https://space.bilibili.com/23342266). |
+| `Iron Valiant Model and Effects.zip` | ARR. Author-authorized for Pokéverie. [Author](https://space.bilibili.com/23342266). |
+| `[K] RCT Trainers+ [1.6] v2.1.zip` | Author-authorized for Pokéverie. Local edit of phoenixforest’s RCT Trainers+ v2.1. [Upstream project](https://www.curseforge.com/minecraft/texture-packs/rct-trainer-textures-plus). |
+| `[L] Custom RCT Route NPCs.zip` | Author-authorized for Pokéverie. See `Disclaimer and Credits.txt` in the ZIP for the individual skin creators. |
 
 ## Global data packs and combined packs
 
@@ -60,7 +60,7 @@ The Run & Bun AI release JAR matches the Modrinth SHA-512. Its internal NeoForge
 | --- | --- |
 | `global_packs/both/MissingMon_v3.6.1 [Floral Awakening ]-fix.zip` | Local fixed variant of MissingMons by RedRiibon. Redistribution terms for this variant are unverified. [Upstream project](https://www.curseforge.com/minecraft/data-packs/official-missingmons-cobblemon). |
 | `global_packs/both/StylesUponStyles.v.1.5.zip` | CC-BY-NC-SA-4.0 per [Modrinth](https://modrinth.com/datapack/styles-upon-styles). See the packaged README for credits. |
-| `global_packs/both/【浣熊】终极解放(自带骑乘，固拉多会飞).zip` | ARR. Author-authorized for Pokéverie. [Author](https://space.bilibili.com/23342266). |
+| `global_packs/both/Ultimate Unleashed.zip` | ARR. Author-authorized for Pokéverie. [Author](https://space.bilibili.com/23342266). |
 | `global_packs/datapacks/Cobblemon Sniffer Archaeology v1.1.zip` | MIT. Instrafe. [Project](https://modrinth.com/mod/cobblemon-sniffer-archaeology). |
 | `global_packs/datapacks/CobblemonRaidDenDesigns-0.5_RELEASE.zip` | CC-BY-NC-ND-4.0. TertiXOfficial. [Project](https://modrinth.com/datapack/cobblemonraiddens-typedesigns). |
 | `global_packs/datapacks/MythicalExploration1.1.zip` | MPL-2.0. oreocrimson. [Project](https://modrinth.com/mod/cobblemon-mythical-exploration). |

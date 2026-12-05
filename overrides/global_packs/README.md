@@ -8,6 +8,8 @@ When players import Pokeverie through the CurseForge app, CurseForge-hosted rele
 
 The audited Pokeverie 1.0.0 export duplicated several managed downloads under `overrides/global_packs/`. **Manifest** below means the exact upstream file is already listed for download. **Manifest entry pending** means the CurseForge file is currently supplied only through the old override and still needs a manifest entry for managed import. Where a row describes a local patch, the manifest downloads the named upstream file separately.
 
+[Cobblemon Cafe 5.0](https://modrinth.com/datapack/cobble-caf-forms/version/SM2gUSAQ) by rinkablu1 is All Rights Reserved. The DLC loader downloads the author's ZIP directly from Modrinth on first launch and installs it as `both/cobble-caf-forms-5.0.0.zip`.
+
 ## `both/` — client resources and server data
 
 | Local archive | Source, license, and installation |
@@ -21,7 +23,7 @@ The audited Pokeverie 1.0.0 export duplicated several managed downloads under `o
 | `StylesUponStyles.v.1.5.zip` | [Styles Upon Styles 1.5](https://modrinth.com/datapack/styles-upon-styles/version/GmEDUt5z). Modrinth lists [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The author also requests permission for use in packs or servers and lists additional conditions on the project page. See `README.txt` for artist credits. Override. |
 | `cobble_cats.zip` | Raspix's [CobbleCats](https://www.curseforge.com/minecraft/texture-packs/cobble-cats/files/6141005). MIT per CurseForge. **Manifest**. |
 | `cobblemon_letsgo_partners 1.1.zip` | Nanakusan's [Cobblemon: Let's Go! Partners 1.1](https://www.curseforge.com/minecraft/data-packs/cobblemon-lets-go-partners/files/8518503). GPLv3 per CurseForge. **Manifest**. |
-| `【浣熊】终极解放(自带骑乘，固拉多会飞).zip` | Ultimate Unleashed pack by [浣熊](https://space.bilibili.com/23342266). ARR. The Pokeverie permission record identifies it as authorized for this modpack. Override. |
+| `Ultimate Unleashed.zip` | Ultimate Unleashed pack by [浣熊](https://space.bilibili.com/23342266). ARR. The Pokeverie permission record identifies it as authorized for this modpack. Override. |
 
 ## `datapacks/` — server data
 
@@ -42,8 +44,8 @@ The audited Pokeverie 1.0.0 export duplicated several managed downloads under `o
 | `Aeos Dunkers Resourcepack 1.7.zip` | Dogtorbloo's [Aeos Dunkers Skin Collection client resource pack](https://www.curseforge.com/minecraft/data-packs/aeos-dunkers-skin-collection/files/8451198). ARR. The local archive matches the published client file. **Manifest entry pending** (`1613808 / 8451198`). |
 | `EeveelutionsReimagined.zip` | SK4N's [Eeveelutions Reimagined 1.3](https://modrinth.com/resourcepack/eeveelutions-reimagined/version/1IKSorXZ). [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) per Modrinth and the bundled `LICENSE.txt`. Override. |
 | `PokeverieSoundtrack.zip` | [Pokestir](https://pokestir.com/) authorized use of the arrangements in Pokeverie and Cobblemon Rumble with attribution. Track credits, source links, and the permission screenshot are in the archive. Override. |
-| `Z神+【Zygarde】.zip` | Model by D德Jun_斯 and effects by [浣熊](https://space.bilibili.com/23342266). ARR. The Pokeverie permission record identifies it as authorized for this modpack. Override. |
-| `[K][晓辈ai改]RCT Trainers+ [1.6] v2.1.zip` | Local edit of phoenixforest's [Radical Cobblemon Trainer Textures Plus](https://www.curseforge.com/minecraft/texture-packs/rct-trainer-textures-plus) v2.1. The upstream project lists LGPLv3. The Pokeverie permission record identifies the edit as authorized. The manifest downloads [upstream v2.2](https://www.curseforge.com/minecraft/texture-packs/rct-trainer-textures-plus/files/8642626) separately. The edited ZIP is an override. |
-| `[L][晓辈ai改]马了个马自制路线npc补充.zip` | NPC skins for custom trainer routes. The Pokeverie permission record identifies the collection as authorized. See the bundled `Disclaimer and Credits.txt` for individual artists. Individual skin terms were not independently verified. Override. |
+| `Zygarde Model and Effects.zip` | Model by D德Jun_斯 and effects by [浣熊](https://space.bilibili.com/23342266). ARR. The Pokeverie permission record identifies it as authorized for this modpack. Override. |
+| `[K] RCT Trainers+ [1.6] v2.1.zip` | Local edit of phoenixforest's [Radical Cobblemon Trainer Textures Plus](https://www.curseforge.com/minecraft/texture-packs/rct-trainer-textures-plus) v2.1. The upstream project lists LGPLv3. The Pokeverie permission record identifies the edit as authorized. The manifest downloads [upstream v2.2](https://www.curseforge.com/minecraft/texture-packs/rct-trainer-textures-plus/files/8642626) separately. The edited ZIP is an override. |
+| `[L] Custom RCT Route NPCs.zip` | NPC skins for custom trainer routes. The Pokeverie permission record identifies the collection as authorized. See the bundled `Disclaimer and Credits.txt` for individual artists. Individual skin terms were not independently verified. Override. |
 | `berrypouch-interface.zip` | Local adaptation of den1s64's [Cobblemon Interface [Berry Pouch] 1.0](https://modrinth.com/resourcepack/cobblemon-interface-berry-pouch/version/3sIA5lLq), which Modrinth lists as MIT. The local archive has different interface assets and credits VinnyStalck and JoallBlue130 in `pack.mcmeta`. The terms for the additional assets were not independently verified. Override. |
-| `铁武者+【ironvaliant】.zip` | Model by D德Jun_斯 and effects by [浣熊](https://space.bilibili.com/23342266). ARR. The Pokeverie permission record identifies it as authorized for this modpack. Override. |
+| `Iron Valiant Model and Effects.zip` | Model by D德Jun_斯 and effects by [浣熊](https://space.bilibili.com/23342266). ARR. The Pokeverie permission record identifies it as authorized for this modpack. Override. |

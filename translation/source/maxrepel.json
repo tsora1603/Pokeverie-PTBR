@@ -1,4 +1,13 @@
 {
+  "effect.maxrepel.repel.description": {
+    "en": "Prevents wild Pokémon from spawning nearby."
+  },
+  "effect.maxrepel.super_repel.description": {
+    "en": "Prevents wild Pokémon from spawning nearby."
+  },
+  "effect.maxrepel.max_repel.description": {
+    "en": "Prevents wild Pokémon from spawning nearby."
+  },
   "item.maxrepel.repel.tooltip": {
     "en": "An item that drives away wild Pokémon so you won't encounter them for a short time."
   },

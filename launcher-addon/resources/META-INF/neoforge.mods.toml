@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "pokeverie_ptbr"
+version = "1.0.1"
+displayName = "Pokéverie PT-BR"
+description = 'Loads the Pokéverie localization resources on startup.'
+
+[[mixins]]
+config = "pokeverie_ptbr.mixins.json"
+
+[[dependencies.pokeverie_ptbr]]
+modId = "pokeverie"
+type = "required"
+versionRange = "[1.0.0]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pokeverie_ptbr]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.268]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pokeverie_ptbr]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

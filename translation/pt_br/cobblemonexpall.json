@@ -1,0 +1,9 @@
+{
+  "accessories.slot.exp_all": "Exp. Tudo",
+  "item.cobblemonexpall.exp_all.desc": "Quando equipedo pelo treinador, compartilha a experiência de batalha e os valores de esforço com membros do partido elegíveis.",
+  "curios.identifier.exp_all": "Exp. Tudo",
+  "message.cobblemonexpall.exp_sharing.enabled": "Compartilhamento da EXP habilitado",
+  "message.cobblemonexpall.exp_sharing.disabled": "Compartilhamento de EXP desabilitado",
+  "message.cobblemonexpall.ev_sharing.enabled": "EV compartilhamento habilitado",
+  "message.cobblemonexpall.ev_sharing.disabled": "EV partilha desactivada"
+}

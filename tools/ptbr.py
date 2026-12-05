@@ -8,18 +8,22 @@ Subcomandos:
   status                progresso por namespace
   next NS [-n N]        gera lote de strings não traduzidas (.cache/batch/NS.tsv)
   apply NS ARQ          aplica lote traduzido (linhas "id<TAB>texto")
-  validate [NS]         confere placeholders/formatação
-  build                 gera resource pack e datapack em overrides/
+  validate [NS] [--complete] confere formatação e, opcionalmente, cobertura
+  build [--resource-only] gera resource pack e, por padrão, o datapack em overrides/
+  export                 gera o ZIP de instalação com tradução automática
 
 Os textos usam \\n literal para quebras de linha dentro dos lotes TSV.
 """
 import argparse, io, json, os, re, sys, zipfile, hashlib, subprocess, urllib.parse
 from collections import OrderedDict, defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.cache')
 TR = os.path.join(ROOT, 'translation')
+PACK_VERSION = '1.0.2'
 CJK = re.compile(r'[\u3400-\u9fff]')
 
 
@@ -281,17 +285,25 @@ def check_ns(ns, src, dst, only=None):
             continue
         s = src[k]
         base = s['en'] if s['en'] and not CJK.search(s['en']) else s.get('zh', '')
+        if not t.strip():
+            probs.append(f'{k}: tradução vazia')
         if CJK.search(t):
             probs.append(f'{k}: contém chinês')
         a, b = placeholders(base), placeholders(t)
         if a != b:
             probs.append(f'{k}: placeholders {a} != {b}')
+        if any(base.count(newline) != t.count(newline) for newline in ('\n', r'\n')):
+            probs.append(f'{k}: quebras de linha alteradas')
     return probs
 
 
 def cmd_validate(a):
     total = 0
-    for f in sorted(os.listdir(os.path.join(TR, 'pt_br'))):
+    pending = 0
+    files = set(os.listdir(os.path.join(TR, 'pt_br')))
+    if a.complete:
+        files.update(os.listdir(os.path.join(TR, 'source')))
+    for f in sorted(files):
         ns = f[:-5]
         if a.ns and ns != a.ns:
             continue
@@ -300,8 +312,15 @@ def cmd_validate(a):
         total += len(probs)
         for pr in probs:
             print(f'[{ns}] {pr}')
+        if a.complete:
+            missing = len(src.keys() - dst.keys())
+            pending += missing
+            if missing:
+                print(f'[{ns}] {missing} textos pendentes')
     print('alertas:', total)
-    return 1 if total and a.strict else 0
+    if a.complete:
+        print('pendentes:', pending)
+    return 1 if pending or (total and a.strict) else 0
 
 
 def cmd_status(a):
@@ -353,7 +372,8 @@ def cmd_build(a):
     readme = os.path.join(ROOT, 'translation', 'PACK_README.txt')
     if os.path.exists(readme):
         files['LEIA-ME.txt'] = open(readme, encoding='utf-8').read()
-    count = 0
+    emitted = {}
+    language_files = defaultdict(dict)
     for f in sorted(os.listdir(os.path.join(TR, 'pt_br'))):
         ns = f[:-5]
         dst = jload(os.path.join(TR, 'pt_br', f))
@@ -361,13 +381,31 @@ def cmd_build(a):
             continue
         target = meta.get('lang_namespace', {}).get(ns, ns.lstrip('_') if not ns.startswith('_') else 'pokeverie_ptbr')
         path = f'assets/{target}/lang/en_us.json'
-        prev = json.loads(files[path]) if path in files else {}
-        prev.update(dst)
-        files[path] = json.dumps(prev, ensure_ascii=False, indent=1)
-        count += len(dst)
+        for key, value in dst.items():
+            if key in emitted:
+                old_ns, old_value = emitted[key]
+                if old_value != value:
+                    raise SystemExit(f'Traduções conflitantes para {key}: {old_ns} e {ns}')
+                continue
+            emitted[key] = (ns, value)
+            language_files[path][key] = value
+    for path, entries in language_files.items():
+        files[path] = json.dumps(entries, ensure_ascii=False, indent=1)
+    resources = os.path.join(TR, 'resources')
+    for base, _, filenames in os.walk(resources):
+        for filename in filenames:
+            full = os.path.join(base, filename)
+            path = os.path.relpath(full, resources).replace(os.sep, '/')
+            if path in files:
+                raise SystemExit(f'Recurso estático conflita com arquivo gerado: {path}')
+            with open(full, encoding='utf-8') as resource:
+                files[path] = resource.read()
     out = os.path.join(ROOT, 'overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip')
     zip_dir({k: v.encode('utf-8') for k, v in files.items()}, out)
-    print(f'resource pack: {count} textos -> {os.path.relpath(out, ROOT)}')
+    print(f'resource pack: {len(emitted)} textos -> {os.path.relpath(out, ROOT)}')
+
+    if a.resource_only:
+        return
 
     # datapack com nomes dos treinadores RCT
     trp = os.path.join(TR, 'pt_br', '_rct_trainers.json')
@@ -402,21 +440,56 @@ def cmd_build(a):
 
 
 def cmd_export(a):
-    """Gera dist/Pokeverie-PTBR-<versão>.zip, importável no CurseForge (manifest + overrides)."""
-    cmd_build(a)
+    """Gera o ZIP de instalação, com o complemento carregado pelo NeoForge."""
+    if __package__:
+        from .build_launcher_addon import ADDON_NAME, NEOFORGE, build_files
+    else:
+        from build_launcher_addon import ADDON_NAME, NEOFORGE, build_files
+
     man = jload(os.path.join(ROOT, 'manifest.json'))
+    if not any(loader['id'] == f'neoforge-{NEOFORGE}' for loader in man['minecraft']['modLoaders']):
+        raise SystemExit('Atualize o complemento PT-BR para o NeoForge do manifest.json.')
+    cmd_build(a)
+    root = Path(ROOT)
+    cache = Path(CACHE) / 'import-and-play'
+    data_pack = root / 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip'
+    addon = build_files(root, cache, data_pack)
+    # These archives already load from global_packs, including the modpack's MissingMon fix.
+    # Prism would request a second download for each and place it under mods/.
+    bundled = {
+        6141005: 'both/cobble_cats.zip',
+        7050635: 'both/Poké Costume 3.1.1 [Overtime!].zip',
+        7253016: 'both/PathToLegends-1.1.1-release.zip',
+        7561731: 'both/MissingMon_v3.6.1 [Floral Awakening ]-fix.zip',
+        7609364: 'both/CobblemonMoreCosmetics Release v1.1.1-1.21.x.zip',
+        7714806: 'datapacks/BotanyPots - Cobblemon Integrations.zip',
+        8451198: 'resourcepacks/Aeos Dunkers Resourcepack 1.7.zip',
+        8518503: 'both/cobblemon_letsgo_partners 1.1.zip',
+        8520550: 'datapacks/GenerousDrops-LegendaryMonuments.zip',
+        9503863: 'both/CCCwLegends1.8.4.zip',
+        9876293: 'both/Cobblemon-Biome-Expanded-Spawns-6.4.3.zip',
+    }
+    global_packs = root / 'overrides/global_packs'
+    man['files'] = [file for file in man['files']
+                    if file['fileID'] not in bundled
+                    or not (global_packs / bundled[file['fileID']]).is_file()]
     man['name'] = 'Pokéverie PT-BR'
-    man['version'] = str(man.get('version', '1.0.0')) + '-ptbr'
-    os.makedirs(os.path.join(ROOT, 'dist'), exist_ok=True)
-    out = os.path.join(ROOT, 'dist', f"Pokeverie-PTBR-{man['version']}.zip")
-    with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
-        z.writestr('manifest.json', json.dumps(man, ensure_ascii=False, indent=2))
-        if os.path.exists(os.path.join(ROOT, 'modlist.html')):
-            z.write(os.path.join(ROOT, 'modlist.html'), 'modlist.html')
-        for base, _, fs in os.walk(os.path.join(ROOT, 'overrides')):
-            for fn in fs:
-                full = os.path.join(base, fn)
-                z.write(full, os.path.relpath(full, ROOT).replace(os.sep, '/'))
+    man['version'] = f'{PACK_VERSION}-ptbr'
+    out = root / 'dist' / f"Pokeverie-PTBR-{man['version']}.zip"
+    out.parent.mkdir(exist_ok=True)
+    with TemporaryDirectory(dir=out.parent) as temporary:
+        addon_jar = Path(temporary) / ADDON_NAME
+        zip_dir(addon, addon_jar)
+        pending = Path(temporary) / out.name
+        with zipfile.ZipFile(pending, 'w', zipfile.ZIP_DEFLATED) as z:
+            z.writestr('manifest.json', json.dumps(man, ensure_ascii=False, indent=2))
+            if (root / 'modlist.html').is_file():
+                z.write(root / 'modlist.html', 'modlist.html')
+            for full in sorted((root / 'overrides').rglob('*')):
+                if full.is_file() and full != data_pack:
+                    z.write(full, full.relative_to(root).as_posix())
+            z.write(addon_jar, f'overrides/mods/{ADDON_NAME}')
+        pending.replace(out)
     print(f'modpack: {os.path.relpath(out, ROOT)} ({os.path.getsize(out) // 1048576} MB)')
 
 
@@ -431,8 +504,11 @@ def main():
     p.add_argument('--prefix'); p.add_argument('--zh', action='store_true'); p.add_argument('-q', '--quiet', action='store_true')
     p = sp.add_parser('apply'); p.add_argument('ns'); p.add_argument('file')
     p = sp.add_parser('validate'); p.add_argument('ns', nargs='?'); p.add_argument('--strict', action='store_true')
-    sp.add_parser('build')
-    sp.add_parser('export')
+    p.add_argument('--complete', action='store_true', help='falha se houver chaves sem tradução')
+    p = sp.add_parser('build')
+    p.add_argument('--resource-only', action='store_true',
+                   help='gera só o resource pack com as traduções locais, sem cache de mods')
+    sp.add_parser('export').set_defaults(resource_only=False)
     a = ap.parse_args()
     sys.exit(globals()['cmd_' + a.cmd](a) or 0)
 

@@ -1,5 +1,5 @@
 {
-  "_doc": "Regras de escopo. 'include'/'exclude' são regex aplicadas à chave. 'global_exclude' vale para todos. Nomes de moves, habilidades, natures, tipos, status, itens, blocos e espécies ficam em inglês; descrições de moves e habilidades são traduzidas. Textos da Pokédex (species.*.desc) ficam para uma fase futura.",
+  "_doc": "Escopo do RPG em English (US). Traduza história, missões, a Pokédex e interfaces úteis para jogar. Preserve nomes de moves, natures, itens, espécies e formas. Os menus gerais, comandos administrativos, nomes de blocos, legendas de sons e atalhos do Minecraft ficam em inglês.",
   "global_exclude": [
     "^key\\.",
     "^tag\\.",
@@ -18,20 +18,21 @@
     "^cobblemon\\.ability\\.[^.]+$",
     "^cobblemon\\.nature\\.",
     "^cobblemon\\.type\\.",
-    "^cobblemon\\.species\\.",
+    "^cobblemon\\.species\\.(?![^.]+\\.desc$)",
     "^cobblemon\\.stat\\.[^.]+\\.name$",
     "^stat\\.cobblemon\\.",
     "^cobblemon\\.egg_group\\.",
     "^cobblemon\\.ui\\.pokedex\\.info\\.form\\.",
     "^cobblemon\\.(command|commands)\\.",
     "^commands?\\.",
-    "^effect\\.",
+    "^effect\\.(?![^.]+\\.[^.]+\\.description$)",
     "^enchantment\\.",
     "^attribute\\.",
     "^biome\\.",
     "^subtitles?\\.",
     "^cobblemon\\.subtitle\\.",
-    "^entity\\.minecraft\\."
+    "^(?:item|block|entity|effect|enchantment|attribute|biome|container|advancements)\\.minecraft\\.",
+    "^gamerule\\."
   ],
   "namespaces": {
     "pokeverie": {
@@ -40,8 +41,7 @@
     "arc_quest": {
       "priority": 1,
       "exclude": [
-        "^arc_quest\\.command\\.",
-        "^arc_quest\\.jei\\."
+        "^arc_quest\\.command\\."
       ]
     },
     "arc_quest_pokemon_style": {
@@ -69,9 +69,11 @@
       "priority": 1
     },
     "cobblemon_smartphone": {
+      "_doc": "O rótulo do atalho de estruturas é definido pelo Pokéverie Core para indicar a Explorer's Compass.",
       "priority": 1,
       "exclude": [
-        "\\.ae2_"
+        "\\.ae2_",
+        "^cobblemon_smartphone\\.action\\.structure_compass$"
       ]
     },
     "cobblemon": {
@@ -81,11 +83,10 @@
         "^cobblemon\\.habitat\\.",
         "^cobblemon\\.fossil\\.",
         "^cobblemon\\.entity\\.",
-        "^cobblemon\\.mark\\.[^.]+\\.title$",
-        "^tooltip\\.zamega",
         "^item\\.zamega",
-        "^ccc\\.",
-        "^item\\.decs1"
+        "^item\\.decs1",
+        "^cobblemon\\.ui\\.edit\\.",
+        "^cobblemon\\.ui\\.entity\\.behaviour_editor(?:\\.|$)"
       ]
     },
     "mega_showdown": {
@@ -220,6 +221,31 @@
     },
     "msd_special_move_fix": {
       "priority": 3
+    },
+    "cobbledex-rei-emi-jei": {
+      "priority": 2,
+      "exclude": [
+        "^cobbledex-rei-emi-jei\\.(?:cmd|nature|egg_group|structure)\\.",
+        "^cobbledex-rei-emi-jei\\.biome\\.(?!altar_only$)"
+      ]
+    },
+    "cobblerods": {
+      "priority": 2
+    },
+    "asymmetricbattles": {
+      "priority": 2,
+      "exclude": [
+        "^asymmetricbattles\\.mod\\."
+      ]
+    },
+    "cobblemon_move_filter": {
+      "priority": 2
+    },
+    "virtualloot": {
+      "priority": 2,
+      "include": [
+        "^virtualloot\\.msg\\."
+      ]
     }
   },
   "lang_namespace": {

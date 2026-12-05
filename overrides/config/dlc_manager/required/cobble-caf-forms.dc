@@ -1,0 +1,13 @@
+[download]
+modrinth_projectid = "469QXqgC"
+modrinth_versionid = "SM2gUSAQ"
+directUrl = ["https://cdn.modrinth.com/data/469QXqgC/versions/SM2gUSAQ/CobbleCafe%20%5B1.7%5D.zip"]
+priority = ["modrinth", "directUrl"]
+
+[basic]
+identifier = "cobble-caf-forms"
+source = "cobble-caf-forms-5.0.0.zip"
+target = "global_packs/both"
+file_name = "cobble-caf-forms-5.0.0.zip"
+appliedTarget = "global_packs/both"
+RedirectUrl = "https://modrinth.com/datapack/cobble-caf-forms/version/SM2gUSAQ"
