@@ -56,7 +56,7 @@
 | Lapilaz City | Cidade de Lapilaz |
 | Silverpine Inn | Pousada Silverpine |
 | Wyrm's Rest | Wyrm's Rest (nome próprio) |
-| Team Shadow / Grunt / Admin / Elite / Sage | Equipe Sombra / Recruta / Administrador(a) / Elite / Sábio |
+| Team Shadow / Grunt / Admin / Elite / Sage | Equipe Shadow / Recruta / Administrador(a) / Elite / Sábio |
 | Team Rocket / Galactic / Aqua / Magma | Equipe Rocket / Galáctica / Aqua / Magma |
 | Boss | Chefe |
 | Rival | Rival |
