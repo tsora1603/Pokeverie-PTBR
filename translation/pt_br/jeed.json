@@ -1,0 +1,17 @@
+{
+  "jeed.tooltip.color_complete": "%1$s: %2$s",
+  "jeed.tooltip.neutral": "Neutro",
+  "effect.minecraft.trial_omen.description": "Transforma os geradores de desafios próximos em geradores de desafios sombrios. Dura 15 minutos vezes o nível do efeito Mau Presságio original",
+  "effect.minecraft.raid_omen.description": "Começa uma invasão no local onde o efeito foi obtido, quando o efeito acaba. Dura 30 segundos.",
+  "effect.minecraft.wind_charged.description": "Faz as entidades afetadas soltarem uma rajada de vento ao morrer.",
+  "effect.minecraft.weaving.description": "Faz as entidades afetadas espalharem blocos de teia de aranha ao morrer.",
+  "effect.minecraft.oozing.description": "Faz as entidades afetadas gerarem dois slimes ao morrer.",
+  "effect.minecraft.infested.description": "Dá às entidades afetadas 10% de chance de gerar de 1 a 2 traças ao sofrerem dano.",
+  "effect.mowziesmobs.frozen.description": "Congela e imobiliza a entidade afetada, além de causar um pouco de dano ao longo do tempo.",
+  "effect.mowziesmobs.geomancy.description": "Clique com o botão direito em chão de terra com a mão vazia para gerar um rochedo. Segure o clique direito para gerar rochedos maiores. Soque o rochedo para dispará-lo como projétil. No ar, toque duas vezes e segure Agachar para começar a cavar um túnel, olhando na direção em que quer cavar. Solte Agachar para parar e voltar à superfície.",
+  "effect.mowziesmobs.poison_resist.description": "Concede imunidade a veneno.",
+  "effect.mowziesmobs.suns_blessing.description": "Clique com o botão direito com a mão vazia para chamar um golpe solar; Shift + clique direito com a mão vazia para disparar um raio solar.",
+  "effect.quark.danger_sight.description": "Destaca as áreas onde criaturas hostis podem surgir.",
+  "effect.quark.resilience.description": "Concede 50% de resistência a repulsão.",
+  "effect.mowziesmobs.sunblock.description": "Os Umvuthana estão protegendo o chefe!  Detenha-os antes de ser sobrepujado!"
+}

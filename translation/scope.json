@@ -254,6 +254,11 @@
       "exclude": [
         "^(?!travelerstitles\\.(minecraft|commands)\\.)"
       ]
+    },
+    "jeed": {
+      "exclude": [
+        "^effect\\.(?!(minecraft|mowziesmobs|quark)\\.)"
+      ]
     }
   },
   "lang_namespace": {
