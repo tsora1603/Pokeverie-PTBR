@@ -439,6 +439,35 @@ def cmd_build(a):
         print(f'datapack: {len(names)} treinadores + {nstatic} arquivos fixos -> {os.path.relpath(out2, ROOT)}')
 
 
+# These archives already load from global_packs, including the modpack's MissingMon fix.
+# Prism would request a second download for each and place it under mods/.
+BUNDLED_PACKS = {
+    6141005: 'both/cobble_cats.zip',
+    7050635: 'both/Poké Costume 3.1.1 [Overtime!].zip',
+    7253016: 'both/PathToLegends-1.1.1-release.zip',
+    7561731: 'both/MissingMon_v3.6.1 [Floral Awakening ]-fix.zip',
+    7609364: 'both/CobblemonMoreCosmetics Release v1.1.1-1.21.x.zip',
+    7714806: 'datapacks/BotanyPots - Cobblemon Integrations.zip',
+    8451198: 'resourcepacks/Aeos Dunkers Resourcepack 1.7.zip',
+    8518503: 'both/cobblemon_letsgo_partners 1.1.zip',
+    8520550: 'datapacks/GenerousDrops-LegendaryMonuments.zip',
+    9503863: 'both/CCCwLegends1.8.4.zip',
+    9876293: 'both/Cobblemon-Biome-Expanded-Spawns-6.4.3.zip',
+}
+
+
+def export_manifest(root):
+    """manifest.json do ZIP de instalação: sem os packs que já vão em global_packs."""
+    man = jload(os.path.join(root, 'manifest.json'))
+    global_packs = Path(root) / 'overrides/global_packs'
+    man['files'] = [file for file in man['files']
+                    if file['fileID'] not in BUNDLED_PACKS
+                    or not (global_packs / BUNDLED_PACKS[file['fileID']]).is_file()]
+    man['name'] = 'Pokéverie PT-BR'
+    man['version'] = f'{PACK_VERSION}-ptbr'
+    return man
+
+
 def cmd_export(a):
     """Gera o ZIP de instalação, com o complemento carregado pelo NeoForge."""
     if __package__:
@@ -454,27 +483,7 @@ def cmd_export(a):
     cache = Path(CACHE) / 'import-and-play'
     data_pack = root / 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip'
     addon = build_files(root, cache, data_pack)
-    # These archives already load from global_packs, including the modpack's MissingMon fix.
-    # Prism would request a second download for each and place it under mods/.
-    bundled = {
-        6141005: 'both/cobble_cats.zip',
-        7050635: 'both/Poké Costume 3.1.1 [Overtime!].zip',
-        7253016: 'both/PathToLegends-1.1.1-release.zip',
-        7561731: 'both/MissingMon_v3.6.1 [Floral Awakening ]-fix.zip',
-        7609364: 'both/CobblemonMoreCosmetics Release v1.1.1-1.21.x.zip',
-        7714806: 'datapacks/BotanyPots - Cobblemon Integrations.zip',
-        8451198: 'resourcepacks/Aeos Dunkers Resourcepack 1.7.zip',
-        8518503: 'both/cobblemon_letsgo_partners 1.1.zip',
-        8520550: 'datapacks/GenerousDrops-LegendaryMonuments.zip',
-        9503863: 'both/CCCwLegends1.8.4.zip',
-        9876293: 'both/Cobblemon-Biome-Expanded-Spawns-6.4.3.zip',
-    }
-    global_packs = root / 'overrides/global_packs'
-    man['files'] = [file for file in man['files']
-                    if file['fileID'] not in bundled
-                    or not (global_packs / bundled[file['fileID']]).is_file()]
-    man['name'] = 'Pokéverie PT-BR'
-    man['version'] = f'{PACK_VERSION}-ptbr'
+    man = export_manifest(root)
     out = root / 'dist' / f"Pokeverie-PTBR-{man['version']}.zip"
     out.parent.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=out.parent) as temporary:

@@ -1,0 +1,59 @@
+name: Publicar release
+
+# Publica uma versão que só altera textos: parte do ZIP de instalação da
+# release anterior e troca o manifest.json e o resource pack de tradução.
+# tools/release_zip.py recusa a montagem se qualquer outro arquivo mudou.
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        description: Tag da release anterior (fonte do ZIP de instalação e do complemento)
+        required: true
+        default: v1.0.2-ptbr
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BASE: ${{ inputs.base }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Confere versão e notas
+        run: |
+          read -r VERSION ADDON < <(python3 -c "import sys; sys.path.insert(0, 'tools'); import ptbr, build_launcher_addon as b; print(ptbr.PACK_VERSION, b.ADDON_NAME)")
+          TAG="v$VERSION-ptbr"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "ADDON=$ADDON" >> "$GITHUB_ENV"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          test -f "releases/$VERSION.md" || { echo "::error::Falta releases/$VERSION.md"; exit 1; }
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "::error::A release $TAG já existe"; exit 1
+          fi
+
+      - name: Baixa a release anterior
+        run: |
+          gh release download "$BASE" -D base -p 'Pokeverie-PTBR-*-ptbr.zip' -p "$ADDON" -p 'cobble-caf-forms.dc'
+          ls -l base
+
+      - name: Monta o ZIP de instalação
+        run: |
+          ZIP="Pokeverie-PTBR-$VERSION-ptbr.zip"
+          python3 tools/release_zip.py base/Pokeverie-PTBR-*-ptbr.zip "base/$ADDON" "$ZIP"
+          echo "ZIP=$ZIP" >> "$GITHUB_ENV"
+
+      - name: Publica
+        run: |
+          cp overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip .
+          {
+            cat "releases/$VERSION.md"
+            printf '\n**SHA-256 do ZIP**  \n`%s`\n' "$(sha256sum "$ZIP" | cut -d' ' -f1)"
+          } > notes.md
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "Pokéverie PT-BR $VERSION" \
+            --notes-file notes.md "$ZIP" Pokeverie-PTBR.zip "base/$ADDON" base/cobble-caf-forms.dc

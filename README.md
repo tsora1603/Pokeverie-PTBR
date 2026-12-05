@@ -79,6 +79,8 @@ O `build` completo e o `export` usam o catálogo e os JARs em `.cache/` para rec
 
 `python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.3-ptbr.zip`. O comando confere a estrutura dos guias com o manuscrito original no Pokéverie Core. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge e compilar o complemento incluído no ZIP.
 
+Uma versão que só altera textos pode ser publicada pelo GitHub Actions, sem baixar os mods. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva as notas em `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Depois abra **Actions → Publicar release → Run workflow** e informe a tag da release anterior. O workflow parte do ZIP de instalação dessa release e troca só o `manifest.json` e o resource pack de tradução. `tools/release_zip.py` recusa a montagem se qualquer outro arquivo do ZIP tiver mudado. Nesse caso, gere o ZIP com `export`.
+
 Use `validate --strict --complete` para verificar a cobertura antes de exportar. Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivos de tradução. O build grava uma única entrada para essa chave.
 
 ```bash
