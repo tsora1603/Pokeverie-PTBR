@@ -1,0 +1,347 @@
+{
+  "item.patchouli.guide_book": {
+    "en": "Guide Book"
+  },
+  "item.patchouli.guide_book.undefined": {
+    "en": "Invalid book: no ID defined"
+  },
+  "item.patchouli.guide_book.invalid": {
+    "en": "Invalid book: %s"
+  },
+  "item.patchouli.comprehensive_test_book.name": {
+    "en": "Comprehensive Test Book",
+    "mod": "Livro de Teste Abrangente"
+  },
+  "item.patchouli.comprehensive_test_book.landing": {
+    "en": "What will hopefully become a comprehensive test book for all of Patchouli, instead of the mishmash of random spaghetti we have right now.",
+    "mod": "O que esperançosamente se tornará um livro de teste abrangente para todos Patchouli, em vez da confusão de espaguete aleatório que temos agora."
+  },
+  "item.patchouli:test_book_1.name": {
+    "en": "Test Book 1",
+    "mod": "Livro de Teste 1"
+  },
+  "item.patchouli:test_book_1.landing": {
+    "en": "Not as fun landing text but still here.",
+    "mod": "Não é um texto inicial tão divertido, mas ainda está aqui."
+  },
+  "item.patchouli:test_book_2.name": {
+    "en": "Test Book 2",
+    "mod": "Livro de Teste 2"
+  },
+  "item.patchouli:test_book_2.landing": {
+    "en": "Landing text! It even supports $(2)colors$() and $(4)the $(bold)like$()!",
+    "mod": "Texto inicial! Ele ainda suporta $(2)cores$() e $(4)coisas do $(bold)gênero$()!"
+  },
+  "item.patchouli:test_completion.name": {
+    "en": "Test Advancement-Driven Book",
+    "mod": "Livro Orientado para o Avanço de Teste"
+  },
+  "item.patchouli:test_completion.landing": {
+    "en": "This book changes colors when you unlock entries!",
+    "mod": "Este livro muda de cor quando você desbloqueia entradas!"
+  },
+  "item.patchouli:intro_book.name": {
+    "en": "Patchouli"
+  },
+  "item.patchouli:intro_book.subtitle": {
+    "en": "Documentation for everyone",
+    "mod": "Documentação para todos"
+  },
+  "item.patchouli:intro_book.landing": {
+    "en": "With $(item)Patchouli$(), you can make easy to read, advancement unlockable $(thing)books$() for mods and modpacks!",
+    "mod": "Com o $(item)Patchouli$(), você pode fazer $(thing)livros$() desbloqueáveis de avanço fácil de ler para mods e modpacks!"
+  },
+  "item.patchouli:pamphlet.name": {
+    "en": "Test Pamphlet"
+  },
+  "item.patchouli:pamphlet.landing": {
+    "en": "A test pamphlet, which is a book with only one category."
+  },
+  "patchouli.subtitle.book_open": {
+    "en": "Book Opens",
+    "mod": "Livro Abre"
+  },
+  "patchouli.subtitle.book_flip": {
+    "en": "Page Turns",
+    "mod": "Viradas de Pgina"
+  },
+  "patchouli.gui.lexicon.landing_info": {
+    "en": "(Placeholder landing text, define your own in your book json file!)",
+    "mod": "(Texto inicial do marcador de posição, defina seu próprio no arquivo json do livro!)"
+  },
+  "patchouli.gui.lexicon.progress_meter": {
+    "en": "Unlock Progress:",
+    "mod": "Progresso de Desbloqueio:"
+  },
+  "patchouli.gui.lexicon.progress_tooltip": {
+    "en": "%d/%d Unlocked",
+    "mod": "%d/%d Desbloqueado"
+  },
+  "patchouli.gui.lexicon.progress_tooltip.secret1": {
+    "en": "Plus 1 Secret",
+    "mod": "Mais 1 segredo"
+  },
+  "patchouli.gui.lexicon.progress_tooltip.secret": {
+    "en": "Plus %d Secrets",
+    "mod": "Mais %d segredos"
+  },
+  "patchouli.gui.lexicon.progress_tooltip.info": {
+    "en": "Complete Advancements to unlock more!",
+    "mod": "Complete Avanços para desbloquear mais!"
+  },
+  "patchouli.gui.lexicon.categories": {
+    "en": "Categories",
+    "mod": "Categorias"
+  },
+  "patchouli.gui.lexicon.chapters": {
+    "en": "Chapters",
+    "mod": "Capítulos"
+  },
+  "patchouli.gui.lexicon.editor": {
+    "en": "Book Editor",
+    "mod": "Editor de Llivro"
+  },
+  "patchouli.gui.lexicon.editor.mock_header": {
+    "en": "Mock Header",
+    "mod": "Cabeçalho Simulado"
+  },
+  "patchouli.gui.lexicon.editor.info": {
+    "en": "This is an editor for Patchouli book entries. It's meant to be used for development or translation. There's no use for it if you're a player.$(br2)Please reference the $(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)Patchouli wiki$() for usable control codes.",
+    "mod": "Este é um editor para entradas do livro Patchouli. Ele deve ser usado para desenvolvimento ou tradução. Não adianta se você for um jogador.$(br2)Consulte a $(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101) wiki Patchouli $() para utilizár os códigos de controle."
+  },
+  "patchouli.gui.lexicon.shift_for_recipe": {
+    "en": "Shift-Click for Recipe",
+    "mod": "Shift + botão esquedo para a receita"
+  },
+  "patchouli.gui.lexicon.index": {
+    "en": "Entry Index",
+    "mod": "Índice de Entrada"
+  },
+  "patchouli.gui.lexicon.index.info": {
+    "en": "An index of every chapter available in this book.$(br2)You may search through the index, or any other category, by simply typing in your query. A search bar will then appear to assist you.",
+    "mod": "Um índice de cada capítulo disponível neste livro.$(br2)Você pode pesquisar no índice, ou qualquer outra categoria, simplesmente digitando sua consulta. Uma barra de pesquisa aparecerá para ajudá-lo."
+  },
+  "patchouli.gui.lexicon.shapeless": {
+    "en": "Shapeless",
+    "mod": "Sem Forma"
+  },
+  "patchouli.gui.lexicon.no_results": {
+    "en": "No Results",
+    "mod": "Sem Resultados"
+  },
+  "patchouli.gui.lexicon.no_entries": {
+    "en": "No Entries",
+    "mod": "Sem Entradas"
+  },
+  "patchouli.gui.lexicon.locked": {
+    "en": "(Locked)",
+    "mod": "(Bloqueado)"
+  },
+  "patchouli.gui.lexicon.reloaded": {
+    "en": "Books reloaded in %d ms.",
+    "mod": "Livros recarregados em %d ms."
+  },
+  "patchouli.gui.lexicon.add_bookmark": {
+    "en": "Add Bookmark",
+    "mod": "Adicionar Favorito"
+  },
+  "patchouli.gui.lexicon.remove_bookmark": {
+    "en": "(Shift-Click to Remove)",
+    "mod": "(Shift + botão esquedo para remover)"
+  },
+  "patchouli.gui.lexicon.multiblock_bookmark": {
+    "en": "Visualized Structure",
+    "mod": "Estrutura Visualizada"
+  },
+  "patchouli.gui.lexicon.relations": {
+    "en": "Related Chapters",
+    "mod": "Capítulos Relacionados"
+  },
+  "patchouli.gui.lexicon.not_anchored": {
+    "en": "Right-Click a Block to anchor the Structure",
+    "mod": "Clique-botão direito em um bloco para ancorar a estrutura"
+  },
+  "patchouli.gui.lexicon.structure_complete": {
+    "en": "Complete!",
+    "mod": "Completo!"
+  },
+  "patchouli.gui.lexicon.needs_air": {
+    "en": "(Clear blocks marked in red)",
+    "mod": "(Limpar blocos marcados em vermelho)"
+  },
+  "patchouli.gui.lexicon.visualize_letter": {
+    "en": "V"
+  },
+  "patchouli.gui.lexicon.seconds": {
+    "en": "%ss"
+  },
+  "patchouli.gui.lexicon.history": {
+    "en": "Reading History",
+    "mod": "Histórico de Leitura"
+  },
+  "patchouli.gui.lexicon.history.info": {
+    "en": "This section stores the previous few chapters you've visited.$(br2)Chapters are automatically added and removed as you browse through the book. Should you wish to keep them referenced for longer, you may bookmark them. $(br2)$(o)Tip: Try shift-clicking a chapter button!$()",
+    "mod": "Esta seção armazena os poucos capítulos anteriores que você visitou.$(br2)Os capítulos são adicionados e removidos automaticamente conforme você navega pelo livro. Se desejar mantê-los referenciados por mais tempo, você pode marcá-los.$(br2)$(o) Dica: tente clicar no botão Shift e em um capítulo!$()"
+  },
+  "patchouli.gui.lexicon.toast": {
+    "en": "New Chapters",
+    "mod": "Novos Capítulos"
+  },
+  "patchouli.gui.lexicon.toast.info": {
+    "en": "New Chapters Unlocked",
+    "mod": "Novos Capítulos Desbloqueados"
+  },
+  "patchouli.gui.lexicon.external_link": {
+    "en": "(External Link)",
+    "mod": "(Link Externo)"
+  },
+  "patchouli.gui.lexicon.loading_error": {
+    "en": "Loading error!",
+    "mod": "Erro de carregamento!"
+  },
+  "patchouli.gui.lexicon.loading_error_hover": {
+    "en": "(Hover for info)",
+    "mod": "(Passe o mouse para obter informações)"
+  },
+  "patchouli.gui.lexicon.loading_error_log": {
+    "en": "Check your log for more",
+    "mod": "Verifique seu log para mais"
+  },
+  "patchouli.gui.lexicon.dev_edition": {
+    "en": "Writer's",
+    "mod": "Escritores"
+  },
+  "patchouli.gui.lexicon.edition_str": {
+    "en": "%s Edition",
+    "mod": "%s Edição"
+  },
+  "patchouli.gui.lexicon.added_by": {
+    "en": "Added by %s",
+    "mod": "Adicionado por %s"
+  },
+  "patchouli.gui.lexicon.sneak": {
+    "en": "Sneak to view",
+    "mod": "Esgueirar-se para ver"
+  },
+  "patchouli.gui.lexicon.view": {
+    "en": "View entry",
+    "mod": "Ver entrada"
+  },
+  "patchouli.gui.lexicon.keybind": {
+    "en": "Keybind: %s",
+    "mod": "Atalho de teclado: %s"
+  },
+  "patchouli.gui.lexicon.keybind_missing": {
+    "en": "No such keybind: %s",
+    "mod": "Não existe tal atalho: %s"
+  },
+  "patchouli.gui.lexicon.objective": {
+    "en": "Objective",
+    "mod": "Objetivo"
+  },
+  "patchouli.gui.lexicon.incomplete": {
+    "en": "Incomplete",
+    "mod": "Incompleto"
+  },
+  "patchouli.gui.lexicon.complete": {
+    "en": "Complete!",
+    "mod": "Completo!"
+  },
+  "patchouli.gui.lexicon.mark_complete": {
+    "en": "Mark Complete",
+    "mod": "Marca Completa"
+  },
+  "patchouli.gui.lexicon.mark_incomplete": {
+    "en": "Mark Incomplete",
+    "mod": "Marca Incompleta"
+  },
+  "patchouli.gui.lexicon.button.prev_page": {
+    "en": "Previous",
+    "mod": "Anterior"
+  },
+  "patchouli.gui.lexicon.button.next_page": {
+    "en": "Next",
+    "mod": "Próxima"
+  },
+  "patchouli.gui.lexicon.button.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "patchouli.gui.lexicon.button.back.info": {
+    "en": "Shift-Click to return to Home",
+    "mod": "Shift + botão esquedo para voltar à página inicial"
+  },
+  "patchouli.gui.lexicon.button.resize": {
+    "en": "Resize UI",
+    "mod": "Redimensionar IU"
+  },
+  "patchouli.gui.lexicon.button.toggle_mock_header": {
+    "en": "Toggle Mock Header"
+  },
+  "patchouli.gui.lexicon.button.resize.size0": {
+    "en": "Default",
+    "mod": "Padrão"
+  },
+  "patchouli.gui.lexicon.button.resize.size1": {
+    "en": "Small",
+    "mod": "Pequeno"
+  },
+  "patchouli.gui.lexicon.button.resize.size2": {
+    "en": "Medium",
+    "mod": "Médio"
+  },
+  "patchouli.gui.lexicon.button.resize.size3": {
+    "en": "Medium-Large",
+    "mod": "Médio Grande"
+  },
+  "patchouli.gui.lexicon.button.resize.size4": {
+    "en": "Large",
+    "mod": "Grande"
+  },
+  "patchouli.gui.lexicon.button.resize.size5": {
+    "en": "Huge",
+    "mod": "Enorme"
+  },
+  "patchouli.gui.lexicon.button.resize.verybig.message": {
+    "en": "How large is your monitor even",
+    "mod": "Quão grande é o seu monitor"
+  },
+  "patchouli.gui.lexicon.button.resize.verybig.container": {
+    "en": "%s?"
+  },
+  "patchouli.gui.lexicon.button.editor": {
+    "en": "Editor"
+  },
+  "patchouli.gui.lexicon.button.editor.info": {
+    "en": "(Shift-Click to Reload)",
+    "mod": "(Shift + clique esquedo para recarregar)"
+  },
+  "patchouli.gui.lexicon.button.advancements": {
+    "en": "Advancements",
+    "mod": "Avanços"
+  },
+  "patchouli.gui.lexicon.button.visualize": {
+    "en": "Visualize",
+    "mod": "Visualizar"
+  },
+  "patchouli.gui.lexicon.button.visualize.info": {
+    "en": "(Click again to clear)",
+    "mod": "(Clique novamente para limpar)"
+  },
+  "patchouli.gui.lexicon.button.history": {
+    "en": "History",
+    "mod": "História"
+  },
+  "patchouli.gui.lexicon.button.mark_all_read": {
+    "en": "Mark all as read"
+  },
+  "patchouli.gui.lexicon.button.mark_category_read": {
+    "en": "Mark this category as read"
+  },
+  "patchouli.networking.open_book.failed": {
+    "en": "Failed to open book %s"
+  },
+  "patchouli.networking.reload_contents.failed": {
+    "en": "Failed to reload contents %S"
+  }
+}

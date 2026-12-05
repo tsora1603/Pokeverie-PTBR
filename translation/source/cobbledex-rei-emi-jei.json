@@ -3,31 +3,39 @@
     "en": "Pokemon Overview"
   },
   "category.cobbledex-rei-emi-jei.spawn": {
-    "en": "Spawn Locations"
+    "en": "Spawn Locations",
+    "mod": "Locais de surgimento"
   },
   "category.cobbledex-rei-emi-jei.evolution": {
-    "en": "Cobblemon Evolution"
+    "en": "Cobblemon Evolution",
+    "mod": "Evolução Cobblemon"
   },
   "category.cobbledex-rei-emi-jei.obtainment": {
-    "en": "Special Obtainment"
+    "en": "Special Obtainment",
+    "mod": "Obtenção especial"
   },
   "category.cobbledex-rei-emi-jei.drops": {
-    "en": "Item Drops"
+    "en": "Item Drops",
+    "mod": "Itens Largados"
   },
   "category.cobbledex-rei-emi-jei.stats": {
-    "en": "Base Stats"
+    "en": "Base Stats",
+    "mod": "Stats Base"
   },
   "category.cobbledex-rei-emi-jei.moves": {
-    "en": "Moves"
+    "en": "Moves",
+    "mod": "Golpes"
   },
   "category.cobbledex-rei-emi-jei.tm_recipes": {
     "en": "TM Recipes"
   },
   "category.cobbledex-rei-emi-jei.pokedex_info": {
-    "en": "Pokédex Info"
+    "en": "Pokédex Info",
+    "mod": "Info Pokédex"
   },
   "category.cobbledex-rei-emi-jei.pokemon_description": {
-    "en": "Pokédex Entry"
+    "en": "Pokédex Entry",
+    "mod": "Entrada Pokédex"
   },
   "category.cobbledex-rei-emi-jei.jobs": {
     "en": "Cobbleworkers Jobs"
@@ -81,70 +89,90 @@
     "en": "Form of %1$s; surfaced because of %2$s"
   },
   "cobbledex-rei-emi-jei.info.abilities": {
-    "en": "★ Abilities"
+    "en": "★ Abilities",
+    "mod": "★ Habilidades"
   },
   "cobbledex-rei-emi-jei.info.egg_groups": {
-    "en": "☆ Egg Groups"
+    "en": "☆ Egg Groups",
+    "mod": "☆ Grupos de Ovo"
   },
   "cobbledex-rei-emi-jei.info.physical": {
-    "en": "◆ Physical"
+    "en": "◆ Physical",
+    "mod": "◆ Físico"
   },
   "cobbledex-rei-emi-jei.info.height_weight": {
-    "en": "Height: %1$s · Weight: %2$s"
+    "en": "Height: %1$s · Weight: %2$s",
+    "mod": "Altura: %1$s · Peso: %2$s"
   },
   "cobbledex-rei-emi-jei.info.catch_rate": {
-    "en": "Catch Rate: %d"
+    "en": "Catch Rate: %d",
+    "mod": "Taxa de Captura: %d"
   },
   "cobbledex-rei-emi-jei.info.genderless": {
-    "en": "Genderless"
+    "en": "Genderless",
+    "mod": "Sem Gênero"
   },
   "cobbledex-rei-emi-jei.info.male_only": {
-    "en": "♂ Male only"
+    "en": "♂ Male only",
+    "mod": "♂ Somente macho"
   },
   "cobbledex-rei-emi-jei.info.female_only": {
-    "en": "♀ Female only"
+    "en": "♀ Female only",
+    "mod": "♀ Somente fêmea"
   },
   "cobbledex-rei-emi-jei.info.gender_ratio": {
     "en": "♂ %1$s%% · ♀ %2$s%%"
   },
   "cobbledex-rei-emi-jei.info.breeding": {
-    "en": "♥ Breeding"
+    "en": "♥ Breeding",
+    "mod": "♥ Reprodução"
   },
   "cobbledex-rei-emi-jei.info.egg_cycles": {
-    "en": "Egg Cycles: %1$d (~%2$d steps)"
+    "en": "Egg Cycles: %1$d (~%2$d steps)",
+    "mod": "Ciclos de Ovo: %1$d (~%2$d passos)"
   },
   "cobbledex-rei-emi-jei.info.training": {
-    "en": "⚔ Training"
+    "en": "⚔ Training",
+    "mod": "⚔ Treinamento"
   },
   "cobbledex-rei-emi-jei.info.exp_group": {
-    "en": "EXP Group: %s"
+    "en": "EXP Group: %s",
+    "mod": "Grupo EXP: %s"
   },
   "cobbledex-rei-emi-jei.info.base_exp": {
-    "en": "Base EXP: %d"
+    "en": "Base EXP: %d",
+    "mod": "EXP Base: %d"
   },
   "cobbledex-rei-emi-jei.info.base_friendship": {
-    "en": "Base Friendship: %d"
+    "en": "Base Friendship: %d",
+    "mod": "Amizade Base: %d"
   },
   "cobbledex-rei-emi-jei.moves.levelup": {
-    "en": "⚔ Level-up Moves"
+    "en": "⚔ Level-up Moves",
+    "mod": "⚔ Golpes por Nível"
   },
   "cobbledex-rei-emi-jei.moves.egg": {
-    "en": "◇ Egg Moves"
+    "en": "◇ Egg Moves",
+    "mod": "◇ Golpes de Ovo"
   },
   "cobbledex-rei-emi-jei.moves.tutor": {
-    "en": "★ Tutor Moves"
+    "en": "★ Tutor Moves",
+    "mod": "★ Golpes de Tutor"
   },
   "cobbledex-rei-emi-jei.moves.tm": {
-    "en": "■ TM Moves"
+    "en": "■ TM Moves",
+    "mod": "■ Golpes MT"
   },
   "cobbledex-rei-emi-jei.moves.legacy": {
     "en": "☆ Legacy Moves"
   },
   "cobbledex-rei-emi-jei.moves.page": {
-    "en": "Page %1$d / %2$d"
+    "en": "Page %1$d / %2$d",
+    "mod": "Pág. %1$d / %2$d"
   },
   "cobbledex-rei-emi-jei.moves.pow_acc": {
-    "en": "Pow | Acc"
+    "en": "Pow | Acc",
+    "mod": "Pot | Pre"
   },
   "cobbledex-rei-emi-jei.moves.col_level": {
     "en": "Lv"
@@ -183,139 +211,182 @@
     "en": "Click an icon for that Pokémon's moves"
   },
   "cobbledex-rei-emi-jei.context.land": {
-    "en": "Land"
+    "en": "Land",
+    "mod": "Terra"
   },
   "cobbledex-rei-emi-jei.context.underwater": {
-    "en": "Underwater"
+    "en": "Underwater",
+    "mod": "Subaquático"
   },
   "cobbledex-rei-emi-jei.context.surface": {
-    "en": "Water Surface"
+    "en": "Water Surface",
+    "mod": "Superfície da água"
   },
   "cobbledex-rei-emi-jei.context.seafloor": {
-    "en": "Seafloor"
+    "en": "Seafloor",
+    "mod": "Fundo do mar"
   },
   "cobbledex-rei-emi-jei.context.fishing": {
-    "en": "Fishing"
+    "en": "Fishing",
+    "mod": "Pesca"
   },
   "cobbledex-rei-emi-jei.weather.thunder": {
-    "en": "Thunder"
+    "en": "Thunder",
+    "mod": "Trovoada"
   },
   "cobbledex-rei-emi-jei.weather.rain": {
-    "en": "Rain"
+    "en": "Rain",
+    "mod": "Chuva"
   },
   "cobbledex-rei-emi-jei.weather.clear": {
-    "en": "Clear"
+    "en": "Clear",
+    "mod": "Limpo"
   },
   "cobbledex-rei-emi-jei.weather.any": {
-    "en": "Any"
+    "en": "Any",
+    "mod": "Qualquer"
   },
   "cobbledex-rei-emi-jei.biome.altar_only": {
-    "en": "✦ Altar/Special Only"
+    "en": "✦ Altar/Special Only",
+    "mod": "✦ Apenas altar/especial"
   },
   "cobbledex-rei-emi-jei.obtainment.method.altar": {
-    "en": "✦ Altar Summoning"
+    "en": "✦ Altar Summoning",
+    "mod": "✦ Invocação no altar"
   },
   "cobbledex-rei-emi-jei.obtainment.method.shrine": {
-    "en": "✦ Shrine Ritual"
+    "en": "✦ Shrine Ritual",
+    "mod": "✦ Ritual no santuário"
   },
   "cobbledex-rei-emi-jei.obtainment.method.resurrection": {
-    "en": "⚙ Resurrection Machine"
+    "en": "⚙ Resurrection Machine",
+    "mod": "⚙ Máquina de ressurreição"
   },
   "cobbledex-rei-emi-jei.obtainment.method.transformation": {
-    "en": "★ Transformation"
+    "en": "★ Transformation",
+    "mod": "★ Transformação"
   },
   "cobbledex-rei-emi-jei.obtainment.method.event": {
-    "en": "★ Special Event"
+    "en": "★ Special Event",
+    "mod": "★ Evento especial"
   },
   "cobbledex-rei-emi-jei.obtainment.method.quest": {
-    "en": "★ Quest Reward"
+    "en": "★ Quest Reward",
+    "mod": "★ Recompensa de missão"
   },
   "cobbledex-rei-emi-jei.obtainment.method.npc": {
-    "en": "★ NPC Trade"
+    "en": "★ NPC Trade",
+    "mod": "★ Troca com NPC"
   },
   "cobbledex-rei-emi-jei.obtainment.method.raid": {
-    "en": "⚔ Raid Battle"
+    "en": "⚔ Raid Battle",
+    "mod": "⚔ Batalha de raid"
   },
   "cobbledex-rei-emi-jei.obtainment.method.gift": {
-    "en": "★ Gift"
+    "en": "★ Gift",
+    "mod": "★ Presente"
   },
   "cobbledex-rei-emi-jei.obtainment.method.other": {
     "en": "★ %s"
   },
   "cobbledex-rei-emi-jei.evo.level_up": {
-    "en": "Level up"
+    "en": "Level up",
+    "mod": "Subir de nível"
   },
   "cobbledex-rei-emi-jei.evo.level_min": {
-    "en": "Lv. %d+"
+    "en": "Lv. %d+",
+    "mod": "Nv. %d+"
   },
   "cobbledex-rei-emi-jei.evo.friendship": {
-    "en": "Friendship %d+"
+    "en": "Friendship %d+",
+    "mod": "Amizade %d+"
   },
   "cobbledex-rei-emi-jei.evo.trade": {
-    "en": "Trade"
+    "en": "Trade",
+    "mod": "Troca"
   },
   "cobbledex-rei-emi-jei.evo.trade_with": {
-    "en": "Trade with %s"
+    "en": "Trade with %s",
+    "mod": "Troca com %s"
   },
   "cobbledex-rei-emi-jei.evo.fusion_with": {
     "en": "Fuse with %s"
   },
   "cobbledex-rei-emi-jei.evo.use_item": {
-    "en": "Use item"
+    "en": "Use item",
+    "mod": "Usar item"
   },
   "cobbledex-rei-emi-jei.evo.use_item_named": {
-    "en": "Use %s"
+    "en": "Use %s",
+    "mod": "Usar %s"
   },
   "cobbledex-rei-emi-jei.evo.click_block": {
-    "en": "Click %s block"
+    "en": "Click %s block",
+    "mod": "Clicar no bloco %s"
   },
   "cobbledex-rei-emi-jei.evo.time.daytime": {
-    "en": "Daytime"
+    "en": "Daytime",
+    "mod": "Dia"
   },
   "cobbledex-rei-emi-jei.evo.time.nighttime": {
-    "en": "Nighttime"
+    "en": "Nighttime",
+    "mod": "Noite"
   },
   "cobbledex-rei-emi-jei.evo.time.dusk": {
-    "en": "Dusk"
+    "en": "Dusk",
+    "mod": "Entardecer"
   },
   "cobbledex-rei-emi-jei.evo.time.dawn": {
-    "en": "Dawn"
+    "en": "Dawn",
+    "mod": "Amanhecer"
   },
   "cobbledex-rei-emi-jei.evo.time.twilight": {
-    "en": "Twilight"
+    "en": "Twilight",
+    "mod": "Crepúsculo"
   },
   "cobbledex-rei-emi-jei.evo.time.midnight": {
-    "en": "Midnight"
+    "en": "Midnight",
+    "mod": "Meia-noite"
   },
   "cobbledex-rei-emi-jei.evo.time.time_based": {
-    "en": "Time-based"
+    "en": "Time-based",
+    "mod": "Baseado em horário"
   },
   "cobbledex-rei-emi-jei.evo.hold": {
-    "en": "Hold %s"
+    "en": "Hold %s",
+    "mod": "Segurar %s"
   },
   "cobbledex-rei-emi-jei.evo.know_type_move": {
-    "en": "Know %s move"
+    "en": "Know %s move",
+    "mod": "Conhecer golpe %s"
   },
   "cobbledex-rei-emi-jei.evo.know_move": {
-    "en": "Know %s"
+    "en": "Know %s",
+    "mod": "Conhecer %s"
   },
   "cobbledex-rei-emi-jei.evo.in_biome": {
-    "en": "In %s"
+    "en": "In %s",
+    "mod": "Em %s"
   },
   "cobbledex-rei-emi-jei.evo.not_in_biome": {
-    "en": "Not in %s"
+    "en": "Not in %s",
+    "mod": "Não em %s"
   },
   "cobbledex-rei-emi-jei.evo.biome_specific": {
-    "en": "Biome-specific"
+    "en": "Biome-specific",
+    "mod": "Bioma específico"
   },
   "cobbledex-rei-emi-jei.evo.in_structure": {
-    "en": "In %s"
+    "en": "In %s",
+    "mod": "Em %s"
   },
   "cobbledex-rei-emi-jei.evo.not_in_structure": {
-    "en": "Not in %s"
+    "en": "Not in %s",
+    "mod": "Não em %s"
   },
   "cobbledex-rei-emi-jei.evo.structure_specific": {
-    "en": "Structure-specific"
+    "en": "Structure-specific",
+    "mod": "Estrutura específica"
   },
   "cobbledex-rei-emi-jei.evo.stat_higher": {
     "en": "%s > %s"
@@ -324,124 +395,164 @@
     "en": "%s = %s"
   },
   "cobbledex-rei-emi-jei.evo.walk_blocks": {
-    "en": "Walk %d blocks"
+    "en": "Walk %d blocks",
+    "mod": "Andar %d blocos"
   },
   "cobbledex-rei-emi-jei.evo.walk_distance": {
-    "en": "Walk distance"
+    "en": "Walk distance",
+    "mod": "Distância andada"
   },
   "cobbledex-rei-emi-jei.evo.use_move_times": {
-    "en": "Use %1$s %2$dx"
+    "en": "Use %1$s %2$dx",
+    "mod": "Usar %1$s %2$dx"
   },
   "cobbledex-rei-emi-jei.evo.use_move": {
-    "en": "Use %s"
+    "en": "Use %s",
+    "mod": "Usar %s"
   },
   "cobbledex-rei-emi-jei.evo.defeat_count": {
-    "en": "Defeat %1$dx %2$s"
+    "en": "Defeat %1$dx %2$s",
+    "mod": "Derrotar %1$dx %2$s"
   },
   "cobbledex-rei-emi-jei.evo.defeat": {
-    "en": "Defeat %s"
+    "en": "Defeat %s",
+    "mod": "Derrotar %s"
   },
   "cobbledex-rei-emi-jei.evo.recoil_amount": {
-    "en": "%d recoil damage"
+    "en": "%d recoil damage",
+    "mod": "%d de dano de recuo"
   },
   "cobbledex-rei-emi-jei.evo.recoil": {
-    "en": "Recoil damage"
+    "en": "Recoil damage",
+    "mod": "Dano de recuo"
   },
   "cobbledex-rei-emi-jei.evo.damage_taken_amount": {
-    "en": "Take %d+ damage"
+    "en": "Take %d+ damage",
+    "mod": "Receber %d+ de dano"
   },
   "cobbledex-rei-emi-jei.evo.damage_taken": {
-    "en": "Take damage"
+    "en": "Take damage",
+    "mod": "Receber dano"
   },
   "cobbledex-rei-emi-jei.evo.critical_hits_count": {
-    "en": "%d critical hits"
+    "en": "%d critical hits",
+    "mod": "%d acertos críticos"
   },
   "cobbledex-rei-emi-jei.evo.critical_hits": {
-    "en": "Critical hits"
+    "en": "Critical hits",
+    "mod": "Acertos críticos"
   },
   "cobbledex-rei-emi-jei.evo.party_has": {
-    "en": "%s in party"
+    "en": "%s in party",
+    "mod": "%s no time"
   },
   "cobbledex-rei-emi-jei.evo.party_no": {
-    "en": "No %s in party"
+    "en": "No %s in party",
+    "mod": "Sem %s no time"
   },
   "cobbledex-rei-emi-jei.evo.party_condition": {
-    "en": "Party condition"
+    "en": "Party condition",
+    "mod": "Condição do time"
   },
   "cobbledex-rei-emi-jei.evo.raining": {
-    "en": "Raining"
+    "en": "Raining",
+    "mod": "Chuva"
   },
   "cobbledex-rei-emi-jei.evo.clear_weather": {
-    "en": "Clear weather"
+    "en": "Clear weather",
+    "mod": "Tempo limpo"
   },
   "cobbledex-rei-emi-jei.evo.advancement": {
-    "en": "Advancement"
+    "en": "Advancement",
+    "mod": "Progresso"
   },
   "cobbledex-rei-emi-jei.evo.in_dimension": {
-    "en": "In %s"
+    "en": "In %s",
+    "mod": "Em %s"
   },
   "cobbledex-rei-emi-jei.evo.attack_gt_defense": {
-    "en": "Attack > Defense"
+    "en": "Attack > Defense",
+    "mod": "Ataque > Defesa"
   },
   "cobbledex-rei-emi-jei.evo.defense_gt_attack": {
-    "en": "Defense > Attack"
+    "en": "Defense > Attack",
+    "mod": "Defesa > Ataque"
   },
   "cobbledex-rei-emi-jei.evo.attack_eq_defense": {
-    "en": "Attack = Defense"
+    "en": "Attack = Defense",
+    "mod": "Ataque = Defesa"
   },
   "cobbledex-rei-emi-jei.evo.stat_ratio": {
-    "en": "Stat ratio"
+    "en": "Stat ratio",
+    "mod": "Proporção de stats"
   },
   "cobbledex-rei-emi-jei.evo.player_holds": {
-    "en": "Player holds %s"
+    "en": "Player holds %s",
+    "mod": "Jogador segura %s"
   },
   "cobbledex-rei-emi-jei.evo.male": {
-    "en": "Male"
+    "en": "Male",
+    "mod": "Macho"
   },
   "cobbledex-rei-emi-jei.evo.female": {
-    "en": "Female"
+    "en": "Female",
+    "mod": "Fêmea"
   },
   "cobbledex-rei-emi-jei.evo.gender_condition": {
-    "en": "Gender condition"
+    "en": "Gender condition",
+    "mod": "Condição de gênero"
   },
   "cobbledex-rei-emi-jei.evo.shiny": {
-    "en": "Shiny"
+    "en": "Shiny",
+    "mod": "Brilhante"
   },
   "cobbledex-rei-emi-jei.evo.nature": {
-    "en": "%s nature"
+    "en": "%s nature",
+    "mod": "Natureza %s"
   },
   "cobbledex-rei-emi-jei.evo.specific_nature": {
-    "en": "Specific nature"
+    "en": "Specific nature",
+    "mod": "Natureza específica"
   },
   "cobbledex-rei-emi-jei.evo.max_level": {
-    "en": "Max Lv. %d"
+    "en": "Max Lv. %d",
+    "mod": "Nv. máx. %d"
   },
   "cobbledex-rei-emi-jei.evo.level_cap": {
-    "en": "Level cap"
+    "en": "Level cap",
+    "mod": "Limite de nível"
   },
   "cobbledex-rei-emi-jei.evo.walk_steps": {
-    "en": "Walk %d steps"
+    "en": "Walk %d steps",
+    "mod": "Andar %d passos"
   },
   "cobbledex-rei-emi-jei.evo.deal_damage_amount": {
-    "en": "Deal %d+ damage"
+    "en": "Deal %d+ damage",
+    "mod": "Causar %d+ de dano"
   },
   "cobbledex-rei-emi-jei.evo.deal_damage": {
-    "en": "Deal damage"
+    "en": "Deal damage",
+    "mod": "Causar dano"
   },
   "cobbledex-rei-emi-jei.evo.status_condition": {
-    "en": "Status condition"
+    "en": "Status condition",
+    "mod": "Condição de status"
   },
   "cobbledex-rei-emi-jei.evo.special_condition": {
-    "en": "Special condition"
+    "en": "Special condition",
+    "mod": "Condição especial"
   },
   "cobbledex-rei-emi-jei.evo.form": {
-    "en": "Form: %s"
+    "en": "Form: %s",
+    "mod": "Forma: %s"
   },
   "cobbledex-rei-emi-jei.evo.region": {
-    "en": "Region: %s"
+    "en": "Region: %s",
+    "mod": "Região: %s"
   },
   "cobbledex-rei-emi-jei.evo.type": {
-    "en": "%s type"
+    "en": "%s type",
+    "mod": "Tipo %s"
   },
   "cobbledex-rei-emi-jei.evo.feature_range": {
     "en": "%1$s: %2$s"
@@ -453,16 +564,20 @@
     "en": "%1$s: %2$s"
   },
   "cobbledex-rei-emi-jei.evo.item.use": {
-    "en": "Use"
+    "en": "Use",
+    "mod": "Usar"
   },
   "cobbledex-rei-emi-jei.evo.item.click": {
-    "en": "Click"
+    "en": "Click",
+    "mod": "Clicar"
   },
   "cobbledex-rei-emi-jei.evo.item.hold": {
-    "en": "Hold"
+    "en": "Hold",
+    "mod": "Segurar"
   },
   "cobbledex-rei-emi-jei.evo.item.player_holds": {
-    "en": "Player holds"
+    "en": "Player holds",
+    "mod": "Jogador segura"
   },
   "cobbledex-rei-emi-jei.evo.section.requirements": {
     "en": "◆ How to Evolve"
@@ -477,16 +592,20 @@
     "en": "%d Pokémon in chain"
   },
   "cobbledex-rei-emi-jei.bucket.common": {
-    "en": "Common"
+    "en": "Common",
+    "mod": "Comum"
   },
   "cobbledex-rei-emi-jei.bucket.uncommon": {
-    "en": "Uncommon"
+    "en": "Uncommon",
+    "mod": "Incomum"
   },
   "cobbledex-rei-emi-jei.bucket.rare": {
-    "en": "Rare"
+    "en": "Rare",
+    "mod": "Raro"
   },
   "cobbledex-rei-emi-jei.bucket.ultra_rare": {
-    "en": "Ultra Rare"
+    "en": "Ultra Rare",
+    "mod": "Ultra raro"
   },
   "cobbledex-rei-emi-jei.spawn.band.where": {
     "en": "WHERE"
@@ -633,31 +752,40 @@
     "en": "with Lure %d+"
   },
   "cobbledex-rei-emi-jei.spawn.level": {
-    "en": "Lv. %s"
+    "en": "Lv. %s",
+    "mod": "Nv. %s"
   },
   "cobbledex-rei-emi-jei.spawn.cond.open_sky": {
-    "en": "Open sky"
+    "en": "Open sky",
+    "mod": "Céu aberto"
   },
   "cobbledex-rei-emi-jei.spawn.cond.underground": {
-    "en": "Underground"
+    "en": "Underground",
+    "mod": "Subterrâneo"
   },
   "cobbledex-rei-emi-jei.spawn.cond.dark": {
-    "en": "Dark (sky light ≤%d)"
+    "en": "Dark (sky light ≤%d)",
+    "mod": "Escuro (luz do céu ≤%d)"
   },
   "cobbledex-rei-emi-jei.spawn.cond.bright": {
-    "en": "Bright (sky light ≥%d)"
+    "en": "Bright (sky light ≥%d)",
+    "mod": "Claro (luz do céu ≥%d)"
   },
   "cobbledex-rei-emi-jei.spawn.cond.sky_light_range": {
-    "en": "Sky light %1$d-%2$d"
+    "en": "Sky light %1$d-%2$d",
+    "mod": "Luz do céu %1$d-%2$d"
   },
   "cobbledex-rei-emi-jei.spawn.cond.no_light": {
-    "en": "No light"
+    "en": "No light",
+    "mod": "Sem luz"
   },
   "cobbledex-rei-emi-jei.spawn.cond.light_range": {
-    "en": "Light %1$d-%2$d"
+    "en": "Light %1$d-%2$d",
+    "mod": "Luz %1$d-%2$d"
   },
   "cobbledex-rei-emi-jei.spawn.cond.y_range": {
-    "en": "Y: %1$d to %2$d"
+    "en": "Y: %1$d to %2$d",
+    "mod": "Y: %1$d a %2$d"
   },
   "cobbledex-rei-emi-jei.spawn.cond.y_min": {
     "en": "Y ≥ %d"
@@ -666,16 +794,20 @@
     "en": "Y ≤ %d"
   },
   "cobbledex-rei-emi-jei.spawn.cond.moon": {
-    "en": "Moon: %s"
+    "en": "Moon: %s",
+    "mod": "Lua: %s"
   },
   "cobbledex-rei-emi-jei.spawn.cond.fishing_lure": {
-    "en": "Fishing (Lure %d+)"
+    "en": "Fishing (Lure %d+)",
+    "mod": "Pesca (Isca %d+)"
   },
   "cobbledex-rei-emi-jei.spawn.cond.fishing": {
-    "en": "Fishing"
+    "en": "Fishing",
+    "mod": "Pesca"
   },
   "cobbledex-rei-emi-jei.spawn.special.in_fluid": {
-    "en": "In fluid: %s"
+    "en": "In fluid: %s",
+    "mod": "Em fluido: %s"
   },
   "cobbledex-rei-emi-jei.spawn.herd.pointer": {
     "en": "Spawns in a herd - click for the Herds tab"
@@ -771,64 +903,81 @@
     "en": "Special"
   },
   "cobbledex-rei-emi-jei.fluid.water": {
-    "en": "Water"
+    "en": "Water",
+    "mod": "Água"
   },
   "cobbledex-rei-emi-jei.fluid.lava": {
     "en": "Lava"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.biomes": {
-    "en": "Biomes: %s"
+    "en": "Biomes: %s",
+    "mod": "Biomas: %s"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.structures": {
-    "en": "Structures: %s"
+    "en": "Structures: %s",
+    "mod": "Estruturas: %s"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.height": {
-    "en": "Height: %s"
+    "en": "Height: %s",
+    "mod": "Altura: %s"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.time": {
-    "en": "Time: NOT %s"
+    "en": "Time: NOT %s",
+    "mod": "Horário: NÃO %s"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.dimensions": {
-    "en": "Dimensions: %s"
+    "en": "Dimensions: %s",
+    "mod": "Dimensões: %s"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.weather": {
-    "en": "Weather: NOT %s"
+    "en": "Weather: NOT %s",
+    "mod": "Clima: NÃO %s"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.light": {
-    "en": "Light: %s"
+    "en": "Light: %s",
+    "mod": "Luz: %s"
   },
   "cobbledex-rei-emi-jei.spawn.excluded.moon": {
-    "en": "Moon: NOT %s"
+    "en": "Moon: NOT %s",
+    "mod": "Lua: NÃO %s"
   },
   "cobbledex-rei-emi-jei.dimension.overworld": {
-    "en": "Overworld"
+    "en": "Overworld",
+    "mod": "Superfície"
   },
   "cobbledex-rei-emi-jei.dimension.nether": {
     "en": "Nether"
   },
   "cobbledex-rei-emi-jei.dimension.the_end": {
-    "en": "The End"
+    "en": "The End",
+    "mod": "O End"
   },
   "cobbledex-rei-emi-jei.tooltip.catch_rate": {
-    "en": "Catch Rate: %d"
+    "en": "Catch Rate: %d",
+    "mod": "Taxa de captura: %d"
   },
   "cobbledex-rei-emi-jei.tooltip.bst": {
     "en": "BST: %d"
   },
   "cobbledex-rei-emi-jei.tooltip.egg_groups": {
-    "en": "Egg Groups: %s"
+    "en": "Egg Groups: %s",
+    "mod": "Grupos Ovo: %s"
   },
   "cobbledex-rei-emi-jei.tooltip.spawn_count": {
-    "en": "%d spawn location(s)"
+    "en": "%d spawn location(s)",
+    "mod": "%d local(is) de surgimento"
   },
   "cobbledex-rei-emi-jei.tooltip.evolution_count": {
-    "en": "%d evolution(s)"
+    "en": "%d evolution(s)",
+    "mod": "%d evolução(ões)"
   },
   "cobbledex-rei-emi-jei.tooltip.drop_count": {
-    "en": "%d item drop(s)"
+    "en": "%d item drop(s)",
+    "mod": "%d item(ns)"
   },
   "cobbledex-rei-emi-jei.tooltip.obtainment_count": {
-    "en": "%d special obtainment(s)"
+    "en": "%d special obtainment(s)",
+    "mod": "%d obtenção(ões) especial(is)"
   },
   "cobbledex-rei-emi-jei.tooltip.pokedex_number": {
     "en": "#%d"
@@ -840,10 +989,12 @@
     "en": "Specific Biomes"
   },
   "cobbledex-rei-emi-jei.drops.header": {
-    "en": "◆ Dropped Items"
+    "en": "◆ Dropped Items",
+    "mod": "◆ Itens Largados"
   },
   "cobbledex-rei-emi-jei.drops.count": {
-    "en": "%d item(s)"
+    "en": "%d item(s)",
+    "mod": "%d item(ns)"
   },
   "cobbledex-rei-emi-jei.drops.droppers": {
     "en": "Dropped by"
@@ -852,154 +1003,202 @@
     "en": "Click an icon for that Pokémon's drops"
   },
   "cobbledex-rei-emi-jei.obtainment.required_items": {
-    "en": "✦ Required Items"
+    "en": "✦ Required Items",
+    "mod": "✦ Itens necessários"
   },
   "cobbledex-rei-emi-jei.obtainment.location": {
-    "en": "★ Location"
+    "en": "★ Location",
+    "mod": "★ Localização"
   },
   "cobbledex-rei-emi-jei.obtainment.use": {
-    "en": "Use: %s"
+    "en": "Use: %s",
+    "mod": "Usar: %s"
   },
   "cobbledex-rei-emi-jei.obtainment.structure": {
-    "en": "Structure: %s"
+    "en": "Structure: %s",
+    "mod": "Estrutura: %s"
   },
   "cobbledex-rei-emi-jei.obtainment.dimension": {
-    "en": "Dimension: %s"
+    "en": "Dimension: %s",
+    "mod": "Dimensão: %s"
   },
   "cobbledex-rei-emi-jei.evo.branch": {
     "en": "Evo %1$d/%2$d"
   },
   "cobbledex-rei-emi-jei.weight.always": {
-    "en": "always"
+    "en": "always",
+    "mod": "sempre"
   },
   "cobbledex-rei-emi-jei.weight.thunderstorm": {
-    "en": "thunderstorm"
+    "en": "thunderstorm",
+    "mod": "trovoada"
   },
   "cobbledex-rei-emi-jei.weight.rain": {
-    "en": "rain"
+    "en": "rain",
+    "mod": "chuva"
   },
   "cobbledex-rei-emi-jei.weight.conditional": {
-    "en": "conditional"
+    "en": "conditional",
+    "mod": "condicional"
   },
   "cobbledex-rei-emi-jei.weight.lure": {
-    "en": "lure %d+"
+    "en": "lure %d+",
+    "mod": "isca %d+"
   },
   "cobbledex-rei-emi-jei.weight.and_more": {
-    "en": "+%d more"
+    "en": "+%d more",
+    "mod": "+%d mais"
   },
   "cobbledex-rei-emi-jei.bundled.articuno": {
-    "en": "Use Glacier Feather on Articuno Altar"
+    "en": "Use Glacier Feather on Articuno Altar",
+    "mod": "Usar Pena Glacial no Altar de Articuno"
   },
   "cobbledex-rei-emi-jei.bundled.zapdos": {
-    "en": "Use Thunder Feather on Zapdos Altar"
+    "en": "Use Thunder Feather on Zapdos Altar",
+    "mod": "Usar Pena Trovão no Altar de Zapdos"
   },
   "cobbledex-rei-emi-jei.bundled.moltres": {
-    "en": "Use Ember Feather on Moltres Altar"
+    "en": "Use Ember Feather on Moltres Altar",
+    "mod": "Usar Pena Brasa no Altar de Moltres"
   },
   "cobbledex-rei-emi-jei.bundled.lugia": {
-    "en": "Use Silver Wing on Lugia Altar"
+    "en": "Use Silver Wing on Lugia Altar",
+    "mod": "Usar Asa Prateada no Altar de Lugia"
   },
   "cobbledex-rei-emi-jei.bundled.hooh": {
-    "en": "Use Rainbow Wing on Ho-Oh Altar"
+    "en": "Use Rainbow Wing on Ho-Oh Altar",
+    "mod": "Usar Asa Arco-íris no Altar de Ho-Oh"
   },
   "cobbledex-rei-emi-jei.bundled.celebi": {
-    "en": "Use GS Ball on Ilex Shrine"
+    "en": "Use GS Ball on Ilex Shrine",
+    "mod": "Usar GS Ball no Santuário de Ilex"
   },
   "cobbledex-rei-emi-jei.bundled.mew": {
-    "en": "Use Melodic Tape Vol. 1 on Mew Shrine"
+    "en": "Use Melodic Tape Vol. 1 on Mew Shrine",
+    "mod": "Usar Fita Melódica Vol. 1 no Santuário de Mew"
   },
   "cobbledex-rei-emi-jei.bundled.jirachi": {
-    "en": "Use Meteorite Crystal on Jirachi Shrine"
+    "en": "Use Meteorite Crystal on Jirachi Shrine",
+    "mod": "Usar Cristal de Meteorito no Santuário de Jirachi"
   },
   "cobbledex-rei-emi-jei.bundled.regirock": {
-    "en": "Use Pebble Relic on Regirock Altar"
+    "en": "Use Pebble Relic on Regirock Altar",
+    "mod": "Usar Relíquia de Seixo no Altar de Regirock"
   },
   "cobbledex-rei-emi-jei.bundled.regice": {
-    "en": "Use Cryo Relic on Regice Altar"
+    "en": "Use Cryo Relic on Regice Altar",
+    "mod": "Usar Relíquia Cryo no Altar de Regice"
   },
   "cobbledex-rei-emi-jei.bundled.registeel": {
-    "en": "Use Metal Relic on Registeel Altar"
+    "en": "Use Metal Relic on Registeel Altar",
+    "mod": "Usar Relíquia Metálica no Altar de Registeel"
   },
   "cobbledex-rei-emi-jei.bundled.regieleki": {
-    "en": "Use Metal Relic on Regieleki Altar"
+    "en": "Use Metal Relic on Regieleki Altar",
+    "mod": "Usar Relíquia Metálica no Altar de Regieleki"
   },
   "cobbledex-rei-emi-jei.bundled.regidrago": {
-    "en": "Use Metal Relic on Regidrago Altar"
+    "en": "Use Metal Relic on Regidrago Altar",
+    "mod": "Usar Relíquia Metálica no Altar de Regidrago"
   },
   "cobbledex-rei-emi-jei.bundled.latias": {
-    "en": "Use Ruby Dew on Latias Altar"
+    "en": "Use Ruby Dew on Latias Altar",
+    "mod": "Usar Orvalho Rubi no Altar de Latias"
   },
   "cobbledex-rei-emi-jei.bundled.latios": {
-    "en": "Use Sapphire Dew on Latios Altar"
+    "en": "Use Sapphire Dew on Latios Altar",
+    "mod": "Usar Orvalho Safira no Altar de Latios"
   },
   "cobbledex-rei-emi-jei.bundled.kyogre": {
-    "en": "Use Ocean Core on Kyogre Altar"
+    "en": "Use Ocean Core on Kyogre Altar",
+    "mod": "Usar Núcleo Oceânico no Altar de Kyogre"
   },
   "cobbledex-rei-emi-jei.bundled.groudon": {
-    "en": "Use Earth Core on Groudon Altar"
+    "en": "Use Earth Core on Groudon Altar",
+    "mod": "Usar Núcleo Terrestre no Altar de Groudon"
   },
   "cobbledex-rei-emi-jei.bundled.rayquaza": {
-    "en": "Use Sky Core on Rayquaza Altar"
+    "en": "Use Sky Core on Rayquaza Altar",
+    "mod": "Usar Núcleo Celeste no Altar de Rayquaza"
   },
   "cobbledex-rei-emi-jei.bundled.deoxys": {
-    "en": "Use Meteorite Crystal on Deoxys Shrine"
+    "en": "Use Meteorite Crystal on Deoxys Shrine",
+    "mod": "Usar Cristal de Meteorito no Santuário de Deoxys"
   },
   "cobbledex-rei-emi-jei.bundled.calyrex": {
-    "en": "Use Calyrex Crown on Calyrex Statue"
+    "en": "Use Calyrex Crown on Calyrex Statue",
+    "mod": "Usar Coroa de Calyrex na Estátua de Calyrex"
   },
   "cobbledex-rei-emi-jei.bundled.glastrier": {
-    "en": "Plant Iceroot Carrot near Summon Anchor"
+    "en": "Plant Iceroot Carrot near Summon Anchor",
+    "mod": "Plantar Cenoura Gelada perto da Âncora de invocação"
   },
   "cobbledex-rei-emi-jei.bundled.spectrier": {
-    "en": "Plant Shaderoot Carrot near Summon Anchor"
+    "en": "Plant Shaderoot Carrot near Summon Anchor",
+    "mod": "Plantar Cenoura Sombria perto da Âncora de invocação"
   },
   "cobbledex-rei-emi-jei.bundled.mewtwo": {
-    "en": "Insert Ancient DNA + Cloning Catalyst into Resurrection Machine"
+    "en": "Insert Ancient DNA + Cloning Catalyst into Resurrection Machine",
+    "mod": "Inserir DNA Antigo + Catalisador de Clonagem na Máquina de Ressurreição"
   },
   "cobbledex-rei-emi-jei.bundled.type_null": {
-    "en": "Insert Fossilized Helmet into Resurrection Machine"
+    "en": "Insert Fossilized Helmet into Resurrection Machine",
+    "mod": "Inserir Capacete Fossilizado na Máquina de Ressurreição"
   },
   "cobbledex-rei-emi-jei.bundled.lugia_shadow": {
-    "en": "Use Shadow Soul Stone on Lugia"
+    "en": "Use Shadow Soul Stone on Lugia",
+    "mod": "Usar Pedra Alma Sombria em Lugia"
   },
   "cobbledex-rei-emi-jei.bundled.note.regi_nearby": {
-    "en": "Requires Regirock, Regice, Registeel nearby"
+    "en": "Requires Regirock, Regice, Registeel nearby",
+    "mod": "Requer Regirock, Regice, Registeel por perto"
   },
   "cobbledex-rei-emi-jei.bundled.note.calyrex_nearby": {
-    "en": "Requires Calyrex nearby"
+    "en": "Requires Calyrex nearby",
+    "mod": "Requer Calyrex por perto"
   },
   "cobbledex-rei-emi-jei.bundled.note.shadow_transform": {
-    "en": "Transforms Lugia into Shadow Lugia"
+    "en": "Transforms Lugia into Shadow Lugia",
+    "mod": "Transforma Lugia em Lugia Sombrio"
   },
   "category.cobbledex-rei-emi-jei.fossils": {
-    "en": "Fossil Resurrection"
+    "en": "Fossil Resurrection",
+    "mod": "Ressurreição de Fósseis"
   },
   "category.cobbledex-rei-emi-jei.type_chart": {
-    "en": "Type Chart"
+    "en": "Type Chart",
+    "mod": "Tabela de Tipos"
   },
   "category.cobbledex-rei-emi-jei.natures": {
-    "en": "Natures"
+    "en": "Natures",
+    "mod": "Naturezas"
   },
   "category.cobbledex-rei-emi-jei.marks": {
     "en": "Marks"
   },
   "cobbledex-rei-emi-jei.fossils.required": {
-    "en": "Required Fossils:"
+    "en": "Required Fossils:",
+    "mod": "Fósseis Necessários:"
   },
   "cobbledex-rei-emi-jei.typechart.weak": {
-    "en": "⬇ Weaknesses"
+    "en": "⬇ Weaknesses",
+    "mod": "⬇ Fraquezas"
   },
   "cobbledex-rei-emi-jei.typechart.resist": {
-    "en": "⬆ Resistances"
+    "en": "⬆ Resistances",
+    "mod": "⬆ Resistências"
   },
   "cobbledex-rei-emi-jei.typechart.immune": {
-    "en": "⛔ Immunities"
+    "en": "⛔ Immunities",
+    "mod": "⛔ Imunidades"
   },
   "cobbledex-rei-emi-jei.info.shoulder": {
-    "en": "★ Shoulder-mountable"
+    "en": "★ Shoulder-mountable",
+    "mod": "★ Pode ser carregado no ombro"
   },
   "cobbledex-rei-emi-jei.info.hidden_ability": {
-    "en": "(HA)"
+    "en": "(HA)",
+    "mod": "(HO)"
   },
   "cobbledex-rei-emi-jei.info.hidden_ability_full": {
     "en": "Hidden Ability"
@@ -1008,22 +1207,27 @@
     "en": "Added by %s"
   },
   "cobbledex-rei-emi-jei.stat.hp": {
-    "en": "HP"
+    "en": "HP",
+    "mod": "PS"
   },
   "cobbledex-rei-emi-jei.stat.atk": {
-    "en": "Atk"
+    "en": "Atk",
+    "mod": "Atq"
   },
   "cobbledex-rei-emi-jei.stat.def": {
     "en": "Def"
   },
   "cobbledex-rei-emi-jei.stat.spa": {
-    "en": "SpA"
+    "en": "SpA",
+    "mod": "AEs"
   },
   "cobbledex-rei-emi-jei.stat.spd": {
-    "en": "SpD"
+    "en": "SpD",
+    "mod": "DEs"
   },
   "cobbledex-rei-emi-jei.stat.spe": {
-    "en": "Spe"
+    "en": "Spe",
+    "mod": "Vel"
   },
   "cobbledex-rei-emi-jei.stats.bst": {
     "en": "BST: %d"
@@ -1032,22 +1236,28 @@
     "en": "EV: %s"
   },
   "cobbledex-rei-emi-jei.stat.attack": {
-    "en": "Attack"
+    "en": "Attack",
+    "mod": "Ataque"
   },
   "cobbledex-rei-emi-jei.stat.defense": {
-    "en": "Defense"
+    "en": "Defense",
+    "mod": "Defesa"
   },
   "cobbledex-rei-emi-jei.stat.sp_atk": {
-    "en": "Sp. Atk"
+    "en": "Sp. Atk",
+    "mod": "At.Esp"
   },
   "cobbledex-rei-emi-jei.stat.sp_def": {
-    "en": "Sp. Def"
+    "en": "Sp. Def",
+    "mod": "Df.Esp"
   },
   "cobbledex-rei-emi-jei.stat.speed": {
-    "en": "Speed"
+    "en": "Speed",
+    "mod": "Velocidade"
   },
   "cobbledex-rei-emi-jei.natures.name_col": {
-    "en": "Nature"
+    "en": "Nature",
+    "mod": "Natureza"
   },
   "cobbledex-rei-emi-jei.natures.up_col": {
     "en": "+Stat"
@@ -1065,25 +1275,31 @@
     "en": "%d drops"
   },
   "cobbledex-rei-emi-jei.tooltip.obtainment": {
-    "en": "%d obtainment"
+    "en": "%d obtainment",
+    "mod": "%d obtenção"
   },
   "cobbledex-rei-emi-jei.tooltip.form_of": {
     "en": "Form of %s"
   },
   "cobbledex-rei-emi-jei.moves.level_prefix": {
-    "en": "Lv.%d"
+    "en": "Lv.%d",
+    "mod": "Nv.%d"
   },
   "cobbledex-rei-emi-jei.label.legendary": {
-    "en": "Legendary"
+    "en": "Legendary",
+    "mod": "Lendário"
   },
   "cobbledex-rei-emi-jei.label.mythical": {
-    "en": "Mythical"
+    "en": "Mythical",
+    "mod": "Mítico"
   },
   "cobbledex-rei-emi-jei.label.ultra_beast": {
-    "en": "Ultra Beast"
+    "en": "Ultra Beast",
+    "mod": "Ultracriatura"
   },
   "cobbledex-rei-emi-jei.label.paradox": {
-    "en": "Paradox"
+    "en": "Paradox",
+    "mod": "Paradoxo"
   },
   "cobbledex-rei-emi-jei.exp_group.slow": {
     "en": "Slow"
@@ -1134,7 +1350,8 @@
     "en": "Riding Data"
   },
   "cobbledex-rei-emi-jei.source.local_only": {
-    "en": "From your local files, may differ from this server"
+    "en": "From your local files, may differ from this server",
+    "mod": "From your local files — may differ from this server"
   },
   "cobbledex-rei-emi-jei.moon.0": {
     "en": "Full Moon"

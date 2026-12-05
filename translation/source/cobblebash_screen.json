@@ -1,134 +1,177 @@
 {
   "screen.cobblebash_screen.simulator.title": {
-    "en": "Training Simulator"
+    "en": "Training Simulator",
+    "mod": "Simulador de treinamento"
   },
   "screen.cobblebash_screen.simulator.subtitle": {
-    "en": "League Challenges"
+    "en": "League Challenges",
+    "mod": "Desafios da Liga"
   },
   "screen.cobblebash_screen.simulator.tab.gyms": {
-    "en": "Gyms"
+    "en": "Gyms",
+    "mod": "Ginásios"
   },
   "screen.cobblebash_screen.simulator.tab.elite_four": {
-    "en": "Elite Four"
+    "en": "Elite Four",
+    "mod": "Elite dos Quatro"
   },
   "screen.cobblebash_screen.simulator.gym_target": {
-    "en": "%s Gym"
+    "en": "%s Gym",
+    "mod": "Ginásio do tipo %s"
   },
   "screen.cobblebash_screen.simulator.gym_name.bug": {
-    "en": "Bug"
+    "en": "Bug",
+    "mod": "Inseto"
   },
   "screen.cobblebash_screen.simulator.gym_name.dark": {
-    "en": "Dark"
+    "en": "Dark",
+    "mod": "Sombrio"
   },
   "screen.cobblebash_screen.simulator.gym_name.dragon": {
-    "en": "Dragon"
+    "en": "Dragon",
+    "mod": "Dragão"
   },
   "screen.cobblebash_screen.simulator.gym_name.electric": {
-    "en": "Electric"
+    "en": "Electric",
+    "mod": "Elétrico"
   },
   "screen.cobblebash_screen.simulator.gym_name.fairy": {
-    "en": "Fairy"
+    "en": "Fairy",
+    "mod": "Fada"
   },
   "screen.cobblebash_screen.simulator.gym_name.fighting": {
-    "en": "Fighting"
+    "en": "Fighting",
+    "mod": "Lutador"
   },
   "screen.cobblebash_screen.simulator.gym_name.fire": {
-    "en": "Fire"
+    "en": "Fire",
+    "mod": "Fogo"
   },
   "screen.cobblebash_screen.simulator.gym_name.flying": {
-    "en": "Flying"
+    "en": "Flying",
+    "mod": "Voador"
   },
   "screen.cobblebash_screen.simulator.gym_name.ghost": {
-    "en": "Ghost"
+    "en": "Ghost",
+    "mod": "Fantasma"
   },
   "screen.cobblebash_screen.simulator.gym_name.grass": {
-    "en": "Grass"
+    "en": "Grass",
+    "mod": "Planta"
   },
   "screen.cobblebash_screen.simulator.gym_name.ground": {
-    "en": "Ground"
+    "en": "Ground",
+    "mod": "Terra"
   },
   "screen.cobblebash_screen.simulator.gym_name.ice": {
-    "en": "Ice"
+    "en": "Ice",
+    "mod": "Gelo"
   },
   "screen.cobblebash_screen.simulator.gym_name.normal": {
     "en": "Normal"
   },
   "screen.cobblebash_screen.simulator.gym_name.poison": {
-    "en": "Poison"
+    "en": "Poison",
+    "mod": "Venenoso"
   },
   "screen.cobblebash_screen.simulator.gym_name.psychic": {
-    "en": "Psychic"
+    "en": "Psychic",
+    "mod": "Psíquico"
   },
   "screen.cobblebash_screen.simulator.gym_name.rock": {
-    "en": "Rock"
+    "en": "Rock",
+    "mod": "Pedra"
   },
   "screen.cobblebash_screen.simulator.gym_name.steel": {
-    "en": "Steel"
+    "en": "Steel",
+    "mod": "Aço"
   },
   "screen.cobblebash_screen.simulator.gym_name.water": {
-    "en": "Water"
+    "en": "Water",
+    "mod": "Água"
   },
   "screen.cobblebash_screen.simulator.unlocked": {
-    "en": "Unlocked"
+    "en": "Unlocked",
+    "mod": "Desbloqueado"
   },
   "screen.cobblebash_screen.simulator.no_elite_disc": {
-    "en": "Elite Four disc required"
+    "en": "Elite Four disc required",
+    "mod": "Requer o disco da Elite"
   },
   "screen.cobblebash_screen.simulator.clear_count": {
-    "en": "W:%s"
+    "en": "W:%s",
+    "mod": "V: %s"
   },
   "screen.cobblebash_screen.simulator.elite_title": {
-    "en": "Elite Four Gauntlet"
+    "en": "Elite Four Gauntlet",
+    "mod": "Desafio da Elite dos Quatro"
   },
   "screen.cobblebash_screen.simulator.elite_member.electric_ground": {
-    "en": "1  Electric / Ground"
+    "en": "1  Electric / Ground",
+    "mod": "1  Elétrico / Terra"
   },
   "screen.cobblebash_screen.simulator.elite_member.water_steel": {
-    "en": "2  Water / Steel"
+    "en": "2  Water / Steel",
+    "mod": "2  Água / Aço"
   },
   "screen.cobblebash_screen.simulator.elite_member.grass_ghost": {
-    "en": "3  Grass / Ghost"
+    "en": "3  Grass / Ghost",
+    "mod": "3  Planta / Fantasma"
   },
   "screen.cobblebash_screen.simulator.elite_member.fire_fairy": {
-    "en": "4  Fire / Fairy"
+    "en": "4  Fire / Fairy",
+    "mod": "4  Fogo / Fada"
   },
   "screen.cobblebash_screen.simulator.requires_gyms": {
-    "en": "Clear all %s gyms"
+    "en": "Clear all %s gyms",
+    "mod": "Conclua os %s ginásios"
   },
   "screen.cobblebash_screen.simulator.completed_count": {
-    "en": "Gyms cleared: %s / %s"
+    "en": "Gyms cleared: %s / %s",
+    "mod": "Ginásios concluídos: %s / %s"
   },
   "screen.cobblebash_screen.simulator.challenge_count": {
-    "en": "Challenges started: %s"
+    "en": "Challenges started: %s",
+    "mod": "Desafios iniciados: %s"
   },
   "screen.cobblebash_screen.simulator.active": {
-    "en": "Challenge active"
+    "en": "Challenge active",
+    "mod": "Desafio em andamento"
   },
   "screen.cobblebash_screen.simulator.standby": {
-    "en": "No active challenge"
+    "en": "No active challenge",
+    "mod": "Sem desafio ativo"
   },
   "screen.cobblebash_screen.simulator.confirm_title": {
-    "en": "Confirm Challenge"
+    "en": "Confirm Challenge",
+    "mod": "Confirmar desafio"
   },
   "screen.cobblebash_screen.simulator.confirm_enter": {
-    "en": "Enter this challenge now?"
+    "en": "Enter this challenge now?",
+    "mod": "Quer iniciar este desafio agora?"
   },
   "screen.cobblebash_screen.simulator.enter": {
-    "en": "Enter"
+    "en": "Enter",
+    "mod": "Iniciar"
   },
   "screen.cobblebash_screen.simulator.disc_ready": {
-    "en": "Elite Four disc ready"
+    "en": "Elite Four disc ready",
+    "mod": "Disco da Elite disponível"
   },
   "screen.cobblebash_screen.simulator.challenge": {
-    "en": "Challenge"
+    "en": "Challenge",
+    "mod": "Desafiar"
   },
   "screen.cobblebash_screen.simulator.unlock": {
-    "en": "Unlock"
+    "en": "Unlock",
+    "mod": "Desbloquear"
   },
   "screen.cobblebash_screen.simulator.locked": {
-    "en": "Locked"
+    "en": "Locked",
+    "mod": "Bloqueado"
   },
   "screen.cobblebash_screen.simulator.no_disc": {
-    "en": "Disc required"
+    "en": "Disc required",
+    "mod": "Requer disco"
   }
 }

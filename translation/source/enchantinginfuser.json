@@ -1,0 +1,44 @@
+{
+  "block.enchantinginfuser.advanced_enchanting_infuser": {
+    "en": "Advanced Enchanting Infuser"
+  },
+  "block.enchantinginfuser.description.choose": {
+    "en": "Choose enchantments for your gear."
+  },
+  "block.enchantinginfuser.description.chooseAndModify": {
+    "en": "Choose, modify and remove enchantments for your gear."
+  },
+  "block.enchantinginfuser.description.repair": {
+    "en": "Repair your gear with levels."
+  },
+  "block.enchantinginfuser.enchanting_infuser": {
+    "en": "Enchanting Infuser"
+  },
+  "gui.enchantinginfuser.tooltip.change": {
+    "en": "%s -> %s"
+  },
+  "gui.enchantinginfuser.tooltip.current_enchanting_power": {
+    "en": "Current Enchanting Power: %s / %s"
+  },
+  "gui.enchantinginfuser.tooltip.durability": {
+    "en": "Durability: %s"
+  },
+  "gui.enchantinginfuser.tooltip.enchanting_power.hint": {
+    "en": "Place more bookshelves in a square around the infuser on up to two layers."
+  },
+  "gui.enchantinginfuser.tooltip.incompatible": {
+    "en": "This enchantment is incompatible with: %s"
+  },
+  "gui.enchantinginfuser.tooltip.lowPower1": {
+    "en": "Further increasing the level for this enchantment requires an infuser with more enchanting power."
+  },
+  "gui.enchantinginfuser.tooltip.lowPower2": {
+    "en": "Modifying the level for this enchantment requires an infuser with more enchanting power."
+  },
+  "gui.enchantinginfuser.tooltip.points": {
+    "en": "Gain Experience Points"
+  },
+  "gui.enchantinginfuser.tooltip.unknown_enchantment": {
+    "en": "This enchantment is too powerful for an infuser with such little enchanting power."
+  }
+}

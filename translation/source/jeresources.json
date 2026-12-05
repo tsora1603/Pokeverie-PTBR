@@ -1,0 +1,521 @@
+{
+  "_comment": {
+    "en": "#Moon Phases"
+  },
+  "jer.dim.all": {
+    "en": "All",
+    "mod": "Tudo"
+  },
+  "jer.dim.minecraft:overworld": {
+    "en": "Overworld"
+  },
+  "jer.dim.minecraft:the_nether": {
+    "en": "The Nether"
+  },
+  "jer.dim.minecraft:the_end": {
+    "en": "The End"
+  },
+  "jer.page": {
+    "en": "Page",
+    "mod": "Pág."
+  },
+  "jer.of": {
+    "en": "of",
+    "mod": "de"
+  },
+  "jer.stacks": {
+    "en": "%s Stacks"
+  },
+  "jer.lightLevel": {
+    "en": "Light Level",
+    "mod": "Nível de luz"
+  },
+  "jer.lightLevel.below": {
+    "en": "Below %s",
+    "mod": "Inferior a %s"
+  },
+  "jer.lightLevel.above": {
+    "en": "Above %s",
+    "mod": "Superior a %s"
+  },
+  "jer.any": {
+    "en": "Any",
+    "mod": "Alguma"
+  },
+  "jer.dim.no": {
+    "en": "No Valid Spawn Dimensions",
+    "mod": "Sem Dimensões de Spawn Válidas"
+  },
+  "jer.not": {
+    "en": "Not",
+    "mod": "Não"
+  },
+  "jer.dungeon.title": {
+    "en": "Dungeon Chests",
+    "mod": "Baús de masmorra"
+  },
+  "jer.dungeon.abandonedMineshaftChest": {
+    "en": "Mineshaft"
+  },
+  "jer.dungeon.desertPyramidChest": {
+    "en": "Desert Temple",
+    "mod": "Templo do Deserto"
+  },
+  "jer.dungeon.pyramidJungleChest": {
+    "en": "Jungle Temple",
+    "mod": "Templo da Selva"
+  },
+  "jer.dungeon.strongholdCorridorChest": {
+    "en": "Stronghold Corridor",
+    "mod": "Corredor da Fortaleza"
+  },
+  "jer.dungeon.strongholdLibraryChest": {
+    "en": "Stronghold Library",
+    "mod": "Biblioteca da Fortaleza"
+  },
+  "jer.dungeon.strongholdCrossingChest": {
+    "en": "Stronghold Crossing",
+    "mod": "Travessia de Fortaleza"
+  },
+  "jer.dungeon.villageBlacksmithChest": {
+    "en": "Blacksmith",
+    "mod": "Ferreiro"
+  },
+  "jer.dungeon.spawnBonusChest": {
+    "en": "Bonus",
+    "mod": "Bônus"
+  },
+  "jer.dungeon.simpleDungeonChest": {
+    "en": "Dungeon",
+    "mod": "Masmorra"
+  },
+  "jer.dungeon.netherBridgeChest": {
+    "en": "Nether Fortress",
+    "mod": "Fortaleza do Nether"
+  },
+  "jer.dungeon.endCityTreasureChest": {
+    "en": "End City",
+    "mod": "Cidade do End"
+  },
+  "jer.dungeon.iglooChest": {
+    "en": "Igloo",
+    "mod": "Iglu"
+  },
+  "jer.dungeon.woodlandMansion": {
+    "en": "Woodland Mansion",
+    "mod": "Mansão da Floresta"
+  },
+  "jer.dungeon.village_weaponsmith": {
+    "en": "Village Weaponsmith",
+    "mod": "Armeiro da Aldeia"
+  },
+  "jer.dungeon.village_toolsmith": {
+    "en": "Village Toolsmith",
+    "mod": "Ferramentaria da Aldeia"
+  },
+  "jer.dungeon.village_armorer": {
+    "en": "Village Armorer",
+    "mod": "Armeiro da Aldeia"
+  },
+  "jer.dungeon.village_cartographer": {
+    "en": "Village Cartographer",
+    "mod": "Cartógrafo da Aldeia"
+  },
+  "jer.dungeon.village_mason": {
+    "en": "Village Mason",
+    "mod": "Pedreiro da Aldeia"
+  },
+  "jer.dungeon.village_shepherd": {
+    "en": "Village Shepherd",
+    "mod": "Pastor da Aldeia"
+  },
+  "jer.dungeon.village_butcher": {
+    "en": "Village Butcher",
+    "mod": "Açougueiro da Vila"
+  },
+  "jer.dungeon.village_fletcher": {
+    "en": "Village Fletcher",
+    "mod": "Aldeão Fletcher"
+  },
+  "jer.dungeon.village_fisher": {
+    "en": "Village Fisher",
+    "mod": "Pescador da Aldeia"
+  },
+  "jer.dungeon.village_tannery": {
+    "en": "Village Tannery",
+    "mod": "Curtume da Vila"
+  },
+  "jer.dungeon.village_temple": {
+    "en": "Village Temple",
+    "mod": "Templo da Aldeia"
+  },
+  "jer.dungeon.village_desert_house": {
+    "en": "Village Desert House",
+    "mod": "Casa do Deserto da Aldeia"
+  },
+  "jer.dungeon.village_plains_house": {
+    "en": "Village Plains House",
+    "mod": "Casa das Planícies da Aldeia"
+  },
+  "jer.dungeon.village_taiga_house": {
+    "en": "Village Taiga House",
+    "mod": "Casa da Aldeia Taiga"
+  },
+  "jer.dungeon.village_snowy_house": {
+    "en": "Village Snowy House",
+    "mod": "Casa de Neve da Aldeia"
+  },
+  "jer.dungeon.village_savanna_house": {
+    "en": "Village Savanna House",
+    "mod": "Casa da Aldeia Savana"
+  },
+  "jer.dungeon.underwater_ruin_small": {
+    "en": "Small Underwater Ruin",
+    "mod": "Pequena Ruína Subaquática"
+  },
+  "jer.dungeon.underwater_ruin_big": {
+    "en": "Big Underwater Ruin",
+    "mod": "Grande ruína subaquática"
+  },
+  "jer.dungeon.buried_treasure": {
+    "en": "Buried Treasure",
+    "mod": "Tesouro enterrado"
+  },
+  "jer.dungeon.shipwreck_map": {
+    "en": "Shipwreck Map",
+    "mod": "Mapa de naufrágios"
+  },
+  "jer.dungeon.shipwreck_supply": {
+    "en": "Shipwreck Supply",
+    "mod": "Fornecimento de naufrágios"
+  },
+  "jer.dungeon.shipwreck_treasure": {
+    "en": "Shipwreck Treasure",
+    "mod": "Tesouro de Naufrágio"
+  },
+  "jer.dungeon.pillager_outpost": {
+    "en": "Pillager Outpost",
+    "mod": "Posto Avançado do Pillager"
+  },
+  "jer.dungeon.bastion_treasure": {
+    "en": "Bastion Treasure",
+    "mod": "Tesouro Bastião"
+  },
+  "jer.dungeon.bastion_other": {
+    "en": "Bastion Other",
+    "mod": "Bastião Outros"
+  },
+  "jer.dungeon.bastion_bridge": {
+    "en": "Bastion Bridge",
+    "mod": "Ponte do Bastião"
+  },
+  "jer.dungeon.bastion_hoglin_stable": {
+    "en": "Bastion Hoglin Stable",
+    "mod": "Bastião Hoglin Estábulo"
+  },
+  "jer.dungeon.ruined_portal": {
+    "en": "Ruined Portal",
+    "mod": "Ruina de Portal"
+  },
+  "jer.dungeon.ancient_city": {
+    "en": "Ancient City",
+    "mod": "Cidade antiga"
+  },
+  "jer.dungeon.ancient_city_ice_box": {
+    "en": "Ancient City Ice Box",
+    "mod": "Antiga caixa de gelo cirt"
+  },
+  "jer.enchantments.title": {
+    "en": "Enchantments",
+    "mod": "Encantamentos"
+  },
+  "jer.plant.title": {
+    "en": "Plant Drops",
+    "mod": "Drops de Plantas"
+  },
+  "jer.worldgen.title": {
+    "en": "World Gen",
+    "mod": "Geração Mundial"
+  },
+  "jer.worldgen.silkTouch": {
+    "en": "Silk Touch Needed",
+    "mod": "Toque de seda necessário"
+  },
+  "jer.worldgen.biomes": {
+    "en": "Spawn Biomes",
+    "mod": "Spawn Biomas"
+  },
+  "jer.worldgen.dimensions": {
+    "en": "Valid Dimensions",
+    "mod": "Dimensões válidas"
+  },
+  "jer.worldgen.drops": {
+    "en": "Drops"
+  },
+  "jer.worldgen.average": {
+    "en": "Avg. Drops",
+    "mod": "Média de Drops"
+  },
+  "jer.worldgen.base": {
+    "en": "Normal"
+  },
+  "jer.worldgen.chance": {
+    "en": "with %s chance",
+    "mod": "com %s chance"
+  },
+  "jer.worldgen.affectedByFortune": {
+    "en": "(Affected By Fortune)",
+    "mod": "(Afetado pela Fortuna)"
+  },
+  "jer.worldgen.averageChunk": {
+    "en": "Avg. blocks per chunk",
+    "mod": "Média de blocos por chunk"
+  },
+  "jer.mob.title": {
+    "en": "Mob Drops"
+  },
+  "jer.mob.spawn": {
+    "en": "Spawn Biome:",
+    "mod": "Spawn Bioma:"
+  },
+  "jer.mob.biome": {
+    "en": "Spawn Biomes: Hover mouse here",
+    "mod": "Spawn Biomas: Passe o mouse aqui"
+  },
+  "jer.mob.exp": {
+    "en": "Experience",
+    "mod": "Experiência"
+  },
+  "jer.villager.title": {
+    "en": "Villager Trades",
+    "mod": "Comércio com aldeões"
+  },
+  "jer.villager.poi": {
+    "en": "Point of Interest",
+    "mod": "Ponto de interesse"
+  },
+  "jer.magmaCream.text": {
+    "en": "Small and Large Magma Cubes",
+    "mod": "Cubos de magma pequenos e grandes"
+  },
+  "jer.slimeBall.text": {
+    "en": "Tiny Slimes only",
+    "mod": "Só slimes minúsculos"
+  },
+  "jer.rareDrop.text": {
+    "en": "Rare Drop",
+    "mod": "Drop raro"
+  },
+  "jer.slimeScale.text": {
+    "en": "Scales with Slime Size",
+    "mod": "Escalas com tamanho de slime"
+  },
+  "jer.kingSlime.text": {
+    "en": "King Slimes only",
+    "mod": "Apenas King Slimes"
+  },
+  "jer.beheading.text": {
+    "en": "Beheading increases chance",
+    "mod": "Decapitação aumenta a chance"
+  },
+  "jer.randomAspect.text": {
+    "en": "Random Aspect",
+    "mod": "Aspecto Aleatório"
+  },
+  "jer.equipmentDrop.text": {
+    "en": "Dropped Equipment",
+    "mod": "Equipamento Drop"
+  },
+  "jer.affectedByLooting.text": {
+    "en": "Affected by Looting",
+    "mod": "Afetado por saques"
+  },
+  "jer.powered.text": {
+    "en": "When powered",
+    "mod": "Quando energizado"
+  },
+  "jer.burning.text": {
+    "en": "When on fire",
+    "mod": "Quando em chamas"
+  },
+  "jer.notBurning.text": {
+    "en": "When not on fire",
+    "mod": "Quando não está em chamas"
+  },
+  "jer.wet.text": {
+    "en": "When wet",
+    "mod": "Quando molhado"
+  },
+  "jer.notWet.text": {
+    "en": "When not wet",
+    "mod": "Quando não molhado"
+  },
+  "jer.hasPotion.text": {
+    "en": "When affected by %s",
+    "mod": "Quando afetado por %s"
+  },
+  "jer.hasNoPotion.text": {
+    "en": "When not affected by %s",
+    "mod": "Quando não afetado por %s"
+  },
+  "jer.beyond.text": {
+    "en": "Further than %sm from spawn",
+    "mod": "Além de %sm do spawn"
+  },
+  "jer.nearer.text": {
+    "en": "Closer than %sm from spawn",
+    "mod": "Mais perto do que %sm do spawn"
+  },
+  "jer.raining.text": {
+    "en": "When raining",
+    "mod": "Quando chover"
+  },
+  "jer.dry.text": {
+    "en": "When not raining",
+    "mod": "Quando não chove"
+  },
+  "jer.thundering.text": {
+    "en": "When storming",
+    "mod": "Quando em tempestade"
+  },
+  "jer.notThundering.text": {
+    "en": "When not storming",
+    "mod": "Quando não estiver em tempestade"
+  },
+  "jer.moonPhase.text": {
+    "en": "During %s Moon",
+    "mod": "Durante %s Lua"
+  },
+  "jer.notMoonPhase.text": {
+    "en": "Out of %s Moon",
+    "mod": "Fora da lua de %s"
+  },
+  "jer.pastTime.text": {
+    "en": "Day time past %s",
+    "mod": "Dia passado %s"
+  },
+  "jer.beforeTime.text": {
+    "en": "Day time before %s",
+    "mod": "Dia antes %s"
+  },
+  "jer.pastWorldTime.text": {
+    "en": "World time past %s",
+    "mod": "Hora mundial passada %s"
+  },
+  "jer.beforeWorldTime.text": {
+    "en": "World time before %s",
+    "mod": "Hora mundial antes %s"
+  },
+  "jer.pastWorldDifficulty.text": {
+    "en": "Past World Difficulty %s",
+    "mod": "Dificuldade do mundo passado %s"
+  },
+  "jer.beforeWorldDifficulty.text": {
+    "en": "Before World Difficulty %s",
+    "mod": "Antes da dificuldade mundial %s"
+  },
+  "jer.gameDifficulty.text": {
+    "en": "Difficulty %s",
+    "mod": "Dificuldade %s"
+  },
+  "jer.notGameDifficulty.text": {
+    "en": "Difficulty not %s",
+    "mod": "Dificuldade não %s"
+  },
+  "jer.inDimension.text": {
+    "en": "In Dimension %s",
+    "mod": "Em Dimensão %s"
+  },
+  "jer.notInDimension.text": {
+    "en": "Not in Dimension %s",
+    "mod": "Não na dimensão %s"
+  },
+  "jer.inBiome.text": {
+    "en": "In Biome %s",
+    "mod": "No bioma %s"
+  },
+  "jer.notInBiome.text": {
+    "en": "Not in Biome %s",
+    "mod": "Não está no bioma %s"
+  },
+  "jer.onBlock.text": {
+    "en": "On %s",
+    "mod": "No %s"
+  },
+  "jer.notOnBlock.text": {
+    "en": "Not on %s",
+    "mod": "Não no %s"
+  },
+  "jer.below.text": {
+    "en": "Below Y Level %s",
+    "mod": "Abaixo do nível Y %s"
+  },
+  "jer.above.text": {
+    "en": "Above Y Level %s",
+    "mod": "Acima do Nível Y %s"
+  },
+  "jer.playerOnline.text": {
+    "en": "When Player %s online",
+    "mod": "Quando o jogador %s está online"
+  },
+  "jer.playerOffline.text": {
+    "en": "When Player %s offline",
+    "mod": "Quando o jogador %s está offline"
+  },
+  "jer.playerKill.text": {
+    "en": "Killed by a Player",
+    "mod": "Morto por um jogador"
+  },
+  "jer.notPlayerKill.text": {
+    "en": "Not killed by a Player",
+    "mod": "Não morto por um jogador"
+  },
+  "jer.aboveLooting.text": {
+    "en": "Looting above %s",
+    "mod": "Saque acima de %s"
+  },
+  "jer.belowLooting.text": {
+    "en": "Looting below %s",
+    "mod": "Saque abaixo de %s"
+  },
+  "jer.killedBy.text": {
+    "en": "When killed by %s",
+    "mod": "Quando morto por %s"
+  },
+  "jer.notKilledBy.text": {
+    "en": "When not killed by %s",
+    "mod": "Quando não for morto por %s"
+  },
+  "jer.full.moon": {
+    "en": "Full",
+    "mod": "Cheio"
+  },
+  "jer.waning_gibbous.moon": {
+    "en": "Waning Gibbous",
+    "mod": "Minguante Gibosa"
+  },
+  "jer.third_quarter.moon": {
+    "en": "Third Quarter",
+    "mod": "Terceiro trimestre"
+  },
+  "jer.waning_crescent.moon": {
+    "en": "Waning Crescent",
+    "mod": "Crescente Minguante"
+  },
+  "jer.new.moon": {
+    "en": "New",
+    "mod": "Nova"
+  },
+  "jer.waxing_crescent.moon": {
+    "en": "Waxing Crescent",
+    "mod": "Quarto crescente"
+  },
+  "jer.first_quarter.moon": {
+    "en": "First Quarter",
+    "mod": "Primeiro quarto"
+  },
+  "jer.waxing_gibbous.moon": {
+    "en": "Waxing Gibbous",
+    "mod": "Depilação Gibosa"
+  }
+}

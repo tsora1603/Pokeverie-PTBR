@@ -1,4 +1,28 @@
 {
+  "effect.maxrepel.repel": {
+    "en": "Repel"
+  },
+  "effect.maxrepel.super_repel": {
+    "en": "Super Repel"
+  },
+  "effect.maxrepel.max_repel": {
+    "en": "Max Repel"
+  },
+  "item.maxrepel.repel": {
+    "en": "Repel"
+  },
+  "item.maxrepel.super_repel": {
+    "en": "Super Repel"
+  },
+  "item.maxrepel.max_repel": {
+    "en": "Max Repel"
+  },
+  "block.maxrepel.repel_sprayer": {
+    "en": "Repel Sprayer"
+  },
+  "block.maxrepel.creative_sprayer": {
+    "en": "Creative Sprayer"
+  },
   "effect.maxrepel.repel.description": {
     "en": "Prevents wild Pokémon from spawning nearby."
   },

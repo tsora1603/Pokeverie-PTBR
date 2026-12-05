@@ -1,0 +1,2392 @@
+{
+  "advancements.adventure.globe.description": {
+    "en": "Spin a globe at ludicrous speed",
+    "mod": "Gire um Globo muito rápido"
+  },
+  "advancements.adventure.globe.title": {
+    "en": "You Spin Me Right Round Baby",
+    "mod": "O Mundo dá Voltas"
+  },
+  "advancements.adventure.road_sign.description": {
+    "en": "Follow me to find a village"
+  },
+  "advancements.adventure.road_sign.title": {
+    "en": "This Must be a Sign!"
+  },
+  "advancements.adventure.cannon.title": {
+    "en": "Up up and away"
+  },
+  "advancements.adventure.cannon.description": {
+    "en": "Shoot yourself with a cannon"
+  },
+  "advancements.husbandry.soap.description": {
+    "en": "Eat a bar of soap. Don't try this at home",
+    "mod": "Coma uma Barra de Sabão. Não tente isso em casa!"
+  },
+  "advancements.husbandry.soap.title": {
+    "en": "Tide Pod Challenge",
+    "mod": "Sabão Comer"
+  },
+  "advancements.husbandry.sus_stew.description": {
+    "en": "Drink a suspicious stew",
+    "mod": "Beba um Ensopado Suspeito"
+  },
+  "advancements.husbandry.sus_stew.title": {
+    "en": "When the Stew is Sus",
+    "mod": "Tem uma Mosca na minha Sopa"
+  },
+  "advancements.husbandry.turn_table.description": {
+    "en": "Use a Turn Table to rotate yourself",
+    "mod": "Use uma Mesa Giratória para se rotacionar"
+  },
+  "advancements.husbandry.turn_table.title": {
+    "en": "How the Turn Tables",
+    "mod": "Quando a Gira Girou"
+  },
+  "advancements.husbandry.wrench.description": {
+    "en": "Use a Wrench to rotate a block",
+    "mod": "Use uma Chave Inglesa para girar um bloco"
+  },
+  "advancements.husbandry.wrench.title": {
+    "en": "Engineer Gaming",
+    "mod": "Engenheiro Civil"
+  },
+  "advancements.husbandry.angry_birds.title": {
+    "en": "Angry Birds"
+  },
+  "advancements.husbandry.angry_birds.description": {
+    "en": "Toss a parrot with a slingshot"
+  },
+  "advancements.nether.goblet.description": {
+    "en": "Drink from a Chalice",
+    "mod": "Beba de um Cálice"
+  },
+  "advancements.nether.goblet.title": {
+    "en": "Consume the Concoction Chalice",
+    "mod": "Cálice, Cálice, Cálice, você me deixa louco!"
+  },
+  "advancements.story.unenchanter.description": {
+    "en": "Grind an Enchanted Golden Apple",
+    "mod": "Desencante uma Maçã Dourada Encantada"
+  },
+  "advancements.story.unenchanter.title": {
+    "en": "Why Would You do That!?",
+    "mod": "Por que você fez isso!?"
+  },
+  "block.supplementaries.banner.dragon.black": {
+    "en": "Black Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.blue": {
+    "en": "Blue Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.brown": {
+    "en": "Brown Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.cyan": {
+    "en": "Cyan Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.gray": {
+    "en": "Gray Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.green": {
+    "en": "Green Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.light_blue": {
+    "en": "Light Blue Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.light_gray": {
+    "en": "Light Gray Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.lime": {
+    "en": "Lime Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.magenta": {
+    "en": "Magenta Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.orange": {
+    "en": "Orange Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.pink": {
+    "en": "Pink Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.purple": {
+    "en": "Purple Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.red": {
+    "en": "Red Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.white": {
+    "en": "White Dragon Charge"
+  },
+  "block.supplementaries.banner.dragon.yellow": {
+    "en": "Yellow Dragon Charge"
+  },
+  "item.supplementaries.dragon_banner_pattern.desc": {
+    "en": "Dragon Charge",
+    "mod": "Dragão"
+  },
+  "item.supplementaries.dragon_banner_pattern": {
+    "en": "Banner Pattern",
+    "mod": "Figura para Estandarte"
+  },
+  "trim_pattern.supplementaries.blast": {
+    "en": "Blast Armor Trim"
+  },
+  "item.supplementaries.blast_armor_trim_smithing_template": {
+    "en": "Smithing Template"
+  },
+  "block.supplementaries.ash": {
+    "en": "Ash",
+    "mod": "Cinzas"
+  },
+  "block.supplementaries.ash_bricks": {
+    "en": "Ash Bricks",
+    "mod": "Tijolos de Cinzas"
+  },
+  "block.supplementaries.ash_bricks_slab": {
+    "en": "Ash Brick Slab",
+    "mod": "Laje de Tijolos de Cinzas"
+  },
+  "block.supplementaries.ash_bricks_stairs": {
+    "en": "Ash Brick Stairs",
+    "mod": "Escadas de Tijolos de Cinzas"
+  },
+  "block.supplementaries.ash_bricks_wall": {
+    "en": "Ash Brick Wall",
+    "mod": "Muro de Tijolos de Cinzas"
+  },
+  "block.supplementaries.ashen_basalt": {
+    "en": "Basalt",
+    "mod": "Basalto"
+  },
+  "block.supplementaries.barnacles": {
+    "en": "Barnacles",
+    "mod": "Cracas"
+  },
+  "block.supplementaries.awning": {
+    "en": "Awning",
+    "mod": "Toldo"
+  },
+  "block.supplementaries.awning_black": {
+    "en": "Black Awning",
+    "mod": "Toldo Preto"
+  },
+  "block.supplementaries.awning_blue": {
+    "en": "Blue Awning",
+    "mod": "Toldo Azul"
+  },
+  "block.supplementaries.awning_brown": {
+    "en": "Brown Awning",
+    "mod": "Toldo Marrom"
+  },
+  "block.supplementaries.awning_cyan": {
+    "en": "Cyan Awning",
+    "mod": "Toldo Ciano"
+  },
+  "block.supplementaries.awning_gray": {
+    "en": "Gray Awning",
+    "mod": "Toldo Cinza"
+  },
+  "block.supplementaries.awning_green": {
+    "en": "Green Awning",
+    "mod": "Toldo Verde"
+  },
+  "block.supplementaries.awning_light_blue": {
+    "en": "Light Blue Awning",
+    "mod": "Toldo Azul-Claro"
+  },
+  "block.supplementaries.awning_light_gray": {
+    "en": "Light Gray Awning",
+    "mod": "Toldo Cinza-Claro"
+  },
+  "block.supplementaries.awning_lime": {
+    "en": "Lime Awning",
+    "mod": "Toldo Verde-Limão"
+  },
+  "block.supplementaries.awning_magenta": {
+    "en": "Magenta Awning",
+    "mod": "Toldo Magenta"
+  },
+  "block.supplementaries.awning_orange": {
+    "en": "Orange Awning",
+    "mod": "Toldo Laranja"
+  },
+  "block.supplementaries.awning_pink": {
+    "en": "Pink Awning",
+    "mod": "Toldo Rosa"
+  },
+  "block.supplementaries.awning_purple": {
+    "en": "Purple Awning",
+    "mod": "Toldo Roxo"
+  },
+  "block.supplementaries.awning_red": {
+    "en": "Red Awning",
+    "mod": "Toldo Vermelho"
+  },
+  "block.supplementaries.awning_white": {
+    "en": "White Awning",
+    "mod": "Toldo Branco"
+  },
+  "block.supplementaries.awning_yellow": {
+    "en": "Yellow Awning",
+    "mod": "Toldo Amarelo"
+  },
+  "block.supplementaries.bamboo_spikes": {
+    "en": "Bamboo Spikes",
+    "mod": "Espinhos de Bambu"
+  },
+  "block.supplementaries.bellows": {
+    "en": "Bellows",
+    "mod": "Fole"
+  },
+  "block.supplementaries.blackboard": {
+    "en": "Blackboard",
+    "mod": "Quadro Negro"
+  },
+  "block.supplementaries.blackstone_lamp": {
+    "en": "Blackstone Lamp",
+    "mod": "Lâmpada de Pedra-Negra"
+  },
+  "block.supplementaries.blackstone_tile": {
+    "en": "Blackstone Tiles",
+    "mod": "Ladrilhos de Pedra-Negra"
+  },
+  "block.supplementaries.blackstone_tile_slab": {
+    "en": "Blackstone Tile Slab",
+    "mod": "Laje de Ladrilhos de Pedra-Negra"
+  },
+  "block.supplementaries.blackstone_tile_stairs": {
+    "en": "Blackstone Tile Stairs",
+    "mod": "Escadas de Ladrilhos de Pedra-Negra"
+  },
+  "block.supplementaries.blackstone_tile_wall": {
+    "en": "Blackstone Tile Wall",
+    "mod": "Muro de Ladrilhos de Pedra-Negra"
+  },
+  "block.supplementaries.blaze_rod": {
+    "en": "Blaze Rod",
+    "mod": "Vara de Blaze"
+  },
+  "block.supplementaries.breeze_rod": {
+    "en": "Breeze Rod"
+  },
+  "block.supplementaries.book_pile": {
+    "en": "Book Pile",
+    "mod": "Livros Empilhados"
+  },
+  "block.supplementaries.book_pile_horizontal": {
+    "en": "Book Pile",
+    "mod": "Livros Empilhados"
+  },
+  "block.supplementaries.bubble_block": {
+    "en": "Bubble Block",
+    "mod": "Bloco de Bolha"
+  },
+  "block.supplementaries.cage": {
+    "en": "Cage",
+    "mod": "Gaiola"
+  },
+  "block.supplementaries.candelabra": {
+    "en": "Gold Candelabra",
+    "mod": "Candelabro Dourado"
+  },
+  "block.supplementaries.candle_holder": {
+    "en": "Candle Holder",
+    "mod": "Suporte de Vela"
+  },
+  "block.supplementaries.candle_holder_black": {
+    "en": "Black Candle Holder",
+    "mod": "Suporte de Vela Preta"
+  },
+  "block.supplementaries.candle_holder_blue": {
+    "en": "Blue Candle Holder",
+    "mod": "Suporte de Vela Azul"
+  },
+  "block.supplementaries.candle_holder_brown": {
+    "en": "Brown Candle Holder",
+    "mod": "Suporte de Vela Marrom"
+  },
+  "block.supplementaries.candle_holder_cyan": {
+    "en": "Cyan Candle Holder",
+    "mod": "Suporte de Vela Ciano"
+  },
+  "block.supplementaries.candle_holder_gray": {
+    "en": "Gray Candle Holder",
+    "mod": "Suporte de Vela Cinza"
+  },
+  "block.supplementaries.candle_holder_green": {
+    "en": "Green Candle Holder",
+    "mod": "Suporte de Vela Verde"
+  },
+  "block.supplementaries.candle_holder_light_blue": {
+    "en": "Light Blue Candle Holder",
+    "mod": "Suporte de Vela Azul-Clara"
+  },
+  "block.supplementaries.candle_holder_light_gray": {
+    "en": "Light Gray Candle Holder",
+    "mod": "Suporte de Vela Cinza-Clara"
+  },
+  "block.supplementaries.candle_holder_lime": {
+    "en": "Lime Candle Holder",
+    "mod": "Suporte de Vela Verde-Limão"
+  },
+  "block.supplementaries.candle_holder_magenta": {
+    "en": "Magenta Candle Holder",
+    "mod": "Suporte de Vela Magenta"
+  },
+  "block.supplementaries.candle_holder_orange": {
+    "en": "Orange Candle Holder",
+    "mod": "Suporte de Vela Laranja"
+  },
+  "block.supplementaries.candle_holder_pink": {
+    "en": "Pink Candle Holder",
+    "mod": "Suporte de Vela Rosa"
+  },
+  "block.supplementaries.candle_holder_purple": {
+    "en": "Purple Candle Holder",
+    "mod": "Suporte de Vela Roxa"
+  },
+  "block.supplementaries.candle_holder_red": {
+    "en": "Red Candle Holder",
+    "mod": "Suporte de Vela Vermelha"
+  },
+  "block.supplementaries.candle_holder_soul": {
+    "en": "Soul Candle Holder",
+    "mod": "Suporte de Vela das Almas"
+  },
+  "block.supplementaries.candle_holder_ender": {
+    "en": "Ender Candle Holder",
+    "mod": "Suporte de Vela de Ender"
+  },
+  "block.supplementaries.candle_holder_cupric": {
+    "en": "Cupric Candle Holder",
+    "mod": "Suporte de Vela Cúprica"
+  },
+  "block.supplementaries.candle_holder_spectacle": {
+    "en": "Spectacle Candle Holder",
+    "mod": "Suporte de Vela Espetacular"
+  },
+  "block.supplementaries.candle_holder_white": {
+    "en": "White Candle Holder",
+    "mod": "Suporte de Vela Branca"
+  },
+  "block.supplementaries.candle_holder_yellow": {
+    "en": "Yellow Candle Holder",
+    "mod": "Suporte de Vela Amarela"
+  },
+  "block.supplementaries.cannon": {
+    "en": "Cannon",
+    "mod": "Canhão"
+  },
+  "block.supplementaries.cannonball": {
+    "en": "Cannonball",
+    "mod": "Bala de Canhão"
+  },
+  "block.supplementaries.checker_block": {
+    "en": "Checker Block",
+    "mod": "Bloco de Xadrez"
+  },
+  "block.supplementaries.checker_slab": {
+    "en": "Checker Slab",
+    "mod": "Laje de Xadrez"
+  },
+  "block.supplementaries.clock_block": {
+    "en": "Clock Block",
+    "mod": "Bloco de Relógio"
+  },
+  "block.supplementaries.cog_block": {
+    "en": "Cog Block",
+    "mod": "Bloco de Engrenagens"
+  },
+  "block.supplementaries.crank": {
+    "en": "Crank",
+    "mod": "Manivela"
+  },
+  "block.supplementaries.crystal_display": {
+    "en": "Crystal Display",
+    "mod": "Painel de Cristal"
+  },
+  "block.supplementaries.daub": {
+    "en": "Daub",
+    "mod": "Argamassa"
+  },
+  "block.supplementaries.daub_brace": {
+    "en": "Wattle and Daub Brace",
+    "mod": "Braçadeira com Argamassa"
+  },
+  "block.supplementaries.daub_cross_brace": {
+    "en": "Wattle and Daub Cross Brace",
+    "mod": "Braçadeira Cruzada com Argamassa"
+  },
+  "block.supplementaries.daub_frame": {
+    "en": "Wattle and Daub Frame",
+    "mod": "Armação com Argamassa"
+  },
+  "block.supplementaries.deepslate_lamp": {
+    "en": "Deepslate Lamp",
+    "mod": "Lâmpada de Ardosiabissal"
+  },
+  "block.supplementaries.doormat": {
+    "en": "Doormat",
+    "mod": "Carpete"
+  },
+  "block.supplementaries.end_stone_lamp": {
+    "en": "End Stone Lamp",
+    "mod": "Lâmpada de Pedra do End"
+  },
+  "block.supplementaries.enderman_head": {
+    "en": "Enderman Head",
+    "mod": "Cabeça de Enderman"
+  },
+  "block.supplementaries.faucet": {
+    "en": "Faucet",
+    "mod": "Torneira"
+  },
+  "block.supplementaries.feather_block": {
+    "en": "Feather Block",
+    "mod": "Bloco de Penas"
+  },
+  "block.supplementaries.fine_wood": {
+    "en": "Fine Wood",
+    "mod": "Madeira Fina"
+  },
+  "block.supplementaries.fine_wood_slab": {
+    "en": "Fine Wood Slab",
+    "mod": "Laje de Madeira Fina"
+  },
+  "block.supplementaries.fine_wood_stairs": {
+    "en": "Fine Wood Stairs",
+    "mod": "Escadas de Madeira Fina"
+  },
+  "block.supplementaries.fire_pit": {
+    "en": "Fire Pit",
+    "mod": "Lumeeira"
+  },
+  "block.supplementaries.ominous_flag": {
+    "en": "Ominous Flag"
+  },
+  "block.supplementaries.flag": {
+    "en": "Flag",
+    "mod": "Bandeira"
+  },
+  "block.supplementaries.flag_black": {
+    "en": "Black Flag",
+    "mod": "Bandeira Preta"
+  },
+  "block.supplementaries.flag_blue": {
+    "en": "Blue Flag",
+    "mod": "Bandeira Azul"
+  },
+  "block.supplementaries.flag_brown": {
+    "en": "Brown Flag",
+    "mod": "Bandeira Marrom"
+  },
+  "block.supplementaries.flag_cyan": {
+    "en": "Cyan Flag",
+    "mod": "Bandeira Ciano"
+  },
+  "block.supplementaries.flag_gray": {
+    "en": "Gray Flag",
+    "mod": "Bandeira Cinza"
+  },
+  "block.supplementaries.flag_green": {
+    "en": "Green Flag",
+    "mod": "Bandeira Verde"
+  },
+  "block.supplementaries.flag_light_blue": {
+    "en": "Light Blue Flag",
+    "mod": "Bandeira Azul-Clara"
+  },
+  "block.supplementaries.flag_light_gray": {
+    "en": "Light Gray Flag",
+    "mod": "Bandeira Cinza-Clara"
+  },
+  "block.supplementaries.flag_lime": {
+    "en": "Lime Flag",
+    "mod": "Bandeira Verde-Limão"
+  },
+  "block.supplementaries.flag_magenta": {
+    "en": "Magenta Flag",
+    "mod": "Bandeira Magenta"
+  },
+  "block.supplementaries.flag_orange": {
+    "en": "Orange Flag",
+    "mod": "Bandeira Laranja"
+  },
+  "block.supplementaries.flag_pink": {
+    "en": "Pink Flag",
+    "mod": "Bandeira Rosa"
+  },
+  "block.supplementaries.flag_purple": {
+    "en": "Purple Flag",
+    "mod": "Bandeira Roxa"
+  },
+  "block.supplementaries.flag_red": {
+    "en": "Red Flag",
+    "mod": "Bandeira Vermelha"
+  },
+  "block.supplementaries.flag_white": {
+    "en": "White Flag",
+    "mod": "Bandeira Branca"
+  },
+  "block.supplementaries.flag_yellow": {
+    "en": "Yellow Flag",
+    "mod": "Bandeira Amarela"
+  },
+  "block.supplementaries.flax": {
+    "en": "Flax",
+    "mod": "Linho"
+  },
+  "block.supplementaries.flax_block": {
+    "en": "Flax Bale",
+    "mod": "Fardo de Linho"
+  },
+  "block.supplementaries.flint_block": {
+    "en": "Block of Flint",
+    "mod": "Bloco de Sílex"
+  },
+  "block.supplementaries.flower_box": {
+    "en": "Flower Box",
+    "mod": "Floreira"
+  },
+  "block.supplementaries.fodder": {
+    "en": "Fodder",
+    "mod": "Ração"
+  },
+  "block.supplementaries.globe": {
+    "en": "Globe",
+    "mod": "Globo"
+  },
+  "block.supplementaries.globe_sepia": {
+    "en": "Sepia Globe",
+    "mod": "Globo Sépia"
+  },
+  "block.supplementaries.goblet": {
+    "en": "Goblet",
+    "mod": "Cálice"
+  },
+  "block.supplementaries.gold_door": {
+    "en": "Gold Door",
+    "mod": "Porta de Ouro"
+  },
+  "block.supplementaries.gold_gate": {
+    "en": "Gold Gate",
+    "mod": "Portão de Ouro"
+  },
+  "block.supplementaries.gold_lantern": {
+    "en": "Gold Lantern",
+    "mod": "Lampião de Ouro"
+  },
+  "block.supplementaries.gold_trapdoor": {
+    "en": "Gold Trapdoor",
+    "mod": "Alçapão de Ouro"
+  },
+  "block.supplementaries.gravel_bricks": {
+    "en": "Gravel Bricks",
+    "mod": "Tijolos de Cascalho"
+  },
+  "block.supplementaries.grouper": {
+    "en": "Grouper"
+  },
+  "block.supplementaries.gunpowder": {
+    "en": "Gunpowder",
+    "mod": "Pólvora"
+  },
+  "block.supplementaries.hourglass": {
+    "en": "Hourglass",
+    "mod": "Ampulheta"
+  },
+  "block.supplementaries.iron_gate": {
+    "en": "Iron Gate",
+    "mod": "Portão de Ferro"
+  },
+  "block.supplementaries.item_shelf": {
+    "en": "Item Shelf",
+    "mod": "Prateleira"
+  },
+  "block.supplementaries.jar": {
+    "en": "Jar",
+    "mod": "Jarro"
+  },
+  "block.supplementaries.jar_boat": {
+    "en": "Boat in a Jar",
+    "mod": "Bote com Jarro"
+  },
+  "block.supplementaries.jar_tinted": {
+    "en": "Tinted Jar",
+    "mod": "Jarro Fosco"
+  },
+  "block.supplementaries.brittlestone": {
+    "en": "Brittlestone"
+  },
+  "block.supplementaries.brittlestone_bricks": {
+    "en": "Brittlestone Bricks"
+  },
+  "block.supplementaries.brittlestone_bricks_slab": {
+    "en": "Brittlestone Brick Slab"
+  },
+  "block.supplementaries.brittlestone_bricks_stairs": {
+    "en": "Brittlestone Brick Stairs"
+  },
+  "block.supplementaries.brittlestone_bricks_wall": {
+    "en": "Brittlestone Brick Wall"
+  },
+  "block.supplementaries.lapis_bricks": {
+    "en": "Lapis Bricks",
+    "mod": "Tijolos de Lápis"
+  },
+  "block.supplementaries.lapis_bricks_slab": {
+    "en": "Lapis Brick Slab",
+    "mod": "Laje de Tijolos de Lápis"
+  },
+  "block.supplementaries.lapis_bricks_stairs": {
+    "en": "Lapis Brick Stairs",
+    "mod": "Escadas de Tijolos de Lápis"
+  },
+  "block.supplementaries.lapis_bricks_wall": {
+    "en": "Lapis Brick Wall",
+    "mod": "Muro de Tijolos de Lápis"
+  },
+  "block.supplementaries.lead_door": {
+    "en": "Lead Door",
+    "mod": "Porta de Chumbo"
+  },
+  "block.supplementaries.lead_lantern": {
+    "en": "Lead Lantern",
+    "mod": "Lampião de Chumbo"
+  },
+  "block.supplementaries.lead_trapdoor": {
+    "en": "Lead Trapdoor",
+    "mod": "Alçapão de Chumbo"
+  },
+  "block.supplementaries.lock_block": {
+    "en": "Lock Block",
+    "mod": "Fechadura"
+  },
+  "block.supplementaries.lumisene": {
+    "en": "Lumisene",
+    "mod": "Incendina"
+  },
+  "block.supplementaries.lunch_basket": {
+    "en": "Lunch Basket",
+    "mod": "Lancheira"
+  },
+  "block.supplementaries.netherite_door": {
+    "en": "Netherite Door",
+    "mod": "Porta de Netherita"
+  },
+  "block.supplementaries.netherite_trapdoor": {
+    "en": "Netherite Trapdoor",
+    "mod": "Alçapão de Netherita"
+  },
+  "block.supplementaries.notice_board": {
+    "en": "Notice Board",
+    "mod": "Quadro de Avisos"
+  },
+  "block.supplementaries.pancake": {
+    "en": "Pancake",
+    "mod": "Panqueca"
+  },
+  "block.supplementaries.pedestal": {
+    "en": "Pedestal"
+  },
+  "item.supplementaries.pignata": {
+    "en": "Pigñata"
+  },
+  "entity.supplementaries.pignata": {
+    "en": "Pigñata"
+  },
+  "block.supplementaries.pignata_anchor": {
+    "en": "Pigñata Anchor"
+  },
+  "block.supplementaries.planter": {
+    "en": "Planter",
+    "mod": "Jardineira"
+  },
+  "block.supplementaries.potted_flax": {
+    "en": "Potted Flax",
+    "mod": "Linho Envasado"
+  },
+  "block.supplementaries.present": {
+    "en": "Present",
+    "mod": "Presente"
+  },
+  "block.supplementaries.present_black": {
+    "en": "Black Present",
+    "mod": "Presente Preto"
+  },
+  "block.supplementaries.present_blue": {
+    "en": "Blue Present",
+    "mod": "Presente Azul"
+  },
+  "block.supplementaries.present_brown": {
+    "en": "Brown Present",
+    "mod": "Presente Marrom"
+  },
+  "block.supplementaries.present_cyan": {
+    "en": "Cyan Present",
+    "mod": "Presente Ciano"
+  },
+  "block.supplementaries.present_gray": {
+    "en": "Gray Present",
+    "mod": "Presente Cinza"
+  },
+  "block.supplementaries.present_green": {
+    "en": "Green Present",
+    "mod": "Presente Verde"
+  },
+  "block.supplementaries.present_light_blue": {
+    "en": "Light Blue Present",
+    "mod": "Presente Azul-Claro"
+  },
+  "block.supplementaries.present_light_gray": {
+    "en": "Light Gray Present",
+    "mod": "Presente Cinza-Claro"
+  },
+  "block.supplementaries.present_lime": {
+    "en": "Lime Present",
+    "mod": "Presente Verde-Limão"
+  },
+  "block.supplementaries.present_magenta": {
+    "en": "Magenta Present",
+    "mod": "Presente Magenta"
+  },
+  "block.supplementaries.present_orange": {
+    "en": "Orange Present",
+    "mod": "Presente Laranja"
+  },
+  "block.supplementaries.present_pink": {
+    "en": "Pink Present",
+    "mod": "Presente Rosa"
+  },
+  "block.supplementaries.present_purple": {
+    "en": "Purple Present",
+    "mod": "Presente Roxo"
+  },
+  "block.supplementaries.present_red": {
+    "en": "Red Present",
+    "mod": "Presente Vermelho"
+  },
+  "block.supplementaries.present_white": {
+    "en": "White Present",
+    "mod": "Presente Branco"
+  },
+  "block.supplementaries.present_yellow": {
+    "en": "Yellow Present",
+    "mod": "Presente Amarelo"
+  },
+  "block.supplementaries.pulley_block": {
+    "en": "Pulley Block",
+    "mod": "Bloco de Polia"
+  },
+  "block.supplementaries.raked_gravel": {
+    "en": "Raked Gravel",
+    "mod": "Cascalho Rastelado"
+  },
+  "block.supplementaries.redstone_illuminator": {
+    "en": "Redstone Illuminator",
+    "mod": "Iluminador de Redstone"
+  },
+  "block.supplementaries.redstone_lantern": {
+    "en": "Redstone Lantern"
+  },
+  "block.supplementaries.relayer": {
+    "en": "Relayer",
+    "mod": "Retransmissor"
+  },
+  "block.supplementaries.rope": {
+    "en": "Rope",
+    "mod": "Corda"
+  },
+  "block.supplementaries.rope_knot": {
+    "en": "Roped Post",
+    "mod": "Poste com Corda"
+  },
+  "block.supplementaries.sack": {
+    "en": "Sack",
+    "mod": "Saco"
+  },
+  "block.supplementaries.safe": {
+    "en": "Safe",
+    "mod": "Cofre"
+  },
+  "block.supplementaries.sconce": {
+    "en": "Sconce",
+    "mod": "Arandela"
+  },
+  "block.supplementaries.sconce_ender": {
+    "en": "Ender Sconce",
+    "mod": "Arandela de Ender"
+  },
+  "block.supplementaries.sconce_wall_ender": {
+    "en": "Ender Sconce",
+    "mod": "Arandela de Ender"
+  },
+  "block.supplementaries.sconce_glow": {
+    "en": "Glowlight Sconce",
+    "mod": "Arandela Brilhante"
+  },
+  "block.supplementaries.sconce_wall_glow": {
+    "en": "Glowlight Sconce",
+    "mod": "Arandela Brilhante"
+  },
+  "block.supplementaries.sconce_green": {
+    "en": "Cupric Sconce",
+    "mod": "Arandela Cúprica"
+  },
+  "block.supplementaries.sconce_wall_green": {
+    "en": "Cupric Sconce",
+    "mod": "Arandela Cúprica"
+  },
+  "block.supplementaries.sconce_lever": {
+    "en": "Sconce Lever",
+    "mod": "Alavanca de Arandela"
+  },
+  "block.supplementaries.sconce_nether_brass": {
+    "en": "Nether Brass Sconce",
+    "mod": "Arandela de Latão do Nether"
+  },
+  "block.supplementaries.sconce_wall_nether_brass": {
+    "en": "Nether Brass Sconce",
+    "mod": "Arandela de Latão do Nether"
+  },
+  "block.supplementaries.sconce_soul": {
+    "en": "Soul Sconce",
+    "mod": "Arandela das Almas"
+  },
+  "block.supplementaries.sconce_wall_soul": {
+    "en": "Soul Sconce",
+    "mod": "Arandela das Almas"
+  },
+  "block.supplementaries.copper_sconce": {
+    "en": "Copper Sconce"
+  },
+  "block.supplementaries.copper_wall_sconce": {
+    "en": "Copper Sconce"
+  },
+  "block.supplementaries.exposed_copper_sconce": {
+    "en": "Exposed Copper Sconce"
+  },
+  "block.supplementaries.exposed_copper_wall_sconce": {
+    "en": "Exposed Copper Sconce"
+  },
+  "block.supplementaries.weathered_copper_sconce": {
+    "en": "Weathered Copper Sconce"
+  },
+  "block.supplementaries.weathered_copper_wall_sconce": {
+    "en": "Weathered Copper Sconce"
+  },
+  "block.supplementaries.oxidized_copper_sconce": {
+    "en": "Oxidized Copper Sconce"
+  },
+  "block.supplementaries.oxidized_copper_wall_sconce": {
+    "en": "Oxidized Copper Sconce"
+  },
+  "block.supplementaries.waxed_copper_sconce": {
+    "en": "Waxed Copper Sconce"
+  },
+  "block.supplementaries.waxed_copper_wall_sconce": {
+    "en": "Waxed Copper Sconce"
+  },
+  "block.supplementaries.waxed_exposed_copper_sconce": {
+    "en": "Waxed Exposed Copper Sconce"
+  },
+  "block.supplementaries.waxed_exposed_copper_wall_sconce": {
+    "en": "Waxed Exposed Copper Sconce"
+  },
+  "block.supplementaries.waxed_weathered_copper_sconce": {
+    "en": "Waxed Weathered Copper Sconce"
+  },
+  "block.supplementaries.waxed_weathered_copper_wall_sconce": {
+    "en": "Waxed Weathered Copper Sconce"
+  },
+  "block.supplementaries.waxed_oxidized_copper_sconce": {
+    "en": "Waxed Oxidized Copper Sconce"
+  },
+  "block.supplementaries.waxed_oxidized_copper_wall_sconce": {
+    "en": "Waxed Oxidized Copper Sconce"
+  },
+  "block.supplementaries.sconce_wall": {
+    "en": "Sconce",
+    "mod": "Arandela"
+  },
+  "block.supplementaries.skull_candle": {
+    "en": "Skull Candle",
+    "mod": "Vela em Cabeça"
+  },
+  "block.supplementaries.slidy_block": {
+    "en": "Sliding Block",
+    "mod": "Bloco Deslizante"
+  },
+  "block.supplementaries.soap_block": {
+    "en": "Soap Block",
+    "mod": "Bloco de Sabão"
+  },
+  "block.supplementaries.speaker_block": {
+    "en": "Speaker Block",
+    "mod": "Alto-Falante"
+  },
+  "block.supplementaries.spring_launcher": {
+    "en": "Spring Launcher",
+    "mod": "Lançador de Mola"
+  },
+  "block.supplementaries.spring_launcher_arm": {
+    "en": "Spring Launcher Arm",
+    "mod": "Braço de Lançador de Mola"
+  },
+  "block.supplementaries.spring_launcher_head": {
+    "en": "Spring Launcher",
+    "mod": "Lançador de Mola"
+  },
+  "block.supplementaries.statue": {
+    "en": "Statue",
+    "mod": "Estátua"
+  },
+  "block.supplementaries.stick": {
+    "en": "Stick",
+    "mod": "Graveto"
+  },
+  "block.supplementaries.stone_lamp": {
+    "en": "Stone Lamp",
+    "mod": "Lâmpada de Pedra"
+  },
+  "block.supplementaries.stone_tile": {
+    "en": "Stone Tiles",
+    "mod": "Ladrilhos de Pedra"
+  },
+  "block.supplementaries.stone_tile_slab": {
+    "en": "Stone Tile Slab",
+    "mod": "Laje de Ladrilhos de Pedra"
+  },
+  "block.supplementaries.stone_tile_stairs": {
+    "en": "Stone Tile Stairs",
+    "mod": "Escadas de Ladrilhos de Pedra"
+  },
+  "block.supplementaries.stone_tile_wall": {
+    "en": "Stone Tile Wall",
+    "mod": "Muro de Ladrilhos de Pedra"
+  },
+  "block.supplementaries.sugar_cube": {
+    "en": "Sugar Cube",
+    "mod": "Cubo de Açúcar"
+  },
+  "block.supplementaries.suspicious_gravel_bricks": {
+    "en": "Suspicious Gravel Bricks",
+    "mod": "Tijolos de Cascalho Suspeito"
+  },
+  "block.supplementaries.tater_in_a_jar": {
+    "en": "Tater in a Jar",
+    "mod": "Jarro com Batata"
+  },
+  "block.supplementaries.timber_brace": {
+    "en": "Timber Brace",
+    "mod": "Armação de Madeira"
+  },
+  "block.supplementaries.timber_cross_brace": {
+    "en": "Timber Cross Brace",
+    "mod": "Braçadeira Cruzada de Madeira"
+  },
+  "block.supplementaries.timber_frame": {
+    "en": "Timber Frame",
+    "mod": "Braçadeira de Madeira"
+  },
+  "block.supplementaries.gold_bars": {
+    "en": "Gold Bars",
+    "mod": "Barras de Ouro"
+  },
+  "block.supplementaries.trapped_present": {
+    "en": "Trapped Present",
+    "mod": "Presente Armadilha"
+  },
+  "block.supplementaries.trapped_present_black": {
+    "en": "Trapped Black Present",
+    "mod": "Presente Armadilha Preto"
+  },
+  "block.supplementaries.trapped_present_blue": {
+    "en": "Trapped Blue Present",
+    "mod": "Presente Armadilha Azul"
+  },
+  "block.supplementaries.trapped_present_brown": {
+    "en": "Trapped Brown Present",
+    "mod": "Presente Armadilha Marrom"
+  },
+  "block.supplementaries.trapped_present_cyan": {
+    "en": "Trapped Cyan Present",
+    "mod": "Presente Armadilha Ciano"
+  },
+  "block.supplementaries.trapped_present_gray": {
+    "en": "Trapped Gray Present",
+    "mod": "Presente Armadilha Cinza"
+  },
+  "block.supplementaries.trapped_present_green": {
+    "en": "Trapped Green Present",
+    "mod": "Presente Armadilha Verde"
+  },
+  "block.supplementaries.trapped_present_light_blue": {
+    "en": "Trapped Light Blue Present",
+    "mod": "Presente Armadilha Azul-Claro"
+  },
+  "block.supplementaries.trapped_present_light_gray": {
+    "en": "Trapped Light Gray Present",
+    "mod": "Presente Armadilha Cinza-Claro"
+  },
+  "block.supplementaries.trapped_present_lime": {
+    "en": "Trapped Lime Present",
+    "mod": "Presente Armadilha Verde-Limão"
+  },
+  "block.supplementaries.trapped_present_magenta": {
+    "en": "Trapped Magenta Present",
+    "mod": "Presente Armadilha Magenta"
+  },
+  "block.supplementaries.trapped_present_orange": {
+    "en": "Trapped Orange Present",
+    "mod": "Presente Armadilha Laranja"
+  },
+  "block.supplementaries.trapped_present_pink": {
+    "en": "Trapped Pink Present",
+    "mod": "Presente Armadilha Rosa"
+  },
+  "block.supplementaries.trapped_present_purple": {
+    "en": "Trapped Purple Present",
+    "mod": "Presente Armadilha Roxo"
+  },
+  "block.supplementaries.trapped_present_red": {
+    "en": "Trapped Red Present",
+    "mod": "Presente Armadilha Vermelho"
+  },
+  "block.supplementaries.trapped_present_white": {
+    "en": "Trapped White Present",
+    "mod": "Presente Armadilha Branco"
+  },
+  "block.supplementaries.trapped_present_yellow": {
+    "en": "Trapped Yellow Present",
+    "mod": "Presente Armadilha Amarelo"
+  },
+  "block.supplementaries.turn_table": {
+    "en": "Turn Table",
+    "mod": "Mesa Giratória"
+  },
+  "block.supplementaries.urn": {
+    "en": "Urn",
+    "mod": "Urna"
+  },
+  "block.supplementaries.way_sign": {
+    "en": "Way Sign"
+  },
+  "block.supplementaries.wicker_fence": {
+    "en": "Wicker Fence",
+    "mod": "Cerca de Vime"
+  },
+  "block.supplementaries.wild_flax": {
+    "en": "Wild Flax",
+    "mod": "Linho Selvagem"
+  },
+  "block.supplementaries.wind_vane": {
+    "en": "Wind Vane",
+    "mod": "Veleta"
+  },
+  "block.supplementaries.spider_head": {
+    "en": "Spider Head"
+  },
+  "create.display_source.fill_level.fluid_amount": {
+    "en": "Fluid Amount",
+    "mod": "Quantidade de Fluido"
+  },
+  "create.item_attributes.present_recipient": {
+    "en": "Present addressed to: \"%1$s\"",
+    "mod": "Presente destinado a: \"%1$s\""
+  },
+  "create.item_attributes.present_recipient.inverted": {
+    "en": "Present not addressed to: \"%1$s\"",
+    "mod": "Presente não destinado a: \"%1$s\""
+  },
+  "death.attack.supplementaries.bamboo_spikes": {
+    "en": "%1$s was impaled on a spike",
+    "mod": "Espinhos perfuraram %1$s"
+  },
+  "death.attack.supplementaries.bamboo_spikes.player": {
+    "en": "%1$s impaled on a spike whilst fighting %2$s",
+    "mod": "Espinhos perfuraram %1$s enquanto lutava com %2$s"
+  },
+  "death.attack.supplementaries.cannonball": {
+    "en": "%1$s was blasted to bits",
+    "mod": "%1$s explodiu em pedacinhos"
+  },
+  "death.attack.supplementaries.cannonball.player": {
+    "en": "%1$s was blasted to bits by %2$s",
+    "mod": "%2$s explodiu %1$s em pedacinhos"
+  },
+  "death.attack.supplementaries.slingshot": {
+    "en": "%1$s was stoned to death by %2$s",
+    "mod": "%2$s apedrejou %1$s até a morte"
+  },
+  "death.attack.supplementaries.slingshot.item": {
+    "en": "%1$s was stoned to death by %2$s using %3$s",
+    "mod": "%2$s apedrejou %1$s até a morte usando %3$s"
+  },
+  "death.attack.supplementaries.xp_extracting": {
+    "en": "%1$s wasn't so experienced after all",
+    "mod": "%1$s não tinha experiência o suficiente"
+  },
+  "death.attack.supplementaries.xp_extracting.player": {
+    "en": "%1$s extracted too much while fighting %2$s",
+    "mod": "%1$s extraiu demais enquanto lutava com %2$s"
+  },
+  "effect.supplementaries.flammable": {
+    "en": "Flammable",
+    "mod": "Inflamável"
+  },
+  "effect.supplementaries.flammable.description": {
+    "en": "Increases on fire duration and spreads fire as you walk.",
+    "mod": "Aumenta a duração do fogo e espalha fogo conforme você anda"
+  },
+  "effect.supplementaries.overencumbered": {
+    "en": "Overencumbered",
+    "mod": "Sobrecarregado"
+  },
+  "effect.supplementaries.overencumbered.description": {
+    "en": "Prevents sprinting. Further levels reduce jump height and hinder walking speed respectively.",
+    "mod": "Te deixa incapaz de correr. Níveis maiores reduzem a altura do salto e a velocidade de caminhada"
+  },
+  "enchantment.supplementaries.lumisene_fire_aspect": {
+    "en": "Lumisene Fire Aspect",
+    "mod": "Aspecto Incendiário"
+  },
+  "enchantment.supplementaries.lumisene_fire_aspect.desc": {
+    "en": "Causes additional lumisene fire damage when used to attack a mob.",
+    "mod": "Causa dano de Fogo de Incendira quando acerta uma criatura."
+  },
+  "enchantment.supplementaries.lumisene_flame": {
+    "en": "Lumisene Flame",
+    "mod": "Chama Incendiária"
+  },
+  "enchantment.supplementaries.lumisene_flame.desc": {
+    "en": "Arrows fired from the bow will deal additional lumisene fire damage.",
+    "mod": "Flechas disparadas pelo arco causarão dano de Fogo de Incendira."
+  },
+  "enchantment.supplementaries.stasis": {
+    "en": "Stasis",
+    "mod": "Estática"
+  },
+  "enchantment.supplementaries.stasis.desc": {
+    "en": "Allows Slingshot projectiles to ignore gravity.",
+    "mod": "Faz com que os projéteis ignorem a gravidade"
+  },
+  "enchantment.supplementaries.whimsy": {
+    "en": "Whimsy"
+  },
+  "enchantment.supplementaries.whimsy.desc": {
+    "en": "Quivers pick a random arrow after every shot. Lunch Baskets pick a random food when you switch to them."
+  },
+  "enchantment.supplementaries.carousel": {
+    "en": "Carousel"
+  },
+  "enchantment.supplementaries.carousel.desc": {
+    "en": "Quivers move to the next arrow after every shot. Lunch Baskets move to the next food when you switch to them."
+  },
+  "entity.supplementaries.plunderer": {
+    "en": "Plunderer",
+    "mod": "Larápio"
+  },
+  "entity.supplementaries.brick_projectile": {
+    "en": "Brick Projectile",
+    "mod": "Tijolo Projétil"
+  },
+  "entity.supplementaries.cannon_boat": {
+    "en": "Cannon Boat"
+  },
+  "entity.supplementaries.cannonball": {
+    "en": "Cannonball",
+    "mod": "Bala de Canhão"
+  },
+  "entity.supplementaries.dispenser_minecart": {
+    "en": "Minecart with Dispenser",
+    "mod": "Carrinho com Ejetor"
+  },
+  "entity.supplementaries.falling_ash": {
+    "en": "Falling Ash",
+    "mod": "Cinzas em Queda"
+  },
+  "entity.supplementaries.falling_lantern": {
+    "en": "Falling Lantern",
+    "mod": "Lampião em Queda"
+  },
+  "entity.supplementaries.falling_urn": {
+    "en": "Falling Urn",
+    "mod": "Urna em Queda"
+  },
+  "entity.supplementaries.hat_stand": {
+    "en": "Hat Stand",
+    "mod": "Suporte de Chapéus"
+  },
+  "entity.supplementaries.red_merchant": {
+    "en": "Red Merchant",
+    "mod": "Vendedor Vermelho"
+  },
+  "entity.supplementaries.rope_arrow": {
+    "en": "Rope Arrow",
+    "mod": "Flecha com Corda"
+  },
+  "entity.supplementaries.slimeball_projectile": {
+    "en": "Slimeball Projectile",
+    "mod": "Bola de Slime Projétil"
+  },
+  "entity.supplementaries.slingshot_projectile": {
+    "en": "Slingshot Projectile",
+    "mod": "Projétil do Estilingue"
+  },
+  "entity.supplementaries.throwable_brick": {
+    "en": "Brick Projectile",
+    "mod": "Tijolo Projétil"
+  },
+  "filled_map.adventure": {
+    "en": "Adventurer Map",
+    "mod": "Mapa Aventureiro"
+  },
+  "filled_map.antique": {
+    "en": "Weathered Map",
+    "mod": "Mapa Antigo"
+  },
+  "filled_map.antique.tooltip": {
+    "en": "Weathered",
+    "mod": "Antigo"
+  },
+  "filled_map.bastion_remnant": {
+    "en": "Bastion Explorer Map",
+    "mod": "Mapa de Exploração do Bastião"
+  },
+  "filled_map.desert_pyramid": {
+    "en": "Desert Explorer Map",
+    "mod": "Mapa de Exploração do Deserto"
+  },
+  "filled_map.end_city": {
+    "en": "Outer End Explorer Map",
+    "mod": "Mapa de Exploração do End Exterior"
+  },
+  "filled_map.igloo": {
+    "en": "Tundra Explorer Map",
+    "mod": "Mapa de Exploração das Neves"
+  },
+  "filled_map.jungle_temple": {
+    "en": "Jungle Explorer Map",
+    "mod": "Mapa de Exploração da Selva"
+  },
+  "filled_map.mineshaft": {
+    "en": "Underground Explorer Map",
+    "mod": "Mapa de Exploração das Cavernas"
+  },
+  "filled_map.nether_fortress": {
+    "en": "Nether Fortress Explorer Map",
+    "mod": "Mapa de Exploração da Fortaleza do Nether"
+  },
+  "filled_map.ocean_ruin": {
+    "en": "Ocean Depths Explorer Map",
+    "mod": "Mapa de Exploração do Oceano Profundo"
+  },
+  "filled_map.pillager_outpost": {
+    "en": "Outpost Explorer Map",
+    "mod": "Mapa de Exploração do Posto Avançado"
+  },
+  "filled_map.ruined_portal": {
+    "en": "Ruined Portal Explorer Map",
+    "mod": "Mapa de Exploração do Portal em Ruínas"
+  },
+  "filled_map.shipwreck": {
+    "en": "Shipwreck Explorer Map",
+    "mod": "Mapa de Exploração do Naufrágio"
+  },
+  "filled_map.sliced.tooltip": {
+    "en": "Slice: %d",
+    "mod": "Camada: %d"
+  },
+  "filled_map.stronghold": {
+    "en": "Stronghold Explorer Map",
+    "mod": "Mapa de Exploração do Portal do Fim"
+  },
+  "filled_map.structure": {
+    "en": "%s Explorer Map",
+    "mod": "Mapa de Exploração de %s"
+  },
+  "filled_map.swamp_hut": {
+    "en": "Swamp Explorer Map",
+    "mod": "Mapa de Exploração do Pântano"
+  },
+  "filled_map.village": {
+    "en": "Village Pathfinder Map",
+    "mod": "Mapa de Guia da Vila"
+  },
+  "fluid.supplementaries.experience": {
+    "en": "Experience",
+    "mod": "Experiência"
+  },
+  "fluid.supplementaries.honey": {
+    "en": "Honey",
+    "mod": "Mel"
+  },
+  "fluid.supplementaries.jar_fluid": {
+    "en": "Jar Fluid",
+    "mod": "Fluido de Jarro"
+  },
+  "fluid.supplementaries.lumisene": {
+    "en": "Lumisene",
+    "mod": "Incendina"
+  },
+  "fluid.supplementaries.milk": {
+    "en": "Milk",
+    "mod": "Leite"
+  },
+  "fluid.supplementaries.sap": {
+    "en": "Sap",
+    "mod": "Seiva"
+  },
+  "fluid.supplementaries.slime": {
+    "en": "Slime"
+  },
+  "globe.supplementaries.earth": {
+    "en": "Earth",
+    "mod": "Terra"
+  },
+  "globe.supplementaries.flat": {
+    "en": "Flat",
+    "mod": "Plana"
+  },
+  "globe.supplementaries.moon": {
+    "en": "Moon",
+    "mod": "Lua"
+  },
+  "globe.supplementaries.round": {
+    "en": "Round"
+  },
+  "globe.supplementaries.sun": {
+    "en": "Sun",
+    "mod": "Sol"
+  },
+  "gui.supplementaries.amendments.message": {
+    "en": "As of update 2.8.0 some of Supplementaries features in the Tweaks section were moved to a dedicated mod, Amendments.\n\n The mods are meant to function separately, but if you wish to keep all the already-existing old blocks you must install Amendments.\n\n The features moved are the following: WALL LANTERNS, SKULL CANDLES, CEILING POTS, CEILING BANNERS and SKULL PILES. \n\nNote that if you proceed without it, all those existing blocks will be lost.",
+    "mod": "Desde a versão 2.8.0, alguns dos recursos do Supplementaries na seção de Ajustes foram movidos para um mod dedicado chamado Amendments.\n\n Os mods foram feitos para funcionar separadamente, mas se você deseja manter todos os blocos antigos já existentes, deve instalar o Amendments.\n\n Os recursos movidos foram os seguintes: LAMPIÕES EM PAREDES, VELAS EM CABEÇAS, VASOS NO TETO, ESTANDARTES NO TETO e CABEÇAS EMPILHADAS.\n\nObserve que, se você prosseguir sem ele, todos esses blocos existentes serão perdidos."
+  },
+  "gui.supplementaries.amendments.suggestions": {
+    "en": "You can get the mod HERE",
+    "mod": "Você pode baixar o mod AQUI"
+  },
+  "gui.supplementaries.amendments.title": {
+    "en": "Warning: Amendments is not installed",
+    "mod": "Aviso: Amendments não está instalado"
+  },
+  "gui.supplementaries.blackboard.clear": {
+    "en": "Clear",
+    "mod": "Apagar"
+  },
+  "gui.supplementaries.blackboard.edit": {
+    "en": "Edit Blackboard",
+    "mod": "Editar Quadro Negro"
+  },
+  "gui.supplementaries.blackboard.undo": {
+    "en": "Undo",
+    "mod": "Desfazer"
+  },
+  "gui.supplementaries.cannon": {
+    "en": "Cannon",
+    "mod": "Canhão"
+  },
+  "gui.supplementaries.cannon.maneuver": {
+    "en": "Maneuver",
+    "mod": "Manobrar"
+  },
+  "gui.supplementaries.doormat": {
+    "en": "Doormat",
+    "mod": "Carpete"
+  },
+  "gui.supplementaries.doormat.edit": {
+    "en": "Edit Doormat message",
+    "mod": "Editar mensagem do Carpete"
+  },
+  "gui.supplementaries.incompatible_mods.message": {
+    "en": "Supplementaries has detected the following mods that are known to cause crashes:\n\n %s\n\nThese issues are not fixable by supplementaries as they are from these mods instead.\nPlease remove them or be advised of random crashes. If you think this issue has been solved please contact us instead.",
+    "mod": "Supplementaries detectou os seguintes mods que são conhecidos por causar travamentos:\n\n %s\n\nEsses problemas não podem ser resolvidos pelo Supplementaries, pois são causados ​​por esses mods.\nRemova-os ou esteja ciente de possíveis travamentos aleatórios. Se você acha que este problema foi resolvido, entre em contato conosco."
+  },
+  "gui.supplementaries.incompatible_mods.title": {
+    "en": "Warning: Incompatible mods found",
+    "mod": "Aviso: Mods incompatíveis detectados"
+  },
+  "gui.supplementaries.lunch_basket": {
+    "en": "Lunch Basket",
+    "mod": "Lancheira"
+  },
+  "gui.supplementaries.notice_board": {
+    "en": "Notice Board",
+    "mod": "Quadro de Avisos"
+  },
+  "gui.supplementaries.optifine.message": {
+    "en": "Before proceeding, please note that Optifine is known to cause issues and crashes.\n\n The mod is not suited for the modded environment and has had many instances of terrible compatibility even with Forge itself.\n\n Moreover, in terms of performance, way better and extremely more performant alterantives exist such as Modern fix, Embeddium as well as Oculus for shaders. \n\nWhether you play modded or vanilla, you should always use the mods listed here below instead.",
+    "mod": "Antes de prosseguir, observe que o Optifine é conhecido por causar problemas e travamentos.\n\n Esse mod não é adequado para o ambiente com mods e apresentou diversos casos de péssima compatibilidade, inclusive com o próprio Forge.\n\n Além disso, em termos de desempenho, existem alternativas muito melhores e extremamente mais eficientes, como ModernFix, Embeddium e Oculus para shaders. \n\nIndependente se você joga com mods ou sem mods, você sempre deve usar os mods listados abaixo."
+  },
+  "gui.supplementaries.optifine.suggestions": {
+    "en": "Here's a selection of mods that we recommend using instead.",
+    "mod": "Esta é uma seleção de mods que recomendamos usar em vez do OF."
+  },
+  "gui.supplementaries.optifine.title": {
+    "en": "WARNING: OPTIFINE DETECTED",
+    "mod": "AVISO: OPTIFINE DETECTADO"
+  },
+  "gui.supplementaries.orange_trader.get": {
+    "en": "I receive:",
+    "mod": "Eu ganho:"
+  },
+  "gui.supplementaries.orange_trader.receive": {
+    "en": "You receive:",
+    "mod": "Você ganha:"
+  },
+  "gui.supplementaries.orange_trader.trade": {
+    "en": "TRADE OFFER",
+    "mod": "OFERTA DE TROCA"
+  },
+  "gui.supplementaries.pedestal": {
+    "en": "Pedestal"
+  },
+  "gui.supplementaries.present": {
+    "en": "Gift",
+    "mod": "Presente"
+  },
+  "gui.supplementaries.present.pack": {
+    "en": "Pack",
+    "mod": "Embrulhar"
+  },
+  "gui.supplementaries.present.send": {
+    "en": "To:",
+    "mod": "Para:"
+  },
+  "gui.supplementaries.present.trapped": {
+    "en": "Prime",
+    "mod": "Comprimir"
+  },
+  "gui.supplementaries.pulley_block": {
+    "en": "Pulley Block",
+    "mod": "Bloco de Polia"
+  },
+  "gui.supplementaries.sack": {
+    "en": "Sack",
+    "mod": "Saco"
+  },
+  "gui.supplementaries.safe": {
+    "en": "Safe",
+    "mod": "Cofre"
+  },
+  "gui.supplementaries.safe.name": {
+    "en": "%1$s's %2$s",
+    "mod": "%2$s de %1$s"
+  },
+  "gui.supplementaries.safe.password": {
+    "en": "%2$s key: %1$s",
+    "mod": "Chave de %2$: %1$s"
+  },
+  "gui.supplementaries.speaker_block": {
+    "en": "Speaker Block",
+    "mod": "Alto-Falante"
+  },
+  "gui.supplementaries.speaker_block.action_bar_message": {
+    "en": "Status Message",
+    "mod": "Mensagem de Status"
+  },
+  "gui.supplementaries.speaker_block.blocks": {
+    "en": " blocks",
+    "mod": " blocos"
+  },
+  "gui.supplementaries.speaker_block.chat_message": {
+    "en": "Chat Message",
+    "mod": "Mensagem no Chat"
+  },
+  "gui.supplementaries.speaker_block.edit": {
+    "en": "Edit Speaker Block Message",
+    "mod": "Editar Mensagem do Alto-Falante"
+  },
+  "gui.supplementaries.speaker_block.narrator_message": {
+    "en": "Narrator Message",
+    "mod": "Mensagem de Narração"
+  },
+  "gui.supplementaries.speaker_block.title_message": {
+    "en": "Title Message",
+    "mod": "Mensagem de Título"
+  },
+  "gui.supplementaries.speaker_block.volume": {
+    "en": "Volume: "
+  },
+  "gui.supplementaries.trapped_present": {
+    "en": "Trapped Present",
+    "mod": "Presente Armadilha"
+  },
+  "gui.supplementaries.welcome_screen.turn_off": {
+    "en": "Don't show this again",
+    "mod": "Não mostrar isso de novo"
+  },
+  "item.supplementaries.altimeter": {
+    "en": "Altimeter",
+    "mod": "Altímetro"
+  },
+  "item.supplementaries.antique_ink": {
+    "en": "Antique Ink",
+    "mod": "Tinta Antiga"
+  },
+  "item.supplementaries.ash": {
+    "en": "Ash",
+    "mod": "Cinzas"
+  },
+  "item.supplementaries.ash_brick": {
+    "en": "Ash Brick",
+    "mod": "Tijolo de Cinzas"
+  },
+  "item.supplementaries.bamboo_spikes_tipped": {
+    "en": "Tipped Bamboo Spikes",
+    "mod": "Espinhos de Bambu com Poção"
+  },
+  "item.supplementaries.bamboo_spikes_tipped.effect": {
+    "en": "Bamboo Spikes of %s",
+    "mod": "Espinhos de Bambu de %s"
+  },
+  "item.supplementaries.bomb": {
+    "en": "Bomb",
+    "mod": "Bomba"
+  },
+  "item.supplementaries.bomb_blue": {
+    "en": "Blue Bomb",
+    "mod": "Bomba Azul"
+  },
+  "item.supplementaries.bomb_blue_projectile": {
+    "en": "Blue Bomb",
+    "mod": "Bomba Azul"
+  },
+  "item.supplementaries.bomb_projectile": {
+    "en": "Bomb",
+    "mod": "Bomba"
+  },
+  "item.supplementaries.bubble_blower": {
+    "en": "Bubble Blower",
+    "mod": "Soprador de Bolhas"
+  },
+  "item.supplementaries.bunting": {
+    "en": "Bunting",
+    "mod": "Bandeirola"
+  },
+  "block.supplementaries.bunting_black": {
+    "en": "Black Bunting"
+  },
+  "block.supplementaries.bunting_blue": {
+    "en": "Blue Bunting"
+  },
+  "block.supplementaries.bunting_brown": {
+    "en": "Brown Bunting"
+  },
+  "block.supplementaries.bunting_cyan": {
+    "en": "Cyan Bunting"
+  },
+  "block.supplementaries.bunting_gray": {
+    "en": "Gray Bunting"
+  },
+  "block.supplementaries.bunting_green": {
+    "en": "Green Bunting"
+  },
+  "block.supplementaries.bunting_light_blue": {
+    "en": "Light Blue Bunting"
+  },
+  "block.supplementaries.bunting_light_gray": {
+    "en": "Light Gray Bunting"
+  },
+  "block.supplementaries.bunting_lime": {
+    "en": "Lime Bunting"
+  },
+  "block.supplementaries.bunting_magenta": {
+    "en": "Magenta Bunting"
+  },
+  "block.supplementaries.bunting_orange": {
+    "en": "Orange Bunting"
+  },
+  "block.supplementaries.bunting_pink": {
+    "en": "Pink Bunting"
+  },
+  "block.supplementaries.bunting_purple": {
+    "en": "Purple Bunting"
+  },
+  "block.supplementaries.bunting_red": {
+    "en": "Red Bunting"
+  },
+  "block.supplementaries.bunting_white": {
+    "en": "White Bunting"
+  },
+  "block.supplementaries.bunting_yellow": {
+    "en": "Yellow Bunting"
+  },
+  "item.supplementaries.candy": {
+    "en": "Candy",
+    "mod": "Bala"
+  },
+  "item.supplementaries.cartographers_quill": {
+    "en": "Cartographer's Quill",
+    "mod": "Pena de Cartografia"
+  },
+  "item.supplementaries.confetti_popper": {
+    "en": "Confetti Popper",
+    "mod": "Lança-Confetes"
+  },
+  "item.supplementaries.dispenser_minecart": {
+    "en": "Minecart with Dispenser",
+    "mod": "Carrinho com Ejetor"
+  },
+  "item.supplementaries.flax": {
+    "en": "Flax",
+    "mod": "Linho"
+  },
+  "item.supplementaries.flax_seeds": {
+    "en": "Flax Seeds",
+    "mod": "Sementes de Linho"
+  },
+  "item.supplementaries.flute": {
+    "en": "Flute",
+    "mod": "Flauta"
+  },
+  "item.supplementaries.hat_stand": {
+    "en": "Hat Stand",
+    "mod": "Suporte de Chapéus"
+  },
+  "item.supplementaries.key": {
+    "en": "Key",
+    "mod": "Chave"
+  },
+  "item.supplementaries.lumisene": {
+    "en": "Lumisene",
+    "mod": "Incendina"
+  },
+  "item.supplementaries.lumisene_bottle": {
+    "en": "Lumisene Bottle",
+    "mod": "Frasco de Incendina"
+  },
+  "item.supplementaries.lumisene_bucket": {
+    "en": "Lumisene Bucket",
+    "mod": "Balde de Incendina"
+  },
+  "item.supplementaries.lunch_basket": {
+    "en": "Lunch Basket",
+    "mod": "Lancheira"
+  },
+  "item.supplementaries.music_disc_heave_ho": {
+    "en": "Music Disc",
+    "mod": "Disco Musical"
+  },
+  "item.supplementaries.pancake_disc": {
+    "en": "Pancake",
+    "mod": "Panqueca"
+  },
+  "item.supplementaries.quiver": {
+    "en": "Quiver",
+    "mod": "Aljava"
+  },
+  "item.supplementaries.red_merchant_spawn_egg": {
+    "en": "Red Merchant Spawn Egg",
+    "mod": "Ovo Gerador de Comerciante Vermelho"
+  },
+  "item.supplementaries.plunderer_spawn_egg": {
+    "en": "Plunderer Spawn Egg",
+    "mod": "Ovo Gerador de Larápio"
+  },
+  "item.supplementaries.rope_arrow": {
+    "en": "Rope Arrow",
+    "mod": "Flecha com Corda"
+  },
+  "item.supplementaries.slice_map": {
+    "en": "Slice Map",
+    "mod": "Mapa de Camada"
+  },
+  "item.supplementaries.slingshot": {
+    "en": "Slingshot",
+    "mod": "Estilingue"
+  },
+  "item.supplementaries.soap": {
+    "en": "Soap",
+    "mod": "Sabão"
+  },
+  "item.supplementaries.soap_water": {
+    "en": "Soapy Water",
+    "mod": "Água Ensaboada"
+  },
+  "item.supplementaries.speedometer": {
+    "en": "Speedometer",
+    "mod": "Velocímetro"
+  },
+  "item.supplementaries.way_sign": {
+    "en": "%s Way Sign",
+    "mod": "Placa com Seta de %s"
+  },
+  "item.supplementaries.cannon_boat": {
+    "en": "%s Boat with Cannon",
+    "mod": "Bote de %s com Canhão"
+  },
+  "item.supplementaries.cannon_raft": {
+    "en": "%s Raft with Cannon"
+  },
+  "item.supplementaries.cannon_raft_bamboo": {
+    "en": "Bamboo Raft with Cannon",
+    "mod": "Jangada de Bambu com Canhão"
+  },
+  "item.supplementaries.wrench": {
+    "en": "Wrench",
+    "mod": "Chave Inglesa"
+  },
+  "tab.supplementaries.jars": {
+    "en": "Jars"
+  },
+  "tab.supplementaries.supplementaries": {
+    "en": "Supplementaries"
+  },
+  "jukebox_song.supplementaries.heave_ho": {
+    "en": "Hlzfss - Heave Ho!"
+  },
+  "jukebox_song.supplementaries.pancake": {
+    "en": "Hlzfss - Pancake Music"
+  },
+  "leaves_type.twilightforest.dark": {
+    "en": "Darkwood",
+    "mod": "Madeira Sombria"
+  },
+  "leaves_type.ulterlands.souldrained": {
+    "en": "Petrified",
+    "mod": "Petrificda"
+  },
+  "message.supplementaries.altimeter": {
+    "en": "Y: %d"
+  },
+  "message.supplementaries.cannon": {
+    "en": "Can shoot anything",
+    "mod": "Pode disparar qualquer coisa"
+  },
+  "message.supplementaries.flute": {
+    "en": "You can't add more pets to this flute"
+  },
+  "message.supplementaries.pignata.full": {
+    "en": "This Pigñata is full"
+  },
+  "message.supplementaries.argument.instrument.invalid": {
+    "en": "Instrument must be one of %1$s, found %2$s",
+    "mod": "O instrumento deve ser um dos %1$s, encontrado %2$s"
+  },
+  "message.supplementaries.argument.source.invalid": {
+    "en": "Source must be one of %1$s, found %2$s",
+    "mod": "A fonte deve ser uma das %1$s, encontrada %2$s"
+  },
+  "message.supplementaries.blackboard": {
+    "en": "Waxed",
+    "mod": "Encerado"
+  },
+  "message.supplementaries.glowing": {
+    "en": "Glowing"
+  },
+  "message.supplementaries.bubble_blower_tooltip": {
+    "en": "Soap: %1$s / %2$s",
+    "mod": "Sabão: %1$s / %2$s"
+  },
+  "message.supplementaries.bunting": {
+    "en": "Can be placed on ropes",
+    "mod": "Pode ser colocada em cordas"
+  },
+  "message.supplementaries.flower_box": {
+    "en": "Can hold any big plant",
+    "mod": "Pode segurar qualquer planta grande"
+  },
+  "message.supplementaries.cage.fail": {
+    "en": "You can't catch this animal",
+    "mod": "Você só pode capturar animais pequenos"
+  },
+  "message.supplementaries.cage.fail_health": {
+    "en": "You can only catch animals with less than %s health",
+    "mod": "Você só pode capturar animais com menos de %s% de saúde"
+  },
+  "message.supplementaries.cage.fail_tamed": {
+    "en": "You must tame this animal first",
+    "mod": "Você deve domesticar este animal primeiro"
+  },
+  "message.supplementaries.cage.tooltip": {
+    "en": "[%s] to place",
+    "mod": "[%s] para colocar"
+  },
+  "message.supplementaries.candle_holder": {
+    "en": "Stackable",
+    "mod": "Empilhável"
+  },
+  "message.supplementaries.cannon.maneuver": {
+    "en": "Press %1$s to Dismount, %2$s to Fire"
+  },
+  "message.supplementaries.cannon_boat": {
+    "en": "Press %1$s to Dismount, %2$s to Fire, %3$s to Maneuver"
+  },
+  "message.supplementaries.cartographers_quill": {
+    "en": "Unknown",
+    "mod": "Desconhecido"
+  },
+  "message.supplementaries.compass": {
+    "en": "X: %d, Z: %d"
+  },
+  "message.supplementaries.death_marker": {
+    "en": "Last Death",
+    "mod": "Última Morte"
+  },
+  "message.supplementaries.door.locked": {
+    "en": "This door is locked",
+    "mod": "Esta porta está trancada"
+  },
+  "message.supplementaries.fluid_tooltip": {
+    "en": "%s: %d mBtl"
+  },
+  "message.supplementaries.globe": {
+    "en": "Sold by the Wandering Trader",
+    "mod": "Vendido pelo Vendedor Ambulante"
+  },
+  "message.supplementaries.hourglass": {
+    "en": "Accepts any dust, sand or powder",
+    "mod": "Aceita qualquer tipo de pó ou areia"
+  },
+  "message.supplementaries.jar": {
+    "en": "Can store bowls, bottles, buckets, cookies and small mobs",
+    "mod": "Pode armazenar tigelas, frascos, baldes, biscoitos e pequenas criaturas"
+  },
+  "message.supplementaries.key.lockable": {
+    "en": "Key Lockable",
+    "mod": "Trancável com Chave"
+  },
+  "message.supplementaries.lock_block.locked": {
+    "en": "This block is locked",
+    "mod": "Este bloco está trancado"
+  },
+  "message.supplementaries.lunch_box.tooltip": {
+    "en": "[%s] to switch mode",
+    "mod": "[%s] para trocar de modo"
+  },
+  "message.supplementaries.lunch_box.tooltip.closed": {
+    "en": "Closed",
+    "mod": "Fechada"
+  },
+  "message.supplementaries.lunch_box.tooltip.open": {
+    "en": "Opened",
+    "mod": "Aberta"
+  },
+  "message.supplementaries.placeable": {
+    "en": "Placeable",
+    "mod": "Colocável"
+  },
+  "message.supplementaries.potion.lingering": {
+    "en": "Lingering",
+    "mod": "Prolongada"
+  },
+  "message.supplementaries.potion.splash": {
+    "en": "Splash",
+    "mod": "Arremessável"
+  },
+  "message.supplementaries.present.from": {
+    "en": "From: %s",
+    "mod": "De: %s"
+  },
+  "message.supplementaries.present.info": {
+    "en": "This present is addressed to: %s",
+    "mod": "Este presente é destinado a: %s"
+  },
+  "message.supplementaries.present.public": {
+    "en": "Packed",
+    "mod": "Embrulhado"
+  },
+  "message.supplementaries.present.to": {
+    "en": "To: %s",
+    "mod": "Para: %s"
+  },
+  "message.supplementaries.quill_failed": {
+    "en": "A Cartographer's Quill could not find any target nearby.",
+    "mod": "A Pena de Cartografia não conseguiu encontrar nenhum alvo próximo."
+  },
+  "message.supplementaries.quill_finished": {
+    "en": "A Cartographer Map has been completed.",
+    "mod": "O Mapa Cartógrafo foi concluído."
+  },
+  "message.supplementaries.quill_retry": {
+    "en": "A Cartographer's Quill could not find any target nearby. Try somewhere else.",
+    "mod": "A Pena de Cartografia não conseguiu encontrar nenhum alvo próximo. Tente em outro lugar."
+  },
+  "message.supplementaries.quiver.tooltip": {
+    "en": "%s [%s]"
+  },
+  "message.supplementaries.road_sign": {
+    "en": "%d bl"
+  },
+  "message.supplementaries.rope_arrow": {
+    "en": "Rope: %s",
+    "mod": "Corda: %s"
+  },
+  "message.supplementaries.rope_arrow_tooltip": {
+    "en": "Ropes: %1$s / %2$s",
+    "mod": "Cordas: %1$s / %2$s"
+  },
+  "message.supplementaries.sack": {
+    "en": "Quite heavy to carry",
+    "mod": "Muito pesado para carregar"
+  },
+  "message.supplementaries.safe.assigned_key": {
+    "en": "Assigned to '%s' key",
+    "mod": "Trancado com a chave '%s'"
+  },
+  "message.supplementaries.safe.assigned_key_generic": {
+    "en": "Assigned to key",
+    "mod": "Trancado com Chave"
+  },
+  "message.supplementaries.safe.bound": {
+    "en": "Locked",
+    "mod": "Trancado"
+  },
+  "message.supplementaries.safe.cleared": {
+    "en": "Cleared ownership",
+    "mod": "Desvinculado"
+  },
+  "message.supplementaries.safe.incorrect_key": {
+    "en": "You do not have the correct key",
+    "mod": "Você não tem a chave correta"
+  },
+  "message.supplementaries.safe.locked": {
+    "en": "This safe is locked",
+    "mod": "Este cofre está trancado"
+  },
+  "message.supplementaries.safe.owner": {
+    "en": "This safe is owned by %s",
+    "mod": "Este cofre pertence a %s"
+  },
+  "message.supplementaries.safe.unbound": {
+    "en": "Unbound",
+    "mod": "Sem dono"
+  },
+  "message.supplementaries.speedometer": {
+    "en": "%s Blocks/s",
+    "mod": "%s Blocos/s"
+  },
+  "message.supplementaries.tattered": {
+    "en": "Tattered",
+    "mod": "Esfarrapado"
+  },
+  "message.supplementaries.throwable_brick": {
+    "en": "Can be thrown",
+    "mod": "Pode ser arremessado"
+  },
+  "message.supplementaries.timber_frame": {
+    "en": "Accepts any full block",
+    "mod": "Aceita qualquer bloco inteiro"
+  },
+  "message.supplementaries.trapdoor.locked": {
+    "en": "This trapdoor is locked",
+    "mod": "Este Alçapão está trancado"
+  },
+  "message.supplementaries.wind_vane": {
+    "en": "Reacts to weather",
+    "mod": "Reage ao clima"
+  },
+  "painting.supplementaries.bombs.author": {
+    "en": "Plantkillable"
+  },
+  "painting.supplementaries.bombs.title": {
+    "en": "Bombs",
+    "mod": "Bombas"
+  },
+  "painting.supplementaries.jar.author": {
+    "en": "TestedBubble"
+  },
+  "painting.supplementaries.jar.title": {
+    "en": "Jar"
+  },
+  "structure.minecraft.ancient_city": {
+    "en": "Ancient City"
+  },
+  "structure.minecraft.bastion_remnant": {
+    "en": "Bastion Remnant"
+  },
+  "structure.minecraft.buried_treasure": {
+    "en": "Buried Treasure"
+  },
+  "structure.minecraft.desert_pyramid": {
+    "en": "Desert Pyramid"
+  },
+  "structure.minecraft.end_city": {
+    "en": "End City"
+  },
+  "structure.minecraft.fortress": {
+    "en": "Nether Fortress"
+  },
+  "structure.minecraft.igloo": {
+    "en": "Igloo"
+  },
+  "structure.minecraft.jungle_pyramid": {
+    "en": "Jungle Temple"
+  },
+  "structure.minecraft.mansion": {
+    "en": "Woodland Mansion"
+  },
+  "structure.minecraft.mineshaft": {
+    "en": "Mineshaft"
+  },
+  "structure.minecraft.mineshaft_mesa": {
+    "en": "Badlands Mineshaft"
+  },
+  "structure.minecraft.monument": {
+    "en": "Ocean Monument"
+  },
+  "structure.minecraft.nether_fossil": {
+    "en": "Nether Fossil"
+  },
+  "structure.minecraft.ocean_ruin_cold": {
+    "en": "Cold Ocean Ruins"
+  },
+  "structure.minecraft.ocean_ruin_warm": {
+    "en": "Warm Ocean Ruins"
+  },
+  "structure.minecraft.pillager_outpost": {
+    "en": "Pillager Outpost"
+  },
+  "structure.minecraft.ruined_portal": {
+    "en": "Ruined Portal"
+  },
+  "structure.minecraft.ruined_portal_desert": {
+    "en": "Desert Ruined Portal"
+  },
+  "structure.minecraft.ruined_portal_jungle": {
+    "en": "Jungle Ruined Portal"
+  },
+  "structure.minecraft.ruined_portal_mountain": {
+    "en": "Mountain Ruined Portal"
+  },
+  "structure.minecraft.ruined_portal_nether": {
+    "en": "Nether Ruined Portal"
+  },
+  "structure.minecraft.ruined_portal_ocean": {
+    "en": "Ocean Ruined Portal"
+  },
+  "structure.minecraft.ruined_portal_swamp": {
+    "en": "Swamp Ruined Portal"
+  },
+  "structure.minecraft.shipwreck": {
+    "en": "Shipwreck"
+  },
+  "structure.minecraft.shipwreck_beached": {
+    "en": "Beached Shipwreck"
+  },
+  "structure.minecraft.stronghold": {
+    "en": "Stronghold"
+  },
+  "structure.minecraft.swamp_hut": {
+    "en": "Swamp Hut"
+  },
+  "structure.minecraft.trail_ruins": {
+    "en": "Trail Ruins"
+  },
+  "structure.minecraft.trial_chambers": {
+    "en": "Trial Chambers"
+  },
+  "structure.minecraft.village_desert": {
+    "en": "Desert Village"
+  },
+  "structure.minecraft.village_plains": {
+    "en": "Plains Village"
+  },
+  "structure.minecraft.village_savanna": {
+    "en": "Savanna Village"
+  },
+  "structure.minecraft.village_snowy": {
+    "en": "Snowy Village"
+  },
+  "structure.minecraft.village_taiga": {
+    "en": "Taiga Village"
+  },
+  "structure.supplementaries.way_sign": {
+    "en": "Way Sign",
+    "mod": "Placa de Sinalização"
+  },
+  "subtitles.supplementaries.bellows.blow": {
+    "en": "Bellows blows",
+    "mod": "Fole assopra"
+  },
+  "subtitles.supplementaries.bellows.retract": {
+    "en": "Bellows contracts",
+    "mod": "Fole contrai"
+  },
+  "subtitles.supplementaries.blackboard.draw": {
+    "en": "Blackboard drawn on",
+    "mod": "Quadro Negro é desenhado"
+  },
+  "subtitles.supplementaries.bomb": {
+    "en": "Bomb explodes",
+    "mod": "Bomba explode"
+  },
+  "subtitles.supplementaries.aeugh": {
+    "en": "Pufferfish æüghs",
+    "mod": "Baiacu æügheia"
+  },
+  "subtitles.supplementaries.brick.throw": {
+    "en": "Brick flies",
+    "mod": "Tijolo voa"
+  },
+  "subtitles.supplementaries.bubble.blow": {
+    "en": "Bubble blown",
+    "mod": "Bolhas são sopradas"
+  },
+  "subtitles.supplementaries.bubble.pop": {
+    "en": "Bubble pop",
+    "mod": "Bolha estoura"
+  },
+  "subtitles.supplementaries.cannon.fire": {
+    "en": "Cannon fires",
+    "mod": "Canhão dispara"
+  },
+  "subtitles.supplementaries.cannon.enter": {
+    "en": "Someone climbs into cannon"
+  },
+  "subtitles.supplementaries.cannonball.break": {
+    "en": "Cannonball breaks",
+    "mod": "Bala de Canhão quebra"
+  },
+  "subtitles.supplementaries.clock_tick": {
+    "en": "Clock ticking",
+    "mod": "Relógio tica"
+  },
+  "subtitles.supplementaries.confetti_popper": {
+    "en": "Confetti popper pop",
+    "mod": "Lança-Confete estoura"
+  },
+  "subtitles.supplementaries.pignata.burst": {
+    "en": "Pignata bursts"
+  },
+  "subtitles.supplementaries.pignata.hit": {
+    "en": "Pignata hit"
+  },
+  "subtitles.supplementaries.crank.turn": {
+    "en": "Crank turned",
+    "mod": "Alavanca gira"
+  },
+  "subtitles.supplementaries.entity.bounce": {
+    "en": "Entity bounces",
+    "mod": "Entidade salta"
+  },
+  "subtitles.supplementaries.faucet.turn": {
+    "en": "Faucet turns",
+    "mod": "Torneira é ligada"
+  },
+  "subtitles.supplementaries.generic.block.move": {
+    "en": "Block moves",
+    "mod": "Bloco se move"
+  },
+  "subtitles.supplementaries.generic.block.rotate": {
+    "en": "Block rotates",
+    "mod": "Bloco rotaciona"
+  },
+  "subtitles.supplementaries.globe.spin": {
+    "en": "Globe spins",
+    "mod": "Globo gira"
+  },
+  "subtitles.supplementaries.wind_vane.spin": {
+    "en": "Wind Vane spins"
+  },
+  "subtitles.supplementaries.gunpowder.ignite": {
+    "en": "Gunpowder fizzles",
+    "mod": "Pólvora crepita"
+  },
+  "subtitles.supplementaries.jar.break": {
+    "en": "Jar broken",
+    "mod": "Jarro quebra"
+  },
+  "subtitles.supplementaries.jar.cookie": {
+    "en": "Cookie placed in a jar",
+    "mod": "Biscoito é colocado em Jarro"
+  },
+  "subtitles.supplementaries.jar.place": {
+    "en": "Jar placed",
+    "mod": "Jarro é colocado"
+  },
+  "subtitles.supplementaries.lunch_basket.close": {
+    "en": "Lunch basket closed",
+    "mod": "Lancheira fecha"
+  },
+  "subtitles.supplementaries.lunch_basket.open": {
+    "en": "Lunch basket opened",
+    "mod": "Lancheira abre"
+  },
+  "subtitles.supplementaries.plunderer.ambient": {
+    "en": "Plunderer murmurs"
+  },
+  "subtitles.supplementaries.plunderer.celebrate": {
+    "en": "Plunderer cheers"
+  },
+  "subtitles.supplementaries.plunderer.death": {
+    "en": "Plunderer dies"
+  },
+  "subtitles.supplementaries.plunderer.hurt": {
+    "en": "Plunderer hurts"
+  },
+  "subtitles.supplementaries.present.break": {
+    "en": "Present broken",
+    "mod": "Presente é quebrado"
+  },
+  "subtitles.supplementaries.present.open": {
+    "en": "Present opened",
+    "mod": "Presente é aberto"
+  },
+  "subtitles.supplementaries.present.pack": {
+    "en": "Present packed",
+    "mod": "Presente é embrulhado"
+  },
+  "subtitles.supplementaries.present.place": {
+    "en": "Present placed",
+    "mod": "Presente é colocado"
+  },
+  "subtitles.supplementaries.rope.break": {
+    "en": "Rope broken",
+    "mod": "Corda quebra"
+  },
+  "subtitles.supplementaries.rope.place": {
+    "en": "Rope placed",
+    "mod": "Corda é colocada"
+  },
+  "subtitles.supplementaries.rope.slide": {
+    "en": "Rope slide",
+    "mod": "Corda deslisa"
+  },
+  "subtitles.supplementaries.sack.break": {
+    "en": "Sack broken",
+    "mod": "Saco é quebrado"
+  },
+  "subtitles.supplementaries.sack.open": {
+    "en": "Sack opened",
+    "mod": "Saco é aberto"
+  },
+  "subtitles.supplementaries.sack.place": {
+    "en": "Sack placed",
+    "mod": "Saco é colocado"
+  },
+  "subtitles.supplementaries.slimeball.throw": {
+    "en": "Slimeball flies",
+    "mod": "Bola de Slime voa"
+  },
+  "subtitles.supplementaries.slimed": {
+    "en": "Entity slimed",
+    "mod": "Entidade é atingida por Slime"
+  },
+  "subtitles.supplementaries.slingshot.charge": {
+    "en": "Slingshot charged",
+    "mod": "Estilingue é carregado"
+  },
+  "subtitles.supplementaries.slingshot.release": {
+    "en": "Slingshot released",
+    "mod": "Estilingue é disparado"
+  },
+  "subtitles.supplementaries.soap.wash": {
+    "en": "Soap washing",
+    "mod": "Sabão lava"
+  },
+  "subtitles.supplementaries.turntable.cat": {
+    "en": "Ching Cheng Hanji"
+  },
+  "supplementaries.display_source.fluid_amount": {
+    "en": "Fluid Amount",
+    "mod": "Quantidade de Fluido"
+  },
+  "supplementaries.display_source.item_name": {
+    "en": "Item Name",
+    "mod": "Nome do Item"
+  },
+  "supplementaries.display_source.notice_board": {
+    "en": "Copy Notice Board",
+    "mod": "Copiar Quadro de Avisos"
+  },
+  "supplementaries.display_source.time_of_day": {
+    "en": "Time of Day",
+    "mod": "Hora do Dia"
+  },
+  "supplementaries.display_source.world_position": {
+    "en": "World Position",
+    "mod": "Posição no Mundo"
+  },
+  "supplementaries.display_source.weather": {
+    "en": "Weather"
+  },
+  "supplementaries.display_source.weather.clear": {
+    "en": "Clear"
+  },
+  "supplementaries.display_source.weather.rain": {
+    "en": "Rainy"
+  },
+  "supplementaries.display_source.weather.thunder": {
+    "en": "Stormy"
+  },
+  "supplementaries.display_source.weather.wind_charged": {
+    "en": "Windy"
+  },
+  "supplementaries.gui.controls": {
+    "en": "Supplementaries"
+  },
+  "supplementaries.keybind.quiver": {
+    "en": "Quiver",
+    "mod": "Aljava"
+  },
+  "supplementaries.nautilus_studio.catchable_mob": {
+    "en": "Catchable Mob"
+  },
+  "supplementaries.nautilus_studio.faucet_interaction": {
+    "en": "Faucet Interaction"
+  },
+  "supplementaries.nautilus_studio.flower_box_plant": {
+    "en": "Flower Box Plant"
+  },
+  "supplementaries.nautilus_studio.flute_song": {
+    "en": "Flute Song"
+  },
+  "supplementaries.nautilus_studio.hourglass_dust": {
+    "en": "Hourglass Dust"
+  },
+  "supplementaries.nautilus_studio.mob_head_effect": {
+    "en": "Mob Head Effect"
+  },
+  "supplementaries.nautilus_studio.placeable_book_visual": {
+    "en": "Placeable Book Visuals"
+  },
+  "supplementaries.virtual_resourcepack.description": {
+    "en": "dynamic runtime resources",
+    "mod": "recursos de tempo de execução dinâmicos"
+  },
+  "supplementaries.virtual_resourcepack.title": {
+    "en": "Virtual Resourcepack",
+    "mod": "Pacote de Recursos Virtual"
+  },
+  "trinkets.slot.chest.quiver": {
+    "en": "Quiver",
+    "mod": "Aljava"
+  },
+  "trinkets.slot.legs.key": {
+    "en": "Key",
+    "mod": "Chave"
+  },
+  "trinkets.slot.legs.quiver": {
+    "en": "Quiver",
+    "mod": "Aljava"
+  },
+  "wood_type.domum_ornamentum.cactus": {
+    "en": "Green Cactus",
+    "mod": "Cacto Verde"
+  },
+  "wood_type.domum_ornamentum.cactus_extra": {
+    "en": "Cactus",
+    "mod": "Cacto"
+  },
+  "wood_type.twilightforest.dark": {
+    "en": "Darkwood",
+    "mod": "Madeira Sombria"
+  },
+  "wood_type.twilightforest.sorting": {
+    "en": "Sortingwood",
+    "mod": "Madeira de Separação"
+  },
+  "wood_type.twilightforest.time": {
+    "en": "Timewood",
+    "mod": "Madeira do Tempo"
+  },
+  "wood_type.twilightforest.trans": {
+    "en": "Transwood",
+    "mod": "Transmadeira"
+  }
+}

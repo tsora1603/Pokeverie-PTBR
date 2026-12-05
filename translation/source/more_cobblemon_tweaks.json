@@ -1,4 +1,10 @@
 {
+  "key.categories.more_cobblemon_tweaks": {
+    "en": "More Cobblemon Tweaks"
+  },
+  "key.more_cobblemon_tweaks.open_config": {
+    "en": "Open Config"
+  },
   "more_cobblemon_tweaks.pc_enhancements.iv_display.hp": {
     "en": "HP:"
   },

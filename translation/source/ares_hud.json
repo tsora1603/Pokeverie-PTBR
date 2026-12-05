@@ -1,0 +1,1316 @@
+{
+  "gui.ares_hud.setup.hotbar_appearance.label": {
+    "en": "Hotbar appearance"
+  },
+  "gui.ares_hud.setup.hotbar_appearance.scope.title": {
+    "en": "Change hotbar appearance"
+  },
+  "gui.ares_hud.setup.hotbar_appearance.scope.help": {
+    "en": "Switch to %s. Apply to the current preset, or all regular, dynamic and custom presets."
+  },
+  "gui.ares_hud.setup.hotbar_appearance.scope.current": {
+    "en": "Current preset only"
+  },
+  "gui.ares_hud.setup.hotbar_appearance.scope.all": {
+    "en": "All presets"
+  },
+  "gui.ares_hud.setup.hotbar_appearance.scope.save_failed": {
+    "en": "Some presets could not be saved or read. Check the configuration files and retry."
+  },
+  "gui.ares_hud.setup.hotbar_appearance.tooltip": {
+    "en": "Switch the hotbar, selection frame and offhand slot appearance together."
+  },
+  "gui.ares_hud.setup.hotbar_appearance": {
+    "en": "Hotbar appearance: %s"
+  },
+  "gui.ares_hud.setup.hotbar_appearance.classic": {
+    "en": "Classic"
+  },
+  "gui.ares_hud.setup.hotbar_appearance.copper": {
+    "en": "Copper"
+  },
+  "gui.ares_hud.setup.bar_type.goety_souls": {
+    "en": "Soul Energy: Goety (with casting progress)"
+  },
+  "gui.ares_hud.display.source.goety_souls": {
+    "en": "Goety Soul Energy & Casting"
+  },
+  "gui.ares_hud.display.activity.goety_souls": {
+    "en": "Keep visible while casting"
+  },
+  "gui.ares_hud.display.activity_help.goety_souls": {
+    "en": "Keep this HUD visible while casting, charging, or channeling a spell. When you finish, it hides after the hold time you set."
+  },
+  "gui.ares_hud.external.mod.goety": {
+    "en": "Goety"
+  },
+  "gui.ares_hud.external.layer.goety.soul_energy_hud": {
+    "en": "Goety Soul Energy HUD"
+  },
+  "gui.ares_hud.editor_tip.modes.title": {
+    "en": "Choose when a HUD appears"
+  },
+  "gui.ares_hud.editor_tip.modes.subtitle": {
+    "en": "Always visible keeps it on screen. Hide removes it in game. Dynamic uses your display conditions."
+  },
+  "gui.ares_hud.editor_tip.select.title": {
+    "en": "Left-click to select"
+  },
+  "gui.ares_hud.editor_tip.select.subtitle": {
+    "en": "Left-click a HUD to select it."
+  },
+  "gui.ares_hud.editor_tip.drag.title": {
+    "en": "Left-drag to move"
+  },
+  "gui.ares_hud.editor_tip.drag.subtitle": {
+    "en": "Hold the left mouse button and drag a HUD to move it."
+  },
+  "gui.ares_hud.editor_tip.overlap.title": {
+    "en": "Select overlapping HUDs"
+  },
+  "gui.ares_hud.editor_tip.overlap.subtitle": {
+    "en": "Hold Alt and left-click repeatedly where HUDs overlap to cycle through them."
+  },
+  "gui.ares_hud.editor_tip.move.title": {
+    "en": "WASD: move 1 px"
+  },
+  "gui.ares_hud.editor_tip.move.subtitle": {
+    "en": "Select a HUD, then press W / A / S / D to move it by 1 GUI pixel."
+  },
+  "gui.ares_hud.editor_tip.fast_move.title": {
+    "en": "Shift + WASD: move 10 px"
+  },
+  "gui.ares_hud.editor_tip.fast_move.subtitle": {
+    "en": "Hold Shift with W / A / S / D to move the selected HUD by 10 GUI pixels."
+  },
+  "gui.ares_hud.editor_tip.scale.title": {
+    "en": "Scroll to resize"
+  },
+  "gui.ares_hud.editor_tip.scale.subtitle": {
+    "en": "Place the pointer over a HUD and scroll to resize it."
+  },
+  "gui.ares_hud.editor_tip.input.title": {
+    "en": "Type a value, press Enter"
+  },
+  "gui.ares_hud.editor_tip.input.subtitle": {
+    "en": "Click a number field in the right panel, type a value, then press Enter."
+  },
+  "gui.ares_hud.editor_tip.fast_value.title": {
+    "en": "Change values faster"
+  },
+  "gui.ares_hud.editor_tip.fast_value.subtitle": {
+    "en": "Hold Shift when clicking + or - in dynamic settings to use a step 10 times larger."
+  },
+  "gui.ares_hud.editor_tip.search.title": {
+    "en": "Can't find a HUD?"
+  },
+  "gui.ares_hud.editor_tip.search.subtitle": {
+    "en": "Search the left list by name. You can also select hidden or off-screen HUDs there."
+  },
+  "gui.ares_hud.editor_tip.panels.title": {
+    "en": "H: close panels"
+  },
+  "gui.ares_hud.editor_tip.panels.subtitle": {
+    "en": "Press H to close both panels so you can see and move your HUDs."
+  },
+  "gui.ares_hud.editor_tip.align.title": {
+    "en": "Align your HUDs"
+  },
+  "gui.ares_hud.editor_tip.align.subtitle": {
+    "en": "Turn on the grid and snapping to make alignment easier while dragging."
+  },
+  "gui.ares_hud.editor_tip.preview.title": {
+    "en": "Click to preview animation"
+  },
+  "gui.ares_hud.editor_tip.preview.subtitle": {
+    "en": "Click Preview animation to see how this HUD appears and disappears."
+  },
+  "gui.ares_hud.editor_tip.hide.title": {
+    "en": "Hide automatically"
+  },
+  "gui.ares_hud.editor_tip.hide.subtitle": {
+    "en": "With auto-hide on, the hold timer starts when display conditions end. The hide animation follows."
+  },
+  "gui.ares_hud.editor_tip.together.title": {
+    "en": "Show other HUDs too"
+  },
+  "gui.ares_hud.editor_tip.together.subtitle": {
+    "en": "Below Display conditions, choose which other dynamic HUDs should appear with this one."
+  },
+  "gui.ares_hud.editor_tip.preset.title": {
+    "en": "Create another setup"
+  },
+  "gui.ares_hud.editor_tip.preset.subtitle": {
+    "en": "Copy the current preset to keep its layout and HUD settings in a new preset."
+  },
+  "gui.ares_hud.editor_tip.slots.title": {
+    "en": "Change slot contents"
+  },
+  "gui.ares_hud.editor_tip.slots.subtitle": {
+    "en": "In Special settings, choose a slot and select the status bar you want."
+  },
+  "gui.ares_hud.preset.dynamic_variant": {
+    "en": "%s (Dynamic HUD)"
+  },
+  "gui.ares_hud.preset.create": {
+    "en": "Save current settings as a new preset"
+  },
+  "gui.ares_hud.preset.delete": {
+    "en": "Delete preset: %s"
+  },
+  "gui.ares_hud.preset.delete_title": {
+    "en": "Delete preset"
+  },
+  "gui.ares_hud.preset.delete_question": {
+    "en": "Delete preset “%s”?"
+  },
+  "gui.ares_hud.preset.delete_help": {
+    "en": "Confirming deletes this preset and its configuration file."
+  },
+  "gui.ares_hud.preset.delete_confirm": {
+    "en": "Confirm deletion"
+  },
+  "gui.ares_hud.preset.delete_failed": {
+    "en": "Could not delete the preset. Check the configuration files and log."
+  },
+  "gui.ares_hud.preset.folder": {
+    "en": "Open preset configuration folder"
+  },
+  "gui.ares_hud.preset.choose": {
+    "en": "Choose preset"
+  },
+  "gui.ares_hud.preset.name": {
+    "en": "Preset name"
+  },
+  "gui.ares_hud.preset.default_name": {
+    "en": "New preset "
+  },
+  "gui.ares_hud.preset.confirm": {
+    "en": "Confirm and save"
+  },
+  "gui.ares_hud.preset.copy_help": {
+    "en": "Copy the current layout and HUD settings, then switch to the new preset."
+  },
+  "gui.ares_hud.preset.invalid_name": {
+    "en": "Enter a valid preset name."
+  },
+  "gui.ares_hud.preset.duplicate_name": {
+    "en": "This name is already in use. Choose another name."
+  },
+  "gui.ares_hud.preset.save_failed": {
+    "en": "Could not save the preset. Check the configuration files and log."
+  },
+  "gui.ares_hud.external.layer.ares_hud.buff_effects": {
+    "en": "Buffs and debuffs"
+  },
+  "gui.ares_hud.external.layer.ares_hud.beneficial_effects": {
+    "en": "Buffs"
+  },
+  "gui.ares_hud.external.layer.ares_hud.detrimental_effects": {
+    "en": "Debuffs"
+  },
+  "gui.ares_hud.display.change_label.changing": {
+    "en": "Show after %1$s changes by (%2$s)"
+  },
+  "gui.ares_hud.display.change_label.increasing": {
+    "en": "Show after %1$s increases by (%2$s)"
+  },
+  "gui.ares_hud.display.change_label.decreasing": {
+    "en": "Show after %1$s decreases by (%2$s)"
+  },
+  "gui.ares_hud.display.low_label": {
+    "en": "Show when %s is at or below (%%)"
+  },
+  "gui.ares_hud.display.short_source.stamina": {
+    "en": "stamina"
+  },
+  "gui.ares_hud.display.unit.points": {
+    "en": "points"
+  },
+  "gui.ares_hud.display.low_input_help": {
+    "en": "Stays visible at or below this percentage of the maximum value. Click to enter a percentage; Enter or clicking elsewhere saves."
+  },
+  "gui.ares_hud.display.low_shared_help": {
+    "en": "The low-value conditions above share this percentage."
+  },
+  "gui.ares_hud.display.change_input_percent": {
+    "en": "Percentage of the main value's full scale: for a maximum of 20, 5% means 1 point. Enter 0 to restore the default. Click to type; Enter or clicking elsewhere saves."
+  },
+  "gui.ares_hud.display.change_input_xp": {
+    "en": "Accumulated change in experience points. Enter 0 to restore the default. Click to type; Enter or clicking elsewhere saves."
+  },
+  "gui.ares_hud.display.activity.health": {
+    "en": "Damage flash"
+  },
+  "gui.ares_hud.display.activity.food": {
+    "en": "Eating / food preview"
+  },
+  "gui.ares_hud.display.activity.thirst": {
+    "en": "Drinking / drink preview"
+  },
+  "gui.ares_hud.display.activity.tan_thirst": {
+    "en": "Drinking / drink preview"
+  },
+  "gui.ares_hud.display.activity.hotbar": {
+    "en": "Item changes / hotbar actions"
+  },
+  "gui.ares_hud.display.activity.offhand": {
+    "en": "Item changes / hotbar actions"
+  },
+  "gui.ares_hud.display.activity.temperature": {
+    "en": "Abnormal temperature / animation"
+  },
+  "gui.ares_hud.display.activity.wetness": {
+    "en": "While wet"
+  },
+  "gui.ares_hud.display.activity.vehicle_health": {
+    "en": "While riding a living mount"
+  },
+  "gui.ares_hud.display.activity.jump": {
+    "en": "While charging a jump"
+  },
+  "gui.ares_hud.display.activity.beneficial_buffs": {
+    "en": "Potion effect changes"
+  },
+  "gui.ares_hud.display.activity.detrimental_buffs": {
+    "en": "Potion effect changes"
+  },
+  "gui.ares_hud.display.activity.valheim_food": {
+    "en": "Food slot changes"
+  },
+  "gui.ares_hud.display.activity_help.health": {
+    "en": "Triggers during the damage flash after health or absorption decreases. Healing does not trigger this condition."
+  },
+  "gui.ares_hud.display.activity_help.food": {
+    "en": "Triggers while eating or previewing food recovery."
+  },
+  "gui.ares_hud.display.activity_help.thirst": {
+    "en": "Triggers while drinking or previewing a held drink. Does not reveal the health HUD."
+  },
+  "gui.ares_hud.display.activity_help.tan_thirst": {
+    "en": "Triggers while drinking or previewing a held drink."
+  },
+  "gui.ares_hud.display.activity_help.hotbar": {
+    "en": "Triggers on selected slot or hand item changes, swapping, dropping, picking up, mining and item use."
+  },
+  "gui.ares_hud.display.activity_help.offhand": {
+    "en": "Uses the legacy shared hotbar area behavior: hand item changes, slot changes and hotbar actions."
+  },
+  "gui.ares_hud.display.activity_help.temperature": {
+    "en": "Stays visible during abnormal temperature, supported temperature animations and their brief continuation."
+  },
+  "gui.ares_hud.display.activity_help.wetness": {
+    "en": "Stays visible while the supported mod reports wetness above zero."
+  },
+  "gui.ares_hud.display.activity_help.vehicle_health": {
+    "en": "Stays visible while riding a living entity."
+  },
+  "gui.ares_hud.display.activity_help.jump": {
+    "en": "Stays visible while jump charge is above zero."
+  },
+  "gui.ares_hud.display.activity_help.beneficial_buffs": {
+    "en": "Triggers on potion effect list or level changes, retaining the legacy shared beneficial/harmful refresh."
+  },
+  "gui.ares_hud.display.activity_help.detrimental_buffs": {
+    "en": "Triggers on potion effect list or level changes, retaining the legacy shared beneficial/harmful refresh."
+  },
+  "gui.ares_hud.display.activity_help.valheim_food": {
+    "en": "Triggers when Valheim food slot item data changes."
+  },
+  "gui.ares_hud.display.policy_help.always": {
+    "en": "Continuously reveals the HUD; the dynamic HUD key can still hide it temporarily."
+  },
+  "gui.ares_hud.display.policy_help.force_always": {
+    "en": "Ignores automatic and dynamic-key hiding for this HUD. Hidden display mode still takes precedence."
+  },
+  "gui.ares_hud.display.policy_help.disabled": {
+    "en": "Does not reveal automatically from source values. Separate extra triggers, combat, links and keybinds still work."
+  },
+  "gui.ares_hud.display.policy_help.follow_center_hud": {
+    "en": "Experience follows the actual visibility of the center HUD, or the most visible separated center element, without an extra hold period."
+  },
+  "gui.ares_hud.display.policy_help.changing": {
+    "en": "Reveals when accumulated value changes reach the change threshold."
+  },
+  "gui.ares_hud.display.policy_help.increasing": {
+    "en": "Reveals when accumulated increases reach the increase threshold."
+  },
+  "gui.ares_hud.display.policy_help.decreasing": {
+    "en": "Reveals when accumulated decreases reach the decrease threshold."
+  },
+  "gui.ares_hud.display.policy_help.not_full": {
+    "en": "Stays visible while not full. Hold time starts after the value becomes full."
+  },
+  "gui.ares_hud.display.policy_help.low": {
+    "en": "Stays visible while the value is at or below the low threshold."
+  },
+  "gui.ares_hud.display.policy_help.combat": {
+    "en": "Reveals during combat, then uses this HUD's hold time and animation."
+  },
+  "gui.ares_hud.cyber.page.position": {
+    "en": "Position"
+  },
+  "gui.ares_hud.cyber.page.position.tooltip": {
+    "en": "Use W/A/S/D to move the selected HUD.\nHold Shift to move 10 pixels at a time."
+  },
+  "gui.ares_hud.cyber.page.display": {
+    "en": "Display"
+  },
+  "gui.ares_hud.cyber.page.display.tooltip": {
+    "en": "Set the HUD's display mode and dynamic conditions."
+  },
+  "gui.ares_hud.cyber.page.special": {
+    "en": "Special"
+  },
+  "gui.ares_hud.cyber.page.special.tooltip": {
+    "en": "Set this HUD's special features."
+  },
+  "gui.ares_hud.cyber.display_mode": {
+    "en": "Display mode"
+  },
+  "gui.ares_hud.cyber.back": {
+    "en": "‹ Back"
+  },
+  "gui.ares_hud.cyber.choice_search": {
+    "en": "Search options…"
+  },
+  "gui.ares_hud.cyber.selected_count": {
+    "en": "%s selected ›"
+  },
+  "gui.ares_hud.cyber.auto_hide": {
+    "en": "Auto-hide HUD"
+  },
+  "gui.ares_hud.cyber.animation": {
+    "en": "Animation"
+  },
+  "gui.ares_hud.cyber.direction": {
+    "en": "Direction"
+  },
+  "gui.ares_hud.cyber.conditions": {
+    "en": "Display conditions"
+  },
+  "gui.ares_hud.cyber.links": {
+    "en": "Other HUDs to show when this HUD appears"
+  },
+  "gui.ares_hud.cyber.threshold": {
+    "en": "Threshold"
+  },
+  "gui.ares_hud.cyber.hold_label": {
+    "en": "Hold / s"
+  },
+  "gui.ares_hud.cyber.duration_label": {
+    "en": "Duration / s"
+  },
+  "gui.ares_hud.cyber.distance_label": {
+    "en": "Distance / px"
+  },
+  "gui.ares_hud.cyber.preview": {
+    "en": "Preview animation"
+  },
+  "gui.ares_hud.cyber.more": {
+    "en": "More actions"
+  },
+  "gui.ares_hud.cyber.always_hint": {
+    "en": "Always visible; dynamic rules are inactive."
+  },
+  "gui.ares_hud.cyber.hidden_hint": {
+    "en": "Hidden in game, translucent in the editor."
+  },
+  "gui.ares_hud.display.mode": {
+    "en": "Display mode: %s"
+  },
+  "gui.ares_hud.display.mode.show": {
+    "en": "Always visible"
+  },
+  "gui.ares_hud.display.mode.hide": {
+    "en": "Hide"
+  },
+  "gui.ares_hud.display.mode.dynamic": {
+    "en": "Dynamic"
+  },
+  "gui.ares_hud.display.animation": {
+    "en": "Animation: %s"
+  },
+  "gui.ares_hud.display.animation.move": {
+    "en": "Move"
+  },
+  "gui.ares_hud.display.animation.fade": {
+    "en": "Fade"
+  },
+  "gui.ares_hud.display.animation.both": {
+    "en": "Move and fade"
+  },
+  "gui.ares_hud.display.animation.none": {
+    "en": "None"
+  },
+  "gui.ares_hud.display.hold": {
+    "en": "Hold: %s seconds"
+  },
+  "gui.ares_hud.display.hold_label": {
+    "en": "Hold time (seconds)"
+  },
+  "gui.ares_hud.display.duration_label": {
+    "en": "Animation time (seconds)"
+  },
+  "gui.ares_hud.display.distance_label": {
+    "en": "Distance (GUI pixels)"
+  },
+  "gui.ares_hud.display.time_input_help": {
+    "en": "Click to enter seconds, then press Enter or click elsewhere to save"
+  },
+  "gui.ares_hud.display.distance_input_help": {
+    "en": "Use the minus/plus buttons or enter an integer number of GUI pixels, from 0 to 4096."
+  },
+  "gui.ares_hud.display.number_step": {
+    "en": "Adjust by %s. Hold Shift for 10 times the step."
+  },
+  "gui.ares_hud.display.duration": {
+    "en": "Animation: %s seconds"
+  },
+  "gui.ares_hud.display.seconds": {
+    "en": "%s seconds"
+  },
+  "gui.ares_hud.display.conditions": {
+    "en": "Conditions: %s"
+  },
+  "gui.ares_hud.display.conditions_help": {
+    "en": "Choose an attribute, then check its triggers. Any matching trigger reveals this HUD.\nChoose one numeric condition per attribute and combine activity triggers. Unchecking preserves thresholds for later use.\nReturn to display settings to edit each attribute's threshold. Hold time starts when conditions end."
+  },
+  "gui.ares_hud.display.group.general": {
+    "en": "General conditions"
+  },
+  "gui.ares_hud.display.group.aggregate": {
+    "en": "Combined status (existing rules)"
+  },
+  "gui.ares_hud.display.group.aggregate_help": {
+    "en": "Uses the combined values from the current Ares HUD layout; its attributes cannot be selected here. Uncheck existing rules and choose explicit health, stamina or other attribute conditions instead."
+  },
+  "gui.ares_hud.display.group.entry": {
+    "en": "%1$s (%2$s selected) ›"
+  },
+  "gui.ares_hud.display.trigger.changing": {
+    "en": "Show after a %1$s%2$s change"
+  },
+  "gui.ares_hud.display.trigger.increasing": {
+    "en": "Show after a %1$s%2$s increase"
+  },
+  "gui.ares_hud.display.trigger.decreasing": {
+    "en": "Show after a %1$s%2$s decrease"
+  },
+  "gui.ares_hud.display.trigger.low": {
+    "en": "Show at or below %s%%"
+  },
+  "gui.ares_hud.display.trigger.not_full": {
+    "en": "Show while not full"
+  },
+  "gui.ares_hud.display.condition.current_always": {
+    "en": "Keep this HUD visible (click to remove)"
+  },
+  "gui.ares_hud.display.condition.current_force_always": {
+    "en": "Force this HUD visible (click to remove)"
+  },
+  "gui.ares_hud.display.threshold": {
+    "en": "Low threshold: %s%%"
+  },
+  "gui.ares_hud.display.links": {
+    "en": "Other HUDs to show: %s selected"
+  },
+  "gui.ares_hud.display.link_rule.same_row": {
+    "en": "Also show HUDs in the same row"
+  },
+  "gui.ares_hud.display.link_rule.grouped": {
+    "en": "Also show HUDs in the same category"
+  },
+  "gui.ares_hud.display.link_rule.all": {
+    "en": "Also show all HUDs"
+  },
+  "gui.ares_hud.display.links_help": {
+    "en": "When this HUD's display conditions are met, the selected HUDs in Dynamic mode will appear too. HUDs set to Hide will stay hidden."
+  },
+  "gui.ares_hud.display.direction": {
+    "en": "Direction: %s"
+  },
+  "gui.ares_hud.display.direction.up": {
+    "en": "Up"
+  },
+  "gui.ares_hud.display.direction.down": {
+    "en": "Down"
+  },
+  "gui.ares_hud.display.direction.left": {
+    "en": "Left"
+  },
+  "gui.ares_hud.display.direction.right": {
+    "en": "Right"
+  },
+  "gui.ares_hud.display.distance": {
+    "en": "Move distance: %s"
+  },
+  "gui.ares_hud.display.pixels": {
+    "en": "%s GUI pixels"
+  },
+  "gui.ares_hud.display.auto_hide": {
+    "en": "Auto-Hide HUD: %s"
+  },
+  "gui.ares_hud.display.auto_hide_help": {
+    "en": "On: Hide automatically after the trigger conditions end and the hold time expires.\nOff: Stay visible after being triggered until hidden with the dynamic HUD keybind.\nApplies only to this HUD."
+  },
+  "gui.ares_hud.display.yes": {
+    "en": "On"
+  },
+  "gui.ares_hud.display.no": {
+    "en": "Off"
+  },
+  "gui.ares_hud.display.preview": {
+    "en": "Preview hide / reveal"
+  },
+  "gui.ares_hud.display.reset": {
+    "en": "Reset this HUD's dynamics"
+  },
+  "gui.ares_hud.display.unavailable": {
+    "en": "%s (unavailable)"
+  },
+  "gui.ares_hud.display.condition.changing": {
+    "en": "Value changes"
+  },
+  "gui.ares_hud.display.condition.increasing": {
+    "en": "Value increases"
+  },
+  "gui.ares_hud.display.condition.decreasing": {
+    "en": "Value decreases"
+  },
+  "gui.ares_hud.display.condition.not_full": {
+    "en": "Not full"
+  },
+  "gui.ares_hud.display.condition.low": {
+    "en": "Below threshold"
+  },
+  "gui.ares_hud.display.condition.activity": {
+    "en": "Related activity / active state"
+  },
+  "gui.ares_hud.display.condition.combat": {
+    "en": "In combat"
+  },
+  "gui.ares_hud.display.condition.always": {
+    "en": "Persistent (legacy)"
+  },
+  "gui.ares_hud.display.source.hotbar": {
+    "en": "hotbar"
+  },
+  "gui.ares_hud.display.source.offhand": {
+    "en": "offhand"
+  },
+  "gui.ares_hud.display.source.health": {
+    "en": "health"
+  },
+  "gui.ares_hud.display.source.food": {
+    "en": "food"
+  },
+  "gui.ares_hud.display.source.armor": {
+    "en": "armor"
+  },
+  "gui.ares_hud.display.source.thirst": {
+    "en": "thirst"
+  },
+  "gui.ares_hud.display.source.mana": {
+    "en": "mana"
+  },
+  "gui.ares_hud.display.source.stamina_epic_fight": {
+    "en": "stamina epic fight"
+  },
+  "gui.ares_hud.display.source.stamina_parcool": {
+    "en": "stamina parcool"
+  },
+  "gui.ares_hud.display.source.time": {
+    "en": "time"
+  },
+  "gui.ares_hud.display.source.vehicle_health": {
+    "en": "vehicle health"
+  },
+  "gui.ares_hud.display.source.air": {
+    "en": "air"
+  },
+  "gui.ares_hud.display.source.jump": {
+    "en": "jump"
+  },
+  "gui.ares_hud.display.source.experience": {
+    "en": "experience"
+  },
+  "gui.ares_hud.display.source.temperature": {
+    "en": "temperature"
+  },
+  "gui.ares_hud.display.source.wetness": {
+    "en": "wetness"
+  },
+  "gui.ares_hud.display.source.status_values": {
+    "en": "status values"
+  },
+  "gui.ares_hud.display.source.beneficial_buffs": {
+    "en": "beneficial buffs"
+  },
+  "gui.ares_hud.display.source.buff_effects": {
+    "en": "Buffs and debuffs"
+  },
+  "gui.ares_hud.display.source.detrimental_buffs": {
+    "en": "detrimental buffs"
+  },
+  "gui.ares_hud.display.source.valheim_food": {
+    "en": "valheim food"
+  },
+  "gui.ares_hud.display.source.tan_thirst": {
+    "en": "tan thirst"
+  },
+  "gui.ares_hud.cyber.preset_switch": {
+    "en": "Preset: %s"
+  },
+  "gui.ares_hud.cyber.drawer_pinned": {
+    "en": "Pinned · Click arrow to close"
+  },
+  "gui.ares_hud.cyber.drawer_preview": {
+    "en": "Preview · Click arrow to pin"
+  },
+  "gui.ares_hud.cyber.layers": {
+    "en": "Layers"
+  },
+  "gui.ares_hud.cyber.all": {
+    "en": "All"
+  },
+  "gui.ares_hud.cyber.visible": {
+    "en": "Visible"
+  },
+  "gui.ares_hud.cyber.hidden": {
+    "en": "Hidden"
+  },
+  "gui.ares_hud.cyber.properties": {
+    "en": "Properties"
+  },
+  "gui.ares_hud.cyber.layout": {
+    "en": "Layout"
+  },
+  "gui.ares_hud.cyber.grid": {
+    "en": "Grid"
+  },
+  "gui.ares_hud.cyber.snap": {
+    "en": "Snap"
+  },
+  "gui.ares_hud.cyber.scale": {
+    "en": "Scale"
+  },
+  "gui.ares_hud.cyber.align": {
+    "en": "Align"
+  },
+  "gui.ares_hud.cyber.select_layer": {
+    "en": "Select a layer"
+  },
+  "gui.ares_hud.cyber.restore_panels": {
+    "en": "Press H to restore panels"
+  },
+  "gui.ares_hud.cyber.hints": {
+    "en": "Drag to move · Scroll to scale · Alt to cycle · H to hide panels"
+  },
+  "gui.ares_hud.unified.hidden_layer": {
+    "en": "%s (Hidden)"
+  },
+  "gui.ares_hud.unified.visibility": {
+    "en": "Toggle selected visibility"
+  },
+  "gui.ares_hud.external.title": {
+    "en": "Vanilla & External HUD"
+  },
+  "gui.ares_hud.external.layers": {
+    "en": "Layer list"
+  },
+  "gui.ares_hud.external.layer.epicfight.weapon_innate": {
+    "en": "Epic Fight weapon innate skill"
+  },
+  "gui.ares_hud.external.layer.epicfight.skills": {
+    "en": "Epic Fight skills"
+  },
+  "gui.ares_hud.external.layer.epicfight.charging_bar": {
+    "en": "Epic Fight charging bar"
+  },
+  "gui.ares_hud.external.layer.epicfight.stamina_bar": {
+    "en": "Epic Fight stamina bar"
+  },
+  "gui.ares_hud.external.layer.minecraft.camera_overlays": {
+    "en": "Camera effects"
+  },
+  "gui.ares_hud.external.layer.minecraft.screen_effects": {
+    "en": "Screen effects"
+  },
+  "gui.ares_hud.external.layer.minecraft.vignette": {
+    "en": "Vignette"
+  },
+  "gui.ares_hud.external.layer.minecraft.sleep_overlay": {
+    "en": "Sleep overlay"
+  },
+  "gui.ares_hud.external.layer.minecraft.demo_overlay": {
+    "en": "Demo overlay"
+  },
+  "gui.ares_hud.external.layer.minecraft.spectator_tooltip": {
+    "en": "Spectator tooltip"
+  },
+  "gui.ares_hud.external.layer.minecraft.saving_indicator": {
+    "en": "Saving indicator"
+  },
+  "gui.ares_hud.external.direct_hint": {
+    "en": "Click/drag · H: panels · Alt-click: cycle"
+  },
+  "gui.ares_hud.external.direct_help": {
+    "en": "Click any HUD to select and drag. Scroll to scale. Shift +/- moves 10 GUI pixels. Alt-click cycles overlapping HUDs. The list also selects hidden or off-screen HUDs."
+  },
+  "gui.ares_hud.external.editor_visibility": {
+    "en": "Hidden HUDs stay visible in this editor. Outside the editor this setting follows native display conditions."
+  },
+  "gui.ares_hud.external.frozen": {
+    "en": "Snapshot (not live)"
+  },
+  "gui.ares_hud.external.example": {
+    "en": "Editor example"
+  },
+  "gui.ares_hud.external.example_title": {
+    "en": "Example title"
+  },
+  "gui.ares_hud.external.example_subtitle": {
+    "en": "Example subtitle"
+  },
+  "gui.ares_hud.external.example_overlay_message": {
+    "en": "Action bar message"
+  },
+  "gui.ares_hud.external.placeholder": {
+    "en": "Placeholder (no pixels)"
+  },
+  "gui.ares_hud.external.search": {
+    "en": "Search name or mod ID"
+  },
+  "gui.ares_hud.external.previous": {
+    "en": "Previous"
+  },
+  "gui.ares_hud.external.next": {
+    "en": "Next"
+  },
+  "gui.ares_hud.external.done": {
+    "en": "Save and return"
+  },
+  "gui.ares_hud.external.manage_on": {
+    "en": "Management: On"
+  },
+  "gui.ares_hud.external.manage_off": {
+    "en": "Management: Off"
+  },
+  "gui.ares_hud.external.visible": {
+    "en": "Visibility: Native"
+  },
+  "gui.ares_hud.external.hidden": {
+    "en": "Visibility: Hidden"
+  },
+  "gui.ares_hud.external.visibility_help": {
+    "en": "Only removes Ares hiding. Does not force replaced, cancelled or inactive HUD layers to render."
+  },
+  "gui.ares_hud.external.x": {
+    "en": "X offset (GUI pixels)"
+  },
+  "gui.ares_hud.external.y": {
+    "en": "Y offset (GUI pixels)"
+  },
+  "gui.ares_hud.external.scale": {
+    "en": "Scale multiplier"
+  },
+  "gui.ares_hud.external.measure": {
+    "en": "Measure visible bounds"
+  },
+  "gui.ares_hud.external.calibrate": {
+    "en": "Calibrate selection box"
+  },
+  "gui.ares_hud.external.reset": {
+    "en": "Reset this layer"
+  },
+  "gui.ares_hud.external.panels": {
+    "en": "Panels [H]"
+  },
+  "gui.ares_hud.external.panels_help": {
+    "en": "Press H to hide panels and drag HUDs behind them."
+  },
+  "gui.ares_hud.external.count": {
+    "en": "%s layers - Page %s"
+  },
+  "gui.ares_hud.external.protected": {
+    "en": "Position is controlled by an existing adapter. Use the main editor for transforms; only whole-layer hiding is available here."
+  },
+  "gui.ares_hud.external.visibility_only": {
+    "en": "Chat or full-screen effect: visibility only to protect input coordinates and masks."
+  },
+  "gui.ares_hud.external.cancelled": {
+    "en": "Cancelled by Ares replacement logic or another mod. Not forced to render."
+  },
+  "gui.ares_hud.external.waiting": {
+    "en": "Waiting for rendering (up to 10 seconds)..."
+  },
+  "gui.ares_hud.external.unmeasured": {
+    "en": "Discovered, not measured. Trigger the HUD, enable management, then measure."
+  },
+  "gui.ares_hud.external.measured": {
+    "en": "Bounds measured. Drag the outline; remeasure after content changes."
+  },
+  "gui.ares_hud.external.empty": {
+    "en": "No visible pixels. Trigger the HUD and retry, or calibrate the box manually."
+  },
+  "gui.ares_hud.external.failed": {
+    "en": "Measurement failed or exceeded the resolution budget. Calibrate manually."
+  },
+  "gui.ares_hud.external.manual": {
+    "en": "Using manually calibrated bounds."
+  },
+  "gui.ares_hud.external.help": {
+    "en": "Saved per preset. X/Y are offsets from the native position. Use +/- or arrow keys; Shift moves 10 pixels. A layer may contain multiple elements. Input alignment of transformed external HUDs is not guaranteed."
+  },
+  "gui.ares_hud.external.snapshot": {
+    "en": "Last measurement snapshot (not live)"
+  },
+  "gui.ares_hud.external.select": {
+    "en": "Select a vanilla or mod layer. Discovery does not imply visibility. Original layouts are unchanged by default."
+  },
+  "gui.ares_hud.external.save_failed": {
+    "en": "Cannot load or save configuration. Check logs. Invalid input files are not overwritten."
+  },
+  "gui.ares_hud.external.calibrate_help": {
+    "en": "Drag a rectangle over the HUD; release to confirm. Esc cancels."
+  },
+  "gui.ares_hud.external.drag_help": {
+    "en": "Drag the blue outline. Arrow keys adjust; Shift moves 10 pixels. H restores panels."
+  },
+  "gui.ares_hud.external.layer.minecraft.hotbar": {
+    "en": "Vanilla hotbar"
+  },
+  "gui.ares_hud.external.layer.minecraft.player_health": {
+    "en": "Player health"
+  },
+  "gui.ares_hud.external.layer.minecraft.armor_level": {
+    "en": "Armor"
+  },
+  "gui.ares_hud.external.layer.minecraft.food_level": {
+    "en": "Food"
+  },
+  "gui.ares_hud.external.layer.minecraft.air_level": {
+    "en": "Air"
+  },
+  "gui.ares_hud.external.layer.minecraft.vehicle_health": {
+    "en": "Vehicle health"
+  },
+  "gui.ares_hud.external.layer.minecraft.jump_meter": {
+    "en": "Jump meter"
+  },
+  "gui.ares_hud.external.layer.minecraft.experience_bar": {
+    "en": "Experience bar"
+  },
+  "gui.ares_hud.external.layer.minecraft.experience_level": {
+    "en": "Experience level"
+  },
+  "gui.ares_hud.external.layer.minecraft.effects": {
+    "en": "Effects"
+  },
+  "gui.ares_hud.external.layer.minecraft.boss_overlay": {
+    "en": "Boss bar (existing adapter)"
+  },
+  "gui.ares_hud.external.layer.minecraft.scoreboard_sidebar": {
+    "en": "Scoreboard sidebar"
+  },
+  "gui.ares_hud.external.layer.minecraft.crosshair": {
+    "en": "Crosshair"
+  },
+  "gui.ares_hud.external.layer.minecraft.chat": {
+    "en": "Chat (visibility only)"
+  },
+  "gui.ares_hud.external.layer.minecraft.tab_list": {
+    "en": "Player list"
+  },
+  "gui.ares_hud.external.layer.minecraft.title": {
+    "en": "Title"
+  },
+  "gui.ares_hud.external.layer.minecraft.overlay_message": {
+    "en": "Overlay message"
+  },
+  "gui.ares_hud.external.layer.minecraft.selected_item_name": {
+    "en": "Selected item name"
+  },
+  "gui.ares_hud.external.layer.ares_hud.selected_item_name": {
+    "en": "Selected item name"
+  },
+  "gui.ares_hud.external.layer.minecraft.subtitle_overlay": {
+    "en": "Sound subtitles"
+  },
+  "gui.ares_hud.external.layer.minecraft.debug_overlay": {
+    "en": "Debug overlay"
+  },
+  "gui.ares_hud.setup.center_hud_layout": {
+    "en": "Bar Layout: %s"
+  },
+  "gui.ares_hud.setup.center_hud_layout.merged": {
+    "en": "Merged"
+  },
+  "gui.ares_hud.setup.center_hud_layout.separate": {
+    "en": "Separate"
+  },
+  "key.categories.ares_hud": {
+    "en": "Ares Hud"
+  },
+  "gui.ares_hud.setup.title": {
+    "en": "Ares HUD UI Setup"
+  },
+  "gui.ares_hud.setup.boss_bar": {
+    "en": "Boss Bar"
+  },
+  "gui.ares_hud.setup.hotbar": {
+    "en": "Hotbar"
+  },
+  "gui.ares_hud.setup.offhand": {
+    "en": "Offhand"
+  },
+  "gui.ares_hud.setup.center_hud": {
+    "en": "Center HUD"
+  },
+  "gui.ares_hud.setup.xp_bar": {
+    "en": "XP Bar"
+  },
+  "gui.ares_hud.setup.flask": {
+    "en": "Flask"
+  },
+  "gui.ares_hud.setup.status_value_bar": {
+    "en": "Status Value Bar"
+  },
+  "gui.ares_hud.setup.valheim_food_hud": {
+    "en": "Food HUD: %s"
+  },
+  "gui.ares_hud.setup.valheim_food_hud.native": {
+    "en": "Original"
+  },
+  "gui.ares_hud.setup.valheim_food_hud.ares": {
+    "en": "Ares"
+  },
+  "gui.ares_hud.setup.type": {
+    "en": "Type: %s"
+  },
+  "gui.ares_hud.setup.finality_hotbar_layout": {
+    "en": "Hotbar Layout: %s"
+  },
+  "gui.ares_hud.setup.finality_hotbar_layout.one_by_nine": {
+    "en": "1×9 Horizontal"
+  },
+  "gui.ares_hud.setup.finality_hotbar_layout.one_by_nine_vertical": {
+    "en": "1×9 Vertical"
+  },
+  "gui.ares_hud.setup.finality_hotbar_layout.two_by_five": {
+    "en": "2×5"
+  },
+  "gui.ares_hud.setup.finality_hotbar_layout.three_by_three": {
+    "en": "3×3"
+  },
+  "gui.ares_hud.setup.h_pad_minus": {
+    "en": "H.Pad -"
+  },
+  "gui.ares_hud.setup.h_pad_plus": {
+    "en": "H.Pad +"
+  },
+  "gui.ares_hud.setup.v_space_minus": {
+    "en": "V.Space -"
+  },
+  "gui.ares_hud.setup.v_space_plus": {
+    "en": "V.Space +"
+  },
+  "gui.ares_hud.setup.save_and_exit": {
+    "en": "Save & Exit"
+  },
+  "gui.ares_hud.setup.reset_current_layout": {
+    "en": "Reset Current Layout"
+  },
+  "gui.ares_hud.setup.reset_component": {
+    "en": "Reset Component"
+  },
+  "gui.ares_hud.setup.scale_plus": {
+    "en": "Scale +"
+  },
+  "gui.ares_hud.setup.scale_minus": {
+    "en": "Scale -"
+  },
+  "gui.ares_hud.setup.position_x": {
+    "en": "X"
+  },
+  "gui.ares_hud.setup.position_y": {
+    "en": "Y"
+  },
+  "gui.ares_hud.setup.position_step.tooltip": {
+    "en": "Hold Shift to move 10 pixels at a time."
+  },
+  "gui.ares_hud.setup.scale": {
+    "en": "Scale: %.1fx"
+  },
+  "gui.ares_hud.setup.h_pad_display": {
+    "en": "H. Pad: %d"
+  },
+  "gui.ares_hud.setup.v_space_display": {
+    "en": "V. Space: %d"
+  },
+  "gui.ares_hud.setup.enabled": {
+    "en": "%s: Enabled"
+  },
+  "gui.ares_hud.setup.disabled": {
+    "en": "%s: Disabled"
+  },
+  "gui.ares_hud.setup.merged_thirst": {
+    "en": "Merged Thirst"
+  },
+  "gui.ares_hud.setup.merged_thirst.vampirism.tooltip": {
+    "en": "The Vampirism blood bar has taken over the food slot and cannot be merged with thirst."
+  },
+  "gui.ares_hud.setup.preset.thirst_additional": {
+    "en": "Thirst Add-on"
+  },
+  "gui.ares_hud.setup.preset.finality_1": {
+    "en": "Finality Preset 1"
+  },
+  "gui.ares_hud.setup.preset.finality_2": {
+    "en": "Finality Preset 2"
+  },
+  "gui.ares_hud.setup.bar_slot.top_left": {
+    "en": "Top-L: %s"
+  },
+  "gui.ares_hud.setup.bar_slot.top_right": {
+    "en": "Top-R: %s"
+  },
+  "gui.ares_hud.setup.bar_slot.middle_left": {
+    "en": "Mid-L: %s"
+  },
+  "gui.ares_hud.setup.bar_slot.middle_right": {
+    "en": "Mid-R: %s"
+  },
+  "gui.ares_hud.setup.bar_slot.bottom_left": {
+    "en": "Bot-L: %s"
+  },
+  "gui.ares_hud.setup.bar_slot.bottom_right": {
+    "en": "Bot-R: %s"
+  },
+  "gui.ares_hud.setup.finality_bar_slot.top_left": {
+    "en": "Upper Bar: %s"
+  },
+  "gui.ares_hud.setup.finality_bar_slot.middle_left": {
+    "en": "Middle Bar: %s"
+  },
+  "gui.ares_hud.setup.finality_bar_slot.bottom_left": {
+    "en": "Lower Bar: %s"
+  },
+  "gui.ares_hud.setup.finality_2_bar_slot.top_left": {
+    "en": "Upper Left Bar: %s"
+  },
+  "gui.ares_hud.setup.finality_2_bar_slot.top_right": {
+    "en": "Upper Right Bar: %s"
+  },
+  "gui.ares_hud.setup.finality_2_bar_slot.middle_left": {
+    "en": "Middle Bar: %s"
+  },
+  "gui.ares_hud.setup.finality_2_bar_slot.bottom_left": {
+    "en": "Lower Bar: %s"
+  },
+  "gui.ares_hud.setup.bar_type.empty": {
+    "en": "Empty"
+  },
+  "gui.ares_hud.setup.bar_type.health": {
+    "en": "Health"
+  },
+  "gui.ares_hud.setup.bar_type.food": {
+    "en": "Food"
+  },
+  "gui.ares_hud.setup.bar_type.stamina": {
+    "en": "Stamina"
+  },
+  "gui.ares_hud.setup.bar_type.stamina_epic_fight": {
+    "en": "Stamina: Epic Fight"
+  },
+  "gui.ares_hud.setup.bar_type.stamina_parcool": {
+    "en": "Stamina: ParCool"
+  },
+  "gui.ares_hud.setup.bar_type.stamina_peak_stamina": {
+    "en": "Stamina: Peak Stamina"
+  },
+  "gui.ares_hud.display.source.stamina_peak_stamina": {
+    "en": "Peak Stamina"
+  },
+  "gui.ares_hud.external.layer.peakstamina.stamina": {
+    "en": "Peak Stamina HUD"
+  },
+  "gui.ares_hud.setup.bar_type.armor": {
+    "en": "Armor"
+  },
+  "gui.ares_hud.setup.bar_type.thirst": {
+    "en": "Thirst"
+  },
+  "gui.ares_hud.setup.bar_type.mana_irons_spellbooks": {
+    "en": "Mana: Iron's Spellbooks"
+  },
+  "gui.ares_hud.setup.bar_type.mana_ars_nouveau": {
+    "en": "Mana: Ars Nouveau"
+  },
+  "gui.ares_hud.setup.bar_type.mana": {
+    "en": "Mana"
+  },
+  "gui.ares_hud.setup.bar_type.time": {
+    "en": "Time"
+  },
+  "gui.ares_hud.setup.bar_type.experience": {
+    "en": "Experience"
+  },
+  "gui.ares_hud.setup.dynamic_hud": {
+    "en": "Dynamic Ares HUD Settings"
+  },
+  "gui.ares_hud.dynamic.title": {
+    "en": "Dynamic Ares HUD"
+  },
+  "gui.ares_hud.dynamic.reset_defaults": {
+    "en": "Reset to Defaults"
+  },
+  "gui.ares_hud.dynamic.reset_confirm.title": {
+    "en": "Reset Dynamic HUD Settings?"
+  },
+  "gui.ares_hud.dynamic.reset_confirm.message": {
+    "en": "All Dynamic Ares HUD settings will be restored to their defaults."
+  },
+  "gui.ares_hud.dynamic.enabled": {
+    "en": "Dynamic HUD: %s"
+  },
+  "gui.ares_hud.dynamic.animation": {
+    "en": "Hide Animation: %s"
+  },
+  "gui.ares_hud.dynamic.animation.move": {
+    "en": "Move"
+  },
+  "gui.ares_hud.dynamic.animation.fade": {
+    "en": "Fade"
+  },
+  "gui.ares_hud.dynamic.animation.both": {
+    "en": "Move and Fade"
+  },
+  "gui.ares_hud.dynamic.animation.none": {
+    "en": "Instant"
+  },
+  "gui.ares_hud.dynamic.grouping": {
+    "en": "HUD Auto-Show Scope: %s"
+  },
+  "gui.ares_hud.dynamic.grouping.individual": {
+    "en": "Single HUD"
+  },
+  "gui.ares_hud.dynamic.grouping.same_row": {
+    "en": "Same Row HUDs"
+  },
+  "gui.ares_hud.dynamic.grouping.grouped": {
+    "en": "Same HUD Category"
+  },
+  "gui.ares_hud.dynamic.grouping.all": {
+    "en": "All HUD"
+  },
+  "gui.ares_hud.dynamic.grouping.tooltip.individual": {
+    "en": "Only HUD elements that meet their display conditions will appear."
+  },
+  "gui.ares_hud.dynamic.grouping.tooltip.same_row": {
+    "en": "When a center HUD is triggered, the HUD on the other side of the same row appears too. Other HUDs keep their category behavior."
+  },
+  "gui.ares_hud.dynamic.grouping.tooltip.grouped": {
+    "en": "When one HUD element is triggered, HUD elements in the same category appear together."
+  },
+  "gui.ares_hud.dynamic.grouping.tooltip.all": {
+    "en": "When any HUD element is triggered, the entire Ares HUD appears together."
+  },
+  "gui.ares_hud.dynamic.reveal_time": {
+    "en": "Reveal Time: %s s"
+  },
+  "gui.ares_hud.dynamic.animation_time": {
+    "en": "Animation Time: %s ticks"
+  },
+  "gui.ares_hud.dynamic.auto_hide": {
+    "en": "Auto-Hide HUD: %s"
+  },
+  "gui.ares_hud.dynamic.auto_hide.tooltip": {
+    "en": "On: Hide automatically after the reveal time.\nOff: Stay visible after being triggered until hidden with the keybind."
+  },
+  "gui.ares_hud.dynamic.policy.health": {
+    "en": "Health: %s"
+  },
+  "gui.ares_hud.dynamic.policy.food": {
+    "en": "Food: %s"
+  },
+  "gui.ares_hud.dynamic.policy.armor": {
+    "en": "Armor: %s"
+  },
+  "gui.ares_hud.dynamic.policy.thirst": {
+    "en": "Thirst: %s"
+  },
+  "gui.ares_hud.dynamic.policy.mana": {
+    "en": "Mana: %s"
+  },
+  "gui.ares_hud.dynamic.policy.stamina": {
+    "en": "Stamina: %s"
+  },
+  "gui.ares_hud.dynamic.policy.air": {
+    "en": "Air: %s"
+  },
+  "gui.ares_hud.dynamic.policy.experience": {
+    "en": "Experience: %s"
+  },
+  "gui.ares_hud.dynamic.policy.status_values": {
+    "en": "Status Values: %s"
+  },
+  "gui.ares_hud.dynamic.policy.hotbar": {
+    "en": "Hotbar: %s"
+  },
+  "gui.ares_hud.dynamic.policy.value.always": {
+    "en": "Always"
+  },
+  "gui.ares_hud.dynamic.policy.value.force_always": {
+    "en": "Force Always"
+  },
+  "gui.ares_hud.dynamic.policy.value.force_always.tooltip": {
+    "en": "Force Always: Not affected by automatic hiding or manual keybind hiding."
+  },
+  "gui.ares_hud.dynamic.policy.value.disabled": {
+    "en": "No Automatic Reveal"
+  },
+  "gui.ares_hud.dynamic.policy.value.follow_center_hud": {
+    "en": "Follow Center HUD"
+  },
+  "gui.ares_hud.dynamic.policy.value.changing": {
+    "en": "Changing"
+  },
+  "gui.ares_hud.dynamic.policy.value.increasing": {
+    "en": "Increasing"
+  },
+  "gui.ares_hud.dynamic.policy.value.decreasing": {
+    "en": "Decreasing"
+  },
+  "gui.ares_hud.dynamic.policy.value.not_full": {
+    "en": "Not Full"
+  },
+  "gui.ares_hud.dynamic.policy.value.low": {
+    "en": "Low"
+  },
+  "key.ares_hud.dynamic_hud_control": {
+    "en": "Show or Hide Ares HUD"
+  },
+  "gui.ares_hud.external.layer.ares_hud.food_bag_cooldown": {
+    "en": "Food bag cooldown (hidden when ready)"
+  },
+  "gui.ares_hud.setup.bar_type.stamina_feathers": {
+    "en": "Stamina: Feathers"
+  },
+  "gui.ares_hud.display.source.stamina_feathers": {
+    "en": "Feathers"
+  },
+  "gui.ares_hud.setup.stamina_source.feathers": {
+    "en": "Feathers"
+  },
+  "gui.ares_hud.setup.bar_type.stamina_paraglider": {
+    "en": "Stamina: Paraglider"
+  },
+  "gui.ares_hud.display.source.stamina_paraglider": {
+    "en": "Paraglider"
+  },
+  "gui.ares_hud.setup.stamina_source.paraglider": {
+    "en": "Paraglider"
+  }
+}

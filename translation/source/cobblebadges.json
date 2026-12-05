@@ -1,4 +1,19 @@
 {
+  "attribute.cobblebadges.name.cobblebadges:player.catch_rate": {
+    "en": "Catch Rate"
+  },
+  "attribute.cobblebadges.name.cobblebadges:player.shiny_chance": {
+    "en": "Shiny Chance"
+  },
+  "attribute.cobblebadges.name.cobblebadges:player.pokemon_exp_gain": {
+    "en": "Pokémon Exp Gain"
+  },
+  "attribute.cobblebadges.name.cobblebadges:player.pokemon_friendship_gain": {
+    "en": "Pokémon Friendship Gain"
+  },
+  "attribute.cobblebadges.name.cobblebadges:player.point_gain": {
+    "en": "Point Gain"
+  },
   "badge.cobblebadges.bug": {
     "en": "Bug Badge"
   },
@@ -115,6 +130,15 @@
   },
   "criterion.cobblebadges.diamond_block_placed": {
     "en": "Place a Diamond Block"
+  },
+  "effect.cobblebadges.decay": {
+    "en": "Decay"
+  },
+  "key.cobblebadges.categories.cobblebadges": {
+    "en": "CobbleBadges"
+  },
+  "key.cobblebadges.badge_case": {
+    "en": "Open Badge Case"
   },
   "point.cobblebadges.bug": {
     "en": "Bug"

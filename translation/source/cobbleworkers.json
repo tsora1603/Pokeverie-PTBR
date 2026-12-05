@@ -8,6 +8,9 @@
   "cobbleworkers.ui.rest.stopped": {
     "en": "Your Pokémon is no longer resting"
   },
+  "item.cobbleworkers.worker_inventory_selector": {
+    "en": "Worker Inventory Selector"
+  },
   "item.cobbleworkers.worker_inventory_selector.tooltip.use": {
     "en": "Right-click an inventory to select or deselect it as a worker drop-off"
   },

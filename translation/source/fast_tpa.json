@@ -1,0 +1,17 @@
+{
+  "key.fast_tpa.send": {
+    "en": "send SOS"
+  },
+  "key.fast_tpa.category": {
+    "en": "Fast TPA"
+  },
+  "info.fast_tpa.accept": {
+    "en": " §a[Go to help]"
+  },
+  "info.fast_tpa.cooldown": {
+    "en": "In Cooldown! Wait for %ds"
+  },
+  "info.fast_tpa.already": {
+    "en": "§cAlready teleported!"
+  }
+}

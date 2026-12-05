@@ -2,11 +2,95 @@
   "itemgroup.lost_lore.lostlore_items": {
     "en": "Lost Lore"
   },
+  "item.lost_lore.light_of_life": {
+    "en": "§dLight of Life§r"
+  },
+  "item.lost_lore.ancient_light_ball": {
+    "en": "§dAncient Light Ball§r"
+  },
+  "item.lost_lore.binding_armor": {
+    "en": "§dBinding Armor§r"
+  },
+  "item.lost_lore.corrupted_wish": {
+    "en": "§dCorrupted Wish§r"
+  },
+  "item.lost_lore.costume_box_incineroar": {
+    "en": "§dCostume Box (Incineroar)§r"
+  },
+  "item.lost_lore.costume_box_lucario": {
+    "en": "§dCostume Box (Lucario)§r"
+  },
+  "item.lost_lore.crystal_gem": {
+    "en": "Crystal Gem"
+  },
+  "item.lost_lore.crystalium_z": {
+    "en": "Crystalium-Z"
+  },
+  "item.lost_lore.crystalline_steelixite": {
+    "en": "Crystalline Steelixite"
+  },
+  "item.lost_lore.dark_tyranitarium_z": {
+    "en": "Dark Tyranitarium-Z"
+  },
+  "item.lost_lore.dream_catcher": {
+    "en": "§dDream Catcher§r"
+  },
   "item.mega_showdown.dream_catcher.inactive": {
     "en": "§dDream Catcher§r"
   },
   "item.mega_showdown.dream_catcher.charged": {
     "en": "§dDream Catcher §o(Charged)§r"
+  },
+  "item.lost_lore.green_scarf": {
+    "en": "§dGreen Scarf§r"
+  },
+  "item.lost_lore.magical_music_sheet": {
+    "en": "§dMagical Music Sheet§r"
+  },
+  "item.lost_lore.mewtwo_ball": {
+    "en": "§dMewtwo Ball§r"
+  },
+  "item.lost_lore.mewtwonite_a": {
+    "en": "Mewtwonite A"
+  },
+  "item.lost_lore.pledge_fragment": {
+    "en": "§dPledge Fragment§r"
+  },
+  "item.lost_lore.project_star_kit": {
+    "en": "§dProject Star Kit§r"
+  },
+  "item.lost_lore.red_scarf": {
+    "en": "§dRed Scarf§r"
+  },
+  "item.lost_lore.ripped_cape": {
+    "en": "§dRipped Cape§r"
+  },
+  "item.lost_lore.shadow_energy": {
+    "en": "§dShadow Energy§r"
+  },
+  "item.lost_lore.shadow_gem": {
+    "en": "Shadow Gem"
+  },
+  "item.lost_lore.shadow_mewtwonite_x": {
+    "en": "Shadow Mewtwonite X"
+  },
+  "item.lost_lore.shadow_mewtwonite_y": {
+    "en": "Shadow Mewtwonite Y"
+  },
+  "item.lost_lore.shadowium_z": {
+    "en": "Shadowium-Z"
+  },
+  "item.lost_lore.slowbrogonite": {
+    "en": "Slowbrogonite"
+  },
+  "item.lost_lore.time_gear": {
+    "en": "§dTime Gear§r"
+  },
+  "item.lost_lore.typing_ball": {
+    "en": "Typing Ball"
+  },
+  "item.lost_lore.water_shuriken": {
+    "en": "§dWater Shuriken§r"
   },
   "tooltip.lost_lore.light_of_life.tooltip": {
     "en": "§7A fragment once unleashed by the Ultimate Weapon. It resonates only with Eternal Flowers§r"

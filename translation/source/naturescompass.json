@@ -1,0 +1,176 @@
+{
+  "_comment": {
+    "en": "STRINGS - PRECIPITATION"
+  },
+  "item.naturescompass.naturescompass": {
+    "en": "Nature's Compass",
+    "mod": "Bússola da natureza"
+  },
+  "string.naturescompass.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "string.naturescompass.info": {
+    "en": "Info",
+    "mod": "Informações"
+  },
+  "string.naturescompass.startSearch": {
+    "en": "Start Search",
+    "mod": "Comece a procurar"
+  },
+  "string.naturescompass.selectBiome": {
+    "en": "Select Biome",
+    "mod": "Selecionar bioma"
+  },
+  "string.naturescompass.searchForNext": {
+    "en": "Search for Next",
+    "mod": "Procurar o Próximo"
+  },
+  "string.naturescompass.sortBy": {
+    "en": "Sort By",
+    "mod": "Organizar por"
+  },
+  "string.naturescompass.teleport": {
+    "en": "Teleport",
+    "mod": "Teleportar"
+  },
+  "string.naturescompass.cold": {
+    "en": "Cold",
+    "mod": "Frio"
+  },
+  "string.naturescompass.medium": {
+    "en": "Medium",
+    "mod": "Meio termo"
+  },
+  "string.naturescompass.warm": {
+    "en": "Warm",
+    "mod": "Quente"
+  },
+  "string.naturescompass.none": {
+    "en": "None",
+    "mod": "Nenhum"
+  },
+  "string.naturescompass.veryLow": {
+    "en": "Very Low",
+    "mod": "Muito baixo"
+  },
+  "string.naturescompass.low": {
+    "en": "Low",
+    "mod": "Baixo"
+  },
+  "string.naturescompass.average": {
+    "en": "Average",
+    "mod": "Média"
+  },
+  "string.naturescompass.high": {
+    "en": "High",
+    "mod": "Alto"
+  },
+  "string.naturescompass.veryHigh": {
+    "en": "Very High",
+    "mod": "Muito alto"
+  },
+  "string.naturescompass.biome": {
+    "en": "Biome",
+    "mod": "Bioma"
+  },
+  "string.naturescompass.category": {
+    "en": "Category",
+    "mod": "Categoria"
+  },
+  "string.naturescompass.coordinates": {
+    "en": "Coordinates",
+    "mod": "Coordenadas"
+  },
+  "string.naturescompass.dimension": {
+    "en": "Dimension",
+    "mod": "Dimensão"
+  },
+  "string.naturescompass.distance": {
+    "en": "Distance",
+    "mod": "Distância"
+  },
+  "string.naturescompass.found": {
+    "en": "Found",
+    "mod": "Encontrado"
+  },
+  "string.naturescompass.notFound": {
+    "en": "Not Found",
+    "mod": "Não encontrado"
+  },
+  "string.naturescompass.radius": {
+    "en": "Radius",
+    "mod": "Raio"
+  },
+  "string.naturescompass.samples": {
+    "en": "Samples",
+    "mod": "Amostras"
+  },
+  "string.naturescompass.search": {
+    "en": "Search",
+    "mod": "Pesquisa"
+  },
+  "string.naturescompass.searching": {
+    "en": "Searching",
+    "mod": "Pesquisando"
+  },
+  "string.naturescompass.source": {
+    "en": "Source",
+    "mod": "Origem"
+  },
+  "string.naturescompass.status": {
+    "en": "Status",
+    "mod": "Estado"
+  },
+  "string.naturescompass.tags": {
+    "en": "Tags",
+    "mod": "Tag"
+  },
+  "string.naturescompass.baseHeight": {
+    "en": "Base Height",
+    "mod": "Altura base"
+  },
+  "string.naturescompass.climate": {
+    "en": "Climate",
+    "mod": "Clima"
+  },
+  "string.naturescompass.fillerBlock": {
+    "en": "Filler Block"
+  },
+  "string.naturescompass.heightVariation": {
+    "en": "Height Variation",
+    "mod": "Variação de altura"
+  },
+  "string.naturescompass.highHumidity": {
+    "en": "High Humidity",
+    "mod": "Humidade alta"
+  },
+  "string.naturescompass.name": {
+    "en": "Name",
+    "mod": "Nome"
+  },
+  "string.naturescompass.precipitation": {
+    "en": "Precipitation",
+    "mod": "Precipitação"
+  },
+  "string.naturescompass.rainfall": {
+    "en": "Rainfall",
+    "mod": "Chuva"
+  },
+  "string.naturescompass.temperature": {
+    "en": "Temperature",
+    "mod": "Temperatura"
+  },
+  "string.naturescompass.topBlock": {
+    "en": "Top Block",
+    "mod": "Bloco do topo"
+  },
+  "string.naturescompass.snow": {
+    "en": "Snow",
+    "mod": "Neve"
+  },
+  "string.naturescompass.rain": {
+    "en": "Rain",
+    "mod": "Chuva"
+  }
+}

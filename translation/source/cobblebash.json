@@ -1,4 +1,22 @@
 {
+  "block.cobblebash.champion_beacon": {
+    "en": "Champion Beacon"
+  },
+  "block.cobblebash.elite_four_plaque_electric_ground": {
+    "en": "Electric/Ground Elite Four Plaque"
+  },
+  "block.cobblebash.elite_four_plaque_fire_fairy": {
+    "en": "Fire/Fairy Elite Four Plaque"
+  },
+  "block.cobblebash.elite_four_plaque_grass_ghost": {
+    "en": "Grass/Ghost Elite Four Plaque"
+  },
+  "block.cobblebash.elite_four_plaque_water_steel": {
+    "en": "Water/Steel Elite Four Plaque"
+  },
+  "block.cobblebash.training_simulator": {
+    "en": "Training Simulator"
+  },
   "cobblebash.dialogue.action.battle": {
     "en": "Battle"
   },
@@ -365,6 +383,69 @@
   "container.cobblebash.champion_beacon": {
     "en": "Champion Beacon"
   },
+  "entity.minecraft.villager.cobblebash.league_representative": {
+    "en": "League Representative"
+  },
+  "entity.minecraft.villager.cobblebash:league_representative": {
+    "en": "League Representative"
+  },
+  "item.cobblebash.bug_training_disk": {
+    "en": "Bug Training Disk"
+  },
+  "item.cobblebash.champion_ribbon": {
+    "en": "Champion Ribbon"
+  },
+  "item.cobblebash.champion_upgrade_smithing_template": {
+    "en": "Smithing Template"
+  },
+  "item.cobblebash.dark_training_disk": {
+    "en": "Dark Training Disk"
+  },
+  "item.cobblebash.dragon_training_disk": {
+    "en": "Dragon Training Disk"
+  },
+  "item.cobblebash.electric_training_disk": {
+    "en": "Electric Training Disk"
+  },
+  "item.cobblebash.elite_four_training_disk": {
+    "en": "Elite Four Training Disk"
+  },
+  "item.cobblebash.fairy_training_disk": {
+    "en": "Fairy Training Disk"
+  },
+  "item.cobblebash.fighting_training_disk": {
+    "en": "Fighting Training Disk"
+  },
+  "item.cobblebash.fire_training_disk": {
+    "en": "Fire Training Disk"
+  },
+  "item.cobblebash.flying_training_disk": {
+    "en": "Flying Training Disk"
+  },
+  "item.cobblebash.ghost_training_disk": {
+    "en": "Ghost Training Disk"
+  },
+  "item.cobblebash.grass_training_disk": {
+    "en": "Grass Training Disk"
+  },
+  "item.cobblebash.ground_training_disk": {
+    "en": "Ground Training Disk"
+  },
+  "item.cobblebash.ice_training_disk": {
+    "en": "Ice Training Disk"
+  },
+  "item.cobblebash.normal_training_disk": {
+    "en": "Normal Training Disk"
+  },
+  "item.cobblebash.poison_training_disk": {
+    "en": "Poison Training Disk"
+  },
+  "item.cobblebash.psychic_training_disk": {
+    "en": "Psychic Training Disk"
+  },
+  "item.cobblebash.rock_training_disk": {
+    "en": "Rock Training Disk"
+  },
   "item.cobblebash.smithing_template.champion_upgrade.additions_slot_description": {
     "en": "Add Netherite Ingot"
   },
@@ -376,6 +457,18 @@
   },
   "item.cobblebash.smithing_template.champion_upgrade.ingredients": {
     "en": "Netherite Ingot"
+  },
+  "item.cobblebash.steel_training_disk": {
+    "en": "Steel Training Disk"
+  },
+  "item.cobblebash.trainer_ribbon": {
+    "en": "Trainer Ribbon"
+  },
+  "item.cobblebash.water_training_disk": {
+    "en": "Water Training Disk"
+  },
+  "itemGroup.cobblebash": {
+    "en": "CobbleBash"
   },
   "cobblebash.dialogue.generated.trainer.aiden": {
     "en": "Trainer Aiden"

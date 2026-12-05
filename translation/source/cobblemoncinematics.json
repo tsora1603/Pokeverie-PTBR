@@ -53,6 +53,12 @@
   "cinematic.cobblemoncinematics.z_move": {
     "en": "Z-POWER"
   },
+  "key.categories.cobblemoncinematics": {
+    "en": "Cobblemon Cinematics"
+  },
+  "key.cobblemoncinematics.toggle_battle_camera": {
+    "en": "Toggle Battle Camera"
+  },
   "message.cobblemoncinematics.battle_camera.disabled": {
     "en": "Battle camera disabled"
   },

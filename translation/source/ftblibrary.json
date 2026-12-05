@@ -1,0 +1,432 @@
+{
+  "gui.accept": {
+    "en": "Accept",
+    "mod": "Aceitar"
+  },
+  "gui.add": {
+    "en": "Add",
+    "mod": "Adicionar"
+  },
+  "gui.added": {
+    "en": "Added",
+    "mod": "Adicionado"
+  },
+  "gui.remove": {
+    "en": "Remove",
+    "mod": "Remover"
+  },
+  "gui.removed": {
+    "en": "Removed",
+    "mod": "Removido"
+  },
+  "gui.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "gui.open": {
+    "en": "Open",
+    "mod": "Abrir"
+  },
+  "gui.saved": {
+    "en": "Saved",
+    "mod": "Salvo"
+  },
+  "gui.loaded": {
+    "en": "Loaded",
+    "mod": "Carregado"
+  },
+  "gui.info": {
+    "en": "Info",
+    "mod": "Informações"
+  },
+  "gui.collapse_all": {
+    "en": "Collapse All",
+    "mod": "Recolher Tudo"
+  },
+  "gui.expand_all": {
+    "en": "Expand All",
+    "mod": "Expandir Tudo"
+  },
+  "gui.download": {
+    "en": "Download",
+    "mod": "Baixar"
+  },
+  "gui.downloaded": {
+    "en": "Downloaded",
+    "mod": "Baixado"
+  },
+  "gui.update": {
+    "en": "Update",
+    "mod": "Atualizar"
+  },
+  "gui.updated": {
+    "en": "Updated",
+    "mod": "Atualizado"
+  },
+  "gui.active": {
+    "en": "Active",
+    "mod": "Ativo"
+  },
+  "gui.inactive": {
+    "en": "Inactive",
+    "mod": "Inativo"
+  },
+  "gui.settings": {
+    "en": "Settings",
+    "mod": "Configurações"
+  },
+  "gui.rename": {
+    "en": "Rename",
+    "mod": "Renomear"
+  },
+  "gui.search_box": {
+    "en": "Search...",
+    "mod": "Pesquisar..."
+  },
+  "gui.move": {
+    "en": "Move",
+    "mod": "Mover"
+  },
+  "gui.copy": {
+    "en": "Copy",
+    "mod": "Copiar"
+  },
+  "gui.paste": {
+    "en": "Paste",
+    "mod": "Colar"
+  },
+  "gui.cut": {
+    "en": "Cut",
+    "mod": "Recortar"
+  },
+  "gui.other": {
+    "en": "Other",
+    "mod": "Outro"
+  },
+  "gui.server_forced": {
+    "en": "Server Forced: %s",
+    "mod": "Forçado pelo Servidor: %s"
+  },
+  "gui.online": {
+    "en": "Online"
+  },
+  "gui.offline": {
+    "en": "Offline"
+  },
+  "gui.whitelist": {
+    "en": "Whitelist",
+    "mod": "Lista Branca"
+  },
+  "gui.blacklist": {
+    "en": "Blacklist",
+    "mod": "Lista Negra"
+  },
+  "gui.color": {
+    "en": "Color",
+    "mod": "Cor"
+  },
+  "gui.downloading": {
+    "en": "Downloading...",
+    "mod": "Baixando..."
+  },
+  "gui.infinite": {
+    "en": "Infinite",
+    "mod": "Infinito"
+  },
+  "delete_item": {
+    "en": "Do you want to delete %s?",
+    "mod": "Você deseja excluir %s?"
+  },
+  "lat_support": {
+    "en": "Like this mod? Click to support my projects!",
+    "mod": "Gosta deste mod? Clique para apoiar meus projetos!"
+  },
+  "ftblibrary.select_fluid.gui": {
+    "en": "Select Fluid",
+    "mod": "Selecionar Fluido"
+  },
+  "ftblibrary.select_item.list_mode": {
+    "en": "List Mode",
+    "mod": "Modo de Lista"
+  },
+  "ftblibrary.select_item.list_mode.all": {
+    "en": "All Items",
+    "mod": "Todos os Itens"
+  },
+  "ftblibrary.select_fluid.list_mode.all": {
+    "en": "All Fluids",
+    "mod": "Todos os Fluidos"
+  },
+  "ftblibrary.select_item.list_mode.inv": {
+    "en": "Inventory",
+    "mod": "Inventário"
+  },
+  "ftblibrary.select_item.list_mode.jei": {
+    "en": "JEI"
+  },
+  "ftblibrary.select_item.list_mode.rei": {
+    "en": "REI"
+  },
+  "ftblibrary.select_item.list_mode.emi": {
+    "en": "EMI"
+  },
+  "ftblibrary.select_item.count": {
+    "en": "Set Size",
+    "mod": "Definir Quantidade"
+  },
+  "ftblibrary.select_item.nbt": {
+    "en": "Edit NBT\n§7Left-click: quick string editor\n§7Right-click: interactive NBT editor",
+    "mod": "Editar NBT\n§7Clique esquerdo: editor rápido de texto\n§7Clique direito: editor interativo de NBT"
+  },
+  "ftblibrary.select_item.caps": {
+    "en": "Edit Capabilities",
+    "mod": "Editar Capabilities"
+  },
+  "ftblibrary.select_item.display_name": {
+    "en": "Set Display Name",
+    "mod": "Definir Nome de Exibição"
+  },
+  "ftblibrary.select_image.scanning": {
+    "en": "Scanning for images: this could take a few seconds...",
+    "mod": "Procurando por imagens: isso pode levar alguns segundos..."
+  },
+  "ftblibrary.select_image.rescan": {
+    "en": "Rescan Images",
+    "mod": "Escanear Imagens Novamente"
+  },
+  "ftblibrary.select_image.all_images": {
+    "en": "All Images",
+    "mod": "Todas as Imagens"
+  },
+  "ftblibrary.select_entity.all_entities": {
+    "en": "All Living Entities",
+    "mod": "Todas as Entidades Vivas"
+  },
+  "ftblibrary.unsaved_changes": {
+    "en": "Discard unsaved changes?",
+    "mod": "Descartar alterações não salvas?"
+  },
+  "sidebar_button.ftblibrary.toggle.gamemode": {
+    "en": "Toggle Gamemode",
+    "mod": "Alternar Modo de Jogo"
+  },
+  "sidebar_button.ftblibrary.toggle.gamemode.tooltip": {
+    "en": "Toggles between survival and creative mode",
+    "mod": "Alterna entre os modos sobrevivência e criativo"
+  },
+  "sidebar_button.ftblibrary.toggle.rain": {
+    "en": "Toggle Rain",
+    "mod": "Alternar Chuva"
+  },
+  "sidebar_button.ftblibrary.toggle.rain.tooltip": {
+    "en": "Toggles weather between clear and raining",
+    "mod": "Alterna o clima entre limpo e chuvoso"
+  },
+  "sidebar_button.ftblibrary.toggle.day": {
+    "en": "Set time to Day",
+    "mod": "Definir tempo para Dia"
+  },
+  "sidebar_button.ftblibrary.toggle.day.tooltip": {
+    "en": "Sets daytime",
+    "mod": "Define o período do dia"
+  },
+  "sidebar_button.ftblibrary.toggle.night": {
+    "en": "Set time to Night",
+    "mod": "Definir tempo para Noite"
+  },
+  "sidebar_button.ftblibrary.toggle.night.tooltip": {
+    "en": "Sets nighttime",
+    "mod": "Define o período da noite"
+  },
+  "item.ftblibrary.fluid_container": {
+    "en": "Fluid Container",
+    "mod": "Recipiente de Fluido"
+  },
+  "item.ftblibrary.fluid_container.use": {
+    "en": "Right-click on a tank to empty the container",
+    "mod": "Clique direito em um tanque para esvaziar o recipiente"
+  },
+  "ftblibrary.mb": {
+    "en": "%d mB of %s",
+    "mod": "%d mB de %s"
+  },
+  "ftblibrary.empty": {
+    "en": "Empty",
+    "mod": "Vazio"
+  },
+  "ftblibrary.read_only": {
+    "en": "read-only",
+    "mod": "somente leitura"
+  },
+  "ftblibrary.gui.listSize1": {
+    "en": "1 item"
+  },
+  "ftblibrary.gui.listSize": {
+    "en": "%d items",
+    "mod": "%d itens"
+  },
+  "ftblibrary.gui.error": {
+    "en": "Error!",
+    "mod": "Erro!"
+  },
+  "ftblibrary.gui.search": {
+    "en": "Search...",
+    "mod": "Pesquisar..."
+  },
+  "ftblibrary.gui.nbt_copied": {
+    "en": "NBT copied to clipboard",
+    "mod": "NBT copiado para a área de transferência"
+  },
+  "ftblibrary.gui.edit_tag_name": {
+    "en": "Edit Tag Name",
+    "mod": "Editar Nome da Tag"
+  },
+  "ftblibrary.gui.edit_tag_value": {
+    "en": "Edit Tag Value",
+    "mod": "Editar Valor da Tag"
+  },
+  "ftblibrary.gui.no_selection": {
+    "en": "Nothing Selected",
+    "mod": "Nada Selecionado"
+  },
+  "ftblibrary.gui.loading": {
+    "en": "Loading..."
+  },
+  "ftblibrary.gui.key_reference": {
+    "en": "Key Reference",
+    "mod": "Referência de Teclas"
+  },
+  "ftblibrary.gui.enabled": {
+    "en": "Enabled",
+    "mod": "Habilitado"
+  },
+  "ftblibrary.gui.disabled": {
+    "en": "Disabled",
+    "mod": "Desabilitado"
+  },
+  "ftblibrary.client_settings": {
+    "en": "Client Config",
+    "mod": "Configurações do Cliente"
+  },
+  "ftblibrary.client_settings.tooltips": {
+    "en": "Tooltips",
+    "mod": "Dicas"
+  },
+  "ftblibrary.client_settings.tooltips.item_modname": {
+    "en": "Show Mod Name in Item Select GUI",
+    "mod": "Mostrar Nome do Mod na Interface de Seleção de Itens"
+  },
+  "ftblibrary.client_settings.tooltips.fluid_modname": {
+    "en": "Show Mod Name in Fluid Select GUI",
+    "mod": "Mostrar Nome do Mod na Interface de Seleção de Fluidos"
+  },
+  "ftblibrary.client_settings.tooltips.image_modname": {
+    "en": "Show Mod Name in Image Select GUI",
+    "mod": "Mostrar Nome do Mod na Interface de Seleção de Imagens"
+  },
+  "ftblibrary.client_settings.tooltips.entity_modname": {
+    "en": "Show Mod Name in Entity Face Select GUI"
+  },
+  "ftblibrary.client_settings.sidebar": {
+    "en": "Sidebar Buttons",
+    "mod": "Botões da Barra Lateral"
+  },
+  "ftblibrary.client_settings.sidebar.enabled": {
+    "en": "Enable Sidebar Buttons",
+    "mod": "Habilitar Botões da Barra Lateral"
+  },
+  "ftblibrary.client_settings.sidebar.position": {
+    "en": "Position of Sidebar Buttons",
+    "mod": "Posição dos Botões da Barra Lateral"
+  },
+  "ftblibrary.palette.chat": {
+    "en": "Chat Colors",
+    "mod": "Cores do Chat"
+  },
+  "ftblibrary.palette.dye": {
+    "en": "Dye Colors",
+    "mod": "Cores de Corante"
+  },
+  "ftblibrary.palette.nord": {
+    "en": "Nord Theme",
+    "mod": "Tema Nord"
+  },
+  "ftblibrary.palette.reds": {
+    "en": "Reds",
+    "mod": "Vermelhos"
+  },
+  "ftblibrary.palette.greens": {
+    "en": "Greens",
+    "mod": "Verdes"
+  },
+  "ftblibrary.palette.blues": {
+    "en": "Blues",
+    "mod": "Azuis"
+  },
+  "ftblibrary.palette.recent": {
+    "en": "Recent Colors",
+    "mod": "Cores Recentes"
+  },
+  "ftblibrary.panel.position.top_left": {
+    "en": "Top Left",
+    "mod": "Superior Esquerdo"
+  },
+  "ftblibrary.panel.position.top": {
+    "en": "Top",
+    "mod": "Superior"
+  },
+  "ftblibrary.panel.position.top_right": {
+    "en": "Top Right",
+    "mod": "Superior Direito"
+  },
+  "ftblibrary.panel.position.left": {
+    "en": "Left",
+    "mod": "Esquerda"
+  },
+  "ftblibrary.panel.position.right": {
+    "en": "Right",
+    "mod": "Direita"
+  },
+  "ftblibrary.panel.position.bottom_left": {
+    "en": "Bottom Left",
+    "mod": "Inferior Esquerdo"
+  },
+  "ftblibrary.panel.position.bottom": {
+    "en": "Bottom",
+    "mod": "Inferior"
+  },
+  "ftblibrary.panel.position.bottom_right": {
+    "en": "Bottom Right",
+    "mod": "Inferior Direito"
+  },
+  "ftblibrary.server_settings": {
+    "en": "Server Config",
+    "mod": "Configurações do Servidor"
+  },
+  "dimension.minecraft.overworld": {
+    "en": "Overworld",
+    "mod": "Mundo Superior"
+  },
+  "dimension.minecraft.the_nether": {
+    "en": "The Nether",
+    "mod": "O Nether"
+  },
+  "dimension.minecraft.the_end": {
+    "en": "The End",
+    "mod": "O End"
+  },
+  "dimension.hyperbox.hyperbox": {
+    "en": "Hyperbox"
+  },
+  "dimension.ae2.spatial_storage": {
+    "en": "AE2 Spatial Storage",
+    "mod": "Armazenamento Espacial AE2"
+  },
+  "itemGroup.ftbsuite.creative_tab": {
+    "en": "FTB Suite"
+  },
+  "item.ftblibrary.icon_item": {
+    "en": "FTB Icon",
+    "mod": "Ícone FTB"
+  }
+}

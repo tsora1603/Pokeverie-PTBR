@@ -1,0 +1,164 @@
+{
+  "category.wildfire_gender.generic": {
+    "en": "Wildfire's Female Gender Mod"
+  },
+  "key.wildfire_gender.gender_menu": {
+    "en": "Female Gender Menu"
+  },
+  "toast.wildfire_gender.get_started": {
+    "en": "Press '%s' to get started!"
+  },
+  "wildfire_gender.hurt.female": {
+    "en": "Female Player Hurt"
+  },
+  "wildfire_gender.player_list.title": {
+    "en": "Female Gender Mod"
+  },
+  "wildfire_gender.player_list.settings_button": {
+    "en": "Settings"
+  },
+  "wildfire_gender.player_list.sync_status": {
+    "en": "Sync Status"
+  },
+  "wildfire_gender.player_list.state.loading": {
+    "en": "Loading Data..."
+  },
+  "wildfire_gender.player_list.state.synced": {
+    "en": "Synced Player"
+  },
+  "wildfire_gender.wardrobe.title": {
+    "en": "Wildfire's Female Gender Mod"
+  },
+  "wildfire_gender.breast_customization.tab_customization": {
+    "en": "Customization"
+  },
+  "wildfire_gender.breast_customization.tab_presets": {
+    "en": "Presets"
+  },
+  "wildfire_gender.breast_customization.presets.add_new": {
+    "en": "Add New..."
+  },
+  "wildfire_gender.breast_customization.presets.delete": {
+    "en": "Delete"
+  },
+  "wildfire_gender.breast_customization.presets.none": {
+    "en": "No Presets Found"
+  },
+  "wildfire_gender.wardrobe.slider.breast_size": {
+    "en": "Breast Size: %s%%"
+  },
+  "wildfire_gender.wardrobe.slider.separation": {
+    "en": "Separation: %s"
+  },
+  "wildfire_gender.wardrobe.slider.height": {
+    "en": "Height: %s"
+  },
+  "wildfire_gender.wardrobe.slider.depth": {
+    "en": "Depth: %s"
+  },
+  "wildfire_gender.wardrobe.slider.rotation": {
+    "en": "Rotation: %s degrees"
+  },
+  "wildfire_gender.appearance_settings.title": {
+    "en": "Appearance Settings"
+  },
+  "wildfire_gender.char_settings.title": {
+    "en": "Character Settings"
+  },
+  "wildfire_gender.char_settings.physics": {
+    "en": "Breast Physics: %s"
+  },
+  "wildfire_gender.char_settings.override_armor_physics": {
+    "en": "Armor Physics: %s"
+  },
+  "wildfire_gender.tooltip.override_armor_physics.line1": {
+    "en": "Breast physics will no longer be reduced/suppressed by your equipped armor while enabled"
+  },
+  "wildfire_gender.tooltip.override_armor_physics.line2": {
+    "en": "This is intended for use with resource packs that hide armor, or any similar minimal armor packs"
+  },
+  "wildfire_gender.char_settings.hide_in_armor": {
+    "en": "Hide In Armor: %s"
+  },
+  "wildfire_gender.tooltip.hide_in_armor": {
+    "en": "Hide Breast Model When Wearing Armors"
+  },
+  "wildfire_gender.char_settings.hurt_sounds": {
+    "en": "Female Hurt Sounds: %s"
+  },
+  "wildfire_gender.tooltip.hurt_sounds": {
+    "en": "Enables the Female Hurt Sounds"
+  },
+  "wildfire_gender.breast_customization.dual_physics": {
+    "en": "Dual-Physics: %s"
+  },
+  "wildfire_gender.player_list.bounce_multiplier": {
+    "en": "Bounce Multiplier: %sx"
+  },
+  "wildfire_gender.player_list.breast_momentum": {
+    "en": "Breast Momentum: %s%%"
+  },
+  "wildfire_gender.player_list.female_sounds": {
+    "en": "Female Sounds: %s"
+  },
+  "wildfire_gender.settings.title": {
+    "en": "Wildfire's Settings Menu"
+  },
+  "wildfire_gender.acknowledge.confirm": {
+    "en": "Okay"
+  },
+  "wildfire_gender.label.gender": {
+    "en": "Gender"
+  },
+  "wildfire_gender.label.female": {
+    "en": "Female"
+  },
+  "wildfire_gender.label.male": {
+    "en": "Male"
+  },
+  "wildfire_gender.label.other": {
+    "en": "Other"
+  },
+  "wildfire_gender.label.enabled": {
+    "en": "Enabled"
+  },
+  "wildfire_gender.label.disabled": {
+    "en": "Disabled"
+  },
+  "wildfire_gender.label.yes": {
+    "en": "Yes"
+  },
+  "wildfire_gender.label.no": {
+    "en": "No"
+  },
+  "wildfire_gender.label.too_far": {
+    "en": "Too Far Away"
+  },
+  "wildfire_gender.label.with_creator": {
+    "en": "You are playing on a server with the creator of this mod!"
+  },
+  "wildfire_gender.slider.bounce": {
+    "en": "Bounce Intensity: %s%%"
+  },
+  "wildfire_gender.slider.floppy": {
+    "en": "Breast Momentum: %s%%"
+  },
+  "wildfire_gender.slider.min_bounce": {
+    "en": "Why Are Physics Even On?"
+  },
+  "wildfire_gender.slider.max_bounce": {
+    "en": "Anime Breast Physics!!!"
+  },
+  "wildfire_gender.tooltip.bounce_warning": {
+    "en": "Setting 'Bounce Intensity' to a high value will look very unnatural!"
+  },
+  "wildfire_gender.cancer_awareness.title": {
+    "en": "Hey, it's Breast Cancer Awareness Month!"
+  },
+  "wildfire_gender.cancer_awareness.description": {
+    "en": "Click here to donate to §dSusan G. Komen Foundation§f!"
+  },
+  "wildfire_gender.coming_soon": {
+    "en": "Coming soon"
+  }
+}

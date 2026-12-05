@@ -1,0 +1,789 @@
+{
+  "_comment": {
+    "en": "Debug (for a debug mode, do not need translation)"
+  },
+  "jei.tooltip.show.recipes": {
+    "en": "Show all recipes",
+    "mod": "Mostrar receitas"
+  },
+  "jei.tooltip.show.all.recipes.hotkey": {
+    "en": "%s to show all recipes.",
+    "mod": "Pressione \"%s\" para mostrar todas as receitas."
+  },
+  "jei.tooltip.delete.item": {
+    "en": "Click to delete.",
+    "mod": "Clique para excluir"
+  },
+  "jei.tooltip.liquid.amount.with.capacity": {
+    "en": "%s / %s mB"
+  },
+  "jei.tooltip.liquid.amount": {
+    "en": "%s mB"
+  },
+  "jei.tooltip.liquid.flowing": {
+    "en": "%s (Flowing)",
+    "mod": "%s (Fluindo)"
+  },
+  "jei.tooltip.transfer": {
+    "en": "Move Items",
+    "mod": "Transferir itens"
+  },
+  "jei.tooltip.recipe.tag": {
+    "en": "%s Tag:",
+    "mod": "Aceita qualquer: %s"
+  },
+  "jei.tooltip.recipe.slot.options": {
+    "en": "Hold %s to pin this tooltip, then click an ingredient to view recipes."
+  },
+  "jei.tooltip.item.colors": {
+    "en": "Colors: %s",
+    "mod": "Cores: %s"
+  },
+  "jei.tooltip.item.search.aliases": {
+    "en": "Search Aliases:",
+    "mod": "Sinônimos de busca:"
+  },
+  "jei.tooltip.shapeless.recipe": {
+    "en": "Shapeless Recipe",
+    "mod": "Receita indefinida"
+  },
+  "jei.tooltip.cheat.mode.button.enabled": {
+    "en": "Cheat mode enabled.",
+    "mod": "Modo trapaça ativado"
+  },
+  "jei.tooltip.cheat.mode.how.to.disable.hotkey": {
+    "en": "Press \"%s\" to toggle it.",
+    "mod": "Pressione \"%s\" para alternar."
+  },
+  "jei.tooltip.recipe.by": {
+    "en": "Recipe By: %s",
+    "mod": "Receita por: %s"
+  },
+  "jei.tooltip.recipe.id": {
+    "en": "Recipe ID: %s",
+    "mod": "ID da receita: %s"
+  },
+  "jei.tooltip.not.enough.space": {
+    "en": "The area on the right-hand side of this screen is too small for the JEI ingredient list overlay to display.",
+    "mod": "O lado direito da tela é pequena demais para exibir a lista de ingredientes do JEI."
+  },
+  "jei.tooltip.ingredient.list.disabled": {
+    "en": "JEI overlays are hidden.",
+    "mod": "A sobreposição do JEI está oculta."
+  },
+  "jei.tooltip.ingredient.list.disabled.how.to.fix": {
+    "en": "Press \"%s\" to show them again.",
+    "mod": "Pressione \"%s\" para exibir novamente."
+  },
+  "jei.tooltip.bookmarks.enable": {
+    "en": "Show JEI Bookmarks",
+    "mod": "Mostrar favoritos do JEI"
+  },
+  "jei.tooltip.bookmarks.disable": {
+    "en": "Hide JEI Bookmarks",
+    "mod": "Ocultar favoritos do JEI"
+  },
+  "jei.tooltip.bookmarks.usage.nokey": {
+    "en": "Add a key binding for JEI bookmarks in your Controls settings.",
+    "mod": "Defina uma tecla de atalho para favoritos do JEI em Controles."
+  },
+  "jei.tooltip.bookmarks.usage.key": {
+    "en": "Hover over an ingredient and press \"%s\" to bookmark it.",
+    "mod": "Passe o mouse sobre um ingrediente e pressione \"%s\" para adicionar aos favoritos."
+  },
+  "jei.tooltip.bookmarks.not.enough.space": {
+    "en": "The area on the left-hand side of this screen is too small for the JEI bookmark list overlay to display.",
+    "mod": "A área do lado esquerdo da tela é pequena demais para exibir a lista de favoritos do JEI."
+  },
+  "jei.tooltip.bookmarks.recipe.add": {
+    "en": "Bookmark this recipe.",
+    "mod": "Adicionar esta receita aos favoritos."
+  },
+  "jei.tooltip.bookmarks.recipe.remove": {
+    "en": "Remove the bookmark for this recipe.",
+    "mod": "Remover esta receita dos favoritos."
+  },
+  "jei.tooltip.bookmarks.tooltips.usage": {
+    "en": "[Hold \"%s\" for recipe details]",
+    "mod": "[Pressione \"%s\" para ver detalhes]"
+  },
+  "jei.tooltip.bookmarks.tooltips.transfer.usage": {
+    "en": "[%s to craft one]",
+    "mod": "[Pressione \"%s\" para fabricar um]"
+  },
+  "jei.tooltip.bookmarks.tooltips.transfer.max.usage": {
+    "en": "[%s to craft many]",
+    "mod": "[Pressione \"%s\" para fabricar vários]"
+  },
+  "jei.tooltip.bookmarks.preview.pin.usage": {
+    "en": "[Hold \"%s\" to pin this preview, then click an ingredient to view recipes]"
+  },
+  "jei.tooltip.lookupHistory.enable": {
+    "en": "Show JEI Lookup History",
+    "mod": "Mostrar histórico de buscas do JEI"
+  },
+  "jei.tooltip.lookupHistory.disable": {
+    "en": "Hide JEI Lookup History",
+    "mod": "Ocultar histórico de buscas do JEI"
+  },
+  "jei.tooltip.lookupHistory.usage": {
+    "en": "Shows a list of the ingredients recently used for looking up recipes.",
+    "mod": "Mostra uma lista dos ingredientes usados recentemente para buscar receitas."
+  },
+  "jei.tooltip.recipe.tooltips.craft.ingredients": {
+    "en": "Ingredients summary:",
+    "mod": "Resumo de ingredientes:"
+  },
+  "jei.tooltip.recipe.sort.bookmarks.first.enabled": {
+    "en": "Show bookmarked recipes first (enabled).",
+    "mod": "Mostrar receitas favoritas primeiro (ativado)."
+  },
+  "jei.tooltip.recipe.sort.bookmarks.first.disabled": {
+    "en": "Show bookmarked recipes first (disabled).",
+    "mod": "Mostrar receitas favoritas primeiro (desativado)."
+  },
+  "jei.tooltip.recipe.sort.craftable.first.enabled": {
+    "en": "Show craftable recipes first (enabled).",
+    "mod": "Mostrar receitas fabricáveis primeiro (ativado)."
+  },
+  "jei.tooltip.recipe.sort.craftable.first.disabled": {
+    "en": "Show craftable recipes first (disabled).",
+    "mod": "Mostrar receitas fabricáveis primeiro (desativado)."
+  },
+  "jei.tooltip.error.recipe.transfer.missing": {
+    "en": "Missing Items",
+    "mod": "Itens ausentes"
+  },
+  "jei.tooltip.error.recipe.transfer.inventory.full": {
+    "en": "Inventory is too full.",
+    "mod": "Inventário muito cheio"
+  },
+  "jei.tooltip.error.recipe.transfer.no.server": {
+    "en": "The server must have JEI installed.",
+    "mod": "O servidor precisa ter o JEI instalado"
+  },
+  "jei.tooltip.error.recipe.transfer.too.large.player.inventory": {
+    "en": "Recipe is too large to craft in the 2x2 player crafting grid.",
+    "mod": "Não é possível fabricar isso na grade 2x2 do jogador."
+  },
+  "jei.tooltip.error.crash": {
+    "en": "This ingredient crashed when getting its tooltip. Please see the client logs for details.",
+    "mod": "Este ingrediente causou crash ao gerar a dica. Veja os logs do cliente para detalhes."
+  },
+  "jei.tooltip.error.render.crash": {
+    "en": "This ingredient crashed when being rendered. Please see the client logs for details.",
+    "mod": "Este ingrediente causou crash ao ser renderizado. Veja os logs do cliente para detalhes."
+  },
+  "jei.chat.error.no.cheat.permission.1": {
+    "en": "You do not have permission to use JEI's cheat mode.",
+    "mod": "Você não tem permissão para usar o modo trapaça do JEI."
+  },
+  "jei.chat.error.no.cheat.permission.disabled": {
+    "en": "On this server, it is disabled for all players.",
+    "mod": "Neste servidor, está desativado para todos os jogadores."
+  },
+  "jei.chat.error.no.cheat.permission.enabled": {
+    "en": "On this server, only the following types of players can use it:",
+    "mod": "Neste servidor, apenas os seguintes tipos de jogadores podem usar:"
+  },
+  "jei.chat.error.no.cheat.permission.creative": {
+    "en": "players who are in the creative mode",
+    "mod": "jogadores no modo criativo"
+  },
+  "jei.chat.error.no.cheat.permission.op": {
+    "en": "players who have an operator status (/op)",
+    "mod": "jogadores com status de operador (/op)"
+  },
+  "jei.chat.error.no.cheat.permission.give": {
+    "en": "players who can use the \"/give\" command",
+    "mod": "jogadores que podem usar o comando \"/give\""
+  },
+  "jei.key.category.overlays": {
+    "en": "JEI (Overlays)",
+    "mod": "JEI (Sobreposições)"
+  },
+  "key.jei.toggleOverlay": {
+    "en": "Show/Hide JEI Overlays",
+    "mod": "Mostrar/Ocultar sobreposições do JEI"
+  },
+  "key.jei.toggleOverlay.description": {
+    "en": "Show or hide the ingredient and bookmark overlays."
+  },
+  "key.jei.toggleOverlay.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.focusSearch": {
+    "en": "Select Search Bar",
+    "mod": "Selecionar barra de busca"
+  },
+  "key.jei.focusSearch.description": {
+    "en": "Move keyboard focus to the JEI search field."
+  },
+  "key.jei.focusSearch.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.previousPage": {
+    "en": "Previous Page",
+    "mod": "Página anterior"
+  },
+  "key.jei.previousPage.description": {
+    "en": "Go to the previous page in JEI overlay lists."
+  },
+  "key.jei.previousPage.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.nextPage": {
+    "en": "Next Page",
+    "mod": "Próxima página"
+  },
+  "key.jei.nextPage.description": {
+    "en": "Go to the next page in JEI overlay lists."
+  },
+  "key.jei.nextPage.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.toggleBookmarkOverlay": {
+    "en": "Show/Hide Bookmarked Ingredients",
+    "mod": "Mostrar/Ocultar ingredientes favoritos"
+  },
+  "key.jei.toggleBookmarkOverlay.description": {
+    "en": "Show or hide the bookmarked ingredients overlay."
+  },
+  "key.jei.toggleBookmarkOverlay.context": {
+    "en": "a GUI is open"
+  },
+  "jei.key.category.recipe.gui": {
+    "en": "JEI (Recipes)",
+    "mod": "JEI (Receitas)"
+  },
+  "key.jei.recipeBack": {
+    "en": "Previous Recipe",
+    "mod": "Receita anterior"
+  },
+  "key.jei.recipeBack.description": {
+    "en": "Go back to the previous recipe lookup."
+  },
+  "key.jei.recipeBack.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.recipeForward": {
+    "en": "Next Recipe"
+  },
+  "key.jei.recipeForward.description": {
+    "en": "Go forward to the next recipe lookup."
+  },
+  "key.jei.recipeForward.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.previousCategory": {
+    "en": "Previous Recipe Category",
+    "mod": "Categoria de receita anterior"
+  },
+  "key.jei.previousCategory.description": {
+    "en": "Move to the previous recipe category."
+  },
+  "key.jei.previousCategory.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.nextCategory": {
+    "en": "Next Recipe Category",
+    "mod": "Próxima categoria de receita"
+  },
+  "key.jei.nextCategory.description": {
+    "en": "Move to the next recipe category."
+  },
+  "key.jei.nextCategory.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.previousRecipePage": {
+    "en": "Previous Recipe Page",
+    "mod": "Página anterior de receita"
+  },
+  "key.jei.previousRecipePage.description": {
+    "en": "Show the previous page of recipes in the current category."
+  },
+  "key.jei.previousRecipePage.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.nextRecipePage": {
+    "en": "Next Recipe Page",
+    "mod": "Próxima página de receita"
+  },
+  "key.jei.nextRecipePage.description": {
+    "en": "Show the next page of recipes in the current category."
+  },
+  "key.jei.nextRecipePage.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.pauseRecipeCycling": {
+    "en": "Pause Recipe Ingredient Cycling"
+  },
+  "key.jei.closeRecipeGui": {
+    "en": "Close Recipes GUI",
+    "mod": "Fechar interface de receitas"
+  },
+  "key.jei.closeRecipeGui.description": {
+    "en": "Close the recipe display and return to the previous screen."
+  },
+  "key.jei.closeRecipeGui.context": {
+    "en": "a GUI is open"
+  },
+  "jei.key.category.cheat.mode": {
+    "en": "JEI (Cheat Mode)",
+    "mod": "JEI (Modo Trapaça)"
+  },
+  "key.jei.toggleCheatMode": {
+    "en": "Toggle Cheat Mode",
+    "mod": "Alternar modo trapaça"
+  },
+  "key.jei.toggleCheatMode.description": {
+    "en": "Turn cheat mode on or off."
+  },
+  "key.jei.toggleCheatMode.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.cheatOneItem": {
+    "en": "Cheat One Item",
+    "mod": "Trapaça: 1 item"
+  },
+  "key.jei.cheatOneItem.description": {
+    "en": "Give one copy of that ingredient."
+  },
+  "key.jei.cheatOneItem.context": {
+    "en": "hovering over an ingredient with cheat mode available"
+  },
+  "key.jei.cheatOneItem2": {
+    "en": "Cheat One Item (Alternate)",
+    "mod": "Trapaça: 1 item"
+  },
+  "key.jei.cheatOneItem2.description": {
+    "en": "Give one copy of that ingredient."
+  },
+  "key.jei.cheatOneItem2.context": {
+    "en": "hovering over an ingredient with cheat mode available"
+  },
+  "key.jei.cheatItemStack": {
+    "en": "Cheat One Stack",
+    "mod": "Trapaça: 1 pilha"
+  },
+  "key.jei.cheatItemStack.description": {
+    "en": "Give one full stack of that ingredient."
+  },
+  "key.jei.cheatItemStack.context": {
+    "en": "hovering over an ingredient with cheat mode available"
+  },
+  "key.jei.cheatItemStack2": {
+    "en": "Cheat One Stack (Alternate)",
+    "mod": "Trapaça: 1 pilha"
+  },
+  "key.jei.cheatItemStack2.description": {
+    "en": "Give one full stack of that ingredient."
+  },
+  "key.jei.cheatItemStack2.context": {
+    "en": "hovering over an ingredient with cheat mode available"
+  },
+  "key.jei.toggleCheatModeConfigButton": {
+    "en": "Toggle Cheat Mode",
+    "mod": "Alternar modo trapaça"
+  },
+  "key.jei.toggleCheatModeConfigButton.description": {
+    "en": "Turn cheat mode on or off."
+  },
+  "key.jei.toggleCheatModeConfigButton.context": {
+    "en": "hovering over the JEI config button"
+  },
+  "jei.key.category.edit.mode": {
+    "en": "JEI (Edit Mode)",
+    "mod": "JEI (Modo Edição)"
+  },
+  "key.jei.toggleEditMode": {
+    "en": "Toggle Hide Ingredients Mode",
+    "mod": "Alternar modo ocultar ingredientes"
+  },
+  "key.jei.toggleEditMode.description": {
+    "en": "Turn hide ingredients mode on or off."
+  },
+  "key.jei.toggleEditMode.context": {
+    "en": "a GUI is open"
+  },
+  "key.jei.toggleHideIngredient": {
+    "en": "Hide Ingredient",
+    "mod": "Ocultar ingrediente"
+  },
+  "key.jei.toggleHideIngredient.description": {
+    "en": "Hide or unhide that ingredient."
+  },
+  "key.jei.toggleHideIngredient.context": {
+    "en": "hovering over an ingredient"
+  },
+  "key.jei.toggleWildcardHideIngredient": {
+    "en": "Hide Ingredient (With Wildcard)",
+    "mod": "Ocultar ingrediente (com curinga)"
+  },
+  "key.jei.toggleWildcardHideIngredient.description": {
+    "en": "Hide or unhide matching variants of that ingredient."
+  },
+  "key.jei.toggleWildcardHideIngredient.context": {
+    "en": "hovering over an ingredient"
+  },
+  "jei.key.category.mouse.hover": {
+    "en": "JEI (Hovering With Mouse)",
+    "mod": "JEI (Mouse passando por cima)"
+  },
+  "key.jei.bookmark": {
+    "en": "Add/Remove Bookmark",
+    "mod": "Adicionar/Remover favorito"
+  },
+  "key.jei.bookmark.description": {
+    "en": "Add or remove a bookmark for the hovered ingredient."
+  },
+  "key.jei.bookmark.context": {
+    "en": "hovering over JEI with the mouse"
+  },
+  "key.jei.showRecipe": {
+    "en": "Show Recipe for Hovered Ingredient",
+    "mod": "Mostrar receita"
+  },
+  "key.jei.showRecipe.description": {
+    "en": "Show recipes that create the hovered ingredient."
+  },
+  "key.jei.showRecipe.context": {
+    "en": "hovering over JEI with the mouse"
+  },
+  "key.jei.showRecipe2": {
+    "en": "Show Recipe for Hovered Ingredient (Alternate)",
+    "mod": "Mostrar receita"
+  },
+  "key.jei.showRecipe2.description": {
+    "en": "Show recipes that create the hovered ingredient."
+  },
+  "key.jei.showRecipe2.context": {
+    "en": "hovering over JEI with the mouse"
+  },
+  "key.jei.showUses": {
+    "en": "Show Uses for Hovered Ingredient",
+    "mod": "Mostrar usos"
+  },
+  "key.jei.showUses.description": {
+    "en": "Show recipes that use the hovered ingredient."
+  },
+  "key.jei.showUses.context": {
+    "en": "hovering over JEI with the mouse"
+  },
+  "key.jei.showUses2": {
+    "en": "Show Uses for Hovered Ingredient (Alternate)",
+    "mod": "Mostrar usos"
+  },
+  "key.jei.showUses2.description": {
+    "en": "Show recipes that use the hovered ingredient."
+  },
+  "key.jei.showUses2.context": {
+    "en": "hovering over JEI with the mouse"
+  },
+  "key.jei.transferRecipeBookmark": {
+    "en": "Craft Bookmarked Recipe (One)",
+    "mod": "Fabricar receita favorita (um)"
+  },
+  "key.jei.transferRecipeBookmark.description": {
+    "en": "Transfer one recipe from that bookmark when recipe transfer is available."
+  },
+  "key.jei.transferRecipeBookmark.context": {
+    "en": "hovering over a JEI bookmark"
+  },
+  "key.jei.maxTransferRecipeBookmark": {
+    "en": "Craft Bookmarked Recipe (Many)",
+    "mod": "Fabricar receita favorita (vários)"
+  },
+  "key.jei.maxTransferRecipeBookmark.description": {
+    "en": "Transfer as many recipes as possible from that bookmark."
+  },
+  "key.jei.maxTransferRecipeBookmark.context": {
+    "en": "hovering over a JEI bookmark"
+  },
+  "key.jei.transferRecipeGui": {
+    "en": "Craft Hovered Recipe (One)"
+  },
+  "key.jei.transferRecipeGui.description": {
+    "en": "Transfer the hovered recipe once when recipe transfer is available."
+  },
+  "key.jei.transferRecipeGui.context": {
+    "en": "hovering over a recipe in JEI"
+  },
+  "key.jei.maxTransferRecipeGui": {
+    "en": "Craft Hovered Recipe (Many)"
+  },
+  "key.jei.maxTransferRecipeGui.description": {
+    "en": "Transfer as many of the hovered recipe as possible."
+  },
+  "key.jei.maxTransferRecipeGui.context": {
+    "en": "hovering over a recipe in JEI"
+  },
+  "key.jei.quickMove": {
+    "en": "Quick Move Ghost Item"
+  },
+  "key.jei.quickMove.description": {
+    "en": "Move the hovered ghost ingredient into the focused slot when supported."
+  },
+  "key.jei.quickMove.context": {
+    "en": "hovering over JEI with the mouse"
+  },
+  "key.jei.shareToChat": {
+    "en": "Share Item to Chat"
+  },
+  "jei.key.category.search": {
+    "en": "JEI (Search Filter)",
+    "mod": "JEI (Filtro de busca)"
+  },
+  "key.jei.clearSearchBar": {
+    "en": "Clear Search Filter",
+    "mod": "Limpar filtro de busca"
+  },
+  "key.jei.clearSearchBar.description": {
+    "en": "Clear the search text."
+  },
+  "key.jei.clearSearchBar.context": {
+    "en": "hovering over the JEI search field"
+  },
+  "key.jei.previousSearch": {
+    "en": "Previous Search",
+    "mod": "Busca anterior"
+  },
+  "key.jei.previousSearch.description": {
+    "en": "Restore the previous search text."
+  },
+  "key.jei.previousSearch.context": {
+    "en": "the JEI search field is focused"
+  },
+  "key.jei.nextSearch": {
+    "en": "Next Search",
+    "mod": "Próxima busca"
+  },
+  "key.jei.nextSearch.description": {
+    "en": "Restore the next search text after going back through search history."
+  },
+  "key.jei.nextSearch.context": {
+    "en": "the JEI search field is focused"
+  },
+  "jei.key.category.dev.tools": {
+    "en": "JEI (Dev Tools)",
+    "mod": "JEI (Ferramentas de Dev)"
+  },
+  "key.jei.copy.recipe.id": {
+    "en": "Copy Recipe ID to Clipboard",
+    "mod": "Copiar ID da receita para a área de transferência"
+  },
+  "key.jei.copy.recipe.id.description": {
+    "en": "Copy the current recipe ID to the clipboard."
+  },
+  "key.jei.copy.recipe.id.context": {
+    "en": "a GUI is open"
+  },
+  "gui.jei.search": {
+    "en": "Ingredient Filter"
+  },
+  "gui.jei.editMode.description": {
+    "en": "JEI Hide Ingredients Mode:",
+    "mod": "Modo ocultar ingredientes do JEI:"
+  },
+  "gui.jei.editMode.description.hide": {
+    "en": "Press \"%s\" to hide.",
+    "mod": "%s para ocultar"
+  },
+  "gui.jei.editMode.description.hide.wild": {
+    "en": "Press \"%s\" to hide by wildcard.",
+    "mod": "%s para ocultar com curinga"
+  },
+  "gui.jei.category.craftingTable": {
+    "en": "Crafting",
+    "mod": "Fabricação"
+  },
+  "gui.jei.category.stoneCutter": {
+    "en": "Stonecutting",
+    "mod": "Corte de Pedra"
+  },
+  "gui.jei.category.smelting": {
+    "en": "Smelting",
+    "mod": "Fundição"
+  },
+  "gui.jei.category.smoking": {
+    "en": "Smoking",
+    "mod": "Defumação"
+  },
+  "gui.jei.category.blasting": {
+    "en": "Blasting",
+    "mod": "Explosão"
+  },
+  "gui.jei.category.campfire": {
+    "en": "Campfire Cooking",
+    "mod": "Fogueira"
+  },
+  "gui.jei.category.smelting.experience": {
+    "en": "%s XP"
+  },
+  "gui.jei.category.smelting.time.seconds": {
+    "en": "%ss"
+  },
+  "gui.jei.category.fuel": {
+    "en": "Fuel"
+  },
+  "gui.jei.category.fuel.smeltCount.single": {
+    "en": "Smelts 1 item",
+    "mod": "Funde 1 item"
+  },
+  "gui.jei.category.fuel.smeltCount": {
+    "en": "Smelts %s items",
+    "mod": "Funde %s itens"
+  },
+  "gui.jei.category.brewing": {
+    "en": "Brewing",
+    "mod": "Poções"
+  },
+  "gui.jei.category.brewing.steps": {
+    "en": "Steps: %s",
+    "mod": "Passos: %s"
+  },
+  "gui.jei.category.compostable": {
+    "en": "Composting",
+    "mod": "Compostagem"
+  },
+  "gui.jei.category.compostable.chance": {
+    "en": "Chance: %s%%"
+  },
+  "gui.jei.category.grindstone.experience": {
+    "en": "%s to %s XP",
+    "mod": "%s a %s XP"
+  },
+  "gui.jei.category.itemInformation": {
+    "en": "Information",
+    "mod": "Informações"
+  },
+  "gui.jei.category.tagInformation": {
+    "en": "%s Tags",
+    "mod": "Tags de %s"
+  },
+  "gui.jei.category.tagInformation.block": {
+    "en": "Block Tags",
+    "mod": "Tags de Bloco"
+  },
+  "gui.jei.category.tagInformation.fluid": {
+    "en": "Fluid Tags",
+    "mod": "Tags de Fluido"
+  },
+  "gui.jei.category.tagInformation.item": {
+    "en": "Item Tags",
+    "mod": "Tags de Item"
+  },
+  "gui.jei.category.recipe.crashed": {
+    "en": "This recipe crashed. Please see the client logs for details.",
+    "mod": "Esta receita causou crash. Veja os logs do cliente para detalhes."
+  },
+  "jei.message.mezzConfigGui": {
+    "en": "Install the \"MezzConfig GUI\" mod to access the in-game config"
+  },
+  "jei.message.copy.recipe.id.success": {
+    "en": "The following recipe ID was copied to the clipboard: %s",
+    "mod": "O seguinte ID de receita foi copiado para a área de transferência: %s"
+  },
+  "jei.message.copy.recipe.id.failure": {
+    "en": "Failed to copy the recipe ID to the clipboard because the ID is unknown",
+    "mod": "Falha ao copiar o ID da receita porque ele é desconhecido"
+  },
+  "jei.message.server.recipe.sync.error": {
+    "en": "This server sent recipes to JEI, but none were usable. JEI cannot show this server's recipes. Check the server's JEI setup, datapacks, and recipe mods."
+  },
+  "jei.message.server.recipe.sync.vanilla": {
+    "en": "This is a vanilla server. JEI is showing default recipes from your client, which may be different if the server uses datapacks. Install Forge, NeoForge, or Fabric on the server, along with JEI, to show the server's recipes correctly."
+  },
+  "jei.message.server.recipe.sync.unavailable": {
+    "en": "This %s server does not provide recipes to JEI. JEI is showing default recipes from your client, which may be different on the server."
+  },
+  "jei.message.server.recipe.sync.jei.missing": {
+    "en": "This %s server does not have JEI installed. JEI is showing default recipes from your client, which may be different on the server. Install JEI on the server to show the server's recipes correctly."
+  },
+  "jei.key.combo.shift": {
+    "en": "SHIFT + %s"
+  },
+  "jei.key.combo.control": {
+    "en": "CTRL + %s"
+  },
+  "jei.key.combo.command": {
+    "en": "CMD + %s"
+  },
+  "jei.key.combo.alt": {
+    "en": "ALT + %s"
+  },
+  "jei.key.modifier.shift": {
+    "en": "SHIFT"
+  },
+  "jei.key.modifier.control": {
+    "en": "CTRL"
+  },
+  "jei.key.modifier.command": {
+    "en": "CMD"
+  },
+  "jei.key.modifier.alt": {
+    "en": "ALT"
+  },
+  "jei.key.shift": {
+    "en": "SHIFT"
+  },
+  "jei.key.mouse.left": {
+    "en": "CLICK",
+    "mod": "CLIQUE"
+  },
+  "jei.key.mouse.right": {
+    "en": "RIGHT-CLICK",
+    "mod": "CLIQUE DIREITO"
+  },
+  "description.jei.wooden.door.1": {
+    "en": "Wooden doors allow you to block monsters from entering your building.\\nTesting sentences.",
+    "mod": "Portas de madeira permitem que você bloqueie a entrada de monstros em seu prédio.\\nTeste sentenças.."
+  },
+  "description.jei.wooden.door.2": {
+    "en": "Clicking on a door changes its state from open to closed and vice versa.",
+    "mod": "Clicar em uma porta muda seu estado de aberto para fechado e vice-versa."
+  },
+  "description.jei.wooden.door.3": {
+    "en": "Wooden doors can be opened/closed via redstone circuits.",
+    "mod": "As portas de madeira podem ser abertas/fechadas através dos circuitos de Redstone."
+  },
+  "description.jei.debug.formatting.1": {
+    "en": "Testing %s formatting replacements."
+  },
+  "description.jei.debug.formatting.2": {
+    "en": "Testing %s %s formatting replacements."
+  },
+  "description.jei.debug.formatting.3": {
+    "en": "%s nested"
+  },
+  "jei.alias.panda.spawn.egg": {
+    "en": "endangered"
+  },
+  "jei.alias.villager.spawn.egg": {
+    "en": "HMMM"
+  },
+  "jei.search.completion.prefix.modName": {
+    "en": "Search mod names"
+  },
+  "jei.search.completion.prefix.tag": {
+    "en": "Search tag names"
+  },
+  "jei.search.completion.prefix.tooltip": {
+    "en": "Search tooltips"
+  },
+  "jei.search.completion.prefix.creativeTab": {
+    "en": "Search creative tabs"
+  },
+  "jei.search.completion.prefix.color": {
+    "en": "Search colors"
+  },
+  "jei.search.completion.prefix.identifier": {
+    "en": "Search identifiers"
+  },
+  "jei.search.completion.operator.not": {
+    "en": "NOT: exclude results matching this token"
+  },
+  "jei.search.completion.operator.or": {
+    "en": "OR: combine with another search group"
+  }
+}

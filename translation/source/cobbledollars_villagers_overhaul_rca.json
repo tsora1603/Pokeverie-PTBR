@@ -269,6 +269,9 @@
   "gui.cobbledollars_villagers_overhaul_rca.currency_edit_hint": {
     "en": "Left-click to select & edit value • Right-click to remove"
   },
+  "key.cobbledollars_villagers_overhaul_rca.cycle_trades": {
+    "en": "Cycle Trades"
+  },
   "gui.cobbledollars_villagers_overhaul_rca.cobbledollars_shop": {
     "en": "CobbleDollars Shop"
   },

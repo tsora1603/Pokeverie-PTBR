@@ -1,0 +1,20 @@
+{
+  "category.beltborne_lanterns": {
+    "en": "Beltborne Lanterns"
+  },
+  "key.beltborne_lanterns.open_config": {
+    "en": "Open Config Screen"
+  },
+  "key.beltborne_lanterns.open_debug": {
+    "en": "Open Lantern Debug Editor"
+  },
+  "key.beltborne_lanterns.toggle_debug": {
+    "en": "Toggle Debug Gizmos"
+  },
+  "key.beltborne_lanterns.toggle_lantern": {
+    "en": "Toggle Belt Lantern"
+  },
+  "message.beltborne_lanterns.hold_lantern": {
+    "en": "Hold a compatible lantern in your hand to equip it on your belt"
+  }
+}

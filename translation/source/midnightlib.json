@@ -1,0 +1,46 @@
+{
+  "midnightlib.overview.title": {
+    "en": "MidnightConfig Overview",
+    "mod": "Visão geral do MidnightConfig"
+  },
+  "midnightlib.midnightconfig.title": {
+    "en": "MidnightLib Config",
+    "mod": "Configuração MidnightLib"
+  },
+  "midnightlib.midnightconfig.config_screen_list": {
+    "en": "Enable Config Screen List",
+    "mod": "Ativar lista de telas de configuração"
+  },
+  "midnightlib.midnightconfig.enum.ConfigButton.TRUE": {
+    "en": "§aYes",
+    "mod": "§aVerdadeiro"
+  },
+  "midnightlib.midnightconfig.enum.ConfigButton.FALSE": {
+    "en": "§cNo",
+    "mod": "§cFalso"
+  },
+  "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": {
+    "en": "§bModMenu"
+  },
+  "midnightlib.modrinth": {
+    "en": "Modrinth"
+  },
+  "midnightlib.curseforge": {
+    "en": "CurseForge"
+  },
+  "midnightlib.wiki": {
+    "en": "Wiki"
+  },
+  "midnightconfig.colorChooser.title": {
+    "en": "Choose a color"
+  },
+  "midnightconfig.action.list_index": {
+    "en": "Editing list at index %s"
+  },
+  "midnightconfig.action.color_chooser": {
+    "en": "Open color chooser"
+  },
+  "midnightconfig.action.file_chooser": {
+    "en": "Open file chooser"
+  }
+}

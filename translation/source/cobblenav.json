@@ -1,6 +1,7 @@
 {
   "category.cobblenav.general": {
-    "en": "CobbleNav"
+    "en": "CobbleNav",
+    "mod": "Cobblenav"
   },
   "gui.cobblenav.edit.context": {
     "en": "Edit %1$s"
@@ -77,62 +78,92 @@
   "gui.cobblenav.server_config.option.search_area_height": {
     "en": "Search Area Height"
   },
+  "itemGroup.cobblenav.general": {
+    "en": "CobbleNav",
+    "mod": "Cobblenav"
+  },
+  "item.cobblenav.pokenav_item": {
+    "en": "PokéNav"
+  },
+  "item.cobblenav.pokefinder_item": {
+    "en": "PokéFinder"
+  },
+  "item.cobblenav.fishingnav_item": {
+    "en": "FishingNav"
+  },
   "item.cobblenav.fishingnav_item.tooltip": {
-    "en": "Press SHIFT and Right Click to open while fishing"
+    "en": "Press SHIFT and Right Click to open while fishing",
+    "mod": "Segure SHIFT para abrir enquanto pesca"
   },
   "item.cobblenav.pokenav_item.base": {
     "en": "Base"
   },
   "item.cobblenav.pokenav_item.custom": {
-    "en": "Custom"
+    "en": "Custom",
+    "mod": "Personalizada"
   },
   "item.cobblenav.pokenav_item.white": {
-    "en": "White"
+    "en": "White",
+    "mod": "Branca"
   },
   "item.cobblenav.pokenav_item.light_gray": {
-    "en": "Light Gray"
+    "en": "Light Gray",
+    "mod": "Cinza Clara"
   },
   "item.cobblenav.pokenav_item.gray": {
-    "en": "Gray"
+    "en": "Gray",
+    "mod": "Cinza"
   },
   "item.cobblenav.pokenav_item.black": {
-    "en": "Black"
+    "en": "Black",
+    "mod": "Preta"
   },
   "item.cobblenav.pokenav_item.brown": {
-    "en": "Brown"
+    "en": "Brown",
+    "mod": "Marrom"
   },
   "item.cobblenav.pokenav_item.red": {
-    "en": "Red"
+    "en": "Red",
+    "mod": "Vermelha"
   },
   "item.cobblenav.pokenav_item.orange": {
-    "en": "Orange"
+    "en": "Orange",
+    "mod": "Laranja"
   },
   "item.cobblenav.pokenav_item.yellow": {
-    "en": "Yellow"
+    "en": "Yellow",
+    "mod": "Amarela"
   },
   "item.cobblenav.pokenav_item.lime": {
-    "en": "Lime"
+    "en": "Lime",
+    "mod": "Lima"
   },
   "item.cobblenav.pokenav_item.green": {
-    "en": "Green"
+    "en": "Green",
+    "mod": "Verde"
   },
   "item.cobblenav.pokenav_item.cyan": {
-    "en": "Cyan"
+    "en": "Cyan",
+    "mod": "Ciano"
   },
   "item.cobblenav.pokenav_item.light_blue": {
-    "en": "Light Blue"
+    "en": "Light Blue",
+    "mod": "Azul Clara"
   },
   "item.cobblenav.pokenav_item.blue": {
-    "en": "Blue"
+    "en": "Blue",
+    "mod": "Azul"
   },
   "item.cobblenav.pokenav_item.purple": {
-    "en": "Purple"
+    "en": "Purple",
+    "mod": "Roxa"
   },
   "item.cobblenav.pokenav_item.magenta": {
     "en": "Magenta"
   },
   "item.cobblenav.pokenav_item.pink": {
-    "en": "Pink"
+    "en": "Pink",
+    "mod": "Rosa"
   },
   "item.cobblenav.pokenav_item.gholdengo": {
     "en": "Gholdengo"
@@ -141,10 +172,16 @@
     "en": "Gholdengo 1.5.1"
   },
   "item.cobblenav.pokenav_item.netherite": {
-    "en": "Netherite"
+    "en": "Netherite",
+    "mod": "Netherita"
   },
   "item.cobblenav.pokenav_item.wanderer": {
-    "en": "Wanderer"
+    "en": "Wanderer",
+    "mod": "Andarilho"
+  },
+  "item.cobblenav.pokenav_item_old": {
+    "en": "Old PokéNav",
+    "mod": "PokéNav Antiga"
   },
   "__comment": {
     "en": "maybe remove?"
@@ -156,49 +193,64 @@
     "en": "The checkbox at the bottom allows you to decide whether the probability of triggering a bucket should be considered when calculating the odds. If checked, your actual chance of spawning will be displayed. If not, the chance of a Pokémon spawning when a specific bucket is triggered will be shown instead."
   },
   "gui.cobblenav.support_button.header.location_screen": {
-    "en": "Location - Support"
+    "en": "Location - Support",
+    "mod": "Localização - Suporte"
   },
   "gui.cobblenav.support.finder_screen": {
-    "en": "The finder screen shows the best Pokémon in the area. Pokémon are ranked by the number of perfect stats, the presence of a hidden ability and egg move, and whether they are shiny. If there is no Pokémon on the screen, then there are none in the area."
+    "en": "The finder screen shows the best Pokémon in the area. Pokémon are ranked by the number of perfect stats, the presence of a hidden ability and egg move, and whether they are shiny. If there is no Pokémon on the screen, then there are none in the area.",
+    "mod": "A tela do localizador (finder) mostra os melhores Pokémon na área. Os Pokémon são classificados pelo número de estatísticas perfeitas, a presença de uma Habilidade Oculta e Movimento de Ovo, e se são Brilhantes (Shiny). Se não houver Pokémon na tela, então não há nenhum na área."
   },
   "gui.cobblenav.support.potential_stars": {
-    "en": "The stars that appear on the top left represent the number of perfect stats."
+    "en": "The stars that appear on the top left represent the number of perfect stats.",
+    "mod": "As estrelas que aparecem no canto superior esquerdo representam o número de estatísticas perfeitas."
   },
   "gui.cobblenav.support.stats_table": {
-    "en": "The Pokémon's species name, elemental type, ability, and egg move, if present, are displayed in the table at the bottom right."
+    "en": "The Pokémon's species name, elemental type, ability, and egg move, if present, are displayed in the table at the bottom right.",
+    "mod": "O nome da espécie do Pokémon, tipo elemental, habilidade e Movimento de Ovo, se presentes, são exibidos na tabela no canto inferior direito."
   },
   "gui.cobblenav.support.track_button": {
-    "en": "Pressing the “Let's track it down!” button will switch the PokéNav into tracking mode. By following the arrow, you will be able to track the Pokémon you have found. Re-opening the PokéNav will automatically end the tracking."
+    "en": "Pressing the “Let's track it down!” button will switch the PokéNav into tracking mode. By following the arrow, you will be able to track the Pokémon you have found. Re-opening the PokéNav will automatically end the tracking.",
+    "mod": "Pressionar o botão \"Vamos rastreá-lo!\" irá mudar a PokéNav para o modo de rastreamento. Ao seguir a seta, você poderá rastrear o Pokémon que encontrou. Reabrir a PokéNav encerrará o rastreamento automaticamente."
   },
   "gui.cobblenav.support.pokefinder_button": {
-    "en": "Clicking the adjacent button will set your PokéFinder to track this species of Pokémon."
+    "en": "Clicking the adjacent button will set your PokéFinder to track this species of Pokémon.",
+    "mod": "Clicar no botão adjacente definirá seu PokéFinder para rastrear esta espécie de Pokémon."
   },
   "gui.cobblenav.info_button.header.name": {
-    "en": "Name"
+    "en": "Name",
+    "mod": "Nome"
   },
   "gui.cobblenav.info_button.body.name": {
-    "en": "Name of the species of Pokémon found"
+    "en": "Name of the species of Pokémon found",
+    "mod": "Nome da espécie de Pokémon encontrada"
   },
   "gui.cobblenav.info_button.header.type": {
-    "en": "Type"
+    "en": "Type",
+    "mod": "Tipo"
   },
   "gui.cobblenav.info_button.body.type": {
-    "en": "Elemental type of the form of Pokémon found"
+    "en": "Elemental type of the form of Pokémon found",
+    "mod": "Tipo elemental da forma do Pokémon encontrado"
   },
   "gui.cobblenav.info_button.header.ability": {
-    "en": "Ability"
+    "en": "Ability",
+    "mod": "Habilidade"
   },
   "gui.cobblenav.info_button.body.ability": {
-    "en": "Ability of the Pokémon found. Marked with an exclamation mark if the ability is hidden"
+    "en": "Ability of the Pokémon found. Marked with an exclamation mark if the ability is hidden",
+    "mod": "Habilidade do Pokémon encontrado. Marcada com um ponto de exclamação se a habilidade for oculta"
   },
   "gui.cobblenav.info_button.header.egg_move": {
-    "en": "Egg Move"
+    "en": "Egg Move",
+    "mod": "Movimento de Ovo"
   },
   "gui.cobblenav.info_button.body.egg_move": {
-    "en": "Egg move of the Pokémon found. Marked with an exclamation mark if present"
+    "en": "Egg move of the Pokémon found. Marked with an exclamation mark if present",
+    "mod": "Movimento de Ovo do Pokémon encontrado. Marcado com um ponto de exclamação se presente"
   },
   "gui.cobblenav.notification.pokefinder_updated": {
-    "en": "Pokémon added to PokéFinder"
+    "en": "Pokémon added to PokéFinder",
+    "mod": "Pokémon adicionado ao PokéFinder"
   },
   "gui.cobblenav.notification.newly_catalogued": {
     "en": "Newly catalogued spawns: %s"
@@ -210,34 +262,44 @@
     "en": "The spawn catalogue has been updated with %s"
   },
   "gui.cobblenav.species": {
-    "en": "Species"
+    "en": "Species",
+    "mod": "Espécie"
   },
   "gui.cobblenav.aspects": {
-    "en": "Aspects"
+    "en": "Aspects",
+    "mod": "Aspectos"
   },
   "gui.cobblenav.labels": {
-    "en": "Labels"
+    "en": "Labels",
+    "mod": "Rótulos"
   },
   "gui.cobblenav.level": {
-    "en": "%s lvl"
+    "en": "%s lvl",
+    "mod": "%s Nvl"
   },
   "gui.cobblenav.unknown_biome": {
-    "en": "Unknown Biome"
+    "en": "Unknown Biome",
+    "mod": "Bioma Desconhecido"
   },
   "gui.cobblenav.apply_bucket": {
-    "en": "Apply Bucket Chance"
+    "en": "Apply Bucket Chance",
+    "mod": "Aplicar Chance de Grupo"
   },
   "gui.cobblenav.strict_aspect_check": {
-    "en": "Strict Aspect Check"
+    "en": "Strict Aspect Check",
+    "mod": "Verificação Rígida de Aspectos"
   },
   "gui.cobblenav.strict_label_check": {
-    "en": "Strict Label Check"
+    "en": "Strict Label Check",
+    "mod": "Verificação Rígida de Rótulos"
   },
   "gui.cobblenav.shiny_only": {
-    "en": "Shiny Only"
+    "en": "Shiny Only",
+    "mod": "Somente Brilhante"
   },
   "gui.cobblenav.empty_spawns_message": {
-    "en": "There doesn't seem to be anyone living here"
+    "en": "There doesn't seem to be anyone living here",
+    "mod": "Não parece haver ninguém morando aqui"
   },
   "gui.cobblenav.spawn_data.title.result": {
     "en": "Result"
@@ -273,7 +335,8 @@
     "en": "Weight: %s"
   },
   "gui.cobblenav.spawn_data.encountered": {
-    "en": "Encountered: "
+    "en": "Encountered: ",
+    "mod": "Encontrado: "
   },
   "gui.cobblenav.spawn_data.id": {
     "en": "ID: %s"
@@ -288,7 +351,8 @@
     "en": "Biomes: "
   },
   "gui.cobblenav.spawn_data.structures": {
-    "en": "Structures: "
+    "en": "Structures: ",
+    "mod": "Estruturas: "
   },
   "gui.cobblenav.spawn_data.fluid_surface": {
     "en": "Fluid: "
@@ -297,7 +361,8 @@
     "en": "Fluid: "
   },
   "gui.cobblenav.spawn_data.depth": {
-    "en": "Depth: "
+    "en": "Depth: ",
+    "mod": "Profundidade: %s"
   },
   "gui.cobblenav.spawn_data.depth_surface": {
     "en": "Depth: "
@@ -312,10 +377,12 @@
     "en": "z: %s"
   },
   "gui.cobblenav.spawn_data.light": {
-    "en": "Light: "
+    "en": "Light: ",
+    "mod": "Luz: %s"
   },
   "gui.cobblenav.spawn_data.sky_light": {
-    "en": "Sky Light: "
+    "en": "Sky Light: ",
+    "mod": "Luz do Céu: %s"
   },
   "gui.cobblenav.spawn_data.under_open_sky": {
     "en": "Under Open Sky: "
@@ -324,148 +391,193 @@
     "en": "Time Period: "
   },
   "gui.cobblenav.spawn_data.weather": {
-    "en": "Weather: "
+    "en": "Weather: ",
+    "mod": "Clima: "
   },
   "gui.cobblenav.spawn_data.moon_phase": {
     "en": "Moon Phase: "
   },
   "gui.cobblenav.spawn_data.slime_chunk": {
-    "en": "Slime Chunk: "
+    "en": "Slime Chunk: ",
+    "mod": "Chunk de Slime: "
   },
   "gui.cobblenav.spawn_data.bait": {
-    "en": "Bait: "
+    "en": "Bait: ",
+    "mod": "Isca: "
   },
   "gui.cobblenav.spawn_data.lure_level": {
-    "en": "Lure Level: "
+    "en": "Lure Level: ",
+    "mod": "Nível do Ímã: %s"
   },
   "gui.cobblenav.spawn_data.rod": {
-    "en": "Rod: "
+    "en": "Rod: ",
+    "mod": "Vara: "
   },
   "gui.cobblenav.spawn_data.rod_type": {
-    "en": "Rod Type: "
+    "en": "Rod Type: ",
+    "mod": "Tipo de Vara: "
   },
   "gui.cobblenav.spawn_data.mal.key_item": {
-    "en": "Key Item: "
+    "en": "Key Item: ",
+    "mod": "Item-chave: "
   },
   "gui.cobblenav.spawn_data.mal.items": {
-    "en": "Items: "
+    "en": "Items: ",
+    "mod": "Itens: "
   },
   "gui.cobblenav.spawn_data.mal.pokemon": {
-    "en": "Party: "
+    "en": "Party: ",
+    "mod": "Equipe: "
   },
   "gui.cobblenav.spawn_data.mal.zygarde_cube": {
-    "en": "Zygarde Cube Charge: %s Cells, %s Cores"
+    "en": "Zygarde Cube Charge: %s Cells, %s Cores",
+    "mod": "Carga do Cubo Zygarde: %s Células, %s Núcleos"
   },
   "gui.cobblenav.spawn_data.counter.overall_counts": {
-    "en": "Captures: %s, KO: %s"
+    "en": "Captures: %s, KO: %s",
+    "mod": "Capturas: %s, KOs: %s"
   },
   "gui.cobblenav.spawn_data.counter.streak_counts": {
-    "en": "Capture Streak: %s, KO Streak: %s"
+    "en": "Capture Streak: %s, KO Streak: %s",
+    "mod": "Sequência de Capturas: %s, Sequência de KOs: %s"
   },
   "gui.cobblenav.spawn_data_counter.streak_appendage": {
-    "en": " (%s Streak)"
+    "en": " (%s Streak)",
+    "mod": " (Sequência de %s)"
   },
   "gui.cobblenav.spawn_data.counter.fish": {
-    "en": "Fishing Count: %s"
+    "en": "Fishing Count: %s",
+    "mod": "Contagem de Pesca: %s"
   },
   "gui.cobblenav.spawn_data.counter.count_condition.capture": {
-    "en": "Capture: %s"
+    "en": "Capture: %s",
+    "mod": "Captura: %s"
   },
   "gui.cobblenav.spawn_data.counter.count_condition.ko": {
     "en": "KO: %s"
   },
   "gui.cobblenav.spawn_data.counter.count_condition.resurrection": {
-    "en": "Resurrect: %s"
+    "en": "Resurrect: %s",
+    "mod": "Ressurreição: %s"
   },
   "gui.cobblenav.spawn_data.counter.count_condition.fish": {
-    "en": "Fish: %s"
+    "en": "Fish: %s",
+    "mod": "Pesca: %s"
   },
   "gui.cobblenav.spawn_data.counter.count_condition.hatch": {
-    "en": "Hatch: %s"
+    "en": "Hatch: %s",
+    "mod": "Chocagem: %s"
   },
   "gui.cobblenav.spawn_data.counter.streak_condition.capture": {
-    "en": "Capture (Streak): %s"
+    "en": "Capture (Streak): %s",
+    "mod": "Captura (Sequência): %s"
   },
   "gui.cobblenav.spawn_data.counter.streak_condition.ko": {
-    "en": "KO (Streak): %s"
+    "en": "KO (Streak): %s",
+    "mod": "KO (Sequência): %s"
   },
   "gui.cobblenav.spawn_data.counter.streak_condition.resurrection": {
-    "en": "Resurrect (Streak): %s"
+    "en": "Resurrect (Streak): %s",
+    "mod": "Ressurreição (Sequência): %s"
   },
   "gui.cobblenav.spawn_data.counter.streak_condition.fish": {
-    "en": "Fish (Streak): %s"
+    "en": "Fish (Streak): %s",
+    "mod": "Pesca (Sequência): %s"
   },
   "gui.cobblenav.spawn_data.counter.streak_condition.hatch": {
-    "en": "Hatch (Streak): %s"
+    "en": "Hatch (Streak): %s",
+    "mod": "Chocagem (Sequência): %s"
   },
   "gui.cobblenav.finder.find_button": {
-    "en": "Let's track it down!"
+    "en": "Let's track it down!",
+    "mod": "Vamos rastreá-lo!"
   },
   "gui.cobblenav.finder.no_egg_move": {
-    "en": "No Egg Move"
+    "en": "No Egg Move",
+    "mod": "Sem Movimento de Ovo"
   },
   "gui.cobblenav.finder.pokemon_not_found": {
-    "en": "No luck finding anything"
+    "en": "No luck finding anything",
+    "mod": "Sem sorte em encontrar algo"
   },
   "gui.cobblenav.finder.distance": {
-    "en": "%s Blocks"
+    "en": "%s Blocks",
+    "mod": "%s Blocos"
   },
   "bucket.cobblenav.common": {
-    "en": "common"
+    "en": "common",
+    "mod": "comum"
   },
   "bucket.cobblenav.uncommon": {
-    "en": "uncommon"
+    "en": "uncommon",
+    "mod": "incomum"
   },
   "bucket.cobblenav.rare": {
-    "en": "rare"
+    "en": "rare",
+    "mod": "raro"
   },
   "bucket.cobblenav.ultra-rare": {
-    "en": "ultra-rare"
+    "en": "ultra-rare",
+    "mod": "ultra-raro"
   },
   "bucket.cobblenav.boss": {
     "en": "boss"
   },
   "gui.cobblenav.true": {
-    "en": "Yes"
+    "en": "Yes",
+    "mod": "Sim"
   },
   "gui.cobblenav.false": {
-    "en": "No"
+    "en": "No",
+    "mod": "Não"
   },
   "weather.cobblenav.rain": {
-    "en": "Raining"
+    "en": "Raining",
+    "mod": "Chovendo"
   },
   "weather.cobblenav.thunder": {
-    "en": "Thundering"
+    "en": "Thundering",
+    "mod": "Trovejando"
   },
   "weather.cobblenav.clear": {
-    "en": "Clear"
+    "en": "Clear",
+    "mod": "Limpo"
   },
   "moon.cobblenav.full_moon": {
-    "en": "Full Moon"
+    "en": "Full Moon",
+    "mod": "Lua Cheia"
   },
   "moon.cobblenav.waning_gibbous": {
-    "en": "Waning Gibbous"
+    "en": "Waning Gibbous",
+    "mod": "Gibosa Minguante"
   },
   "moon.cobblenav.third_quarter": {
-    "en": "Third Quarter"
+    "en": "Third Quarter",
+    "mod": "Quarto Minguante"
   },
   "moon.cobblenav.waning_crescent": {
-    "en": "Waning Crescent"
+    "en": "Waning Crescent",
+    "mod": "Crescente Minguante"
   },
   "moon.cobblenav.new_moon": {
-    "en": "New Moon"
+    "en": "New Moon",
+    "mod": "Lua Nova"
   },
   "moon.cobblenav.waxing_crescent": {
-    "en": "Waxing Crescent"
+    "en": "Waxing Crescent",
+    "mod": "Crescente Crescente"
   },
   "moon.cobblenav.first_quarter": {
-    "en": "First Quarter"
+    "en": "First Quarter",
+    "mod": "Quarto Crescente"
   },
   "moon.cobblenav.waxing_gibbous": {
-    "en": "Waxing Gibbous"
+    "en": "Waxing Gibbous",
+    "mod": "Gibosa Crescente"
   },
   "gui.cobblenav.pokemon_rendering_exception": {
-    "en": "An exception occurred when trying to render %s. The cause could be a conflict between several resource packs that add %s or an outdated version of one. Make sure your resource packs do not contain any pokémon assets that are in another resource pack or in the main mod. If this does not work, report an exception."
+    "en": "An exception occurred when trying to render %s. The cause could be a conflict between several resource packs that add %s or an outdated version of one. Make sure your resource packs do not contain any pokémon assets that are in another resource pack or in the main mod. If this does not work, report an exception.",
+    "mod": "Ocorreu uma exceção ao tentar renderizar %s. A causa pode ser um conflito entre vários pacotes de recursos que adicionam %s ou uma versão desatualizada de um deles. Certifique-se de que seus pacotes de recursos não contenham nenhum recurso de Pokémon que esteja em outro pacote de recursos ou no mod principal. Se isso não funcionar, relate uma exceção."
   },
   "gui.cobblenav.pokefinder.filter.name": {
     "en": "Translated Pokémon Names"
@@ -512,319 +624,1488 @@
   "gui.cobblenav.pokefidner.ev_yield.spe": {
     "en": "SPE"
   },
+  "biome.cobblenav.is_nether": {
+    "en": "Nether"
+  },
+  "biome.cobblenav.is_end": {
+    "en": "End",
+    "mod": "O End"
+  },
+  "biome.cobblenav.is_deep_ocean": {
+    "en": "Deep Ocean",
+    "mod": "Oceano Profundo"
+  },
+  "biome.cobblenav.is_ocean": {
+    "en": "Ocean",
+    "mod": "Oceano"
+  },
+  "biome.cobblenav.is_beach": {
+    "en": "Beach",
+    "mod": "Praia"
+  },
+  "biome.cobblenav.is_river": {
+    "en": "River",
+    "mod": "Rio"
+  },
+  "biome.cobblenav.is_mountain": {
+    "en": "Mountain",
+    "mod": "Montanha"
+  },
+  "biome.cobblenav.is_badlands": {
+    "en": "Badlands",
+    "mod": "Terras Áridas"
+  },
+  "biome.cobblenav.is_hill": {
+    "en": "Hill",
+    "mod": "Colina"
+  },
+  "biome.cobblenav.is_taiga": {
+    "en": "Taiga"
+  },
+  "biome.cobblenav.is_jungle": {
+    "en": "Jungle",
+    "mod": "Selva"
+  },
+  "biome.cobblenav.is_forest": {
+    "en": "Forest",
+    "mod": "Floresta"
+  },
+  "biome.cobblenav.is_savanna": {
+    "en": "Savanna",
+    "mod": "Savana"
+  },
+  "biome.cobblenav.is_overworld": {
+    "en": "Overworld",
+    "mod": "Mundo Superior"
+  },
+  "biome.cobblenav.stronghold_biased_to": {
+    "en": "Stronghold Biased To",
+    "mod": "Fortaleza Direcionada Para"
+  },
+  "biome.cobblenav.has_structure.buried_treasure": {
+    "en": "Has Buried Treasure",
+    "mod": "Tem Tesouro Enterrado"
+  },
+  "biome.cobblenav.has_structure.desert_pyramid": {
+    "en": "Has Desert Pyramid",
+    "mod": "Tem Pirâmide do Deserto"
+  },
+  "biome.cobblenav.has_structure.igloo": {
+    "en": "Has Igloo",
+    "mod": "Tem Iglu"
+  },
+  "biome.cobblenav.has_structure.jungle_temple": {
+    "en": "Has Jungle Temple",
+    "mod": "Tem Templo da Selva"
+  },
+  "biome.cobblenav.has_structure.mineshaft": {
+    "en": "Has Mineshaft",
+    "mod": "Tem Mina Abandonada"
+  },
+  "biome.cobblenav.has_structure.mineshaft_mesa": {
+    "en": "Has Mesa Mineshaft",
+    "mod": "Tem Mina Abandonada da Mesa"
+  },
+  "biome.cobblenav.has_structure.ocean_monument": {
+    "en": "Has Ocean Monument",
+    "mod": "Tem Monumento Oceânico"
+  },
+  "biome.cobblenav.has_structure.ocean_ruin_cold": {
+    "en": "Has Cold Ocean Ruin",
+    "mod": "Tem Ruína Oceânica Fria"
+  },
+  "biome.cobblenav.has_structure.ocean_ruin_warm": {
+    "en": "Has Warm Ocean Ruin",
+    "mod": "Tem Ruína Oceânica Quente"
+  },
+  "biome.cobblenav.has_structure.pillager_outpost": {
+    "en": "Has Pillager Outpost",
+    "mod": "Tem Posto Avanaçado de Saqueador"
+  },
+  "biome.cobblenav.has_structure.ruined_portal_desert": {
+    "en": "Has Desert Ruined Portal",
+    "mod": "Tem Portal em Ruínas do Deserto"
+  },
+  "biome.cobblenav.has_structure.ruined_portal_jungle": {
+    "en": "Has Jungle Ruined Portal",
+    "mod": "Tem Portal em Ruínas da Selva"
+  },
+  "biome.cobblenav.has_structure.ruined_portal_ocean": {
+    "en": "Has Ocean Ruined Portal",
+    "mod": "Tem Portal em Ruínas do Oceano"
+  },
+  "biome.cobblenav.has_structure.ruined_portal_swamp": {
+    "en": "Has Swamp Ruined Portal",
+    "mod": "Tem Portal em Ruínas do Pântano"
+  },
+  "biome.cobblenav.has_structure.ruined_portal_mountain": {
+    "en": "Has Mountain Ruined Portal",
+    "mod": "Tem Portal em Ruínas da Montanha"
+  },
+  "biome.cobblenav.has_structure.ruined_portal_standard": {
+    "en": "Has Standard Ruined Portal",
+    "mod": "Tem Portal em Ruínas Padrão"
+  },
+  "biome.cobblenav.has_structure.shipwreck_beached": {
+    "en": "Has Beached Shipwreck",
+    "mod": "Tem Naufrágio Encalhado"
+  },
+  "biome.cobblenav.has_structure.shipwreck": {
+    "en": "Has Shipwreck",
+    "mod": "Tem Naufrágio"
+  },
+  "biome.cobblenav.has_structure.stronghold": {
+    "en": "Has Stronghold",
+    "mod": "Tem Fortaleza"
+  },
+  "biome.cobblenav.has_structure.trial_chambers": {
+    "en": "Has Trial Chambers",
+    "mod": "Tem Câmaras de Julgamento"
+  },
+  "biome.cobblenav.has_structure.swamp_hut": {
+    "en": "Has Swamp Hut",
+    "mod": "Tem Cabana do Pântano"
+  },
+  "biome.cobblenav.has_structure.village_desert": {
+    "en": "Has Desert Village",
+    "mod": "Tem Vila do Deserto"
+  },
+  "biome.cobblenav.has_structure.village_plains": {
+    "en": "Has Plains Village",
+    "mod": "Tem Vila das Planícies"
+  },
+  "biome.cobblenav.has_structure.village_savanna": {
+    "en": "Has Savanna Village",
+    "mod": "Tem Vila da Savana"
+  },
+  "biome.cobblenav.has_structure.village_snowy": {
+    "en": "Has Snowy Village",
+    "mod": "Tem Vila Nevada"
+  },
+  "biome.cobblenav.has_structure.village_taiga": {
+    "en": "Has Taiga Village",
+    "mod": "Tem Vila da Taiga"
+  },
+  "biome.cobblenav.has_structure.trail_ruins": {
+    "en": "Has Trail Ruins",
+    "mod": "Tem Ruínas da Trilha"
+  },
+  "biome.cobblenav.has_structure.woodland_mansion": {
+    "en": "Has Woodland Mansion",
+    "mod": "Tem Mansão da Floresta"
+  },
+  "biome.cobblenav.has_structure.nether_fortress": {
+    "en": "Has Nether Fortress",
+    "mod": "Tem Fortaleza do Nether"
+  },
+  "biome.cobblenav.has_structure.nether_fossil": {
+    "en": "Has Nether Fossil",
+    "mod": "Tem Fóssil do Nether"
+  },
+  "biome.cobblenav.has_structure.bastion_remnant": {
+    "en": "Has Bastion Remnant",
+    "mod": "Tem Resquício de Bastion"
+  },
+  "biome.cobblenav.has_structure.ancient_city": {
+    "en": "Has Ancient City",
+    "mod": "Tem Cidade Antiga"
+  },
+  "biome.cobblenav.has_structure.ruined_portal_nether": {
+    "en": "Has Nether Ruined Portal",
+    "mod": "Tem Portal em Ruínas do Nether"
+  },
+  "biome.cobblenav.has_structure.end_city": {
+    "en": "Has End City",
+    "mod": "Tem Cidade do End"
+  },
+  "biome.cobblenav.required_ocean_monument_surrounding": {
+    "en": "Required Ocean Monument Surrounding",
+    "mod": "Cercado por Monumento Oceânico Necessário"
+  },
+  "biome.cobblenav.mineshaft_blocking": {
+    "en": "Mineshaft Blocking",
+    "mod": "Bloqueando Mina Abandonada"
+  },
+  "biome.cobblenav.plays_underwater_music": {
+    "en": "Plays Underwater Music",
+    "mod": "Toca Música Subaquática"
+  },
+  "biome.cobblenav.has_closer_water_fog": {
+    "en": "Has Closer Water Fog",
+    "mod": "Tem Névoa de Água Mais Próxima"
+  },
+  "biome.cobblenav.water_on_map_outlines": {
+    "en": "Water On Map Outlines",
+    "mod": "Água nos Contornos do Mapa"
+  },
+  "biome.cobblenav.produces_corals_from_bonemeal": {
+    "en": "Produces Corals From Bonemeal",
+    "mod": "Produz Corais com Farinha de Osso"
+  },
+  "biome.cobblenav.increased_fire_burnout": {
+    "en": "Increased Fire Burnout",
+    "mod": "Aumento de Queima de Fogo"
+  },
+  "biome.cobblenav.snow_golem_melts": {
+    "en": "Snow Golem Melts",
+    "mod": "Golen de Neve Derrete"
+  },
+  "biome.cobblenav.without_zombie_sieges": {
+    "en": "Without Zombie Sieges",
+    "mod": "Sem Cerco Zumbi"
+  },
+  "biome.cobblenav.without_patrol_spawns": {
+    "en": "Without Patrol Spawns",
+    "mod": "Sem Geração de Patrulha"
+  },
+  "biome.cobblenav.without_wandering_trader_spawns": {
+    "en": "Without Wandering Trader Spawns",
+    "mod": "Sem Geração de Mercador Viajante"
+  },
+  "biome.cobblenav.spawns_cold_variant_frogs": {
+    "en": "Spawns Cold Variant Frogs",
+    "mod": "Gera Sapos de Variante Fria"
+  },
+  "biome.cobblenav.spawns_warm_variant_frogs": {
+    "en": "Spawns Warm Variant Frogs",
+    "mod": "Gera Sapos de Variante Quente"
+  },
+  "biome.cobblenav.spawns_gold_rabbits": {
+    "en": "Spawns Gold Rabbits",
+    "mod": "Gera Coelhos Dourados"
+  },
+  "biome.cobblenav.spawns_white_rabbits": {
+    "en": "Spawns White Rabbits",
+    "mod": "Gera Coelhos Brancos"
+  },
+  "biome.cobblenav.reduce_water_ambient_spawns": {
+    "en": "Reduced Water Ambient Spawns",
+    "mod": "Geração Reduzida de Mobs Aquáticos"
+  },
+  "biome.cobblenav.allows_tropical_fish_spawns_at_any_height": {
+    "en": "Allows Tropical Fish Spawns At Any Height",
+    "mod": "Permite Geração de Peixes Tropicais em Qualquer Altura"
+  },
+  "biome.cobblenav.polar_bears_spawn_on_alternate_blocks": {
+    "en": "Polar Bears Spawn On Alternate Blocks",
+    "mod": "Ursos Polares Geram em Blocos Alternativos"
+  },
+  "biome.cobblenav.more_frequent_drowned_spawns": {
+    "en": "More Frequent Drowned Spawns",
+    "mod": "Geração Mais Frequente de Afogados"
+  },
+  "biome.cobblenav.allows_surface_slime_spawns": {
+    "en": "Allows Surface Slime Spawns",
+    "mod": "Permite Geração de Slimes na Superfície"
+  },
+  "biome.cobblenav.spawns_snow_foxes": {
+    "en": "Spawns Snow Foxes",
+    "mod": "Gera Raposas da Neve"
+  },
+  "biome.cobblenav.is_arid": {
+    "en": "Arid",
+    "mod": "Árido"
+  },
+  "biome.cobblenav.is_bamboo": {
+    "en": "Bamboo",
+    "mod": "Bambu"
+  },
+  "biome.cobblenav.is_cave": {
+    "en": "Cave",
+    "mod": "Caverna"
+  },
+  "biome.cobblenav.is_cherry_blossom": {
+    "en": "Cherry Blossom",
+    "mod": "Cerejeira em Flor"
+  },
+  "biome.cobblenav.is_coast": {
+    "en": "Coast",
+    "mod": "Costa"
+  },
+  "biome.cobblenav.is_cold": {
+    "en": "Cold",
+    "mod": "Frio"
+  },
+  "biome.cobblenav.is_cold_ocean": {
+    "en": "Cold Ocean",
+    "mod": "Oceano Frio"
+  },
+  "biome.cobblenav.is_deep_dark": {
+    "en": "Deep Dark",
+    "mod": "Escuridão Profunda"
+  },
+  "biome.cobblenav.is_desert": {
+    "en": "Desert",
+    "mod": "Deserto"
+  },
+  "biome.cobblenav.is_dripstone": {
+    "en": "Dripstone",
+    "mod": "Pedra Gotejante"
+  },
+  "biome.cobblenav.is_floral": {
+    "en": "Floral"
+  },
+  "biome.cobblenav.is_freezing": {
+    "en": "Freezing",
+    "mod": "Congelante"
+  },
+  "biome.cobblenav.is_freshwater": {
+    "en": "Freshwater",
+    "mod": "Água Doce"
+  },
+  "biome.cobblenav.is_frozen_ocean": {
+    "en": "Frozen Ocean",
+    "mod": "Oceano Congelado"
+  },
+  "biome.cobblenav.is_glacial": {
+    "en": "Glacial"
+  },
+  "biome.cobblenav.is_grassland": {
+    "en": "Grassland",
+    "mod": "Campo"
+  },
+  "biome.cobblenav.is_highlands": {
+    "en": "Highlands",
+    "mod": "Planalto"
+  },
+  "biome.cobblenav.is_hills": {
+    "en": "Hills",
+    "mod": "Colinas"
+  },
+  "biome.cobblenav.is_island": {
+    "en": "Island",
+    "mod": "Ilha"
+  },
+  "biome.cobblenav.is_lukewarm_ocean": {
+    "en": "Lukewarm Ocean",
+    "mod": "Oceano Morno"
+  },
+  "biome.cobblenav.is_lush": {
+    "en": "Lush",
+    "mod": "Exuberante"
+  },
+  "biome.cobblenav.is_magical": {
+    "en": "Magical",
+    "mod": "Mágico"
+  },
+  "biome.cobblenav.is_mushroom": {
+    "en": "Mushroom",
+    "mod": "Cogumelo"
+  },
+  "biome.cobblenav.is_peak": {
+    "en": "Peak",
+    "mod": "Pico"
+  },
+  "biome.cobblenav.is_plains": {
+    "en": "Plains",
+    "mod": "Planície"
+  },
+  "biome.cobblenav.is_plateau": {
+    "en": "Plateau",
+    "mod": "Platô"
+  },
+  "biome.cobblenav.is_sandy": {
+    "en": "Sandy",
+    "mod": "Arenoso"
+  },
+  "biome.cobblenav.is_shrubland": {
+    "en": "Shrubland",
+    "mod": "Mato"
+  },
+  "biome.cobblenav.is_sky": {
+    "en": "Sky",
+    "mod": "Céu"
+  },
+  "biome.cobblenav.is_snowy": {
+    "en": "Snowy",
+    "mod": "Nevado"
+  },
+  "biome.cobblenav.is_snowy_forest": {
+    "en": "Snowy Forest",
+    "mod": "Floresta Nevada"
+  },
+  "biome.cobblenav.is_snowy_taiga": {
+    "en": "Snowy Taiga",
+    "mod": "Taiga Nevada"
+  },
+  "biome.cobblenav.is_spooky": {
+    "en": "Spooky",
+    "mod": "Assustador"
+  },
+  "biome.cobblenav.is_swamp": {
+    "en": "Swamp",
+    "mod": "Pântano"
+  },
+  "biome.cobblenav.is_temperate": {
+    "en": "Temperate",
+    "mod": "Temperado"
+  },
+  "biome.cobblenav.is_temperate_ocean": {
+    "en": "Temperate Ocean",
+    "mod": "Oceano Temperado"
+  },
+  "biome.cobblenav.is_thermal": {
+    "en": "Thermal",
+    "mod": "Termal"
+  },
+  "biome.cobblenav.is_tropical_island": {
+    "en": "Tropical Island",
+    "mod": "Ilha Tropical"
+  },
+  "biome.cobblenav.is_tundra": {
+    "en": "Tundra"
+  },
+  "biome.cobblenav.is_volcanic": {
+    "en": "Volcanic",
+    "mod": "Vulcânico"
+  },
+  "biome.cobblenav.is_warm_ocean": {
+    "en": "Warm Ocean",
+    "mod": "Oceano Quente"
+  },
+  "biome.cobblenav.nether/is_basalt": {
+    "en": "Nether Basalt",
+    "mod": "Basalto do Nether"
+  },
+  "biome.cobblenav.nether/is_crimson": {
+    "en": "Nether Crimson",
+    "mod": "Carmesim do Nether"
+  },
+  "biome.cobblenav.nether/is_desert": {
+    "en": "Nether Desert",
+    "mod": "Deserto do Nether"
+  },
+  "biome.cobblenav.nether/is_forest": {
+    "en": "Nether Forest",
+    "mod": "Floresta do Nether"
+  },
+  "biome.cobblenav.nether/is_frozen": {
+    "en": "Nether Frozen",
+    "mod": "Congelado do Nether"
+  },
+  "biome.cobblenav.nether/is_fungus": {
+    "en": "Nether Fungus",
+    "mod": "Fungo do Nether"
+  },
+  "biome.cobblenav.nether/is_mountain": {
+    "en": "Nether Mountain",
+    "mod": "Montanha do Nether"
+  },
+  "biome.cobblenav.nether/is_overgrowth": {
+    "en": "Nether Overgrowth",
+    "mod": "Supercrescimento do Nether"
+  },
+  "biome.cobblenav.nether/is_quartz": {
+    "en": "Nether Quartz",
+    "mod": "Quartzo do Nether"
+  },
+  "biome.cobblenav.nether/is_soul_fire": {
+    "en": "Nether Soul Fire",
+    "mod": "Fogo de Alma do Nether"
+  },
+  "biome.cobblenav.nether/is_soul_sand": {
+    "en": "Nether Soul Sand",
+    "mod": "Areia de Almas do Nether"
+  },
+  "biome.cobblenav.nether/is_toxic": {
+    "en": "Nether Toxic",
+    "mod": "Tóxico do Nether"
+  },
+  "biome.cobblenav.nether/is_warped": {
+    "en": "Nether Warped",
+    "mod": "Distorto do Nether"
+  },
+  "biome.cobblenav.nether/is_wasteland": {
+    "en": "Nether Wasteland",
+    "mod": "Ermo do Nether"
+  },
+  "biome.cobblenav.evolution/alolan": {
+    "en": "Alolan",
+    "mod": "Alola"
+  },
+  "biome.cobblenav.evolution/cyndaquil_quilava_hisui_bias": {
+    "en": "Cyndaquil Quilava Hisui Bias",
+    "mod": "Tendência Cyndaquil Quilava Hisui"
+  },
+  "biome.cobblenav.evolution/lilligant_unovan": {
+    "en": "Lilligant Unovan",
+    "mod": "Lilligant Unova"
+  },
+  "biome.cobblenav.evolution/oshawott_dewott_hisui_bias": {
+    "en": "Oshawott Dewott Hisui Bias",
+    "mod": "Tendência Oshawott Dewott Hisui"
+  },
+  "biome.cobblenav.evolution/rowlet_dartrix_alolan": {
+    "en": "Rowlet Dartrix Alolan",
+    "mod": "Rowlet Dartrix Alola"
+  },
+  "biome.cobblenav.evolution/rowlet_dartrix_hisui_bias": {
+    "en": "Rowlet Dartrix Hisui Bias",
+    "mod": "Tendência Rowlet Dartrix Hisui"
+  },
+  "biome.cobblenav.evolution/sliggoo_hisuian": {
+    "en": "Sliggoo Hisuian",
+    "mod": "Sliggoo Hisui"
+  },
+  "biome.cobblenav.evolution/vivillon_elegant": {
+    "en": "Vivillon Elegant",
+    "mod": "Vivillon Elegante"
+  },
+  "biome.cobblenav.evolution/vivillon_monsoon": {
+    "en": "Vivillon Monsoon",
+    "mod": "Vivillon Monção"
+  },
+  "biome.cobblenav.evolution/vivillon_ocean": {
+    "en": "Vivillon Ocean",
+    "mod": "Vivillon Oceano"
+  },
+  "biome.cobblenav.evolution/vivillon_river": {
+    "en": "Vivillon River",
+    "mod": "Vivillon Rio"
+  },
+  "biome.cobblenav.evolution/vivillon_sun": {
+    "en": "Vivillon Sun",
+    "mod": "Vivillon Sol"
+  },
+  "biome.cobblenav.evolution/vivillon_tundra": {
+    "en": "Vivillon Tundra"
+  },
+  "biome.cobblenav.has_block/acacia_log": {
+    "en": "Acacia Log",
+    "mod": "Tora de Acácia"
+  },
+  "biome.cobblenav.has_block/apricorn_log": {
+    "en": "Apricorn Log",
+    "mod": "Tora de Apricorn"
+  },
+  "biome.cobblenav.has_block/birch_log": {
+    "en": "Birch Log",
+    "mod": "Tora de Bétula"
+  },
+  "biome.cobblenav.has_block/cherry_log": {
+    "en": "Cherry Log",
+    "mod": "Tora de Cerejeira"
+  },
+  "biome.cobblenav.has_block/crimson_log": {
+    "en": "Crimson Log",
+    "mod": "Tora Carmesim"
+  },
+  "biome.cobblenav.has_block/dark_oak_log": {
+    "en": "Dark Oak Log",
+    "mod": "Tora de Carvalho Escuro"
+  },
+  "biome.cobblenav.has_block/flowering_azalea_leaves": {
+    "en": "Flowering Azalea Leaves",
+    "mod": "Folhas de Azaleia em Flor"
+  },
+  "biome.cobblenav.has_block/gravel": {
+    "en": "Gravel",
+    "mod": "Cascalho"
+  },
+  "biome.cobblenav.has_block/jungle_log": {
+    "en": "Jungle Log",
+    "mod": "Tora da Selva"
+  },
+  "biome.cobblenav.has_block/mangrove_log": {
+    "en": "Mangrove Log",
+    "mod": "Tora de Mangue"
+  },
+  "biome.cobblenav.has_block/mud": {
+    "en": "Mud",
+    "mod": "Lama"
+  },
+  "biome.cobblenav.has_block/oak_log": {
+    "en": "Oak Log",
+    "mod": "Tora de Carvalho"
+  },
+  "biome.cobblenav.has_block/red_sand": {
+    "en": "Red Sand",
+    "mod": "Areia Vermelha"
+  },
+  "biome.cobblenav.has_block/sand": {
+    "en": "Sand",
+    "mod": "Areia"
+  },
+  "biome.cobblenav.has_block/spruce_log": {
+    "en": "Spruce Log",
+    "mod": "Tora de Abeto"
+  },
+  "biome.cobblenav.has_block/warped_log": {
+    "en": "Warped Log",
+    "mod": "Tora Distorcida"
+  },
+  "biome.the_bumblezone.the_bumblezone": {
+    "en": "The Bumblezone",
+    "mod": "A Bumblezone"
+  },
+  "biome.terralith.alpha_islands": {
+    "en": "Alpha Islands",
+    "mod": "Ilhas Alfa"
+  },
+  "biome.terralith.alpha_islands_winter": {
+    "en": "Alpha Islands (Winter)",
+    "mod": "Ilhas Alfa (Inverno)"
+  },
+  "biome.terralith.alpine_grove": {
+    "en": "Alpine Grove",
+    "mod": "Bosque Alpino"
+  },
+  "biome.terralith.alpine_highlands": {
+    "en": "Alpine Highlands",
+    "mod": "Planalto Alpino"
+  },
+  "biome.terralith.amethyst_canyon": {
+    "en": "Amethyst Canyon",
+    "mod": "Cânion de Ametista"
+  },
+  "biome.terralith.amethyst_rainforest": {
+    "en": "Amethyst Rainforest",
+    "mod": "Floresta Tropical de Ametista"
+  },
+  "biome.terralith.ancient_sands": {
+    "en": "Ancient Sands",
+    "mod": "Areias Antigas"
+  },
+  "biome.terralith.arid_highlands": {
+    "en": "Arid Highlands",
+    "mod": "Planalto Árido"
+  },
+  "biome.terralith.ashen_savanna": {
+    "en": "Ashen Savanna",
+    "mod": "Savana Cinzenta"
+  },
+  "biome.terralith.basalt_cliffs": {
+    "en": "Basalt Cliffs",
+    "mod": "Penhascos de Basalto"
+  },
+  "biome.terralith.birch_taiga": {
+    "en": "Birch Taiga",
+    "mod": "Taiga de Bétula"
+  },
+  "biome.terralith.blooming_plateau": {
+    "en": "Blooming Plateau",
+    "mod": "Platô Florido"
+  },
+  "biome.terralith.blooming_valley": {
+    "en": "Blooming Valley",
+    "mod": "Vale Florido"
+  },
+  "biome.terralith.brushland": {
+    "en": "Brushland",
+    "mod": "Mato"
+  },
+  "biome.terralith.bryce_canyon": {
+    "en": "Bryce Canyon",
+    "mod": "Cânion Bryce"
+  },
+  "biome.terralith.caldera": {
+    "en": "Caldera",
+    "mod": "Caldeira"
+  },
+  "biome.terralith.cloud_forest": {
+    "en": "Cloud Forest",
+    "mod": "Floresta de Nuvens"
+  },
+  "biome.terralith.cold_shrubland": {
+    "en": "Cold Shrubland",
+    "mod": "Mato Frio"
+  },
+  "biome.terralith.desert_canyon": {
+    "en": "Desert Canyon",
+    "mod": "Cânion do Deserto"
+  },
+  "biome.terralith.desert_oasis": {
+    "en": "Desert Oasis",
+    "mod": "Oásis do Deserto"
+  },
+  "biome.terralith.desert_spires": {
+    "en": "Desert Spires",
+    "mod": "Pináculos do Deserto"
+  },
+  "biome.terralith.emerald_peaks": {
+    "en": "Emerald Peaks",
+    "mod": "Picos Esmeralda"
+  },
+  "biome.terralith.forested_highlands": {
+    "en": "Forested Highlands",
+    "mod": "Planalto Florestado"
+  },
+  "biome.terralith.fractured_savanna": {
+    "en": "Fractured Savanna",
+    "mod": "Savana Fraturada"
+  },
+  "biome.terralith.frozen_cliffs": {
+    "en": "Frozen Cliffs",
+    "mod": "Penhascos Congelados"
+  },
+  "biome.terralith.glacial_chasm": {
+    "en": "Glacial Chasm",
+    "mod": "Abismo Glacial"
+  },
+  "biome.terralith.granite_cliffs": {
+    "en": "Granite Cliffs",
+    "mod": "Penhascos de Granito"
+  },
+  "biome.terralith.gravel_beach": {
+    "en": "Gravel Beach",
+    "mod": "Praia de Cascalho"
+  },
+  "biome.terralith.gravel_desert": {
+    "en": "Gravel Desert",
+    "mod": "Deserto de Cascalho"
+  },
+  "biome.terralith.haze_mountain": {
+    "en": "Haze Mountain",
+    "mod": "Montanha de Névoa"
+  },
+  "biome.terralith.highlands": {
+    "en": "Highlands",
+    "mod": "Planalto"
+  },
+  "biome.terralith.hot_shrubland": {
+    "en": "Hot Shrubland",
+    "mod": "Mato Quente"
+  },
+  "biome.terralith.ice_marsh": {
+    "en": "Ice Marsh",
+    "mod": "Pântano de Gelo"
+  },
+  "biome.terralith.jungle_mountains": {
+    "en": "Jungle Mountains",
+    "mod": "Montanhas da Selva"
+  },
+  "biome.terralith.lavender_forest": {
+    "en": "Lavender Forest",
+    "mod": "Floresta de Lavanda"
+  },
+  "biome.terralith.lavender_valley": {
+    "en": "Lavender Valley",
+    "mod": "Vale de Lavanda"
+  },
+  "biome.terralith.lush_desert": {
+    "en": "Lush Desert",
+    "mod": "Deserto Exuberante"
+  },
+  "biome.terralith.lush_valley": {
+    "en": "Lush Valley",
+    "mod": "Vale Exuberante"
+  },
+  "biome.terralith.mirage_isles": {
+    "en": "Mirage Isles",
+    "mod": "Ilhas Miragem"
+  },
+  "biome.terralith.moonlight_grove": {
+    "en": "Moonlight Grove",
+    "mod": "Bosque de Luar"
+  },
+  "biome.terralith.moonlight_valley": {
+    "en": "Moonlight Valley",
+    "mod": "Vale de Luar"
+  },
+  "biome.terralith.mountain_steppe": {
+    "en": "Mountain Steppe",
+    "mod": "Estepe da Montanha"
+  },
+  "biome.terralith.orchid_swamp": {
+    "en": "Orchid Swamp",
+    "mod": "Pântano de Orquídeas"
+  },
+  "biome.terralith.painted_mountains": {
+    "en": "Painted Mountains",
+    "mod": "Montanhas Pintadas"
+  },
+  "biome.terralith.red_oasis": {
+    "en": "Red Oasis",
+    "mod": "Oásis Vermelho"
+  },
+  "biome.terralith.rocky_jungle": {
+    "en": "Rocky Jungle",
+    "mod": "Selva Rochosa"
+  },
+  "biome.terralith.rocky_mountains": {
+    "en": "Rocky Mountains",
+    "mod": "Montanhas Rochosas"
+  },
+  "biome.terralith.rocky_shrubland": {
+    "en": "Rocky Shrubland",
+    "mod": "Mato Rochoso"
+  },
+  "biome.terralith.sakura_grove": {
+    "en": "Sakura Grove",
+    "mod": "Bosque de Sakura"
+  },
+  "biome.terralith.sakura_valley": {
+    "en": "Sakura Valley",
+    "mod": "Vale de Sakura"
+  },
+  "biome.terralith.sandstone_valley": {
+    "en": "Sandstone Valley",
+    "mod": "Vale de Arenito"
+  },
+  "biome.terralith.savanna_badlands": {
+    "en": "Savanna Badlands",
+    "mod": "Terras Áridas da Savana"
+  },
+  "biome.terralith.savanna_slopes": {
+    "en": "Savanna Slopes",
+    "mod": "Declives da Savana"
+  },
+  "biome.terralith.scarlet_mountains": {
+    "en": "Scarlet Mountains",
+    "mod": "Montanhas Escarlate"
+  },
+  "biome.terralith.shield_clearing": {
+    "en": "Shield Clearing",
+    "mod": "Clareira do Escudo"
+  },
+  "biome.terralith.shield": {
+    "en": "Shield",
+    "mod": "Escudo"
+  },
+  "biome.terralith.shrubland": {
+    "en": "Shrubland",
+    "mod": "Mato"
+  },
+  "biome.terralith.siberian_grove": {
+    "en": "Siberian Grove",
+    "mod": "Bosque Siberiano"
+  },
+  "biome.terralith.siberian_taiga": {
+    "en": "Siberian Taiga",
+    "mod": "Taiga Siberiana"
+  },
+  "biome.terralith.skylands": {
+    "en": "Skylands",
+    "mod": "Ilhas do Céu"
+  },
+  "biome.terralith.skylands_autumn": {
+    "en": "Skylands (Autumn)",
+    "mod": "Ilhas do Céu (Outono)"
+  },
+  "biome.terralith.skylands_spring": {
+    "en": "Skylands (Spring)",
+    "mod": "Ilhas do Céu (Primavera)"
+  },
+  "biome.terralith.skylands_summer": {
+    "en": "Skylands (Summer)",
+    "mod": "Ilhas do Céu (Verão)"
+  },
+  "biome.terralith.skylands_winter": {
+    "en": "Skylands (Winter)",
+    "mod": "Ilhas do Céu (Inverno)"
+  },
+  "biome.terralith.snowy_badlands": {
+    "en": "Snowy Badlands",
+    "mod": "Terras Áridas Nevadas"
+  },
+  "biome.terralith.snowy_cherry_grove": {
+    "en": "Snowy Cherry Grove",
+    "mod": "Bosque de Cerejeiras Nevado"
+  },
+  "biome.terralith.snowy_maple_forest": {
+    "en": "Snowy Maple Forest",
+    "mod": "Floresta de Bordo Nevada"
+  },
+  "biome.terralith.snowy_shield": {
+    "en": "Snowy Shield",
+    "mod": "Escudo Nevado"
+  },
+  "biome.terralith.steppe": {
+    "en": "Steppe",
+    "mod": "Estepe"
+  },
+  "biome.terralith.stony_spires": {
+    "en": "Stony Spires",
+    "mod": "Pináculos Rochosos"
+  },
+  "biome.terralith.temperate_highlands": {
+    "en": "Temperate Highlands",
+    "mod": "Planalto Temperado"
+  },
+  "biome.terralith.tropical_jungle": {
+    "en": "Tropical Jungle",
+    "mod": "Selva Tropical"
+  },
+  "biome.terralith.valley_clearing": {
+    "en": "Valley Clearing",
+    "mod": "Clareira do Vale"
+  },
+  "biome.terralith.volcanic_crater": {
+    "en": "Volcanic Crater",
+    "mod": "Cratera Vulcânica"
+  },
+  "biome.terralith.volcanic_peaks": {
+    "en": "Volcanic Peaks",
+    "mod": "Picos Vulcânicos"
+  },
+  "biome.terralith.warm_river": {
+    "en": "Warm River",
+    "mod": "Rio Quente"
+  },
+  "biome.terralith.warped_mesa": {
+    "en": "Warped Mesa",
+    "mod": "Mesa Distorcida"
+  },
+  "biome.terralith.white_cliffs": {
+    "en": "White Cliffs",
+    "mod": "Penhascos Brancos"
+  },
+  "biome.terralith.white_mesa": {
+    "en": "White Mesa",
+    "mod": "Mesa Branca"
+  },
+  "biome.terralith.windswept_spires": {
+    "en": "Windswept Spires",
+    "mod": "Pináculos Varridos pelo Vento"
+  },
+  "biome.terralith.wintry_forest": {
+    "en": "Wintry Forest",
+    "mod": "Floresta Invernal"
+  },
+  "biome.terralith.wintry_lowlands": {
+    "en": "Wintry Lowlands",
+    "mod": "Terras Baixas Invernais"
+  },
+  "biome.terralith.yellowstone": {
+    "en": "Yellowstone"
+  },
+  "biome.terralith.yosemite_cliffs": {
+    "en": "Yosemite Cliffs",
+    "mod": "Penhascos de Yosemite"
+  },
+  "biome.terralith.yosemite_lowlands": {
+    "en": "Yosemite Lowlands",
+    "mod": "Terras Baixas de Yosemite"
+  },
+  "biome.terralith.cave/andesite_caves": {
+    "en": "Andesite Caves",
+    "mod": "Cavernas de Andesito"
+  },
+  "biome.terralith.cave/desert_caves": {
+    "en": "Desert Caves",
+    "mod": "Cavernas do Deserto"
+  },
+  "biome.terralith.cave/diorite_caves": {
+    "en": "Diorite Caves",
+    "mod": "Cavernas de Diorito"
+  },
+  "biome.terralith.cave/fungal_caves": {
+    "en": "Fungal Caves",
+    "mod": "Cavernas Fúngicas"
+  },
+  "biome.terralith.cave/granite_caves": {
+    "en": "Granite Caves",
+    "mod": "Cavernas de Granito"
+  },
+  "biome.terralith.cave/ice_caves": {
+    "en": "Ice Caves",
+    "mod": "Cavernas de Gelo"
+  },
+  "biome.terralith.cave/infested_caves": {
+    "en": "Infested Caves",
+    "mod": "Cavernas Infestadas"
+  },
+  "biome.terralith.cave/thermal_caves": {
+    "en": "Thermal Caves",
+    "mod": "Cavernas Termais"
+  },
+  "biome.terralith.cave/underground_jungle": {
+    "en": "Underground Jungle",
+    "mod": "Selva Subterrânea"
+  },
+  "biome.terralith.cave/crystal_caves": {
+    "en": "Crystal Caves",
+    "mod": "Cavernas de Cristal"
+  },
+  "biome.terralith.cave/deep_caves": {
+    "en": "Deep Caves",
+    "mod": "Cavernas Profundas"
+  },
+  "biome.terralith.cave/frostfire_caves": {
+    "en": "Frostfire Caves",
+    "mod": "Cavernas de Fogo de Gelo"
+  },
+  "biome.terralith.cave/mantle_caves": {
+    "en": "Mantle Caves",
+    "mod": "Cavernas do Manto"
+  },
+  "biome.terralith.cave/tuff_caves": {
+    "en": "Tuff Caves",
+    "mod": "Cavernas de Tufo"
+  },
+  "biome.incendium.ash_barrens": {
+    "en": "Ash Barrens",
+    "mod": "Ermos de Cinzas"
+  },
+  "biome.incendium.infernal_dunes": {
+    "en": "Infernal Dunes",
+    "mod": "Dunas Infernais"
+  },
+  "biome.incendium.inverted_forest": {
+    "en": "Inverted Forest",
+    "mod": "Floresta Invertida"
+  },
+  "biome.incendium.quartz_flats": {
+    "en": "Quartz Flats",
+    "mod": "Planícies de Quartzo"
+  },
+  "biome.incendium.toxic_heap": {
+    "en": "Toxic Heap",
+    "mod": "Monte Tóxico"
+  },
+  "biome.incendium.volcanic_deltas": {
+    "en": "Volcanic Deltas",
+    "mod": "Deltas Vulcânicos"
+  },
+  "biome.incendium.weeping_valley": {
+    "en": "Weeping Valley",
+    "mod": "Vale Choroso"
+  },
+  "biome.incendium.withered_forest": {
+    "en": "Withered Forest",
+    "mod": "Floresta Murcha"
+  },
+  "biome.galosphere.crystal_canyons": {
+    "en": "Crystal Canyons",
+    "mod": "Cânions de Cristal"
+  },
+  "biome.galosphere.lichen_caves": {
+    "en": "Lichen Caves",
+    "mod": "Cavernas de Líquen"
+  },
+  "biome.galosphere.pink_salt_caves": {
+    "en": "Pink Salt Caves",
+    "mod": "Cavernas de Sal Rosa"
+  },
+  "biome.nullscape.crystal_peaks": {
+    "en": "Crystal Peaks",
+    "mod": "Picos de Cristal"
+  },
+  "biome.nullscape.shadowlands": {
+    "en": "Shadowlands",
+    "mod": "Terras Sombrias"
+  },
+  "biome.nullscape.void_barrens": {
+    "en": "Void Barrens",
+    "mod": "Ermos do Vazio"
+  },
   "structure.cobblenav.ancient_city": {
-    "en": "Ancient City"
+    "en": "Ancient City",
+    "mod": "Cidade Antiga"
   },
   "structure.cobblenav.bastion_remnant": {
-    "en": "Bastion Remnant"
+    "en": "Bastion Remnant",
+    "mod": "Resquício de Bastion"
   },
   "structure.cobblenav.buried_treasure": {
-    "en": "Buried Treasure"
+    "en": "Buried Treasure",
+    "mod": "Tesouro Enterrado"
   },
   "structure.cobblenav.end_city": {
-    "en": "End City"
+    "en": "End City",
+    "mod": "Cidade do End"
   },
   "structure.cobblenav.fortress": {
-    "en": "Nether Fortress"
+    "en": "Nether Fortress",
+    "mod": "Fortaleza do Nether"
   },
   "structure.cobblenav.mansion": {
-    "en": "Woodland Mansion"
+    "en": "Woodland Mansion",
+    "mod": "Mansão da Floresta"
   },
   "structure.cobblenav.mineshaft_mesa": {
-    "en": "Mesa Mineshaft"
+    "en": "Mesa Mineshaft",
+    "mod": "Mina Abandonada da Mesa"
   },
   "structure.cobblenav.monument": {
-    "en": "Ocean Monument"
+    "en": "Ocean Monument",
+    "mod": "Monumento Oceânico"
   },
   "structure.cobblenav.nether_fossil": {
-    "en": "Nether Fossil"
+    "en": "Nether Fossil",
+    "mod": "Fóssil do Nether"
   },
   "structure.cobblenav.ocean_ruin_cold": {
-    "en": "Cold Ocean Ruin"
+    "en": "Cold Ocean Ruin",
+    "mod": "Ruína Oceânica Fria"
   },
   "structure.cobblenav.ocean_ruin_warm": {
-    "en": "Warm Ocean Ruin"
+    "en": "Warm Ocean Ruin",
+    "mod": "Ruína Oceânica Quente"
   },
   "structure.cobblenav.pillager_outpost": {
-    "en": "Pillager Outpost"
+    "en": "Pillager Outpost",
+    "mod": "Posto Avanaçado de Saqueador"
   },
   "structure.cobblenav.ruined_portal_desert": {
-    "en": "Ruined Portal in Desert"
+    "en": "Ruined Portal in Desert",
+    "mod": "Portal em Ruínas no Deserto"
   },
   "structure.cobblenav.ruined_portal_jungle": {
-    "en": "Ruined Portal in Jungle"
+    "en": "Ruined Portal in Jungle",
+    "mod": "Portal em Ruínas na Selva"
   },
   "structure.cobblenav.ruined_portal_mountain": {
-    "en": "Ruined Portal in Mountain"
+    "en": "Ruined Portal in Mountain",
+    "mod": "Portal em Ruínas na Montanha"
   },
   "structure.cobblenav.ruined_portal_nether": {
-    "en": "Ruined Portal in Nether"
+    "en": "Ruined Portal in Nether",
+    "mod": "Portal em Ruínas no Nether"
   },
   "structure.cobblenav.ruined_portal_ocean": {
-    "en": "Ruined Portal in Ocean"
+    "en": "Ruined Portal in Ocean",
+    "mod": "Portal em Ruínas no Oceano"
   },
   "structure.cobblenav.ruined_portal_swamp": {
-    "en": "Ruined Portal in Swamp"
+    "en": "Ruined Portal in Swamp",
+    "mod": "Portal em Ruínas no Pântano"
   },
   "structure.cobblenav.shipwreck_beached": {
-    "en": "Beached Shipwreck"
+    "en": "Beached Shipwreck",
+    "mod": "Naufrágio Encalhado"
   },
   "structure.cobblenav.stronghold": {
-    "en": "Stronghold"
+    "en": "Stronghold",
+    "mod": "Fortaleza"
   },
   "structure.cobblenav.desert_pyramid": {
-    "en": "Desert Pyramid"
+    "en": "Desert Pyramid",
+    "mod": "Pirâmide do Deserto"
   },
   "structure.cobblenav.igloo": {
-    "en": "Igloo"
+    "en": "Igloo",
+    "mod": "Iglu"
   },
   "structure.cobblenav.jungle_pyramid": {
-    "en": "Jungle Pyramid"
+    "en": "Jungle Pyramid",
+    "mod": "Pirâmide da Selva"
   },
   "structure.cobblenav.swamp_hut": {
-    "en": "Swamp Hut"
+    "en": "Swamp Hut",
+    "mod": "Cabana do Pântano"
   },
   "structure.cobblenav.trail_ruins": {
-    "en": "Trail Ruins"
+    "en": "Trail Ruins",
+    "mod": "Ruínas da Trilha"
   },
   "structure.cobblenav.village_desert": {
-    "en": "Desert Village"
+    "en": "Desert Village",
+    "mod": "Vila do Deserto"
   },
   "structure.cobblenav.village_plains": {
-    "en": "Plains Village"
+    "en": "Plains Village",
+    "mod": "Vila das Planícies"
   },
   "structure.cobblenav.village_savanna": {
-    "en": "Savanna Village"
+    "en": "Savanna Village",
+    "mod": "Vila da Savana"
   },
   "structure.cobblenav.village_snowy": {
-    "en": "Snowy Village"
+    "en": "Snowy Village",
+    "mod": "Vila Nevada"
   },
   "structure.cobblenav.village_taiga": {
-    "en": "Taiga Village"
+    "en": "Taiga Village",
+    "mod": "Vila da Taiga"
   },
   "structure.cobblenav.cats_spawn_as_black": {
-    "en": "Cats Spawn as Black"
+    "en": "Cats Spawn as Black",
+    "mod": "Gatos Geram como Pretos"
   },
   "structure.cobblenav.cats_spawn_in": {
-    "en": "Cats Spawn In"
+    "en": "Cats Spawn In",
+    "mod": "Gatos Geram em"
   },
   "structure.cobblenav.dolphin_located": {
-    "en": "Dolphin Located"
+    "en": "Dolphin Located",
+    "mod": "Golfinho Localizado"
   },
   "structure.cobblenav.eye_of_ender_located": {
-    "en": "Eye of Ender Located"
+    "en": "Eye of Ender Located",
+    "mod": "Olho do Ender Localizado"
   },
   "structure.cobblenav.mineshaft": {
-    "en": "Mineshaft"
+    "en": "Mineshaft",
+    "mod": "Mina Abandonada"
   },
   "structure.cobblenav.ocean_ruin": {
-    "en": "Ocean Ruin"
+    "en": "Ocean Ruin",
+    "mod": "Ruína Oceânica"
   },
   "structure.cobblenav.on_ocean_explorer_maps": {
-    "en": "On Ocean Explorer Maps"
+    "en": "On Ocean Explorer Maps",
+    "mod": "Em Mapas de Explorador do Oceano"
   },
   "structure.cobblenav.on_treasure_maps": {
-    "en": "On Treasure Maps"
+    "en": "On Treasure Maps",
+    "mod": "Em Mapas de Tesouro"
   },
   "structure.cobblenav.on_woodland_explorer_maps": {
-    "en": "On Woodland Explorer Maps"
+    "en": "On Woodland Explorer Maps",
+    "mod": "Em Mapas de Explorador da Floresta"
   },
   "structure.cobblenav.ruined_portal": {
-    "en": "Ruined Portal"
+    "en": "Ruined Portal",
+    "mod": "Portal em Ruínas"
   },
   "structure.cobblenav.shipwreck": {
-    "en": "Shipwreck"
+    "en": "Shipwreck",
+    "mod": "Naufrágio"
   },
   "structure.cobblenav.village": {
-    "en": "Village"
+    "en": "Village",
+    "mod": "Vila"
   },
   "structure.cobblenav.fishing_boat": {
-    "en": "Fishing Boat"
+    "en": "Fishing Boat",
+    "mod": "Barco de Pesca"
   },
   "structure.cobblenav.fossil": {
-    "en": "Fossil"
+    "en": "Fossil",
+    "mod": "Fóssil"
   },
   "structure.cobblenav.gimmi_tower": {
-    "en": "Gimmi Tower"
+    "en": "Gimmi Tower",
+    "mod": "Torre Gimmi"
   },
   "structure.cobblenav.ruin": {
-    "en": "Ruin"
+    "en": "Ruin",
+    "mod": "Ruína"
   },
   "structure.cobblenav.shipwreck_cove": {
-    "en": "Shipwreck Cove"
+    "en": "Shipwreck Cove",
+    "mod": "Enseada de Naufrágio"
   },
   "structure.cobblenav.fossils/den": {
-    "en": "Den"
+    "en": "Den",
+    "mod": "Toca"
   },
   "structure.cobblenav.fossils/misc": {
-    "en": "Miscellaneous"
+    "en": "Miscellaneous",
+    "mod": "Diversos"
   },
   "structure.cobblenav.fossils/pit": {
-    "en": "Pit"
+    "en": "Pit",
+    "mod": "Fosso"
   },
   "structure.cobblenav.fossils/pond": {
-    "en": "Pond"
+    "en": "Pond",
+    "mod": "Lagoa"
   },
   "structure.cobblenav.fossils/tree": {
-    "en": "Tree"
+    "en": "Tree",
+    "mod": "Árvore"
   },
   "structure.cobblenav.fossils/vent": {
-    "en": "Vent"
+    "en": "Vent",
+    "mod": "Ventilação"
   },
   "structure.cobblenav.ruins/arch": {
-    "en": "Arch"
+    "en": "Arch",
+    "mod": "Arco"
   },
   "structure.cobblenav.ruins/misc": {
-    "en": "Miscellaneous"
+    "en": "Miscellaneous",
+    "mod": "Diversos"
   },
   "structure.cobblenav.ruins/henges": {
     "en": "Henges"
   },
   "structure.cobblenav.ruins/tower": {
-    "en": "Tower"
+    "en": "Tower",
+    "mod": "Torre"
   },
   "structure.cobblenav.fishing_boat/warm_ocean": {
-    "en": "Fishing Boat in Warm Ocean"
+    "en": "Fishing Boat in Warm Ocean",
+    "mod": "Barco de Pesca no Oceano Quente"
   },
   "structure.cobblenav.fishing_boat/beach": {
-    "en": "Fishing Boat on Beach"
+    "en": "Fishing Boat on Beach",
+    "mod": "Barco de Pesca na Praia"
   },
   "structure.cobblenav.fishing_boat/deep_ocean": {
-    "en": "Fishing Boat in Deep Ocean"
+    "en": "Fishing Boat in Deep Ocean",
+    "mod": "Barco de Pesca no Oceano Profundo"
   },
   "structure.cobblenav.shipwreck_coves/submerged_shipwreck_cove": {
-    "en": "Submerged Shipwreck Cove"
+    "en": "Submerged Shipwreck Cove",
+    "mod": "Enseada de Naufrágio Submersa"
   },
   "structure.cobblenav.shipwreck_coves/lush_shipwreck_cove": {
-    "en": "Lush Shipwreck Cove"
+    "en": "Lush Shipwreck Cove",
+    "mod": "Enseada de Naufrágio Exuberante"
   },
   "structure.cobblenav.fossils/prehistoric_birch_tree": {
-    "en": "Prehistoric Birch Tree"
+    "en": "Prehistoric Birch Tree",
+    "mod": "Árvore de Bétula Pré-histórica"
   },
   "structure.cobblenav.fossils/prehistoric_dripstone_oasis": {
-    "en": "Prehistoric Dripstone Oasis"
+    "en": "Prehistoric Dripstone Oasis",
+    "mod": "Oásis de Pedra Gotejante Pré-histórico"
   },
   "structure.cobblenav.fossils/prehistoric_enhydro_agate": {
-    "en": "Prehistoric Enhydro Agate"
+    "en": "Prehistoric Enhydro Agate",
+    "mod": "Ágata Enhydro Pré-histórica"
   },
   "structure.cobblenav.fossils/prehistoric_eroded_pillar": {
-    "en": "Prehistoric Eroded Pillar"
+    "en": "Prehistoric Eroded Pillar",
+    "mod": "Pilar Erodido Pré-histórico"
   },
   "structure.cobblenav.fossils/prehistoric_frozen_pond": {
-    "en": "Prehistoric Frozen Pond"
+    "en": "Prehistoric Frozen Pond",
+    "mod": "Lagoa Congelada Pré-histórica"
   },
   "structure.cobblenav.fossils/prehistoric_frozen_spike": {
-    "en": "Prehistoric Frozen Spike"
+    "en": "Prehistoric Frozen Spike",
+    "mod": "Espigão Congelado Pré-histórico"
   },
   "structure.cobblenav.fossils/prehistoric_hydrothermal_vents": {
-    "en": "Prehistoric Hydrothermal Vents"
+    "en": "Prehistoric Hydrothermal Vents",
+    "mod": "Vents Hidrotermais Pré-históricos"
   },
   "structure.cobblenav.fossils/prehistoric_lush_den": {
-    "en": "Prehistoric Lush Den"
+    "en": "Prehistoric Lush Den",
+    "mod": "Toca Exuberante Pré-histórica"
   },
   "structure.cobblenav.fossils/prehistoric_mossy_pond": {
-    "en": "Prehistoric Mossy Pond"
+    "en": "Prehistoric Mossy Pond",
+    "mod": "Lagoa Musgosa Pré-histórica"
   },
   "structure.cobblenav.fossils/prehistoric_mud_pit": {
-    "en": "Prehistoric Mud Pit"
+    "en": "Prehistoric Mud Pit",
+    "mod": "Fosso de Lama Pré-histórico"
   },
   "structure.cobblenav.fossils/prehistoric_oak_tree": {
-    "en": "Prehistoric Oak Tree"
+    "en": "Prehistoric Oak Tree",
+    "mod": "Árvore de Carvalho Pré-histórica"
   },
   "structure.cobblenav.fossils/prehistoric_powdered_deposit": {
-    "en": "Prehistoric Powdered Deposit"
+    "en": "Prehistoric Powdered Deposit",
+    "mod": "Depósito Pulverizado Pré-histórico"
   },
   "structure.cobblenav.fossils/prehistoric_preserved_skeleton": {
-    "en": "Preserved Skeleton"
+    "en": "Preserved Skeleton",
+    "mod": "Esqueleto Preservado"
   },
   "structure.cobblenav.fossils/prehistoric_rooted_pit": {
-    "en": "Rooted Pit"
+    "en": "Rooted Pit",
+    "mod": "Fosso Enraizado"
   },
   "structure.cobblenav.fossils/prehistoric_sandy_den": {
-    "en": "Sandy Den"
+    "en": "Sandy Den",
+    "mod": "Toca Arenosa"
   },
   "structure.cobblenav.fossils/prehistoric_spruce_tree": {
-    "en": "Prehistoric Spruce Tree"
+    "en": "Prehistoric Spruce Tree",
+    "mod": "Árvore de Abeto Pré-histórica"
   },
   "structure.cobblenav.fossils/prehistoric_submerged_impact": {
-    "en": "Submerged Impact"
+    "en": "Submerged Impact",
+    "mod": "Impacto Submerso"
   },
   "structure.cobblenav.fossils/prehistoric_submerged_spike": {
-    "en": "Submerged Spike"
+    "en": "Submerged Spike",
+    "mod": "Espigão Submerso"
   },
   "structure.cobblenav.fossils/prehistoric_sunscorched_den": {
-    "en": "Sunscorched Den"
+    "en": "Sunscorched Den",
+    "mod": "Toca Queimada pelo Sol"
   },
   "structure.cobblenav.fossils/prehistoric_sunscorched_remains": {
-    "en": "Sunscorched Remains"
+    "en": "Sunscorched Remains",
+    "mod": "Restos Queimados pelo Sol"
   },
   "structure.cobblenav.fossils/prehistoric_suspicious_mound": {
-    "en": "Suspicious Mound"
+    "en": "Suspicious Mound",
+    "mod": "Mound Suspeito"
   },
   "structure.cobblenav.fossils/prehistoric_underwater_fissure": {
-    "en": "Underwater Fissure"
+    "en": "Underwater Fissure",
+    "mod": "Fissura Subaquática"
   },
   "structure.cobblenav.fossils/prehistoric_vibrant_hydrothermal_vents": {
-    "en": "Vibrant Hydrothermal Vents"
+    "en": "Vibrant Hydrothermal Vents",
+    "mod": "Vents Hidrotermais Vibrantes"
   },
   "structure.cobblenav.ruins/crumbling_arch_ruins": {
-    "en": "Crumbling Arch"
+    "en": "Crumbling Arch",
+    "mod": "Arco Desmoronando"
   },
   "structure.cobblenav.ruins/decaying_crypt_ruins": {
-    "en": "Decaying Crypt"
+    "en": "Decaying Crypt",
+    "mod": "Cripta em Decomposição"
   },
   "structure.cobblenav.ruins/deserted_gimmi_tower": {
-    "en": "Deserted Gimmi Tower"
+    "en": "Deserted Gimmi Tower",
+    "mod": "Torre Gimmi Abandonada"
   },
   "structure.cobblenav.ruins/deserted_house_ruins": {
-    "en": "Deserted House"
+    "en": "Deserted House",
+    "mod": "Casa Abandonada"
   },
   "structure.cobblenav.ruins/deserted_tower_ruins": {
-    "en": "Deserted Tower"
+    "en": "Deserted Tower",
+    "mod": "Torre Abandonada"
   },
   "structure.cobblenav.ruins/deserted_town_center_ruins": {
-    "en": "Deserted Town Center"
+    "en": "Deserted Town Center",
+    "mod": "Centro da Cidade Abandonada"
   },
   "structure.cobblenav.ruins/fallen_statue_ruins": {
-    "en": "Fallen Statue"
+    "en": "Fallen Statue",
+    "mod": "Estátua Caída"
   },
   "structure.cobblenav.ruins/frozen_gimmi_tower": {
-    "en": "Frozen Gimmi Tower"
+    "en": "Frozen Gimmi Tower",
+    "mod": "Torre Gimmi Congelada"
   },
   "structure.cobblenav.ruins/hidden_bunker_ruins": {
-    "en": "Hidden Bunker"
+    "en": "Hidden Bunker",
+    "mod": "Bunker Escondido"
   },
   "structure.cobblenav.ruins/lunatone_henge_ruins": {
-    "en": "Lunatone Henge"
+    "en": "Lunatone Henge",
+    "mod": "Henge de Lunatone"
   },
   "structure.cobblenav.ruins/lush_gimmi_tower": {
-    "en": "Lush Gimmi Tower"
+    "en": "Lush Gimmi Tower",
+    "mod": "Torre Gimmi Exuberante"
   },
   "structure.cobblenav.ruins/mossy_oubliette_ruins": {
-    "en": "Mossy Oubliette"
+    "en": "Mossy Oubliette",
+    "mod": "Oubliette Musgoso"
   },
   "structure.cobblenav.ruins/rooted_arch_ruins": {
-    "en": "Rooted Arch"
+    "en": "Rooted Arch",
+    "mod": "Arco Enraizado"
   },
   "structure.cobblenav.ruins/rooted_gimmi_tower": {
-    "en": "Rooted Gimmi Tower"
+    "en": "Rooted Gimmi Tower",
+    "mod": "Torre Gimmi Enraizada"
   },
   "structure.cobblenav.ruins/solrock_henge_ruins": {
-    "en": "Solrock Henge"
+    "en": "Solrock Henge",
+    "mod": "Henge de Solrock"
   },
   "structure.cobblenav.ruins/stonjourner_henge_ruins": {
-    "en": "Stonjourner Henge"
+    "en": "Stonjourner Henge",
+    "mod": "Henge de Stonjourner"
   },
   "structure.cobblenav.ruins/sunscorched_gimmi_tower": {
-    "en": "Sunscorched Gimmi Tower"
+    "en": "Sunscorched Gimmi Tower",
+    "mod": "Torre Gimmi Queimada pelo Sol"
   },
   "structure.cobblenav.ruins/temperate_gimmi_tower": {
-    "en": "Temperate Gimmi Tower"
+    "en": "Temperate Gimmi Tower",
+    "mod": "Torre Gimmi Temperada"
   },
   "structure.cobblenav.ruins/toppled_pillars_ruins": {
-    "en": "Toppled Pillars"
+    "en": "Toppled Pillars",
+    "mod": "Pilares Derrubados"
   },
   "structure.cobblenav.ruins/unstable_cave_ruins": {
-    "en": "Unstable Cave"
+    "en": "Unstable Cave",
+    "mod": "Caverna Instável"
   }
 }

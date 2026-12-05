@@ -1,0 +1,209 @@
+{
+  "ponder.ui.hold_to_ponder": {
+    "en": "Hold [%1$s] to Ponder",
+    "mod": "Segure [%1$s] para Ponderar"
+  },
+  "ponder.ui.subject": {
+    "en": "Subject of this scene",
+    "mod": "Sujeito desta cena"
+  },
+  "ponder.ui.pondering": {
+    "en": "Pondering about...",
+    "mod": "Ponderando sobre..."
+  },
+  "ponder.ui.pondering_tag": {
+    "en": "Pondering about...",
+    "mod": "Ponderando sobre..."
+  },
+  "ponder.ui.identify_mode": {
+    "en": "Identify mode active.\nUnpause with [%1$s]",
+    "mod": "Modo de identificação ativo.\nRetomar com [%1$s]"
+  },
+  "ponder.ui.associated": {
+    "en": "Associated Entries",
+    "mod": "Entradas associadas"
+  },
+  "ponder.ui.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "ponder.ui.identify": {
+    "en": "Identify",
+    "mod": "Identificar"
+  },
+  "ponder.ui.next": {
+    "en": "Next Scene",
+    "mod": "Próxima Cena"
+  },
+  "ponder.ui.next_up": {
+    "en": "Up Next:",
+    "mod": "A seguir:"
+  },
+  "ponder.ui.previous": {
+    "en": "Previous Scene",
+    "mod": "Cena Anterior"
+  },
+  "ponder.ui.replay": {
+    "en": "Replay",
+    "mod": "Repetir"
+  },
+  "ponder.ui.think_back": {
+    "en": "Think Back",
+    "mod": "Pensar de volta"
+  },
+  "ponder.ui.slow_text": {
+    "en": "Comfy Reading",
+    "mod": "Leitura Confortável"
+  },
+  "ponder.ui.exit": {
+    "en": "Exit",
+    "mod": "Sair"
+  },
+  "ponder.ui.welcome": {
+    "en": "Welcome to Ponder",
+    "mod": "Bem-vindo(a) ao ponderamento"
+  },
+  "ponder.ui.categories": {
+    "en": "Available Categories for %1$s",
+    "mod": "Categorias disponíveis em %1$s"
+  },
+  "ponder.ui.index_description": {
+    "en": "Click one of the icons below to learn about its associated Items and Blocks",
+    "mod": "Clique em um dos ícones para aprender sobre os seus Itens e Blocos associados"
+  },
+  "ponder.ui.index_title": {
+    "en": "Ponder Index",
+    "mod": "Tabela do ponderamento"
+  },
+  "ponder.ponder.shared.sneak_and": {
+    "en": "Sneak +",
+    "mod": "Agache-se +"
+  },
+  "ponder.ponder.shared.ctrl_and": {
+    "en": "Ctrl +"
+  },
+  "key.ponder.ponder": {
+    "en": "Ponder",
+    "mod": "Ponteiro"
+  },
+  "key.categories.ponder": {
+    "en": "Ponder"
+  },
+  "catnip.ui.client_config_button_label": {
+    "en": "Client Config"
+  },
+  "catnip.ui.common_config_button_label": {
+    "en": "Common Config"
+  },
+  "catnip.ui.server_config_button_label": {
+    "en": "Server Config"
+  },
+  "catnip.ui.server_config_unavailable": {
+    "en": "Stored individually per World"
+  },
+  "catnip.ui.server_config_unavailable_tooltip": {
+    "en": "Gameplay settings can only be accessed from the in-game menu after joining a World or Server"
+  },
+  "catnip.ui.server_config_locked": {
+    "en": "Locked"
+  },
+  "catnip.ui.server_config_locked_tooltip": {
+    "en": "You do not have enough permissions to edit the server config; you can still look at the current values here though"
+  },
+  "catnip.ui.server_config_unlocked": {
+    "en": "Unlocked"
+  },
+  "catnip.ui.server_config_unlocked_tooltip": {
+    "en": "You have enough permissions to edit the server config; changes you make here will be synced with the server when you save them"
+  },
+  "catnip.ui.value_entry.range": {
+    "en": "Range"
+  },
+  "catnip.ui.value_entry.relog_required": {
+    "en": "Changing this value will require a _relog_ to take full effect"
+  },
+  "catnip.ui.value_entry.restart_required": {
+    "en": "Changing this value will require a _restart_ to take full effect"
+  },
+  "catnip.ui.go_back_button": {
+    "en": "Go Back"
+  },
+  "catnip.ui.reset_all_button": {
+    "en": "Reset All"
+  },
+  "catnip.ui.reset_all_button_tooltip": {
+    "en": "Click here to reset all settings to their default value"
+  },
+  "catnip.ui.save_changes_button": {
+    "en": "Save Changes"
+  },
+  "catnip.ui.save_changes_button_tooltip": {
+    "en": "Click here to save your current changes"
+  },
+  "catnip.ui.discard_changes_button": {
+    "en": "Discard Changes"
+  },
+  "catnip.ui.discard_changes_button_tooltip": {
+    "en": "Click here to discard all the changes you made"
+  },
+  "catnip.ui.resetting_changes_message": {
+    "en": "Resetting all settings of the %s config. Are you sure?"
+  },
+  "catnip.ui.saving_changes_message": {
+    "en": "Saving %1$s changed %2$s"
+  },
+  "catnip.ui.discarding_changes_message": {
+    "en": "Discarding %1$s unsaved %2$s"
+  },
+  "catnip.ui.leaving_with_changes_message": {
+    "en": "Leaving with %1$s unsaved %2$s for this config"
+  },
+  "catnip.ui.changed_values_singular": {
+    "en": "value"
+  },
+  "catnip.ui.changed_values_plural": {
+    "en": "values"
+  },
+  "catnip.ui.value_changes_singular": {
+    "en": "change"
+  },
+  "catnip.ui.value_changes_plural": {
+    "en": "changes"
+  },
+  "catnip.ui.relog_required_message": {
+    "en": "At least one changed value will require you to relog to take full effect"
+  },
+  "catnip.ui.restart_required_message": {
+    "en": "At least one changed value will require you to restart your game to take full effect"
+  },
+  "catnip.ui.save_label": {
+    "en": "Save"
+  },
+  "catnip.ui.confirm_label": {
+    "en": "Confirm"
+  },
+  "catnip.ui.dont_save_label": {
+    "en": "Don't Save"
+  },
+  "catnip.ui.cancel_label": {
+    "en": "Cancel"
+  },
+  "catnip.ui.other_mods_config_button_label": {
+    "en": "Access Configs of other Mods"
+  },
+  "catnip.ui.other_mods_config_title": {
+    "en": "Access Configs for Mod:"
+  },
+  "catnip.ui.search_hint": {
+    "en": "Ctrl + F to Search..."
+  },
+  "catnip.ui.other_mods_config_unavailable": {
+    "en": "This Mod does not have any configs registered or is not using Forge's config system"
+  },
+  "catnip.util.unable_to_find_config.message": {
+    "en": "Unable to find the specified config"
+  },
+  "catnip.util.fly_speed_set.message": {
+    "en": "Temporarily set %1$s's Flying Speed to %2$s"
+  }
+}

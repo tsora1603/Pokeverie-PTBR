@@ -2,6 +2,9 @@
   "battle.pokeverie.trainer_pair": {
     "en": "%s & %s"
   },
+  "block.pokeverie.pokemon_box": {
+    "en": "Professor P1nero's Briefcase"
+  },
   "book.pokeverie.floette.0": {
     "en": "A long, long time ago."
   },
@@ -169,6 +172,14 @@
   },
   "cobblemon.mark.pokeverie_champion_proof.title": {
     "en": "The Champion"
+  },
+  "cobblemon.species.koraidonnerf.name": {
+    "en": "Weakened Koraidon",
+    "keep": true
+  },
+  "cobblemon.species.miraidonnerf.name": {
+    "en": "Weakened Miraidon",
+    "keep": true
   },
   "cobblemon_smartphone.action.fishing_navigator": {
     "en": "Open Fishing Navigator"
@@ -10594,10 +10605,12 @@
     "en": "Hatchery Clerk"
   },
   "dialogue.pokeverie.speaker.17c17fb37dcf": {
-    "en": "Nurse Joy"
+    "en": "Nurse Joy",
+    "mod": "Enfermeira Joy"
   },
   "dialogue.pokeverie.speaker.19be8c8038a1": {
-    "en": "Professor P1nero's Assistant"
+    "en": "Professor P1nero's Assistant",
+    "mod": "Assistente do Professor P1nero"
   },
   "dialogue.pokeverie.speaker.1c68887aa085": {
     "en": "Professor P1nero"
@@ -11110,10 +11123,12 @@
     "en": "We will not lose to you!"
   },
   "dialogue.pokeverie.teleport_anchor.choice.to_gyms.7e8a603cfceb": {
-    "en": "Hall of Trials"
+    "en": "Hall of Trials",
+    "mod": "Salão das Provações"
   },
   "dialogue.pokeverie.teleport_anchor.choice.to_gyms_locked.7e8a603cfceb": {
-    "en": "Hall of Trials"
+    "en": "Hall of Trials",
+    "mod": "Salão das Provações"
   },
   "dialogue.pokeverie.teleport_anchor.choice.to_lapilaz_city.ea8d963b8600": {
     "en": "Lapilaz City"
@@ -11875,16 +11890,20 @@
     "en": "Hey! What are you trying to do? (Yoyo lightly tapped you.)"
   },
   "difficulty.pokeverie.all_hard": {
-    "en": "All-Hard"
+    "en": "All-Hard",
+    "mod": "Tudo no difícil"
   },
   "difficulty.pokeverie.baby": {
-    "en": "Baby"
+    "en": "Baby",
+    "mod": "Iniciante"
   },
   "difficulty.pokeverie.easy": {
-    "en": "Easy"
+    "en": "Easy",
+    "mod": "Fácil"
   },
   "difficulty.pokeverie.hard": {
-    "en": "Hard"
+    "en": "Hard",
+    "mod": "Difícil"
   },
   "difficulty.pokeverie.normal": {
     "en": "Normal"
@@ -11902,7 +11921,8 @@
     "en": "Cassidy"
   },
   "entity.pokeverie.champion_prof_p1nero": {
-    "en": "Champion Professor P1nero"
+    "en": "Champion Professor P1nero",
+    "mod": "Campeão Professor P1nero"
   },
   "entity.pokeverie.chapter_10_dragon_elite": {
     "en": "Dragon Elite Four Arcadia"
@@ -12274,16 +12294,19 @@
     "en": "Mysterious Woman"
   },
   "entity.pokeverie.nurse_joy": {
-    "en": "Nurse Joy"
+    "en": "Nurse Joy",
+    "mod": "Enfermeira Joy"
   },
   "entity.pokeverie.nurse_joy_kitakami": {
-    "en": "Nurse Joy"
+    "en": "Nurse Joy",
+    "mod": "Enfermeira Joy"
   },
   "entity.pokeverie.pierre_cashon": {
     "en": "The French God of Gamblers: Pierre Cashon"
   },
   "entity.pokeverie.prof_assistant": {
-    "en": "Professor P1nero's Assistant"
+    "en": "Professor P1nero's Assistant",
+    "mod": "Assistente do Professor P1nero"
   },
   "entity.pokeverie.prof_jingli": {
     "en": "Prof. Crystal"
@@ -12472,16 +12495,19 @@
     "en": "Yoyo"
   },
   "gui.pokeverie.adventure_quest_received.open": {
-    "en": "Press [%s] to view"
+    "en": "Press [%s] to view",
+    "mod": "Pressione [%s] para ver"
   },
   "gui.pokeverie.adventure_quest_received.summary": {
-    "en": "Quest Summary"
+    "en": "Quest Summary",
+    "mod": "Resumo da missão"
   },
   "gui.pokeverie.adventure_quest_received.system": {
     "en": "ARC QUEST // ADVENTURE"
   },
   "gui.pokeverie.adventure_quest_received.title": {
-    "en": "New Quest: %s"
+    "en": "New Quest: %s",
+    "mod": "Nova missão: %s"
   },
   "gui.pokeverie.arcade_collateral.balance": {
     "en": "Coins: %s"
@@ -12946,7 +12972,8 @@
     "en": "Pokémon level cap unlocked from Lv.%s to Lv.%s"
   },
   "gui.pokeverie.level_cap_unlocked.title": {
-    "en": "Level Cap Increased"
+    "en": "Level Cap Increased",
+    "mod": "Limite de nível aumentado"
   },
   "gui.pokeverie.move_tutor.balance": {
     "en": "Balance  %s Poké Dollars"
@@ -13003,10 +13030,12 @@
     "en": "Teach %s · %s"
   },
   "gui.pokeverie.new_game_plus.start": {
-    "en": "New Game Plus"
+    "en": "New Game Plus",
+    "mod": "Novo Jogo+"
   },
   "gui.pokeverie.none": {
-    "en": "None"
+    "en": "None",
+    "mod": "Nenhum"
   },
   "gui.pokeverie.pause.credits.arcquest_author": {
     "en": "ArcQuest author:"
@@ -13069,13 +13098,16 @@
     "en": "[Click to Join]"
   },
   "gui.pokeverie.pause.more_packs": {
-    "en": "More of my modpacks"
+    "en": "More of my modpacks",
+    "mod": "Mais modpacks meus"
   },
   "gui.pokeverie.pause.pack_route_1": {
-    "en": "Route 1"
+    "en": "Route 1",
+    "mod": "Link 1"
   },
   "gui.pokeverie.pause.pack_route_2": {
-    "en": "Route 2"
+    "en": "Route 2",
+    "mod": "Link 2"
   },
   "gui.pokeverie.pause.qq_group": {
     "en": "QQ Group:"
@@ -13084,19 +13116,23 @@
     "en": "Connecting to Union Room..."
   },
   "gui.pokeverie.waystones.gyms": {
-    "en": "Hall of Trials"
+    "en": "Hall of Trials",
+    "mod": "Salão das Provações"
   },
   "gui.pokeverie.waystones.lapilaz_city": {
     "en": "Lapilaz City"
   },
   "gui.pokeverie.waystones.personal_dimension": {
-    "en": "Personal Dimension"
+    "en": "Personal Dimension",
+    "mod": "Dimensão pessoal"
   },
   "gui.pokeverie.waystones.research_institute": {
-    "en": "Research Institute"
+    "en": "Research Institute",
+    "mod": "Instituto de pesquisa"
   },
   "gui.pokeverie.waystones.respawn_point": {
-    "en": "Return to Spawn"
+    "en": "Return to Spawn",
+    "mod": "Voltar ao ponto inicial"
   },
   "gui.pokeverie.wonder_trade.connecting": {
     "en": "Connecting to Wonder Trade..."
@@ -13300,7 +13336,8 @@
     "en": "Training and Growth"
   },
   "guide.pokeverie.catalog.group.ultra_dimension": {
-    "en": "Ultra Wormholes"
+    "en": "Ultra Wormholes",
+    "mod": "Ultrafendas"
   },
   "guide.pokeverie.catalog.group.underground_items": {
     "en": "Underground Treasures"
@@ -13684,7 +13721,8 @@
     "en": "Key Stones, Mega Stones, and Mega Evolution"
   },
   "guide.pokeverie.mega_showdown.mega_evolution.title": {
-    "en": "Mega Evolution"
+    "en": "Mega Evolution",
+    "mod": "Megaevolução"
   },
   "guide.pokeverie.mega_showdown.mega_stone_detail.body": {
     "en": "Give %s to its matching Pokemon to hold, and equip a Key Stone Mega accessory on the Trainer. In battle, enable Mega Evolution before choosing the move for that turn. If out-of-battle Mega Evolution is enabled, you may also sneak-use the sent-out partner and choose Mega Evolution.\n\nThe stone must match both the Pokemon and the intended form. A Pokemon with several Mega forms needs the stone for the specific form you want."
@@ -13765,7 +13803,8 @@
     "en": "Tera Orbs, Tera Shards, and Tera Types"
   },
   "guide.pokeverie.mega_showdown.terastallization.title": {
-    "en": "Terastallization"
+    "en": "Terastallization",
+    "mod": "Terastalização"
   },
   "guide.pokeverie.mega_showdown.type_item_forms.summary": {
     "en": "Use Plates, Memories, and Drives to change specific Pokemon"
@@ -13807,79 +13846,188 @@
     "en": "Z-Rings, Z-Crystals, and signature Z-Moves"
   },
   "guide.pokeverie.mega_showdown.z_moves.title": {
-    "en": "Z-Moves"
+    "en": "Z-Moves",
+    "mod": "Movimentos Z"
   },
   "guide.pokeverie.mega_showdown.z_moves.type_crystals": {
     "en": "[Type Z-Crystals]\nThe standard crystals cover all eighteen types. A Pokémon can convert a known move when the held crystal matches that move's type. Blank-Z is crafted into the individual type crystals."
   },
+  "item.badgebox.badgesbox": {
+    "en": "Badge Box"
+  },
+  "item.badgebox.fire_badge": {
+    "en": "Ember Badge"
+  },
+  "item.badgebox.ghost_badge": {
+    "en": "Ghost Badge"
+  },
+  "item.badgebox.grass_badge": {
+    "en": "Grass Badge"
+  },
+  "item.badgebox.ice_badge": {
+    "en": "Ice Badge"
+  },
+  "item.badgebox.rock_badge": {
+    "en": "Rock Badge"
+  },
+  "item.pokeverie.battle_leek": {
+    "en": "Leek"
+  },
+  "item.pokeverie.broken_teal_mask": {
+    "en": "Broken Teal Mask"
+  },
+  "item.pokeverie.cloud_app_sd_card": {
+    "en": "SD Card with Cloud App"
+  },
   "item.pokeverie.cloud_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
+  },
+  "item.pokeverie.crystal_pool_fragment": {
+    "en": "Crystal Pool Fragment"
+  },
+  "item.pokeverie.fishing_navigator_app_sd_card": {
+    "en": "SD Card with Fishing Navigator App"
   },
   "item.pokeverie.fishing_navigator_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
   },
+  "item.pokeverie.floette_legend": {
+    "en": "The Legend of Floette"
+  },
   "item.pokeverie.floette_legend.tooltip": {
     "en": "Use to read the story of Floette and the man."
+  },
+  "item.pokeverie.fresh_water": {
+    "en": "Fresh Water"
   },
   "item.pokeverie.fresh_water.description": {
     "en": "Mineral-rich water that restores 30 HP to one Pokémon."
   },
+  "item.pokeverie.half_love_ball": {
+    "en": "Half Love Ball"
+  },
   "item.pokeverie.half_love_ball.description": {
     "en": "A gift from Yoyo after defeating Ditto. Keep it safe!"
+  },
+  "item.pokeverie.healing_app_sd_card": {
+    "en": "SD Card with Healing App"
   },
   "item.pokeverie.healing_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
   },
+  "item.pokeverie.kitakami_orb": {
+    "en": "Eerily Glowing Purple Orb"
+  },
   "item.pokeverie.kitakami_orb.tooltip": {
     "en": "Use while sneaking to enter Kitakami; use there to return beneath the cherry tree."
+  },
+  "item.pokeverie.letter_to_doctor": {
+    "en": "Letter for Professor P1nero"
   },
   "item.pokeverie.letter_to_doctor.description": {
     "en": "The letter Mom asked me to deliver to Professor P1nero"
   },
+  "item.pokeverie.love_ball": {
+    "en": "Love Ball"
+  },
   "item.pokeverie.love_ball.description": {
     "en": "A special Poké Ball carrying heartfelt affection"
+  },
+  "item.pokeverie.mine_chat_app_sd_card": {
+    "en": "SD Card with MineChat App"
   },
   "item.pokeverie.mine_chat_app_sd_card.description": {
     "en": "A backup MineChat installer; every smartphone already includes this app."
   },
+  "item.pokeverie.mythical_pecha_berry": {
+    "en": "Mythical Pecha Berry"
+  },
   "item.pokeverie.mythical_pecha_berry.tooltip": {
     "en": "Use to read the story of Pecharunt."
+  },
+  "item.pokeverie.nature_compass_app_sd_card": {
+    "en": "SD Card with Nature's Compass App"
   },
   "item.pokeverie.nature_compass_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
   },
+  "item.pokeverie.npc_sitting_coordinate_rod": {
+    "en": "Sitting NPC Coordinate Rod"
+  },
   "item.pokeverie.npc_sitting_coordinate_rod.description": {
     "en": "Right-click a block to record its coordinates. Hold Shift while right-clicking to delete the point."
+  },
+  "item.pokeverie.npc_standing_coordinate_rod": {
+    "en": "Standing NPC Coordinate Rod"
   },
   "item.pokeverie.npc_standing_coordinate_rod.description": {
     "en": "Right-click a block to record its coordinates. Hold Shift while right-clicking to delete the point."
   },
+  "item.pokeverie.npc_wandering_coordinate_rod": {
+    "en": "Wandering NPC Coordinate Rod"
+  },
   "item.pokeverie.npc_wandering_coordinate_rod.description": {
     "en": "Right-click a block to record its coordinates. Hold Shift while right-clicking to delete the point."
+  },
+  "item.pokeverie.pc_app_sd_card": {
+    "en": "SD Card with PC App"
   },
   "item.pokeverie.pc_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
   },
+  "item.pokeverie.pokedex_app_sd_card": {
+    "en": "SD Card with Pokédex App"
+  },
   "item.pokeverie.pokedex_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
+  },
+  "item.pokeverie.pokemon_tracker_app_sd_card": {
+    "en": "SD Card with Pokémon Tracker App"
   },
   "item.pokeverie.pokemon_tracker_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
   },
+  "item.pokeverie.repaired_teal_mask": {
+    "en": "Repaired Teal Mask"
+  },
+  "item.pokeverie.rock_gym_divine_pickaxe": {
+    "en": "My Divine Pickaxe"
+  },
+  "item.pokeverie.scale_sample": {
+    "en": "Bottle of Scales"
+  },
+  "item.pokeverie.sd_card": {
+    "en": "SD Card"
+  },
   "item.pokeverie.sd_card.description": {
     "en": "A portable memory card used to store important data"
+  },
+  "item.pokeverie.structure_compass_app_sd_card": {
+    "en": "SD Card with Explorer's Compass App"
   },
   "item.pokeverie.structure_compass_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
   },
+  "item.pokeverie.trainer_association_package": {
+    "en": "Trainer Association Package"
+  },
   "item.pokeverie.trainer_association_package.description": {
     "en": "A daily commission package to be delivered directly to its recipient"
+  },
+  "item.pokeverie.waystone_app_sd_card": {
+    "en": "SD Card with Waystone App"
   },
   "item.pokeverie.waystone_app_sd_card.description": {
     "en": "Can be used at the Lapilaz City phone shop to upgrade your smartphone and unlock the corresponding app."
   },
+  "item.pokeverie.wishing_star_clue_note": {
+    "en": "Wishing Star Clue Note"
+  },
   "item.pokeverie.wishing_star_clue_note.description": {
     "en": "A clue from the Electric-type Gym Leader marking the Wishing Weald."
+  },
+  "itemGroup.pokeverie": {
+    "en": "Pokéverie Core"
   },
   "legendary.pokeverie.arceus.name": {
     "en": "Arceus"
@@ -13999,7 +14147,8 @@
     "en": "Latios"
   },
   "legendary.pokeverie.loyal_three.name": {
-    "en": "Loyal Three"
+    "en": "Loyal Three",
+    "mod": "Trio Leal"
   },
   "legendary.pokeverie.lugia.name": {
     "en": "Lugia"
@@ -14212,13 +14361,15 @@
     "en": "Battle Tower Staff"
   },
   "marker.pokeverie.campfire_cooking.19be8c8038a1": {
-    "en": "Professor P1nero's Assistant"
+    "en": "Professor P1nero's Assistant",
+    "mod": "Assistente do Professor P1nero"
   },
   "marker.pokeverie.campfire_cooking.db3b34d7268c": {
     "en": "Campfire Pot"
   },
   "marker.pokeverie.chapter1.17c17fb37dcf": {
-    "en": "Nurse Joy"
+    "en": "Nurse Joy",
+    "mod": "Enfermeira Joy"
   },
   "marker.pokeverie.chapter1.4764f20550ca": {
     "en": "Yoyo"
@@ -14386,7 +14537,8 @@
     "en": "Ultra Beast"
   },
   "marker.pokeverie.first_badge.17c17fb37dcf": {
-    "en": "Nurse Joy"
+    "en": "Nurse Joy",
+    "mod": "Enfermeira Joy"
   },
   "marker.pokeverie.fishing.aca1aa9dee70": {
     "en": "Fishing Assistant"
@@ -14560,7 +14712,8 @@
     "en": "Terra Cave"
   },
   "marker.pokeverie.nurse_request.17c17fb37dcf": {
-    "en": "Nurse Joy"
+    "en": "Nurse Joy",
+    "mod": "Enfermeira Joy"
   },
   "marker.pokeverie.pasture.59ed39bc3e3a": {
     "en": "Pokémon Day Care Clerk"
@@ -15400,19 +15553,24 @@
     "en": "The battle with Yoyo cannot start right now."
   },
   "pokeverie.quest_group.adventure_quests": {
-    "en": "Adventure Quests"
+    "en": "Adventure Quests",
+    "mod": "Missões de aventura"
   },
   "pokeverie.quest_group.champion_road": {
-    "en": "Champion's Road"
+    "en": "Champion's Road",
+    "mod": "Caminho do Campeão"
   },
   "pokeverie.quest_group.daily_commissions": {
-    "en": "Daily Commissions"
+    "en": "Daily Commissions",
+    "mod": "Tarefas diárias"
   },
   "pokeverie.quest_group.growth_quests": {
-    "en": "Growth Milestones"
+    "en": "Growth Milestones",
+    "mod": "Marcos de progresso"
   },
   "pokeverie.quest_group.legendary_path": {
-    "en": "Path of Legends"
+    "en": "Path of Legends",
+    "mod": "Caminho das Lendas"
   },
   "quest.pokeverie.archaeology.1b87a966d14c": {
     "en": "Use the structure compass to search and enter mega_showdown:archaeological_site archaeological site, sift suspicious sand and gravel, and look for Dark Sparkling Stone or Light Sparkling Stone."
@@ -19621,7 +19779,8 @@
     "en": "Leave the personal dimension and return to the inn"
   },
   "quest.pokeverie.personal_dimension.title": {
-    "en": "Personal Dimension"
+    "en": "Personal Dimension",
+    "mod": "Dimensão pessoal"
   },
   "quest.pokeverie.personal_dimension.wyrms.description": {
     "en": "Ask the Wyrm's Rest receptionist about the Trainer Association's accommodation benefit."
@@ -20596,10 +20755,12 @@
     "en": "Injured Miraidon or Koraidon × 1"
   },
   "reward.pokeverie.tm.rocksmash": {
-    "en": "TM: Rock Smash ×1"
+    "en": "TM: Rock Smash ×1",
+    "mod": "TM: Esmagamento de Pedras ×1"
   },
   "reward.pokeverie.tm.terablast": {
-    "en": "TM: Tera Blast ×1"
+    "en": "TM: Tera Blast ×1",
+    "mod": "TM: Explosão Tera ×1"
   },
   "structure.pokeverie.ilex_shrine": {
     "en": "Ilex Shrine"
@@ -20611,25 +20772,32 @@
     "en": "Discord\nQQ Group: 487953742"
   },
   "title.pokeverie.exit_game": {
-    "en": "Exit Game"
+    "en": "Exit Game",
+    "mod": "Sair do jogo"
   },
   "title.pokeverie.language": {
-    "en": "Language"
+    "en": "Language",
+    "mod": "Idioma"
   },
   "title.pokeverie.mod_management": {
-    "en": "Mod Management"
+    "en": "Mod Management",
+    "mod": "Gerenciar mods"
   },
   "title.pokeverie.multiplayer": {
-    "en": "Multiplayer"
+    "en": "Multiplayer",
+    "mod": "Multijogador"
   },
   "title.pokeverie.settings": {
-    "en": "Settings"
+    "en": "Settings",
+    "mod": "Configurações"
   },
   "title.pokeverie.start_game": {
-    "en": "Start Game"
+    "en": "Start Game",
+    "mod": "Iniciar jogo"
   },
   "travelerstitles.pokeverie.gyms_dim": {
-    "en": "Hall of Trials"
+    "en": "Hall of Trials",
+    "mod": "Salão das Provações"
   },
   "travelerstitles.pokeverie.kitakami_dim": {
     "en": "Kitakami"
@@ -20638,7 +20806,8 @@
     "en": "Lapilaz City"
   },
   "travelerstitles.pokeverie.research_institute": {
-    "en": "Professor P1nero's Research Institute"
+    "en": "Professor P1nero's Research Institute",
+    "mod": "Instituto do Professor P1nero"
   },
   "waypoint.pokeverie.lapilaz.arcade": {
     "en": "Neon Arcade"
@@ -20677,7 +20846,8 @@
     "en": "Nether Portal"
   },
   "waypoint.pokeverie.lapilaz.pokemon_center": {
-    "en": "Pokémon Center"
+    "en": "Pokémon Center",
+    "mod": "Centro Pokémon"
   },
   "waypoint.pokeverie.lapilaz.pokemon_food_shop": {
     "en": "Berry Snack Shop"
@@ -20698,7 +20868,8 @@
     "en": "Trainer's Flavor Restaurant"
   },
   "waystones.groups.dimension.pokeverie.gyms_dim": {
-    "en": "Hall of Trials"
+    "en": "Hall of Trials",
+    "mod": "Salão das Provações"
   },
   "waystones.groups.dimension.pokeverie.kitakami_dim": {
     "en": "Kitakami"
@@ -20707,7 +20878,8 @@
     "en": "Lapilaz City"
   },
   "waystones.groups.dimension.pokeverie.research_institute": {
-    "en": "Professor P1nero's Research Institute"
+    "en": "Professor P1nero's Research Institute",
+    "mod": "Instituto do Professor P1nero"
   },
   "waystones.pokeverie.gym.dark": {
     "en": "Dark Gym"
@@ -20761,10 +20933,12 @@
     "en": "Mystery Shop"
   },
   "waystones.pokeverie.lapilaz.pokemon_center": {
-    "en": "Pokémon Center"
+    "en": "Pokémon Center",
+    "mod": "Centro Pokémon"
   },
   "waystones.pokeverie.research_institute": {
-    "en": "Professor P1nero's Research Institute"
+    "en": "Professor P1nero's Research Institute",
+    "mod": "Instituto do Professor P1nero"
   },
   "pokeverie.ezactions.berry_pouch.title": {
     "en": "Open Equipped Berry Pouch"

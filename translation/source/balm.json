@@ -1,0 +1,14 @@
+{
+  "disconnect.balm.mod_missing_on_server": {
+    "en": "The server does not have %s installed. Please remove the mod from your game or install it on the server as well.",
+    "mod": "O servidor não possui o %s instalado. Por favor, remova o mod do seu jogo ou instale-o no servidor também."
+  },
+  "disconnect.balm.mod_missing_on_client": {
+    "en": "You do not have %s installed. Please install %s version %s to play on this server.",
+    "mod": "Você não possui o %s instalado. Por favor, instale o %s versão %s para jogar neste servidor."
+  },
+  "disconnect.balm.mod_version_mismatch": {
+    "en": "Version mismatch for %s. The server expects version %s, but you currently have %s installed. Please install the correct version.",
+    "mod": "Incompatibilidade de versão para %s. O servidor espera a versão %s, mas você tem a versão %s instalada atualmente. Por favor, instale a versão correta."
+  }
+}

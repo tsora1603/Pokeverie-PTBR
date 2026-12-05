@@ -1,0 +1,1028 @@
+{
+  "travelerstitles.commands.biometitle.invalid": {
+    "en": "\"%s\" does not seem to be a valid biome"
+  },
+  "travelerstitles.commands.biometitle.notfound": {
+    "en": "No title found for biome \"%s\""
+  },
+  "travelerstitles.minecraft.overworld.color": {
+    "en": "ffffff"
+  },
+  "travelerstitles.minecraft.overworld": {
+    "en": "Overworld"
+  },
+  "travelerstitles.minecraft.the_nether": {
+    "en": "The Nether"
+  },
+  "travelerstitles.minecraft.the_end.color": {
+    "en": "4f219e"
+  },
+  "travelerstitles.minecraft.the_end": {
+    "en": "The End"
+  },
+  "travelerstitles.aether.the_aether.color": {
+    "en": "dde9f4"
+  },
+  "travelerstitles.aether.the_aether": {
+    "en": "The Aether"
+  },
+  "travelerstitles.atlantis.atlantis": {
+    "en": "Atlantis"
+  },
+  "travelerstitles.atum.atum.color": {
+    "en": "8c6b07"
+  },
+  "travelerstitles.atum.atum": {
+    "en": "Atum"
+  },
+  "travelerstitles.backrooms.level_0.color": {
+    "en": "e0dc44"
+  },
+  "travelerstitles.backrooms.level_0": {
+    "en": "Level 0"
+  },
+  "travelerstitles.backrooms.level_1": {
+    "en": "Level 1"
+  },
+  "travelerstitles.backrooms.level_2.color": {
+    "en": "686c5e"
+  },
+  "travelerstitles.backrooms.level_2": {
+    "en": "Level 2"
+  },
+  "travelerstitles.backrooms.level_33.color": {
+    "en": "cdd0c0"
+  },
+  "travelerstitles.backrooms.level_33": {
+    "en": "Level 33"
+  },
+  "travelerstitles.backrooms.level_7.color": {
+    "en": "8f9e9d"
+  },
+  "travelerstitles.backrooms.level_7": {
+    "en": "Level 7"
+  },
+  "travelerstitles.backrooms.level_94.color": {
+    "en": "00ccff"
+  },
+  "travelerstitles.backrooms.level_94": {
+    "en": "Level 94"
+  },
+  "travelerstitles.blue_skies.everbright.color": {
+    "en": "006fb0"
+  },
+  "travelerstitles.blue_skies.everbright": {
+    "en": "Everbright"
+  },
+  "travelerstitles.blue_skies.everdawn.color": {
+    "en": "db6e2a"
+  },
+  "travelerstitles.blue_skies.everdawn": {
+    "en": "Everdawn"
+  },
+  "travelerstitles.bracken.dormis.color": {
+    "en": "b4684d"
+  },
+  "travelerstitles.bracken.dormis": {
+    "en": "Dormis"
+  },
+  "travelerstitles.bracken.glacium.color": {
+    "en": "779ec4"
+  },
+  "travelerstitles.bracken.glacium": {
+    "en": "Glacium"
+  },
+  "travelerstitles.bracken.omnidrome.color": {
+    "en": "00aa00"
+  },
+  "travelerstitles.bracken.omnidrome": {
+    "en": "Omnidrome"
+  },
+  "travelerstitles.bracken.panacea.color": {
+    "en": "5da130"
+  },
+  "travelerstitles.bracken.panacea": {
+    "en": "Panacea"
+  },
+  "travelerstitles.bracken.pax.color": {
+    "en": "fffafa"
+  },
+  "travelerstitles.bracken.pax": {
+    "en": "Pax"
+  },
+  "travelerstitles.bracken.sanctum.color": {
+    "en": "c6c3b5"
+  },
+  "travelerstitles.bracken.sanctum": {
+    "en": "Sanctum"
+  },
+  "travelerstitles.bracken.the_brine.color": {
+    "en": "008db9"
+  },
+  "travelerstitles.bracken.the_brine": {
+    "en": "Brine"
+  },
+  "travelerstitles.bracken.the_faewild.color": {
+    "en": "4e518b"
+  },
+  "travelerstitles.bracken.the_faewild": {
+    "en": "Faewild"
+  },
+  "travelerstitles.bracken.the_underdark.color": {
+    "en": "373e41"
+  },
+  "travelerstitles.bracken.the_underdark": {
+    "en": "Underdark"
+  },
+  "travelerstitles.bracken.varskspace": {
+    "en": "Varskpace"
+  },
+  "travelerstitles.bracken.void": {
+    "en": "Void"
+  },
+  "travelerstitles.bro.saturated.color": {
+    "en": "007f3a"
+  },
+  "travelerstitles.bro.saturated": {
+    "en": "Saturated"
+  },
+  "travelerstitles.bro.void": {
+    "en": "Null"
+  },
+  "travelerstitles.ceilands.the_ceilands.color": {
+    "en": "4d8fac"
+  },
+  "travelerstitles.ceilands.the_ceilands": {
+    "en": "The Ceilands"
+  },
+  "travelerstitles.deeperdarker.otherside": {
+    "en": "Otherside"
+  },
+  "travelerstitles.edenring.edenring.color": {
+    "en": "61c3cb"
+  },
+  "travelerstitles.edenring.edenring": {
+    "en": "Eden Ring"
+  },
+  "travelerstitles.eternal_starlight.starlight.color": {
+    "en": "4664a5"
+  },
+  "travelerstitles.eternal_starlight.starlight": {
+    "en": "Eternal Starlight"
+  },
+  "travelerstitles.graveyard.past.color": {
+    "en": "e3dac9"
+  },
+  "travelerstitles.graveyard.past": {
+    "en": "Past"
+  },
+  "travelerstitles.lightwoods.lightwoods.color": {
+    "en": "002d04"
+  },
+  "travelerstitles.lightwoods.lightwoods": {
+    "en": "Lightwoods"
+  },
+  "travelerstitles.limbo.limbo_dim": {
+    "en": "Limbo"
+  },
+  "travelerstitles.lobby.fishing_dimension.color": {
+    "en": "085c60"
+  },
+  "travelerstitles.lobby.fishing_dimension": {
+    "en": "Fishing Dimension"
+  },
+  "travelerstitles.lobby.gaming_dimension.color": {
+    "en": "3299cc"
+  },
+  "travelerstitles.lobby.gaming_dimension": {
+    "en": "Gaming Dimension"
+  },
+  "travelerstitles.lobby.lobby_dimension.color": {
+    "en": "a780b2"
+  },
+  "travelerstitles.lobby.lobby_dimension": {
+    "en": "Lobby"
+  },
+  "travelerstitles.lobby.mining_dimension.color": {
+    "en": "373e41"
+  },
+  "travelerstitles.lobby.mining_dimension": {
+    "en": "Mining Dimension"
+  },
+  "travelerstitles.lobby.void_dimension": {
+    "en": "Void Dimension"
+  },
+  "travelerstitles.lostcities.lostcity.color": {
+    "en": "686c5e"
+  },
+  "travelerstitles.lostcities.lostcity": {
+    "en": "Lost Cities"
+  },
+  "travelerstitles.man.halucination": {
+    "en": "Hallucination"
+  },
+  "travelerstitles.minecells.insufferable_crypt.color": {
+    "en": "db2114"
+  },
+  "travelerstitles.minecells.insufferable_crypt": {
+    "en": "Insufferable Crypt"
+  },
+  "travelerstitles.minecells.prison.color": {
+    "en": "db2114"
+  },
+  "travelerstitles.minecells.prison": {
+    "en": "Prisoners' Quarters"
+  },
+  "travelerstitles.mining_dimension.mining": {
+    "en": "Mining Dimension"
+  },
+  "travelerstitles.the_aether.the_aether.color": {
+    "en": "dde9f4"
+  },
+  "travelerstitles.the_aether.the_aether": {
+    "en": "The Aether"
+  },
+  "travelerstitles.the_afterdark.afterdark": {
+    "en": "Afterdark"
+  },
+  "travelerstitles.the_afterlight.the_afterlight.color": {
+    "en": "0fd3d6"
+  },
+  "travelerstitles.the_afterlight.the_afterlight": {
+    "en": "The Afterlight"
+  },
+  "travelerstitles.the_bumblezone.the_bumblezone.color": {
+    "en": "d1bd0d"
+  },
+  "travelerstitles.the_bumblezone.the_bumblezone": {
+    "en": "The Bumblezone"
+  },
+  "travelerstitles.truebackrooms.level_0.color": {
+    "en": "e0dc44"
+  },
+  "travelerstitles.truebackrooms.level_0": {
+    "en": "Level 0"
+  },
+  "travelerstitles.truebackrooms.level_1": {
+    "en": "Level 1"
+  },
+  "travelerstitles.truebackrooms.level_2.color": {
+    "en": "686c5e"
+  },
+  "travelerstitles.truebackrooms.level_2": {
+    "en": "Level 2"
+  },
+  "travelerstitles.twilightforest.twilight_forest.color": {
+    "en": "80119c"
+  },
+  "travelerstitles.twilightforest.twilight_forest": {
+    "en": "Twilight Forest"
+  },
+  "travelerstitles.twilightforest.twilightforest.color": {
+    "en": "80119c"
+  },
+  "travelerstitles.twilightforest.twilightforest": {
+    "en": "Twilight Forest"
+  },
+  "travelerstitles.undergarden.undergarden": {
+    "en": "The Undergarden"
+  },
+  "travelerstitles.voidscape.void": {
+    "en": "Voidscape"
+  },
+  "travelerstitles.voidz.void.color": {
+    "en": "29135b"
+  },
+  "travelerstitles.voidz.void": {
+    "en": "Void"
+  },
+  "travelerstitles.me.middle_earth": {
+    "en": "Middle-earth"
+  },
+  "travelerstitles.me.middle_earth.color": {
+    "en": "dfb887"
+  },
+  "biome.terralith.alpha_islands_winter": {
+    "en": "Winter Alpha Islands"
+  },
+  "biome.terralith.alpha_islands": {
+    "en": "Alpha Islands"
+  },
+  "biome.terralith.alpine_grove": {
+    "en": "Alpine Grove"
+  },
+  "biome.terralith.alpine_highlands": {
+    "en": "Alpine Highlands"
+  },
+  "biome.terralith.amethyst_canyon": {
+    "en": "Amethyst Canyon"
+  },
+  "biome.terralith.amethyst_rainforest": {
+    "en": "Amethyst Rainforest"
+  },
+  "biome.terralith.ancient_sands": {
+    "en": "Ancient Sands"
+  },
+  "biome.terralith.arid_highlands": {
+    "en": "Arid Highlands"
+  },
+  "biome.terralith.ashen_savanna": {
+    "en": "Ashen Savanna"
+  },
+  "biome.terralith.basalt_cliffs": {
+    "en": "Basalt Cliffs"
+  },
+  "biome.terralith.birch_taiga": {
+    "en": "Birch Taiga"
+  },
+  "biome.terralith.blooming_plateau": {
+    "en": "Blooming Plateau"
+  },
+  "biome.terralith.blooming_valley": {
+    "en": "Blooming Valley"
+  },
+  "biome.terralith.brushland": {
+    "en": "Brushland"
+  },
+  "biome.terralith.bryce_canyon": {
+    "en": "Bryce Canyon"
+  },
+  "biome.terralith.caldera": {
+    "en": "Caldera"
+  },
+  "biome.terralith.cloud_forest": {
+    "en": "Cloud Forest"
+  },
+  "biome.terralith.cold_shrubland": {
+    "en": "Cold Shrubland"
+  },
+  "biome.terralith.deep_warm_ocean": {
+    "en": "Deep Warm Ocean"
+  },
+  "biome.terralith.desert_canyon": {
+    "en": "Desert Canyon"
+  },
+  "biome.terralith.desert_oasis": {
+    "en": "Desert Oasis"
+  },
+  "biome.terralith.desert_spires": {
+    "en": "Desert Spires"
+  },
+  "biome.terralith.emerald_peaks": {
+    "en": "Emerald Peaks"
+  },
+  "biome.terralith.forested_highlands": {
+    "en": "Forested Highlands"
+  },
+  "biome.terralith.fractured_savanna": {
+    "en": "Fractured Savanna"
+  },
+  "biome.terralith.frozen_cliffs": {
+    "en": "Frozen Cliffs"
+  },
+  "biome.terralith.glacial_chasm": {
+    "en": "Glacial Chasm"
+  },
+  "biome.terralith.granite_cliffs": {
+    "en": "Granite Cliffs"
+  },
+  "biome.terralith.gravel_beach": {
+    "en": "Gravel Beach"
+  },
+  "biome.terralith.gravel_desert": {
+    "en": "Gravel Desert"
+  },
+  "biome.terralith.haze_mountain": {
+    "en": "Haze Mountain"
+  },
+  "biome.terralith.highlands": {
+    "en": "Highlands"
+  },
+  "biome.terralith.hot_shrubland": {
+    "en": "Hot Shrubland"
+  },
+  "biome.terralith.ice_marsh": {
+    "en": "Ice Marsh"
+  },
+  "biome.terralith.jungle_mountains": {
+    "en": "Jungle Mountains"
+  },
+  "biome.terralith.lavender_forest": {
+    "en": "Lavender Forest"
+  },
+  "biome.terralith.lavender_valley": {
+    "en": "Lavender Valley"
+  },
+  "biome.terralith.lush_desert": {
+    "en": "Lush Desert"
+  },
+  "biome.terralith.lush_valley": {
+    "en": "Lush Valley"
+  },
+  "biome.terralith.mirage_isles": {
+    "en": "Mirage Isles"
+  },
+  "biome.terralith.moonlight_grove": {
+    "en": "Moonlight Grove"
+  },
+  "biome.terralith.moonlight_valley": {
+    "en": "Moonlight Valley"
+  },
+  "biome.terralith.mountain_steppe": {
+    "en": "Mountain Steppe"
+  },
+  "biome.terralith.orchid_swamp": {
+    "en": "Orchid Swamp"
+  },
+  "biome.terralith.painted_mountains": {
+    "en": "Painted Mountains"
+  },
+  "biome.terralith.red_oasis": {
+    "en": "Red Oasis"
+  },
+  "biome.terralith.rocky_jungle": {
+    "en": "Rocky Jungle"
+  },
+  "biome.terralith.rocky_mountains": {
+    "en": "Rocky Mountains"
+  },
+  "biome.terralith.rocky_shrubland": {
+    "en": "Rocky Shrubland"
+  },
+  "biome.terralith.sakura_grove": {
+    "en": "Sakura Grove"
+  },
+  "biome.terralith.sakura_valley": {
+    "en": "Sakura Valley"
+  },
+  "biome.terralith.sandstone_valley": {
+    "en": "Sandstone Valley"
+  },
+  "biome.terralith.savanna_badlands": {
+    "en": "Savanna Badlands"
+  },
+  "biome.terralith.savanna_slopes": {
+    "en": "Savanna Slopes"
+  },
+  "biome.terralith.scarlet_mountains": {
+    "en": "Scarlet Mountains"
+  },
+  "biome.terralith.shield_clearing": {
+    "en": "Shield Clearing"
+  },
+  "biome.terralith.shield": {
+    "en": "Shield"
+  },
+  "biome.terralith.shrubland": {
+    "en": "Shrubland"
+  },
+  "biome.terralith.siberian_grove": {
+    "en": "Siberian Grove"
+  },
+  "biome.terralith.siberian_taiga": {
+    "en": "Siberian Taiga"
+  },
+  "biome.terralith.skylands_autumn": {
+    "en": "Autumn Skylands"
+  },
+  "biome.terralith.skylands_spring": {
+    "en": "Spring Skylands"
+  },
+  "biome.terralith.skylands_summer": {
+    "en": "Summer Skylands"
+  },
+  "biome.terralith.skylands_winter": {
+    "en": "Winter Skylands"
+  },
+  "biome.terralith.skylands": {
+    "en": "Skylands"
+  },
+  "biome.terralith.snowy_badlands": {
+    "en": "Snowy Badlands"
+  },
+  "biome.terralith.snowy_cherry_grove": {
+    "en": "Snowy Cherry Grove"
+  },
+  "biome.terralith.snowy_maple_forest": {
+    "en": "Snowy Maple Forest"
+  },
+  "biome.terralith.snowy_shield": {
+    "en": "Snowy Shield"
+  },
+  "biome.terralith.steppe": {
+    "en": "Steppe"
+  },
+  "biome.terralith.stony_spires": {
+    "en": "Stony Spires"
+  },
+  "biome.terralith.temperate_highlands": {
+    "en": "Temperate Highlands"
+  },
+  "biome.terralith.tropical_jungle": {
+    "en": "Tropical Jungle"
+  },
+  "biome.terralith.valley_clearing": {
+    "en": "Valley Clearing"
+  },
+  "biome.terralith.volcanic_crater": {
+    "en": "Volcanic Crater"
+  },
+  "biome.terralith.volcanic_peaks": {
+    "en": "Volcanic Peaks"
+  },
+  "biome.terralith.warm_river": {
+    "en": "Warm River"
+  },
+  "biome.terralith.warped_mesa": {
+    "en": "Warped Mesa"
+  },
+  "biome.terralith.white_cliffs": {
+    "en": "White Cliffs"
+  },
+  "biome.terralith.white_mesa": {
+    "en": "White Mesa"
+  },
+  "biome.terralith.windswept_spires": {
+    "en": "Windswept Spires"
+  },
+  "biome.terralith.wintry_forest": {
+    "en": "Wintry Forest"
+  },
+  "biome.terralith.wintry_lowlands": {
+    "en": "Wintry Lowlands"
+  },
+  "biome.terralith.yellowstone": {
+    "en": "Yellowstone"
+  },
+  "biome.terralith.yosemite_cliffs": {
+    "en": "Yosemite Cliffs"
+  },
+  "biome.terralith.yosemite_lowlands": {
+    "en": "Yosemite Lowlands"
+  },
+  "biome.terralith.cave/andesite_caves": {
+    "en": "Andesite Caves"
+  },
+  "biome.terralith.cave/crystal_caves": {
+    "en": "Crystal Caves"
+  },
+  "biome.terralith.cave/deep_caves": {
+    "en": "Deep Caves"
+  },
+  "biome.terralith.cave/desert_caves": {
+    "en": "Desert Caves"
+  },
+  "biome.terralith.cave/diorite_caves": {
+    "en": "Diorite Caves"
+  },
+  "biome.terralith.cave/frostfire_caves": {
+    "en": "Frostfire Caves"
+  },
+  "biome.terralith.cave/fungal_caves": {
+    "en": "Fungal Caves"
+  },
+  "biome.terralith.cave/granite_caves": {
+    "en": "Granite Caves"
+  },
+  "biome.terralith.cave/ice_caves": {
+    "en": "Ice Caves"
+  },
+  "biome.terralith.cave/infested_Caves": {
+    "en": "Infested Caves"
+  },
+  "biome.terralith.cave/mantle_caves": {
+    "en": "Mantle Caves"
+  },
+  "biome.terralith.cave/thermal_caves": {
+    "en": "Thermal Caves"
+  },
+  "biome.terralith.cave/tuff_caves": {
+    "en": "Tuff Caves"
+  },
+  "biome.terralith.cave/underground_jungle": {
+    "en": "Underground Jungle"
+  },
+  "biome.terralith.cave.andesite_caves": {
+    "en": "Andesite Caves"
+  },
+  "biome.terralith.cave.crystal_caves": {
+    "en": "Crystal Caves"
+  },
+  "biome.terralith.cave.deep_caves": {
+    "en": "Deep Caves"
+  },
+  "biome.terralith.cave.desert_caves": {
+    "en": "Desert Caves"
+  },
+  "biome.terralith.cave.diorite_caves": {
+    "en": "Diorite Caves"
+  },
+  "biome.terralith.cave.frostfire_caves": {
+    "en": "Frostfire Caves"
+  },
+  "biome.terralith.cave.fungal_caves": {
+    "en": "Fungal Caves"
+  },
+  "biome.terralith.cave.granite_caves": {
+    "en": "Granite Caves"
+  },
+  "biome.terralith.cave.ice_caves": {
+    "en": "Ice Caves"
+  },
+  "biome.terralith.cave.infested_caves": {
+    "en": "Infested Caves"
+  },
+  "biome.terralith.cave.mantle_caves": {
+    "en": "Mantle Caves"
+  },
+  "biome.terralith.cave.thermal_caves": {
+    "en": "Thermal Caves"
+  },
+  "biome.terralith.cave.tuff_caves": {
+    "en": "Tuff Caves"
+  },
+  "biome.terralith.cave.underground_jungle": {
+    "en": "Underground Jungle"
+  },
+  "biome.incendium.ash_barrens": {
+    "en": "Ash Barrens"
+  },
+  "biome.incendium.infernal_dunes": {
+    "en": "Infernal Dunes"
+  },
+  "biome.incendium.inverted_forest": {
+    "en": "Inverted Forest"
+  },
+  "biome.incendium.quartz_flats": {
+    "en": "Quartz Flats"
+  },
+  "biome.incendium.toxic_heap": {
+    "en": "Toxic Heap"
+  },
+  "biome.incendium.volcanic_deltas": {
+    "en": "Volcanic Deltas"
+  },
+  "biome.incendium.weeping_valley": {
+    "en": "Weeping Valley"
+  },
+  "biome.incendium.withered_forest": {
+    "en": "Withered Forest"
+  },
+  "biome.nullscape.crystal_peaks": {
+    "en": "Crystal Peaks"
+  },
+  "biome.nullscape.shadowlands": {
+    "en": "Shadowlands"
+  },
+  "biome.nullscape.void_barrens": {
+    "en": "Void Barrens"
+  },
+  "biome.bracken.dormis/bezerium": {
+    "en": "Bezerium"
+  },
+  "biome.bracken.dormis/golanium": {
+    "en": "Golanium"
+  },
+  "biome.bracken.dormis/hebronium": {
+    "en": "Hebronium"
+  },
+  "biome.bracken.dormis/kedeshium": {
+    "en": "Kedeshium"
+  },
+  "biome.bracken.dormis/ramothium": {
+    "en": "Ramothium"
+  },
+  "biome.bracken.dormis/shechemium": {
+    "en": "Shechemium"
+  },
+  "biome.bracken.glacium/arctic_knolls": {
+    "en": "Arctic Knolls"
+  },
+  "biome.bracken.glacium/boreal_frontier": {
+    "en": "Boreal Frontier"
+  },
+  "biome.bracken.glacium/destitute_garrison": {
+    "en": "Destitute Garrison"
+  },
+  "biome.bracken.glacium/fractured_wastes": {
+    "en": "Fractured Wastes"
+  },
+  "biome.bracken.glacium/gathheim": {
+    "en": "Gathheim"
+  },
+  "biome.bracken.glacium/glacial_mass": {
+    "en": "Glacial Mass"
+  },
+  "biome.bracken.glacium/invasive_forest": {
+    "en": "Invasive Forest"
+  },
+  "biome.bracken.omnidrome/archivistory": {
+    "en": "Archivistory"
+  },
+  "biome.bracken.omnidrome/fabricylum": {
+    "en": "Fabricylum"
+  },
+  "biome.bracken.omnidrome/infrapolis": {
+    "en": "Infrapolis"
+  },
+  "biome.bracken.omnidrome/malvergent_zone": {
+    "en": "Malvergent Zone"
+  },
+  "biome.bracken.omnidrome/stanterion": {
+    "en": "Stanterion"
+  },
+  "biome.bracken.panacea/bamboo_valley": {
+    "en": "Bamboo Valley"
+  },
+  "biome.bracken.panacea/condemned_taiga": {
+    "en": "Condemned Taiga"
+  },
+  "biome.bracken.panacea/creeper_dominion": {
+    "en": "Creeper Dominion"
+  },
+  "biome.bracken.panacea/crimson_organism": {
+    "en": "Crimson Organism"
+  },
+  "biome.bracken.panacea/honeybee_biome": {
+    "en": "Honeybee Biome"
+  },
+  "biome.bracken.panacea/horsetail_tropics": {
+    "en": "Horsetail Tropics"
+  },
+  "biome.bracken.panacea/hungering_jungle": {
+    "en": "Hungering Jungle"
+  },
+  "biome.bracken.panacea/polypore_plains": {
+    "en": "Polypore Plains"
+  },
+  "biome.bracken.panacea/quicksand_springs": {
+    "en": "Quicksand Springs"
+  },
+  "biome.bracken.panacea/ravenous_greenwood": {
+    "en": "Ravenous Greenwood"
+  },
+  "biome.bracken.panacea/sweltering_swamp": {
+    "en": "Sweltering Swamp"
+  },
+  "biome.bracken.panacea/wildflower_bog": {
+    "en": "Wildflower Bog"
+  },
+  "biome.bracken.pax/autumn_idyll": {
+    "en": "Autumn Idyll"
+  },
+  "biome.bracken.pax/cenotaph": {
+    "en": "Cenotaph"
+  },
+  "biome.bracken.pax/cloud_canopy": {
+    "en": "Cloud Canopy"
+  },
+  "biome.bracken.pax/grand_machair": {
+    "en": "Grand Machair"
+  },
+  "biome.bracken.pax/petal_grove": {
+    "en": "Petal Grove"
+  },
+  "biome.bracken.pax/sky_garden": {
+    "en": "Sky Garden"
+  },
+  "biome.bracken.sanctum/dark_soot_dunes": {
+    "en": "Dark Soot Dunes"
+  },
+  "biome.bracken.sanctum/no_mans_land": {
+    "en": "No Mans Land"
+  },
+  "biome.bracken.sanctum/rubblework_city": {
+    "en": "Rubblework City"
+  },
+  "biome.bracken.sanctum/toxic_playa": {
+    "en": "Toxic Playa"
+  },
+  "biome.bracken.sanctum/voidship_harbor": {
+    "en": "Voidship Harbor"
+  },
+  "biome.bracken.the_brine/blackwater_depths": {
+    "en": "Blackwater Depths"
+  },
+  "biome.bracken.the_brine/blossom_reef": {
+    "en": "Blossom Reef"
+  },
+  "biome.bracken.the_brine/dead_reef": {
+    "en": "Dead Reef"
+  },
+  "biome.bracken.the_brine/incursive_fungus": {
+    "en": "Incursive Fungus"
+  },
+  "biome.bracken.the_brine/indigo_median": {
+    "en": "Indigo Median"
+  },
+  "biome.bracken.the_brine/keeper_district": {
+    "en": "Keeper District"
+  },
+  "biome.bracken.the_brine/kelp_cove": {
+    "en": "Kelp Cove"
+  },
+  "biome.bracken.the_brine/revered_waters": {
+    "en": "Revered Waters"
+  },
+  "biome.bracken.the_brine/sponge_ranch": {
+    "en": "Sponge Ranch"
+  },
+  "biome.bracken.the_brine/sugar_sand_beach": {
+    "en": "Sugar Sand Beach"
+  },
+  "biome.bracken.the_faewild/clandestine_castlegrounds": {
+    "en": "Clandestine Castlegrounds"
+  },
+  "biome.bracken.the_faewild/darkthunder_thicket": {
+    "en": "Darkthunder Thicket"
+  },
+  "biome.bracken.the_faewild/dreamfall_dells": {
+    "en": "Dreamfall Dells"
+  },
+  "biome.bracken.the_faewild/foison_fields": {
+    "en": "Foison Fields"
+  },
+  "biome.bracken.the_faewild/hidden_hamlet": {
+    "en": "Hidden Hamlet"
+  },
+  "biome.bracken.the_faewild/malmsey_meadow": {
+    "en": "Malmsey Meadow"
+  },
+  "biome.bracken.the_faewild/mesosphere": {
+    "en": "Mesosphere"
+  },
+  "biome.bracken.the_faewild/wanderlight_woods": {
+    "en": "Wanderlight Woods"
+  },
+  "biome.bracken.the_underdark/crystal_caves": {
+    "en": "Crystal Caves"
+  },
+  "biome.bracken.the_underdark/diorite_sea": {
+    "en": "Diorite Sea"
+  },
+  "biome.bracken.the_underdark/eroded_basin": {
+    "en": "Eroded Basin"
+  },
+  "biome.bracken.the_underdark/petrified_forest": {
+    "en": "Petrified Forest"
+  },
+  "biome.bracken.the_underdark/ruby_fungi_forest": {
+    "en": "Ruby Fungi Forest"
+  },
+  "biome.bracken.the_underdark/sulfur_caldera": {
+    "en": "Sulfur Caldera"
+  },
+  "biome.bracken.the_underdark/titan_dripstone_cavern": {
+    "en": "Titan Dripstone Cavern"
+  },
+  "biome.bracken.varskspace/expanse": {
+    "en": "Expanse"
+  },
+  "biome.bracken.void/void": {
+    "en": "Void"
+  },
+  "biome.bro.river": {
+    "en": "River"
+  },
+  "biome.bro.saturated/basalt_climb": {
+    "en": "Basalt Climb"
+  },
+  "biome.bro.saturated/bone_canyon": {
+    "en": "Bone Canyon"
+  },
+  "biome.bro.saturated/boreal_valley": {
+    "en": "Boreal Valley"
+  },
+  "biome.bro.saturated/cave/bone_cavern": {
+    "en": "Bone Cavern"
+  },
+  "biome.bro.saturated/cave/crystalline_cavity": {
+    "en": "Crystalline Cavity"
+  },
+  "biome.bro.saturated/cave/empty": {
+    "en": "Caves"
+  },
+  "biome.bro.saturated/cave/glacial_carve": {
+    "en": "Glacial Carve"
+  },
+  "biome.bro.saturated/cave/littoral_hollow": {
+    "en": "Littoral Hollow"
+  },
+  "biome.bro.saturated/cave/underground_jungle": {
+    "en": "Underground Jungle"
+  },
+  "biome.bro.saturated/crystallized_peaks": {
+    "en": "Crystallized Peaks"
+  },
+  "biome.bro.saturated/freezer": {
+    "en": "Freezer"
+  },
+  "biome.bro.saturated/moss_basin": {
+    "en": "Moss Basin"
+  },
+  "biome.bro.saturated/oceanic": {
+    "en": "Oceanic"
+  },
+  "biome.bro.saturated/stranger_flats": {
+    "en": "Stranger Flats"
+  },
+  "biome.bro.saturated/sunken_depths": {
+    "en": "Sunken Depths"
+  },
+  "biome.bro.saturated/the_enchanted": {
+    "en": "The Enchanted"
+  },
+  "biome.bro.saturated/verdant_spires": {
+    "en": "Verdant Spires"
+  },
+  "biome.bro.void/void_below": {
+    "en": "Void Below"
+  },
+  "biome.bro.void/void_inverse_below": {
+    "en": "Void Inverse Below"
+  },
+  "biome.bro.void/void_inverse": {
+    "en": "Void Inverse"
+  },
+  "biome.bro.void/void": {
+    "en": "Void"
+  },
+  "biome.limbo.agony": {
+    "en": "Agony"
+  },
+  "biome.limbo.blossom": {
+    "en": "Blossom"
+  },
+  "biome.limbo.change": {
+    "en": "Change"
+  },
+  "biome.limbo.desolation": {
+    "en": "Desolation"
+  },
+  "biome.limbo.despair": {
+    "en": "Despair"
+  },
+  "biome.limbo.dread": {
+    "en": "Dread"
+  },
+  "biome.limbo.hope": {
+    "en": "Hope"
+  },
+  "biome.limbo.isolation": {
+    "en": "Isolation"
+  },
+  "biome.lightwoods/woods/cavern": {
+    "en": "Cavern"
+  },
+  "biome.lightwoods/woods/frosty_copse": {
+    "en": "Frosty Copse"
+  },
+  "biome.lightwoods/woods/growth_woodland": {
+    "en": "Growth Woodland"
+  },
+  "biome.lightwoods/woods/hushed_forest": {
+    "en": "Hushed Forest"
+  },
+  "biome.lightwoods/woods/muskeg_marshland": {
+    "en": "Muskeg Marshland"
+  },
+  "biome.lightwoods/woods/paddock_meadow": {
+    "en": "Paddock Meadow"
+  },
+  "biome.lightwoods/woods/peaks": {
+    "en": "Peaks"
+  },
+  "biome.lightwoods/woods/slopes": {
+    "en": "Slopes"
+  },
+  "biome.lightwoods/woods/spooky_stand": {
+    "en": "Spooky Stand"
+  },
+  "biome.lightwoods/woods/thicket": {
+    "en": "Thicket"
+  },
+  "biome.the_afterdark.calcite_fields": {
+    "en": "Calcite Fields"
+  },
+  "biome.the_afterdark.creepy_snowfields": {
+    "en": "Creepy Snowfields"
+  },
+  "biome.the_afterdark.deep_afterdark": {
+    "en": "Deep Afterdark"
+  },
+  "biome.the_afterdark.dripstone_deltas": {
+    "en": "Dripstone Deltas"
+  },
+  "biome.the_afterdark.dying_drylands": {
+    "en": "Dying Drylands"
+  },
+  "biome.the_afterdark.lush_gardens": {
+    "en": "Lush Gardens"
+  },
+  "biome.the_afterdark.prismarine_peaks": {
+    "en": "Prismarine Peaks"
+  },
+  "biome.the_afterdark.prismarine_ponds": {
+    "en": "Prismarine Ponds"
+  }
+}

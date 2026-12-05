@@ -1,0 +1,470 @@
+{
+  "emi.category.jearchaeology.brushing": {
+    "en": "Brushing"
+  },
+  "emi.category.jearchaeology.sniffing": {
+    "en": "Sniffer Sniffing"
+  },
+  "jearchaeology.recipe.brush": {
+    "en": "Brushing"
+  },
+  "jearchaeology.recipe.sniff": {
+    "en": "Sniffer Sniffing"
+  },
+  "jearchaeology.brush.structure.desert_well": {
+    "en": "Desert Well"
+  },
+  "jearchaeology.brush.structure.desert_pyramid": {
+    "en": "Desert Pyramid"
+  },
+  "jearchaeology.brush.structure.trail_ruins_common": {
+    "en": "Trail Ruins"
+  },
+  "jearchaeology.brush.structure.trail_ruins_rare": {
+    "en": "Trail Ruins"
+  },
+  "jearchaeology.brush.structure.ocean_ruin_warm": {
+    "en": "Warm Ocean Ruin"
+  },
+  "jearchaeology.brush.structure.ocean_ruin_cold": {
+    "en": "Cold Ocean Ruin"
+  },
+  "jearchaeology.brush.structure.bastion": {
+    "en": "Bastion [ATM]"
+  },
+  "jearchaeology.brush.structure.ancient_city": {
+    "en": "Ancient City [ATM]"
+  },
+  "jearchaeology.brush.structure.buried_ruins_or_obelist": {
+    "en": "Buried Ruins and Desert Obelisk [BA]"
+  },
+  "jearchaeology.brush.structure.archeologist_camp_sand": {
+    "en": "Archeologist Camp [BA]"
+  },
+  "jearchaeology.brush.structure.archeologist_camp_redsand": {
+    "en": "Archeologist Camp [BA]"
+  },
+  "jearchaeology.brush.structure.archeologist_camp_grassy": {
+    "en": "Archeologist Camp [BA]"
+  },
+  "jearchaeology.brush.structure.underwater": {
+    "en": "Underwater Suspicious Sand [BA]"
+  },
+  "jearchaeology.brush.structure.plains_gravel": {
+    "en": "Stone Henge [BA]"
+  },
+  "jearchaeology.brush.structure.fossil_chicken": {
+    "en": "Chicken Fossil [BA]"
+  },
+  "jearchaeology.brush.structure.fossil_creeper": {
+    "en": "Creeper Fossil [BA]"
+  },
+  "jearchaeology.brush.structure.fossil_jungle": {
+    "en": "Ocelot Fossil [BA]"
+  },
+  "jearchaeology.brush.structure.fossil_sheep": {
+    "en": "Sheep Fossil [BA]"
+  },
+  "jearchaeology.brush.structure.fossil_villager": {
+    "en": "Villager Fossil [BA]"
+  },
+  "jearchaeology.brush.structure.prehistoric_lush_den_common": {
+    "en": "Prehistoric Lush Den [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sandy_den_common": {
+    "en": "Prehistoric sandy Den [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sunscorched_den_common": {
+    "en": "Prehistoric sunscorched Den [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_enhydro_agate_common": {
+    "en": "Prehistoric Enhydro Agate [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_eroded_pillar_common": {
+    "en": "Prehistoric Eroded Pillar [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_frozen_spike_common": {
+    "en": "Prehistoric Frozen Spike [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_powdered_deposit_common": {
+    "en": "Prehistoric Powdered Deposit [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_preserved_skeleton_common": {
+    "en": "Prehistoric Preserved Skeleton [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_submerged_impact_common": {
+    "en": "Prehistoric Submerged Impact [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_submerged_spike_common": {
+    "en": "Prehistoric Submerged Spike [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sunscorched_remains_common": {
+    "en": "Prehistoric Sunscorched Remains [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_suspicious_mound_common": {
+    "en": "Prehistoric Suspicious Mound [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_underwater_fissure_common": {
+    "en": "Prehistoric Underwater Fissure [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_mud_pit_common": {
+    "en": "Prehistoric mud Pit [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_rooted_pit_common": {
+    "en": "Prehistoric Rooted Pit [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_dripstone_oasis_common": {
+    "en": "Prehistoric Dripstone Oasis [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_frozen_pond_common": {
+    "en": "Prehistoric Frozen Pond [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_mossy_pond_common": {
+    "en": "Prehistoric Mossy Pond [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_birch_tree_common": {
+    "en": "Prehistoric Birch Tree [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_oak_tree_common": {
+    "en": "Prehistoric Oak Tree [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_spruce_tree_common": {
+    "en": "Prehistoric Spruce Tree [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_hydrothermal_vents_common": {
+    "en": "Prehistoric Hydrothermal Vents [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_vibrant_hydrothermal_vents_common": {
+    "en": "Prehistoric Vibrant Hydrothermal Vents [C]"
+  },
+  "jearchaeology.brush.structure.prehistoric_lush_den_uncommon": {
+    "en": "Prehistoric Lush Den [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sandy_den_uncommon": {
+    "en": "Prehistoric Sandy Den [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sunscorched_den_uncommon": {
+    "en": "Prehistoric Sunscorched Den [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_enhydro_agate_uncommon": {
+    "en": "Prehistoric Enhydro Agate [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_eroded_pillar_uncommon": {
+    "en": "Prehistoric Eroded Pillar [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_frozen_spike_uncommon": {
+    "en": "Prehistoric Frozen Spike [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_powdered_deposit_uncommon": {
+    "en": "Prehistoric Powdered Deposit [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_preserved_skeleton_uncommon": {
+    "en": "Prehistoric Preserved Skeleton [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_submerged_impact_uncommon": {
+    "en": "Prehistoric Submerged Impact [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_submerged_spike_uncommon": {
+    "en": "Prehistoric Submerged Spike [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sunscorched_remains_uncommon": {
+    "en": "Prehistoric Sunscorched Remains [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_suspicious_mound_uncommon": {
+    "en": "Prehistoric Suspicious Mound [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_underwater_fissure_uncommon": {
+    "en": "Prehistoric Underwater Fissure [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_mud_pit_uncommon": {
+    "en": "Prehistoric Mud Pit [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_rooted_pit_uncommon": {
+    "en": "Prehistoric Rooted Pit [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_dripstone_oasis_uncommon": {
+    "en": "Prehistoric Dripstone Oasis [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_frozen_pond_uncommon": {
+    "en": "Prehistoric Frozen Pond [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_mossy_pond_uncommon": {
+    "en": "Prehistoric Mossy Pond [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_birch_tree_uncommon": {
+    "en": "Prehistoric Birch Tree [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_oak_tree_uncommon": {
+    "en": "Prehistoric Oak Tree [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_spruce_tree_uncommon": {
+    "en": "Prehistoric Spruce Tree [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_hydrothermal_vents_uncommon": {
+    "en": "Prehistoric Hydrothermal Vents [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_vibrant_hydrothermal_vents_uncommon": {
+    "en": "Prehistoric Vibrant Hydrothermal Vents [UC]"
+  },
+  "jearchaeology.brush.structure.prehistoric_lush_den_rare": {
+    "en": "Prehistoric Lush Den [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sandy_den_rare": {
+    "en": "Prehistoric Sandy Den [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sunscorched_den_rare": {
+    "en": "Prehistoric Sunscorched Den [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_enhydro_agate_rare": {
+    "en": "Prehistoric Enhydro Agate [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_eroded_pillar_rare": {
+    "en": "Prehistoric Eroded Pillar [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_frozen_spike_rare": {
+    "en": "Prehistoric Frozen Spike [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_powdered_deposit_rare": {
+    "en": "Prehistoric Powdered Deposit [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_preserved_skeleton_rare_bottom": {
+    "en": "Prehistoric Preserved Skeleton [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_preserved_skeleton_rare_top": {
+    "en": "Prehistoric Preserved Skeleton [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_submerged_impact_rare": {
+    "en": "Prehistoric Submerged Impact [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_submerged_spike_rare": {
+    "en": "Prehistoric Submerged Spike [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_sunscorched_remains_rare": {
+    "en": "Prehistoric Sunscorched Remains [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_suspicious_mound_rare": {
+    "en": "Prehistoric Suspicious Mound [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_underwater_fissure_rare": {
+    "en": "Prehistoric Underwater Fissure [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_mud_pit_rare": {
+    "en": "Prehistoric Mud Pit [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_rooted_pit_rare": {
+    "en": "Prehistoric Rooted Pit [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_dripstone_oasis_rare": {
+    "en": "Prehistoric Dripstone Oasis [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_frozen_pond_rare": {
+    "en": "Prehistoric Frozen Pond [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_mossy_pond_rare": {
+    "en": "Prehistoric Mossy Pond [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_birch_tree_rare": {
+    "en": "Prehistoric Birch Tree [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_oak_tree_rare": {
+    "en": "Prehistoric Oak Tree [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_spruce_tree_rare": {
+    "en": "Prehistoric Spruce Tree [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_hydrothermal_vents_rare": {
+    "en": "Prehistoric Hydrothermal Vents [R]"
+  },
+  "jearchaeology.brush.structure.prehistoric_vibrant_hydrothermal_vents_rare": {
+    "en": "Prehistoric Vibrant Hydrothermal Vents [R]"
+  },
+  "jearchaeology.brush.structure.deserted_tower_ruins_common": {
+    "en": "Deserted tower_ruins [C]"
+  },
+  "jearchaeology.brush.structure.deserted_gimmi_tower_common": {
+    "en": "Deserted Gimmi Tower [C]"
+  },
+  "jearchaeology.brush.structure.lush_gimmi_tower_common": {
+    "en": "Lush Gimmi Tower [C]"
+  },
+  "jearchaeology.brush.structure.rooted_gimmi_tower_common": {
+    "en": "Rooted Gimmi Tower [C]"
+  },
+  "jearchaeology.brush.structure.sunscorched_gimmi_tower_common": {
+    "en": "Sunscorched Gimmi Tower [C]"
+  },
+  "jearchaeology.brush.structure.temperate_gimmi_tower_common": {
+    "en": "Temperate Gimmi Tower [C]"
+  },
+  "jearchaeology.brush.structure.stonjourner_henge_ruins_common": {
+    "en": "Stonjourner Henge Ruins [C]"
+  },
+  "jearchaeology.brush.structure.sol_henge_ruins_common": {
+    "en": "Sol Henge Ruins [C]"
+  },
+  "jearchaeology.brush.structure.luna_henge_ruins_common": {
+    "en": "Luna Henge Ruins [C]"
+  },
+  "jearchaeology.brush.structure.crumbling_arch_ruins_common": {
+    "en": "Srumbling Arch Ruins [C]"
+  },
+  "jearchaeology.brush.structure.rooted_arch_ruins_common": {
+    "en": "Rooted Arch Ruins [C]"
+  },
+  "jearchaeology.brush.structure.decaying_crypt_ruins_common": {
+    "en": "Decaying Crypt Ruins [C]"
+  },
+  "jearchaeology.brush.structure.deserted_house_ruins_common": {
+    "en": "Deserted House Ruins [C]"
+  },
+  "jearchaeology.brush.structure.deserted_town_center_ruins_common": {
+    "en": "Deserted Town Center Ruins [C]"
+  },
+  "jearchaeology.brush.structure.fallen_statue_ruins_common": {
+    "en": "Fallen Statue Ruins [C]"
+  },
+  "jearchaeology.brush.structure.hidden_bunker_ruins_common": {
+    "en": "Hidden Bunker Ruins [C]"
+  },
+  "jearchaeology.brush.structure.mossy_oubliette_ruins_common": {
+    "en": "Mossy Oubliett Ruins [C]"
+  },
+  "jearchaeology.brush.structure.toppled_pillars_ruins_common": {
+    "en": "Toppled Pillars Ruins [C]"
+  },
+  "jearchaeology.brush.structure.unstable_cave_ruins_common": {
+    "en": "Unstable Cave Ruins [C]"
+  },
+  "jearchaeology.brush.structure.deserted_tower_ruins_uncommon": {
+    "en": "Deserted tower_ruins [UC]"
+  },
+  "jearchaeology.brush.structure.deserted_gimmi_tower_uncommon": {
+    "en": "Deserted Gimmi Tower [UC]"
+  },
+  "jearchaeology.brush.structure.frozen_gimmi_tower_uncommon": {
+    "en": "frozen_Gimmi Tower [UC]"
+  },
+  "jearchaeology.brush.structure.lush_gimmi_tower_uncommon": {
+    "en": "Lush Gimmi Tower [UC]"
+  },
+  "jearchaeology.brush.structure.rooted_gimmi_tower_uncommon": {
+    "en": "Rooted Gimmi Tower [UC]"
+  },
+  "jearchaeology.brush.structure.sunscorched_gimmi_tower_uncommon": {
+    "en": "Sunscorched Gimmi Tower [UC]"
+  },
+  "jearchaeology.brush.structure.temperate_gimmi_tower_uncommon": {
+    "en": "Temperate Gimmi Tower [UC]"
+  },
+  "jearchaeology.brush.structure.stonjourner_henge_ruins_uncommon": {
+    "en": "Stonjourner Henge Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.sol_henge_ruins_uncommon": {
+    "en": "Sol Henge Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.luna_henge_ruins_uncommon": {
+    "en": "Luna Henge Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.crumbling_arch_ruins_uncommon": {
+    "en": "Srumbling Arch Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.rooted_arch_ruins_uncommon": {
+    "en": "Rooted Arch Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.decaying_crypt_ruins_uncommon": {
+    "en": "Decaying Crypt Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.deserted_house_ruins_uncommon": {
+    "en": "Deserted House Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.deserted_town_center_ruins_uncommon": {
+    "en": "Deserted Town Center Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.fallen_statue_ruins_uncommon": {
+    "en": "Fallen Statue Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.hidden_bunker_ruins_uncommon": {
+    "en": "Hidden Bunker Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.mossy_oubliette_ruins_uncommon": {
+    "en": "Mossy Oubliett Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.toppled_pillars_ruins_uncommon": {
+    "en": "Toppled Pillars Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.unstable_cave_ruins_uncommon": {
+    "en": "Unstable Cave Ruins [UC]"
+  },
+  "jearchaeology.brush.structure.deserted_tower_ruins_rare": {
+    "en": "Deserted tower_ruins [R]"
+  },
+  "jearchaeology.brush.structure.deserted_gimmi_tower_rare": {
+    "en": "Deserted Gimmi Tower [R]"
+  },
+  "jearchaeology.brush.structure.lush_gimmi_tower_rare": {
+    "en": "Lush Gimmi Tower [R]"
+  },
+  "jearchaeology.brush.structure.rooted_gimmi_tower_rare": {
+    "en": "Rooted Gimmi Tower [R]"
+  },
+  "jearchaeology.brush.structure.sunscorched_gimmi_tower_rare": {
+    "en": "Sunscorched Gimmi Tower [R]"
+  },
+  "jearchaeology.brush.structure.temperate_gimmi_tower_rare": {
+    "en": "Temperate Gimmi Tower [R]"
+  },
+  "jearchaeology.brush.structure.stonjourner_henge_ruins_rare": {
+    "en": "Stonjourner Henge Ruins [R]"
+  },
+  "jearchaeology.brush.structure.sol_henge_ruins_rare": {
+    "en": "Sol Henge Ruins [R]"
+  },
+  "jearchaeology.brush.structure.luna_henge_ruins_rare": {
+    "en": "Luna Henge Ruins [R]"
+  },
+  "jearchaeology.brush.structure.crumbling_arch_ruins_rare": {
+    "en": "Srumbling Arch Ruins [R]"
+  },
+  "jearchaeology.brush.structure.rooted_arch_ruins_rare": {
+    "en": "Rooted Arch Ruins [R]"
+  },
+  "jearchaeology.brush.structure.decaying_crypt_ruins_rare": {
+    "en": "Decaying Crypt Ruins [R]"
+  },
+  "jearchaeology.brush.structure.deserted_house_ruins_rare": {
+    "en": "Deserted House Ruins [R]"
+  },
+  "jearchaeology.brush.structure.deserted_town_center_ruins_rare": {
+    "en": "Deserted Town Center Ruins [R]"
+  },
+  "jearchaeology.brush.structure.fallen_statue_ruins_rare": {
+    "en": "Fallen Statue Ruins [R]"
+  },
+  "jearchaeology.brush.structure.fallen_statue_ruins_rare_automaton": {
+    "en": "Fallen Statue Ruins [R]"
+  },
+  "jearchaeology.brush.structure.hidden_bunker_ruins_rare": {
+    "en": "Hidden Bunker Ruins [R]"
+  },
+  "jearchaeology.brush.structure.mossy_oubliette_ruins_rare": {
+    "en": "Mossy Oubliett Ruins [R]"
+  },
+  "jearchaeology.brush.structure.toppled_pillars_ruins_rare": {
+    "en": "Toppled Pillars Ruins [R]"
+  },
+  "jearchaeology.brush.structure.unstable_cave_ruins_rare": {
+    "en": "Unstable Cave Ruins [R]"
+  },
+  "jearchaeology.brush.structure.archaeological_site_rare": {
+    "en": "Archaeological Site [R]"
+  },
+  "jearchaeology.brush.structure.archaeological_site": {
+    "en": "Archaeological Site"
+  },
+  "jearchaeology.brush.structure.wishing_weald": {
+    "en": "Wishing Weald"
+  },
+  "jearchaeology.brush.structure.observatory": {
+    "en": "Observatory"
+  }
+}

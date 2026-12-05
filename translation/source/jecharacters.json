@@ -1,0 +1,17 @@
+{
+  "jecharacters.chat.start": {
+    "en": "Start profiling"
+  },
+  "jecharacters.chat.saved": {
+    "en": "Done! Output saved to logs/jecharacters.txt."
+  },
+  "jecharacters.chat.error": {
+    "en": "Oops! An error occurred when writing the file."
+  },
+  "jecharacters.chat.taiwan": {
+    "en": "Internal error."
+  },
+  "jecharacters.chat.help": {
+    "en": "/jech [profile] / [verbose true/false]"
+  }
+}

@@ -30,7 +30,7 @@
   "gui.cobblemon_picnic.wash": "Lavar",
   "message.cobblemon_picnic.washed": "Você lavou seu Pokémon! (+amizade)",
   "message.cobblemon_picnic.wash_not_yours": "Você só pode lavar o seu Pokémon.",
-  "message.cobblemon_picnic.wash_no_sponge": "Você precisa de uma Wet Sponge para lavar.",
+  "message.cobblemon_picnic.wash_no_sponge": "Você precisa de uma Esponja úmida para lavar.",
   "message.cobblemon_picnic.wash_disabled": "A lavagem está desligada neste mundo.",
   "message.cobblemon_picnic.play_disabled": "O jogo de buscar está desligado neste mundo.",
   "message.cobblemon_picnic.wash_cooldown": "Este Pokémon ainda está secando. (%ss)",

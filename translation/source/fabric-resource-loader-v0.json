@@ -1,0 +1,26 @@
+{
+  "pack.description.modResources": {
+    "en": "Mod resources.",
+    "mod": "Recursos do mod."
+  },
+  "pack.source.fabricmod": {
+    "en": "Fabric mod",
+    "mod": "Mod do Fabric"
+  },
+  "pack.source.builtinMod": {
+    "en": "built-in: %s",
+    "mod": "integrado: %s"
+  },
+  "pack.name.fabricMod": {
+    "en": "Fabric Mod \"%s\"",
+    "mod": "Mod do Fabric \"%s\""
+  },
+  "pack.name.fabricMods": {
+    "en": "Fabric Mods",
+    "mod": "Mods do Fabric"
+  },
+  "pack.name.fabricMod.subPack": {
+    "en": "Fabric Mod \"%s\" (%s)",
+    "mod": "Mod do Fabric \"%s\" (%s)"
+  }
+}

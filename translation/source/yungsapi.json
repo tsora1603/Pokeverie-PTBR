@@ -1,0 +1,8 @@
+{
+  "dataPack.yungsapi.locate_replacer.name": {
+    "en": "YUNG's API Replaced Vanilla Structures"
+  },
+  "dataPack.yungsapi.locate_replacer.description": {
+    "en": "Hides replaced vanilla structures from structure locator mods."
+  }
+}

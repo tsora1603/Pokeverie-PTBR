@@ -1,0 +1,30 @@
+{
+  "betterdeserttemples.advancements.root.title": {
+    "en": "YUNG's Better Desert Temples",
+    "mod": "YUNG's Melhores Templos do Deserto"
+  },
+  "betterdeserttemples.advancements.root.description": {
+    "en": "Somewhere deep in the desert...",
+    "mod": "Em algum lugar profundo no deserto..."
+  },
+  "betterdeserttemples.advancements.temple_clear.title": {
+    "en": "Eternal Slumber",
+    "mod": "Sono Eterno"
+  },
+  "betterdeserttemples.advancements.temple_clear.description": {
+    "en": "Slay the Pharaoh and free the Temple from his curse",
+    "mod": "Derrote o Faraó e liberte o Templo de sua maldição"
+  },
+  "betterdeserttemples.advancements.temple_entry.title": {
+    "en": "An Ancient Tomb",
+    "mod": "Uma Tumba Antiga"
+  },
+  "betterdeserttemples.advancements.temple_entry.description": {
+    "en": "Discover a Better Desert Temple",
+    "mod": "Descubra um Templo do Deserto Melhorado"
+  },
+  "Use /locate structure betterdeserttemples:desert_temple instead!": {
+    "en": "Use /locate structure betterdeserttemples:desert_temple instead!",
+    "mod": "Use /locate structure betterdeserttemples:desert_temple em vez disso!"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "constantmusic.title": {
+    "en": "Constant Music Config",
+    "mod": "Configurações de Música Contínuas"
+  },
+  "constantmusic.option.timer": {
+    "en": "Set the time delay music tracks.",
+    "mod": "Defina o tempo de atraso entre as músicas."
+  },
+  "constantmusic.option": {
+    "en": "Music Delay",
+    "mod": "Atraso da música"
+  },
+  "constantmusic.option.minutes_and_seconds": {
+    "en": "%s min. %s sec. between tracks",
+    "mod": "%s minutos %s segundos entre as músicas"
+  },
+  "constantmusic.option.seconds": {
+    "en": "%s seconds between tracks",
+    "mod": "%s segundos entre as músicas"
+  },
+  "constantmusic.options.music_frequency": {
+    "en": "Music Frequency",
+    "mod": "Frequência musical"
+  },
+  "constantmusic.options.music_frequency.tooltip": {
+    "en": "Changes how frequently music plays while in a game world.",
+    "mod": "Define a frequência de músicas reproduzidas num mundo."
+  },
+  "constantmusic.options.music_frequency.default": {
+    "en": "Default",
+    "mod": "Padrão"
+  },
+  "constantmusic.options.music_frequency.frequent": {
+    "en": "Frequent",
+    "mod": "Frequente"
+  },
+  "constantmusic.options.music_frequency.fixed": {
+    "en": "Delay",
+    "mod": "Atraso"
+  },
+  "constantmusic.options.music_frequency.constant": {
+    "en": "Constant",
+    "mod": "Constante"
+  }
+}

@@ -1,4 +1,7 @@
 {
+  "item.structure_rewind_watch.structure_rewind_watch": {
+    "en": "Structure Rewind Watch"
+  },
   "tooltip.structure_rewind_watch.watch": {
     "en": "Rewind the clock; restore the structure."
   },
@@ -19,6 +22,21 @@
   },
   "message.structure_rewind_watch.too_large": {
     "en": "This structure exceeds the configured size limit."
+  },
+  "effect.structure_rewind_watch.title": {
+    "en": "T I M E   R E W I N D S"
+  },
+  "effect.structure_rewind_watch.restoring": {
+    "en": "Restoring the structure…"
+  },
+  "effect.structure_rewind_watch.complete": {
+    "en": "AS IT ONCE WAS"
+  },
+  "effect.structure_rewind_watch.failed": {
+    "en": "The passage of time resumes"
+  },
+  "block.structure_rewind_watch.rewind_inhibitor": {
+    "en": "Rewind Inhibitor"
   },
   "tooltip.structure_rewind_watch.inhibitor_range": {
     "en": "Blocks Structure Rewind Watch use within %s blocks (including owner and operators)."

@@ -1,0 +1,92 @@
+{
+  "advancements.soulhome.blank.description": {
+    "en": "blank"
+  },
+  "advancements.soulhome.blank.title": {
+    "en": "blank"
+  },
+  "advancements.soulhome.entered_soul_dimension.description": {
+    "en": "Hey wait, why is it so empty in here?"
+  },
+  "advancements.soulhome.entered_soul_dimension.title": {
+    "en": "Enlightened"
+  },
+  "advancements.soulhome.main.description": {
+    "en": "Welcome to SoulHome. The way to your inner soul."
+  },
+  "advancements.soulhome.main.title": {
+    "en": "SoulHome"
+  },
+  "advancements.soulhome.obtained_guide.title": {
+    "en": "Well Read"
+  },
+  "advancements.soulhome.obtained_soul_key.description": {
+    "en": "By using this key, you can transport yourself and nearby entities to your soul."
+  },
+  "advancements.soulhome.obtained_soul_key.title": {
+    "en": "Obtained SoulKey"
+  },
+  "biome.soulhome.soulhome": {
+    "en": "SoulHome"
+  },
+  "category.basics": {
+    "en": "Basics"
+  },
+  "category.multiblock": {
+    "en": "Multiblocks"
+  },
+  "entry.guide": {
+    "en": "Guide"
+  },
+  "entry.soul": {
+    "en": "Soul"
+  },
+  "entry.soul_key": {
+    "en": "SoulKey"
+  },
+  "entry.welcome": {
+    "en": "Welcome"
+  },
+  "item.soulhome.guide": {
+    "en": "Guide"
+  },
+  "item.soulhome.personal_soulkey": {
+    "en": "Bound Soulkey"
+  },
+  "item.soulhome.soulkey": {
+    "en": "Soulkey"
+  },
+  "key.soulhome.soul.charge": {
+    "en": "Charge Key To Transport"
+  },
+  "keys.soulhome.main": {
+    "en": "SoulHome"
+  },
+  "soulhome.landing": {
+    "en": "They say the soul is infinite. They didn't say how empty it was. Fortunately, we can fill it."
+  },
+  "soulhome:soulhome": {
+    "en": "SoulHome"
+  },
+  "tabs.soulhome.items": {
+    "en": "SoulHome"
+  },
+  "tooltip.item.info.control": {
+    "en": "§7Hold §8[§eControl§8]"
+  },
+  "tooltip.item.info.shift": {
+    "en": "§7Hold §8[§eShift§8]"
+  },
+  "tooltip.item.info.shift_control": {
+    "en": "§7Hold §8[§eShift§8] §7and §8[§eControl§8]"
+  },
+  "tooltip.item.soulhome.guide": {
+    "en": "If patchouli is installed, this is your guide to the mod"
+  },
+  "tooltip.item.soulhome.soulkey": {
+    "en": "The key to accessing your own soul. Use for the full duration and it will take you there. As well as anything else nearby."
+  },
+  "tooltip.soulhome.patchouli.not_installed": {
+    "en": "Patchouli is not installed"
+  }
+}

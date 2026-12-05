@@ -1,4 +1,70 @@
 {
+  "itemGroup.cobblemontrialsedition": {
+    "en": "Cobblemon Trials Edition"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_vanilla": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_vanilla": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_magma": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_magma": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_dungeon": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_dungeon": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_relic": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_relic": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_end": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_end": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_prismarine": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_prismarine": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_fortress": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_fortress": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_laboratory": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_laboratory": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "block.cobblemontrialsedition.cobblemon_trial_spawner_create": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.cobblemon_trial_spawner_create": {
+    "en": "Cobblemon Trial Spawner"
+  },
+  "item.cobblemontrialsedition.mysterious_tablet": {
+    "en": "Mysterious Tablet"
+  },
   "item.cobblemontrialsedition.mysterious_tablet.tooltip": {
     "en": "An ancient stone tool to help you Create or Test Cobblemon Trial Spawners."
   },
@@ -7,5 +73,17 @@
   },
   "sounds.cobblemontrialsedition.cobblemon_trial_spawner_ambient": {
     "en": "cobblemon trial spawner radio cutouts"
+  },
+  "item.minecraft.potion.effect.trial_potion": {
+    "en": "Trial Potion"
+  },
+  "item.minecraft.splash_potion.effect.trial_potion": {
+    "en": "Trial Splash Potion"
+  },
+  "item.minecraft.lingering_potion.effect.trial_potion": {
+    "en": "Trial Lingering Potion"
+  },
+  "item.minecraft.tipped_arrow.effect.trial_potion": {
+    "en": "Arrow of Trial"
   }
 }

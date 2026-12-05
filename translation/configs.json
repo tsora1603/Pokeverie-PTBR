@@ -1,10 +1,10 @@
 {
   "_comentario": "Textos fixos em arquivos de configuração. Aplicar com: python3 tools/apply_configs.py (troca exata de valores; reaplicável).",
   "overrides/config/cobblemonminigames/shop/cobblemon.yml": {
-    "精灵球": "Poké Balls",
+    "精灵球": "Pokébolas",
     "标准球": "Balls Comuns",
     "特殊球": "Balls Especiais",
-    "柑果球": "Apricorn Balls",
+    "柑果球": "Bolota Balls",
     "制作材料": "Materiais de Fabricação",
     "传说球": "Balls Lendárias",
     "药品": "Remédios",
@@ -20,14 +20,14 @@
     "对战与培养": "Batalha e Treino",
     "对战携带道具": "Itens Segurados de Batalha",
     "功能携带道具": "Itens Segurados Utilitários",
-    "经验糖果": "Exp. Candies",
+    "经验糖果": "Doces de Exp.",
     "增强剂": "Vitaminas",
     "PP与特性": "PP e Habilidades",
     "薄荷": "Mints"
   },
   "overrides/config/cobblemonminigames/shop/mega_showdown.yml": {
     "Mega对决": "Mega Showdown",
-    "太晶碎块": "Tera Shards",
+    "太晶碎块": "Fragmentos Tera",
     "洛托姆": "Rotom",
     "花舞鸟花蜜": "Néctares de Oricorio",
     "记忆碟": "Memories",

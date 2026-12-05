@@ -1,24 +1,54 @@
 {
   "advancement.legendarymonuments.lil_fighter.title": {
-    "en": "Lil Fighter"
+    "en": "Lil Fighter",
+    "mod": "Pequeno Lutador"
   },
   "advancement.legendarymonuments.lil_fighter.description": {
-    "en": "Have Kubfu in your party or PC"
+    "en": "Have Kubfu in your party or PC",
+    "mod": "Tenha Kubfu na sua equipe ou no PC"
+  },
+  "block.legendarymonuments.scroll_of_water": {
+    "en": "Scroll of Water",
+    "mod": "Pergaminho da Água"
+  },
+  "block.legendarymonuments.scroll_of_darkness": {
+    "en": "Scroll of Darkness",
+    "mod": "Pergaminho das Trevas"
+  },
+  "painting.legendarymonuments.dojo_art.title": {
+    "en": "Dojo Art",
+    "mod": "Arte do Dojo"
+  },
+  "painting.legendarymonuments.dojo_art.author": {
+    "en": "Unknown",
+    "mod": "Desconhecido"
+  },
+  "item.legendarymonuments.hoopa_ring": {
+    "en": "Hoopa Ring"
+  },
+  "item.legendarymonuments.arc_phone": {
+    "en": "Arc Phone",
+    "mod": "Celular Arc"
   },
   "screen.legendarymonuments.arc_phone": {
-    "en": "Arc Phone"
+    "en": "Arc Phone",
+    "mod": "Celular Arc"
   },
   "screen.legendarymonuments.arc_phone.app.quests": {
-    "en": "Quests"
+    "en": "Quests",
+    "mod": "Missões"
   },
   "screen.legendarymonuments.arc_phone.app.legendary_tracking": {
-    "en": "Legendary Tracking"
+    "en": "Legendary Tracking",
+    "mod": "Rastreio de Lendários"
   },
   "screen.legendarymonuments.arc_phone.app.key_items": {
-    "en": "Key Items"
+    "en": "Key Items",
+    "mod": "Itens-Chave"
   },
   "screen.legendarymonuments.arc_phone.app.system_upgrades": {
-    "en": "System Upgrades"
+    "en": "System Upgrades",
+    "mod": "Atualizações de Sistema"
   },
   "screen.legendarymonuments.arc_phone.app.wiki": {
     "en": "Wiki"
@@ -30,391 +60,1695 @@
     "en": "Pokédex"
   },
   "screen.legendarymonuments.arc_phone.app.heal": {
-    "en": "Heal"
+    "en": "Heal",
+    "mod": "Curar"
   },
   "screen.legendarymonuments.arc_phone.app.ender_chest": {
-    "en": "Ender Chest"
+    "en": "Ender Chest",
+    "mod": "Baú do Ender"
+  },
+  "item.legendarymonuments.temple_key": {
+    "en": "Temple Key",
+    "mod": "Chave do Templo"
+  },
+  "block.legendarymonuments.temple_lock": {
+    "en": "Temple Lock",
+    "mod": "Tranca do Templo"
+  },
+  "block.legendarymonuments.temple_lock_activated": {
+    "en": "Temple Lock Activated",
+    "mod": "Tranca do Templo Ativada"
+  },
+  "item.legendarymonuments.lugia_key": {
+    "en": "Lugia Key",
+    "mod": "Chave de Lugia"
+  },
+  "block.legendarymonuments.lugia_lock": {
+    "en": "Lugia Lock",
+    "mod": "Tranca de Lugia"
+  },
+  "block.legendarymonuments.lugia_lock_activated": {
+    "en": "Lugia Lock Activated",
+    "mod": "Tranca de Lugia Ativada"
+  },
+  "block.legendarymonuments.victini_lock": {
+    "en": "Victini Lock",
+    "mod": "Tranca de Victini"
+  },
+  "item.legendarymonuments.liberty_pass": {
+    "en": "Liberty Pass",
+    "mod": "Ticket de Liberdade"
+  },
+  "block.legendarymonuments.regigigas_lock": {
+    "en": "Regigigas Lock",
+    "mod": "Tranca de Regigigas"
+  },
+  "block.legendarymonuments.registeel_lock": {
+    "en": "Registeel Lock",
+    "mod": "Tranca de Registeel"
+  },
+  "block.legendarymonuments.elekidrago_lock": {
+    "en": "Elekidrago Lock",
+    "mod": "Tranca de Elekidrago"
+  },
+  "block.legendarymonuments.regice_lock": {
+    "en": "Regice Lock",
+    "mod": "Tranca de Regice"
+  },
+  "block.legendarymonuments.regirock_lock": {
+    "en": "Regirock Lock",
+    "mod": "Tranca de Regirock"
+  },
+  "item.legendarymonuments.truthbottle": {
+    "en": "Truth Bottle",
+    "mod": "Frasco da Verdade"
+  },
+  "item.legendarymonuments.idealsbottle": {
+    "en": "Ideals Bottle",
+    "mod": "Frasco dos Ideais"
+  },
+  "item.legendarymonuments.lightstone_shard": {
+    "en": "Light Stone Shard",
+    "mod": "Fragmento de Pedra da Luz"
+  },
+  "item.legendarymonuments.darkstone_shard": {
+    "en": "Dark Stone Shard",
+    "mod": "Fragmento de Pedra das Trevas"
+  },
+  "item.legendarymonuments.lightstone": {
+    "en": "Light Stone",
+    "mod": "Pedra da Luz"
+  },
+  "item.legendarymonuments.darkstone": {
+    "en": "Dark Stone",
+    "mod": "Pedra das Trevas"
+  },
+  "item.legendarymonuments.iceroot_carrot": {
+    "en": "Iceroot Carrot",
+    "mod": "Cenoura de Raiz de Gelo"
+  },
+  "block.legendarymonuments.iceroot_carrot": {
+    "en": "Iceroot Carrot Seeds",
+    "mod": "Sementes de Cenoura de Raiz de Gelo"
+  },
+  "item.legendarymonuments.jar": {
+    "en": "Jar",
+    "mod": "Pote"
+  },
+  "item.legendarymonuments.soul_jar": {
+    "en": "Soul Jar",
+    "mod": "Pote de Almas"
+  },
+  "item.legendarymonuments.meltan_candy": {
+    "en": "Meltan Candy",
+    "mod": "Doce de Meltan"
+  },
+  "item.legendarymonuments.tablet_of_reawakening": {
+    "en": "Tablet of Reawakening",
+    "mod": "Tábua do Despertar"
+  },
+  "item.legendarymonuments.azure_flute": {
+    "en": "Azure Flute",
+    "mod": "Flauta de Azur"
+  },
+  "item.legendarymonuments.space_globe": {
+    "en": "Space Globe",
+    "mod": "Globo do Espaço"
+  },
+  "item.legendarymonuments.time_globe": {
+    "en": "Time Globe",
+    "mod": "Globo do Tempo"
+  },
+  "item.legendarymonuments.antimatter_globe": {
+    "en": "Antimatter Globe",
+    "mod": "Globo de Antimatéria"
+  },
+  "item.legendarymonuments.cosmic_bag": {
+    "en": "Cosmic Catalyst",
+    "mod": "Catalisador Cósmico"
+  },
+  "item.legendarymonuments.proof_of_conquest_m": {
+    "en": "Proof of Conquest (M)",
+    "mod": "Prova de Conquista (M)"
+  },
+  "item.legendarymonuments.proof_of_conquest_a": {
+    "en": "Proof of Conquest (A)",
+    "mod": "Prova de Conquista (A)"
+  },
+  "item.legendarymonuments.proof_of_conquest_u": {
+    "en": "Proof of Conquest (U)",
+    "mod": "Prova de Conquista (U)"
+  },
+  "item.legendarymonuments.curry_of_justice": {
+    "en": "Curry of Justice",
+    "mod": "Curry da Justiça"
+  },
+  "item.legendarymonuments.special_spices": {
+    "en": "Special Spices",
+    "mod": "Especiarias Especiais"
+  },
+  "item.legendarymonuments.special_leafy_greens": {
+    "en": "Special Leafy Greens",
+    "mod": "Vegetais Folhosos Especiais"
+  },
+  "item.legendarymonuments.special_meat_chunks": {
+    "en": "Special Meat Chunks",
+    "mod": "Pedaços de Carne Especiais"
+  },
+  "item.legendarymonuments.urn_of_embers": {
+    "en": "Urn of Embers",
+    "mod": "Urna das Brasas"
+  },
+  "item.legendarymonuments.urn_of_storms": {
+    "en": "Urn of Storms",
+    "mod": "Urna das Tempestades"
+  },
+  "item.legendarymonuments.urn_of_frost": {
+    "en": "Urn of Frost",
+    "mod": "Urna da Geada"
+  },
+  "item.legendarymonuments.galarian_urn_of_embers": {
+    "en": "Galarian Urn of Embers",
+    "mod": "Urna das Brasas de Galar"
+  },
+  "item.legendarymonuments.galarian_urn_of_storms": {
+    "en": "Galarian Urn of Storms",
+    "mod": "Urna das Tempestades de Galar"
+  },
+  "item.legendarymonuments.galarian_urn_of_frost": {
+    "en": "Galarian Urn of Frost",
+    "mod": "Urna da Geada de Galar"
+  },
+  "item.legendarymonuments.galar_particle": {
+    "en": "Galar Particle",
+    "mod": "Partícula de Galar"
+  },
+  "item.legendarymonuments.herosword": {
+    "en": "Hero Sword",
+    "mod": "Espada do Herói"
+  },
+  "item.legendarymonuments.heroshield": {
+    "en": "Hero Shield",
+    "mod": "Escudo do Herói"
+  },
+  "item.legendarymonuments.regice_tablet": {
+    "en": "Regice Tablet",
+    "mod": "Tábua de Regice"
+  },
+  "item.legendarymonuments.regirock_tablet": {
+    "en": "Regirock Tablet",
+    "mod": "Tábua de Regirock"
+  },
+  "item.legendarymonuments.registeel_tablet": {
+    "en": "Registeel Tablet",
+    "mod": "Tábua de Registeel"
+  },
+  "item.legendarymonuments.regieleki_tablet": {
+    "en": "Regieleki Tablet",
+    "mod": "Tábua de Regieleki"
+  },
+  "item.legendarymonuments.regidrago_tablet": {
+    "en": "Regidrago Tablet",
+    "mod": "Tábua de Regidrago"
+  },
+  "item.legendarymonuments.steel_pauldron": {
+    "en": "Steel Pauldron",
+    "mod": "Espaldeira de Aço"
+  },
+  "item.legendarymonuments.electric_pauldron": {
+    "en": "Electric Pauldron",
+    "mod": "Espaldeira Elétrica"
+  },
+  "item.legendarymonuments.ice_pauldron": {
+    "en": "Ice Pauldron",
+    "mod": "Espaldeira de Gelo"
+  },
+  "item.legendarymonuments.rock_pauldron": {
+    "en": "Rock Pauldron",
+    "mod": "Espaldeira de Rocha"
+  },
+  "item.legendarymonuments.dragon_pauldron": {
+    "en": "Dragon Pauldron",
+    "mod": "Espaldeira de Dragão"
+  },
+  "item.legendarymonuments.titan_pauldron": {
+    "en": "Titan Pauldron",
+    "mod": "Espaldeira de Titã"
+  },
+  "item.legendarymonuments.titan_hammer": {
+    "en": "Titan Hammer",
+    "mod": "Martelo de Titã"
+  },
+  "item.legendarymonuments.golem_scrap": {
+    "en": "Golem Scrap",
+    "mod": "Restos de Golem"
+  },
+  "item.legendarymonuments.electric_golem_ingot": {
+    "en": "Electric Golem Ingot",
+    "mod": "Lingote de Golem Elétrico"
+  },
+  "item.legendarymonuments.dragon_golem_ingot": {
+    "en": "Dragon Golem Ingot",
+    "mod": "Lingote de Golem de Dragão"
+  },
+  "item.legendarymonuments.rock_golem_ingot": {
+    "en": "Rock Golem Ingot",
+    "mod": "Lingote de Golem de Rocha"
+  },
+  "item.legendarymonuments.ice_golem_ingot": {
+    "en": "Ice Golem Ingot",
+    "mod": "Lingote de Golem de Gelo"
+  },
+  "item.legendarymonuments.steel_golem_ingot": {
+    "en": "Steel Golem Ingot",
+    "mod": "Lingote de Golem de Aço"
+  },
+  "item.legendarymonuments.electric_golem_key": {
+    "en": "Electric Golem Key",
+    "mod": "Chave do Golem Elétrico"
+  },
+  "item.legendarymonuments.dragon_golem_key": {
+    "en": "Dragon Golem Key",
+    "mod": "Chave do Golem de Dragão"
+  },
+  "item.legendarymonuments.rock_golem_key": {
+    "en": "Rock Golem Key",
+    "mod": "Chave do Golem de Rocha"
+  },
+  "item.legendarymonuments.ice_golem_key": {
+    "en": "Ice Golem Key",
+    "mod": "Chave do Golem de Gelo"
+  },
+  "item.legendarymonuments.steel_golem_key": {
+    "en": "Steel Golem Key",
+    "mod": "Chave do Golem de Aço"
+  },
+  "item.legendarymonuments.titan_key": {
+    "en": "Titan Key",
+    "mod": "Chave de Titã"
+  },
+  "item.legendarymonuments.origin_key": {
+    "en": "Origin Key",
+    "mod": "Chave de Origem"
+  },
+  "item.legendarymonuments.magma_stone": {
+    "en": "Magma Stone",
+    "mod": "Pedra de Magma"
+  },
+  "item.legendarymonuments.molten_stone": {
+    "en": "Molten Stone",
+    "mod": "Pedra Derretida"
+  },
+  "item.legendarymonuments.arctic_stone": {
+    "en": "Arctic Stone",
+    "mod": "Pedra Ártica"
+  },
+  "item.legendarymonuments.zap_stone": {
+    "en": "Zap Stone",
+    "mod": "Pedra Zap"
+  },
+  "item.legendarymonuments.vortex_stone": {
+    "en": "Vortex Stone",
+    "mod": "Pedra de Vórtice"
+  },
+  "item.legendarymonuments.mesprit_plume": {
+    "en": "Mesprit's Plume",
+    "mod": "Pluma de Mesprit"
+  },
+  "item.legendarymonuments.azelf_fang": {
+    "en": "Azelf's Fang",
+    "mod": "Presa de Azelf"
+  },
+  "item.legendarymonuments.uxie_claw": {
+    "en": "Uxie's Claw",
+    "mod": "Garra de Uxie"
+  },
+  "item.legendarymonuments.old_sea_map": {
+    "en": "Old Sea Map",
+    "mod": "Mapa Marítimo Desatualizado"
+  },
+  "item.legendarymonuments.tuft_of_mew_hair": {
+    "en": "Tuft of Mew Hair",
+    "mod": "Tufo de Pelo de Mew"
+  },
+  "item.legendarymonuments.griseous_key": {
+    "en": "Griseous Key",
+    "mod": "Chave Grisea"
+  },
+  "item.legendarymonuments.ominous_griseous_key": {
+    "en": "Ominous Griseous Key",
+    "mod": "Chave Grisea Sinistra"
+  },
+  "item.legendarymonuments.icerend_seal": {
+    "en": "Icerend Seal",
+    "mod": "Selo do Gelo Cortante"
+  },
+  "item.legendarymonuments.groundblight_seal": {
+    "en": "Groundblight Seal",
+    "mod": "Selo da Terra Arruinada"
+  },
+  "item.legendarymonuments.firescourge_seal": {
+    "en": "Firescourge Seal",
+    "mod": "Selo do Flagelo de Fogo"
+  },
+  "item.legendarymonuments.grasswither_seal": {
+    "en": "Grasswither Seal",
+    "mod": "Selo da Grama Murcha"
+  },
+  "item.legendarymonuments.entei_treat": {
+    "en": "Entei Treat",
+    "mod": "Petisco de Entei"
+  },
+  "item.legendarymonuments.raikou_treat": {
+    "en": "Raikou Treat",
+    "mod": "Petisco de Raikou"
+  },
+  "item.legendarymonuments.suicune_treat": {
+    "en": "Suicune Treat",
+    "mod": "Petisco de Suicune"
+  },
+  "item.legendarymonuments.latios_treat": {
+    "en": "Latios Treat",
+    "mod": "Petisco de Latios"
+  },
+  "item.legendarymonuments.latias_treat": {
+    "en": "Latias Treat",
+    "mod": "Petisco de Latias"
+  },
+  "item.legendarymonuments.poketreat_box": {
+    "en": "Poketreat Box",
+    "mod": "Caixa de Pokepetiscos"
+  },
+  "item.legendarymonuments.shadowy_cowl": {
+    "en": "Shadowy Cowl",
+    "mod": "Capuz Sombrio"
+  },
+  "item.legendarymonuments.old_fighters_towel": {
+    "en": "Old Fighters Towel",
+    "mod": "Toalha de Lutador Desatualizada"
+  },
+  "item.legendarymonuments.shadow_ichor_bucket": {
+    "en": "Shadow Ichor Bucket",
+    "mod": "Balde de Icor Sombrio"
+  },
+  "item.legendarymonuments.dream_string": {
+    "en": "Dream String",
+    "mod": "Linha de Devaneio"
+  },
+  "item.legendarymonuments.gs_ball": {
+    "en": "GS Ball",
+    "mod": "Bola GS"
   },
   "item.legendarymonuments.dream_string.drop": {
-    "en": "You found a Dream String in the darkness!"
+    "en": "You found a Dream String in the darkness!",
+    "mod": "Você encontrou uma Linha de Devaneio na escuridão!"
   },
   "item.legendarymonuments.tablet_of_reawakening.charge": {
-    "en": "Tablet of Reawakening: %s%% full"
+    "en": "Tablet of Reawakening: %s%% full",
+    "mod": "Tábua do Despertar: %s%% cheia"
   },
   "item.legendarymonuments.tablet_of_reawakening.full": {
-    "en": "Tablet of Reawakening: 100% full"
+    "en": "Tablet of Reawakening: 100% full",
+    "mod": "Tábua do Despertar: 100% cheia"
+  },
+  "item.legendarymonuments.red_feather": {
+    "en": "Red Feather",
+    "mod": "Pena Vermelha"
+  },
+  "item.legendarymonuments.blue_feather": {
+    "en": "Blue Feather",
+    "mod": "Pena Azul"
+  },
+  "item.legendarymonuments.yellow_feather": {
+    "en": "Yellow Feather",
+    "mod": "Pena Amarela"
+  },
+  "item.legendarymonuments.celestica_flute": {
+    "en": "Celestica Flute",
+    "mod": "Flauta de Celestica"
+  },
+  "item.legendarymonuments.titan_core": {
+    "en": "Titan Core",
+    "mod": "Núcleo de Titã"
+  },
+  "item.legendarymonuments.rainbow_feather": {
+    "en": "Rainbow Feather",
+    "mod": "Pena Arco-Íris"
+  },
+  "item.legendarymonuments.lunar_feather": {
+    "en": "Lunar Feather",
+    "mod": "Pena Lunar"
+  },
+  "item.legendarymonuments.nightmare_essence": {
+    "en": "Nightmare Essence",
+    "mod": "Essência de Pesadelo"
+  },
+  "item.legendarymonuments.fullmoon_whistle": {
+    "en": "Fulmoon Whistle",
+    "mod": "Apito da Lua Cheia"
+  },
+  "item.legendarymonuments.newmoon_whistle": {
+    "en": "Newmoon Whistle",
+    "mod": "Apito da Lua Nova"
+  },
+  "item.legendarymonuments.distortion_portal": {
+    "en": "Distortion Portal",
+    "mod": "Portal de Distorção"
+  },
+  "item.legendarymonuments.grunt_spawn_egg": {
+    "en": "Grunt Spawn Egg",
+    "mod": "Gerador de Ovos de Recruta"
+  },
+  "item.legendarymonuments.silver_wing": {
+    "en": "Silver Wing",
+    "mod": "Asa de Prata"
+  },
+  "item.legendarymonuments.raw_origin": {
+    "en": "Raw Origin",
+    "mod": "Origem Bruta"
+  },
+  "item.legendarymonuments.origin_ingot": {
+    "en": "Origin Ingot",
+    "mod": "Lingote de Origem"
+  },
+  "item.legendarymonuments.red_chain": {
+    "en": "Red Chain",
+    "mod": "Corrente Vermelha"
+  },
+  "item.legendarymonuments.fragmented_red_chain": {
+    "en": "Fragmented Red Chain",
+    "mod": "Fragmento de Corrente Vermelha"
+  },
+  "block.legendarymonuments.origin_glass": {
+    "en": "Origin Glass",
+    "mod": "Vidro de Origem"
+  },
+  "block.legendarymonuments.origin_glass_stairs": {
+    "en": "Origin Glass Stairs",
+    "mod": "Escadas de Vidro de Origem"
+  },
+  "block.legendarymonuments.origin_glass_slab": {
+    "en": "Origin Glass Slab",
+    "mod": "Laje de Vidro de Origem"
+  },
+  "block.legendarymonuments.sandstone_pressure_plate": {
+    "en": "Sandstone Pressure Plate",
+    "mod": "Placa de Pressão de Arenito"
+  },
+  "block.legendarymonuments.distortion_deepslate": {
+    "en": "Distortion Deepslate",
+    "mod": "Ardosiabissal de Distorção"
+  },
+  "block.legendarymonuments.distortion_iron_ore": {
+    "en": "Distortion Iron Ore",
+    "mod": "Minério de Ferro de Distorção"
+  },
+  "block.legendarymonuments.distortion_deepslate_iron_ore": {
+    "en": "Distortion Deepslate Iron Ore",
+    "mod": "Minério de Ferro de Ardosiabissal de Distorção"
+  },
+  "block.legendarymonuments.distortion_origin_ore": {
+    "en": "Distortion Origin Ore",
+    "mod": "Minério de Origem de Distorção"
+  },
+  "block.legendarymonuments.distortion_crystal": {
+    "en": "Distortion Crystal",
+    "mod": "Cristal de Distorção"
+  },
+  "block.legendarymonuments.distortion_crystal_block": {
+    "en": "Distortion Crystal Block",
+    "mod": "Bloco de Cristal de Distorção"
+  },
+  "block.legendarymonuments.origin_block": {
+    "en": "Origin Block",
+    "mod": "Bloco de Origem"
+  },
+  "block.legendarymonuments.origin_lock": {
+    "en": "Origin Lock",
+    "mod": "Tranca de Origem"
+  },
+  "block.legendarymonuments.electric_golem_block": {
+    "en": "Electric Golem Block",
+    "mod": "Bloco do Golem Elétrico"
+  },
+  "block.legendarymonuments.dragon_golem_block": {
+    "en": "Dragon Golem Block",
+    "mod": "Bloco do Golem de Dragão"
+  },
+  "block.legendarymonuments.rock_golem_block": {
+    "en": "Rock Golem Block",
+    "mod": "Bloco do Golem de Rocha"
+  },
+  "block.legendarymonuments.ice_golem_block": {
+    "en": "Ice Golem Block",
+    "mod": "Bloco do Golem de Gelo"
+  },
+  "block.legendarymonuments.steel_golem_block": {
+    "en": "Steel Golem Block",
+    "mod": "Bloco do Golem de Aço"
+  },
+  "block.legendarymonuments.suitcase_block": {
+    "en": "Suitcase Workstation",
+    "mod": "Bancada de Mala"
+  },
+  "block.legendarymonuments.sanctuary_block": {
+    "en": "Sanctuary Block",
+    "mod": "Bloco de Santuário"
+  },
+  "block.legendarymonuments.teleport_platform": {
+    "en": "Teleport Platform",
+    "mod": "Plataforma de Teletransporte"
+  },
+  "block.legendarymonuments.red_couch": {
+    "en": "Red Couch",
+    "mod": "Sofá Vermelho"
+  },
+  "block.legendarymonuments.television": {
+    "en": "Television",
+    "mod": "Televisão"
+  },
+  "block.legendarymonuments.stool": {
+    "en": "Stool",
+    "mod": "Banquinho"
+  },
+  "block.legendarymonuments.statue": {
+    "en": "Statue",
+    "mod": "Estátua"
   },
   "entity.legendarymonuments.grunt": {
-    "en": "Grunt"
+    "en": "Grunt",
+    "mod": "Recruta"
+  },
+  "block.legendarymonuments.meltan_box": {
+    "en": "Meltan Box",
+    "mod": "Caixa de Meltan"
+  },
+  "block.legendarymonuments.steed_pedestal": {
+    "en": "Steed Pedestal",
+    "mod": "Pedestal de Montaria"
+  },
+  "block.legendarymonuments.ancient_rubble_ore": {
+    "en": "Ancient Rubble",
+    "mod": "Escombros Antigos"
+  },
+  "block.legendarymonuments.galarian_torch": {
+    "en": "Galarian Torch",
+    "mod": "Tocha de Galar"
+  },
+  "block.legendarymonuments.galar_particle_ore": {
+    "en": "Galar Particle Ore",
+    "mod": "Minério de Partícula de Galar"
+  },
+  "block.legendarymonuments.deepslate_galar_particle_ore": {
+    "en": "Deepslate Galar Particle Ore",
+    "mod": "Minério de Partícula de Galar de Ardosiabissal"
+  },
+  "block.legendarymonuments.galar_particle_block": {
+    "en": "Galar Particle Block",
+    "mod": "Bloco de Partícula de Galar"
+  },
+  "block.legendarymonuments.galarian_urn_of_frost_block": {
+    "en": "Galarian Urn of Frost Decoration",
+    "mod": "Urna do Gelo de Galar"
+  },
+  "block.legendarymonuments.galarian_urn_of_embers_block": {
+    "en": "Galarian Urn of Embers Decoration",
+    "mod": "Urna das Brasas de Galar"
+  },
+  "block.legendarymonuments.galarian_urn_of_storms_block": {
+    "en": "Galarian Urn of Storms Decoration",
+    "mod": "Urna das Tempestades de Galar"
+  },
+  "block.legendarymonuments.urn_of_frost_block": {
+    "en": "Urn of Frost Decoration",
+    "mod": "Urna do Gelo"
+  },
+  "block.legendarymonuments.urn_of_storms_block": {
+    "en": "Urn of Storms Decoration",
+    "mod": "Urna das Tempestades"
+  },
+  "block.legendarymonuments.urn_of_embers_block": {
+    "en": "Urn of Embers Decoration",
+    "mod": "Urna das Brasas"
+  },
+  "block.legendarymonuments.pokemon_trial_spawner": {
+    "en": "Pokémon Trial Spawner",
+    "mod": "Gerador de Desafio Pokémon"
+  },
+  "block.legendarymonuments.regi_statue": {
+    "en": "Regi Statue",
+    "mod": "Estátua de Regi"
+  },
+  "block.legendarymonuments.correct_regi_light": {
+    "en": "Correct Regi Light",
+    "mod": "Luz de Regi Correta"
+  },
+  "block.legendarymonuments.false_regi_light": {
+    "en": "False Regi Light",
+    "mod": "Luz de Regi Falsa"
+  },
+  "block.legendarymonuments.dream_catcher": {
+    "en": "Dream Catcher",
+    "mod": "Apanhador de Devaneios"
+  },
+  "block.legendarymonuments.distortion_cobblestone": {
+    "en": "Distortion Cobblestone",
+    "mod": "Pedregulho da Distorção"
+  },
+  "block.legendarymonuments.distortion_stone": {
+    "en": "Distortion Stone",
+    "mod": "Pedra da Distorção"
+  },
+  "block.legendarymonuments.distortion_log": {
+    "en": "Distortion Log",
+    "mod": "Tronco da Distorção"
+  },
+  "block.legendarymonuments.distortion_leaves": {
+    "en": "Distortion Leaves",
+    "mod": "Folhas da Distorção"
+  },
+  "block.legendarymonuments.distortion_planks": {
+    "en": "Distortion Planks",
+    "mod": "Tábuas da Distorção"
+  },
+  "block.legendarymonuments.distortion_stairs": {
+    "en": "Distortion Stairs",
+    "mod": "Escadas da Distorção"
+  },
+  "block.legendarymonuments.distortion_slab": {
+    "en": "Distortion Slab",
+    "mod": "Laje da Distorção"
+  },
+  "block.legendarymonuments.distortion_fence": {
+    "en": "Distortion Fence",
+    "mod": "Cerca da Distorção"
+  },
+  "block.legendarymonuments.distortion_fence_gate": {
+    "en": "Distortion Fence Gate",
+    "mod": "Portão da Distorção"
+  },
+  "block.legendarymonuments.distortion_button": {
+    "en": "Distortion Button",
+    "mod": "Botão da Distorção"
+  },
+  "block.legendarymonuments.distortion_pressure_plate": {
+    "en": "Distortion Pressure Plate",
+    "mod": "Placa de Pressão da Distorção"
+  },
+  "block.legendarymonuments.distortion_sign": {
+    "en": "Distortion Sign",
+    "mod": "Placa da Distorção"
+  },
+  "block.legendarymonuments.distortion_hanging_sign": {
+    "en": "Distortion Hanging Sign",
+    "mod": "Placa Pendurada da Distorção"
+  },
+  "block.legendarymonuments.distortion_door": {
+    "en": "Distortion Door",
+    "mod": "Porta da Distorção"
+  },
+  "block.legendarymonuments.distortion_trapdoor": {
+    "en": "Distortion Trapdoor",
+    "mod": "Alçapão da Distorção"
+  },
+  "block.legendarymonuments.distortion_sapling": {
+    "en": "Distortion Tree Sapling",
+    "mod": "Muda de Árvore da Distorção"
+  },
+  "block.legendarymonuments.distortion_cobblestone_bricks": {
+    "en": "Distortion Cobblestone Bricks",
+    "mod": "Tijolos de Pedregulho da Distorção"
+  },
+  "block.legendarymonuments.distortion_deepslate_bricks": {
+    "en": "Distortion Deepslate Bricks",
+    "mod": "Tijolos de Ardosiabissal da Distorção"
+  },
+  "block.legendarymonuments.distortion_cobblestone_bricks_stairs": {
+    "en": "Distortion Cobblestone Bricks Stairs",
+    "mod": "Escadas de Tijolos de Pedregulho da Distorção"
+  },
+  "block.legendarymonuments.distortion_cobblestone_bricks_slab": {
+    "en": "Distortion Cobblestone Bricks Slab",
+    "mod": "Laje de Tijolos de Pedregulho da Distorção"
+  },
+  "block.legendarymonuments.distortion_cobblestone_bricks_wall": {
+    "en": "Distortion Cobblestone Bricks Wall",
+    "mod": "Muro de Tijolos de Pedregulho da Distorção"
+  },
+  "block.legendarymonuments.distortion_deepslate_bricks_stairs": {
+    "en": "Distortion Deepslate Bricks Stairs",
+    "mod": "Escadas de Tijolos de Ardosiabissal da Distorção"
+  },
+  "block.legendarymonuments.distortion_deepslate_bricks_slab": {
+    "en": "Distortion Deepslate Bricks Slab",
+    "mod": "Laje de Tijolos de Ardosiabissal da Distorção"
+  },
+  "block.legendarymonuments.distortion_deepslate_bricks_wall": {
+    "en": "Distortion Deepslate Bricks Wall",
+    "mod": "Muro de Tijolos de Ardosiabissal da Distorção"
+  },
+  "block.legendarymonuments.cosmic_dust_block": {
+    "en": "Cosmic Dust",
+    "mod": "Poeira Cósmica"
+  },
+  "block.legendarymonuments.terrakion_footprints": {
+    "en": "Terrakion Footprints",
+    "mod": "Pegadas de Terrakion"
+  },
+  "block.legendarymonuments.cobalion_footprints": {
+    "en": "Cobalion Footprints",
+    "mod": "Pegadas de Cobalion"
+  },
+  "block.legendarymonuments.virizion_footprints": {
+    "en": "Virizion Footprints",
+    "mod": "Pegadas de Virizion"
+  },
+  "block.legendarymonuments.pedestal": {
+    "en": "Pedestal Block",
+    "mod": "Bloco de Pedestal"
+  },
+  "block.legendarymonuments.giratina_pedestal": {
+    "en": "Giratina Pedestal",
+    "mod": "Pedestal de Giratina"
+  },
+  "block.legendarymonuments.palkia_pedestal": {
+    "en": "Palkia Pedestal",
+    "mod": "Pedestal de Palkia"
+  },
+  "block.legendarymonuments.latias_pedestal": {
+    "en": "Lati Pedestal",
+    "mod": "Pedestal de Lati"
+  },
+  "block.legendarymonuments.dialga_pedestal": {
+    "en": "Dialga Pedestal",
+    "mod": "Pedestal de Dialga"
+  },
+  "block.legendarymonuments.suicune_pedestal": {
+    "en": "Suicune Pedestal",
+    "mod": "Pedestal de Suicune"
+  },
+  "block.legendarymonuments.entei_pedestal": {
+    "en": "Entei Pedestal",
+    "mod": "Pedestal de Entei"
+  },
+  "block.legendarymonuments.raikou_pedestal": {
+    "en": "Raikou Pedestal",
+    "mod": "Pedestal de Raikou"
+  },
+  "block.legendarymonuments.lugia_pedestal": {
+    "en": "Lugia Pedestal",
+    "mod": "Pedestal de Lugia"
+  },
+  "block.legendarymonuments.ho_oh_pedestal": {
+    "en": "Ho-oh Pedestal",
+    "mod": "Pedestal de Ho-Oh"
+  },
+  "block.legendarymonuments.hoopa_pedestal": {
+    "en": "Hoopa Pedestal",
+    "mod": "Pedestal de Hoopa"
+  },
+  "block.legendarymonuments.zacian_pedestal": {
+    "en": "Zacian Pedestal",
+    "mod": "Pedestal de Zacian"
+  },
+  "block.legendarymonuments.zamazenta_pedestal": {
+    "en": "Zamazenta Pedestal",
+    "mod": "Pedestal de Zamazenta"
+  },
+  "block.legendarymonuments.kyurem_pedestal": {
+    "en": "Kyurem Pedestal",
+    "mod": "Pedestal de Kyurem"
+  },
+  "block.legendarymonuments.reshiram_pedestal": {
+    "en": "Reshiram Pedestal",
+    "mod": "Pedestal de Reshiram"
+  },
+  "block.legendarymonuments.zekrom_pedestal": {
+    "en": "Zekrom Pedestal",
+    "mod": "Pedestal de Zekrom"
+  },
+  "block.legendarymonuments.mew_pedestal": {
+    "en": "Mew Pedestal",
+    "mod": "Pedestal de Mew"
+  },
+  "block.legendarymonuments.heatran_pedestal": {
+    "en": "Heatran Pedestal",
+    "mod": "Pedestal de Heatran"
+  },
+  "block.legendarymonuments.ilex_shrine": {
+    "en": "Ilex Shrine",
+    "mod": "Santuário de Ilex"
+  },
+  "block.legendarymonuments.eternatus_cocoon": {
+    "en": "Eternatus Cocoon",
+    "mod": "Casulo de Eternatus"
+  },
+  "block.legendarymonuments.firescourge_shrine": {
+    "en": "Firescourge Shrine",
+    "mod": "Santuário do Flagelo de Fogo"
+  },
+  "block.legendarymonuments.icerend_shrine": {
+    "en": "Icerend Shrine",
+    "mod": "Santuário da Geada Dilacerante"
+  },
+  "block.legendarymonuments.groundblight_shrine": {
+    "en": "Groundblight Shrine",
+    "mod": "Santuário da Ruína Terrestre"
+  },
+  "block.legendarymonuments.grasswither_shrine": {
+    "en": "Grasswither Shrine",
+    "mod": "Santuário do Definhar da Grama"
+  },
+  "block.legendarymonuments.firescourge_stake": {
+    "en": "Firescourge Stake",
+    "mod": "Estaca do Flagelo de Fogo"
+  },
+  "block.legendarymonuments.icerend_stake": {
+    "en": "Icerend Stake",
+    "mod": "Estaca da Geada Dilacerante"
+  },
+  "block.legendarymonuments.groundblight_stake": {
+    "en": "Groundblight Stake",
+    "mod": "Estaca da Ruína Terrestre"
+  },
+  "block.legendarymonuments.grasswither_stake": {
+    "en": "Grasswither Stake",
+    "mod": "Estaca do Definhar da Grama"
   },
   "message.legendarymonuments.footprint_found": {
-    "en": "%d/%d %s footprints found"
+    "en": "%d/%d %s footprints found",
+    "mod": "%d/%d pegadas de %s encontradas"
   },
   "message.legendarymonuments.collection_complete": {
-    "en": "You have collected all %s footprints!"
+    "en": "You have collected all %s footprints!",
+    "mod": "Você coletou todas as pegadas de %s!"
+  },
+  "itemGroup.legendarymonuments.legendary_monuments_group": {
+    "en": "Legendary Monuments"
   },
   "item.legendarymonuments.urn.progress": {
-    "en": "Progress: %d/%d"
+    "en": "Progress: %d/%d",
+    "mod": "Progresso: %d/%d"
   },
   "item.legendarymonuments.urn.update": {
-    "en": "Your urn absorbs energy from %s! Progress: %d/%d"
+    "en": "Your urn absorbs energy from %s! Progress: %d/%d",
+    "mod": "Sua urna absorve energia de %s! Progresso: %d/%d"
   },
   "item.legendarymonuments.urn.complete": {
-    "en": "Your urn is now fully charged! Right-click again to summon a legendary Pokémon!"
+    "en": "Your urn is now fully charged! Right-click again to summon a legendary Pokémon!",
+    "mod": "Sua urna está totalmente carregada! Clique com o botão direito novamente para evocar um Pokémon lendário!"
   },
   "item.legendarymonuments.urn.spawned": {
-    "en": "The power of the urn summons %s!"
+    "en": "The power of the urn summons %s!",
+    "mod": "O poder da urna evoca %s!"
   },
   "item.legendarymonuments.urn.spawned.shiny": {
-    "en": "The power of the urn summons a SHINY %s!"
+    "en": "The power of the urn summons a SHINY %s!",
+    "mod": "O poder da urna evoca um %s BRILHANTE!"
   },
   "item.legendarymonuments.urn.tooltip.type": {
-    "en": "Type: %s"
+    "en": "Type: %s",
+    "mod": "Tipo: %s"
   },
   "item.legendarymonuments.urn.tooltip.progress": {
-    "en": "Progress: %d/%d"
+    "en": "Progress: %d/%d",
+    "mod": "Progresso: %d/%d"
   },
   "item.legendarymonuments.urn.tooltip.ready": {
-    "en": "Ready to summon! Right-click to release the power"
+    "en": "Ready to summon! Right-click to release the power",
+    "mod": "Pronto para evocar! Clique com o botão direito para liberar o poder"
   },
   "item.legendarymonuments.urn.tooltip.instruction": {
-    "en": "Defeat Pokémon of the matching type to charge"
+    "en": "Defeat Pokémon of the matching type to charge",
+    "mod": "Derrote Pokémon do tipo correspondente para carregar"
   },
   "item.legendarymonuments.urn.stone.received": {
-    "en": "You received a %s"
+    "en": "You received a %s",
+    "mod": "Você recebeu: %s"
   },
   "item.legendarymonuments.curry_of_justice.tooltip.1": {
-    "en": "A delicious curry that lures Keldeo."
+    "en": "A delicious curry that lures Keldeo.",
+    "mod": "Um curry delicioso que atrai Keldeo."
   },
   "item.legendarymonuments.curry_of_justice.tooltip.2": {
-    "en": "Right-click to lure Keldeo"
+    "en": "Right-click to lure Keldeo",
+    "mod": "Clique com o botão direito para atrair Keldeo"
   },
   "item.legendarymonuments.proof_of_conquest_m.tooltip.1": {
-    "en": "Right-click to summon Mesprit"
+    "en": "Right-click to summon Mesprit",
+    "mod": "Clique com o botão direito para evocar Mesprit"
   },
   "item.legendarymonuments.proof_of_conquest_a.tooltip.1": {
-    "en": "Right-click to summon Azelf"
+    "en": "Right-click to summon Azelf",
+    "mod": "Clique com o botão direito para evocar Azelf"
   },
   "item.legendarymonuments.proof_of_conquest_u.tooltip.1": {
-    "en": "Right-click to summon Uxie"
+    "en": "Right-click to summon Uxie",
+    "mod": "Clique com o botão direito para evocar Uxie"
   },
   "item.legendarymonuments.fullmoon_whistle.tooltip.1": {
-    "en": "A whistle that produces a sound you remember from your dreams"
+    "en": "A whistle that produces a sound you remember from your dreams",
+    "mod": "Um apito que produz um som de que você se lembra em seus devaneios"
   },
   "item.legendarymonuments.fullmoon_whistle.tooltip.2": {
-    "en": "Right-click to summon Cresselia"
+    "en": "Right-click to summon Cresselia",
+    "mod": "Clique com o botão direito para evocar Cresselia"
   },
   "item.legendarymonuments.newmoon_whistle.tooltip.1": {
-    "en": "A whistle that produces a sound you remember from your nightmares"
+    "en": "A whistle that produces a sound you remember from your nightmares",
+    "mod": "Um apito que produz um som de que você se lembra em seus pesadelos"
   },
   "item.legendarymonuments.newmoon_whistle.tooltip.2": {
-    "en": "Right-click to summon Darkrai"
+    "en": "Right-click to summon Darkrai",
+    "mod": "Clique com o botão direito para evocar Darkrai"
   },
   "item.legendarymonuments.titan_hammer.tooltip": {
-    "en": "A mighty hammer that shakes the earth"
+    "en": "A mighty hammer that shakes the earth",
+    "mod": "Um martelo poderoso que estremece a terra"
   },
   "item.legendarymonuments.silver_wing.tooltip.1": {
-    "en": "Increases Lugia's Special Attack and Special Defense by 50% when held."
+    "en": "Increases Lugia's Special Attack and Special Defense by 50% when held.",
+    "mod": "Aumenta o Ataque Especial e a Defesa Especial de Lugia em 50% quando segurado."
   },
   "item.legendarymonuments.vortex_stone.tooltip.1": {
-    "en": "A stone infused with the torrential power of Articuno, Zapdos, and Moltres. Whoever possesses this stone has earned the right to challenge Lugia."
+    "en": "A stone infused with the torrential power of Articuno, Zapdos, and Moltres. Whoever possesses this stone has earned the right to challenge Lugia.",
+    "mod": "Uma pedra imbuída com o poder torrencial de Articuno, Zapdos e Moltres. Quem a possui ganha o direito de desafiar Lugia."
   },
   "item.legendarymonuments.cosmic_bag.tooltip.1": {
-    "en": "A catalyst that has the power of the cosmos. It can collect and store cosmic dust"
+    "en": "A catalyst that has the power of the cosmos. It can collect and store cosmic dust",
+    "mod": "Um catalisador com o poder do cosmos. Pode coletar e armazenar poeira cósmica."
   },
   "tooltip.legendarymonuments.lightstone": {
-    "en": "A strange stone that radiates a blazing aura. Used alongside a fire gem to resurrect Reshiram"
+    "en": "A strange stone that radiates a blazing aura. Used alongside a fire gem to resurrect Reshiram",
+    "mod": "Uma pedra estranha que irradia uma aura flamejante. Usada com uma gema de fogo para ressuscitar Reshiram."
   },
   "tooltip.legendarymonuments.darkstone": {
-    "en": "A strange stone that radiates a bursting aura. Used alongside an electric gem to resurrect Zekrom"
+    "en": "A strange stone that radiates a bursting aura. Used alongside an electric gem to resurrect Zekrom",
+    "mod": "Uma pedra estranha que irradia uma aura explosiva. Usada com uma gema elétrica para ressuscitar Zekrom."
   },
   "tooltip.legendarymonuments.lightstone_shard": {
-    "en": "Fragments of the Light stone, it seems to hold immense power"
+    "en": "Fragments of the Light stone, it seems to hold immense power",
+    "mod": "Fragmentos da Pedra da Luz; parecem conter um poder imenso."
   },
   "tooltip.legendarymonuments.darkstone_shard": {
-    "en": "Fragments of the Dark stone, it seems to hold immense power"
+    "en": "Fragments of the Dark stone, it seems to hold immense power",
+    "mod": "Fragmentos da Pedra das Trevas; parecem conter um poder imenso."
   },
   "tooltip.legendarymonuments.truth_bottle": {
-    "en": "Truth given physical form, used alongside the ideals bottle to summon Kyurem"
+    "en": "Truth given physical form, used alongside the ideals bottle to summon Kyurem",
+    "mod": "A verdade em forma física, usada com o frasco de ideais para evocar Kyurem."
   },
   "tooltip.legendarymonuments.ideals_bottle": {
-    "en": "ideals given physical form, used alongside the truth bottle to summon Kyurem"
+    "en": "ideals given physical form, used alongside the truth bottle to summon Kyurem",
+    "mod": "Ideais em forma física, usados com o frasco da verdade para evocar Kyurem."
   },
   "tooltip.legendarymonuments.regi_tablet": {
-    "en": "Can be used to craft the Titan Key"
+    "en": "Can be used to craft the Titan Key",
+    "mod": "Pode ser usado para criar a Chave Titã."
   },
   "tooltip.legendarymonuments.terraberry": {
-    "en": "A berry found in Terrakion's presence, can be used to create the keldo dango"
+    "en": "A berry found in Terrakion's presence, can be used to create the keldo dango",
+    "mod": "Uma baga encontrada na presença de Terrakion; pode ser usada para criar o dango de Keldeo."
   },
   "tooltip.legendarymonuments.viriberry": {
-    "en": "A berry found in Virizion's presence, can be used to create the keldeo dango"
+    "en": "A berry found in Virizion's presence, can be used to create the keldeo dango",
+    "mod": "Uma baga encontrada na presença de Virizion; pode ser usada para criar o dango de Keldeo."
   },
   "tooltip.legendarymonuments.cobalberry": {
-    "en": "A berry found in Cobalion's presence, can be used to create the keldeo dango"
+    "en": "A berry found in Cobalion's presence, can be used to create the keldeo dango",
+    "mod": "Uma baga encontrada na presença de Cobalion; pode ser usada para criar o dango de Keldeo."
   },
   "tooltip.legendarymonuments.magma_stone": {
-    "en": "A stone used to summon Heatran at his cave in the Nether"
+    "en": "A stone used to summon Heatran at his cave in the Nether",
+    "mod": "Uma pedra usada para evocar Heatran em sua caverna no Nether."
   },
   "tooltip.legendarymonuments.molten_stone": {
-    "en": "A stone infused with the power of Moltres"
+    "en": "A stone infused with the power of Moltres",
+    "mod": "Uma pedra imbuída com o poder de Moltres."
   },
   "tooltip.legendarymonuments.arctic_stone": {
-    "en": "A stone infused with the power of Articuno"
+    "en": "A stone infused with the power of Articuno",
+    "mod": "Uma pedra imbuída com o poder de Articuno."
   },
   "tooltip.legendarymonuments.zap_stone": {
-    "en": "A stone infused with the power of Zapdos"
+    "en": "A stone infused with the power of Zapdos",
+    "mod": "Uma pedra imbuída com o poder de Zapdos."
   },
   "tooltip.legendarymonuments.old_sea_map": {
-    "en": "Used to summon Mew in the Final Island"
+    "en": "Used to summon Mew in the Final Island",
+    "mod": "Usado para evocar Mew na Ilha Final."
   },
   "tooltip.legendarymonuments.tuft_of_mew_hair": {
-    "en": "Extremely small hair follicles from Mew. Contains the DNA of every single pokemon."
+    "en": "Extremely small hair follicles from Mew. Contains the DNA of every single pokemon.",
+    "mod": "Folículos capilares minúsculos de Mew. Contêm o DNA de todos os Pokémon."
   },
   "tooltip.legendarymonuments.special_meat_chunks": {
-    "en": "Cobalion's Favorite Snack. A great curry ingredient."
+    "en": "Cobalion's Favorite Snack. A great curry ingredient.",
+    "mod": "O lanche favorito de Cobalion. Um ótimo ingrediente de curry."
   },
   "tooltip.legendarymonuments.special_spices": {
-    "en": "Terrakion's Favorite Snack. A great curry ingredient."
+    "en": "Terrakion's Favorite Snack. A great curry ingredient.",
+    "mod": "O lanche favorito de Terrakion. Um ótimo ingrediente de curry."
   },
   "tooltip.legendarymonuments.special_leafy_greens": {
-    "en": "Virizion's Favorite Snack. A great curry ingredient."
+    "en": "Virizion's Favorite Snack. A great curry ingredient.",
+    "mod": "O lanche favorito de Virizion. Um ótimo ingrediente de curry."
   },
   "tooltip.legendarymonuments.firescourge_seal": {
-    "en": "Used to locate the Firescourge Shrine"
+    "en": "Used to locate the Firescourge Shrine",
+    "mod": "Usado para localizar o Santuário do Flagelo de Fogo."
   },
   "tooltip.legendarymonuments.icerend_seal": {
-    "en": "Used to find the Icerend Shrine"
+    "en": "Used to find the Icerend Shrine",
+    "mod": "Usado para encontrar o Santuário da Geada Dilacerante."
   },
   "tooltip.legendarymonuments.groundblight_seal": {
-    "en": "Used to find the Groundblight Shrine"
+    "en": "Used to find the Groundblight Shrine",
+    "mod": "Usado para encontrar o Santuário da Ruína Terrestre."
   },
   "tooltip.legendarymonuments.grasswither_seal": {
-    "en": "Used to find the Grasswither Shrine"
+    "en": "Used to find the Grasswither Shrine",
+    "mod": "Usado para encontrar o Santuário do Definhar da Grama."
   },
   "tooltip.legendarymonuments.celestica_flute": {
-    "en": "A magical flute used to craft the Azure Flute"
+    "en": "A magical flute used to craft the Azure Flute",
+    "mod": "Uma flauta mágica usada para criar a Flauta Lazúli."
   },
   "tooltip.legendarymonuments.azure_flute": {
-    "en": "A magical flute used to enter the Hall of Origin"
+    "en": "A magical flute used to enter the Hall of Origin",
+    "mod": "Uma flauta mágica usada para entrar no Salão da Origem."
   },
   "tooltip.legendarymonuments.dyna_tree_sapling": {
-    "en": "Place 25 of them in a 5x5 formation to grow a Giant Dyna Tree"
+    "en": "Place 25 of them in a 5x5 formation to grow a Giant Dyna Tree",
+    "mod": "Posicione 25 destas em uma formação 5x5 para cultivar uma Árvore Dyna Gigante."
   },
   "tooltip.legendarymonuments.space_globe": {
-    "en": "A globe that distorts the fabric of space. It hums with the vast energy of Palkia’s domain."
+    "en": "A globe that distorts the fabric of space. It hums with the vast energy of Palkia’s domain.",
+    "mod": "Um globo que distorce o tecido do espaço. Vibra com a vasta energia do domínio de Palkia."
   },
   "tooltip.legendarymonuments.time_globe": {
-    "en": "A sphere pulsating with the rhythm of time itself. Fragments of Dialga’s eternal power swirl within."
+    "en": "A sphere pulsating with the rhythm of time itself. Fragments of Dialga’s eternal power swirl within.",
+    "mod": "Uma esfera que pulsa com o ritmo do próprio tempo. Fragmentos do poder eterno de Dialga giram em seu interior."
   },
   "tooltip.legendarymonuments.antimatter_globe": {
-    "en": "A dark orb radiating void energy. Giratina’s essence twists within, defying reality."
+    "en": "A dark orb radiating void energy. Giratina’s essence twists within, defying reality.",
+    "mod": "Uma orbe sombria que irradia energia do vazio. A essência de Giratina se contorce em seu interior, desafiando a realidade."
   },
   "tooltip.legendarymonuments.steel_golem_key": {
-    "en": "Unlocks the Registeel Room at Snowpoint Temple"
+    "en": "Unlocks the Registeel Room at Snowpoint Temple",
+    "mod": "Desbloqueia a Sala de Registeel no Templo de Snowpoint."
   },
   "tooltip.legendarymonuments.rock_golem_key": {
-    "en": "Unlocks the Regirock Room at Snowpoint Temple"
+    "en": "Unlocks the Regirock Room at Snowpoint Temple",
+    "mod": "Desbloqueia a Sala de Regirock no Templo de Snowpoint."
   },
   "tooltip.legendarymonuments.ice_golem_key": {
-    "en": "Unlocks the Regice Room at Snowpoint Temple"
+    "en": "Unlocks the Regice Room at Snowpoint Temple",
+    "mod": "Desbloqueia a Sala de Regice no Templo de Snowpoint."
   },
   "tooltip.legendarymonuments.electric_golem_key": {
-    "en": "Unlocks the Regieleki/Regidrago Room at Snowpoint Temple"
+    "en": "Unlocks the Regieleki/Regidrago Room at Snowpoint Temple",
+    "mod": "Desbloqueia a Sala de Regieleki/Regidrago no Templo de Snowpoint."
   },
   "tooltip.legendarymonuments.dragon_golem_key": {
-    "en": "Unlocks the Regieleki/Regidrago Room at Snowpoint Temple"
+    "en": "Unlocks the Regieleki/Regidrago Room at Snowpoint Temple",
+    "mod": "Desbloqueia a Sala de Regieleki/Regidrago no Templo de Snowpoint."
   },
   "tooltip.legendarymonuments.titan_key": {
-    "en": "Unlocks the Regigigas Room at Snowpoint Temple"
+    "en": "Unlocks the Regigigas Room at Snowpoint Temple",
+    "mod": "Desbloqueia a Sala de Regigigas no Templo de Snowpoint."
   },
   "tooltip.legendarymonuments.mesprit_plume": {
-    "en": "A delicate feather radiating warmth and sorrow. It carries Mesprit’s power over emotion."
+    "en": "A delicate feather radiating warmth and sorrow. It carries Mesprit’s power over emotion.",
+    "mod": "Uma pena delicada que irradia calor e tristeza. Carrega o poder de Mesprit sobre as emoções."
   },
   "tooltip.legendarymonuments.uxie_claw": {
-    "en": "A claw from the Being of Knowledge. Touching it floods the mind with ancient wisdom."
+    "en": "A claw from the Being of Knowledge. Touching it floods the mind with ancient wisdom.",
+    "mod": "Uma garra do Ser do Conhecimento. Tocá-la inunda a mente com sabedoria ancestral."
   },
   "tooltip.legendarymonuments.azelf_fang": {
-    "en": "A sharp relic imbued with unwavering resolve. Azelf’s spirit of willpower burns within."
+    "en": "A sharp relic imbued with unwavering resolve. Azelf’s spirit of willpower burns within.",
+    "mod": "Uma relíquia afiada imbuída com determinação inabalável. O espírito de força de vontade de Azelf arde em seu interior."
   },
   "item.legendarymonuments.red_chain.tooltip.1": {
-    "en": "Used to summon Palkia and Dialga at the Spear Pillar and to craft Ancient Origin Balls"
+    "en": "Used to summon Palkia and Dialga at the Spear Pillar and to craft Ancient Origin Balls",
+    "mod": "Usado para evocar Palkia e Dialga na Coluna das Lanças e para criar Bolas de Origem Antigas."
   },
   "item.legendarymonuments.red_chain.tooltip.2": {
-    "en": "Can be fixed with origin ingots found in the Distortion World"
+    "en": "Can be fixed with origin ingots found in the Distortion World",
+    "mod": "Pode ser reparado com lingotes de origem encontrados no Mundo da Distorção."
   },
   "tooltip.legendarymonuments.poketreat_box": {
-    "en": "An empty treat box that can be used to store special treats"
+    "en": "An empty treat box that can be used to store special treats",
+    "mod": "Uma caixa de petiscos vazia que pode ser usada para guardar petiscos especiais."
   },
   "tooltip.legendarymonuments.suicune_treat": {
-    "en": "A special treat box that can be used to summon Suicune at the Burned Tower"
+    "en": "A special treat box that can be used to summon Suicune at the Burned Tower",
+    "mod": "Uma caixa de petiscos especial que pode ser usada para evocar Suicune na Torre Queimada."
   },
   "tooltip.legendarymonuments.raikou_treat": {
-    "en": "A special treat box that can be used to summon Raikou at the Burned Tower"
+    "en": "A special treat box that can be used to summon Raikou at the Burned Tower",
+    "mod": "Uma caixa de petiscos especial que pode ser usada para evocar Raikou na Torre Queimada."
   },
   "tooltip.legendarymonuments.entei_treat": {
-    "en": "A special treat box that can be used to summon Entei at the Burned Tower"
+    "en": "A special treat box that can be used to summon Entei at the Burned Tower",
+    "mod": "Uma caixa de petiscos especial que pode ser usada para evocar Entei na Torre Queimada."
   },
   "tooltip.legendarymonuments.latios_treat": {
-    "en": "A special treat box that can be used to summon Latios at the Southern Island"
+    "en": "A special treat box that can be used to summon Latios at the Southern Island",
+    "mod": "Uma caixa de petiscos especial que pode ser usada para evocar Latios na Ilha do Sul."
   },
   "tooltip.legendarymonuments.latias_treat": {
-    "en": "A special treat box that can be used to summon Latias at the Southern Island"
+    "en": "A special treat box that can be used to summon Latias at the Southern Island",
+    "mod": "Uma caixa de petiscos especial que pode ser usada para evocar Latias na Ilha do Sul."
+  },
+  "effect.legendarymonuments.lucid_dreaming": {
+    "en": "Lucid Dreaming",
+    "mod": "Devaneio Lúcido"
+  },
+  "entity.minecraft.villager.entrepreneur": {
+    "en": "Entrepreneur",
+    "mod": "Empreendedor"
+  },
+  "entity.minecraft.villager.legendarymonuments.entrepreneur": {
+    "en": "Entrepreneur",
+    "mod": "Empreendedor"
   },
   "tooltip.legendarymonuments.vortex_stone": {
-    "en": "A stone infused with the power of the Legendary Bird Trio. Whoever possesses this stone has earned the right to challenge Lugia"
+    "en": "A stone infused with the power of the Legendary Bird Trio. Whoever possesses this stone has earned the right to challenge Lugia",
+    "mod": "Uma pedra imbuída com o poder do Trio de Pássaros Lendários. Quem possuir esta pedra terá o direito de desafiar Lugia."
   },
   "tooltip.legendarymonuments.red_feather": {
-    "en": "A fragile clear feather given hue by Entei. It is still missing colors"
+    "en": "A fragile clear feather given hue by Entei. It is still missing colors",
+    "mod": "Uma pena límpida e frágil colorida por Entei. Ainda faltam cores."
   },
   "tooltip.legendarymonuments.blue_feather": {
-    "en": "A fragile clear feather given hue by Suicune. It is still missing colors"
+    "en": "A fragile clear feather given hue by Suicune. It is still missing colors",
+    "mod": "Uma pena límpida e frágil colorida por Suicune. Ainda faltam cores."
   },
   "tooltip.legendarymonuments.yellow_feather": {
-    "en": "A fragile clear feather given hue by Raikou. It is still missing colors"
+    "en": "A fragile clear feather given hue by Raikou. It is still missing colors",
+    "mod": "Uma pena límpida e frágil colorida por Raikou. Ainda faltam cores."
   },
   "tooltip.legendarymonuments.rainbow_feather": {
-    "en": "A special feather that is said to bring eternal happiness to anyone who possesses it. Can be used to summon Ho-Oh"
+    "en": "A special feather that is said to bring eternal happiness to anyone who possesses it. Can be used to summon Ho-Oh",
+    "mod": "Uma pena especial que dizem trazer felicidade eterna a quem a possui. Pode ser usada para evocar Ho-Oh."
   },
   "tooltip.legendarymonuments.silver_wing": {
-    "en": "§7A strange feather that gleams with purity. It boosts Lugia's Special Attack and Special Defense when held."
+    "en": "§7A strange feather that gleams with purity. It boosts Lugia's Special Attack and Special Defense when held.",
+    "mod": "§7Uma pena estranha que brilha com pureza. Aumenta o Ataque Especial e a Defesa Especial de Lugia quando segurada."
   },
   "tooltip.legendarymonuments.lunar_feather": {
-    "en": "A feather rarely given by Cresselia to those with good dreams"
+    "en": "A feather rarely given by Cresselia to those with good dreams",
+    "mod": "Uma pena raramente dada por Cresselia a quem tem bons sonhos."
   },
   "tooltip.legendarymonuments.nightmare_essence": {
-    "en": "An essence dropped by Darkrai as he haunted your dreams"
+    "en": "An essence dropped by Darkrai as he haunted your dreams",
+    "mod": "Essência que Darkrai deixou ao assombrar seus sonhos."
   },
   "tooltip.legendarymonuments.dream_string": {
-    "en": "A string acquired by defeating pokemon at night, can be used to craft the dream catcher"
+    "en": "A string acquired by defeating pokemon at night, can be used to craft the dream catcher",
+    "mod": "Um fio obtido ao derrotar Pokémon à noite; pode ser usado para fabricar o apanhador de sonhos."
   },
   "tooltip.legendarymonuments.titan_core": {
-    "en": "An extremely powerful core that can be used to unite all regi pauldrons"
+    "en": "An extremely powerful core that can be used to unite all regi pauldrons",
+    "mod": "Um núcleo extremamente poderoso que pode ser usado para unir todas as Ombreiras de Regi."
   },
   "tooltip.legendarymonuments.gs_ball": {
-    "en": "A special pokeball that summons Celebi when used on a Ilex Shrine"
+    "en": "A special pokeball that summons Celebi when used on a Ilex Shrine",
+    "mod": "Uma Pokébola especial que evoca Celebi quando usada em um Santuário de Ilex."
   },
   "item.effect.minecraft.haste": {
-    "en": "Gives the Haste Effect"
+    "en": "Gives the Haste Effect",
+    "mod": "Concede o efeito Pressa."
   },
   "item.effect.minecraft.luck": {
-    "en": "Gives the Luck Effect"
+    "en": "Gives the Luck Effect",
+    "mod": "Concede o efeito Sorte."
   },
   "message.legendarymonuments.distortion_loop": {
-    "en": "You fell in the void and were brought back up"
+    "en": "You fell in the void and were brought back up",
+    "mod": "Você caiu no vácuo e voltou para cima."
   },
   "screen.legendarymonuments.system_upgrades": {
-    "en": "System Upgrades"
+    "en": "System Upgrades",
+    "mod": "Atualizações do Sistema"
   },
   "message.legendarymonuments.app_unlock_requested": {
-    "en": "§a✓ Unlocked %s app!"
+    "en": "§a✓ Unlocked %s app!",
+    "mod": "§a✓ App %s desbloqueado!"
   },
   "message.legendarymonuments.app_already_unlocked": {
-    "en": "§e✓ %s app is already unlocked."
+    "en": "§e✓ %s app is already unlocked.",
+    "mod": "§e✓ O app %s já está desbloqueado."
   },
   "item.legendarymonuments.sacred_ash.heal_success": {
-    "en": "Your Pokémon have been fully restored!"
+    "en": "Your Pokémon have been fully restored!",
+    "mod": "Seus Pokémon foram totalmente curados!"
   },
   "item.legendarymonuments.sacred_ash.no_effect": {
-    "en": "Your Pokémon are already at full health and PP!"
+    "en": "Your Pokémon are already at full health and PP!",
+    "mod": "Seus Pokémon já estão com Vida e PP cheios!"
   },
   "item.legendarymonuments.sacred_ash.drop": {
-    "en": "You collected the pokemon ashes and got a Sacred Ash bag"
+    "en": "You collected the pokemon ashes and got a Sacred Ash bag",
+    "mod": "Você coletou as cinzas de Pokémon e obteve um saco de Cinzas Sagradas."
+  },
+  "item.legendarymonuments.sacred_ash": {
+    "en": "Sacred Ash",
+    "mod": "Cinza Sagrada"
   },
   "item.legendarymonuments.sacred_ash.tooltip": {
-    "en": "Acquired by defeating pokemon with Ho-oh in your party, restores your entire party's HP and PP. Can't be used mid-battle"
+    "en": "Acquired by defeating pokemon with Ho-oh in your party, restores your entire party's HP and PP. Can't be used mid-battle",
+    "mod": "Obtida ao derrotar Pokémon com Ho-Oh na sua equipe; restaura todo o HP e PP da equipe. Não pode ser usada em batalha."
   },
   "message.legendarymonuments.system_upgrades.missing_items": {
-    "en": "You don't have the required items in your inventory."
+    "en": "You don't have the required items in your inventory.",
+    "mod": "Você não tem os itens necessários no seu inventário."
   },
   "message.legendarymonuments.enter_hall_of_origin": {
-    "en": "A faint melody carries you to the Hall of Origin..."
+    "en": "A faint melody carries you to the Hall of Origin...",
+    "mod": "Uma melodia suave leva você ao Salão da Origem..."
   },
   "message.legendarymonuments.exit_hall_of_origin": {
-    "en": "You return from the Hall of Origin."
+    "en": "You return from the Hall of Origin.",
+    "mod": "Você voltou do Salão da Origem."
   },
   "message.legendarymonuments.hall_origin_void_return": {
-    "en": "You feel a guiding presence and are returned to the Hall's center."
+    "en": "You feel a guiding presence and are returned to the Hall's center.",
+    "mod": "Uma presença guia você de volta ao centro do Salão."
   },
   "entity.legendarymonuments:distortion_portal": {
-    "en": "Distortion Portal"
+    "en": "Distortion Portal",
+    "mod": "Portal do Mundo Distorcido"
+  },
+  "biome.legendarymonuments.distortion_world_biome": {
+    "en": "Distortion World",
+    "mod": "Mundo Distorcido"
+  },
+  "biome.legendarymonuments.dyna_plains": {
+    "en": "Dyna Plains",
+    "mod": "Planícies Dyna"
+  },
+  "biome.legendarymonuments.plains_of_death": {
+    "en": "Plains of Death",
+    "mod": "Planícies da Morte"
   },
   "tooltip.legendarymonuments.clear_bell": {
-    "en": "Can be used to track the Pagoda with the Arc Phone"
+    "en": "Can be used to track the Pagoda with the Arc Phone",
+    "mod": "Pode ser usado para rastrear o Pagode com o Arc Phone."
+  },
+  "item.legendarymonuments.clear_bell": {
+    "en": "Clear Bell",
+    "mod": "Sino Límpido"
+  },
+  "block.legendarymonuments.thalic_dirt": {
+    "en": "Thalic Dirt",
+    "mod": "Terra Thalic"
+  },
+  "block.legendarymonuments.thalic_farmland": {
+    "en": "Thalic Farmland",
+    "mod": "Terra Arada Thalic"
+  },
+  "block.legendarymonuments.thalic_sand": {
+    "en": "Thalic Sand",
+    "mod": "Areia Thalic"
+  },
+  "block.legendarymonuments.thalic_sandstone": {
+    "en": "Thalic Sandstone",
+    "mod": "Arenito Thalic"
+  },
+  "block.legendarymonuments.cut_thalic_sandstone_slab": {
+    "en": "Cut Thalic Sandstone Slab",
+    "mod": "Laje de Arenito Thalic Talhado"
+  },
+  "block.legendarymonuments.thalic_sandstone_stairs": {
+    "en": "Thalic Sandstone Stairs",
+    "mod": "Escadas de Arenito Thalic"
+  },
+  "block.legendarymonuments.thalic_sandstone_slab": {
+    "en": "Thalic Sandstone Slab",
+    "mod": "Laje de Arenito Thalic"
+  },
+  "block.legendarymonuments.smooth_thalic_sandstone_stairs": {
+    "en": "Smooth Thalic Sandstone Stairs",
+    "mod": "Escadas de Arenito Thalic Polido"
+  },
+  "block.legendarymonuments.smooth_thalic_sandstone_slab": {
+    "en": "Smooth Thalic Sandstone Slab",
+    "mod": "Laje de Arenito Thalic Polido"
+  },
+  "block.legendarymonuments.cut_thalic_sandstone": {
+    "en": "Cut Thalic Sandstone",
+    "mod": "Arenito Thalic Talhado"
+  },
+  "block.legendarymonuments.thalic_sandstone_wall": {
+    "en": "Thalic Sandstone Wall",
+    "mod": "Muro de Arenito Thalic"
+  },
+  "block.legendarymonuments.smooth_thalic_sandstone": {
+    "en": "Smooth Thalic Sandstone",
+    "mod": "Arenito Thalic Polido"
+  },
+  "block.legendarymonuments.chiseled_thalic_sandstone": {
+    "en": "Chiseled Thalic Sandstone",
+    "mod": "Arenito Thalic Esculpido"
+  },
+  "block.legendarymonuments.thalic_dead_bush": {
+    "en": "Thalic Dead Bush",
+    "mod": "Arbusto Morto Thalic"
+  },
+  "block.legendarymonuments.thalic_cactus": {
+    "en": "Thalic Cactus",
+    "mod": "Cacto Thalic"
+  },
+  "block.legendarymonuments.shaderoot_carrot": {
+    "en": "Shaderoot Carrot Seeds",
+    "mod": "Sementes de Cenoura de Shaderoot"
+  },
+  "item.legendarymonuments.shaderoot_carrot_seeds": {
+    "en": "Shaderoot Carrot Seeds",
+    "mod": "Sementes de Cenoura de Shaderoot"
+  },
+  "item.legendarymonuments.shaderoot_carrot": {
+    "en": "Shaderoot Carrot",
+    "mod": "Cenoura de Shaderoot"
   },
   "tooltip.legendarymonuments.iceroot_carrot": {
-    "en": "Can be used to summon Glastrier"
+    "en": "Can be used to summon Glastrier",
+    "mod": "Pode ser usado para evocar Glastrier."
   },
   "tooltip.legendarymonuments.iceroot_carrot_seeds": {
-    "en": "Can be grown in snowy biomes on farmland"
+    "en": "Can be grown in snowy biomes on farmland",
+    "mod": "Pode ser cultivado em biomas de neve em terra arada."
   },
   "tooltip.legendarymonuments.shaderoot_carrot": {
-    "en": "Can be used to summon Spectrier"
+    "en": "Can be used to summon Spectrier",
+    "mod": "Pode ser usado para evocar Spectrier."
   },
   "tooltip.legendarymonuments.shaderoot_carrot_seeds": {
-    "en": "Can be grown in Thalic Farmland"
+    "en": "Can be grown in Thalic Farmland",
+    "mod": "Pode ser cultivado em Terra Arada Thalic."
+  },
+  "block.legendarymonuments.meloetta_jukebox": {
+    "en": "Meloetta Jukebox",
+    "mod": "Toca-Discos de Meloetta"
+  },
+  "item.legendarymonuments.disc_of_the_first_song": {
+    "en": "Disc of the First Song",
+    "mod": "Disco da Primeira Canção"
+  },
+  "item.legendarymonuments.disc_of_the_first_song_fragment": {
+    "en": "Disc of the First Song Fragment",
+    "mod": "Fragmento do Disco da Primeira Canção"
+  },
+  "item.legendarymonuments.medallion_of_renewal_fragment": {
+    "en": "Medallion of Renewal Fragment",
+    "mod": "Fragmento do Medalhão da Renovação"
   },
   "tooltip.legendarymonuments.disc_of_the_first_song": {
-    "en": "Can be used to summon Meloetta at its special Jukebox"
+    "en": "Can be used to summon Meloetta at its special Jukebox",
+    "mod": "Pode ser usado para evocar Meloetta em seu toca-discos especial."
   },
   "tooltip.legendarymonuments.disc_of_the_first_song_fragment": {
-    "en": "Can be used to restore the Disc of the First Song"
+    "en": "Can be used to restore the Disc of the First Song",
+    "mod": "Pode ser usado para restaurar o Disco da Primeira Canção."
+  },
+  "block.legendarymonuments.dyna_log": {
+    "en": "Dyna Log",
+    "mod": "Registrar de Dyna"
+  },
+  "block.legendarymonuments.stripped_dyna_log": {
+    "en": "Stripped Dyna Log",
+    "mod": "Registrar de Dyna Descascado"
+  },
+  "block.legendarymonuments.dyna_planks": {
+    "en": "Dyna Planks",
+    "mod": "Tábuas de Dyna"
+  },
+  "block.legendarymonuments.dyna_stairs": {
+    "en": "Dyna Stairs",
+    "mod": "Escadas de Dyna"
+  },
+  "block.legendarymonuments.dyna_slab": {
+    "en": "Dyna Slab",
+    "mod": "Laje de Dyna"
+  },
+  "block.legendarymonuments.dyna_fence": {
+    "en": "Dyna Fence",
+    "mod": "Cerca de Dyna"
+  },
+  "block.legendarymonuments.dyna_fence_gate": {
+    "en": "Dyna Fence Gate",
+    "mod": "Portão de Dyna"
+  },
+  "block.legendarymonuments.dyna_door": {
+    "en": "Dyna Door",
+    "mod": "Porta de Dyna"
+  },
+  "block.legendarymonuments.dyna_trapdoor": {
+    "en": "Dyna Trapdoor",
+    "mod": "Alçapão de Dyna"
+  },
+  "block.legendarymonuments.dyna_button": {
+    "en": "Dyna Button",
+    "mod": "Botão de Dyna"
+  },
+  "block.legendarymonuments.dyna_pressure_plate": {
+    "en": "Dyna Pressure Plate",
+    "mod": "Placa de Pressão de Dyna"
+  },
+  "block.legendarymonuments.dyna_sign": {
+    "en": "Dyna Sign",
+    "mod": "Placa de Dyna"
+  },
+  "block.legendarymonuments.dyna_hanging_sign": {
+    "en": "Dyna Hanging Sign",
+    "mod": "Placa Suspensa de Dyna"
+  },
+  "block.legendarymonuments.dyna_leaves": {
+    "en": "Dyna Leaves",
+    "mod": "Folhas de Dyna"
+  },
+  "block.legendarymonuments.dyna_sapling": {
+    "en": "Dyna Sapling",
+    "mod": "Muda de Dyna"
+  },
+  "block.legendarymonuments.dyna_wood": {
+    "en": "Dyna Wood",
+    "mod": "Madeira de Dyna"
+  },
+  "block.legendarymonuments.snowy_dyna_leaves": {
+    "en": "Snowy Dyna Leaves",
+    "mod": "Folhas de Dyna com Neve"
+  },
+  "block.legendarymonuments.yveltal_cocoon": {
+    "en": "Yveltal Cocoon",
+    "mod": "Casulo de Yveltal"
   },
   "accessories.slot.pauldron": {
-    "en": "Pauldron"
+    "en": "Pauldron",
+    "mod": "Ombreira"
+  },
+  "item.legendarymonuments.dyna_fruit_slice": {
+    "en": "Dyna Fruit Slice",
+    "mod": "Fatia de Fruta Dyna"
+  },
+  "block.legendarymonuments.dyna_fruit": {
+    "en": "Dyna Fruit",
+    "mod": "Fruta Dyna"
+  },
+  "item.legendarymonuments.medallion_of_renewal": {
+    "en": "Medallion of Renewal",
+    "mod": "Medalhão da Renovação"
   },
   "item.legendarymonuments.medallion_of_renewal.tooltip": {
-    "en": "An old relic from the monuments."
+    "en": "An old relic from the monuments.",
+    "mod": "Um medalhão que quebra os selos de pedestais e permite usá-los mais uma vez."
   },
   "tooltip.legendarymonuments.shadowy_cowl": {
-    "en": "A mysterious hood that seems to have been worn by a legendary fighter"
+    "en": "A mysterious hood that seems to have been worn by a legendary fighter",
+    "mod": "Um capuz misterioso que um lutador lendário parece ter usado."
   },
   "tooltip.legendarymonuments.old_fighters_towel": {
-    "en": "An old towel that has seen many battles and adventures"
+    "en": "An old towel that has seen many battles and adventures",
+    "mod": "Uma toalha desatualizada que presenciou muitas batalhas e aventuras."
   },
   "item.legendarymonuments.shadow_ichor_bucket.tooltip": {
-    "en": "A mysterious liquid that can be combined in a cauldron with the Shadowy Cowl and the Old Fighters Towel"
+    "en": "A mysterious liquid that can be combined in a cauldron with the Shadowy Cowl and the Old Fighters Towel",
+    "mod": "Um líquido misterioso que pode ser combinado em um caldeirão com o Capuz Sombrio e a Toalha de Lutador Desatualizada."
+  },
+  "block.legendarymonuments.normal_tera_block": {
+    "en": "Normal Tera Block",
+    "mod": "Bloco Tera Normal"
+  },
+  "block.legendarymonuments.fire_tera_block": {
+    "en": "Fire Tera Block",
+    "mod": "Bloco Tera de Fogo"
+  },
+  "block.legendarymonuments.water_tera_block": {
+    "en": "Water Tera Block",
+    "mod": "Bloco Tera de Água"
+  },
+  "block.legendarymonuments.grass_tera_block": {
+    "en": "Grass Tera Block",
+    "mod": "Bloco Tera de Grama"
+  },
+  "block.legendarymonuments.electric_tera_block": {
+    "en": "Electric Tera Block",
+    "mod": "Bloco Tera Elétrico"
+  },
+  "block.legendarymonuments.ice_tera_block": {
+    "en": "Ice Tera Block",
+    "mod": "Bloco Tera de Gelo"
+  },
+  "block.legendarymonuments.fighting_tera_block": {
+    "en": "Fighting Tera Block",
+    "mod": "Bloco Tera de Lutador"
+  },
+  "block.legendarymonuments.poison_tera_block": {
+    "en": "Poison Tera Block",
+    "mod": "Bloco Tera de Veneno"
+  },
+  "block.legendarymonuments.ground_tera_block": {
+    "en": "Ground Tera Block",
+    "mod": "Bloco Tera de Terra"
+  },
+  "block.legendarymonuments.flying_tera_block": {
+    "en": "Flying Tera Block",
+    "mod": "Bloco Tera Voador"
+  },
+  "block.legendarymonuments.psychic_tera_block": {
+    "en": "Psychic Tera Block",
+    "mod": "Bloco Tera Psíquico"
+  },
+  "block.legendarymonuments.bug_tera_block": {
+    "en": "Bug Tera Block",
+    "mod": "Bloco Tera de Inseto"
+  },
+  "block.legendarymonuments.rock_tera_block": {
+    "en": "Rock Tera Block",
+    "mod": "Bloco Tera de Pedra"
+  },
+  "block.legendarymonuments.ghost_tera_block": {
+    "en": "Ghost Tera Block",
+    "mod": "Bloco Tera Fantasma"
+  },
+  "block.legendarymonuments.dragon_tera_block": {
+    "en": "Dragon Tera Block",
+    "mod": "Bloco Tera de Dragão"
+  },
+  "block.legendarymonuments.dark_tera_block": {
+    "en": "Dark Tera Block",
+    "mod": "Bloco Tera Sombrio"
+  },
+  "block.legendarymonuments.steel_tera_block": {
+    "en": "Steel Tera Block",
+    "mod": "Bloco Tera de Aço"
+  },
+  "block.legendarymonuments.fairy_tera_block": {
+    "en": "Fairy Tera Block",
+    "mod": "Bloco Tera de Fada"
+  },
+  "block.legendarymonuments.aurora_log": {
+    "en": "Aurora Log",
+    "mod": "Registrar de Aurora"
+  },
+  "block.legendarymonuments.aurora_wood": {
+    "en": "Aurora Wood",
+    "mod": "Madeira de Aurora"
+  },
+  "block.legendarymonuments.aurora_x_log": {
+    "en": "Aurora X Log",
+    "mod": "Registrar de Aurora X"
+  },
+  "block.legendarymonuments.aurora_x_log_activated": {
+    "en": "Awakened Aurora X Log",
+    "mod": "Registrar de Aurora X Desperto"
+  },
+  "block.legendarymonuments.shadow_ichor": {
+    "en": "Shadow Ichor",
+    "mod": "Icor Sombrio"
+  },
+  "block.legendarymonuments.aurora_essence": {
+    "en": "Aurora Essence",
+    "mod": "Essência de Aurora"
+  },
+  "item.legendarymonuments.aurora_essence_jar": {
+    "en": "Aurora Essence Jar",
+    "mod": "Frasco de Essência de Aurora"
   },
   "tooltip.legendarymonuments.meltan_candy": {
-    "en": "Give 64x candies to Meltan to evolve him"
+    "en": "Give 64x candies to Meltan to evolve him",
+    "mod": "Dê 64 doces ao Meltan para evoluí-lo."
   },
   "tooltip.legendarymonuments.tablet_of_reawakening.0": {
-    "en": "0% full"
+    "en": "0% full",
+    "mod": "0% cheio"
   },
   "tooltip.legendarymonuments.tablet_of_reawakening.1": {
-    "en": "25% full"
+    "en": "25% full",
+    "mod": "25% cheio"
   },
   "tooltip.legendarymonuments.tablet_of_reawakening.2": {
-    "en": "50% full"
+    "en": "50% full",
+    "mod": "50% cheio"
   },
   "tooltip.legendarymonuments.tablet_of_reawakening.3": {
-    "en": "75% full"
+    "en": "75% full",
+    "mod": "75% cheio"
   },
   "tooltip.legendarymonuments.tablet_of_reawakening.4": {
-    "en": "100% full"
+    "en": "100% full",
+    "mod": "100% cheio"
   },
   "tooltip.legendarymonuments.herosword": {
-    "en": "Can be used with a totem of undying to summon Zacian"
+    "en": "Can be used with a totem of undying to summon Zacian",
+    "mod": "Pode ser usado com um totem da imortalidade para evocar Zacian."
   },
   "tooltip.legendarymonuments.heroshield": {
-    "en": "Can be used with a totem of undying to summon Zamazenta"
+    "en": "Can be used with a totem of undying to summon Zamazenta",
+    "mod": "Pode ser usado com um totem da imortalidade para evocar Zamazenta."
+  },
+  "item.legendarymonuments.essence_of_love": {
+    "en": "Essence of Love",
+    "mod": "Essência do Amor"
+  },
+  "item.legendarymonuments.essence_of_friendship": {
+    "en": "Essence of Friendship",
+    "mod": "Essência da Amizade"
+  },
+  "item.legendarymonuments.essence_of_altruism": {
+    "en": "Essence of Altruism",
+    "mod": "Essência do Altruísmo"
+  },
+  "item.legendarymonuments.love_letter": {
+    "en": "Love Letter",
+    "mod": "Carta de Amor"
   },
   "item.legendarymonuments.love_letter.tooltip.summon": {
-    "en": "Used to summon Enamorus"
+    "en": "Used to summon Enamorus",
+    "mod": "Usada para invocar Enamorus"
   },
   "item.legendarymonuments.love_letter.tooltip.shiny": {
-    "en": "Higher shiny chance when used by someone else that isn't the crafter"
+    "en": "Higher shiny chance when used by someone else that isn't the crafter",
+    "mod": "Maior chance de ser brilhante quando usada por alguém que não seja quem a criou"
   },
   "item.legendarymonuments.love_letter.tooltip.crafter": {
-    "en": "Crafted by: %s"
+    "en": "Crafted by: %s",
+    "mod": "Criada por: %s"
   },
   "item.legendarymonuments.love_letter.summon": {
-    "en": "The Love Letter opens in a swirl of affection! Enamorus appears!"
+    "en": "The Love Letter opens in a swirl of affection! Enamorus appears!",
+    "mod": "A Carta de Amor se abre em um turbilhão de afeto! Enamorus aparece!"
   },
   "item.legendarymonuments.love_letter.summon.shiny": {
-    "en": "The Love Letter glows with extraordinary affection! A SHINY Enamorus appears!"
+    "en": "The Love Letter glows with extraordinary affection! A SHINY Enamorus appears!",
+    "mod": "A Carta de Amor brilha com um afeto extraordinário! Um Enamorus BRILHANTE aparece!"
   },
   "item.legendarymonuments.love_letter.summon.failed": {
-    "en": "The Love Letter had no love in it."
+    "en": "The Love Letter had no love in it.",
+    "mod": "A Carta de Amor não tinha amor algum."
   },
   "effect.legendarymonuments.lucid_dreaming.description": {
     "en": "When sleeping, 10% chance to drop one of a Nightmare Essence or Lunar Feather, but never both."

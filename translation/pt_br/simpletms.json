@@ -56,7 +56,7 @@
   "gui.simpletms.filter.pokemon.disabled": "Clique para ativar o filtro",
   "gui.simpletms.filter.pokemon.none": "Sem filtro de Pokémon",
   "gui.simpletms.filter.pokemon.shift_hint": "Shift+clique para escolher um Pokémon",
-  "container.simpletms.tm_machine": "TM Machine",
+  "container.simpletms.tm_machine": "Máquina de TM",
   "gui.simpletms.machine.filter.all": "Mostrar Tudo (TMs & TRs)",
   "gui.simpletms.machine.filter.tm": "Mostrar só TMs",
   "gui.simpletms.machine.filter.tr": "Mostrar só TRs",

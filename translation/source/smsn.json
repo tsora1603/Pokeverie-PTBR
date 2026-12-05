@@ -1,0 +1,152 @@
+{
+  "modmenu.nameTranslation.smsn": {
+    "en": "Save My Shit Network"
+  },
+  "modmenu.descriptionTranslation.smsn": {
+    "en": "Block common mods from connecting to the internet without affecting the mods' functionality, preventing slow loading or game crashes caused by network issues."
+  },
+  "gui.smsn.missing_cloth_config.title": {
+    "en": "Couldn't open in-game configuration"
+  },
+  "gui.smsn.missing_cloth_config.message": {
+    "en": "You'll need to install the Cloth Config mod to use the in-game configuration feature.\nClick the button below to jump to the download page"
+  },
+  "gui.smsn.missing_cloth_config.modrinth_download": {
+    "en": "Modrinth"
+  },
+  "gui.smsn.missing_cloth_config.curseforge_download": {
+    "en": "CurseForge"
+  },
+  "gui.smsn.version_check_warning.title": {
+    "en": "Version Check Warning"
+  },
+  "gui.smsn.version_check_warning.fml_warn": {
+    "en": "NeoForge global version checking appears to be enabled.\n\nClick §lDisable Version Check§r button below to turn it off.\n\nThis warning can be turned off in the §lSave My Shit Network§r settings."
+  },
+  "gui.smsn.version_check_warning.modmenu_warn": {
+    "en": "Mod Menu update checker appears to be enabled.\n\nClick §lDisable Version Check§r button below to turn it off.\n\nThis warning can be turned off in the §lSave My Shit Network§r settings."
+  },
+  "gui.smsn.version_check_warning.disable_version_check": {
+    "en": "Disable Version Check"
+  },
+  "smsn.mod.actuallyadditions": {
+    "en": "Actually Additions"
+  },
+  "smsn.mod.ad_astra": {
+    "en": "Ad Astra"
+  },
+  "smsn.mod.nitrogen": {
+    "en": "Nitrogen"
+  },
+  "smsn.mod.botania": {
+    "en": "Botania"
+  },
+  "smsn.mod.exposure": {
+    "en": "Exposure"
+  },
+  "smsn.mod.mru": {
+    "en": "Mineblock's Repeated Utilities"
+  },
+  "smsn.mod.inventoryprofilesnext": {
+    "en": "Inventory Profiles Next"
+  },
+  "smsn.mod.iris": {
+    "en": "Iris Shaders"
+  },
+  "smsn.mod.ribbits": {
+    "en": "Ribbits"
+  },
+  "smsn.mod.supplementaries": {
+    "en": "Supplementaries"
+  },
+  "smsn.mod.tenshilib": {
+    "en": "TenshiLib"
+  },
+  "smsn.mod.xaerominimap": {
+    "en": "Xaero's Minimap"
+  },
+  "smsn.mod.xaeroworldmap": {
+    "en": "Xaero's World Map"
+  },
+  "smsn.mod.additionalstructures": {
+    "en": "Additional Structures"
+  },
+  "smsn.mod.alexscaves": {
+    "en": "Alex's Caves"
+  },
+  "smsn.mod.citadel": {
+    "en": "Citadel"
+  },
+  "smsn.mod.bagus_lib": {
+    "en": "Bagus Lib"
+  },
+  "smsn.mod.blueprint": {
+    "en": "Blueprint"
+  },
+  "smsn.mod.enigmaticlegacy": {
+    "en": "Enigmatic Legacy"
+  },
+  "smsn.mod.hexerei": {
+    "en": "Hexerei"
+  },
+  "smsn.mod.immersiveengineering": {
+    "en": "ImmersiveEngineering"
+  },
+  "smsn.mod.immersivecaves": {
+    "en": "Immersive Caves"
+  },
+  "smsn.mod.obscure_api": {
+    "en": "Obscure API"
+  },
+  "smsn.mod.petrolpark": {
+    "en": "Petrolpark Library"
+  },
+  "smsn.mod.placebo": {
+    "en": "Placebo"
+  },
+  "smsn.mod.projecte": {
+    "en": "ProjectE"
+  },
+  "smsn.mod.quark": {
+    "en": "Quark"
+  },
+  "smsn.mod.zeta": {
+    "en": "Zeta"
+  },
+  "smsn.mod.titanium": {
+    "en": "Titanium"
+  },
+  "smsn.mod.voidscape": {
+    "en": "Voidscape"
+  },
+  "smsn.mod.tram_additions": {
+    "en": "Tram Additions"
+  },
+  "smsn.mod.ars_nouveau": {
+    "en": "Ars Nouveau"
+  },
+  "smsn.mod.immersive_portals_core": {
+    "en": "Immersive Portals"
+  },
+  "smsn.mod.imm_ptl_core": {
+    "en": "Immersive Portals"
+  },
+  "smsn.mod.kiwi": {
+    "en": "Kiwi Library"
+  },
+  "smsn.mod.unionlib": {
+    "en": "UnionLib"
+  },
+  "smsn.mod.allthecompatibility": {
+    "en": "All The Compatibility"
+  },
+  "smsn.mod.fancytoasts": {
+    "en": "FancyToasts"
+  },
+  "smsn.mod.irons_lib": {
+    "en": "Iron's Lib"
+  },
+  "smsn.mod.aquamirae": {
+    "en": "Aquamirae"
+  }
+}

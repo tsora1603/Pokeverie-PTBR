@@ -1,0 +1,3334 @@
+{
+  "block.armourers_workshop.advanced-skin-builder": {
+    "en": "Advanced Skin Builder",
+    "mod": "Construtor avançado de visuais"
+  },
+  "block.armourers_workshop.armourer": {
+    "en": "Armorer",
+    "mod": "Armeiro"
+  },
+  "block.armourers_workshop.armourer.flavour": {
+    "en": "Lets you build equipment skins.",
+    "mod": "Permite-lhe construir visuais para visuais."
+  },
+  "block.armourers_workshop.colour-mixer": {
+    "en": "Color Mixer",
+    "mod": "Misturador de Cores"
+  },
+  "block.armourers_workshop.colour-mixer.flavour": {
+    "en": "Mix up colors to paint your equipment with.\nSneak right click with tool to quickly paint.",
+    "mod": "Misture cores para pintar seu visual.\nTecla Agachar + botão direito com uma ferramenta\npara aplicar a cor rapidamente."
+  },
+  "block.armourers_workshop.doll": {
+    "en": "Doll - Obsolete Please Update",
+    "mod": "Boneco"
+  },
+  "block.armourers_workshop.dye-table": {
+    "en": "Dye Table",
+    "mod": "Mesa de Corantes"
+  },
+  "block.armourers_workshop.hologram-projector": {
+    "en": "Hologram Projector",
+    "mod": "Projetor de holograma"
+  },
+  "block.armourers_workshop.mannequin": {
+    "en": "Mannequin - Obsolete Please Update",
+    "mod": "Manequim"
+  },
+  "block.armourers_workshop.mini-armourer.flavour": {
+    "en": "Unfinished.",
+    "mod": "Inacabado."
+  },
+  "block.armourers_workshop.miniArmourer": {
+    "en": "Mini Armorer - (WIP)",
+    "mod": "Mini Armeiro - (TEMP)"
+  },
+  "block.armourers_workshop.outfit-maker": {
+    "en": "Outfit Maker",
+    "mod": "Produtor de conjunto"
+  },
+  "block.armourers_workshop.outfit-maker.flavour": {
+    "en": "Use to combine multiple skins into one.",
+    "mod": "Use para combinar múltiplos visuais em um."
+  },
+  "block.armourers_workshop.skin-cube": {
+    "en": "Skin Cube",
+    "mod": "Cubo de visual"
+  },
+  "block.armourers_workshop.skin-cube.flavour": {
+    "en": "Main building block for custom equipment.\n(Paintable)",
+    "mod": "Bloco de construção principal para visuais personalizados.\n(Pintável)"
+  },
+  "block.armourers_workshop.skin-cube-glass": {
+    "en": "Glass Skin Cube",
+    "mod": "Cubo de visual de Vidro"
+  },
+  "block.armourers_workshop.skin-cube-glass.flavour": {
+    "en": "Transparent equipment cube.\n(Paintable)",
+    "mod": "Cubo de visual transparente.\n(Pintável)"
+  },
+  "block.armourers_workshop.skin-cube-glass-glowing": {
+    "en": "Glass Skin Cube (Glowing)",
+    "mod": "Cubo de visual de Vidro (Brilhante)"
+  },
+  "block.armourers_workshop.skin-cube-glass-glowing.flavour": {
+    "en": "Glowing transparent equipment cube!\n(Paintable)",
+    "mod": "Cubo de visual transparente brilhante!\n(Pintável)"
+  },
+  "block.armourers_workshop.skin-cube-glowing": {
+    "en": "Skin Cube (Glowing)",
+    "mod": "Cubo de visual (Brilhante)"
+  },
+  "block.armourers_workshop.skin-cube-glowing.flavour": {
+    "en": "Glow in the dark equipment cubes!\n(Paintable)",
+    "mod": "Cubos de visual que brilham no escuro!\n(Pintável)"
+  },
+  "block.armourers_workshop.skin-library": {
+    "en": "Skin Library",
+    "mod": "Biblioteca de Visuais"
+  },
+  "block.armourers_workshop.skin-library.flavour": {
+    "en": "Save and load equipment templates from disk.",
+    "mod": "Salvar e carregar modelos de visuais do HD."
+  },
+  "block.armourers_workshop.skin-library-creative": {
+    "en": "Skin Library - (Creative)",
+    "mod": "Biblioteca de Visuais - (Criativo)"
+  },
+  "block.armourers_workshop.skin-library-creative.flavour": {
+    "en": "Save and load equipment templates from disk.\nCreative mode only.",
+    "mod": "Salvar e carregar modelos de visuais do HD.\nModo criativo."
+  },
+  "block.armourers_workshop.skin-library-global": {
+    "en": "Global Skin Library",
+    "mod": "Biblioteca Global de Visuais - (TEMP)"
+  },
+  "block.armourers_workshop.skinnable": {
+    "en": "Skinnable Block",
+    "mod": "Bloco de visual aplicável"
+  },
+  "block.armourers_workshop.skinning-table": {
+    "en": "Skinning Table",
+    "mod": "Mesa de Aplicação de Visuais"
+  },
+  "block.armourers_workshop.skinning-table.flavour": {
+    "en": "Apply and remove skins from items.",
+    "mod": "Aplicar e remover os visuais de itens."
+  },
+  "chat.armourers_workshop.devWarning": {
+    "en": "Warning you are using a development version of Armourer's Workshop. Development versions are for testing only and not recommended for public use.",
+    "mod": "Aviso: você está usando uma versão de desenvolvimento do Armourer's Workshop. As versões de desenvolvimento são apenas para testes e não recomendadas para uso público."
+  },
+  "chat.armourers_workshop.invalidJar": {
+    "en": "Armourer's Workshop has detected an invalid jar file. Please click %s to open the official download page or click %s to learn more about illegal mod reposts.",
+    "mod": "Armourer's Workshop detectou um arquivo .jar inválido. Porfavor, clique %s para abrir a página de download oficial ou clique %s para aprender mais sobre reupload ilegal de mods."
+  },
+  "chat.armourers_workshop.invalidJarDownload": {
+    "en": "[here]",
+    "mod": "[Aqui]"
+  },
+  "chat.armourers_workshop.invalidJarDownloadTooltip": {
+    "en": "Click to open the download page.",
+    "mod": "Clique para abrir a página de download."
+  },
+  "chat.armourers_workshop.invalidJarStopModReposts": {
+    "en": "[here]",
+    "mod": "[Aqui]"
+  },
+  "chat.armourers_workshop.invalidJarStopModRepostsTooltip": {
+    "en": "Click to open Stop Mod Reposts page.",
+    "mod": "\"Clique para abrir a página do \"\"Stop Mod Reposts\"\".\""
+  },
+  "chat.armourers_workshop.inventoryFull": {
+    "en": "Your inventory is full",
+    "mod": "Seu inventário está cheio"
+  },
+  "chat.armourers_workshop.inventoryGiftFail": {
+    "en": "Someone tried to give you a gift but you had nowhere to put it!",
+    "mod": "Alguém tentou lhe dar um presente, mas você não tinha lugar para colocá-lo!"
+  },
+  "chat.armourers_workshop.mobends.warn": {
+    "en": "Incompatible mods Mo' Bends and Armourer's Workshop are installed, please remove one or the other. THIS BUG CAN NOT BE FIXED DO NOT REPORT IT.",
+    "mod": "Mods incompatíveis Mo 'Bends e Armourer's Workshop estão instalados; remova um ou outro. ESTE ERRO NÃO PODE SER CORRIGIDO, NÃO O REPORTE."
+  },
+  "chat.armourers_workshop.slotUnlocked": {
+    "en": "Unlocked %s skin slot. You now have %s slots.",
+    "mod": "Espaço de visual para %s foi destravado. Agora são %s slots."
+  },
+  "chat.armourers_workshop.slotUnlockedFailed": {
+    "en": "%s skin slots are at maximum.",
+    "mod": "O total de espaços de visuais para %s está no máximo."
+  },
+  "chat.armourers_workshop.undo.breakBlock": {
+    "en": "Break Block",
+    "mod": "Quebrar bloco"
+  },
+  "chat.armourers_workshop.undo.missingBlock": {
+    "en": "This operation can‘t complete, missing block at %s.",
+    "mod": "Esta operação não pode completar, o bloco ausente em %s."
+  },
+  "chat.armourers_workshop.undo.outOfRedos": {
+    "en": "No more redos",
+    "mod": "Não há mais redas"
+  },
+  "chat.armourers_workshop.undo.outOfUndos": {
+    "en": "No more undos",
+    "mod": "Não dá para desfazer mais"
+  },
+  "chat.armourers_workshop.undo.placeBlock": {
+    "en": "Place Block",
+    "mod": "Coloque o bloco"
+  },
+  "chat.armourers_workshop.undo.redoing": {
+    "en": "Redo %s",
+    "mod": "Refazer %s"
+  },
+  "chat.armourers_workshop.undo.undoing": {
+    "en": "Undo %s",
+    "mod": "Desfazer %s"
+  },
+  "chat.armourers_workshop.updateAvailable": {
+    "en": "Armourer's Workshop update %s is available.",
+    "mod": "Atualização do Armourer's Workshop %s está disponível."
+  },
+  "chat.armourers_workshop.updateDownload": {
+    "en": "[Download]"
+  },
+  "chat.armourers_workshop.updateDownloadRollover": {
+    "en": "Click to open the download page.",
+    "mod": "Clique para abrir a página de download."
+  },
+  "colourFamily.armourers_workshop.minecraft": {
+    "en": "Minecraft"
+  },
+  "colourFamily.armourers_workshop.shades": {
+    "en": "Shades",
+    "mod": "Tons de sombra"
+  },
+  "entity.armourers_workshop.mannequin": {
+    "en": "Mannequin",
+    "mod": "Manequim"
+  },
+  "exception.armourers_workshop.save.noting": {
+    "en": "Nothing to save.",
+    "mod": "Nada para salvar."
+  },
+  "exception.armourers_workshop.save.missingPart": {
+    "en": "Skin is missing %s.",
+    "mod": "Está faltando %s da pele."
+  },
+  "exception.armourers_workshop.save.conflictBedSeat": {
+    "en": "Skin can not be a bed and a seat.",
+    "mod": "A pele não pode ser uma cama e um assento."
+  },
+  "exception.armourers_workshop.save.missingMainBlock": {
+    "en": "Multiblock has no blocks in the yellow area.",
+    "mod": "Multibloco não tem nenhum bloco na área amarela."
+  },
+  "exception.armourers_workshop.save.missingMarker": {
+    "en": "Missing marker for %s.",
+    "mod": "Marcador ausente para %s."
+  },
+  "exception.armourers_workshop.save.tooManyMarkers": {
+    "en": "Too many markers for %s.",
+    "mod": "Muitos marcadores para %s."
+  },
+  "exception.armourers_workshop.load.notFound": {
+    "en": "Skin file not found.",
+    "mod": "Arquivo de skin não encontrado."
+  },
+  "exception.armourers_workshop.load.notEditable": {
+    "en": "The armourer can't load a readonly skin.",
+    "mod": "Edição de tema não editável."
+  },
+  "exception.armourers_workshop.load.notSupportType": {
+    "en": "The armourer can't load this skin type.",
+    "mod": "Tipo de tema não suportado."
+  },
+  "exception.armourers_workshop.load.notSupportContent": {
+    "en": "The armourer can't load advanced skin."
+  },
+  "exception.armourers_workshop.load.notFoundNodePart": {
+    "en": "Can't load Skin \"%1$s\" for node \"%2$s\".",
+    "mod": "Não é possível carregar a skin \"%1$s\" para o nó \"%2$s\"."
+  },
+  "action.armourers_workshop.block.load": {
+    "en": "Load blocks from skin",
+    "mod": "Carregar blocos da skin"
+  },
+  "action.armourers_workshop.block.clear": {
+    "en": "Clear blocks",
+    "mod": "Limpar blocos"
+  },
+  "action.armourers_workshop.block.copy": {
+    "en": "Copy blocks",
+    "mod": "Blocos de cópia"
+  },
+  "action.armourers_workshop.block.replace": {
+    "en": "Replace blocks",
+    "mod": "Substituir blocos"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder": {
+    "en": "Advanced Skin Builder",
+    "mod": "Construtor avançado de visuais"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.picker.section1": {
+    "en": "General",
+    "mod": "Gerais"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.picker.section2": {
+    "en": "Inventory",
+    "mod": "Inventório"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.picker.section2.empty": {
+    "en": "No any skin parts in your inventory.",
+    "mod": "Não há nenhuma parte da pele no seu inventário."
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.picker.section3": {
+    "en": "History",
+    "mod": "Histórico"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.picker.section3.empty": {
+    "en": "No any skin parts have been use history yet.",
+    "mod": "Nenhuma parte da skin ainda não usou o histórico."
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.add": {
+    "en": "Add Node",
+    "mod": "Adicionar node"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.copy": {
+    "en": "Copy Node",
+    "mod": "Copiar nó"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.paste": {
+    "en": "Paste Node",
+    "mod": "Colar Nó"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.delete": {
+    "en": "Delete Node",
+    "mod": "Excluir nó"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.duplicate": {
+    "en": "Duplicate Node",
+    "mod": "Duplicar nó"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.addLocator": {
+    "en": "Add Locator",
+    "mod": "Adicionar Localizador"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.moveUp": {
+    "en": "Move Up",
+    "mod": "Mover para cima"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.moveDown": {
+    "en": "Move Down",
+    "mod": "Mover para Baixo"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.moveTo": {
+    "en": "Move to Group",
+    "mod": "Mover para o grupo"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.moveToTop": {
+    "en": "Move to Top",
+    "mod": "Mover para o topo"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.menu.moveToBottom": {
+    "en": "Move to Bottom",
+    "mod": "Mover para o Inferior"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.delete.title": {
+    "en": "Delete Node",
+    "mod": "Excluir nó"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.delete.message": {
+    "en": "Delete Node \"%s\"?",
+    "mod": "Excluir nó \"%s\"?"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.changeType.title": {
+    "en": "Change Type",
+    "mod": "Tipo de alteração"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.changeType.message": {
+    "en": "Change type to \"%s\" will reset all nodes, are you sure?",
+    "mod": "Mudar o tipo para \"%s\" irá redefinir todos os nós, você tem certeza?"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.importer.title": {
+    "en": "Import Skin",
+    "mod": "Importar aparência"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.importer.unknownException": {
+    "en": "Can't parse the file.",
+    "mod": "Não foi possível analisar o arquivo."
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.exporter.title": {
+    "en": "Export Skin",
+    "mod": "Exportar tema"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.dialog.exporter.message": {
+    "en": "Export skin to player inventory?",
+    "mod": "Exportar skin para o inventário do jogador?"
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.shortcut.show1": {
+    "en": "§a%s§r Open/Close left card.",
+    "mod": "§a%s§r Abrir/Fechar cartão esquerdo."
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.shortcut.show2": {
+    "en": "§a%s§r Open/Close right card.",
+    "mod": "§a%s§r Abrir/Fechar cartão certo."
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.shortcut.import": {
+    "en": "§a%s§r Import a block bench model to project.",
+    "mod": "§a%s§r Importar um modelo da bancada de bloco para projeto."
+  },
+  "inventory.armourers_workshop.advanced-skin-builder.shortcut.export": {
+    "en": "§a%s§r Export project to inventory as skin.",
+    "mod": "§a%s§r Exportar projeto para o inventário como capa."
+  },
+  "inventory.armourers_workshop.admin-panel.clear_cache": {
+    "en": "Clear Cache",
+    "mod": "Limpar Cach"
+  },
+  "inventory.armourers_workshop.admin-panel.recover_skins": {
+    "en": "Recover Skins",
+    "mod": "Recuperar visuais"
+  },
+  "inventory.armourers_workshop.admin-panel.reload_library": {
+    "en": "Reload Library",
+    "mod": "Recarregar biblioteca"
+  },
+  "inventory.armourers_workshop.admin-panel.update_skins": {
+    "en": "Update Skins",
+    "mod": "Atualizar visuais"
+  },
+  "inventory.armourers_workshop.armourer": {
+    "en": "Armourer",
+    "mod": "Armeiro"
+  },
+  "inventory.armourers_workshop.armourer.blockUtils": {
+    "en": "Block Utils",
+    "mod": "Utilidades do Bloco"
+  },
+  "inventory.armourers_workshop.armourer.blockUtils.clear": {
+    "en": "Clear",
+    "mod": "Limpar"
+  },
+  "inventory.armourers_workshop.armourer.blockUtils.copy": {
+    "en": "Copy",
+    "mod": "Copiar"
+  },
+  "inventory.armourers_workshop.armourer.blockUtils.replace": {
+    "en": "Replace",
+    "mod": "Substituir"
+  },
+  "inventory.armourers_workshop.armourer.dialog.clear.clear": {
+    "en": "Clear",
+    "mod": "Limpar"
+  },
+  "inventory.armourers_workshop.armourer.dialog.clear.clearBlocks": {
+    "en": "Clear skin cubes?",
+    "mod": "Limpar cubos de visual?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.clear.clearMarkers": {
+    "en": "Clear markers?",
+    "mod": "Limpar marcadores?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.clear.clearPaint": {
+    "en": "Clear skin paint?",
+    "mod": "Limpar pintura de visual?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.clear.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "inventory.armourers_workshop.armourer.dialog.clear.title": {
+    "en": "Clear",
+    "mod": "Limpar"
+  },
+  "inventory.armourers_workshop.armourer.dialog.copy.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "inventory.armourers_workshop.armourer.dialog.copy.copy": {
+    "en": "Copy",
+    "mod": "Copiar"
+  },
+  "inventory.armourers_workshop.armourer.dialog.copy.copyPaint": {
+    "en": "Copy skin paint?",
+    "mod": "Copiar tinta da pele?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.copy.desPart": {
+    "en": "Destination Part:",
+    "mod": "Parte Destino:"
+  },
+  "inventory.armourers_workshop.armourer.dialog.copy.mirror": {
+    "en": "Mirror?",
+    "mod": "Espelhar?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.copy.srcPart": {
+    "en": "Source Part:",
+    "mod": "Parte Fonte:"
+  },
+  "inventory.armourers_workshop.armourer.dialog.copy.title": {
+    "en": "Copy",
+    "mod": "Copiar"
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.desBlock": {
+    "en": "Destination Block:",
+    "mod": "Bloco de destino:"
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.help.applier": {
+    "en": "Place a colored item will apply the color into replaced block. \n\nPlace a colored block item will apply the color and block type into replaced block.",
+    "mod": "Coloque um item colorido aplicará a cor no bloco substituído. \n\nColoque um item de bloco colorido aplicará a cor e o tipo de bloco no bloco substituído."
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.help.selector": {
+    "en": "Place a colored item will matching the color of the to be replaced block. \n\nPlace a colored block item will matching the color and block type of the replaced block.\n\nNot item will matching all blocks.",
+    "mod": "Coloca um item colorido que corresponderá a cor do bloco a ser substituído. \n\nColoca um item de bloco colorido que corresponderá a cor e o tipo de bloco do bloco substituído.\n\nNenhum item corresponderá a todos os blocos."
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.keepColor": {
+    "en": "Keep block color?",
+    "mod": "Manter cor do bloco?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.keepPaint": {
+    "en": "Keep block paint type?",
+    "mod": "Manter o tipo de pintura de bloco?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.keepType": {
+    "en": "Keep block type?",
+    "mod": "Manter o tipo de bloco?"
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.srcBlock": {
+    "en": "Source Block:",
+    "mod": "Bloco Fonte:"
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.title": {
+    "en": "Replace",
+    "mod": "Substituir"
+  },
+  "inventory.armourers_workshop.armourer.dialog.replace.success": {
+    "en": "Replaced %d blocks.",
+    "mod": "Blocos %d substituídos."
+  },
+  "inventory.armourers_workshop.armourer.displaySettings": {
+    "en": "Display Settings",
+    "mod": "Configuraçãos de Visualização"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.textureSource.url": {
+    "en": "URL",
+    "mod": "URL:"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.textureSource.user": {
+    "en": "User",
+    "mod": "Usuário"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.textureModel.wide": {
+    "en": "Wide"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.textureModel.slim": {
+    "en": "Slim"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.label.textureModel": {
+    "en": "Model Type:"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.label.textureSource": {
+    "en": "Skin Type:",
+    "mod": "Tipo de Visual:"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.label.url": {
+    "en": "URL:"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.label.username": {
+    "en": "Username:",
+    "mod": "Nome do Usuário:"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.set": {
+    "en": "Set",
+    "mod": "OK"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.showGuide": {
+    "en": "Show building guide?",
+    "mod": "Mostrar guias?"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.showModelGuide": {
+    "en": "Show model guide?",
+    "mod": "Mostrar guia de modelo?"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.showHelper": {
+    "en": "Show helper model?",
+    "mod": "Mostrar modelo auxiliar?"
+  },
+  "inventory.armourers_workshop.armourer.displaySettings.showOrigin": {
+    "en": "Show origin?",
+    "mod": "Mostrar origem?"
+  },
+  "inventory.armourers_workshop.armourer.label.clone": {
+    "en": "Clone:",
+    "mod": "Clonar:"
+  },
+  "inventory.armourers_workshop.armourer.main": {
+    "en": "Main",
+    "mod": "Principal"
+  },
+  "inventory.armourers_workshop.armourer.main.help.itemFlavour": {
+    "en": "Text that is displayed in the items tool-tip.",
+    "mod": "Texto que é exibido na dica de itens"
+  },
+  "inventory.armourers_workshop.armourer.main.help.itemName": {
+    "en": "Enter a name for your item.",
+    "mod": "Digite um nome para o seu item."
+  },
+  "inventory.armourers_workshop.armourer.main.help.load": {
+    "en": "Loads a skin item into the world as blocks.",
+    "mod": "Carrega um item de pele para o mundo como blocos."
+  },
+  "inventory.armourers_workshop.armourer.main.help.save": {
+    "en": "Saves the blocks in the world into a skin item.",
+    "mod": "Salva os blocos do mundo em um item da pele."
+  },
+  "inventory.armourers_workshop.armourer.main.help.skinType": {
+    "en": "Select a skin type.",
+    "mod": "Selecionar tipo de visual."
+  },
+  "inventory.armourers_workshop.armourer.main.label.flavour": {
+    "en": "Flavor Text:",
+    "mod": "Texto de descrição:"
+  },
+  "inventory.armourers_workshop.armourer.main.label.itemName": {
+    "en": "Item Name:",
+    "mod": "Nome do item:"
+  },
+  "inventory.armourers_workshop.armourer.main.load": {
+    "en": "Load",
+    "mod": "Carregar"
+  },
+  "inventory.armourers_workshop.armourer.main.save": {
+    "en": "Save",
+    "mod": "Salvar"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings": {
+    "en": "Skin Settings",
+    "mod": "Configuração de visual"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockBed": {
+    "en": "Bed?",
+    "mod": "Cama?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockEnderInventory": {
+    "en": "Ender Inventory?",
+    "mod": "Inventário do Ender?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockGlowing": {
+    "en": "Glowing?",
+    "mod": "Brilhar?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockInventory": {
+    "en": "Inventory?",
+    "mod": "Inventário?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockLadder": {
+    "en": "Ladder?",
+    "mod": "Escada?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockMultiblock": {
+    "en": "Multiblock?",
+    "mod": "Multibloco?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockNoCollision": {
+    "en": "No Collision?",
+    "mod": "Sem colisão?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.blockSeat": {
+    "en": "Seat?",
+    "mod": "Assento?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideOverlayArmLeft": {
+    "en": "Hide Left Sleeve Overlay?",
+    "mod": "Esconder a sobreposição da manga esquerda?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideOverlayArmRight": {
+    "en": "Hide Right Sleeve Overlay?",
+    "mod": "Esconder a sobreposição da manga direita?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideOverlayCloak": {
+    "en": "Hide Cloak Overlay?",
+    "mod": "Esconder Sobreposição de Capa?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideOverlayChest": {
+    "en": "Hide Jacket Overlay?",
+    "mod": "Ocultar sobreposição de Jacket?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideOverlayHead": {
+    "en": "Hide Hat Overlay?",
+    "mod": "Ocultar camada de chapéu?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideOverlayLegLeft": {
+    "en": "Hide Left Pants Overlay?",
+    "mod": "Esconder a Calça Esquerda?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideOverlayLegRight": {
+    "en": "Hide Right Pants Overlay?",
+    "mod": "Esconder a Calça Direita?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideEquipmentHead": {
+    "en": "Hide Helmet?",
+    "mod": "Ocultar capacete?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideEquipmentChest": {
+    "en": "Hide Chestplate?",
+    "mod": "Esconder Peitoral?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideEquipmentLegs": {
+    "en": "Hide Leggings?",
+    "mod": "Esconder Calças?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.hideEquipmentFeet": {
+    "en": "Hide Boots?",
+    "mod": "Ocultar iniciais?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.label.flyingSpeed": {
+    "en": "Flying Speed:",
+    "mod": "Velocidade em Voo:"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.label.idleSpeed": {
+    "en": "Idle Speed:",
+    "mod": "Velocidade Parado:"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.label.inventorySize": {
+    "en": "Inventory Size:",
+    "mod": "Tamanho do Inventário:"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.label.inventorySlots": {
+    "en": "Slots:%d Width:%d Height:%d",
+    "mod": "Espaços:%d Largura:%d Altura:%d"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.label.maxAngle": {
+    "en": "Maximum Angle:",
+    "mod": "Ângulo Máximo:"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.label.minAngle": {
+    "en": "Minimum Angle:",
+    "mod": "Ângulo Mínimo:"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.limitLimbs": {
+    "en": "Limit Limb Movement?",
+    "mod": "Limitar movimento de membros?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelArmLeft": {
+    "en": "Left Arm Override?",
+    "mod": "Substituir braço esquerdo?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelArmRight": {
+    "en": "Right Arm Override?",
+    "mod": "Substituir braço direito?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelChest": {
+    "en": "Chest Override?",
+    "mod": "Substituir peito?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelHead": {
+    "en": "Head Override?",
+    "mod": "Substituir cabeça?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelLegLeft": {
+    "en": "Left Leg Override?",
+    "mod": "Substituir perna esquerda?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelLegRight": {
+    "en": "Right Leg Override?",
+    "mod": "Substituir perna direita?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelLeftFrontLeg": {
+    "en": "Left Front Leg Override?",
+    "mod": "Substituição de perna frontal?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelRightFrontLeg": {
+    "en": "Right Front Leg Override?",
+    "mod": "Substituição de perna frontal?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelLeftHindLeg": {
+    "en": "Left Hind Leg Override?",
+    "mod": "Substituição de Perna Esquerda?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelRightHindLeg": {
+    "en": "Right Hind Leg Override?",
+    "mod": "Substituição de Perna Direita?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideModelTail": {
+    "en": "Tail Override?",
+    "mod": "Cauda Sobrescrita?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.wingsMatchingPose": {
+    "en": "Matching the body pose?",
+    "mod": "Correspondendo a pose corporal?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.keepOverlayColor": {
+    "en": "Keep overlay color?",
+    "mod": "Manter cor de sobreposição?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.showOverlay": {
+    "en": "Show head overlay?",
+    "mod": "Mostrar overlay da cabeça?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideEntitySize": {
+    "en": "Override entity size?",
+    "mod": "Sobrescrever o tamanho da entidade?"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideEntityWidth": {
+    "en": "New Width",
+    "mod": "Nova Largura"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideEntityHeight": {
+    "en": "New Height",
+    "mod": "Nova Altura"
+  },
+  "inventory.armourers_workshop.armourer.skinSettings.overrideEntityEyeHeight": {
+    "en": "Eye Height",
+    "mod": "Altura dos Olhos"
+  },
+  "inventory.armourers_workshop.colour-mixer": {
+    "en": "Color Mixer",
+    "mod": "Misturador de cores"
+  },
+  "inventory.armourers_workshop.colour-mixer.add_palette.enter_name": {
+    "en": "Enter name...",
+    "mod": "Insira o nome..."
+  },
+  "inventory.armourers_workshop.colour-mixer.add_palette.title": {
+    "en": "Add Palette",
+    "mod": "Adicionar paleta"
+  },
+  "inventory.armourers_workshop.colour-mixer.button.add_palette": {
+    "en": "Add Palette...",
+    "mod": "Adicionar Paleta..."
+  },
+  "inventory.armourers_workshop.colour-mixer.button.remove_palette": {
+    "en": "Remove Palette...",
+    "mod": "Remover Paleta..."
+  },
+  "inventory.armourers_workshop.colour-mixer.button.rename_palette": {
+    "en": "Rename Palette..."
+  },
+  "inventory.armourers_workshop.colour-mixer.help.palette": {
+    "en": "§aLeft click§r to select a\ncolor from the palette.\n\nHold §aShift§r and §aleft click§r to\nset a color in a palette.\n\nPalettes that start with ☆ are\nbuild in and can not be edited.",
+    "mod": "§aClique com o botão esquerdo§r para selecionar uma\ncor da paleta.\n\nSegure §aShift§r e §aclique com o botão esquerdo§r para\ndefinir uma cor em uma paleta.\n\nPaletas que começam com ☆ são\nintegradas e não podem ser editadas."
+  },
+  "inventory.armourers_workshop.colour-mixer.label.brightness": {
+    "en": "Brightness:",
+    "mod": "Brilho:"
+  },
+  "inventory.armourers_workshop.colour-mixer.label.hex": {
+    "en": "Hex:",
+    "mod": "Hexadecimal:"
+  },
+  "inventory.armourers_workshop.colour-mixer.label.hue": {
+    "en": "Hue:",
+    "mod": "Matiz:"
+  },
+  "inventory.armourers_workshop.colour-mixer.label.paintType": {
+    "en": "Paint Type:",
+    "mod": "Tipo de Pintura:"
+  },
+  "inventory.armourers_workshop.colour-mixer.label.presets": {
+    "en": "Presets:",
+    "mod": "Padrões:"
+  },
+  "inventory.armourers_workshop.colour-mixer.label.saturation": {
+    "en": "Saturation:",
+    "mod": "Saturação:"
+  },
+  "inventory.armourers_workshop.colour-mixer.remove_palette.message": {
+    "en": "Are you sure you want to remove the palette %s.",
+    "mod": "Tem certeza que deseja remover a paleta %s."
+  },
+  "inventory.armourers_workshop.colour-mixer.remove_palette.title": {
+    "en": "Remove Palette",
+    "mod": "Remover paleta"
+  },
+  "inventory.armourers_workshop.colour-mixer.rename_palette.enter_name": {
+    "en": "Enter name...",
+    "mod": "Insira o nome..."
+  },
+  "inventory.armourers_workshop.colour-mixer.rename_palette.title": {
+    "en": "Rename Palette"
+  },
+  "inventory.armourers_workshop.common.button.cancel": {
+    "en": "Cancel",
+    "mod": "Cancelar"
+  },
+  "inventory.armourers_workshop.common.button.clear": {
+    "en": "Clear",
+    "mod": "Limpar"
+  },
+  "inventory.armourers_workshop.common.button.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "inventory.armourers_workshop.common.button.load": {
+    "en": "Load",
+    "mod": "Carregar"
+  },
+  "inventory.armourers_workshop.common.button.nextPage": {
+    "en": "Next",
+    "mod": "Próximo"
+  },
+  "inventory.armourers_workshop.common.button.ok": {
+    "en": "OK",
+    "mod": "Certo"
+  },
+  "inventory.armourers_workshop.common.button.previousPage": {
+    "en": "Previous",
+    "mod": "Anterior"
+  },
+  "inventory.armourers_workshop.common.button.save": {
+    "en": "Save",
+    "mod": "Salvar"
+  },
+  "inventory.armourers_workshop.common.text.info": {
+    "en": "Info",
+    "mod": "Informações"
+  },
+  "inventory.armourers_workshop.common.text.error": {
+    "en": "Error",
+    "mod": "ERRO"
+  },
+  "inventory.armourers_workshop.doll": {
+    "en": "Doll",
+    "mod": "Boneco"
+  },
+  "inventory.armourers_workshop.dye-table": {
+    "en": "Dye Table",
+    "mod": "Mesa de Corantes"
+  },
+  "inventory.armourers_workshop.hologram-projector": {
+    "en": "Hologram Projector",
+    "mod": "Projetor de Holograma"
+  },
+  "inventory.armourers_workshop.hologram-projector.angle": {
+    "en": "Angle",
+    "mod": "Ângulos"
+  },
+  "inventory.armourers_workshop.hologram-projector.extra": {
+    "en": "Extra"
+  },
+  "inventory.armourers_workshop.hologram-projector.extra.glowing": {
+    "en": "Glowing?",
+    "mod": "Brilhar?"
+  },
+  "inventory.armourers_workshop.hologram-projector.extra.powerMode": {
+    "en": "Redstone Power Mode:",
+    "mod": "Modo de Energia de Pedra Vermelha:"
+  },
+  "inventory.armourers_workshop.hologram-projector.extra.powerMode.high": {
+    "en": "High",
+    "mod": "Alto"
+  },
+  "inventory.armourers_workshop.hologram-projector.extra.powerMode.ignored": {
+    "en": "Ignored",
+    "mod": "Ignorado"
+  },
+  "inventory.armourers_workshop.hologram-projector.extra.powerMode.low": {
+    "en": "Low",
+    "mod": "Baixo"
+  },
+  "inventory.armourers_workshop.hologram-projector.inventory": {
+    "en": "Inventory",
+    "mod": "Inventário"
+  },
+  "inventory.armourers_workshop.hologram-projector.offset": {
+    "en": "Offset",
+    "mod": "Afastamentos"
+  },
+  "inventory.armourers_workshop.hologram-projector.rotationOffset": {
+    "en": "Rotation Offset",
+    "mod": "Afastamento de Rotação"
+  },
+  "inventory.armourers_workshop.hologram-projector.rotationOffset.showRotationPoint": {
+    "en": "Show Rotation Point?",
+    "mod": "Mostrar Ponto de Rotação?"
+  },
+  "inventory.armourers_workshop.hologram-projector.rotationSpeed": {
+    "en": "Rotation Speed",
+    "mod": "Velocidade de Rotação"
+  },
+  "inventory.armourers_workshop.linking-tool.clear": {
+    "en": "Unlink success.",
+    "mod": "Desvincular com sucesso."
+  },
+  "inventory.armourers_workshop.linking-tool.fail": {
+    "en": "Linking failed.",
+    "mod": "Conexão falhada."
+  },
+  "inventory.armourers_workshop.linking-tool.finish": {
+    "en": "Link created.",
+    "mod": "Conexão criada."
+  },
+  "inventory.armourers_workshop.linking-tool.linkedToSkinnable": {
+    "en": "Can not link two skin blocks together.",
+    "mod": "Não é possível conectar dois blocos visuais."
+  },
+  "inventory.armourers_workshop.linking-tool.start": {
+    "en": "Started linking.",
+    "mod": "Começando conexão."
+  },
+  "inventory.armourers_workshop.linking-tool.targetTooFar": {
+    "en": "The target block is too far!",
+    "mod": "O bloco alvo está muito longe!"
+  },
+  "inventory.armourers_workshop.linking-tool.targetWrongDimensions": {
+    "en": "The target block must be in the same dimension!",
+    "mod": "O bloco alvo deve estar na mesma dimensão!"
+  },
+  "inventory.armourers_workshop.mannequin": {
+    "en": "Mannequin",
+    "mod": "Manequim"
+  },
+  "inventory.armourers_workshop.mannequin.button.update": {
+    "en": "Update",
+    "mod": "Atualizar"
+  },
+  "inventory.armourers_workshop.mannequin.label.update": {
+    "en": "This mannequin is using an old format and needs to be updated. Press the button below to update the mannequin to the new format.",
+    "mod": "Este manequim está usando um formato antigo e precisa ser atualizado. Pressione o botão abaixo para atualizar o manequim para o novo formato."
+  },
+  "inventory.armourers_workshop.mannequin.unfinished": {
+    "en": "Mannequin equipment has not been implemented in 1.12.2 yet, please check back later.",
+    "mod": "O equipamento de manequim ainda não foi implementado na versão 1.12.2. Verifique mais tarde."
+  },
+  "inventory.armourers_workshop.miniArmourer": {
+    "en": "Mini Armorer - (WIP)",
+    "mod": "Mini Armeiro - (TEMP)"
+  },
+  "inventory.armourers_workshop.outfit-maker": {
+    "en": "Outfit Maker",
+    "mod": "Produtor de Conjuntos"
+  },
+  "inventory.armourers_workshop.outfit-maker.load": {
+    "en": "Load Outfit",
+    "mod": "Carregar conjunto"
+  },
+  "inventory.armourers_workshop.outfit-maker.save": {
+    "en": "Save Outfit",
+    "mod": "Salvar conjunto"
+  },
+  "inventory.armourers_workshop.outfit-maker.skinFlavour": {
+    "en": "Flavor Text",
+    "mod": "Texto de descrição"
+  },
+  "inventory.armourers_workshop.outfit-maker.skinName": {
+    "en": "Skin Name",
+    "mod": "Nome do visual"
+  },
+  "inventory.armourers_workshop.skin-library": {
+    "en": "Skin Library",
+    "mod": "Biblioteca de visuais"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.delete.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.delete.delete": {
+    "en": "Delete",
+    "mod": "Apagar"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.delete.deleteFile": {
+    "en": "Delete file \"%s\"?",
+    "mod": "\"Deseja apagar o arquivo \"\"%s\"\"?\""
+  },
+  "inventory.armourers_workshop.skin-library.dialog.delete.deleteFolder": {
+    "en": "Delete folder \"%s\" and all the files it contains?",
+    "mod": "\"Deseja apagar a pasta \"\"%s\"\" e todos os arquivos nela contidos?\""
+  },
+  "inventory.armourers_workshop.skin-library.dialog.delete.title": {
+    "en": "Delete",
+    "mod": "Apagar"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.newFolder.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.newFolder.create": {
+    "en": "Create",
+    "mod": "Criar"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.newFolder.enterFolderName": {
+    "en": "Enter folder name...",
+    "mod": "Digite o nome da pasta..."
+  },
+  "inventory.armourers_workshop.skin-library.dialog.newFolder.invalidFolderName": {
+    "en": "Folder name contains invalid characters.",
+    "mod": "O nome da pasta contém caracteres inválidos."
+  },
+  "inventory.armourers_workshop.skin-library.dialog.newFolder.title": {
+    "en": "New Folder",
+    "mod": "Nova Pasta"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.overwrite.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.overwrite.ok": {
+    "en": "OK",
+    "mod": "Certo"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.overwrite.overwriteFile": {
+    "en": "Overwrite file \"%s\"?",
+    "mod": "\"Deseja sobrescrever o arquivo \"\"%s\"\"?\""
+  },
+  "inventory.armourers_workshop.skin-library.dialog.overwrite.title": {
+    "en": "Overwrite File",
+    "mod": "Sobrescrever Arquivo"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.title": {
+    "en": "File Manager",
+    "mod": "Gerenciador de Arquivos"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.message": {
+    "en": "Select a %s file.",
+    "mod": "Selecione um arquivo %s."
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.tooltip": {
+    "en": "You must to select a %s file.",
+    "mod": "Você deve selecionar um arquivo %s."
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.emptyFolder": {
+    "en": "No found any %s file in %s folder.",
+    "mod": "Nenhum arquivo %s encontrado na pasta %s."
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.openFolder": {
+    "en": "Open Folder",
+    "mod": "Abrir pasta"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.setting": {
+    "en": "Settings",
+    "mod": "Confirgurações"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.setting.useAdaptMode": {
+    "en": "Use Adapt Mode?",
+    "mod": "Usar Modo Adaptador?"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.fileProvider.setting.useItemTransforms": {
+    "en": "Use Item Transforms?",
+    "mod": "Usar Transformações de Item?"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.passwordProvider.title": {
+    "en": "Verify Password",
+    "mod": "Verificar senha"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.passwordProvider.enterPassword": {
+    "en": "Enter password of the skin...",
+    "mod": "Digite a senha da skin..."
+  },
+  "inventory.armourers_workshop.skin-library.dialog.passwordProvider.invalidPassword.title": {
+    "en": "Can't load skin",
+    "mod": "Impossível carregar skin"
+  },
+  "inventory.armourers_workshop.skin-library.dialog.passwordProvider.invalidPassword.message": {
+    "en": "The password is invalid!",
+    "mod": "A senha é inválida!"
+  },
+  "inventory.armourers_workshop.skin-library.error.illegalOperation": {
+    "en": "§rThis operation has been disabled by the server.",
+    "mod": "§rEsta operação foi desativada pelo servidor."
+  },
+  "inventory.armourers_workshop.skin-library.error.noFileName": {
+    "en": "§rYou must enter a file name to save a skin.",
+    "mod": "§rÉ preciso digitar um nome para salvar um visual."
+  },
+  "inventory.armourers_workshop.skin-library.error.noFileSelected": {
+    "en": "§rYou must select a skin from the list to load.",
+    "mod": "§rÉ preciso selecionar um visual da lista para carregar."
+  },
+  "inventory.armourers_workshop.skin-library.error.illegalModelFile": {
+    "en": "§rThis is a invalid model file.",
+    "mod": "§rEste é um arquivo modelo inválido."
+  },
+  "inventory.armourers_workshop.skin-library.error.illegalModelFormat": {
+    "en": "§rThis is a invalid model format.",
+    "mod": "§rEste é um formato de modelo inválido."
+  },
+  "inventory.armourers_workshop.skin-library.error.illegalSkinMode": {
+    "en": "§rYou can't save a readonly skin to skin library.",
+    "mod": "§rVocê não pode salvar uma skin somente leitura para a biblioteca de pele."
+  },
+  "inventory.armourers_workshop.skin-library.error.illegalServer": {
+    "en": "§rThis skin can't use in this server!",
+    "mod": "§rEssa skin não pode usar neste servidor!"
+  },
+  "inventory.armourers_workshop.skin-library.error.illegalPassword": {
+    "en": "§rThe password is incorrect!",
+    "mod": "§rA senha está incorreta!"
+  },
+  "inventory.armourers_workshop.skin-library.error.illegalAlgorithm": {
+    "en": "§rThe encryption algorithm not supported!",
+    "mod": "§rO algoritmo de criptografia não é suportado!"
+  },
+  "inventory.armourers_workshop.skin-library.label.enterFileName": {
+    "en": "Enter file name.",
+    "mod": "Insira o nome do arquivo."
+  },
+  "inventory.armourers_workshop.skin-library.label.filename": {
+    "en": "File Name:",
+    "mod": "Nome do Arquivo:"
+  },
+  "inventory.armourers_workshop.skin-library.label.files": {
+    "en": "Files:",
+    "mod": "Arquivo:"
+  },
+  "inventory.armourers_workshop.skin-library.label.search": {
+    "en": "Search:",
+    "mod": "Busca:"
+  },
+  "inventory.armourers_workshop.skin-library.label.typeToSearch": {
+    "en": "Type to search...",
+    "mod": "Digite para buscar..."
+  },
+  "inventory.armourers_workshop.skin-library.load": {
+    "en": "Load",
+    "mod": "Carregar"
+  },
+  "inventory.armourers_workshop.skin-library.openFolder": {
+    "en": "Open Folder...",
+    "mod": "Abrir Pasta..."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "inventory.armourers_workshop.skin-library.rollover.deleteSkin": {
+    "en": "Delete item.",
+    "mod": "Apagar item."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.deleteSkinSelect": {
+    "en": "Select item to delete.",
+    "mod": "Selecione um item para apagar."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.localFiles": {
+    "en": "View files on this computer.",
+    "mod": "Ver arquivos deste computador."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.newFolder": {
+    "en": "Create new folder.",
+    "mod": "Criar nova pasta."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.notOnServer": {
+    "en": "You must be connected to a server to use this feature.",
+    "mod": "É preciso estar conectado a um servidor para usar esse recurso."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.openLibraryFolder": {
+    "en": "Open library folder on your computer.",
+    "mod": "Abrir pasta da biblioteca no seu computador."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.refresh": {
+    "en": "Refresh library files.",
+    "mod": "Atualizar arquivos da biblioteca."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.remotePrivateFiles": {
+    "en": "View private files on the server.",
+    "mod": "Ver arquivos privados no servidor."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.remotePublicFiles": {
+    "en": "View public files on the server.",
+    "mod": "Ver arquivos públicos no servidor."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.unauthorized": {
+    "en": "You don't have permissions of the operation.",
+    "mod": "Você não tem permissões para a operação."
+  },
+  "inventory.armourers_workshop.skin-library.rollover.canNotPreview": {
+    "en": "The skin is encrypted!!!",
+    "mod": "A skin está criptografada!!!"
+  },
+  "inventory.armourers_workshop.skin-library.save": {
+    "en": "Save",
+    "mod": "Salvar"
+  },
+  "inventory.armourers_workshop.skin-library.trackFile": {
+    "en": "Track file?",
+    "mod": "Rastrear arquivo?"
+  },
+  "inventory.armourers_workshop.skin-library.fileOptions": {
+    "en": "Advanced file options",
+    "mod": "Opções avançadas de arquivo"
+  },
+  "inventory.armourers_workshop.skin-library.setting.title": {
+    "en": "Advanced file options",
+    "mod": "Opções avançadas de arquivo"
+  },
+  "inventory.armourers_workshop.skin-library.setting.newFormatMode": {
+    "en": "Use new file format?",
+    "mod": "Usar o novo formato de arquivo?"
+  },
+  "inventory.armourers_workshop.skin-library.setting.isEditable": {
+    "en": "Allows user edit?",
+    "mod": "Permitir edição do usuário?"
+  },
+  "inventory.armourers_workshop.skin-library.setting.isSavable": {
+    "en": "Allows user save?",
+    "mod": "Permite salvar o usuário?"
+  },
+  "inventory.armourers_workshop.skin-library.setting.isExportable": {
+    "en": "Allows user export?",
+    "mod": "Permitir a exportação do usuário?"
+  },
+  "inventory.armourers_workshop.skin-library.setting.isCompressed": {
+    "en": "Use compress algorithm?",
+    "mod": "Usar algoritmo de compressão?"
+  },
+  "inventory.armourers_workshop.skin-library.setting.isEncrypted": {
+    "en": "Use encrypt algorithm?",
+    "mod": "Usar algoritmo de criptografia?"
+  },
+  "inventory.armourers_workshop.skin-library.setting.passwordMode": {
+    "en": "Password",
+    "mod": "Palavra-passe"
+  },
+  "inventory.armourers_workshop.skin-library.setting.passwordMode.enterText": {
+    "en": "Enter the Password to encrypt skin.",
+    "mod": "Digite a senha para criptografar a skin."
+  },
+  "inventory.armourers_workshop.skin-library.setting.authMode": {
+    "en": "AuthCode",
+    "mod": "Autor"
+  },
+  "inventory.armourers_workshop.skin-library.setting.authMode.enterText": {
+    "en": "Enter the AuthCode to encrypt skin.",
+    "mod": "Digite o AuthCode para criptografar a skin."
+  },
+  "inventory.armourers_workshop.skin-library-creative": {
+    "en": "Skin Library - (Creative)",
+    "mod": "Biblioteca de visuais - (Criativo)"
+  },
+  "inventory.armourers_workshop.skin-library-global": {
+    "en": "Global Skin Library",
+    "mod": "Biblioteca de visuais global"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit": {
+    "en": "Edit Skin",
+    "mod": "Editar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.buttonDelete": {
+    "en": "Delete Skin",
+    "mod": "Deletar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.buttonUpdate": {
+    "en": "Update Skin",
+    "mod": "Atualizar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.dialog.delete.cancel": {
+    "en": "Cancel",
+    "mod": "Cancelar"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.dialog.delete.message": {
+    "en": "Are you sure to delete skin \"%s\"?",
+    "mod": "Tem certeza que deseja excluir a skin \"%s\"?"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.dialog.delete.ok": {
+    "en": "OK",
+    "mod": "Certo"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.dialog.delete.title": {
+    "en": "Delete Skin",
+    "mod": "Deletar Visual?"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.enterDescription": {
+    "en": "Enter description",
+    "mod": "Insira a descrição"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.enterName": {
+    "en": "Enter name",
+    "mod": "Insira o nome"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.enterTags": {
+    "en": "Enter tags",
+    "mod": "Insira as tags"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.skinDescription": {
+    "en": "Skin Description:",
+    "mod": "Descrição do Visual:"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.skinName": {
+    "en": "Skin Name:",
+    "mod": "Nome do Visual:"
+  },
+  "inventory.armourers_workshop.skin-library-global.edit.skinTags": {
+    "en": "Skin Tags:",
+    "mod": "Tags do Visual:"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.favourites": {
+    "en": "Favorites",
+    "mod": "Favoritos"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.home": {
+    "en": "Home",
+    "mod": "Início"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.info": {
+    "en": "Info",
+    "mod": "Informações"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.join": {
+    "en": "Join",
+    "mod": "Juntar-se"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.moderation": {
+    "en": "Moderation",
+    "mod": "Moderação"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.myFiles": {
+    "en": "My Files",
+    "mod": "Meus Arquivos"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.my_profile": {
+    "en": "My Profile",
+    "mod": "Meu Perfil"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.uploadSkin": {
+    "en": "Upload Skin",
+    "mod": "Hospedar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.header.uploadSkinBan": {
+    "en": "You are banned from upload skins",
+    "mod": "Você foi banido de hopedar visuais"
+  },
+  "inventory.armourers_workshop.skin-library-global.home.mostDownloaded": {
+    "en": "Most Downloaded",
+    "mod": "Os Mais Baixados"
+  },
+  "inventory.armourers_workshop.skin-library-global.home.needRated": {
+    "en": "Need Rated",
+    "mod": "Precisa ser avaliado"
+  },
+  "inventory.armourers_workshop.skin-library-global.home.recentlyUploaded": {
+    "en": "Recently Uploaded",
+    "mod": "Recentemente Hospedados"
+  },
+  "inventory.armourers_workshop.skin-library-global.home.showAllSkins": {
+    "en": "Show All Skins",
+    "mod": "Mostrar tudo"
+  },
+  "inventory.armourers_workshop.skin-library-global.home.topRated": {
+    "en": "Top Rated",
+    "mod": "Mais Bem Avaliados"
+  },
+  "inventory.armourers_workshop.skin-library-global.join": {
+    "en": "Join",
+    "mod": "Juntar-se"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.button.join": {
+    "en": "Join",
+    "mod": "Juntar-se"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_1.text": {
+    "en": "Here you can join the Armourer's Workshop global skin library. Joining the global library will allow you to:\n* upload your creations\n* fill out your profile\n* rate skins\n* create lists of skins\n* earn badges\n\nPlease read each page of the rules carefully. ignorance of the rules is not an excuse if you get banned.\n\nClick the arrow on the buttom right to go to the next page.",
+    "mod": "Aqui você pode se juntar à biblioteca global de skins do Armourer's Workshop. Juntar-se à biblioteca global permitirá que você:\n* carregue suas criações\n* preencha seu perfil\n* classifique skins\n* crie listas de skins\n* ganhe emblemas\n\nPor favor, leia cada página das regras cuidadosamente. ignorância das regras não é uma desculpa se você for banido.\n\nClique na seta no botão direito para ir para a próxima página."
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_1.title": {
+    "en": "Welcome",
+    "mod": "Boas-vindas"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_2.text": {
+    "en": "The global library has a 3 strike rule, if you get 3 strikes your account will be permanently ban from uploading to the global library.\n\n1. Do not upload other peoples work without their permission.\n2. Do not abuse the report system.\n3. Do not upload loads of coloured versions of the same model. (use dyes)\n4. Do not upload adult content (sexual, drug use, etc)\n5. Do not upload illegal content.\n",
+    "mod": "A biblioteca global tem uma regra de 3 ataques, se você receber 3 golpes sua conta será permanentemente proibida de enviar para a biblioteca global.\n\n1. Não faça upload de outros povos trabalhar sem a sua permissão.\n2. Não abuse do sistema de relatórios.\n3. Não faça o upload de cargas de versões coloridas do mesmo modelo. (use tinturas)\n4. Não faça upload de conteúdo para adultos (sexual, uso de drogas, etc)\n5. Não carregue conteúdo ilegal.\n"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_2.title": {
+    "en": "Rules",
+    "mod": "Regras"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_3.text": {
+    "en": "Derivative works are allowed on the global library. Please make sure any skins you upload from others are heavily edited and credited.\n\nBasic edits like recolours or settings changes are not allowed.",
+    "mod": "Trabalhos derivados são permitidos na biblioteca global. Por favor, certifique-se de que quaisquer skins que você enviar de outros sejam bastante editadas e creditadas.\n\nEdições básicas como recolorir ou alterar configurações não são permitidas."
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_3.title": {
+    "en": "Derivative Works",
+    "mod": "Obras Derivativas"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_4.text": {
+    "en": "Please note that you must have a legitimate Minecraft account to join. This is to help with moderation and prevent spammers.",
+    "mod": "Observe que você deve ter uma conta legítima do Minecraft para entrar. Isso é para ajudar com moderação e evitar spammers."
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_4.title": {
+    "en": "Account Requirements",
+    "mod": "Requisitos da Conta"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_5.text": {
+    "en": "Ready to join? Click the button below to join the community!\n\nIf you have any issues joining please come by the Discord server for help.\n",
+    "mod": "Pronto para participar? Clique no botão abaixo para participar da comunidade!\n\nSe você tiver algum problema para participar, venha ao servidor do Discord para obter ajuda.\n"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.message_5.title": {
+    "en": "All Done",
+    "mod": "Tudo Concluído"
+  },
+  "inventory.armourers_workshop.skin-library-global.join.old_java": {
+    "en": "§cYour java version is too old to join the global skin library§r\n\nYour java version [Java %s Update %s] is too old. Please update to [Java 8 Update 101] or newer.\n\nPlease check the FAQ for help fixing this issue.\n%s\n\nThere is also a video guide to help fix this issue.\n%s",
+    "mod": "§cSua versão do Java é muito antiga para entrar na biblioteca global de skins§r\n\nSua versão do Java [Java %s Atualização %s] é muito antiga. Atualize para [Java 8 Atualização 101] ou mais recente.\n\nVerifique as Perguntas frequentes para obter ajuda para corrigir esse problema.\n%s\n\nHá também um guia em vídeo para ajudar a corrigir esse problema.\n%s"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info": {
+    "en": "Info",
+    "mod": "Informações"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.download_count": {
+    "en": "Downloads last (hour %d) (day %d) (week %d).",
+    "mod": "Downloads últimos (hora %d) (dia %d) (semana %d)."
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.error_getting_stats": {
+    "en": "Error getting stats:",
+    "mod": "Erro ao obter estatísticas:"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.link.discord": {
+    "en": "Discord:"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.link.donation": {
+    "en": "Thank you for using Armourer's Workshop, if you want to help please consider donating to cover running cost of the global library.",
+    "mod": "Obrigado por usar o Armourer's Workshop, se você quiser ajudar, considere fazer uma doação para cobrir o custo de funcionamento da biblioteca global."
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.link.github": {
+    "en": "GitHub:"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.link.reddit": {
+    "en": "Reddit:",
+    "mod": "Reddito:"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.links": {
+    "en": "Links"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.loading": {
+    "en": "Loading...",
+    "mod": "Carregando..."
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.info.total_skins": {
+    "en": "Total skins uploaded: %d",
+    "mod": "Total visuais hospedados: %d"
+  },
+  "inventory.armourers_workshop.skin-library-global.panel.profile": {
+    "en": "%s's Profile",
+    "mod": "Perfil de %s"
+  },
+  "inventory.armourers_workshop.skin-library-global.searchBox.search": {
+    "en": "Search",
+    "mod": "Buscar"
+  },
+  "inventory.armourers_workshop.skin-library-global.searchBox.typeToSearch": {
+    "en": "Type to search...",
+    "mod": "Digitar para buscar..."
+  },
+  "inventory.armourers_workshop.skin-library-global.searchResults.label.no_results": {
+    "en": "No results found.",
+    "mod": "Nada encontrado."
+  },
+  "inventory.armourers_workshop.skin-library-global.searchResults.label.searching": {
+    "en": "Searching...",
+    "mod": "Buscando..."
+  },
+  "inventory.armourers_workshop.skin-library-global.searchResults.large": {
+    "en": "Large",
+    "mod": "Grande"
+  },
+  "inventory.armourers_workshop.skin-library-global.searchResults.medium": {
+    "en": "Medium",
+    "mod": "Médio"
+  },
+  "inventory.armourers_workshop.skin-library-global.searchResults.results": {
+    "en": "Search Results: Page %d of %d - Total of %d results.",
+    "mod": "Resultado da Busca: Pág. %d de %d - Total de %d resultados."
+  },
+  "inventory.armourers_workshop.skin-library-global.searchResults.small": {
+    "en": "Small",
+    "mod": "Pequeno"
+  },
+  "inventory.armourers_workshop.skin-library-global.searchResults.user_results": {
+    "en": "Skins uploaded by %s: Page %d of %d - Total of %d results.",
+    "mod": "Visuais hospedados por %s: Pág. %d de %d - Total de %d resultados."
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.author": {
+    "en": "Author:",
+    "mod": "Autor:"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.button.report_skin": {
+    "en": "Report Skin...",
+    "mod": "Design do Relatório..."
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.description": {
+    "en": "Description:",
+    "mod": "Descrição:"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.dialog.report_skin.label.report_warning": {
+    "en": "!!! Warning !!! - Your account may be permanently ban from the global libray if you abuse the report system.",
+    "mod": "!!! Aviso !!! - Sua conta pode ser banida permanentemente da libraia global se você abusar do sistema de relatório."
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.dialog.report_skin.optional_message": {
+    "en": "Optional message...",
+    "mod": "Mensagem opcional..."
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.dialog.report_skin.title": {
+    "en": "Report Skin",
+    "mod": "Tema de relatório"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.downloadSkin": {
+    "en": "Download Skin",
+    "mod": "Baixar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.downloads": {
+    "en": "Downloads:",
+    "mod": "Vezes Baixado:"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.downloadFinished": {
+    "en": "Download Finished!",
+    "mod": "Download Finalizado!"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.editSkin": {
+    "en": "Edit Skin",
+    "mod": "Editar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.global_id": {
+    "en": "Global ID:",
+    "mod": "ID Global:"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.like": {
+    "en": "Like",
+    "mod": "Curtir"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.likes": {
+    "en": "Likes: %d",
+    "mod": "Curtidas: %d"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.name": {
+    "en": "Name:",
+    "mod": "Nome:"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.rating": {
+    "en": "Rating:",
+    "mod": "Classificação:"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.title": {
+    "en": "Skin Info",
+    "mod": "Informações do Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.unlike": {
+    "en": "Unlike",
+    "mod": "Descurtir"
+  },
+  "inventory.armourers_workshop.skin-library-global.skinInfo.uploader": {
+    "en": "Uploader: %s",
+    "mod": "Hospedeiro: %s"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload": {
+    "en": "Upload Skin",
+    "mod": "Hospedar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.buttonUpload": {
+    "en": "Upload Skin",
+    "mod": "Hospedar Visual"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.enterDescription": {
+    "en": "Enter description",
+    "mod": "Insira a descrição"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.enterName": {
+    "en": "Enter name",
+    "mod": "Insira o nome"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.enterTags": {
+    "en": "Enter tags",
+    "mod": "Insira as tags"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.label.upload_warning": {
+    "en": "!!! Warning !!! - Your account may be permanently ban from the global libray if you upload content that is against the rules.",
+    "mod": "!!! Aviso !!! - Sua conta pode ser banida permanentemente da libraia global se você enviar conteúdo que é contra as regras."
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.skinDescription": {
+    "en": "Skin Description:",
+    "mod": "Descrição do Visual:"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.skinName": {
+    "en": "Skin Name:",
+    "mod": "Nome do Visual:"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.skinTags": {
+    "en": "Skin Tags:",
+    "mod": "Tags do Visual:"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.fileOptions": {
+    "en": "Advanced file options",
+    "mod": "Opções avançadas de arquivo"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.setting.title": {
+    "en": "Advanced file options",
+    "mod": "Opções avançadas de arquivo"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.error.notSkin": {
+    "en": "The skin can't found!"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.error.notSkinName": {
+    "en": "The skin name is empty!"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.error.notSupported": {
+    "en": "The skin can't support!"
+  },
+  "inventory.armourers_workshop.skin-library-global.upload.error.notPermission": {
+    "en": "You not permission to uploads skin in this server to global skin library."
+  },
+  "inventory.armourers_workshop.skinnable": {
+    "en": "Skinnable Block",
+    "mod": "Bloco de Visual Aplicável"
+  },
+  "inventory.armourers_workshop.skinning-table": {
+    "en": "Skinning Table",
+    "mod": "Mesa de Aplicação de Visuais"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.title": {
+    "en": "Skinning Table Setting",
+    "mod": "Configuração da Tabela Esfolada"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.tooltip.showName": {
+    "en": "Show skin name in the tooltip?",
+    "mod": "Exibir nome da pele na dica de ferramentas?"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.tooltip.showAuthor": {
+    "en": "Show skin author in the tooltip?",
+    "mod": "Mostrar autor da pele na dica de ferramenta?"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.tooltip.showFlavour": {
+    "en": "Show skin flavour in the tooltip?",
+    "mod": "Exibir sabor da pele na dica?"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.tooltip.showHasSkin": {
+    "en": "Show has skin in the tooltip?",
+    "mod": "Exibir skin na dica de ferramentas?"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.tooltip.showOpenWardrobe": {
+    "en": "Show open wardrobe in the tooltip?",
+    "mod": "Mostrar guarda-roupa aberto na dica de ferramentas?"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.tooltip.showSkinType": {
+    "en": "Show skin type in the tooltip?",
+    "mod": "Exibir tipo de pele na dica de ferramenta?"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.tooltip.showSkinPreview": {
+    "en": "Show skin preview in the tooltip?",
+    "mod": "Exibir pré-visualização da pele na dica?"
+  },
+  "inventory.armourers_workshop.skinning-table.setting.itemRenderer.showSkin": {
+    "en": "Show skin in the embedded item renderer?",
+    "mod": "Mostrar aparência no renderizador de item incorporado?"
+  },
+  "inventory.armourers_workshop.wardrobe": {
+    "en": "Wardrobe",
+    "mod": "Guarda-Roupa"
+  },
+  "inventory.armourers_workshop.wardrobe-op": {
+    "en": "Wardrobe - OP",
+    "mod": "Guarda-Roupa"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings": {
+    "en": "Color Settings",
+    "mod": "Configurações de Cores"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.eye.auto": {
+    "en": "Auto Eye Color",
+    "mod": "Cor de olhos autom"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.eye.clear": {
+    "en": "Clear Eye Color",
+    "mod": "Limpar cor de olhos"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.eye.select": {
+    "en": "Pick Eye Color",
+    "mod": "Selec. cor de olhos"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.hair.auto": {
+    "en": "Auto Hair Color",
+    "mod": "Cor de cabelo autom."
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.hair.clear": {
+    "en": "Clear Hair Color",
+    "mod": "Limpar cor de cabelo"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.hair.select": {
+    "en": "Pick Hair Color",
+    "mod": "Selec. cor de cabelo"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_1.clear": {
+    "en": "Clear Misc. 1 Color",
+    "mod": "Limpar Vari. 1 Cor"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_1.select": {
+    "en": "Pick Misc. 1 Color",
+    "mod": "Escolha diversas cores"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_2.clear": {
+    "en": "Clear Misc. 2 Color",
+    "mod": "Limpar Diversos 2 Cor"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_2.select": {
+    "en": "Pick Misc. 2 Color",
+    "mod": "Escolha diversas duas cores"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_3.clear": {
+    "en": "Clear Misc. 3 Color",
+    "mod": "Limpar Diversos 3 Cor"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_3.select": {
+    "en": "Pick Misc. 3 Color",
+    "mod": "Escolha diversas 3 cores"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_4.clear": {
+    "en": "Clear Misc. 4 Color",
+    "mod": "Limpar Diversos 4 Cor"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.misc_4.select": {
+    "en": "Pick Misc. 4 Color",
+    "mod": "Escolha diversas 4 cores"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.skin.auto": {
+    "en": "Auto Skin Color",
+    "mod": "Cor de pele autom."
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.skin.clear": {
+    "en": "Clear Skin Color",
+    "mod": "Limpar cor de pele"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.button.skin.select": {
+    "en": "Pick Skin Color",
+    "mod": "Selec. cor de pele"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.eye": {
+    "en": "Eye Color:",
+    "mod": "Cor dos olhos"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.hair": {
+    "en": "Hair Color:",
+    "mod": "Cor do cabelo"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.misc_1": {
+    "en": "Misc. 1 Color:"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.misc_2": {
+    "en": "Misc. 2 Color:"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.misc_3": {
+    "en": "Misc. 3 Color:"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.misc_4": {
+    "en": "Misc. 4 Color:"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.palette": {
+    "en": "Palette",
+    "mod": "Palheta"
+  },
+  "inventory.armourers_workshop.wardrobe.colour_settings.label.skin": {
+    "en": "Skin Color:",
+    "mod": "Cor da pele"
+  },
+  "inventory.armourers_workshop.wardrobe.contributor": {
+    "en": "Contributor",
+    "mod": "Contribuidor"
+  },
+  "inventory.armourers_workshop.wardrobe.contributor.label.contributor": {
+    "en": "Thank you for helping with the development of Armourer's Workshop.\n\nMuch love from RiskyKen ❤❤❤",
+    "mod": "Obrigado por ajudar no desenvolvimento da Oficina de Armadores.\n\nMuito amor por RiskyKen ❤️❤️❤️"
+  },
+  "inventory.armourers_workshop.wardrobe.contributor.label.enableContributorMagic": {
+    "en": "Enable Contributor Magic Circle",
+    "mod": "Ativar Círculo Mágico do Colaborador"
+  },
+  "inventory.armourers_workshop.wardrobe.display_settings": {
+    "en": "Display Settings",
+    "mod": "Configuraçãos de Visualização"
+  },
+  "inventory.armourers_workshop.wardrobe.display_settings.renderChestArmour": {
+    "en": "Render chest armor?",
+    "mod": "Exibir armadura do peito?"
+  },
+  "inventory.armourers_workshop.wardrobe.display_settings.renderFootArmour": {
+    "en": "Render foot armor?",
+    "mod": "Exibir armadura dos pés?"
+  },
+  "inventory.armourers_workshop.wardrobe.display_settings.renderHeadArmour": {
+    "en": "Render head armor?",
+    "mod": "Exibir armadura da cabeça?"
+  },
+  "inventory.armourers_workshop.wardrobe.display_settings.renderLegArmour": {
+    "en": "Render leg armor?",
+    "mod": "Exibir armadura das pernas?"
+  },
+  "inventory.armourers_workshop.wardrobe.dyes": {
+    "en": "Dyes",
+    "mod": "Corantes"
+  },
+  "inventory.armourers_workshop.wardrobe.man_extras": {
+    "en": "Mannequin Extras",
+    "mod": "Renderização Extra"
+  },
+  "inventory.armourers_workshop.wardrobe.man_extras.label.isChild": {
+    "en": "Child Model?",
+    "mod": "Modelo Criança?"
+  },
+  "inventory.armourers_workshop.wardrobe.man_extras.label.isExtraRenders": {
+    "en": "Extra Renders?",
+    "mod": "Renderização Extra?"
+  },
+  "inventory.armourers_workshop.wardrobe.man_extras.label.isFlying": {
+    "en": "Flying?",
+    "mod": "Voando?"
+  },
+  "inventory.armourers_workshop.wardrobe.man_extras.label.isVisible": {
+    "en": "Visible?",
+    "mod": "Visível?"
+  },
+  "inventory.armourers_workshop.wardrobe.man_extras.label.noClip": {
+    "en": "Noclip?"
+  },
+  "inventory.armourers_workshop.wardrobe.man_extras.label.noGravity": {
+    "en": "No Gravity?"
+  },
+  "inventory.armourers_workshop.wardrobe.man_offsets": {
+    "en": "Mannequin Offsets",
+    "mod": "Afastamentos do manequim"
+  },
+  "inventory.armourers_workshop.wardrobe.man_offsets.button.add.1": {
+    "en": "Add 1/16",
+    "mod": "Adiciona 1/16"
+  },
+  "inventory.armourers_workshop.wardrobe.man_offsets.button.add.2": {
+    "en": "Add 1/8",
+    "mod": "Adiciona 1/8"
+  },
+  "inventory.armourers_workshop.wardrobe.man_offsets.button.add.3": {
+    "en": "Add 1",
+    "mod": "Adiciona 1"
+  },
+  "inventory.armourers_workshop.wardrobe.man_offsets.button.sub.1": {
+    "en": "Subtract 1/16",
+    "mod": "Subtrai 1/16"
+  },
+  "inventory.armourers_workshop.wardrobe.man_offsets.button.sub.2": {
+    "en": "Subtract 1/8",
+    "mod": "Subtrai 1/8"
+  },
+  "inventory.armourers_workshop.wardrobe.man_offsets.button.sub.3": {
+    "en": "Subtract 1",
+    "mod": "Subtrai 1"
+  },
+  "inventory.armourers_workshop.wardrobe.man_rotations": {
+    "en": "Mannequin Rotations",
+    "mod": "Giros do manequim"
+  },
+  "inventory.armourers_workshop.wardrobe.man_rotations.random": {
+    "en": "Random",
+    "mod": "Aleatório"
+  },
+  "inventory.armourers_workshop.wardrobe.man_rotations.reset": {
+    "en": "Reset",
+    "mod": "Resetar"
+  },
+  "inventory.armourers_workshop.wardrobe.man_texture": {
+    "en": "Mannequin Texture",
+    "mod": "Textura do manequim"
+  },
+  "inventory.armourers_workshop.wardrobe.man_texture.textureSource.url": {
+    "en": "URL",
+    "mod": "URL:"
+  },
+  "inventory.armourers_workshop.wardrobe.man_texture.textureSource.user": {
+    "en": "User",
+    "mod": "Usuário"
+  },
+  "inventory.armourers_workshop.wardrobe.man_texture.textureModel.wide": {
+    "en": "Wide"
+  },
+  "inventory.armourers_workshop.wardrobe.man_texture.textureModel.slim": {
+    "en": "Slim"
+  },
+  "inventory.armourers_workshop.wardrobe.man_texture.set": {
+    "en": "Set",
+    "mod": "Definir"
+  },
+  "inventory.armourers_workshop.wardrobe.outfits": {
+    "en": "Outfits",
+    "mod": "Conjuntos"
+  },
+  "inventory.armourers_workshop.wardrobe.skins": {
+    "en": "Skins",
+    "mod": "Visuais"
+  },
+  "item.armourers_workshop.armour-container": {
+    "en": "Armour Container",
+    "mod": "Container de Armadura"
+  },
+  "item.armourers_workshop.armour-container.flavour": {
+    "en": "Creative mode only item for map developers.\nAllows armor skin to placed on NPC's.\nUse in skinning table to apply skin.",
+    "mod": "Item apenas para o modo criativo, destinado a desenvolvedores de mapas.\nPermite que o visual da armadura seja colocada em NPCs.\nUse-o junto do item visual na Mesa de Aplicação de Visuais."
+  },
+  "item.armourers_workshop.armour-container-chest": {
+    "en": "Chest Armour Container",
+    "mod": "Container de Armadura para Peito"
+  },
+  "item.armourers_workshop.armour-container-feet": {
+    "en": "Feet Armour Container",
+    "mod": "Container de Armadura para Pés"
+  },
+  "item.armourers_workshop.armour-container-head": {
+    "en": "Head Armour Container",
+    "mod": "Container de Armadura para Cabeça"
+  },
+  "item.armourers_workshop.armour-container-legs": {
+    "en": "Legs Armour Container",
+    "mod": "Container de Armadura para Pernas"
+  },
+  "item.armourers_workshop.armourers-hammer": {
+    "en": "Armourers Hammer",
+    "mod": "Martelo do Armeiro"
+  },
+  "item.armourers_workshop.armourers-hammer.flavour": {
+    "en": "Used to rotate blocks.",
+    "mod": "Usado para girar blocos."
+  },
+  "item.armourers_workshop.blending-tool": {
+    "en": "Blending Tool",
+    "mod": "Ferramenta de mesclagem"
+  },
+  "item.armourers_workshop.block-marker": {
+    "en": "Block Marker",
+    "mod": "Marcador de bloco"
+  },
+  "item.armourers_workshop.block-marker.flavour": {
+    "en": "Creates a marker on an equipment cube.\nOnly use with skins that need marker blocks.",
+    "mod": "Cria um marcador em um cubo de visual.\nUtilize apenas com visuais que necessitam de um marcador de blocos."
+  },
+  "item.armourers_workshop.burn-tool": {
+    "en": "Burn Tool",
+    "mod": "Ferramenta de escurecimento"
+  },
+  "item.armourers_workshop.burn-tool.flavour": {
+    "en": "Makes a block darker.",
+    "mod": "Escurece um bloco."
+  },
+  "item.armourers_workshop.colour-noise-tool": {
+    "en": "Color Noise Tool",
+    "mod": "Ferramenta de tons de cor"
+  },
+  "item.armourers_workshop.colour-noise-tool.flavour": {
+    "en": "Applies random color noise to a block.",
+    "mod": "Aplica tons aleatórios da cor de um bloco."
+  },
+  "item.armourers_workshop.colour-picker": {
+    "en": "Color Picker",
+    "mod": "Selecionador de cores"
+  },
+  "item.armourers_workshop.colour-picker.flavour": {
+    "en": "Used to copy a blocks color.",
+    "mod": "Usado para copiar a cor de blocos."
+  },
+  "item.armourers_workshop.debug-tool": {
+    "en": "Debug Tool",
+    "mod": "Ferramenta de Debug"
+  },
+  "item.armourers_workshop.dodge-tool": {
+    "en": "Dodge Tool",
+    "mod": "Ferramenta de clareamento"
+  },
+  "item.armourers_workshop.dodge-tool.flavour": {
+    "en": "Makes a block lighter.",
+    "mod": "Clareia um bloco."
+  },
+  "item.armourers_workshop.dye-bottle": {
+    "en": "Dye Bottle",
+    "mod": "Frasco de Corante"
+  },
+  "item.armourers_workshop.dye-bottle.flavour": {
+    "en": "Used in the dye table to dye skins.",
+    "mod": "Usado na Mesa de Corantes para tingir visuais."
+  },
+  "item.armourers_workshop.gift-sack": {
+    "en": "Gift Sack",
+    "mod": "Saco de Presentes"
+  },
+  "item.armourers_workshop.gift-sack.flavour": {
+    "en": "A Gift from RiskyKen",
+    "mod": "Um presente de RiskyKen"
+  },
+  "item.armourers_workshop.guide-book": {
+    "en": "Guide Book",
+    "mod": "Livro-Guia"
+  },
+  "item.armourers_workshop.guide-book.flavour": {
+    "en": "Your guide to Armourer's Workshop.",
+    "mod": "Seu guia para o Armourer's Workshop."
+  },
+  "item.armourers_workshop.hue-tool": {
+    "en": "Hue Tool",
+    "mod": "Ferramenta de matiz"
+  },
+  "item.armourers_workshop.hue-tool.flavour": {
+    "en": "Changes the color of a block\nwithout affecting the shading.",
+    "mod": "Muda a cor de um bloco sem afetar o sombreamento."
+  },
+  "item.armourers_workshop.linking-tool": {
+    "en": "Linking Tool",
+    "mod": "Ferramenta de Conexão"
+  },
+  "item.armourers_workshop.linking-tool.flavour": {
+    "en": "Use to link usable blocks to block skins.\nFirst right click on a usable block then\nright click on a block skin to link them.",
+    "mod": "Use para conectar blocos utilizáveis à blocos visuais.\nPrimeiro, clique com o botão direito no bloco utilizável, depois\nclique com o botão direito em um bloco visual para conecta-los."
+  },
+  "item.armourers_workshop.mannequin": {
+    "en": "Mannequin",
+    "mod": "Manequim"
+  },
+  "item.armourers_workshop.mannequin.big": {
+    "en": "Giant",
+    "mod": "Gigante"
+  },
+  "item.armourers_workshop.mannequin.big.flavour": {
+    "en": "Look at the size of that thing!",
+    "mod": "Olhem para o tamanho daquela coisa!"
+  },
+  "item.armourers_workshop.mannequin.flavour": {
+    "en": "Show your equipment off with a creepy mannequin!",
+    "mod": "Mostre seu visual em um manequim medonho!\nUse o botão direito com uma etiqueta\npara definir um modelo de jogador."
+  },
+  "item.armourers_workshop.mannequin.small": {
+    "en": "Doll",
+    "mod": "Boneco"
+  },
+  "item.armourers_workshop.mannequin.small.flavour": {
+    "en": "Mini mannequin!",
+    "mod": "Mini manequim!"
+  },
+  "item.armourers_workshop.mannequin-tool": {
+    "en": "Mannequin Tool",
+    "mod": "Ferramenta de manequim"
+  },
+  "item.armourers_workshop.mannequin-tool.flavour": {
+    "en": "Save and load mannequin rotations.\nRight click to apply setting.\nSneak right click to save settings.",
+    "mod": "Salva e carrega rotações do manequim.\nBotão direito para aplicar a configuração.\nAgachar + botão direito para salvar a configuração."
+  },
+  "item.armourers_workshop.paint-roller": {
+    "en": "Paint Roller",
+    "mod": "Rolo de pintura"
+  },
+  "item.armourers_workshop.paint-roller.flavour": {
+    "en": "Paints blocks in a large area.",
+    "mod": "Pinta blocos em uma grande área."
+  },
+  "item.armourers_workshop.paintball-gun": {
+    "en": "Paintball Gun",
+    "mod": "Arma de paintball"
+  },
+  "item.armourers_workshop.paintbrush": {
+    "en": "Paintbrush",
+    "mod": "Pincel"
+  },
+  "item.armourers_workshop.paintbrush.flavour": {
+    "en": "Paints a single block.",
+    "mod": "Pinta um único bloco."
+  },
+  "item.armourers_workshop.palette": {
+    "en": "Palette",
+    "mod": "Palheta"
+  },
+  "item.armourers_workshop.rollover.area": {
+    "en": "§6Area:§r %d*%d*%d",
+    "mod": "§6Raio:§r %d*%d*%d"
+  },
+  "item.armourers_workshop.rollover.colour": {
+    "en": "§6Color:§r %s",
+    "mod": "§6Cor:§r %s"
+  },
+  "item.armourers_workshop.rollover.effectRadius": {
+    "en": "§6Effect Radius:§r %d",
+    "mod": "§6Raio do efeito:§r %d"
+  },
+  "item.armourers_workshop.rollover.empty": {
+    "en": "§6Empty.",
+    "mod": "§6Vazio."
+  },
+  "item.armourers_workshop.rollover.flavour": {
+    "en": "§5§o%s"
+  },
+  "item.armourers_workshop.rollover.hasSkin": {
+    "en": "§6Has Armourer's Workshop Skin",
+    "mod": "§6Tem Aparência da Oficina do Armeiro"
+  },
+  "item.armourers_workshop.rollover.hex": {
+    "en": "§6Hex:§r %s"
+  },
+  "item.armourers_workshop.rollover.intensity": {
+    "en": "§6Intensity:§r %s",
+    "mod": "§6Intensidade:§r %s"
+  },
+  "item.armourers_workshop.rollover.noSettingsSaved": {
+    "en": "§cNo Settings Saved.",
+    "mod": "§cSem configuração salva."
+  },
+  "item.armourers_workshop.rollover.nopaint": {
+    "en": "§6No paint.",
+    "mod": "§6Sem pintura."
+  },
+  "item.armourers_workshop.rollover.openSettings": {
+    "en": "Sneak right click to open settings.",
+    "mod": "Agachar + botão direito para abrir as configurações."
+  },
+  "item.armourers_workshop.rollover.paintType": {
+    "en": "§6Paint Type:§r %s",
+    "mod": "§6Tipo de Pintura:§r %s"
+  },
+  "item.armourers_workshop.rollover.sampleRadius": {
+    "en": "§6Sample Radius:§r %d",
+    "mod": "§6Raio da amostra:§r %d"
+  },
+  "item.armourers_workshop.rollover.settingsSaved": {
+    "en": "§6Settings Saved.",
+    "mod": "§6Configuração salva."
+  },
+  "item.armourers_workshop.rollover.skinAuthor": {
+    "en": "§6Author:§r %s",
+    "mod": "§6Autor:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinDyeCount": {
+    "en": "§eTotal Dyes:§r %d",
+    "mod": "§eContagem de Corantes:§r %d"
+  },
+  "item.armourers_workshop.rollover.skinGlobalId": {
+    "en": "Global ID: %s",
+    "mod": "ID Global: %s"
+  },
+  "item.armourers_workshop.rollover.skinHoldShiftForInfo": {
+    "en": "Hold §aShift§r for more info.",
+    "mod": "Segurar §aShift§r para mais informação."
+  },
+  "item.armourers_workshop.rollover.skinId": {
+    "en": "Skin ID: %s",
+    "mod": "§eID do Visual:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinIdError1": {
+    "en": "§cWarning: This skin is using an old file format.",
+    "mod": "§cAviso: este visual está usando um formato de arquivo antigo."
+  },
+  "item.armourers_workshop.rollover.skinIdError2": {
+    "en": "§cPlease save and reload it from the library to fix this.",
+    "mod": "§cFavor salvar e recarregá-lo na biblioteca para corrigir."
+  },
+  "item.armourers_workshop.rollover.skinIdError3": {
+    "en": "§cDEBUG - Old ID: %s New ID: %s",
+    "mod": "§cDEBUG - Antigo ID: %s Novo ID: %s"
+  },
+  "item.armourers_workshop.rollover.skinIdentifier": {
+    "en": "§eSkin Identifier:§r %s",
+    "mod": "§eIdentificador de Visual:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinInvalidItem": {
+    "en": "§cError: Invalid equipment skin, please delete.",
+    "mod": "§cErro: Visual de visual inválida, favor excluir."
+  },
+  "item.armourers_workshop.rollover.skinLibraryFile": {
+    "en": "Library File: %s",
+    "mod": "Arquivo da Biblioteca: %s"
+  },
+  "item.armourers_workshop.rollover.skinMarkerCount": {
+    "en": "§eTotal Markers:§r %d",
+    "mod": "§eContagem de Marcadores:§r %d"
+  },
+  "item.armourers_workshop.rollover.skinName": {
+    "en": "§6Name:§r %s",
+    "mod": "§6Nome:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinNumCubes": {
+    "en": "§eCubes:§r %s",
+    "mod": "§eCubos:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinNumCubesGlass": {
+    "en": "§eGlass Cubes:§r %s",
+    "mod": "§eCubos de Vidro:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinNumCubesGlassGlowing": {
+    "en": "§eGlowing Glass Cubes:§r %s",
+    "mod": "§eCubos de Vidro Brilhantes:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinNumCubesGlowing": {
+    "en": "§eGlowing Cubes:§r %s",
+    "mod": "§eCubos Brilhantes:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinOldType": {
+    "en": "§cOld skin type, place in crafting grid to update.",
+    "mod": "§cTipo de visual antigo, coloque na grade de criação para atualizar."
+  },
+  "item.armourers_workshop.rollover.skinOpenWardrobe": {
+    "en": "Press the §a%s§r key to open the §aWardrobe",
+    "mod": "Pressione a tecla §a%s§r para abrir o §aGuarda-Roupa."
+  },
+  "item.armourers_workshop.rollover.skinPaintData": {
+    "en": "§ePaint Data:§r %s",
+    "mod": "§ePossui Informação de Pintura:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinProperties": {
+    "en": "§eSkin Properties:",
+    "mod": "§ePropriedades do visual:"
+  },
+  "item.armourers_workshop.rollover.skinTotalCubes": {
+    "en": "§eTotal Cubes:§r %s",
+    "mod": "§eTotal de Cubos:§r %s"
+  },
+  "item.armourers_workshop.rollover.skinType": {
+    "en": "§6Type:§r %1$s",
+    "mod": "§6Tipo:§r %1$s"
+  },
+  "item.armourers_workshop.rollover.skinSettings": {
+    "en": "§6Settings:§r %1$s",
+    "mod": "§6Configurações:§r %1$s"
+  },
+  "item.armourers_workshop.rollover.skindownloading": {
+    "en": "Downloading skin ID: %d",
+    "mod": "Baixando ID de visual: %d"
+  },
+  "item.armourers_workshop.rollover.url": {
+    "en": "§6URL:§r %s"
+  },
+  "item.armourers_workshop.rollover.user": {
+    "en": "§6User:§r %s",
+    "mod": "§6Usuário:§r %s"
+  },
+  "item.armourers_workshop.shade-noise-tool": {
+    "en": "Shade Noise Tool",
+    "mod": "Ferramenta de tons de sombra"
+  },
+  "item.armourers_workshop.shade-noise-tool.flavour": {
+    "en": "Applies random shading to a block.",
+    "mod": "Aplica sombreamento aleatório em um bloco."
+  },
+  "item.armourers_workshop.skin": {
+    "en": "Skin",
+    "mod": "Visual"
+  },
+  "item.armourers_workshop.skin.name": {
+    "en": "%s Skin"
+  },
+  "item.armourers_workshop.skin.name.unknown": {
+    "en": "Unknown Skin"
+  },
+  "item.armourers_workshop.skin-template": {
+    "en": "Skin Template",
+    "mod": "Modelo de visual"
+  },
+  "item.armourers_workshop.skin-unlock-chest": {
+    "en": "Chest Skin Slot Unlock",
+    "mod": "Desbloqueio de Visual para peito"
+  },
+  "item.armourers_workshop.skin-unlock-chest.flavour": {
+    "en": "Unlocks 1 additional chest skin slot in the wardrobe.",
+    "mod": "Destrava um espaço adicional de visual\npara peito no guarda-roupa."
+  },
+  "item.armourers_workshop.skin-unlock-feet": {
+    "en": "Feet Skin Slot Unlock",
+    "mod": "Desbloqueio de visual para pés"
+  },
+  "item.armourers_workshop.skin-unlock-feet.flavour": {
+    "en": "Unlocks 1 additional feet skin slot in the wardrobe.",
+    "mod": "Destrava um espaço adicional de visual\npara pés no guarda-roupa."
+  },
+  "item.armourers_workshop.skin-unlock-head": {
+    "en": "Head Skin Slot Unlock",
+    "mod": "Desbloqueio de Visual para cabeça"
+  },
+  "item.armourers_workshop.skin-unlock-head.flavour": {
+    "en": "Unlocks 1 additional head skin slot in the wardrobe.",
+    "mod": "Destrava um espaço adicional de visual\npara cabeça no guarda-roupa."
+  },
+  "item.armourers_workshop.skin-unlock-legs": {
+    "en": "Legs Skin Slot Unlock",
+    "mod": "Desbloqueio de visual para pernas"
+  },
+  "item.armourers_workshop.skin-unlock-legs.flavour": {
+    "en": "Unlocks 1 additional leg skin slot in the wardrobe.",
+    "mod": "Destrava um espaço adicional de visual\npara pernas no guarda-roupa."
+  },
+  "item.armourers_workshop.skin-unlock-outfit": {
+    "en": "Outfit Skin Slot Unlock",
+    "mod": "Desbloqueio de visual para conjunto"
+  },
+  "item.armourers_workshop.skin-unlock-outfit.flavour": {
+    "en": "Unlocks 1 additional outfit skin slot in the wardrobe.",
+    "mod": "Destrava um espaço adicional de visual\npara conjunto no guarda-roupa."
+  },
+  "item.armourers_workshop.skin-unlock-wings": {
+    "en": "Wings Skin Slot Unlock",
+    "mod": "Desbloqueio de visual para asas"
+  },
+  "item.armourers_workshop.skin-unlock-wings.flavour": {
+    "en": "Unlocks 1 additional wings skin slot in the wardrobe.",
+    "mod": "Destrava um espaço adicional de visual\npara asas no guarda-roupa."
+  },
+  "item.armourers_workshop.soap": {
+    "en": "Soap",
+    "mod": "Sabão"
+  },
+  "item.armourers_workshop.soap.flavour": {
+    "en": "Use in the Skinning Table to clear an items skin.",
+    "mod": "Use na Mesa de Aplicação de Visuais\npara retirar o visual de um item."
+  },
+  "item.armourers_workshop.wand-of-style": {
+    "en": "Wand Of Style",
+    "mod": "Varinha do estilo"
+  },
+  "item.armourers_workshop.wand-of-style.flavour": {
+    "en": "Allows skins to be placed on NPCs.",
+    "mod": "Permite que visuais sejam colocados em NPCs."
+  },
+  "itemGroup.armourers_workshop.main": {
+    "en": "Armourer's Workshop - Main",
+    "mod": "Armourer's Workshop - Principal"
+  },
+  "itemGroup.armourers_workshop.painting_tools": {
+    "en": "Armourer's Workshop - Building",
+    "mod": "Armourer's Workshop - Construção"
+  },
+  "itemOverrideType.armourers_workshop.axe": {
+    "en": "Axe",
+    "mod": "Machado"
+  },
+  "itemOverrideType.armourers_workshop.bow": {
+    "en": "Bow",
+    "mod": "Arco"
+  },
+  "itemOverrideType.armourers_workshop.hoe": {
+    "en": "Hoe",
+    "mod": "Enxada"
+  },
+  "itemOverrideType.armourers_workshop.item": {
+    "en": "Item",
+    "mod": "Produto"
+  },
+  "itemOverrideType.armourers_workshop.pickaxe": {
+    "en": "Pickaxe",
+    "mod": "Picareta"
+  },
+  "itemOverrideType.armourers_workshop.shield": {
+    "en": "Shield",
+    "mod": "Escudo"
+  },
+  "itemOverrideType.armourers_workshop.shovel": {
+    "en": "Shovel",
+    "mod": "Pá"
+  },
+  "itemOverrideType.armourers_workshop.sword": {
+    "en": "Sword",
+    "mod": "Espada"
+  },
+  "itemOverrideType.armourers_workshop.trident": {
+    "en": "Trident",
+    "mod": "Tridente"
+  },
+  "itemOverrideType.armourers_workshop.boat": {
+    "en": "Boat",
+    "mod": "Barco"
+  },
+  "itemOverrideType.armourers_workshop.minecart": {
+    "en": "Minecart"
+  },
+  "itemOverrideType.armourers_workshop.fishing_rod": {
+    "en": "Fishing Rod",
+    "mod": "Vara de pesca"
+  },
+  "itemOverrideType.armourers_workshop.backpack": {
+    "en": "Backpack",
+    "mod": "Mochila"
+  },
+  "itemOverrideType.armourers_workshop.horse_armor": {
+    "en": "Horse Armor",
+    "mod": "Armadura de Cavalo"
+  },
+  "key.category.armourers_workshop.main": {
+    "en": "Armourer's Workshop",
+    "mod": "Oficina do Armeiro"
+  },
+  "key.armourers_workshop.open-wardrobe": {
+    "en": "Open Wardrobe",
+    "mod": "Guarda-Roupa"
+  },
+  "key.armourers_workshop.undo": {
+    "en": "Undo",
+    "mod": "Desfazer"
+  },
+  "movmentType.armourers_workshop.ease": {
+    "en": "Ease",
+    "mod": "Solto"
+  },
+  "movmentType.armourers_workshop.linear": {
+    "en": "Linear"
+  },
+  "paintType.armourers_workshop.dye_1": {
+    "en": "Dye 1",
+    "mod": "Corante 1"
+  },
+  "paintType.armourers_workshop.dye_2": {
+    "en": "Dye 2",
+    "mod": "Corante 2"
+  },
+  "paintType.armourers_workshop.dye_3": {
+    "en": "Dye 3",
+    "mod": "Corante 3"
+  },
+  "paintType.armourers_workshop.dye_4": {
+    "en": "Dye 4",
+    "mod": "Corante 4"
+  },
+  "paintType.armourers_workshop.dye_5": {
+    "en": "Dye 5",
+    "mod": "Corante 5"
+  },
+  "paintType.armourers_workshop.dye_6": {
+    "en": "Dye 6",
+    "mod": "Corante 6"
+  },
+  "paintType.armourers_workshop.dye_7": {
+    "en": "Dye 7",
+    "mod": "Corante 7"
+  },
+  "paintType.armourers_workshop.dye_8": {
+    "en": "Dye 8",
+    "mod": "Corante 8"
+  },
+  "paintType.armourers_workshop.eye": {
+    "en": "Eye",
+    "mod": "Olho"
+  },
+  "paintType.armourers_workshop.flash_1": {
+    "en": "Flash 1"
+  },
+  "paintType.armourers_workshop.flash_2": {
+    "en": "Flash 2"
+  },
+  "paintType.armourers_workshop.flicker_1": {
+    "en": "Flicker 1",
+    "mod": "Cintilação 1"
+  },
+  "paintType.armourers_workshop.flicker_2": {
+    "en": "Flicker 2",
+    "mod": "Cintilação 2"
+  },
+  "paintType.armourers_workshop.hair": {
+    "en": "Hair",
+    "mod": "Cabelo"
+  },
+  "paintType.armourers_workshop.misc_1": {
+    "en": "Misc 1",
+    "mod": "Diversos 1"
+  },
+  "paintType.armourers_workshop.misc_2": {
+    "en": "Misc 2",
+    "mod": "Diversos 2"
+  },
+  "paintType.armourers_workshop.misc_3": {
+    "en": "Misc 3",
+    "mod": "Diversos 3"
+  },
+  "paintType.armourers_workshop.misc_4": {
+    "en": "Misc 4",
+    "mod": "Diversos 4"
+  },
+  "paintType.armourers_workshop.none": {
+    "en": "None",
+    "mod": "Nada"
+  },
+  "paintType.armourers_workshop.normal": {
+    "en": "Normal",
+    "mod": "normal"
+  },
+  "paintType.armourers_workshop.pulse_1": {
+    "en": "Pulse 1",
+    "mod": "Pulso 1"
+  },
+  "paintType.armourers_workshop.pulse_2": {
+    "en": "Pulse 2",
+    "mod": "Pulso 2"
+  },
+  "paintType.armourers_workshop.rainbow": {
+    "en": "Rainbow",
+    "mod": "Arco-íris"
+  },
+  "paintType.armourers_workshop.skin": {
+    "en": "Skin",
+    "mod": "Pele"
+  },
+  "paintType.armourers_workshop.texture": {
+    "en": "Texture",
+    "mod": "Textura"
+  },
+  "skinPartType.armourers_workshop.block.base": {
+    "en": "Block",
+    "mod": "Bloquear"
+  },
+  "skinPartType.armourers_workshop.block.multiblock": {
+    "en": "Multiblock",
+    "mod": "Multibloco"
+  },
+  "skinPartType.armourers_workshop.bow.arrow": {
+    "en": "Arrow",
+    "mod": "Flecha"
+  },
+  "skinPartType.armourers_workshop.bow.frame0": {
+    "en": "Frame 0",
+    "mod": "Quadro 0"
+  },
+  "skinPartType.armourers_workshop.bow.frame1": {
+    "en": "Frame 1",
+    "mod": "Quadro 1"
+  },
+  "skinPartType.armourers_workshop.bow.frame2": {
+    "en": "Frame 2",
+    "mod": "Quadro 2"
+  },
+  "skinPartType.armourers_workshop.bow.frame3": {
+    "en": "Frame 3",
+    "mod": "Quadro 3"
+  },
+  "skinPartType.armourers_workshop.chest.base": {
+    "en": "Body",
+    "mod": "Torso"
+  },
+  "skinPartType.armourers_workshop.chest.base2": {
+    "en": "Torso",
+    "mod": "Peitoral"
+  },
+  "skinPartType.armourers_workshop.chest.leftArm": {
+    "en": "Left Arm",
+    "mod": "Braço Esquerdo"
+  },
+  "skinPartType.armourers_workshop.chest.rightArm": {
+    "en": "Right Arm",
+    "mod": "Braço Direito"
+  },
+  "skinPartType.armourers_workshop.chest.leftArm2": {
+    "en": "Left Hand",
+    "mod": "Mão Esquerda"
+  },
+  "skinPartType.armourers_workshop.chest.rightArm2": {
+    "en": "Right Hand",
+    "mod": "Mão Direita"
+  },
+  "skinPartType.armourers_workshop.feet.leftFoot": {
+    "en": "Left Foot",
+    "mod": "Pé Esquerdo"
+  },
+  "skinPartType.armourers_workshop.feet.rightFoot": {
+    "en": "Right Foot",
+    "mod": "Pé Direito"
+  },
+  "skinPartType.armourers_workshop.head.base": {
+    "en": "Head",
+    "mod": "Base"
+  },
+  "skinPartType.armourers_workshop.legs.leftLeg": {
+    "en": "Left Thigh",
+    "mod": "Coxa Esquerda"
+  },
+  "skinPartType.armourers_workshop.legs.rightLeg": {
+    "en": "Right Thigh",
+    "mod": "Coxa Direita"
+  },
+  "skinPartType.armourers_workshop.legs.leftLeg2": {
+    "en": "Left Leg",
+    "mod": "Perna Esquerda"
+  },
+  "skinPartType.armourers_workshop.legs.rightLeg2": {
+    "en": "Right Leg",
+    "mod": "Perna Direita"
+  },
+  "skinPartType.armourers_workshop.legs.skirt": {
+    "en": "Skirt",
+    "mod": "Saia"
+  },
+  "skinPartType.armourers_workshop.trident.base": {
+    "en": "Trident",
+    "mod": "Tridente"
+  },
+  "skinPartType.armourers_workshop.trident.throwing": {
+    "en": "Trident (Throwing)",
+    "mod": "Tridente (Arremessar)"
+  },
+  "skinPartType.armourers_workshop.wings.leftWing": {
+    "en": "Left Wing",
+    "mod": "Asa Esquerda"
+  },
+  "skinPartType.armourers_workshop.wings.rightWing": {
+    "en": "Right Wing",
+    "mod": "Asa Direita"
+  },
+  "skinPartType.armourers_workshop.wings.leftWing2": {
+    "en": "Left Phalanx",
+    "mod": "Phalanx Esquerdo"
+  },
+  "skinPartType.armourers_workshop.wings.rightWing2": {
+    "en": "Right Phalanx",
+    "mod": "Phalanx Direito"
+  },
+  "skinPartType.armourers_workshop.part.base": {
+    "en": "Base"
+  },
+  "skinPartType.armourers_workshop.part.float": {
+    "en": "Float",
+    "mod": "Flutuante"
+  },
+  "skinPartType.armourers_workshop.part.static": {
+    "en": "Static",
+    "mod": "Estático"
+  },
+  "skinPartType.armourers_workshop.horse.head": {
+    "en": "Head",
+    "mod": "Cabeça"
+  },
+  "skinPartType.armourers_workshop.horse.neck": {
+    "en": "Neck",
+    "mod": "Pescoço"
+  },
+  "skinPartType.armourers_workshop.horse.chest": {
+    "en": "Chest",
+    "mod": "Baú"
+  },
+  "skinPartType.armourers_workshop.horse.right_front_leg": {
+    "en": "Right Front Thigh",
+    "mod": "Coxa frontal direita"
+  },
+  "skinPartType.armourers_workshop.horse.left_front_leg": {
+    "en": "Left Front Thigh",
+    "mod": "Coxa Frontal Esquerda"
+  },
+  "skinPartType.armourers_workshop.horse.right_hind_leg": {
+    "en": "Right Hind Thigh",
+    "mod": "Coxa Direita"
+  },
+  "skinPartType.armourers_workshop.horse.left_hind_leg": {
+    "en": "Left Hind Thigh",
+    "mod": "Maior coxa esquerda"
+  },
+  "skinPartType.armourers_workshop.horse.right_front_leg2": {
+    "en": "Right Front Leg",
+    "mod": "Perna Frontal Direita"
+  },
+  "skinPartType.armourers_workshop.horse.left_front_leg2": {
+    "en": "Left Front Leg",
+    "mod": "Perna Frontal Esquerda"
+  },
+  "skinPartType.armourers_workshop.horse.right_hind_leg2": {
+    "en": "Right Hind Leg",
+    "mod": "Perna Direita"
+  },
+  "skinPartType.armourers_workshop.horse.left_hind_leg2": {
+    "en": "Left Hind Leg",
+    "mod": "Perna Direita Esquerda"
+  },
+  "skinPartType.armourers_workshop.horse.tail": {
+    "en": "Tail",
+    "mod": "Cauda"
+  },
+  "skinPartType.armourers_workshop.fishing.rod": {
+    "en": "Rod",
+    "mod": "Cajado"
+  },
+  "skinPartType.armourers_workshop.fishing.rod1": {
+    "en": "Rod (Cast)",
+    "mod": "Cajado (Ceste)"
+  },
+  "skinPartType.armourers_workshop.fishing.hook": {
+    "en": "Hook",
+    "mod": "Gancho"
+  },
+  "skinPartType.armourers_workshop.boat.base": {
+    "en": "Body",
+    "mod": "Conteúdo"
+  },
+  "skinPartType.armourers_workshop.boat.leftPaddle": {
+    "en": "Left Paddle"
+  },
+  "skinPartType.armourers_workshop.boat.rightPaddle": {
+    "en": "Right Paddle"
+  },
+  "skinPartType.armourers_workshop.minecart.base": {
+    "en": "Body",
+    "mod": "Conteúdo"
+  },
+  "skinType.armourers_workshop.all": {
+    "en": "All",
+    "mod": "TODOS"
+  },
+  "skinType.armourers_workshop.axe": {
+    "en": "Axe",
+    "mod": "Machado"
+  },
+  "skinType.armourers_workshop.block": {
+    "en": "Block",
+    "mod": "Bloco"
+  },
+  "skinType.armourers_workshop.bow": {
+    "en": "Bow",
+    "mod": "Arco"
+  },
+  "skinType.armourers_workshop.chest": {
+    "en": "Chest",
+    "mod": "Peito"
+  },
+  "skinType.armourers_workshop.feet": {
+    "en": "Feet",
+    "mod": "Pés"
+  },
+  "skinType.armourers_workshop.head": {
+    "en": "Head",
+    "mod": "Cabeça"
+  },
+  "skinType.armourers_workshop.hoe": {
+    "en": "Hoe",
+    "mod": "Enxada"
+  },
+  "skinType.armourers_workshop.horse": {
+    "en": "Horse",
+    "mod": "Cavalo"
+  },
+  "skinType.armourers_workshop.item": {
+    "en": "Item",
+    "mod": "Produto"
+  },
+  "skinType.armourers_workshop.legs": {
+    "en": "Legs",
+    "mod": "Pernas"
+  },
+  "skinType.armourers_workshop.multiblock": {
+    "en": "Multiblock",
+    "mod": "Multibloco"
+  },
+  "skinType.armourers_workshop.outfit": {
+    "en": "Outfit",
+    "mod": "Conjunto"
+  },
+  "skinType.armourers_workshop.part": {
+    "en": "Part",
+    "mod": "Parte"
+  },
+  "skinType.armourers_workshop.pickaxe": {
+    "en": "Pickaxe",
+    "mod": "Picareta"
+  },
+  "skinType.armourers_workshop.shield": {
+    "en": "Shield",
+    "mod": "Escudo"
+  },
+  "skinType.armourers_workshop.shovel": {
+    "en": "Shovel",
+    "mod": "Pá"
+  },
+  "skinType.armourers_workshop.skirt": {
+    "en": "Skirt",
+    "mod": "Saia"
+  },
+  "skinType.armourers_workshop.sword": {
+    "en": "Sword",
+    "mod": "Espada"
+  },
+  "skinType.armourers_workshop.trident": {
+    "en": "Trident",
+    "mod": "Tridente"
+  },
+  "skinType.armourers_workshop.wings": {
+    "en": "Wings",
+    "mod": "Asas"
+  },
+  "skinType.armourers_workshop.fishing": {
+    "en": "Fishing Rod",
+    "mod": "Vara de pesca"
+  },
+  "skinType.armourers_workshop.boat": {
+    "en": "Boat",
+    "mod": "Barco"
+  },
+  "skinType.armourers_workshop.minecart": {
+    "en": "Minecart"
+  },
+  "skinType.armourers_workshop.backpack": {
+    "en": "Backpack",
+    "mod": "Mochila"
+  },
+  "documentType.armourers_workshop.category": {
+    "en": "%s - %s"
+  },
+  "documentType.armourers_workshop.category.general": {
+    "en": "General",
+    "mod": "Gerais"
+  },
+  "documentType.armourers_workshop.category.item": {
+    "en": "Item",
+    "mod": "Produto"
+  },
+  "documentType.armourers_workshop.category.block": {
+    "en": "Block",
+    "mod": "Bloquear"
+  },
+  "documentType.armourers_workshop.category.entity": {
+    "en": "Entity",
+    "mod": "Entidade"
+  },
+  "documentType.armourers_workshop.node": {
+    "en": "%s - %s"
+  },
+  "documentType.armourers_workshop.node.root": {
+    "en": "Root",
+    "mod": "raiz"
+  },
+  "documentType.armourers_workshop.node.part.base": {
+    "en": "Base"
+  },
+  "documentType.armourers_workshop.node.part.float": {
+    "en": "Float",
+    "mod": "Flutuante"
+  },
+  "documentType.armourers_workshop.node.part.static": {
+    "en": "Static",
+    "mod": "Estático"
+  },
+  "documentType.armourers_workshop.node.block.base": {
+    "en": "Block",
+    "mod": "Bloquear"
+  },
+  "documentType.armourers_workshop.node.block.multiblock": {
+    "en": "Multiblock",
+    "mod": "Multibloco"
+  },
+  "documentType.armourers_workshop.node.bow.arrow": {
+    "en": "Arrow",
+    "mod": "Flecha"
+  },
+  "documentType.armourers_workshop.node.bow.frame0": {
+    "en": "Frame 0"
+  },
+  "documentType.armourers_workshop.node.bow.frame1": {
+    "en": "Frame 1"
+  },
+  "documentType.armourers_workshop.node.bow.frame2": {
+    "en": "Frame 2"
+  },
+  "documentType.armourers_workshop.node.bow.frame3": {
+    "en": "Frame 3"
+  },
+  "documentType.armourers_workshop.node.chest.base": {
+    "en": "Body",
+    "mod": "Conteúdo"
+  },
+  "documentType.armourers_workshop.node.chest.base2": {
+    "en": "Torso",
+    "mod": "Peitoral"
+  },
+  "documentType.armourers_workshop.node.chest.leftArm": {
+    "en": "Left Arm",
+    "mod": "Braço Esquerdo"
+  },
+  "documentType.armourers_workshop.node.chest.rightArm": {
+    "en": "Right Arm",
+    "mod": "Braço Direito"
+  },
+  "documentType.armourers_workshop.node.chest.leftArm2": {
+    "en": "Left Hand",
+    "mod": "Mão Esquerda"
+  },
+  "documentType.armourers_workshop.node.chest.rightArm2": {
+    "en": "Right Hand",
+    "mod": "Mão Direita"
+  },
+  "documentType.armourers_workshop.node.feet.leftFoot": {
+    "en": "Left Foot",
+    "mod": "Pé Esquerdo"
+  },
+  "documentType.armourers_workshop.node.feet.rightFoot": {
+    "en": "Right Foot",
+    "mod": "Pé Direito"
+  },
+  "documentType.armourers_workshop.node.head.base": {
+    "en": "Head",
+    "mod": "Cabeça"
+  },
+  "documentType.armourers_workshop.node.legs.leftLeg": {
+    "en": "Left Thigh",
+    "mod": "Coxa Esquerda"
+  },
+  "documentType.armourers_workshop.node.legs.rightLeg": {
+    "en": "Right Thigh",
+    "mod": "Coxa Direita"
+  },
+  "documentType.armourers_workshop.node.legs.leftLeg2": {
+    "en": "Left Leg",
+    "mod": "Perna Esquerda"
+  },
+  "documentType.armourers_workshop.node.legs.rightLeg2": {
+    "en": "Right Leg",
+    "mod": "Perna Direita"
+  },
+  "documentType.armourers_workshop.node.legs.skirt": {
+    "en": "Skirt",
+    "mod": "Saia"
+  },
+  "documentType.armourers_workshop.node.trident.base": {
+    "en": "Trident",
+    "mod": "Tridente"
+  },
+  "documentType.armourers_workshop.node.trident.throwing": {
+    "en": "Trident (Throwing)",
+    "mod": "Tridente (Arremessar)"
+  },
+  "documentType.armourers_workshop.node.wings.leftWing": {
+    "en": "Left Wing",
+    "mod": "Asa esquerda"
+  },
+  "documentType.armourers_workshop.node.wings.rightWing": {
+    "en": "Right Wing",
+    "mod": "Asa Direita"
+  },
+  "documentType.armourers_workshop.node.wings.leftWing2": {
+    "en": "Left Phalanx",
+    "mod": "Phalanx Esquerdo"
+  },
+  "documentType.armourers_workshop.node.wings.rightWing2": {
+    "en": "Right Phalanx",
+    "mod": "Phalanx Direito"
+  },
+  "documentType.armourers_workshop.node.horse.head": {
+    "en": "Head",
+    "mod": "Cabeça"
+  },
+  "documentType.armourers_workshop.node.horse.neck": {
+    "en": "Neck",
+    "mod": "Pescoço"
+  },
+  "documentType.armourers_workshop.node.horse.chest": {
+    "en": "Chest",
+    "mod": "Baú"
+  },
+  "documentType.armourers_workshop.node.horse.right_front_leg": {
+    "en": "Right Front Thigh",
+    "mod": "Coxa frontal direita"
+  },
+  "documentType.armourers_workshop.node.horse.left_front_leg": {
+    "en": "Left Front Thigh",
+    "mod": "Coxa Frontal Esquerda"
+  },
+  "documentType.armourers_workshop.node.horse.right_hind_leg": {
+    "en": "Right Hind Thigh",
+    "mod": "Coxa Direita"
+  },
+  "documentType.armourers_workshop.node.horse.left_hind_leg": {
+    "en": "Left Hind Thigh",
+    "mod": "Maior coxa esquerda"
+  },
+  "documentType.armourers_workshop.node.horse.right_front_leg2": {
+    "en": "Right Front Leg",
+    "mod": "Perna Frontal Direita"
+  },
+  "documentType.armourers_workshop.node.horse.left_front_leg2": {
+    "en": "Left Front Leg",
+    "mod": "Perna Frontal Esquerda"
+  },
+  "documentType.armourers_workshop.node.horse.right_hind_leg2": {
+    "en": "Right Hind Leg",
+    "mod": "Perna Direita"
+  },
+  "documentType.armourers_workshop.node.horse.left_hind_leg2": {
+    "en": "Left Hind Leg",
+    "mod": "Perna Direita Esquerda"
+  },
+  "documentType.armourers_workshop.node.horse.tail": {
+    "en": "Tail",
+    "mod": "Cauda"
+  },
+  "documentType.armourers_workshop.node.fishing.rod": {
+    "en": "Rod",
+    "mod": "Cajado"
+  },
+  "documentType.armourers_workshop.node.fishing.rod1": {
+    "en": "Rod (Cast)",
+    "mod": "Cajado (Ceste)"
+  },
+  "documentType.armourers_workshop.node.fishing.hook": {
+    "en": "Hook",
+    "mod": "Gancho"
+  },
+  "documentType.armourers_workshop.node.boat.base": {
+    "en": "Body",
+    "mod": "Conteúdo"
+  },
+  "documentType.armourers_workshop.node.boat.leftPaddle": {
+    "en": "Left Paddle"
+  },
+  "documentType.armourers_workshop.node.boat.rightPaddle": {
+    "en": "Right Paddle"
+  },
+  "documentType.armourers_workshop.node.minecart.base": {
+    "en": "Body",
+    "mod": "Conteúdo"
+  },
+  "documentType.armourers_workshop.node.item.base": {
+    "en": "Item",
+    "mod": "Produto"
+  },
+  "documentType.armourers_workshop.node.sword.base": {
+    "en": "Sword",
+    "mod": "Espada"
+  },
+  "documentType.armourers_workshop.node.pickaxe.base": {
+    "en": "Pickaxe",
+    "mod": "Picareta"
+  },
+  "documentType.armourers_workshop.node.axe.base": {
+    "en": "Axe",
+    "mod": "Machado"
+  },
+  "documentType.armourers_workshop.node.shovel.base": {
+    "en": "Shovel",
+    "mod": "Pá"
+  },
+  "documentType.armourers_workshop.node.hoe.base": {
+    "en": "Hoe"
+  },
+  "documentType.armourers_workshop.node.shield.base": {
+    "en": "Shield",
+    "mod": "Escudos"
+  },
+  "documentType.armourers_workshop.node.shield.blocking": {
+    "en": "Shield (Blocking)",
+    "mod": "Escudo (Bloco)"
+  },
+  "documentType.armourers_workshop.node.backpack.base": {
+    "en": "Backpack",
+    "mod": "Mochila"
+  },
+  "skin_report_type.armourers_workshop.inappropriate": {
+    "en": "Inappropriate",
+    "mod": "Inapropriado"
+  },
+  "skin_report_type.armourers_workshop.other": {
+    "en": "Other",
+    "mod": "Outros"
+  },
+  "skin_report_type.armourers_workshop.sexual": {
+    "en": "Sexual"
+  },
+  "skin_report_type.armourers_workshop.spam": {
+    "en": "Spam"
+  },
+  "skin_report_type.armourers_workshop.stolen": {
+    "en": "Stolen",
+    "mod": "Roubado"
+  },
+  "skin_search_column.armourers_workshop.date_created": {
+    "en": "Date Created",
+    "mod": "Data de Criação"
+  },
+  "skin_search_column.armourers_workshop.description": {
+    "en": "Description",
+    "mod": "Descrição"
+  },
+  "skin_search_column.armourers_workshop.downloads": {
+    "en": "Downloads",
+    "mod": "Vezes Baixado"
+  },
+  "skin_search_column.armourers_workshop.id": {
+    "en": "ID"
+  },
+  "skin_search_column.armourers_workshop.name": {
+    "en": "Name",
+    "mod": "Nome"
+  },
+  "skin_search_column.armourers_workshop.rating": {
+    "en": "Rating",
+    "mod": "Classificação"
+  },
+  "skin_search_column.armourers_workshop.rating_count": {
+    "en": "Rating Count",
+    "mod": "Contagem de Avaliações"
+  },
+  "skin_search_column.armourers_workshop.skin_type": {
+    "en": "Skin Type",
+    "mod": "Tipo de Visual"
+  },
+  "skin_search_column.armourers_workshop.user_id": {
+    "en": "User ID",
+    "mod": "ID de usuário"
+  },
+  "skin_search_order.armourers_workshop.asc": {
+    "en": "Ascending",
+    "mod": "Ascendente"
+  },
+  "skin_search_order.armourers_workshop.desc": {
+    "en": "Descending",
+    "mod": "Descendente"
+  },
+  "sounds.armourers_workshop.burn": {
+    "en": "Burn Tool",
+    "mod": "Ferramenta de escurecimento"
+  },
+  "sounds.armourers_workshop.dodge": {
+    "en": "Dodge Tool",
+    "mod": "Ferramenta de clareamento"
+  },
+  "sounds.armourers_workshop.noise": {
+    "en": "Noise Tool",
+    "mod": "Ferramenta de ruído"
+  },
+  "sounds.armourers_workshop.paint": {
+    "en": "Paint Tool",
+    "mod": "Ferramenta de Pintura"
+  },
+  "sounds.armourers_workshop.picker": {
+    "en": "Color Picker",
+    "mod": "Selecionador de cores"
+  },
+  "inventory.armourers_workshop.toolOptions.changeBrightness": {
+    "en": "Change Brightness",
+    "mod": "Alterar brilho"
+  },
+  "inventory.armourers_workshop.toolOptions.changeHue": {
+    "en": "Change Hue",
+    "mod": "Alterar Matiz"
+  },
+  "inventory.armourers_workshop.toolOptions.changePaintType": {
+    "en": "Change Paint Type",
+    "mod": "Alterar tipo de tinta"
+  },
+  "inventory.armourers_workshop.toolOptions.changePaintColor": {
+    "en": "Change Paint Color",
+    "mod": "Mudar cor da tinta"
+  },
+  "inventory.armourers_workshop.toolOptions.changeSaturation": {
+    "en": "Change Saturation",
+    "mod": "Mudar Saturação"
+  },
+  "inventory.armourers_workshop.toolOptions.effectRadius": {
+    "en": "Effect Radius",
+    "mod": "Raio do efeito"
+  },
+  "inventory.armourers_workshop.toolOptions.sampleRadius": {
+    "en": "Sample Radius",
+    "mod": "Raio de amostra"
+  },
+  "inventory.armourers_workshop.toolOptions.fullBlockMode": {
+    "en": "Full block mode",
+    "mod": "Modo bloco completo"
+  },
+  "inventory.armourers_workshop.toolOptions.intensity": {
+    "en": "Intensity",
+    "mod": "Intensidade"
+  },
+  "inventory.armourers_workshop.toolOptions.planeRestrict": {
+    "en": "Restrict Plane",
+    "mod": "Plano restrito"
+  },
+  "inventory.armourers_workshop.toolOptions.radius": {
+    "en": "Radius"
+  },
+  "inventory.armourers_workshop.toolOptions.mirrorMode": {
+    "en": "Mirror Mode",
+    "mod": "Modo espelhado"
+  },
+  "inventory.armourers_workshop.toolOptions.changeTexture": {
+    "en": "Copy Texture",
+    "mod": "Copiar Textura"
+  },
+  "inventory.armourers_workshop.toolOptions.changeScale": {
+    "en": "Copy Scale",
+    "mod": "Copiar Escala"
+  },
+  "inventory.armourers_workshop.toolOptions.changeRotation": {
+    "en": "Copy Rotation",
+    "mod": "Copiar Rotação"
+  },
+  "inventory.armourers_workshop.toolOptions.changeOption": {
+    "en": "Copy Options",
+    "mod": "Opções de cópia"
+  },
+  "permission.armourers_workshop.skin-cube.undo": {
+    "en": "Enables the user to use undo action",
+    "mod": "Permite que o usuário use a ação desfazer"
+  },
+  "permission.armourers_workshop.skin-cube.redo": {
+    "en": "Enables the user to use redo action",
+    "mod": "Permite que o usuário use a ação de refazer"
+  },
+  "permission.armourers_workshop.skinnable.sit": {
+    "en": "Enables the player to sit on the block",
+    "mod": "Permite que o jogador fique sentado no bloco"
+  },
+  "permission.armourers_workshop.skinnable.sleep": {
+    "en": "Enables the player to sleep on the block",
+    "mod": "Permite que o jogador entre no bloco"
+  },
+  "permission.armourers_workshop.armourer.load": {
+    "en": "Enables the user to use armourer load action",
+    "mod": "Permite ao usuário usar a ação de carga do armourer"
+  },
+  "permission.armourers_workshop.armourer.save": {
+    "en": "Enables the user to use armourer save action",
+    "mod": "Permite ao usuário usar a ação de salvar armourer"
+  },
+  "permission.armourers_workshop.armourer.setting": {
+    "en": "Enables the user to setting armourer",
+    "mod": "Permite ao usuário definir o armador"
+  },
+  "permission.armourers_workshop.armourer.clear": {
+    "en": "Enables the user to use armourer clear action",
+    "mod": "Permite ao usuário usar a ação de limpar armourer"
+  },
+  "permission.armourers_workshop.armourer.copy": {
+    "en": "Enables the user to use armourer copy action",
+    "mod": "Permite que o usuário use a ação de copiar pelo armourer"
+  },
+  "permission.armourers_workshop.armourer.replace": {
+    "en": "Enables the user to use armourer replace action",
+    "mod": "Permite ao usuário utilizar a ação de substituição do armourer"
+  },
+  "permission.armourers_workshop.hologram-projector.open-gui": {
+    "en": "Enables the user to use hologram projector",
+    "mod": "Permite que o usuário use projetor de holograma"
+  },
+  "permission.armourers_workshop.skinnable.open-gui": {
+    "en": "Enables the user to use skinnable chest",
+    "mod": "Permite que o usuário use o baú da skinable"
+  },
+  "permission.armourers_workshop.wardrobe.open-gui": {
+    "en": "Enables the user to use wardrobe",
+    "mod": "Permite que o usuário use o wardrobe"
+  },
+  "permission.armourers_workshop.wardrobe-op.open-gui": {
+    "en": "Enables the op to open all player's wardrobe",
+    "mod": "Permite que o op abra o guarda-roupa de todos os jogadores"
+  },
+  "permission.armourers_workshop.outfit-maker.open-gui": {
+    "en": "Enables the user to use outfit marker",
+    "mod": "Permite que o usuário use marcador de roupa"
+  },
+  "permission.armourers_workshop.skinning-table.open-gui": {
+    "en": "Enables the user to use skinning table",
+    "mod": "Permite que o usuário use a tabela de skinning"
+  },
+  "permission.armourers_workshop.skin-library.open-gui": {
+    "en": "Enables the user to use skin library",
+    "mod": "Permite que o usuário use a biblioteca de skins"
+  },
+  "permission.armourers_workshop.colour-mixer.open-gui": {
+    "en": "Enables the user to use colour mixer",
+    "mod": "Permite que o usuário use o mixer de cores"
+  },
+  "permission.armourers_workshop.skin-library-creative.open-gui": {
+    "en": "Enables the user to use creative skin library",
+    "mod": "Permite que o usuário use uma biblioteca criativa de skin"
+  },
+  "permission.armourers_workshop.armourer.open-gui": {
+    "en": "Enables the user to use armourer",
+    "mod": "Permite que o usuário use armourer"
+  },
+  "permission.armourers_workshop.dye-table.open-gui": {
+    "en": "Enables the user to use dye table",
+    "mod": "Permite que o usuário use tabela de tinturas"
+  },
+  "permission.armourers_workshop.skin-library-global.open-gui": {
+    "en": "Enables the user to use global skin library",
+    "mod": "Permite ao usuário usar a biblioteca global de skins"
+  }
+}

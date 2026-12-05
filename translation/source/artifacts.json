@@ -1,0 +1,721 @@
+{
+  "artifacts.advancements.adventurous_eater.description": {
+    "en": "Eat an Artifact",
+    "mod": "Coma um Artefato"
+  },
+  "artifacts.advancements.adventurous_eater.title": {
+    "en": "Adventurous Eater",
+    "mod": "Comedor aventureiro"
+  },
+  "artifacts.advancements.amateur_archaeologist.description": {
+    "en": "Find an Artifact",
+    "mod": "Encontre um Artefato"
+  },
+  "artifacts.advancements.amateur_archaeologist.title": {
+    "en": "Amateur Archaeologist",
+    "mod": "Arqueólogo amador"
+  },
+  "artifacts.advancements.chest_slayer.description": {
+    "en": "Kill a Mimic",
+    "mod": "Mate um Mímico"
+  },
+  "artifacts.advancements.chest_slayer.title": {
+    "en": "Chest Slayer",
+    "mod": "Matador de baús"
+  },
+  "artifacts.creative_tab": {
+    "en": "Artifacts"
+  },
+  "artifacts.key.charm_of_shrinking.toggle": {
+    "en": "Toggle Charm of Shrinking",
+    "mod": "Alternar Amuleto do Encolhimento"
+  },
+  "artifacts.key.charm_of_sinking.toggle": {
+    "en": "Toggle Charm of Sinking",
+    "mod": "Alternar Amuleto do Afundamento"
+  },
+  "artifacts.key.helium_flamingo.activate": {
+    "en": "Activate Helium Flamingo",
+    "mod": "Ativar Flamingo de Hélio"
+  },
+  "artifacts.key.night_vision_goggles.toggle": {
+    "en": "Toggle Night Vision Goggles",
+    "mod": "Alternar Óculos de Visão Noturna"
+  },
+  "artifacts.key.scarf_of_invisibility.toggle": {
+    "en": "Toggle Scarf of Invisibility",
+    "mod": "Alternar Cachecol da Invisibilidade"
+  },
+  "artifacts.key.universal_attractor.toggle": {
+    "en": "Toggle Universal Attractor",
+    "mod": "Alternar Atraidor Universal"
+  },
+  "artifacts.key_category": {
+    "en": "Artifacts"
+  },
+  "artifacts.subtitles.entity.mimic.close": {
+    "en": "Mimic closes",
+    "mod": "Mímico fecha"
+  },
+  "artifacts.subtitles.entity.mimic.death": {
+    "en": "Mimic dies",
+    "mod": "Mímico morre"
+  },
+  "artifacts.subtitles.entity.mimic.hurt": {
+    "en": "Mimic hurts",
+    "mod": "Mímico ferido"
+  },
+  "artifacts.subtitles.entity.mimic.open": {
+    "en": "Mimic hops",
+    "mod": "Mímico pula"
+  },
+  "artifacts.subtitles.item.whoopee_cushion.fart": {
+    "en": "Fart",
+    "mod": "Pum"
+  },
+  "artifacts.tooltip.ability.attack_effects.wither.chance": {
+    "en": "Melee attacks have a chance to inflict a wither effect",
+    "mod": "Ataques corpo a corpo têm chance de infligir efeito de decomposição"
+  },
+  "artifacts.tooltip.ability.attack_effects.wither.constant": {
+    "en": "Causes the wearer's melee attacks to inflict a wither effect",
+    "mod": "Faz com que os ataques corpo a corpo do usuário inflijam efeito de decomposição"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.attack_burning_duration": {
+    "en": "Causes the wearer's melee attacks to deal fire damage",
+    "mod": "Faz com que os ataques corpo a corpo do usuário causem dano de fogo"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.attack_damage": {
+    "en": "Increases damage dealt by the wearer",
+    "mod": "Aumenta o dano causado pelo usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.attack_knockback": {
+    "en": "Increases knockback dealt by the wearer",
+    "mod": "Aumenta a repulsão causada pelo usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.attack_speed": {
+    "en": "Increases the wearer's attack speed",
+    "mod": "Aumenta a velocidade de ataque do usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.drinking_speed": {
+    "en": "Decreases the time it takes to drink items",
+    "mod": "Diminui o tempo necessário para beber itens"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.eating_speed": {
+    "en": "Decreases the time it takes to eat items",
+    "mod": "Diminui o tempo necessário para comer itens"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.fall_damage_multiplier": {
+    "en": "Reduces fall damage taken by the wearer",
+    "mod": "Reduz o dano de queda recebido pelo usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.flatulence": {
+    "en": "Increases the wearer's flatulence",
+    "mod": "Aumenta a flatulência do usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.invincibility_ticks": {
+    "en": "Increases the length of invincibility after taking damage",
+    "mod": "Aumenta o tempo de invencibilidade após receber dano"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.jump_strength": {
+    "en": "Increases the wearer's jump height",
+    "mod": "Aumenta a altura do pulo do usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.knockback_resistance": {
+    "en": "Grants immunity to knockback",
+    "mod": "Concede imunidade à repulsão"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.max_health": {
+    "en": "Increases the wearer's maximum health",
+    "mod": "Aumenta a vida máxima do usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.mount_speed": {
+    "en": "Increases the speed of ridden mounts",
+    "mod": "Aumenta a velocidade das montarias"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.movement_speed_on_snow": {
+    "en": "Increases the wearer's walking speed on snow",
+    "mod": "Aumenta a velocidade de caminhada do usuário na neve"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.oxygen_bonus": {
+    "en": "Increases the time the wearer can stay underwater",
+    "mod": "Aumenta o tempo que o usuário pode ficar debaixo d'água"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.safe_fall_distance": {
+    "en": "Increases the wearer's maximum safe fall distance",
+    "mod": "Aumenta a distância máxima de queda segura do usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.scale": {
+    "en": "Shrinks the wearer",
+    "mod": "Encolhe o usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.slip_resistance": {
+    "en": "Makes ice less slippery to walk on",
+    "mod": "Torna o gelo menos escorregadio para andar"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.sprinting_speed": {
+    "en": "Increases the wearer's movement speed while sprinting",
+    "mod": "Aumenta a velocidade de movimento do usuário enquanto corre"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.sprinting_step_height": {
+    "en": "Increases the wearer's step height while sprinting",
+    "mod": "Aumenta a altura do passo do usuário enquanto corre"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.generic.swim_speed": {
+    "en": "Improves agility in water",
+    "mod": "Melhora a agilidade na água"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.player.block_break_speed": {
+    "en": "Increases the wearer's mining speed",
+    "mod": "Aumenta a velocidade de mineração do usuário"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.player.entity_experience": {
+    "en": "Increases experience dropped by creatures",
+    "mod": "Aumenta a experiência deixada por criaturas"
+  },
+  "artifacts.tooltip.ability.attribute_modifiers.player.villager_reputation": {
+    "en": "Decreases the trading prices of villagers",
+    "mod": "Diminui os preços de troca dos aldeões"
+  },
+  "artifacts.tooltip.ability.auto_smelt": {
+    "en": "Automatically smelts mined ores",
+    "mod": "Funde automaticamente minérios minerados"
+  },
+  "artifacts.tooltip.ability.creeper_repellent": {
+    "en": "Creepers avoid the wearer",
+    "mod": "Creepers evitam o usuário"
+  },
+  "artifacts.tooltip.ability.cure_effects": {
+    "en": "Greatly reduces the duration of negative effects",
+    "mod": "Reduz drasticamente a duração de efeitos negativos"
+  },
+  "artifacts.tooltip.ability.damage_absorption.chance": {
+    "en": "The wearer's melee attacks have a %s%% chance to absorb health",
+    "mod": "Os ataques corpo a corpo do usuário têm %s%% de chance de absorver vida"
+  },
+  "artifacts.tooltip.ability.damage_absorption.constant": {
+    "en": "Causes the wearer's melee attacks to absorb health",
+    "mod": "Faz com que os ataques corpo a corpo do usuário absorvam vida"
+  },
+  "artifacts.tooltip.ability.damage_immunity.burn_from_stepping": {
+    "en": "Grants protection against hot floor damage",
+    "mod": "Concede proteção contra dano de piso quente"
+  },
+  "artifacts.tooltip.ability.damage_immunity.is_lightning": {
+    "en": "Grants protection against lightning strikes",
+    "mod": "Concede proteção contra raios"
+  },
+  "artifacts.tooltip.ability.death_protection_teleport.chance": {
+    "en": "A fatal hit has a %s%% chance to teleport you somewhere else instead",
+    "mod": "Um golpe fatal tem %s%% de chance de te teleportar para outro lugar"
+  },
+  "artifacts.tooltip.ability.death_protection_teleport.constant": {
+    "en": "A fatal hit teleports you somewhere else instead",
+    "mod": "Um golpe fatal te teleporta para outro lugar"
+  },
+  "artifacts.tooltip.ability.death_protection_teleport.not_consumed": {
+    "en": "Not consumed on use",
+    "mod": "Não consumido ao usar"
+  },
+  "artifacts.tooltip.ability.double_jump": {
+    "en": "Allows the wearer to double jump",
+    "mod": "Permite ao usuário dar pulo duplo"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.fortune.multiple_levels": {
+    "en": "Applies %s extra levels of fortune to mined blocks",
+    "mod": "Aplica %s níveis extras de fortuna a blocos minerados"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.fortune.single_level": {
+    "en": "Applies an extra level of fortune to mined blocks",
+    "mod": "Aplica um nível extra de fortuna a blocos minerados"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.looting.multiple_levels": {
+    "en": "Applies %s extra levels of looting to killed entities",
+    "mod": "Aplica %s níveis extras de pilhagem a entidades mortas"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.looting.single_level": {
+    "en": "Applies an extra level of looting to killed entities",
+    "mod": "Aplica um nível extra de pilhagem a entidades mortas"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.luck_of_the_sea.multiple_levels": {
+    "en": "Applies %s extra levels of Luck of the Sea when fishing",
+    "mod": "Aplica %s níveis extras de Sorte do Mar ao pescar"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.luck_of_the_sea.single_level": {
+    "en": "Applies an extra level of Luck of the Sea when fishing",
+    "mod": "Aplica uma Sorte do Mar extra ao pescar"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.lure.multiple_levels": {
+    "en": "Applies %s extra levels of Lure when fishing",
+    "mod": "Aplica %s níveis extras de Isca ao pescar"
+  },
+  "artifacts.tooltip.ability.enchantment_level_modifiers.lure.single_level": {
+    "en": "Applies an extra level of Lure when fishing",
+    "mod": "Aplica um nível extra de Isca ao pescar"
+  },
+  "artifacts.tooltip.ability.ender_pearl_damage_immunity": {
+    "en": "Ender Pearls deal no damage",
+    "mod": "Pérolas do Ender não causam dano"
+  },
+  "artifacts.tooltip.ability.ender_pearl_hunger_cost.cost": {
+    "en": "Ender Pearls are not consumed, but cost hunger instead",
+    "mod": "Pérolas do Ender não são consumidas, mas custam fome"
+  },
+  "artifacts.tooltip.ability.ender_pearl_hunger_cost.free": {
+    "en": "Ender Pearls are not consumed when thrown",
+    "mod": "Pérolas do Ender não são consumidas ao serem lançadas"
+  },
+  "artifacts.tooltip.ability.fluid_collision.sneaking.lava": {
+    "en": "Allows the wearer to stand on lava while sneaking",
+    "mod": "Permite ao usuário ficar sobre a lava enquanto agacha"
+  },
+  "artifacts.tooltip.ability.fluid_collision.sprinting": {
+    "en": "Allows the wearer to walk on fluids while sprinting",
+    "mod": "Permite ao usuário andar sobre fluidos enquanto corre"
+  },
+  "artifacts.tooltip.ability.mob_effects.invisibility": {
+    "en": "Turns the wearer invisible",
+    "mod": "Torna o usuário invisível"
+  },
+  "artifacts.tooltip.ability.mob_effects.magnetism": {
+    "en": "Attracts nearby items",
+    "mod": "Atrai itens próximos"
+  },
+  "artifacts.tooltip.ability.mob_effects.night_vision.full": {
+    "en": "Allows the wearer to see in the dark",
+    "mod": "Permite ao usuário ver no escuro"
+  },
+  "artifacts.tooltip.ability.mob_effects.night_vision.partial": {
+    "en": "Allows the wearer to see in the dark slightly",
+    "mod": "Permite ao usuário ver ligeiramente no escuro"
+  },
+  "artifacts.tooltip.ability.mob_effects.water_breathing.infinite": {
+    "en": "Allows the wearer to breathe underwater",
+    "mod": "Permite ao usuário respirar debaixo d'água"
+  },
+  "artifacts.tooltip.ability.mob_effects.water_breathing.limited": {
+    "en": "Allows the wearer to breathe underwater for a limited amount of time",
+    "mod": "Permite ao usuário respirar debaixo d'água por um tempo limitado"
+  },
+  "artifacts.tooltip.ability.phantom_repellent": {
+    "en": "Hisses at attacking phantoms",
+    "mod": "Chia para espectros agressores"
+  },
+  "artifacts.tooltip.ability.post_damage_effects.fire_resistance": {
+    "en": "Applies a temporary fire resistance effect after taking fire damage",
+    "mod": "Aplica um efeito temporário de resistência ao fogo após receber dano de fogo"
+  },
+  "artifacts.tooltip.ability.post_damage_effects.speed": {
+    "en": "Increases the wearer's movement speed after taking damage",
+    "mod": "Aumenta a velocidade de movimento do usuário após receber dano"
+  },
+  "artifacts.tooltip.ability.post_eating_effects.haste": {
+    "en": "Grants a temporary boost to mining speed after eating food",
+    "mod": "Concede um aumento temporário na velocidade de mineração após comer"
+  },
+  "artifacts.tooltip.ability.post_eating_plant_growth": {
+    "en": "Plants grow after eating when standing on grass",
+    "mod": "Plantas crescem após comer ao ficar na grama"
+  },
+  "artifacts.tooltip.ability.replenish_hunger_on_grass": {
+    "en": "Slowly replenishes hunger while walking on grass",
+    "mod": "Recupera lentamente a fome enquanto anda na grama"
+  },
+  "artifacts.tooltip.ability.retaliation_effects.fire.chance": {
+    "en": "Has a %s%% chance to light attackers on fire",
+    "mod": "Tem %s%% de chance de incendiar atacantes"
+  },
+  "artifacts.tooltip.ability.retaliation_effects.fire.constant": {
+    "en": "Attacking entities are lit on fire",
+    "mod": "Entidades atacantes são incendiadas"
+  },
+  "artifacts.tooltip.ability.retaliation_effects.fire.fire_resistance": {
+    "en": "Grants fire resistance after lighting an attacker on fire",
+    "mod": "Concede resistência ao fogo após incendiar um atacante"
+  },
+  "artifacts.tooltip.ability.retaliation_effects.lightning.chance": {
+    "en": "Has a %s%% chance to strike attackers with lightning",
+    "mod": "Tem %s%% de chance de atingir atacantes com um raio"
+  },
+  "artifacts.tooltip.ability.retaliation_effects.lightning.constant": {
+    "en": "Attacking entities are struck by lightning",
+    "mod": "Entidades atacantes são atingidas por um raio"
+  },
+  "artifacts.tooltip.ability.retaliation_effects.thorns.chance": {
+    "en": "Has a %s%% chance to damage attackers",
+    "mod": "Tem %s%% de chance de causar dano a atacantes"
+  },
+  "artifacts.tooltip.ability.retaliation_effects.thorns.constant": {
+    "en": "Attacking entities are damaged as well",
+    "mod": "Entidades atacantes também sofrem dano"
+  },
+  "artifacts.tooltip.ability.sinking": {
+    "en": "Allows the wearer to move freely in water",
+    "mod": "Permite ao usuário se mover livremente na água"
+  },
+  "artifacts.tooltip.ability.swim_in_air.keymapping": {
+    "en": "Press %s while in the air to start swimming",
+    "mod": "Pressione %s enquanto estiver no ar para começar a nadar"
+  },
+  "artifacts.tooltip.ability.swim_in_air.swimming": {
+    "en": "Allows the wearer to swim in the air for a limited period of time",
+    "mod": "Permite ao usuário nadar no ar por um período limitado"
+  },
+  "artifacts.tooltip.ability.tool_tier_upgrade": {
+    "en": "Increases the wearer's base mining level to %s",
+    "mod": "Aumenta o nível base de mineração do usuário para %s"
+  },
+  "artifacts.tooltip.ability.walk_on_powder_snow": {
+    "en": "Allows the wearer to walk on Powder Snow",
+    "mod": "Permite ao usuário andar na Neve Fofa"
+  },
+  "artifacts.tooltip.attacks_inflict": {
+    "en": "Attacks inflict:",
+    "mod": "Ataques infligem:"
+  },
+  "artifacts.tooltip.cooldown": {
+    "en": "+Cooldown (%s)",
+    "mod": "+Recarga (%s)"
+  },
+  "artifacts.tooltip.cosmetic": {
+    "en": "Cosmetic",
+    "mod": "Cosmético"
+  },
+  "artifacts.tooltip.cosmetics_disabled": {
+    "en": "Cosmetics disabled (right-click to toggle)",
+    "mod": "Cosméticos desativados (clique direito para alternar)"
+  },
+  "artifacts.tooltip.cosmetics_enabled": {
+    "en": "Cosmetics enabled (right-click to toggle)",
+    "mod": "Cosméticos ativados (clique direito para alternar)"
+  },
+  "artifacts.tooltip.item.everlasting_food": {
+    "en": "Not consumed when eaten",
+    "mod": "Não é consumido ao ser comido"
+  },
+  "artifacts.tooltip.item.novelty_drinking_hat": {
+    "en": "'Hey! I'm #1, and I let gravity do my drinking!'",
+    "mod": "'Ei! Eu sou o nº 1, e deixo a gravidade beber por mim!'"
+  },
+  "artifacts.tooltip.item.umbrella.glider": {
+    "en": "Slows your fall when held",
+    "mod": "Diminui sua queda quando segurado"
+  },
+  "artifacts.tooltip.item.umbrella.shield": {
+    "en": "Can be used as a shield",
+    "mod": "Pode ser usado como escudo"
+  },
+  "artifacts.tooltip.missing_dependency": {
+    "en": "Install Curios, Trinkets or Accessories to use this item",
+    "mod": "Instale Curios, Trinkets ou Accessories para usar este item"
+  },
+  "artifacts.tooltip.per_food_point_restored": {
+    "en": "For every food point restored:",
+    "mod": "Para cada ponto de comida restaurado:"
+  },
+  "artifacts.tooltip.plus_mob_effect": {
+    "en": "+%s"
+  },
+  "artifacts.tooltip.plus_mob_effect_chance": {
+    "en": "+%s (%s%%)"
+  },
+  "artifacts.tooltip.toggle_keymapping": {
+    "en": "Press %s to toggle",
+    "mod": "Pressione %s para alternar"
+  },
+  "artifacts.tooltip.tool_tier.diamond": {
+    "en": "diamond",
+    "mod": "diamante"
+  },
+  "artifacts.tooltip.tool_tier.iron": {
+    "en": "iron",
+    "mod": "ferro"
+  },
+  "artifacts.tooltip.tool_tier.netherite": {
+    "en": "netherite",
+    "mod": "netherita"
+  },
+  "artifacts.tooltip.tool_tier.none": {
+    "en": "none",
+    "mod": "nenhum"
+  },
+  "artifacts.tooltip.tool_tier.stone": {
+    "en": "stone",
+    "mod": "pedra"
+  },
+  "artifacts.tooltip.tool_tier.wood": {
+    "en": "wood",
+    "mod": "madeira"
+  },
+  "artifacts.tooltip.when_hurt": {
+    "en": "When hurt:",
+    "mod": "Quando ferido:"
+  },
+  "artifacts.tooltip.when_hurt.is_fire": {
+    "en": "When hurt by Fire:",
+    "mod": "Quando ferido por Fogo:"
+  },
+  "curios.identifier.feet": {
+    "en": "Feet",
+    "mod": "Pés"
+  },
+  "curios.modifiers.feet": {
+    "en": "When on feet:",
+    "mod": "Quando nos pés:"
+  },
+  "effect.artifacts.magnetism": {
+    "en": "Magnetism",
+    "mod": "Magnetismo"
+  },
+  "entity.artifacts.mimic": {
+    "en": "Mimic",
+    "mod": "Mímico"
+  },
+  "generic.attack_burning_duration": {
+    "en": "Attack Burning Duration",
+    "mod": "Duração do ataque flamejante"
+  },
+  "generic.drinking_speed": {
+    "en": "Drinking Speed",
+    "mod": "Velocidade de beber"
+  },
+  "generic.eating_speed": {
+    "en": "Eating Speed",
+    "mod": "Velocidade de comer"
+  },
+  "generic.flatulence": {
+    "en": "Flatulence",
+    "mod": "Flatulência"
+  },
+  "generic.invincibility_ticks": {
+    "en": "Invincibility Ticks",
+    "mod": "Tiques de invencibilidade"
+  },
+  "generic.mount_speed": {
+    "en": "Mount Speed",
+    "mod": "Velocidade da montaria"
+  },
+  "generic.movement_speed_on_snow": {
+    "en": "Movement Speed on Snow",
+    "mod": "Velocidade de movimento na neve"
+  },
+  "generic.slip_resistance": {
+    "en": "Slip Resistance",
+    "mod": "Resistência ao escorregamento"
+  },
+  "generic.sprinting_speed": {
+    "en": "Sprinting Speed",
+    "mod": "Velocidade de corrida"
+  },
+  "generic.sprinting_step_height": {
+    "en": "Sprinting Step Height",
+    "mod": "Altura do passo ao correr"
+  },
+  "generic.swim_speed": {
+    "en": "Swim Speed",
+    "mod": "Velocidade de nado"
+  },
+  "item.artifacts.anglers_hat": {
+    "en": "Angler's Hat",
+    "mod": "Chapéu de Pescador"
+  },
+  "item.artifacts.antidote_vessel": {
+    "en": "Antidote Vessel",
+    "mod": "Receptáculo de Antídoto"
+  },
+  "item.artifacts.aqua_dashers": {
+    "en": "Aqua-Dashers",
+    "mod": "Corredores Aquáticos"
+  },
+  "item.artifacts.bunny_hoppers": {
+    "en": "Bunny Hoppers",
+    "mod": "Saltadores de Coelho"
+  },
+  "item.artifacts.charm_of_shrinking": {
+    "en": "Charm of Shrinking",
+    "mod": "Amuleto do Encolhimento"
+  },
+  "item.artifacts.charm_of_sinking": {
+    "en": "Charm of Sinking",
+    "mod": "Amuleto do Afundamento"
+  },
+  "item.artifacts.chorus_totem": {
+    "en": "Chorus Totem",
+    "mod": "Totem do Coro"
+  },
+  "item.artifacts.cloud_in_a_bottle": {
+    "en": "Cloud in a Bottle",
+    "mod": "Nuvem na Garrafa"
+  },
+  "item.artifacts.cowboy_hat": {
+    "en": "Cowboy Hat",
+    "mod": "Chapéu de Cowboy"
+  },
+  "item.artifacts.cross_necklace": {
+    "en": "Cross Necklace",
+    "mod": "Colar da Cruz"
+  },
+  "item.artifacts.crystal_heart": {
+    "en": "Crystal Heart",
+    "mod": "Coração de Cristal"
+  },
+  "item.artifacts.digging_claws": {
+    "en": "Digging Claws",
+    "mod": "Garras de Escavação"
+  },
+  "item.artifacts.eternal_steak": {
+    "en": "Eternal Steak",
+    "mod": "Bife Eterno"
+  },
+  "item.artifacts.everlasting_beef": {
+    "en": "Everlasting Beef",
+    "mod": "Carne Eterna"
+  },
+  "item.artifacts.feral_claws": {
+    "en": "Feral Claws",
+    "mod": "Garras Ferais"
+  },
+  "item.artifacts.fire_gauntlet": {
+    "en": "Fire Gauntlet",
+    "mod": "Manopla de Fogo"
+  },
+  "item.artifacts.flame_pendant": {
+    "en": "Flame Pendant",
+    "mod": "Pingente de Chamas"
+  },
+  "item.artifacts.flippers": {
+    "en": "Flippers",
+    "mod": "Pés de Pato"
+  },
+  "item.artifacts.golden_hook": {
+    "en": "Golden Hook",
+    "mod": "Gancho Dourado"
+  },
+  "item.artifacts.helium_flamingo": {
+    "en": "Helium Flamingo",
+    "mod": "Flamingo de Hélio"
+  },
+  "item.artifacts.kitty_slippers": {
+    "en": "Kitty Slippers",
+    "mod": "Pantufas de Gatinho"
+  },
+  "item.artifacts.lucky_scarf": {
+    "en": "Lucky Scarf",
+    "mod": "Cachecol da Sorte"
+  },
+  "item.artifacts.mimic_spawn_egg": {
+    "en": "Mimic Spawn Egg",
+    "mod": "Ovo Gerador de Mímico"
+  },
+  "item.artifacts.night_vision_goggles": {
+    "en": "Night Vision Goggles",
+    "mod": "Óculos de Visão Noturna"
+  },
+  "item.artifacts.novelty_drinking_hat": {
+    "en": "Novelty Drinking Hat",
+    "mod": "Chapéu de Bebidas Divertido"
+  },
+  "item.artifacts.obsidian_skull": {
+    "en": "Obsidian Skull",
+    "mod": "Crânio de Obsidiana"
+  },
+  "item.artifacts.onion_ring": {
+    "en": "Onion Ring",
+    "mod": "Anel de Cebola"
+  },
+  "item.artifacts.panic_necklace": {
+    "en": "Panic Necklace",
+    "mod": "Colar do Pânico"
+  },
+  "item.artifacts.pickaxe_heater": {
+    "en": "Pickaxe Heater",
+    "mod": "Aquecedor de Picareta"
+  },
+  "item.artifacts.plastic_drinking_hat": {
+    "en": "Plastic Drinking Hat",
+    "mod": "Chapéu de Bebidas de Plástico"
+  },
+  "item.artifacts.pocket_piston": {
+    "en": "Pocket Piston",
+    "mod": "Pistão de Bolso"
+  },
+  "item.artifacts.power_glove": {
+    "en": "Power Glove",
+    "mod": "Luva do Poder"
+  },
+  "item.artifacts.rooted_boots": {
+    "en": "Rooted Boots",
+    "mod": "Botas Enraizadas"
+  },
+  "item.artifacts.running_shoes": {
+    "en": "Running Shoes",
+    "mod": "Tênis de Corrida"
+  },
+  "item.artifacts.scarf_of_invisibility": {
+    "en": "Scarf of Invisibility",
+    "mod": "Cachecol da Invisibilidade"
+  },
+  "item.artifacts.shock_pendant": {
+    "en": "Shock Pendant",
+    "mod": "Pingente de Choque"
+  },
+  "item.artifacts.snorkel": {
+    "en": "Snorkel"
+  },
+  "item.artifacts.snowshoes": {
+    "en": "Snowshoes",
+    "mod": "Raquetes de Neve"
+  },
+  "item.artifacts.steadfast_spikes": {
+    "en": "Steadfast Spikes",
+    "mod": "Espinhos Firmes"
+  },
+  "item.artifacts.strider_shoes": {
+    "en": "Strider Shoes",
+    "mod": "Sapatos de Lavagante"
+  },
+  "item.artifacts.superstitious_hat": {
+    "en": "Superstitious Hat",
+    "mod": "Chapéu Supersticioso"
+  },
+  "item.artifacts.thorn_pendant": {
+    "en": "Thorn Pendant",
+    "mod": "Pingente de Espinhos"
+  },
+  "item.artifacts.umbrella": {
+    "en": "Umbrella",
+    "mod": "Guarda-chuva"
+  },
+  "item.artifacts.universal_attractor": {
+    "en": "Universal Attractor",
+    "mod": "Atraidor Universal"
+  },
+  "item.artifacts.vampiric_glove": {
+    "en": "Vampiric Glove",
+    "mod": "Luva Vampírica"
+  },
+  "item.artifacts.villager_hat": {
+    "en": "Villager Hat",
+    "mod": "Chapéu de Aldeão"
+  },
+  "item.artifacts.warp_drive": {
+    "en": "Warp Drive",
+    "mod": "Motor de Dobra"
+  },
+  "item.artifacts.whoopee_cushion": {
+    "en": "Whoopee Cushion",
+    "mod": "Almofada de Pum"
+  },
+  "item.artifacts.withered_bracelet": {
+    "en": "Withered Bracelet",
+    "mod": "Pulseira da Decomposição"
+  },
+  "player.entity_experience": {
+    "en": "Entity Experience",
+    "mod": "Experiência de entidade"
+  },
+  "player.villager_reputation": {
+    "en": "Villager Reputation",
+    "mod": "Reputação com aldeão"
+  }
+}

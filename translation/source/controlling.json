@@ -1,0 +1,46 @@
+{
+  "options.showAll": {
+    "en": "Show All",
+    "mod": "Mostrar Todas"
+  },
+  "options.showConflicts": {
+    "en": "Show Conflicts",
+    "mod": "Mostrar Confl."
+  },
+  "options.showNone": {
+    "en": "Show Unbound",
+    "mod": "Mostrar Desv."
+  },
+  "options.availableKeys": {
+    "en": "Available Keys",
+    "mod": "Teclas disponíveis"
+  },
+  "options.sort": {
+    "en": "Sort",
+    "mod": "Ordem"
+  },
+  "options.sortNone": {
+    "en": "None",
+    "mod": "Nenhuma"
+  },
+  "options.sortAZ": {
+    "en": "A->Z"
+  },
+  "options.sortZA": {
+    "en": "Z->A"
+  },
+  "options.sortKeyAZ": {
+    "en": "Key A->Z"
+  },
+  "options.sortKeyZA": {
+    "en": "Key Z->A"
+  },
+  "options.toggleFree": {
+    "en": "Toggle Free",
+    "mod": "Alternar Livre"
+  },
+  "options.confirmReset": {
+    "en": "Confirm?",
+    "mod": "Clique para confirmar reset!"
+  }
+}

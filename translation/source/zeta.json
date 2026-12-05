@@ -1,0 +1,8 @@
+{
+  "zeta.misc.mod_disabled": {
+    "en": "Disabled. Install %s to enable."
+  },
+  "zeta.jei.hint_preamble": {
+    "en": "[Zeta]\n"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "lanserverproperties.options.online_mode": {
+    "en": "Online Mode"
+  },
+  "lanserverproperties.options.online_mode.on": {
+    "en": "Online Mode: ON"
+  },
+  "lanserverproperties.options.online_mode.on.message": {
+    "en": "Enabling online mode will only allow players logged in with valid Microsoft/Mojang accounts to join the LAN server.",
+    "mod": "A ativação do Online Mode permitirá apenas que jogadores conectados com contas Microsoft/Mojang válidas entrem no servidor LAN."
+  },
+  "lanserverproperties.options.online_mode.off.vanilla": {
+    "en": "Online Mode: OFF"
+  },
+  "lanserverproperties.options.online_mode.off.vanilla.message": {
+    "en": "Disabling online mode will allow anyone to join the LAN server.",
+    "mod": "Desativar o Online Mode permitirá que qualquer pessoa entre no servidor LAN."
+  },
+  "lanserverproperties.options.online_mode.off.fixed": {
+    "en": "Offline Mode + UUID Fix"
+  },
+  "lanserverproperties.options.online_mode.off.fixed.message": {
+    "en": "This mode will allow anyone to join the LAN server while retaining the UUID for those who logged in with their Microsoft/Mojang accounts. Use this mode if you are migrating from the online mode and want to retain the inventories.",
+    "mod": "Este modo permitirá que qualquer pessoa entre no servidor LAN, mantendo o UUID para aqueles que efetuaram login com suas contas Microsoft/Mojang. Use este modo se estiver migrando do Online Mode, evita perda do inventários."
+  },
+  "lanserverproperties.options.preference_enabled": {
+    "en": "Auto Load Preference",
+    "mod": "Preferência de Carregamento Automático"
+  },
+  "lanserverproperties.options.preference_enabled.message": {
+    "en": "Automatically load the settings from the stored preference, if the server is not published. Otherwise, this window displays the current configuration of the server.",
+    "mod": "Carregue automaticamente as configurações da preferência armazenada, se o servidor não estiver publicado. Caso contrário, esta janela exibe a configuração atual do servidor."
+  },
+  "lanserverproperties.button.lan_server_options": {
+    "en": "LAN Server Options"
+  },
+  "lanserverproperties.button.preference_load": {
+    "en": "Load Preference",
+    "mod": "Carregar preferência"
+  },
+  "lanserverproperties.button.preference_save": {
+    "en": "Save Preference",
+    "mod": "Salvar preferência"
+  },
+  "lanserverproperties.gui.pvp_allowed": {
+    "en": "PvP Allowed",
+    "mod": "PvP Permitido"
+  },
+  "lanserverproperties.gui.port_listening": {
+    "en": "Listening on:",
+    "mod": "Ouvindo em:"
+  },
+  "lanserverproperties.gui.port": {
+    "en": "Port:",
+    "mod": "Porta:"
+  },
+  "lanserverproperties.gui.max_player": {
+    "en": "Max Player:",
+    "mod": "Jogador Máximo:"
+  },
+  "lanserverproperties.gui.always_offline": {
+    "en": "Always Offline Players"
+  },
+  "lanserverproperties.gui.always_offline.message": {
+    "en": "A list of space-separated player names that are always considered offline. Only valid in the 'Offline Mode + UUID Fix' mode and can be helpful to resolve the name collision between an offline player and a registered online player."
+  }
+}

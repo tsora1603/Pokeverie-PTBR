@@ -1,0 +1,728 @@
+{
+  "format.bookshelf.right": {
+    "en": "%s: %s"
+  },
+  "format.bookshelf.center": {
+    "en": "%s : %s"
+  },
+  "format.bookshelf.left": {
+    "en": "%s :%s"
+  },
+  "format.bookshelf.spaced": {
+    "en": "%s %s"
+  },
+  "format.bookshelf.none": {
+    "en": "%s%s"
+  },
+  "format.bookshelf.unit_rate": {
+    "en": "%s/%s"
+  },
+  "__commands": {
+    "en": "Command Text"
+  },
+  "__time_units": {
+    "en": "Entries for various time units that may be displayed in game."
+  },
+  "units.bookshelf.tick": {
+    "en": "Tick"
+  },
+  "units.bookshelf.tick.plural": {
+    "en": "Ticks"
+  },
+  "units.bookshelf.tick.abbreviated": {
+    "en": "t"
+  },
+  "units.bookshelf.nanosecond": {
+    "en": "Nanosecond",
+    "mod": "Nanossegundo"
+  },
+  "units.bookshelf.nanosecond.plural": {
+    "en": "Nanoseconds",
+    "mod": "Nanossegundos"
+  },
+  "units.bookshelf.nanosecond.abbreviated": {
+    "en": "ns"
+  },
+  "units.bookshelf.millisecond": {
+    "en": "Millisecond",
+    "mod": "Milissegundo"
+  },
+  "units.bookshelf.millisecond.plural": {
+    "en": "Milliseconds",
+    "mod": "Milissegundos"
+  },
+  "units.bookshelf.millisecond.abbreviated": {
+    "en": "ms"
+  },
+  "units.bookshelf.second": {
+    "en": "Second",
+    "mod": "Segundo"
+  },
+  "units.bookshelf.second.plural": {
+    "en": "Seconds",
+    "mod": "Segundos"
+  },
+  "units.bookshelf.second.abbreviated": {
+    "en": "s"
+  },
+  "units.bookshelf.minute": {
+    "en": "Minute",
+    "mod": "Minuto"
+  },
+  "units.bookshelf.minute.plural": {
+    "en": "Minutes",
+    "mod": "Minutos"
+  },
+  "units.bookshelf.minute.abbreviated": {
+    "en": "m"
+  },
+  "units.bookshelf.hour": {
+    "en": "Hour",
+    "mod": "Hora"
+  },
+  "units.bookshelf.hour.plural": {
+    "en": "Hours",
+    "mod": "Horas"
+  },
+  "units.bookshelf.hour.abbreviated": {
+    "en": "h"
+  },
+  "units.bookshelf.day": {
+    "en": "Day",
+    "mod": "Dia"
+  },
+  "units.bookshelf.day.plural": {
+    "en": "Days",
+    "mod": "Dias"
+  },
+  "units.bookshelf.day.abbreviated": {
+    "en": "d"
+  },
+  "units.bookshelf.week": {
+    "en": "Week",
+    "mod": "Semana"
+  },
+  "units.bookshelf.week.plural": {
+    "en": "Weeks",
+    "mod": "Semanas"
+  },
+  "units.bookshelf.week.abbreviated": {
+    "en": "wk",
+    "mod": "sem"
+  },
+  "units.bookshelf.month": {
+    "en": "Month",
+    "mod": "Mês"
+  },
+  "units.bookshelf.month.plural": {
+    "en": "Months",
+    "mod": "Meses"
+  },
+  "units.bookshelf.month.abbreviated": {
+    "en": "mo",
+    "mod": "mês"
+  },
+  "units.bookshelf.year": {
+    "en": "Year",
+    "mod": "Ano"
+  },
+  "units.bookshelf.year.plural": {
+    "en": "Years",
+    "mod": "Anos"
+  },
+  "units.bookshelf.year.abbreviated": {
+    "en": "yr",
+    "mod": "a"
+  },
+  "__months": {
+    "en": "Names of the months"
+  },
+  "month.bookshelf.january": {
+    "en": "January",
+    "mod": "Janeiro"
+  },
+  "month.bookshelf.february": {
+    "en": "February",
+    "mod": "Fevereiro"
+  },
+  "month.bookshelf.march": {
+    "en": "March",
+    "mod": "Março"
+  },
+  "month.bookshelf.april": {
+    "en": "April",
+    "mod": "Abril"
+  },
+  "month.bookshelf.may": {
+    "en": "May",
+    "mod": "Maio"
+  },
+  "month.bookshelf.june": {
+    "en": "June",
+    "mod": "Junho"
+  },
+  "month.bookshelf.july": {
+    "en": "July",
+    "mod": "Julho"
+  },
+  "month.bookshelf.august": {
+    "en": "August",
+    "mod": "Agosto"
+  },
+  "month.bookshelf.september": {
+    "en": "September",
+    "mod": "Setembro"
+  },
+  "month.bookshelf.october": {
+    "en": "October",
+    "mod": "Outubro"
+  },
+  "month.bookshelf.november": {
+    "en": "November",
+    "mod": "Novembro"
+  },
+  "month.bookshelf.december": {
+    "en": "December",
+    "mod": "Dezembro"
+  },
+  "__days": {
+    "en": "Names of the days"
+  },
+  "day.bookshelf.sunday": {
+    "en": "Sunday",
+    "mod": "Domingo"
+  },
+  "day.bookshelf.monday": {
+    "en": "Monday",
+    "mod": "Segunda-feira"
+  },
+  "day.bookshelf.tuesday": {
+    "en": "Tuesday",
+    "mod": "Terça-feira"
+  },
+  "day.bookshelf.wednesday": {
+    "en": "Wednesday",
+    "mod": "Quarta-feira"
+  },
+  "day.bookshelf.thursday": {
+    "en": "Thursday",
+    "mod": "Quinta-feira"
+  },
+  "day.bookshelf.friday": {
+    "en": "Friday",
+    "mod": "Sexta-feira"
+  },
+  "day.bookshelf.saturday": {
+    "en": "Saturday",
+    "mod": "Sábado"
+  },
+  "__moon_phases": {
+    "en": "The names of different moon phases that appear in game."
+  },
+  "moon.phase.full": {
+    "en": "Full Moon",
+    "mod": "Lua Cheia"
+  },
+  "moon.phase.waxing.gibbous": {
+    "en": "Waxing Gibbous",
+    "mod": "Gibosa Crescente"
+  },
+  "moon.phase.first.quarter": {
+    "en": "First Quarter",
+    "mod": "Quarto Crescente"
+  },
+  "moon.phase.waxing.crescent": {
+    "en": "Waxing Crescent",
+    "mod": "Lua Crescente"
+  },
+  "moon.phase.new": {
+    "en": "New Moon",
+    "mod": "Lua Nova"
+  },
+  "moon.phase.waning.crescent": {
+    "en": "Waning Crescent",
+    "mod": "Lua Minguante"
+  },
+  "moon.phase.last.quarter": {
+    "en": "Last Quarter",
+    "mod": "Quarto Minguante"
+  },
+  "moon.phase.waning.gibbous": {
+    "en": "Waning Gibbous",
+    "mod": "Gibosa Minguante"
+  },
+  "__fonts": {
+    "en": "Unofficial language entries for the vanilla text fonts."
+  },
+  "font.minecraft.default": {
+    "en": "Default",
+    "mod": "Padrão"
+  },
+  "font.minecraft.default.desc": {
+    "en": "The standard font in Minecraft.",
+    "mod": "A fonte padrão do Minecraft."
+  },
+  "font.minecraft.default.preview": {
+    "en": "The quick brown fox jumps over the lazy dog.",
+    "mod": "A rápida raposa marrom salta sobre o cão preguiçoso."
+  },
+  "font.minecraft.alt": {
+    "en": "Standard Galactic Alphabet",
+    "mod": "Alfabeto Galáctico Padrão"
+  },
+  "font.minecraft.alt.desc": {
+    "en": "A rune based font associated with enchanting and magic.",
+    "mod": "Uma fonte baseada em runas associada a encantamentos e magia."
+  },
+  "font.minecraft.alt.preview": {
+    "en": "Majik fox cub solved the waspy dragons quiz",
+    "mod": "O filhote de raposa mágico resolveu o enigma dos dragões vespertinos"
+  },
+  "font.minecraft.illageralt": {
+    "en": "Illager Alphabet",
+    "mod": "Alfabeto Illager"
+  },
+  "font.minecraft.illageralt.desc": {
+    "en": "A mysterious font used by the illagers.",
+    "mod": "Uma fonte misteriosa usada pelos illagers."
+  },
+  "font.minecraft.illageralt.preview": {
+    "en": "Grumpy wizards make a toxic brew for the jovial queen.",
+    "mod": "Magos mal-humorados fazem uma poção tóxica para a rainha jovial."
+  },
+  "font.minecraft.uniform": {
+    "en": "Uniform",
+    "mod": "Uniforme"
+  },
+  "font.minecraft.uniform.desc": {
+    "en": "A plain font that is not stylized.",
+    "mod": "Uma fonte simples que não é estilizada."
+  },
+  "font.minecraft.uniform.preview": {
+    "en": "The quick brown fox jumps over the lazy dog.",
+    "mod": "A rápida raposa marrom salta sobre o cão preguiçoso."
+  },
+  "__Tags": {
+    "en": "Tag Names for Recipe Viewers"
+  },
+  "tooltips.bookshelf.loot.unknown": {
+    "en": "Unknown Drop",
+    "mod": "Drop Desconhecido"
+  },
+  "tooltips.bookshelf.loot.unknown.desc": {
+    "en": "Some drops can not be displayed right now.",
+    "mod": "Alguns drops não podem ser exibidos no momento."
+  },
+  "tooltips.bookshelf.loot.empty": {
+    "en": "Empty Drop",
+    "mod": "Drop Vazio"
+  },
+  "tooltips.bookshelf.loot.empty.desc": {
+    "en": "It's possible for nothing to drop!",
+    "mod": "É possível que nada seja dropado!"
+  },
+  "tooltips.bookshelf.loot.dynamic": {
+    "en": "Dynamic Drop",
+    "mod": "Drop Dinâmico"
+  },
+  "tooltips.bookshelf.loot.dynamic.desc": {
+    "en": "Some drops depend on the context.",
+    "mod": "Alguns drops dependem do contexto."
+  },
+  "gui.jei.category.loot.name": {
+    "en": "Loot Table",
+    "mod": "Tabela de Loot"
+  },
+  "table.minecraft.archaeology.desert_pyramid.name": {
+    "en": "Desert Pyramid",
+    "mod": "Pirâmide do Deserto"
+  },
+  "table.minecraft.archaeology.desert_well.name": {
+    "en": "Desert Well",
+    "mod": "Poço do Deserto"
+  },
+  "table.minecraft.archaeology.ocean_ruin_cold.name": {
+    "en": "Ocean Ruin - Cold",
+    "mod": "Ruína do Oceano - Fria"
+  },
+  "table.minecraft.archaeology.ocean_ruin_warm.name": {
+    "en": "Ocean Ruin - Warm",
+    "mod": "Ruína do Oceano - Quente"
+  },
+  "table.minecraft.archaeology.trail_ruins_common.name": {
+    "en": "Trail Ruins - Common",
+    "mod": "Ruínas de Trilha - Comum"
+  },
+  "table.minecraft.archaeology.trail_ruins_rare.name": {
+    "en": "Trail Ruins - Rare",
+    "mod": "Ruínas de Trilha - Raro"
+  },
+  "table.minecraft.chests.abandoned_mineshaft.name": {
+    "en": "Abandoned Mineshaft",
+    "mod": "Mina Abandonada"
+  },
+  "table.minecraft.chests.ancient_city.name": {
+    "en": "Ancient City",
+    "mod": "Cidade Antiga"
+  },
+  "table.minecraft.chests.ancient_city_ice_box.name": {
+    "en": "Ancient City Ice Box",
+    "mod": "Caixa de Gelo da Cidade Antiga"
+  },
+  "table.minecraft.chests.bastion_bridge.name": {
+    "en": "Bastion - Bridge",
+    "mod": "Bastião - Ponte"
+  },
+  "table.minecraft.chests.bastion_hoglin_stable.name": {
+    "en": "Bastion - Hoglin Stable",
+    "mod": "Bastião - Estábulo de Hoglins"
+  },
+  "table.minecraft.chests.bastion_other.name": {
+    "en": "Bastion - Other",
+    "mod": "Bastião - Outro"
+  },
+  "table.minecraft.chests.bastion_treasure.name": {
+    "en": "Bastion - Treasure",
+    "mod": "Bastião - Tesouro"
+  },
+  "table.minecraft.chests.buried_treasure.name": {
+    "en": "Buried Treasure",
+    "mod": "Tesouro Enterrado"
+  },
+  "table.minecraft.chests.desert_pyramid.name": {
+    "en": "Desert Pyramid",
+    "mod": "Pirâmide do Deserto"
+  },
+  "table.minecraft.chests.end_city_treasure.name": {
+    "en": "End City Treasure",
+    "mod": "Tesouro da Cidade do Fim"
+  },
+  "table.minecraft.chests.igloo_chest.name": {
+    "en": "Igloo Chest",
+    "mod": "Baú do Iglu"
+  },
+  "table.minecraft.chests.jungle_temple.name": {
+    "en": "Jungle Temple - Chest",
+    "mod": "Templo da Selva - Baú"
+  },
+  "table.minecraft.chests.jungle_temple_dispenser.name": {
+    "en": "Jungle Temple - Dispenser",
+    "mod": "Templo da Selva - Ejetor"
+  },
+  "table.minecraft.chests.nether_bridge.name": {
+    "en": "Nether Bridge",
+    "mod": "Ponte do Nether"
+  },
+  "table.minecraft.chests.pillager_outpost.name": {
+    "en": "Pillager Outpost",
+    "mod": "Posto Avançado de Saqueadores"
+  },
+  "table.minecraft.chests.ruined_portal.name": {
+    "en": "Ruined Portal",
+    "mod": "Portal em Ruínas"
+  },
+  "table.minecraft.chests.shipwreck_map.name": {
+    "en": "Shipwreck Map",
+    "mod": "Mapa de Naufrágio"
+  },
+  "table.minecraft.chests.shipwreck_supply.name": {
+    "en": "Shipwreck - Supply",
+    "mod": "Naufrágio - Suprimentos"
+  },
+  "table.minecraft.chests.shipwreck_treasure.name": {
+    "en": "Shipwreck - Treasure",
+    "mod": "Naufrágio - Tesouro"
+  },
+  "table.minecraft.chests.simple_dungeon.name": {
+    "en": "Dungeon",
+    "mod": "Masmorra"
+  },
+  "table.minecraft.chests.spawn_bonus_chest.name": {
+    "en": "Spawn Bonus Chest",
+    "mod": "Baú de Bônus Inicial"
+  },
+  "table.minecraft.chests.stronghold_corridor.name": {
+    "en": "Stronghold - Corridor",
+    "mod": "Fortaleza - Corredor"
+  },
+  "table.minecraft.chests.stronghold_crossing.name": {
+    "en": "Stronghold - Crossing",
+    "mod": "Fortaleza - Cruzamento"
+  },
+  "table.minecraft.chests.stronghold_library.name": {
+    "en": "Stronghold - Library",
+    "mod": "Fortaleza - Biblioteca"
+  },
+  "table.minecraft.chests.trial_chambers.corridor.name": {
+    "en": "Trial Chamber - Corridor",
+    "mod": "Câmara de Desafios - Corredor"
+  },
+  "table.minecraft.chests.trial_chambers.entrance.name": {
+    "en": "Trial Chamber - Entrance",
+    "mod": "Câmara de Desafios - Entrada"
+  },
+  "table.minecraft.chests.trial_chambers.intersection.name": {
+    "en": "Trial Chamber - Intersection",
+    "mod": "Câmara de Desafios - Interseção"
+  },
+  "table.minecraft.chests.trial_chambers.intersection_barrel.name": {
+    "en": "Trial Chamber - Intersection Barrel",
+    "mod": "Câmara de Desafios - Barril da Interseção"
+  },
+  "table.minecraft.chests.trial_chambers.reward.name": {
+    "en": "Trial Chamber - Reward",
+    "mod": "Câmara de Desafios - Recompensa"
+  },
+  "table.minecraft.chests.trial_chambers.reward_common.name": {
+    "en": "Trial Chamber - Common Reward",
+    "mod": "Câmara de Desafios - Recompensa Comum"
+  },
+  "table.minecraft.chests.trial_chambers.reward_ominous.name": {
+    "en": "Trial Chamber - Ominous Reward",
+    "mod": "Câmara de Desafios - Recompensa Sinistra"
+  },
+  "table.minecraft.chests.trial_chambers.reward_ominous_common.name": {
+    "en": "Trial Chamber - Ominous Reward - Common",
+    "mod": "Câmara de Desafios - Recompensa Sinistra - Comum"
+  },
+  "table.minecraft.chests.trial_chambers.reward_ominous_rare.name": {
+    "en": "Trial Chamber - Ominous Reward - Rare",
+    "mod": "Câmara de Desafios - Recompensa Sinistra - Rara"
+  },
+  "table.minecraft.chests.trial_chambers.reward_ominous_unique.name": {
+    "en": "Trial Chamber - Ominous Reward - Unique",
+    "mod": "Câmara de Desafios - Recompensa Sinistra - Única"
+  },
+  "table.minecraft.chests.trial_chambers.reward_rare.name": {
+    "en": "Trial Chamber - Rare Reward",
+    "mod": "Câmara de Desafios - Recompensa Rara"
+  },
+  "table.minecraft.chests.trial_chambers.reward_unique.name": {
+    "en": "Trial Chamber - Unique Reward",
+    "mod": "Câmara de Desafios - Recompensa Única"
+  },
+  "table.minecraft.chests.trial_chambers.supply.name": {
+    "en": "Trial Chamber - Supply",
+    "mod": "Câmara de Desafios - Suprimentos"
+  },
+  "table.minecraft.chests.underwater_ruin_big.name": {
+    "en": "Underwater Ruin - Big",
+    "mod": "Ruína Subaquática - Grande"
+  },
+  "table.minecraft.chests.underwater_ruin_small.name": {
+    "en": "Underwater Ruin - Small",
+    "mod": "Ruína Subaquática - Pequena"
+  },
+  "table.minecraft.chests.village.village_armorer.name": {
+    "en": "Village - Armorer",
+    "mod": "Vila - Armeiro"
+  },
+  "table.minecraft.chests.village.village_butcher.name": {
+    "en": "Village - Butcher",
+    "mod": "Vila - Açougueiro"
+  },
+  "table.minecraft.chests.village.village_cartographer.name": {
+    "en": "Village - Cartographer",
+    "mod": "Vila - Cartógrafo"
+  },
+  "table.minecraft.chests.village.village_desert_house.name": {
+    "en": "Village - Desert House",
+    "mod": "Vila - Casa do Deserto"
+  },
+  "table.minecraft.chests.village.village_fisher.name": {
+    "en": "Village - Fisher",
+    "mod": "Vila - Pescador"
+  },
+  "table.minecraft.chests.village.village_fletcher.name": {
+    "en": "Village - Fletcher",
+    "mod": "Vila - Flecheiro"
+  },
+  "table.minecraft.chests.village.village_mason.name": {
+    "en": "Village - Mason",
+    "mod": "Vila - Pedreiro"
+  },
+  "table.minecraft.chests.village.village_plains_house.name": {
+    "en": "Village - Plains House",
+    "mod": "Vila - Casa da Planície"
+  },
+  "table.minecraft.chests.village.village_savanna_house.name": {
+    "en": "Village - Savanna House",
+    "mod": "Vila - Casa da Savana"
+  },
+  "table.minecraft.chests.village.village_shepherd.name": {
+    "en": "Village - Shepherd",
+    "mod": "Vila - Pastor"
+  },
+  "table.minecraft.chests.village.village_snowy_house.name": {
+    "en": "Village - Snowy House",
+    "mod": "Vila - Casa de Neve"
+  },
+  "table.minecraft.chests.village.village_taiga_house.name": {
+    "en": "Village - Taiga House",
+    "mod": "Vila - Casa da Taiga"
+  },
+  "table.minecraft.chests.village.village_tannery.name": {
+    "en": "Village - Tannery",
+    "mod": "Vila - Curtume"
+  },
+  "table.minecraft.chests.village.village_temple.name": {
+    "en": "Village - Temple",
+    "mod": "Vila - Templo"
+  },
+  "table.minecraft.chests.village.village_toolsmith.name": {
+    "en": "Village - Toolsmith",
+    "mod": "Vila - Ferreiro (Ferramentas)"
+  },
+  "table.minecraft.chests.village.village_weaponsmith.name": {
+    "en": "Village - Weaponsmith",
+    "mod": "Vila - Ferreiro (Armas)"
+  },
+  "table.minecraft.chests.woodland_mansion.name": {
+    "en": "Woodland Mansion",
+    "mod": "Mansão da Floresta"
+  },
+  "table.minecraft.dispensers.trial_chambers.chamber.name": {
+    "en": "Trial Chamber - Chamber",
+    "mod": "Câmara de Desafios - Câmara"
+  },
+  "table.minecraft.dispensers.trial_chambers.corridor.name": {
+    "en": "Trial Chamber - Corridor",
+    "mod": "Câmara de Desafios - Corredor"
+  },
+  "table.minecraft.dispensers.trial_chambers.water.name": {
+    "en": "Trial Chamber - Water",
+    "mod": "Câmara de Desafios - Água"
+  },
+  "table.minecraft.empty.name": {
+    "en": "Empty",
+    "mod": "Vazio"
+  },
+  "table.minecraft.equipment.trial_chamber.name": {
+    "en": "Trial Chamber",
+    "mod": "Câmara de Desafios"
+  },
+  "table.minecraft.equipment.trial_chamber_melee.name": {
+    "en": "Trial Chamber - Melee",
+    "mod": "Câmara de Desafios - Corpo a Corpo"
+  },
+  "table.minecraft.equipment.trial_chamber_ranged.name": {
+    "en": "Trial Chamber - Ranged",
+    "mod": "Câmara de Desafios - À Distância"
+  },
+  "table.minecraft.gameplay.cat_morning_gift.name": {
+    "en": "Cat - Morning Gift",
+    "mod": "Gato - Presente Matinal"
+  },
+  "table.minecraft.gameplay.fishing.fish.name": {
+    "en": "Fishing - Fish",
+    "mod": "Pesca - Peixe"
+  },
+  "table.minecraft.gameplay.fishing.junk.name": {
+    "en": "Fishing - Junk",
+    "mod": "Pesca - Lixo"
+  },
+  "table.minecraft.gameplay.fishing.name": {
+    "en": "Fishing",
+    "mod": "Pesca"
+  },
+  "table.minecraft.gameplay.fishing.treasure.name": {
+    "en": "Fishing - Treasure",
+    "mod": "Pesca - Tesouro"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.armorer_gift.name": {
+    "en": "Hero Of The Village - Armorer",
+    "mod": "Herói da Vila - Armeiro"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.butcher_gift.name": {
+    "en": "Hero Of The Village - Butcher",
+    "mod": "Herói da Vila - Açougueiro"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.cartographer_gift.name": {
+    "en": "Hero Of The Village - Cartographer",
+    "mod": "Herói da Vila - Cartógrafo"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.cleric_gift.name": {
+    "en": "Hero Of The Village - Cleric",
+    "mod": "Herói da Vila - Clérigo"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.farmer_gift.name": {
+    "en": "Hero Of The Village - Farmer",
+    "mod": "Herói da Vila - Fazendeiro"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.fisherman_gift.name": {
+    "en": "Hero Of The Village - Fisherman",
+    "mod": "Herói da Vila - Pescador"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.fletcher_gift.name": {
+    "en": "Hero Of The Village - Fletcher",
+    "mod": "Herói da Vila - Flecheiro"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.leatherworker_gift.name": {
+    "en": "Hero Of The Village - Leatherworker",
+    "mod": "Herói da Vila - Coureiro"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.librarian_gift.name": {
+    "en": "Hero Of The Village - Librarian",
+    "mod": "Herói da Vila - Bibliotecário"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.mason_gift.name": {
+    "en": "Hero Of The Village - Mason",
+    "mod": "Herói da Vila - Pedreiro"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.shepherd_gift.name": {
+    "en": "Hero Of The Village - Shepherd",
+    "mod": "Herói da Vila - Pastor"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.toolsmith_gift.name": {
+    "en": "Hero Of The Village - Toolsmith",
+    "mod": "Herói da Vila - Ferreiro (Ferramentas)"
+  },
+  "table.minecraft.gameplay.hero_of_the_village.weaponsmith_gift.name": {
+    "en": "Hero Of The Village - Weaponsmith",
+    "mod": "Herói da Vila - Ferreiro (Armas)"
+  },
+  "table.minecraft.gameplay.panda_sneeze.name": {
+    "en": "Panda Sneeze",
+    "mod": "Espirro de Panda"
+  },
+  "table.minecraft.gameplay.piglin_bartering.name": {
+    "en": "Piglin Bartering",
+    "mod": "Troca com Piglins"
+  },
+  "table.minecraft.gameplay.sniffer_digging.name": {
+    "en": "Sniffer Digging",
+    "mod": "Escavação do Farejador"
+  },
+  "table.minecraft.pots.trial_chambers.corridor.name": {
+    "en": "Trial Chamber - Corridor Pot",
+    "mod": "Câmara de Desafios - Vaso do Corredor"
+  },
+  "table.minecraft.shearing.bogged.name": {
+    "en": "Bogged - Shearing",
+    "mod": "Atolado - Tosquia"
+  },
+  "table.minecraft.spawners.ominous.trial_chamber.consumables.name": {
+    "en": "Trial Chamber - Ominous Consumables",
+    "mod": "Câmara de Desafios - Consumíveis Sinistros"
+  },
+  "table.minecraft.spawners.ominous.trial_chamber.key.name": {
+    "en": "Trial Chamber - Ominous Key",
+    "mod": "Câmara de Desafios - Chave Sinistra"
+  },
+  "table.minecraft.spawners.trial_chamber.consumables.name": {
+    "en": "Trial Chamber - Consumables",
+    "mod": "Câmara de Desafios - Consumíveis"
+  },
+  "table.minecraft.spawners.trial_chamber.items_to_drop_when_ominous.name": {
+    "en": "Trial Chamber - Ominous Drops",
+    "mod": "Câmara de Desafios - Drops Sinistros"
+  },
+  "table.minecraft.spawners.trial_chamber.key.name": {
+    "en": "Trial Chamber - Key",
+    "mod": "Câmara de Desafios - Chave"
+  },
+  "table.builtin.block_drops": {
+    "en": "Block - %s",
+    "mod": "Bloco - %s"
+  }
+}

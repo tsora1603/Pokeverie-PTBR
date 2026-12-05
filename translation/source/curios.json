@@ -1,0 +1,143 @@
+{
+  "curios.name": {
+    "en": "Curios",
+    "mod": "Acessórios"
+  },
+  "curios.slot": {
+    "en": "Slot"
+  },
+  "curios.tooltip.slot": {
+    "en": "Slot:"
+  },
+  "curios.tooltip.inactive": {
+    "en": "Inactive Slot",
+    "mod": "Inativo"
+  },
+  "curios.cosmetic": {
+    "en": "Cosmetic",
+    "mod": "Cosmético"
+  },
+  "argument.entity.options.curios.description": {
+    "en": "Entity curios inventory",
+    "mod": "Inventário de acessórios da entidade"
+  },
+  "argument.curios.type.unknown": {
+    "en": "Unknown curio slot type %s",
+    "mod": "Tipo de slot de acessório desconhecido %s"
+  },
+  "curios.identifier.curio": {
+    "en": "Curio",
+    "mod": "Acessório"
+  },
+  "curios.identifier.necklace": {
+    "en": "Necklace",
+    "mod": "Colar"
+  },
+  "curios.identifier.ring": {
+    "en": "Ring",
+    "mod": "Anel"
+  },
+  "curios.identifier.head": {
+    "en": "Head",
+    "mod": "Cabeça"
+  },
+  "curios.identifier.back": {
+    "en": "Back",
+    "mod": "Costas"
+  },
+  "curios.identifier.belt": {
+    "en": "Belt",
+    "mod": "Cinto"
+  },
+  "curios.identifier.body": {
+    "en": "Body",
+    "mod": "Corpo"
+  },
+  "curios.identifier.charm": {
+    "en": "Charm",
+    "mod": "Amuleto"
+  },
+  "curios.identifier.hands": {
+    "en": "Hands",
+    "mod": "Mãos"
+  },
+  "curios.identifier.bracelet": {
+    "en": "Bracelet",
+    "mod": "Bracelete"
+  },
+  "curios.modifiers.slots.plus": {
+    "en": "+%s %s Slot"
+  },
+  "curios.modifiers.slots.plus.multiple": {
+    "en": "+%s %s Slots"
+  },
+  "curios.modifiers.slots.take": {
+    "en": "%s %s Slot"
+  },
+  "curios.modifiers.slots.take.multiple": {
+    "en": "%s %s Slots"
+  },
+  "curios.modifiers.curio": {
+    "en": "When worn as curio:",
+    "mod": "Quando usado como acessórios:"
+  },
+  "curios.modifiers.necklace": {
+    "en": "When around neck:",
+    "mod": "Quando no pescoço:"
+  },
+  "curios.modifiers.ring": {
+    "en": "When worn as ring:",
+    "mod": "Quando como anel:"
+  },
+  "curios.modifiers.head": {
+    "en": "When on head:",
+    "mod": "Quando na cabeça:"
+  },
+  "curios.modifiers.back": {
+    "en": "When on back:",
+    "mod": "Quando nas costas:"
+  },
+  "curios.modifiers.belt": {
+    "en": "When worn as belt:",
+    "mod": "Quando usado no cinto:"
+  },
+  "curios.modifiers.body": {
+    "en": "When on body:",
+    "mod": "Quando no corpo:"
+  },
+  "curios.modifiers.charm": {
+    "en": "When worn as charm:",
+    "mod": "Quando como amuleto:"
+  },
+  "curios.modifiers.hands": {
+    "en": "When on hands:",
+    "mod": "Quando nas mãos:"
+  },
+  "curios.modifiers.bracelet": {
+    "en": "When worn as bracelet:",
+    "mod": "Quando usado como bracelete:"
+  },
+  "key.curios.category": {
+    "en": "Curios"
+  },
+  "key.curios.open.desc": {
+    "en": "Open/Close Curios Inventory",
+    "mod": "Abrir/Fechar Inventário do Curios"
+  },
+  "gui.curios.toggle": {
+    "en": "Toggle Visibility",
+    "mod": "Alternar visibilidade"
+  },
+  "gui.curios.toggle.cosmetics": {
+    "en": "Toggle Cosmetics",
+    "mod": "Alternar cosméticos"
+  },
+  "gui.curios.page": {
+    "en": "Page %d / %d",
+    "mod": "Página %d / %d"
+  },
+  "curios.networking.failed": {
+    "en": "Curios Networking Failure",
+    "mod": "Falha de Rede Curios"
+  }
+}

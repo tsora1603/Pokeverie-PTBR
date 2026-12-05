@@ -1,9 +1,1287 @@
 {
+  "itemGroup.cobblesafari.creative_utilities": {
+    "en": "Cobblesafari - Creative Utilities"
+  },
+  "itemGroup.cobblesafari.items": {
+    "en": "Cobblesafari - Items"
+  },
+  "itemGroup.cobblesafari.utility_blocks": {
+    "en": "Cobblesafari - Utility Blocks"
+  },
+  "itemGroup.cobblesafari.decorative_blocks": {
+    "en": "Cobblesafari - Decorative Blocks"
+  },
+  "block.cobblesafari.meteorite": {
+    "en": "Meteorite"
+  },
+  "block.cobblesafari.hyperspace_floor": {
+    "en": "Kalosian Concrete"
+  },
+  "block.cobblesafari.hyperspace_floor_stairs": {
+    "en": "Kalosian Concrete Stairs"
+  },
+  "block.cobblesafari.hyperspace_floor_slab": {
+    "en": "Kalosian Concrete Slab"
+  },
+  "block.cobblesafari.hyperspace_floor_plain": {
+    "en": "Kalosian Plain Concrete"
+  },
+  "block.cobblesafari.hyperspace_floor_plain_stairs": {
+    "en": "Kalosian Plain Concrete Stairs"
+  },
+  "block.cobblesafari.hyperspace_floor_plain_slab": {
+    "en": "Kalosian Plain Concrete Slab"
+  },
+  "block.cobblesafari.hyperspace_road": {
+    "en": "Kalosian Paved Road"
+  },
+  "block.cobblesafari.hyperspace_road_stairs": {
+    "en": "Kalosian Paved Road Stairs"
+  },
+  "block.cobblesafari.hyperspace_road_slab": {
+    "en": "Kalosian Paved Road Slab"
+  },
+  "block.cobblesafari.hyperspace_road_plain": {
+    "en": "Kalosian Plain Road"
+  },
+  "block.cobblesafari.hyperspace_road_plain_stairs": {
+    "en": "Kalosian Plain Road Stairs"
+  },
+  "block.cobblesafari.hyperspace_road_plain_slab": {
+    "en": "Kalosian Plain Road Slab"
+  },
+  "block.cobblesafari.hyperspace_manhole": {
+    "en": "Kalosian Manhole"
+  },
+  "block.cobblesafari.hyperspace_wall": {
+    "en": "Kalosian Wall"
+  },
+  "block.cobblesafari.hyperspace_wall_plain": {
+    "en": "Kalosian Plain Wall"
+  },
+  "block.cobblesafari.hyperspace_wall_bottom": {
+    "en": "Kalosian Ornate Wall"
+  },
+  "block.cobblesafari.hyperspace_wall_bottom_grate": {
+    "en": "Kalosian Ornate Wall with Grate"
+  },
+  "block.cobblesafari.hyperspace_wall_bricks": {
+    "en": "Kalosian Brick Wall"
+  },
+  "block.cobblesafari.hyperspace_champfer": {
+    "en": "Kalosian Chamfer"
+  },
+  "block.cobblesafari.hyperspace_chair": {
+    "en": "Eerie Chair"
+  },
+  "block.cobblesafari.hyperspace_table": {
+    "en": "Eerie Table"
+  },
+  "block.cobblesafari.hyperspace_brick_stairs": {
+    "en": "Kalosian Brick Stairs"
+  },
+  "block.cobblesafari.hyperspace_window_topper": {
+    "en": "Kalosian Door Window"
+  },
+  "block.cobblesafari.hyperspace_canopy_stairs": {
+    "en": "Kalosian Canopy"
+  },
+  "block.cobblesafari.hyperspace_canopy_slab": {
+    "en": "Kalosian Canopy"
+  },
+  "block.cobblesafari.hyperspace_barrier": {
+    "en": "Racine Construction's Barrier"
+  },
+  "block.cobblesafari.hyperspace_cone": {
+    "en": "Racine Construction's Cone"
+  },
+  "block.cobblesafari.hyperspace_flag_small": {
+    "en": "Kalosian Small Neon"
+  },
+  "block.cobblesafari.hyperspace_ironrails": {
+    "en": "Kalosian Iron Railing"
+  },
+  "block.cobblesafari.hyperspace_scaffolding_platform": {
+    "en": "Racine Construction's Scaffolding Platform"
+  },
+  "block.cobblesafari.hyperspace_scaffolding": {
+    "en": "Racine Construction's Scaffolding"
+  },
+  "block.cobblesafari.hyperspace_platform": {
+    "en": "Kalosian Platform"
+  },
+  "block.cobblesafari.hyperspace_shutters": {
+    "en": "Kalosian Shutters"
+  },
+  "block.cobblesafari.hyperspace_slab": {
+    "en": "Kalosian Slab"
+  },
+  "block.cobblesafari.hyperspace_door": {
+    "en": "Kalosian Door"
+  },
+  "block.cobblesafari.hyperspace_flag_large": {
+    "en": "Kalosian Large Neon"
+  },
+  "block.cobblesafari.hyperspace_lamppost": {
+    "en": "Eerie Lamp Post"
+  },
+  "block.cobblesafari.hyperspace_flowerpot": {
+    "en": "Eerie Flowerpot"
+  },
+  "block.cobblesafari.hyperspace_ladder": {
+    "en": "Racine Construction's Iron Ladder"
+  },
+  "block.cobblesafari.hyperspace_ramp": {
+    "en": "Racine Construction's Scaffolding Ramp"
+  },
+  "block.cobblesafari.hyperspace_scaffolding_stairs": {
+    "en": "Racine Construction's Scaffolding Stairs"
+  },
+  "block.cobblesafari.hyperspace_trashcan": {
+    "en": "Kalosian Trashcan"
+  },
+  "block.cobblesafari.hyperspace_flowers": {
+    "en": "Eerie Flowers"
+  },
+  "block.cobblesafari.hyperspace_log": {
+    "en": "Eerie Log"
+  },
+  "block.cobblesafari.hyperspace_bush": {
+    "en": "Eerie Bush"
+  },
+  "block.cobblesafari.hyperspace_bush_flowered": {
+    "en": "Eerie Flowering Bush"
+  },
+  "block.cobblesafari.hyperspace_scaffolding_tube": {
+    "en": "Racine Construction's Scaffolding"
+  },
+  "block.cobblesafari.hyperspace_crate": {
+    "en": "Eerie Crate"
+  },
+  "block.cobblesafari.hyperspace_leaves": {
+    "en": "Eerie Leaves"
+  },
+  "block.cobblesafari.hyperspace_sapling": {
+    "en": "Eerie Sapling"
+  },
+  "block.cobblesafari.hyperspace_sapling_flowered": {
+    "en": "Eerie Flowering Sapling"
+  },
+  "block.cobblesafari.hyperspace_log_stripped": {
+    "en": "Stripped Eerie Log"
+  },
+  "block.cobblesafari.hyperspace_planks": {
+    "en": "Eerie Planks"
+  },
+  "block.cobblesafari.hyperspace_wood_stairs": {
+    "en": "Eerie Wood Stairs"
+  },
+  "block.cobblesafari.hyperspace_wood_slab": {
+    "en": "Eerie Wood Slab"
+  },
+  "block.cobblesafari.hyperspace_wood_fence": {
+    "en": "Eerie Wood Fence"
+  },
+  "block.cobblesafari.hyperspace_wood_fence_gate": {
+    "en": "Eerie Wood Fence Gate"
+  },
+  "block.cobblesafari.hyperspace_wood_door": {
+    "en": "Eerie Wood Door"
+  },
+  "block.cobblesafari.hyperspace_wood_trapdoor": {
+    "en": "Eerie Wood Trapdoor"
+  },
+  "block.cobblesafari.hyperspace_wood_button": {
+    "en": "Eerie Wood Button"
+  },
+  "block.cobblesafari.hyperspace_wood_pressure_plate": {
+    "en": "Eerie Wood Pressure Plate"
+  },
+  "block.cobblesafari.hyperspace_sign": {
+    "en": "Eerie Sign"
+  },
+  "block.cobblesafari.hyperspace_wall_sign": {
+    "en": "Eerie Wall Sign"
+  },
+  "block.cobblesafari.hyperspace_hanging_sign": {
+    "en": "Eerie Hanging Sign"
+  },
+  "block.cobblesafari.hyperspace_wall_hanging_sign": {
+    "en": "Eerie Wall Hanging Sign"
+  },
+  "block.cobblesafari.draco_meteorite": {
+    "en": "Draco Meteorite"
+  },
+  "block.cobblesafari.csboss_electricity": {
+    "en": "Electric Field"
+  },
+  "block.cobblesafari.csboss_scorched": {
+    "en": "Scorched Ground"
+  },
+  "block.cobblesafari.csboss_updraft": {
+    "en": "Updraft"
+  },
+  "block.cobblesafari.csboss_puddle": {
+    "en": "Tidal Puddle"
+  },
+  "block.cobblesafari.attack_fire_cube_display": {
+    "en": "Fireball"
+  },
+  "block.cobblesafari.csboss_mimic_block": {
+    "en": "Mimic Block"
+  },
+  "block.cobblesafari.csboss_platform": {
+    "en": "Boss Platform"
+  },
+  "block.cobblesafari.underground_smooth_stone": {
+    "en": "Underground Smooth Stone"
+  },
+  "block.cobblesafari.underground_stone": {
+    "en": "Underground Stone"
+  },
+  "block.cobblesafari.underground_stone_transition": {
+    "en": "Underground Stone"
+  },
+  "block.cobblesafari.underground_hardstone": {
+    "en": "Underground Hardstone"
+  },
+  "block.cobblesafari.underground_hardstone_stairs": {
+    "en": "Underground Hardstone Stairs"
+  },
+  "block.cobblesafari.underground_timber_vertical_small": {
+    "en": "Underground Timber"
+  },
+  "block.cobblesafari.underground_timber_vertical_large": {
+    "en": "Underground Timber"
+  },
+  "block.cobblesafari.underground_timber_vertical_large_light": {
+    "en": "Underground Timber"
+  },
+  "block.cobblesafari.underground_timber_horizontal": {
+    "en": "Underground Timber"
+  },
+  "block.cobblesafari.underground_timber_corner_horizontal": {
+    "en": "Underground Timber"
+  },
+  "block.cobblesafari.underground_timber_corner_vertical": {
+    "en": "Underground Timber"
+  },
+  "block.cobblesafari.underground_timber_corner_vertical_small": {
+    "en": "Underground Timber"
+  },
+  "block.cobblesafari.underground_secret": {
+    "en": "Secret Passage"
+  },
+  "block.cobblesafari.safari_teleporter": {
+    "en": "Safari Teleporter"
+  },
+  "block.cobblesafari.teleport_pad": {
+    "en": "Kalosian Teleport Pad"
+  },
+  "block.cobblesafari.survival_teleporter_pad": {
+    "en": "Teleport Pad"
+  },
+  "block.cobblesafari.safari_egg_nest": {
+    "en": "Wild Egg Nest"
+  },
+  "block.cobblesafari.hoopa_ring_portal": {
+    "en": "Hoopa Ring"
+  },
+  "block.cobblesafari.dungeon_portal": {
+    "en": "Hoopa Ring"
+  },
+  "block.cobblesafari.creative_dungeon_portal": {
+    "en": "§cHoopa Ring"
+  },
+  "block.cobblesafari.portal_spawner": {
+    "en": "Portal's Shadow"
+  },
+  "block.cobblesafari.magnetic_crystal": {
+    "en": "Magnetic Crystal"
+  },
+  "block.cobblesafari.magnetic_cluster": {
+    "en": "Magnetic Cluster"
+  },
+  "block.cobblesafari.air_kelp": {
+    "en": "Kelp"
+  },
+  "block.cobblesafari.air_tube_coral_fan": {
+    "en": "Tube Coral Fan"
+  },
+  "block.cobblesafari.air_brain_coral_fan": {
+    "en": "Brain Coral Fan"
+  },
+  "block.cobblesafari.air_bubble_coral_fan": {
+    "en": "Bubble Coral Fan"
+  },
+  "block.cobblesafari.air_fire_coral_fan": {
+    "en": "Fire Coral Fan"
+  },
+  "block.cobblesafari.air_horn_coral_fan": {
+    "en": "Horn Coral Fan"
+  },
+  "block.cobblesafari.air_tube_coral": {
+    "en": "Tube Coral"
+  },
+  "block.cobblesafari.air_brain_coral": {
+    "en": "Brain Coral"
+  },
+  "block.cobblesafari.air_bubble_coral": {
+    "en": "Bubble Coral"
+  },
+  "block.cobblesafari.air_fire_coral": {
+    "en": "Fire Coral"
+  },
+  "block.cobblesafari.air_horn_coral": {
+    "en": "Horn Coral"
+  },
+  "block.cobblesafari.underground_boulder": {
+    "en": "Underground Boulder"
+  },
+  "block.cobblesafari.icicle": {
+    "en": "Icicle"
+  },
+  "block.cobblesafari.rusted_iron_block": {
+    "en": "Rusty Iron Block"
+  },
+  "block.cobblesafari.compacted_trash_block": {
+    "en": "Compacted Trash Block"
+  },
+  "block.cobblesafari.rust_clump": {
+    "en": "Rust Clump"
+  },
+  "block.cobblesafari.whirlwind": {
+    "en": "Whirlwind"
+  },
+  "block.cobblesafari.mud_pile": {
+    "en": "Mud Pile"
+  },
+  "block.cobblesafari.volcanic_crater": {
+    "en": "Volcanic Crater"
+  },
+  "block.cobblesafari.hot_geyser": {
+    "en": "Hot Geyser"
+  },
+  "block.cobblesafari.draconic_crater": {
+    "en": "Draconic Crater"
+  },
+  "block.cobblesafari.trap_darkness": {
+    "en": "Darkness Trap"
+  },
+  "block.cobblesafari.trap_darkness_hard": {
+    "en": "Reinforced Darkness Trap"
+  },
+  "block.cobblesafari.trap_explosion": {
+    "en": "Explosion Trap"
+  },
+  "block.cobblesafari.trap_explosion_hard": {
+    "en": "Reinforced Explosion Trap"
+  },
+  "block.cobblesafari.trap_fart": {
+    "en": "Fart Trap"
+  },
+  "block.cobblesafari.trap_fart_hard": {
+    "en": "Reinforced Fart Trap"
+  },
+  "block.cobblesafari.trap_fire": {
+    "en": "Fire Trap"
+  },
+  "block.cobblesafari.trap_fire_hard": {
+    "en": "Reinforced Fire Trap"
+  },
+  "block.cobblesafari.trap_gravity": {
+    "en": "Gravity Trap"
+  },
+  "block.cobblesafari.trap_gravity_hard": {
+    "en": "Reinforced Gravity Trap"
+  },
+  "block.cobblesafari.trap_move": {
+    "en": "Move Trap"
+  },
+  "block.cobblesafari.trap_move_hard": {
+    "en": "Reinforced Move Trap"
+  },
+  "block.cobblesafari.trap_rock": {
+    "en": "Rock Trap"
+  },
+  "block.cobblesafari.trap_rock_hard": {
+    "en": "Reinforced Rock Trap"
+  },
+  "block.cobblesafari.trap_slow": {
+    "en": "Slow Trap"
+  },
+  "block.cobblesafari.trap_slow_hard": {
+    "en": "Reinforced Slow Trap"
+  },
+  "block.cobblesafari.trap_teleport": {
+    "en": "Teleport Trap"
+  },
+  "block.cobblesafari.trap_teleport_hard": {
+    "en": "Reinforced Teleport Trap"
+  },
+  "block.cobblesafari.trap_wind": {
+    "en": "Wind Trap"
+  },
+  "block.cobblesafari.trap_wind_hard": {
+    "en": "Reinforced Wind Trap"
+  },
+  "block.cobblesafari.sludge_pile": {
+    "en": "Sludge Pile"
+  },
+  "block.cobblesafari.punchingbag": {
+    "en": "Punching Bag"
+  },
+  "block.cobblesafari.tombstone": {
+    "en": "Spooky Tombstone"
+  },
+  "block.cobblesafari.tombstone_small": {
+    "en": "Small Spooky Tombstone"
+  },
+  "block.cobblesafari.distortion_rock_block": {
+    "en": "Distorted Rock"
+  },
+  "block.cobblesafari.distortion_rock_block_stonebricks": {
+    "en": "Distorted Stone Bricks"
+  },
+  "block.cobblesafari.distortion_rock_block_stonebricks_stairs": {
+    "en": "Distorted Stone Brick Stairs"
+  },
+  "block.cobblesafari.distortion_rock_block_stonebricks_slab": {
+    "en": "Distorted Stone Brick Slab"
+  },
+  "block.cobblesafari.distortion_rock_block_chiseled": {
+    "en": "Chiseled Distorted Stone"
+  },
+  "block.cobblesafari.distortion_rock_block_cracked": {
+    "en": "Cracked Distorted Stone Bricks"
+  },
+  "block.cobblesafari.tinkagear_block": {
+    "en": "Tinkagear Block"
+  },
+  "block.cobblesafari.void_block": {
+    "en": "Void Block"
+  },
+  "block.cobblesafari.liquid_barrier": {
+    "en": "Liquid Barrier"
+  },
+  "block.cobblesafari.underground_digsite": {
+    "en": "Strange Underground Stone"
+  },
+  "block.cobblesafari.underground_pc": {
+    "en": "Old Secret Base PC"
+  },
+  "block.cobblesafari.belltower_trellis": {
+    "en": "Wooden Trellis"
+  },
+  "block.cobblesafari.belltower_ramp": {
+    "en": "Jump Ramp"
+  },
+  "block.cobblesafari.belltower_beam": {
+    "en": "Wooden Beam"
+  },
+  "block.cobblesafari.belltower_bell": {
+    "en": "Tower Bell"
+  },
+  "block.cobblesafari.belltower_topper": {
+    "en": "Roof Finial"
+  },
+  "block.cobblesafari.belltower_rod": {
+    "en": "Ornate Rod"
+  },
+  "block.cobblesafari.belltower_rooftiles": {
+    "en": "Roof Tiles"
+  },
+  "block.cobblesafari.belltower_ladder": {
+    "en": "Wooden Ladder"
+  },
+  "block.cobblesafari.pokemon_statue": {
+    "en": "Pokémon Statue"
+  },
+  "block.cobblesafari.creative_statue": {
+    "en": "Creative Statue"
+  },
+  "block.cobblesafari.secretbase_pc": {
+    "en": "Secret Base PC"
+  },
+  "block.cobblesafari.incubator": {
+    "en": "Egg Incubator"
+  },
+  "block.cobblesafari.sphere_blue_s_block": {
+    "en": "Small Blue Sphere Block"
+  },
+  "block.cobblesafari.sphere_blue_s_slab": {
+    "en": "Small Blue Sphere Slab"
+  },
+  "block.cobblesafari.sphere_blue_s_stairs": {
+    "en": "Small Blue Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_blue_l_block": {
+    "en": "Large Blue Sphere Block"
+  },
+  "block.cobblesafari.sphere_blue_l_slab": {
+    "en": "Large Blue Sphere Slab"
+  },
+  "block.cobblesafari.sphere_blue_l_stairs": {
+    "en": "Large Blue Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_red_s_block": {
+    "en": "Small Red Sphere Block"
+  },
+  "block.cobblesafari.sphere_red_s_slab": {
+    "en": "Small Red Sphere Slab"
+  },
+  "block.cobblesafari.sphere_red_s_stairs": {
+    "en": "Small Red Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_red_l_block": {
+    "en": "Large Red Sphere Block"
+  },
+  "block.cobblesafari.sphere_red_l_slab": {
+    "en": "Large Red Sphere Slab"
+  },
+  "block.cobblesafari.sphere_red_l_stairs": {
+    "en": "Large Red Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_green_s_block": {
+    "en": "Small Green Sphere Block"
+  },
+  "block.cobblesafari.sphere_green_s_slab": {
+    "en": "Small Green Sphere Slab"
+  },
+  "block.cobblesafari.sphere_green_s_stairs": {
+    "en": "Small Green Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_green_l_block": {
+    "en": "Large Green Sphere Block"
+  },
+  "block.cobblesafari.sphere_green_l_slab": {
+    "en": "Large Green Sphere Slab"
+  },
+  "block.cobblesafari.sphere_green_l_stairs": {
+    "en": "Large Green Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_pale_s_block": {
+    "en": "Small Pale Sphere Block"
+  },
+  "block.cobblesafari.sphere_pale_s_slab": {
+    "en": "Small Pale Sphere Slab"
+  },
+  "block.cobblesafari.sphere_pale_s_stairs": {
+    "en": "Small Pale Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_pale_l_block": {
+    "en": "Large Pale Sphere Block"
+  },
+  "block.cobblesafari.sphere_pale_l_slab": {
+    "en": "Large Pale Sphere Slab"
+  },
+  "block.cobblesafari.sphere_pale_l_stairs": {
+    "en": "Large Pale Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_prism_s_block": {
+    "en": "Small Prism Sphere Block"
+  },
+  "block.cobblesafari.sphere_prism_s_slab": {
+    "en": "Small Prism Sphere Slab"
+  },
+  "block.cobblesafari.sphere_prism_s_stairs": {
+    "en": "Small Prism Sphere Stairs"
+  },
+  "block.cobblesafari.sphere_prism_l_block": {
+    "en": "Large Prism Sphere Block"
+  },
+  "block.cobblesafari.sphere_prism_l_slab": {
+    "en": "Large Prism Sphere Slab"
+  },
+  "block.cobblesafari.sphere_prism_l_stairs": {
+    "en": "Large Prism Sphere Stairs"
+  },
+  "block.cobblesafari.distortion_rock": {
+    "en": "Distorted Rock"
+  },
+  "block.cobblesafari.distortion_stone": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.distortion_stone_bricks": {
+    "en": "Distorted Stonebricks"
+  },
+  "block.cobblesafari.distortion_stone_bricks_rune": {
+    "en": "Engraved Distorted Stonebricks"
+  },
+  "block.cobblesafari.distortion_stonebricks_rubble": {
+    "en": "Distorted Stonebricks Rubble"
+  },
+  "block.cobblesafari.distortion_rock_vertical": {
+    "en": "Sideways Distorted Rock"
+  },
+  "block.cobblesafari.distortion_rock_upsidedown": {
+    "en": "Upside Down Distorted Rock"
+  },
+  "block.cobblesafari.suspicious_distortion_rock": {
+    "en": "Suspicious Distorted Rock"
+  },
+  "block.cobblesafari.distortion_boulder": {
+    "en": "Distorted Boulder"
+  },
+  "block.cobblesafari.distortion_weed": {
+    "en": "Distorted Weed"
+  },
+  "block.cobblesafari.distortion_weed_spawn": {
+    "en": "Distorted Weed"
+  },
+  "block.cobblesafari.distortion_flower": {
+    "en": "Distorted Plant"
+  },
+  "block.cobblesafari.distortion_flower_carpet": {
+    "en": "Distorted Plant Flower"
+  },
+  "block.cobblesafari.vanishing_distortion_flower": {
+    "en": "Distorted Flower (Vanishing)"
+  },
+  "block.cobblesafari.appearing_distortion_flower": {
+    "en": "Distorted Flower (Appearing)"
+  },
+  "block.cobblesafari.giratina_core": {
+    "en": "Giratina"
+  },
+  "block.cobblesafari.giratina_core_n": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.giratina_core_ne": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.giratina_core_e": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.giratina_core_se": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.giratina_core_s": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.giratina_core_sw": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.giratina_core_w": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.giratina_core_nw": {
+    "en": "Distorted Stone"
+  },
+  "block.cobblesafari.distortion_stone_bricks_stairs": {
+    "en": "Distorted Stone Bricks Stairs"
+  },
+  "block.cobblesafari.distortion_stonebricks_door": {
+    "en": "Distorted Stone Bricks Door"
+  },
+  "block.cobblesafari.lost_notes": {
+    "en": "Lost Notes"
+  },
+  "block.cobblesafari.lost_item": {
+    "en": "Lost Item"
+  },
+  "block.cobblesafari.auspicious_pokeball": {
+    "en": "Auspicious Pokéball"
+  },
+  "block.cobblesafari.auspiciouspokeball_small": {
+    "en": "Small Auspicious Pokéball"
+  },
+  "block.cobblesafari.auspiciouspokeball_gold": {
+    "en": "Golden Auspicious Pokeball"
+  },
+  "block.cobblesafari.distortion_portal": {
+    "en": "Distortion Portal"
+  },
+  "block.cobblesafari.union_room_wall": {
+    "en": "Union Room Wall"
+  },
+  "block.cobblesafari.union_room_floor": {
+    "en": "Union Room Floor"
+  },
+  "block.cobblesafari.union_room_light": {
+    "en": "Union Room Light"
+  },
+  "block.cobblesafari.union_room_light_line": {
+    "en": "Union Room Light Line"
+  },
+  "block.cobblesafari.union_room_crowd": {
+    "en": "Union Room Crowd"
+  },
+  "block.cobblesafari.union_room_pokeball": {
+    "en": "Union Room Pokéball"
+  },
+  "block.cobblesafari.union_room_spot": {
+    "en": "Union Room Spot"
+  },
+  "block.cobblesafari.union_room_globe": {
+    "en": "Union Room Globe"
+  },
+  "block.cobblesafari.online_feature_pc": {
+    "en": "Online Feature PC"
+  },
+  "block.cobblesafari.online_feature_pc_union": {
+    "en": "Online Feature PC (Union Room)"
+  },
+  "block.cobblesafari.online_feature_pc_gts": {
+    "en": "Online Feature PC (GTS)"
+  },
+  "block.cobblesafari.online_feature_pc_wonder": {
+    "en": "Online Feature PC (Wonder Trade)"
+  },
+  "block.cobblesafari.union_room_pillar": {
+    "en": "Union Room Pillar"
+  },
+  "block.cobblesafari.union_room_screen": {
+    "en": "Union Room Screen"
+  },
+  "block.cobblesafari.union_room_screen_left": {
+    "en": "Union Room Screen (Left)"
+  },
+  "block.cobblesafari.union_room_screen_right": {
+    "en": "Union Room Screen (Right)"
+  },
+  "block.cobblesafari.bulbasaur_statue": {
+    "en": "Bulbasaur Statue"
+  },
+  "block.cobblesafari.charmander_statue": {
+    "en": "Charmander Statue"
+  },
+  "block.cobblesafari.pikachu_statue": {
+    "en": "Pikachu Statue"
+  },
+  "block.cobblesafari.squirtle_statue": {
+    "en": "Squirtle Statue"
+  },
+  "block.cobblesafari.karate_mannequin": {
+    "en": "Wing-Chun Dummy"
+  },
+  "block.cobblesafari.union_room_bricks_green": {
+    "en": "Union Room Bricks (Green)"
+  },
+  "block.cobblesafari.union_room_bricks_yellow": {
+    "en": "Union Room Bricks (Yellow)"
+  },
+  "block.cobblesafari.union_room_bricks_blue": {
+    "en": "Union Room Bricks (Blue)"
+  },
+  "block.cobblesafari.union_room_bricks_red": {
+    "en": "Union Room Bricks (Red)"
+  },
+  "block.cobblesafari.union_room_spotlight_green": {
+    "en": "Spotlight (Green)"
+  },
+  "block.cobblesafari.union_room_spotlight_yellow": {
+    "en": "Spotlight (Yellow)"
+  },
+  "block.cobblesafari.union_room_spotlight_blue": {
+    "en": "Spotlight (Blue)"
+  },
+  "block.cobblesafari.union_room_spotlight_red": {
+    "en": "Spotlight (Red)"
+  },
+  "block.cobblesafari.balm_dispenser": {
+    "en": "Balm Dispenser"
+  },
+  "block.cobblesafari.balm_dispenser_distortion": {
+    "en": "Distorted Balm Dispenser"
+  },
+  "block.cobblesafari.emptyphone": {
+    "en": "Empty Phone"
+  },
+  "block.cobblesafari.union_room_exit_teleporter": {
+    "en": "Union Room Exit Teleporter"
+  },
+  "block.cobblesafari.distortion_stone_bricks_slab": {
+    "en": "Distortion Stone Brick Slab"
+  },
+  "block.cobblesafari.distortion_stone_bricks_cracked": {
+    "en": "Cracked Distortion Stone Bricks"
+  },
+  "block.cobblesafari.underground_polished_hardstone": {
+    "en": "Polished Underground Hardstone"
+  },
+  "block.cobblesafari.underground_stonebricks": {
+    "en": "Underground Stone Bricks"
+  },
+  "block.cobblesafari.underground_cracked_stonebricks": {
+    "en": "Cracked Underground Stone Bricks"
+  },
+  "block.cobblesafari.csboss_trigger": {
+    "en": "Arena Altar"
+  },
+  "block.cobblesafari.kalos_floor": {
+    "en": "Kalosian Concrete"
+  },
+  "block.cobblesafari.kalos_floor_plain": {
+    "en": "Kalosian Plain Concrete"
+  },
+  "block.cobblesafari.kalos_wall": {
+    "en": "Kalosian Wall"
+  },
+  "block.cobblesafari.kalos_wall_plain": {
+    "en": "Kalosian Plain Wall"
+  },
+  "block.cobblesafari.kalos_wall_bottom": {
+    "en": "Kalosian Ornate Wall"
+  },
+  "block.cobblesafari.kalos_wall_bottom_grate": {
+    "en": "Kalosian Ornate Wall with Grate"
+  },
+  "block.cobblesafari.kalos_wall_bricks": {
+    "en": "Kalosian Brick Wall"
+  },
+  "block.cobblesafari.kalos_champfer": {
+    "en": "Kalosian Chamfer"
+  },
+  "block.cobblesafari.kalos_window_topper": {
+    "en": "Kalosian Door Window"
+  },
+  "block.cobblesafari.kalos_road": {
+    "en": "Kalosian Paved Road"
+  },
+  "block.cobblesafari.kalos_road_plain": {
+    "en": "Kalosian Plain Road"
+  },
+  "block.cobblesafari.kalos_canopy_stairs": {
+    "en": "Kalosian Canopy"
+  },
+  "block.cobblesafari.kalos_brick_stairs": {
+    "en": "Kalosian Brick Stairs"
+  },
+  "block.cobblesafari.kalos_floor_stairs": {
+    "en": "Kalosian Concrete Stairs"
+  },
+  "block.cobblesafari.kalos_floor_plain_stairs": {
+    "en": "Kalosian Plain Concrete Stairs"
+  },
+  "block.cobblesafari.kalos_road_stairs": {
+    "en": "Kalosian Paved Road Stairs"
+  },
+  "block.cobblesafari.kalos_road_plain_stairs": {
+    "en": "Kalosian Plain Road Stairs"
+  },
+  "block.cobblesafari.kalos_canopy_slab": {
+    "en": "Kalosian Canopy"
+  },
+  "block.cobblesafari.kalos_floor_slab": {
+    "en": "Kalosian Concrete Slab"
+  },
+  "block.cobblesafari.kalos_floor_plain_slab": {
+    "en": "Kalosian Plain Concrete Slab"
+  },
+  "block.cobblesafari.kalos_road_slab": {
+    "en": "Kalosian Paved Road Slab"
+  },
+  "block.cobblesafari.kalos_road_plain_slab": {
+    "en": "Kalosian Plain Road Slab"
+  },
+  "block.cobblesafari.kalos_window": {
+    "en": "Kalosian Window"
+  },
+  "block.cobblesafari.kalos_brick_window": {
+    "en": "Kalosian Brick Window"
+  },
+  "block.cobblesafari.kalos_brick2_window": {
+    "en": "Kalosian Brick Window"
+  },
+  "block.cobblesafari.kalos_plain_window": {
+    "en": "Kalosian Plain Window"
+  },
+  "block.cobblesafari.hyperspace_pillar_1": {
+    "en": "Kalosian Column"
+  },
+  "block.cobblesafari.hyperspace_pillar_2": {
+    "en": "Kalosian Column"
+  },
+  "block.cobblesafari.kalos_pillar_1": {
+    "en": "Kalosian Column"
+  },
+  "block.cobblesafari.kalos_pillar_2": {
+    "en": "Kalosian Column"
+  },
+  "block.cobblesafari.hyperspace_window": {
+    "en": "Kalosian Window"
+  },
+  "block.cobblesafari.hyperspace_brick_window": {
+    "en": "Kalosian Brick Window"
+  },
+  "block.cobblesafari.hyperspace_brick2_window": {
+    "en": "Kalosian Brick Window"
+  },
+  "block.cobblesafari.hyperspace_plain_window": {
+    "en": "Kalosian Plain Window"
+  },
+  "block.cobblesafari.kalos_window_trans": {
+    "en": "Transparent Kalosian Window"
+  },
+  "block.cobblesafari.kalos_brick_window_trans": {
+    "en": "Transparent Kalosian Brick Window"
+  },
+  "block.cobblesafari.kalos_brick2_window_trans": {
+    "en": "Transparent Kalosian Brick Window"
+  },
+  "block.cobblesafari.kalos_plain_window_trans": {
+    "en": "Transparent Kalosian Plain Window"
+  },
+  "block.cobblesafari.kalos_canopy_stairs_trans": {
+    "en": "Transparent Kalosian Canopy"
+  },
+  "block.cobblesafari.kalos_canopy_slab_trans": {
+    "en": "Transparent Kalosian Canopy"
+  },
+  "block.cobblesafari.kalos_window_topper_trans": {
+    "en": "Transparent Kalosian Door Window"
+  },
+  "block.cobblesafari.kalos_manhole": {
+    "en": "Kalosian Manhole Cover"
+  },
+  "block.cobblesafari.belltower_bridge": {
+    "en": "Suspension Bridge"
+  },
+  "block.cobblesafari.red_maple_leaves": {
+    "en": "Red Maple Leaves"
+  },
+  "block.cobblesafari.orange_maple_leaves": {
+    "en": "Orange Maple Leaves"
+  },
+  "block.cobblesafari.yellow_maple_leaves": {
+    "en": "Yellow Maple Leaves"
+  },
+  "block.cobblesafari.red_maple_sapling": {
+    "en": "Red Maple Sapling"
+  },
+  "block.cobblesafari.orange_maple_sapling": {
+    "en": "Orange Maple Sapling"
+  },
+  "block.cobblesafari.yellow_maple_sapling": {
+    "en": "Yellow Maple Sapling"
+  },
+  "block.cobblesafari.red_maple_leaves_pile": {
+    "en": "Red Maple Leaf Pile"
+  },
+  "block.cobblesafari.orange_maple_leaves_pile": {
+    "en": "Orange Maple Leaf Pile"
+  },
+  "block.cobblesafari.yellow_maple_leaves_pile": {
+    "en": "Yellow Maple Leaf Pile"
+  },
+  "block.cobblesafari.ultraspace_sand": {
+    "en": "Strange Sand"
+  },
+  "block.cobblesafari.ultraspace_sand_path": {
+    "en": "Strange Sand Path"
+  },
+  "block.cobblesafari.ultraspace_sand_pattern": {
+    "en": "Strange Patterned Sand"
+  },
+  "block.cobblesafari.ultraspace_sandstone": {
+    "en": "Strange Sandstone"
+  },
+  "block.cobblesafari.ultraspace_sand_crystalized": {
+    "en": "Strange Crystallized Sand"
+  },
+  "block.cobblesafari.ultraspace_crystal": {
+    "en": "Strange Crystal Shard"
+  },
+  "block.cobblesafari.ultraspace_crystal_block": {
+    "en": "Strange Crystal Block"
+  },
+  "block.cobblesafari.ultraspace_deepstone": {
+    "en": "Strange Deep Stone"
+  },
+  "block.cobblesafari.ultraspace_deepeststone": {
+    "en": "Strange Deep Stone"
+  },
+  "block.cobblesafari.ultraspace_bulb": {
+    "en": "Strange Bulb"
+  },
+  "block.cobblesafari.ultraspace_stem": {
+    "en": "Strange Stems"
+  },
+  "block.cobblesafari.ultraspace_stalagmite": {
+    "en": "Strange Deep Stalagmite"
+  },
+  "block.cobblesafari.ultraspace_flesh": {
+    "en": "Strange Flesh"
+  },
+  "block.cobblesafari.ultraspace_bush": {
+    "en": "Strange Bush"
+  },
+  "block.cobblesafari.ultraspace_leaves": {
+    "en": "Strange Leaves"
+  },
+  "block.cobblesafari.ultraspace_bonsai_stem": {
+    "en": "Strange Bonsai Stem"
+  },
+  "block.cobblesafari.ultraspace_bonsai": {
+    "en": "Strange Bonsai"
+  },
+  "block.cobblesafari.ultraspace_cable": {
+    "en": "Strange Cable"
+  },
+  "block.cobblesafari.ultraspace_cable_strap": {
+    "en": "Strange Cable Strap"
+  },
+  "block.cobblesafari.ultraspace_cable_zip": {
+    "en": "Strange Cable Zip"
+  },
+  "block.cobblesafari.ultraspace_cable_stairs": {
+    "en": "Strange Bent Cable"
+  },
+  "block.cobblesafari.ultraspace_vines": {
+    "en": "Strange Vines"
+  },
+  "block.cobblesafari.ultraspace_vines_block": {
+    "en": "Strange Vines Block"
+  },
+  "block.cobblesafari.megapolis_light": {
+    "en": "Megalopolis Light Spot"
+  },
+  "block.cobblesafari.megapolis_stairs": {
+    "en": "Megalopolis Stairs"
+  },
+  "block.cobblesafari.hyperspace_handrail": {
+    "en": "Kalosian Handrail"
+  },
+  "block.cobblesafari.hyperspace_fence": {
+    "en": "Kalosian Fence Wall"
+  },
+  "block.cobblesafari.hyperspace_bench": {
+    "en": "Kalosian Bench"
+  },
+  "block.cobblesafari.hyperspace_pottedplant": {
+    "en": "Kalosian Potted Plant"
+  },
+  "block.cobblesafari.hyperspace_tile": {
+    "en": "Kalosian Roof Tile"
+  },
+  "block.cobblesafari.hyperspace_tile_stairs": {
+    "en": "Kalosian Roof Tile Stairs"
+  },
+  "block.cobblesafari.hyperspace_tile_slab": {
+    "en": "Kalosian Roof Tile Slab"
+  },
+  "block.cobblesafari.hyperspace_floor_ridge": {
+    "en": "Kalosian Concrete Ridge"
+  },
+  "block.cobblesafari.hyperspace_wall_ridge": {
+    "en": "Kalosian Wall Ridge"
+  },
+  "block.cobblesafari.hyperspace_wall_plain_ridge": {
+    "en": "Kalosian Plain Wall Ridge"
+  },
+  "block.cobblesafari.hyperspace_wall_bricks_ridge": {
+    "en": "Kalosian Brick Wall Ridge"
+  },
+  "block.cobblesafari.hyperspace_wall_bottom_ridge": {
+    "en": "Kalosian Ornate Wall Ridge"
+  },
+  "block.cobblesafari.hyperspace_canopy_ridge": {
+    "en": "Kalosian Canopy Ridge"
+  },
+  "block.cobblesafari.hyperspace_tile_ridge": {
+    "en": "Kalosian Roof Tile Ridge"
+  },
+  "block.cobblesafari.hyperspace_road_covering": {
+    "en": "Kalosian Paved Road Covering"
+  },
+  "block.cobblesafari.hyperspace_wall_covering": {
+    "en": "Kalosian Wall Covering"
+  },
+  "block.cobblesafari.hyperspace_wall_bricks_covering": {
+    "en": "Kalosian Brick Wall Covering"
+  },
+  "block.cobblesafari.hyperspace_floor_covering": {
+    "en": "Kalosian Concrete Covering"
+  },
+  "block.cobblesafari.hyperspace_floor_plain_covering": {
+    "en": "Kalosian Plain Concrete Covering"
+  },
+  "block.cobblesafari.hyperspace_tile_covering": {
+    "en": "Kalosian Roof Tile Covering"
+  },
+  "block.cobblesafari.hyperspace_slab_roof": {
+    "en": "Kalosian Slab Roof"
+  },
+  "block.cobblesafari.kalos_tile": {
+    "en": "Kalosian Roof Tile"
+  },
+  "block.cobblesafari.kalos_tile_stairs": {
+    "en": "Kalosian Roof Tile Stairs"
+  },
+  "block.cobblesafari.kalos_tile_slab": {
+    "en": "Kalosian Roof Tile Slab"
+  },
+  "block.cobblesafari.kalos_floor_ridge": {
+    "en": "Kalosian Concrete Ridge"
+  },
+  "block.cobblesafari.kalos_wall_ridge": {
+    "en": "Kalosian Wall Ridge"
+  },
+  "block.cobblesafari.kalos_wall_plain_ridge": {
+    "en": "Kalosian Plain Wall Ridge"
+  },
+  "block.cobblesafari.kalos_wall_bricks_ridge": {
+    "en": "Kalosian Brick Wall Ridge"
+  },
+  "block.cobblesafari.kalos_wall_bottom_ridge": {
+    "en": "Kalosian Ornate Wall Ridge"
+  },
+  "block.cobblesafari.kalos_canopy_ridge": {
+    "en": "Kalosian Canopy Ridge"
+  },
+  "block.cobblesafari.kalos_tile_ridge": {
+    "en": "Kalosian Roof Tile Ridge"
+  },
+  "block.cobblesafari.kalos_road_covering": {
+    "en": "Kalosian Paved Road Covering"
+  },
+  "block.cobblesafari.kalos_wall_covering": {
+    "en": "Kalosian Wall Covering"
+  },
+  "block.cobblesafari.kalos_wall_bricks_covering": {
+    "en": "Kalosian Brick Wall Covering"
+  },
+  "block.cobblesafari.kalos_floor_covering": {
+    "en": "Kalosian Concrete Covering"
+  },
+  "block.cobblesafari.kalos_floor_plain_covering": {
+    "en": "Kalosian Plain Concrete Covering"
+  },
+  "block.cobblesafari.kalos_tile_covering": {
+    "en": "Kalosian Roof Tile Covering"
+  },
+  "block.cobblesafari.kalos_slab_roof": {
+    "en": "Kalosian Slab Roof"
+  },
+  "block.cobblesafari.hyperspace_chimney": {
+    "en": "Kalosian Chimney"
+  },
+  "block.cobblesafari.kalos_chimney": {
+    "en": "Kalosian Chimney"
+  },
+  "block.cobblesafari.hyperspace_wall_bricks_wall": {
+    "en": "Kalosian Brick Low Wall"
+  },
+  "block.cobblesafari.hyperspace_wall_bottom_wall": {
+    "en": "Kalosian Ornate Low Wall"
+  },
+  "block.cobblesafari.kalos_wall_bricks_wall": {
+    "en": "Kalosian Brick Low Wall"
+  },
+  "block.cobblesafari.kalos_wall_bottom_wall": {
+    "en": "Kalosian Ornate Low Wall"
+  },
+  "block.cobblesafari.hyperspace_planter": {
+    "en": "Kalosian Planter"
+  },
+  "block.cobblesafari.kalos_planter": {
+    "en": "Kalosian Planter"
+  },
+  "block.cobblesafari.hyperspace_fountain": {
+    "en": "Kalosian Fountain"
+  },
+  "block.cobblesafari.obstacle_boulder": {
+    "en": "Boulder"
+  },
+  "block.cobblesafari.obstacle_brambles": {
+    "en": "Brambles"
+  },
+  "block.cobblesafari.obstacle_sludge": {
+    "en": "Sludge Pile"
+  },
+  "block.cobblesafari.obstacle_shardcluster": {
+    "en": "Shard Cluster"
+  },
+  "block.cobblesafari.mega_shard_block": {
+    "en": "Mega Shard Block"
+  },
+  "block.cobblesafari.kalos_fountain": {
+    "en": "Kalosian Fountain"
+  },
+  "block.cobblesafari.hyperspace_posters": {
+    "en": "Kalosian Posters"
+  },
+  "block.cobblesafari.hyperspace_bush_cube": {
+    "en": "Eerie Cube Bush"
+  },
+  "block.cobblesafari.hyperspace_bush_cone": {
+    "en": "Eerie Cone Bush"
+  },
+  "block.cobblesafari.megapolis_barricade": {
+    "en": "Megalopolis Barricade"
+  },
+  "block.cobblesafari.megapolis_wall": {
+    "en": "Megalopolis Wall"
+  },
+  "block.cobblesafari.megapolis_wall_large": {
+    "en": "Megalopolis Wall Large"
+  },
+  "block.cobblesafari.megapolis_beam": {
+    "en": "Megalopolis Beams"
+  },
+  "block.cobblesafari.megapolis_orned_wall": {
+    "en": "Megalopolis Ornate Wall"
+  },
+  "block.cobblesafari.megapolis_block": {
+    "en": "Megalopolis Block"
+  },
+  "block.cobblesafari.megapolis_lamp": {
+    "en": "Megalopolis Light"
+  },
+  "block.cobblesafari.megapolis_road": {
+    "en": "Megalopolis Road"
+  },
+  "block.cobblesafari.megapolis_road_pattern": {
+    "en": "Megalopolis Patterned Road"
+  },
+  "block.cobblesafari.megapolis_door": {
+    "en": "Megalopolis Door"
+  },
+  "block.cobblesafari.megapolis_door_alt": {
+    "en": "Megalopolis Door"
+  },
+  "block.cobblesafari.lightningspot": {
+    "en": "Lightning Spot"
+  },
+  "block.cobblesafari.haunted_monitor": {
+    "en": "Haunted Data Monitor"
+  },
+  "block.cobblesafari.ultrawarpdive_positive": {
+    "en": "Ultra Warp Booster"
+  },
+  "block.cobblesafari.ultrawarpdive_negative": {
+    "en": "Ultra Warp Hazard"
+  },
+  "block.cobblesafari.ultrawarpdive_rocks": {
+    "en": "Ultra Warp Rocks"
+  },
+  "block.cobblesafari.ultra_entrance_portal": {
+    "en": "Ultra Wormhole"
+  },
+  "block.cobblesafari.ultra_wormhole": {
+    "en": "Ultra Wormhole Exit"
+  },
+  "block.cobblesafari.ultra_spawn_anchor": {
+    "en": "Ultra Space Spawn Anchor"
+  },
+  "block.cobblesafari.buzzwole_plant": {
+    "en": "Beefy Plant"
+  },
   "block.cobblesafari.buzzwole_plant.young": {
     "en": "Beefy Seed"
   },
+  "block.cobblesafari.buzzwole_plant_grown": {
+    "en": "Beefy Plant"
+  },
+  "block.cobblesafari.pheromosa_plant": {
+    "en": "Beauty Plant"
+  },
   "block.cobblesafari.pheromosa_plant.young": {
     "en": "Beauty Seed"
+  },
+  "block.cobblesafari.pheromosa_plant_grown": {
+    "en": "Beauty Plant"
   },
   "entity.cobblesafari.attack_bell": {
     "en": "Tower Bell"
@@ -152,6 +1430,21 @@
   "entity.cobblesafari.thrown_red_chain": {
     "en": "Red Chain"
   },
+  "subtitles.cobblesafari.block.bell_chime": {
+    "en": "Bell chimes"
+  },
+  "subtitles.cobblesafari.item.rainbow_feather_revive": {
+    "en": "Rainbow Feather revives"
+  },
+  "subtitles.cobblesafari.safari.flee": {
+    "en": "Pokemon flees..."
+  },
+  "subtitles.cobblesafari.safari.spray": {
+    "en": "Spray hisses"
+  },
+  "subtitles.cobblesafari.giratina.trade": {
+    "en": "Giratina screams"
+  },
   "item.cobblesafari.lost_item.rubbles": {
     "en": "Lost Item - Rubbles"
   },
@@ -166,6 +1459,324 @@
   },
   "item.cobblesafari.lost_item.shine": {
     "en": "Lost Item - Shine"
+  },
+  "item.cobblesafari.lost_item_template": {
+    "en": "Lost Item Template"
+  },
+  "item.cobblesafari.hyperspace_boat": {
+    "en": "Eerie Boat"
+  },
+  "item.cobblesafari.hyperspace_chest_boat": {
+    "en": "Eerie Boat with Chest"
+  },
+  "item.cobblesafari.tinkhammer": {
+    "en": "Tinkhammer"
+  },
+  "item.cobblesafari.tinkagear": {
+    "en": "Tinkagear"
+  },
+  "item.cobblesafari.wildegg": {
+    "en": "Wild Egg"
+  },
+  "item.cobblesafari.wildegg_bug": {
+    "en": "Bug Wild Egg"
+  },
+  "item.cobblesafari.wildegg_dark": {
+    "en": "Dark Wild Egg"
+  },
+  "item.cobblesafari.wildegg_dragon": {
+    "en": "Dragon Wild Egg"
+  },
+  "item.cobblesafari.wildegg_electric": {
+    "en": "Electric Wild Egg"
+  },
+  "item.cobblesafari.wildegg_fairy": {
+    "en": "Fairy Wild Egg"
+  },
+  "item.cobblesafari.wildegg_fighting": {
+    "en": "Fighting Wild Egg"
+  },
+  "item.cobblesafari.wildegg_fire": {
+    "en": "Fire Wild Egg"
+  },
+  "item.cobblesafari.wildegg_flying": {
+    "en": "Flying Wild Egg"
+  },
+  "item.cobblesafari.wildegg_ghost": {
+    "en": "Ghost Wild Egg"
+  },
+  "item.cobblesafari.wildegg_grass": {
+    "en": "Grass Wild Egg"
+  },
+  "item.cobblesafari.wildegg_ground": {
+    "en": "Ground Wild Egg"
+  },
+  "item.cobblesafari.wildegg_ice": {
+    "en": "Ice Wild Egg"
+  },
+  "item.cobblesafari.wildegg_normal": {
+    "en": "Normal Wild Egg"
+  },
+  "item.cobblesafari.wildegg_poison": {
+    "en": "Poison Wild Egg"
+  },
+  "item.cobblesafari.wildegg_psychic": {
+    "en": "Psychic Wild Egg"
+  },
+  "item.cobblesafari.wildegg_rock": {
+    "en": "Rock Wild Egg"
+  },
+  "item.cobblesafari.wildegg_steel": {
+    "en": "Steel Wild Egg"
+  },
+  "item.cobblesafari.wildegg_water": {
+    "en": "Water Wild Egg"
+  },
+  "item.cobblesafari.auroradial": {
+    "en": "Aurora Dial"
+  },
+  "item.cobblesafari.blooddial": {
+    "en": "Blood Dial"
+  },
+  "item.cobblesafari.bluedial": {
+    "en": "Blue Dial"
+  },
+  "item.cobblesafari.harvestdial": {
+    "en": "Harvest Dial"
+  },
+  "item.cobblesafari.mooncalendar": {
+    "en": "Moon Calendar"
+  },
+  "item.cobblesafari.pc": {
+    "en": "PC"
+  },
+  "item.cobblesafari.repel": {
+    "en": "Repel"
+  },
+  "item.cobblesafari.legendaryincense": {
+    "en": "Legendary Incense"
+  },
+  "item.cobblesafari.mythicalincense": {
+    "en": "Mythical Incense"
+  },
+  "item.cobblesafari.paradoxincense": {
+    "en": "Paradox Incense"
+  },
+  "item.cobblesafari.shinyincense": {
+    "en": "Shiny Incense"
+  },
+  "item.cobblesafari.greatshinyincense": {
+    "en": "Great Shiny Incense"
+  },
+  "item.cobblesafari.ultrashinyincense": {
+    "en": "Ultra Shiny Incense"
+  },
+  "item.cobblesafari.ultrabeastincense": {
+    "en": "Ultra-Beast Incense"
+  },
+  "item.cobblesafari.perfume_uncommon": {
+    "en": "Uncommon Perfume"
+  },
+  "item.cobblesafari.perfume_rare": {
+    "en": "Rare Perfume"
+  },
+  "item.cobblesafari.perfume_ultrarare": {
+    "en": "Ultra Rare Perfume"
+  },
+  "item.cobblesafari.perfume_gen1": {
+    "en": "Generation I Perfume"
+  },
+  "item.cobblesafari.perfume_gen2": {
+    "en": "Generation II Perfume"
+  },
+  "item.cobblesafari.perfume_gen3": {
+    "en": "Generation III Perfume"
+  },
+  "item.cobblesafari.perfume_gen4": {
+    "en": "Generation IV Perfume"
+  },
+  "item.cobblesafari.perfume_gen5": {
+    "en": "Generation V Perfume"
+  },
+  "item.cobblesafari.perfume_gen6": {
+    "en": "Generation VI Perfume"
+  },
+  "item.cobblesafari.perfume_gen7": {
+    "en": "Generation VII Perfume"
+  },
+  "item.cobblesafari.perfume_gen8": {
+    "en": "Generation VIII Perfume"
+  },
+  "item.cobblesafari.perfume_gen9": {
+    "en": "Generation IX Perfume"
+  },
+  "item.cobblesafari.sphere_blue_s": {
+    "en": "Small Blue Sphere"
+  },
+  "item.cobblesafari.sphere_blue_l": {
+    "en": "Large Blue Sphere"
+  },
+  "item.cobblesafari.sphere_red_s": {
+    "en": "Small Red Sphere"
+  },
+  "item.cobblesafari.sphere_red_l": {
+    "en": "Large Red Sphere"
+  },
+  "item.cobblesafari.sphere_green_s": {
+    "en": "Small Green Sphere"
+  },
+  "item.cobblesafari.sphere_green_l": {
+    "en": "Large Green Sphere"
+  },
+  "item.cobblesafari.sphere_pale_s": {
+    "en": "Small Pale Sphere"
+  },
+  "item.cobblesafari.sphere_pale_l": {
+    "en": "Large Pale Sphere"
+  },
+  "item.cobblesafari.sphere_prism_s": {
+    "en": "Small Prism Sphere"
+  },
+  "item.cobblesafari.sphere_prism_l": {
+    "en": "Large Prism Sphere"
+  },
+  "item.cobblesafari.heartscale": {
+    "en": "Heart Scale"
+  },
+  "item.cobblesafari.starpiece": {
+    "en": "Star Piece"
+  },
+  "item.cobblesafari.fossil_random": {
+    "en": "Random Fossil"
+  },
+  "item.cobblesafari.fossil_perfect": {
+    "en": "Perfect Fossil"
+  },
+  "item.cobblesafari.fossil_iv_max": {
+    "en": "Max IV Fossil"
+  },
+  "item.cobblesafari.fossil_hidden_ability": {
+    "en": "Hidden Ability Fossil"
+  },
+  "item.cobblesafari.fossil_shiny": {
+    "en": "Shiny Fossil"
+  },
+  "item.cobblesafari.underground_flag_regular": {
+    "en": "Flag"
+  },
+  "item.cobblesafari.underground_flag_bronze": {
+    "en": "Bronze Flag"
+  },
+  "item.cobblesafari.underground_flag_silver": {
+    "en": "Silver Flag"
+  },
+  "item.cobblesafari.underground_flag_gold": {
+    "en": "Gold Flag"
+  },
+  "item.cobblesafari.underground_flag_platinum": {
+    "en": "Platinum Flag"
+  },
+  "item.cobblesafari.underground_flag_creative": {
+    "en": "Creative Flag"
+  },
+  "item.cobblesafari.ticket_safari": {
+    "en": "Safari Ticket"
+  },
+  "item.cobblesafari.ticket_dungeon": {
+    "en": "Hoopa Ticket"
+  },
+  "item.cobblesafari.ticket_wondertrade": {
+    "en": "Wonder Trade Ticket"
+  },
+  "item.cobblesafari.ticket_gts": {
+    "en": "GTS Ticket"
+  },
+  "item.cobblesafari.egg_creative": {
+    "en": "Egg-cellent Mix"
+  },
+  "item.cobblesafari.mud_ball": {
+    "en": "Mud Ball"
+  },
+  "item.cobblesafari.bait": {
+    "en": "Bait"
+  },
+  "item.cobblesafari.balm": {
+    "en": "Balm"
+  },
+  "item.cobblesafari.balm_distortion": {
+    "en": "Distorted Balm"
+  },
+  "item.cobblesafari.lucky_mining_helmet": {
+    "en": "Lucky Mining Helmet"
+  },
+  "item.cobblesafari.redchain_random_ball": {
+    "en": "Distorted Red Crystal"
+  },
+  "item.cobblesafari.redchain_random_ev": {
+    "en": "Distorted Red Crystal"
+  },
+  "item.cobblesafari.redchain_random_gender": {
+    "en": "Distorted Red Crystal"
+  },
+  "item.cobblesafari.redchain_random_iv": {
+    "en": "Distorted Red Crystal"
+  },
+  "item.cobblesafari.redchain_random_level": {
+    "en": "Distorted Red Crystal"
+  },
+  "item.cobblesafari.redchain_random_shiny": {
+    "en": "Distorted Red Crystal"
+  },
+  "item.cobblesafari.redchain_fragment": {
+    "en": "Red Chain Fragment"
+  },
+  "item.cobblesafari.hyperberry_enigma": {
+    "en": "Hyper Enigma Berry"
+  },
+  "item.cobblesafari.hyperberry_tamato": {
+    "en": "Hyper Tamato Berry"
+  },
+  "item.cobblesafari.hyperberry_grepa": {
+    "en": "Hyper Grepa Berry"
+  },
+  "item.cobblesafari.hyperberry_hondew": {
+    "en": "Hyper Hondew Berry"
+  },
+  "item.cobblesafari.hyperberry_qualot": {
+    "en": "Hyper Qualot Berry"
+  },
+  "item.cobblesafari.hyperberry_kelpsy": {
+    "en": "Hyper Kelpsy Berry"
+  },
+  "item.cobblesafari.hyperberry_pomeg": {
+    "en": "Hyper Pomeg Berry"
+  },
+  "item.cobblesafari.hyperberry_salac": {
+    "en": "Hyper Salac Berry"
+  },
+  "item.cobblesafari.hyperberry_apicot": {
+    "en": "Hyper Apicot Berry"
+  },
+  "item.cobblesafari.hyperberry_petaya": {
+    "en": "Hyper Petaya Berry"
+  },
+  "item.cobblesafari.hyperberry_ganlon": {
+    "en": "Hyper Ganlon Berry"
+  },
+  "item.cobblesafari.hyperberry_liechi": {
+    "en": "Hyper Liechi Berry"
+  },
+  "item.cobblesafari.hyperberry_starf": {
+    "en": "Hyper Starf Berry"
+  },
+  "item.cobblesafari.hyperberry_lansat": {
+    "en": "Hyper Lansat Berry"
+  },
+  "item.cobblesafari.donut": {
+    "en": "Plain Donut"
+  },
+  "item.cobblesafari.donut_random": {
+    "en": "Surprise Donut"
   },
   "item.cobblesafari.donut.spicy.0": {
     "en": "Curry Donut"
@@ -275,11 +1886,104 @@
   "item.cobblesafari.donut.mix.5": {
     "en": "Rainbow Donut 5★"
   },
+  "item.cobblesafari.butter_luminosian": {
+    "en": "Luminosian Butter"
+  },
+  "item.cobblesafari.butter_great": {
+    "en": "Great Butter"
+  },
+  "item.cobblesafari.butter_amazing": {
+    "en": "Amazing Butter"
+  },
+  "item.cobblesafari.butter_supreme": {
+    "en": "Supreme Butter"
+  },
+  "item.cobblesafari.butter_hyperspace": {
+    "en": "Hyperspace Butter"
+  },
+  "item.cobblesafari.donut_mix": {
+    "en": "Donut Mix"
+  },
+  "item.cobblesafari.donut_dungeon_portal": {
+    "en": "Mystery Dungeon Donut"
+  },
+  "item.cobblesafari.donut_dungeon_paris": {
+    "en": "Colorful Dew Donut"
+  },
+  "item.cobblesafari.donut_dungeon_distortion": {
+    "en": "In-between Delight Donut"
+  },
+  "item.cobblesafari.donut_dungeon_underground": {
+    "en": "Sugary Abyss Donut"
+  },
+  "item.cobblesafari.ingredient_dungeon_portal": {
+    "en": "Extra-Powder"
+  },
+  "item.cobblesafari.ingredient_dungeon_paris": {
+    "en": "Luminosian Hyperglaze"
+  },
+  "item.cobblesafari.megashard": {
+    "en": "Mega Shard"
+  },
+  "item.cobblesafari.ingredient_dungeon_distortion": {
+    "en": "Distorted Pansy"
+  },
+  "item.cobblesafari.ingredient_dungeon_underground": {
+    "en": "Sinnoh Rock Candy"
+  },
+  "item.cobblesafari.red_chain": {
+    "en": "Red Chain"
+  },
+  "item.cobblesafari.red_chain_core": {
+    "en": "Red Chain Core"
+  },
+  "item.cobblesafari.rainbow_feather": {
+    "en": "Rainbow Feather"
+  },
+  "item.cobblesafari.hooh_ashes": {
+    "en": "Phoenix Ashes"
+  },
+  "item.cobblesafari.rotomphone": {
+    "en": "Rotom Phone"
+  },
+  "item.cobblesafari.portal_spawner": {
+    "en": "Portal Spawner"
+  },
+  "item.cobblesafari.emptyearpiece": {
+    "en": "Empty Earpiece"
+  },
+  "item.cobblesafari.rotom_earpiece": {
+    "en": "Rotom Earpiece"
+  },
+  "item.cobblesafari.rotom_app_unlock_gts": {
+    "en": "App Disc: Global Trade Station"
+  },
+  "item.cobblesafari.rotom_app_unlock_wonder": {
+    "en": "App Disc: Wonder Trade"
+  },
+  "item.cobblesafari.rotom_app_unlock_union": {
+    "en": "App Disc: Union Room"
+  },
+  "item.cobblesafari.rotom_app_unlock_skin": {
+    "en": "App Disc: Skins"
+  },
+  "item.cobblesafari.rotom_app_unlock_settings": {
+    "en": "App Disc: Settings"
+  },
+  "item.cobblesafari.rotom_app_unlock_all": {
+    "en": "App Disc: Complete Pack"
+  },
+  "item.cobblesafari.rotom_skin_unlock_all": {
+    "en": "Skin Disc: Complete Pack"
+  },
   "item.cobblesafari.rotom_app_unlock.success": {
     "en": "App unlocked!"
   },
   "item.cobblesafari.rotom_app_unlock.already": {
     "en": "Nothing new to unlock."
+  },
+  "item.cobblesafari.rotom_skin_unlock": {
+    "en": "Skin Disc"
   },
   "item.cobblesafari.rotom_skin_unlock.targeted": {
     "en": "Skin Disc: %s"
@@ -289,6 +1993,75 @@
   },
   "item.cobblesafari.rotom_skin_unlock.already": {
     "en": "Nothing new to unlock."
+  },
+  "item.cobblesafari.poipole_arrow": {
+    "en": "Needle Dart"
+  },
+  "item.cobblesafari.blacephalon_bomb": {
+    "en": "Harlequin Bomb"
+  },
+  "item.cobblesafari.xurkitree_bomb": {
+    "en": "Static Heap"
+  },
+  "item.cobblesafari.celesteela_canon": {
+    "en": "Stellar Canon"
+  },
+  "item.cobblesafari.kartana_canon": {
+    "en": "Origami Carrier"
+  },
+  "item.cobblesafari.stakataka_shield": {
+    "en": "Stacked Shield"
+  },
+  "item.cobblesafari.nihilego_hat": {
+    "en": "Nihilhat"
+  },
+  "item.cobblesafari.recon_armor_helmet": {
+    "en": "Ultra Recon Helmet"
+  },
+  "item.cobblesafari.recon_armor_chestplate": {
+    "en": "Ultra Recon Chestplate"
+  },
+  "item.cobblesafari.recon_armor_leggings": {
+    "en": "Ultra Recon Leggings"
+  },
+  "item.cobblesafari.recon_armor_boots": {
+    "en": "Ultra Recon Boots"
+  },
+  "item.cobblesafari.gluton_armor_helmet": {
+    "en": "Glutton Helmet"
+  },
+  "item.cobblesafari.gluton_armor_chestplate": {
+    "en": "Glutton Chestplate"
+  },
+  "item.cobblesafari.gluton_armor_leggings": {
+    "en": "Glutton Leggings"
+  },
+  "item.cobblesafari.gluton_armor_boots": {
+    "en": "Glutton Boots"
+  },
+  "item.cobblesafari.buzzwole_seeds": {
+    "en": "Beefy Seed"
+  },
+  "item.cobblesafari.buzzwole_fruit": {
+    "en": "Beefy Fruit"
+  },
+  "item.cobblesafari.pheromosa_seeds": {
+    "en": "Beauty Seed"
+  },
+  "item.cobblesafari.pheromosa_fruit": {
+    "en": "Beauty Fruit"
+  },
+  "item.cobblesafari.ingredient_dungeon_jump": {
+    "en": "Burning Flour"
+  },
+  "item.cobblesafari.ingredient_dungeon_ultraspace": {
+    "en": "Sugar Prism"
+  },
+  "item.cobblesafari.donut_dungeon_jump": {
+    "en": "Ash Cake Donut"
+  },
+  "item.cobblesafari.donut_dungeon_ultraspace": {
+    "en": "Prismatic Donut"
   },
   "accessories.slot.rotomphone_slot": {
     "en": "Rotom Phone"
@@ -1967,8 +3740,1895 @@
   "cobblesafari.item.ticket_gts.at_max": {
     "en": "You already have the maximum of %s simultaneous offers - the ticket was not used."
   },
+  "effect.cobblesafari.shiny_boost": {
+    "en": "Shiny Boost"
+  },
+  "effect.cobblesafari.great_shiny_boost": {
+    "en": "Super Shiny Boost"
+  },
+  "effect.cobblesafari.ultra_shiny_boost": {
+    "en": "Ultra Shiny Boost"
+  },
+  "effect.cobblesafari.uncommon_boost": {
+    "en": "Uncommon Boost"
+  },
+  "effect.cobblesafari.rare_boost": {
+    "en": "Rare Boost"
+  },
+  "effect.cobblesafari.ultra_rare_boost": {
+    "en": "Ultra Rare Boost"
+  },
+  "effect.cobblesafari.repel": {
+    "en": "Repel"
+  },
+  "effect.cobblesafari.ultra_beast_boost": {
+    "en": "Ultra Beast Boost"
+  },
+  "effect.cobblesafari.paradox_boost": {
+    "en": "Paradox Boost"
+  },
+  "effect.cobblesafari.legendary_boost": {
+    "en": "Legendary Boost"
+  },
+  "effect.cobblesafari.mythical_boost": {
+    "en": "Mythical Boost"
+  },
+  "effect.cobblesafari.alpha_1": {
+    "en": "Alpha Power (Lv. 1)"
+  },
+  "effect.cobblesafari.alpha_2": {
+    "en": "Alpha Power (Lv. 2)"
+  },
+  "effect.cobblesafari.alpha_3": {
+    "en": "Alpha Power (Lv. 3)"
+  },
+  "effect.cobblesafari.friendship_1": {
+    "en": "Friendship Power (Lv. 1)"
+  },
+  "effect.cobblesafari.friendship_2": {
+    "en": "Friendship Power (Lv. 2)"
+  },
+  "effect.cobblesafari.friendship_3": {
+    "en": "Friendship Power (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_normal_1": {
+    "en": "Hidden Ability Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_normal_2": {
+    "en": "Hidden Ability Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_normal_3": {
+    "en": "Hidden Ability Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_fire_1": {
+    "en": "Hidden Ability Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_fire_2": {
+    "en": "Hidden Ability Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_fire_3": {
+    "en": "Hidden Ability Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_water_1": {
+    "en": "Hidden Ability Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_water_2": {
+    "en": "Hidden Ability Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_water_3": {
+    "en": "Hidden Ability Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_grass_1": {
+    "en": "Hidden Ability Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_grass_2": {
+    "en": "Hidden Ability Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_grass_3": {
+    "en": "Hidden Ability Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_electric_1": {
+    "en": "Hidden Ability Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_electric_2": {
+    "en": "Hidden Ability Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_electric_3": {
+    "en": "Hidden Ability Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_ice_1": {
+    "en": "Hidden Ability Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_ice_2": {
+    "en": "Hidden Ability Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_ice_3": {
+    "en": "Hidden Ability Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_fighting_1": {
+    "en": "Hidden Ability Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_fighting_2": {
+    "en": "Hidden Ability Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_fighting_3": {
+    "en": "Hidden Ability Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_poison_1": {
+    "en": "Hidden Ability Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_poison_2": {
+    "en": "Hidden Ability Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_poison_3": {
+    "en": "Hidden Ability Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_ground_1": {
+    "en": "Hidden Ability Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_ground_2": {
+    "en": "Hidden Ability Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_ground_3": {
+    "en": "Hidden Ability Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_flying_1": {
+    "en": "Hidden Ability Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_flying_2": {
+    "en": "Hidden Ability Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_flying_3": {
+    "en": "Hidden Ability Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_psychic_1": {
+    "en": "Hidden Ability Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_psychic_2": {
+    "en": "Hidden Ability Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_psychic_3": {
+    "en": "Hidden Ability Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_bug_1": {
+    "en": "Hidden Ability Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_bug_2": {
+    "en": "Hidden Ability Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_bug_3": {
+    "en": "Hidden Ability Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_rock_1": {
+    "en": "Hidden Ability Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_rock_2": {
+    "en": "Hidden Ability Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_rock_3": {
+    "en": "Hidden Ability Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_ghost_1": {
+    "en": "Hidden Ability Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_ghost_2": {
+    "en": "Hidden Ability Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_ghost_3": {
+    "en": "Hidden Ability Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_dragon_1": {
+    "en": "Hidden Ability Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_dragon_2": {
+    "en": "Hidden Ability Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_dragon_3": {
+    "en": "Hidden Ability Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_dark_1": {
+    "en": "Hidden Ability Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_dark_2": {
+    "en": "Hidden Ability Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_dark_3": {
+    "en": "Hidden Ability Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_steel_1": {
+    "en": "Hidden Ability Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_steel_2": {
+    "en": "Hidden Ability Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_steel_3": {
+    "en": "Hidden Ability Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_fairy_1": {
+    "en": "Hidden Ability Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_fairy_2": {
+    "en": "Hidden Ability Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_fairy_3": {
+    "en": "Hidden Ability Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.hidden_all_1": {
+    "en": "Hidden Ability Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.hidden_all_2": {
+    "en": "Hidden Ability Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.hidden_all_3": {
+    "en": "Hidden Ability Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_normal_1": {
+    "en": "Atypical Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_normal_2": {
+    "en": "Atypical Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_normal_3": {
+    "en": "Atypical Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_fire_1": {
+    "en": "Atypical Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_fire_2": {
+    "en": "Atypical Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_fire_3": {
+    "en": "Atypical Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_water_1": {
+    "en": "Atypical Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_water_2": {
+    "en": "Atypical Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_water_3": {
+    "en": "Atypical Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_grass_1": {
+    "en": "Atypical Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_grass_2": {
+    "en": "Atypical Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_grass_3": {
+    "en": "Atypical Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_electric_1": {
+    "en": "Atypical Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_electric_2": {
+    "en": "Atypical Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_electric_3": {
+    "en": "Atypical Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_ice_1": {
+    "en": "Atypical Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_ice_2": {
+    "en": "Atypical Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_ice_3": {
+    "en": "Atypical Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_fighting_1": {
+    "en": "Atypical Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_fighting_2": {
+    "en": "Atypical Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_fighting_3": {
+    "en": "Atypical Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_poison_1": {
+    "en": "Atypical Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_poison_2": {
+    "en": "Atypical Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_poison_3": {
+    "en": "Atypical Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_ground_1": {
+    "en": "Atypical Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_ground_2": {
+    "en": "Atypical Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_ground_3": {
+    "en": "Atypical Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_flying_1": {
+    "en": "Atypical Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_flying_2": {
+    "en": "Atypical Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_flying_3": {
+    "en": "Atypical Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_psychic_1": {
+    "en": "Atypical Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_psychic_2": {
+    "en": "Atypical Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_psychic_3": {
+    "en": "Atypical Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_bug_1": {
+    "en": "Atypical Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_bug_2": {
+    "en": "Atypical Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_bug_3": {
+    "en": "Atypical Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_rock_1": {
+    "en": "Atypical Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_rock_2": {
+    "en": "Atypical Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_rock_3": {
+    "en": "Atypical Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_ghost_1": {
+    "en": "Atypical Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_ghost_2": {
+    "en": "Atypical Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_ghost_3": {
+    "en": "Atypical Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_dragon_1": {
+    "en": "Atypical Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_dragon_2": {
+    "en": "Atypical Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_dragon_3": {
+    "en": "Atypical Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_dark_1": {
+    "en": "Atypical Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_dark_2": {
+    "en": "Atypical Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_dark_3": {
+    "en": "Atypical Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_steel_1": {
+    "en": "Atypical Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_steel_2": {
+    "en": "Atypical Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_steel_3": {
+    "en": "Atypical Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_fairy_1": {
+    "en": "Atypical Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_fairy_2": {
+    "en": "Atypical Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_fairy_3": {
+    "en": "Atypical Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.atypical_all_1": {
+    "en": "Atypical Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.atypical_all_2": {
+    "en": "Atypical Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.atypical_all_3": {
+    "en": "Atypical Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_normal_1": {
+    "en": "Sparkling Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_normal_2": {
+    "en": "Sparkling Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_normal_3": {
+    "en": "Sparkling Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_fire_1": {
+    "en": "Sparkling Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_fire_2": {
+    "en": "Sparkling Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_fire_3": {
+    "en": "Sparkling Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_water_1": {
+    "en": "Sparkling Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_water_2": {
+    "en": "Sparkling Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_water_3": {
+    "en": "Sparkling Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_grass_1": {
+    "en": "Sparkling Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_grass_2": {
+    "en": "Sparkling Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_grass_3": {
+    "en": "Sparkling Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_electric_1": {
+    "en": "Sparkling Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_electric_2": {
+    "en": "Sparkling Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_electric_3": {
+    "en": "Sparkling Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_ice_1": {
+    "en": "Sparkling Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_ice_2": {
+    "en": "Sparkling Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_ice_3": {
+    "en": "Sparkling Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_fighting_1": {
+    "en": "Sparkling Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_fighting_2": {
+    "en": "Sparkling Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_fighting_3": {
+    "en": "Sparkling Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_poison_1": {
+    "en": "Sparkling Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_poison_2": {
+    "en": "Sparkling Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_poison_3": {
+    "en": "Sparkling Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_ground_1": {
+    "en": "Sparkling Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_ground_2": {
+    "en": "Sparkling Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_ground_3": {
+    "en": "Sparkling Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_flying_1": {
+    "en": "Sparkling Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_flying_2": {
+    "en": "Sparkling Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_flying_3": {
+    "en": "Sparkling Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_psychic_1": {
+    "en": "Sparkling Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_psychic_2": {
+    "en": "Sparkling Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_psychic_3": {
+    "en": "Sparkling Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_bug_1": {
+    "en": "Sparkling Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_bug_2": {
+    "en": "Sparkling Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_bug_3": {
+    "en": "Sparkling Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_rock_1": {
+    "en": "Sparkling Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_rock_2": {
+    "en": "Sparkling Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_rock_3": {
+    "en": "Sparkling Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_ghost_1": {
+    "en": "Sparkling Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_ghost_2": {
+    "en": "Sparkling Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_ghost_3": {
+    "en": "Sparkling Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_dragon_1": {
+    "en": "Sparkling Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_dragon_2": {
+    "en": "Sparkling Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_dragon_3": {
+    "en": "Sparkling Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_dark_1": {
+    "en": "Sparkling Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_dark_2": {
+    "en": "Sparkling Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_dark_3": {
+    "en": "Sparkling Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_steel_1": {
+    "en": "Sparkling Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_steel_2": {
+    "en": "Sparkling Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_steel_3": {
+    "en": "Sparkling Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_fairy_1": {
+    "en": "Sparkling Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_fairy_2": {
+    "en": "Sparkling Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_fairy_3": {
+    "en": "Sparkling Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.sparkling_all_1": {
+    "en": "Sparkling Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.sparkling_all_2": {
+    "en": "Sparkling Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.sparkling_all_3": {
+    "en": "Sparkling Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_normal_1": {
+    "en": "Catching Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_normal_2": {
+    "en": "Catching Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_normal_3": {
+    "en": "Catching Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_fire_1": {
+    "en": "Catching Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_fire_2": {
+    "en": "Catching Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_fire_3": {
+    "en": "Catching Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_water_1": {
+    "en": "Catching Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_water_2": {
+    "en": "Catching Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_water_3": {
+    "en": "Catching Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_grass_1": {
+    "en": "Catching Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_grass_2": {
+    "en": "Catching Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_grass_3": {
+    "en": "Catching Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_electric_1": {
+    "en": "Catching Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_electric_2": {
+    "en": "Catching Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_electric_3": {
+    "en": "Catching Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_ice_1": {
+    "en": "Catching Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_ice_2": {
+    "en": "Catching Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_ice_3": {
+    "en": "Catching Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_fighting_1": {
+    "en": "Catching Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_fighting_2": {
+    "en": "Catching Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_fighting_3": {
+    "en": "Catching Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_poison_1": {
+    "en": "Catching Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_poison_2": {
+    "en": "Catching Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_poison_3": {
+    "en": "Catching Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_ground_1": {
+    "en": "Catching Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_ground_2": {
+    "en": "Catching Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_ground_3": {
+    "en": "Catching Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_flying_1": {
+    "en": "Catching Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_flying_2": {
+    "en": "Catching Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_flying_3": {
+    "en": "Catching Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_psychic_1": {
+    "en": "Catching Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_psychic_2": {
+    "en": "Catching Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_psychic_3": {
+    "en": "Catching Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_bug_1": {
+    "en": "Catching Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_bug_2": {
+    "en": "Catching Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_bug_3": {
+    "en": "Catching Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_rock_1": {
+    "en": "Catching Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_rock_2": {
+    "en": "Catching Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_rock_3": {
+    "en": "Catching Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_ghost_1": {
+    "en": "Catching Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_ghost_2": {
+    "en": "Catching Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_ghost_3": {
+    "en": "Catching Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_dragon_1": {
+    "en": "Catching Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_dragon_2": {
+    "en": "Catching Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_dragon_3": {
+    "en": "Catching Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_dark_1": {
+    "en": "Catching Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_dark_2": {
+    "en": "Catching Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_dark_3": {
+    "en": "Catching Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_steel_1": {
+    "en": "Catching Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_steel_2": {
+    "en": "Catching Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_steel_3": {
+    "en": "Catching Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_fairy_1": {
+    "en": "Catching Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_fairy_2": {
+    "en": "Catching Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_fairy_3": {
+    "en": "Catching Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.capture_all_1": {
+    "en": "Catching Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.capture_all_2": {
+    "en": "Catching Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.capture_all_3": {
+    "en": "Catching Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_normal_1": {
+    "en": "Encounter Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_normal_2": {
+    "en": "Encounter Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_normal_3": {
+    "en": "Encounter Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_fire_1": {
+    "en": "Encounter Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_fire_2": {
+    "en": "Encounter Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_fire_3": {
+    "en": "Encounter Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_water_1": {
+    "en": "Encounter Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_water_2": {
+    "en": "Encounter Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_water_3": {
+    "en": "Encounter Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_grass_1": {
+    "en": "Encounter Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_grass_2": {
+    "en": "Encounter Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_grass_3": {
+    "en": "Encounter Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_electric_1": {
+    "en": "Encounter Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_electric_2": {
+    "en": "Encounter Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_electric_3": {
+    "en": "Encounter Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_ice_1": {
+    "en": "Encounter Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_ice_2": {
+    "en": "Encounter Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_ice_3": {
+    "en": "Encounter Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_fighting_1": {
+    "en": "Encounter Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_fighting_2": {
+    "en": "Encounter Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_fighting_3": {
+    "en": "Encounter Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_poison_1": {
+    "en": "Encounter Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_poison_2": {
+    "en": "Encounter Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_poison_3": {
+    "en": "Encounter Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_ground_1": {
+    "en": "Encounter Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_ground_2": {
+    "en": "Encounter Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_ground_3": {
+    "en": "Encounter Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_flying_1": {
+    "en": "Encounter Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_flying_2": {
+    "en": "Encounter Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_flying_3": {
+    "en": "Encounter Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_psychic_1": {
+    "en": "Encounter Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_psychic_2": {
+    "en": "Encounter Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_psychic_3": {
+    "en": "Encounter Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_bug_1": {
+    "en": "Encounter Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_bug_2": {
+    "en": "Encounter Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_bug_3": {
+    "en": "Encounter Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_rock_1": {
+    "en": "Encounter Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_rock_2": {
+    "en": "Encounter Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_rock_3": {
+    "en": "Encounter Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_ghost_1": {
+    "en": "Encounter Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_ghost_2": {
+    "en": "Encounter Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_ghost_3": {
+    "en": "Encounter Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_dragon_1": {
+    "en": "Encounter Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_dragon_2": {
+    "en": "Encounter Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_dragon_3": {
+    "en": "Encounter Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_dark_1": {
+    "en": "Encounter Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_dark_2": {
+    "en": "Encounter Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_dark_3": {
+    "en": "Encounter Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_steel_1": {
+    "en": "Encounter Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_steel_2": {
+    "en": "Encounter Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_steel_3": {
+    "en": "Encounter Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_fairy_1": {
+    "en": "Encounter Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_fairy_2": {
+    "en": "Encounter Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_fairy_3": {
+    "en": "Encounter Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.encounter_all_1": {
+    "en": "Encounter Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.encounter_all_2": {
+    "en": "Encounter Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.encounter_all_3": {
+    "en": "Encounter Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_normal_1": {
+    "en": "Salvage Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_normal_2": {
+    "en": "Salvage Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_normal_3": {
+    "en": "Salvage Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_fire_1": {
+    "en": "Salvage Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_fire_2": {
+    "en": "Salvage Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_fire_3": {
+    "en": "Salvage Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_water_1": {
+    "en": "Salvage Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_water_2": {
+    "en": "Salvage Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_water_3": {
+    "en": "Salvage Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_grass_1": {
+    "en": "Salvage Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_grass_2": {
+    "en": "Salvage Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_grass_3": {
+    "en": "Salvage Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_electric_1": {
+    "en": "Salvage Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_electric_2": {
+    "en": "Salvage Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_electric_3": {
+    "en": "Salvage Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_ice_1": {
+    "en": "Salvage Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_ice_2": {
+    "en": "Salvage Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_ice_3": {
+    "en": "Salvage Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_fighting_1": {
+    "en": "Salvage Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_fighting_2": {
+    "en": "Salvage Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_fighting_3": {
+    "en": "Salvage Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_poison_1": {
+    "en": "Salvage Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_poison_2": {
+    "en": "Salvage Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_poison_3": {
+    "en": "Salvage Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_ground_1": {
+    "en": "Salvage Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_ground_2": {
+    "en": "Salvage Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_ground_3": {
+    "en": "Salvage Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_flying_1": {
+    "en": "Salvage Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_flying_2": {
+    "en": "Salvage Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_flying_3": {
+    "en": "Salvage Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_psychic_1": {
+    "en": "Salvage Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_psychic_2": {
+    "en": "Salvage Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_psychic_3": {
+    "en": "Salvage Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_bug_1": {
+    "en": "Salvage Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_bug_2": {
+    "en": "Salvage Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_bug_3": {
+    "en": "Salvage Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_rock_1": {
+    "en": "Salvage Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_rock_2": {
+    "en": "Salvage Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_rock_3": {
+    "en": "Salvage Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_ghost_1": {
+    "en": "Salvage Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_ghost_2": {
+    "en": "Salvage Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_ghost_3": {
+    "en": "Salvage Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_dragon_1": {
+    "en": "Salvage Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_dragon_2": {
+    "en": "Salvage Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_dragon_3": {
+    "en": "Salvage Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_dark_1": {
+    "en": "Salvage Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_dark_2": {
+    "en": "Salvage Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_dark_3": {
+    "en": "Salvage Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_steel_1": {
+    "en": "Salvage Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_steel_2": {
+    "en": "Salvage Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_steel_3": {
+    "en": "Salvage Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_fairy_1": {
+    "en": "Salvage Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_fairy_2": {
+    "en": "Salvage Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_fairy_3": {
+    "en": "Salvage Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.salvage_all_1": {
+    "en": "Salvage Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.salvage_all_2": {
+    "en": "Salvage Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.salvage_all_3": {
+    "en": "Salvage Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.attack_1": {
+    "en": "Attack Power (Lv. 1)"
+  },
+  "effect.cobblesafari.attack_2": {
+    "en": "Attack Power (Lv. 2)"
+  },
+  "effect.cobblesafari.attack_3": {
+    "en": "Attack Power (Lv. 3)"
+  },
+  "effect.cobblesafari.defense_1": {
+    "en": "Defense Power (Lv. 1)"
+  },
+  "effect.cobblesafari.defense_2": {
+    "en": "Defense Power (Lv. 2)"
+  },
+  "effect.cobblesafari.defense_3": {
+    "en": "Defense Power (Lv. 3)"
+  },
+  "effect.cobblesafari.sp_atk_1": {
+    "en": "Sp. Atk Power (Lv. 1)"
+  },
+  "effect.cobblesafari.sp_atk_2": {
+    "en": "Sp. Atk Power (Lv. 2)"
+  },
+  "effect.cobblesafari.sp_atk_3": {
+    "en": "Sp. Atk Power (Lv. 3)"
+  },
+  "effect.cobblesafari.sp_def_1": {
+    "en": "Sp. Def Power (Lv. 1)"
+  },
+  "effect.cobblesafari.sp_def_2": {
+    "en": "Sp. Def Power (Lv. 2)"
+  },
+  "effect.cobblesafari.sp_def_3": {
+    "en": "Sp. Def Power (Lv. 3)"
+  },
+  "effect.cobblesafari.speed_1": {
+    "en": "Speed Power (Lv. 1)"
+  },
+  "effect.cobblesafari.speed_2": {
+    "en": "Speed Power (Lv. 2)"
+  },
+  "effect.cobblesafari.speed_3": {
+    "en": "Speed Power (Lv. 3)"
+  },
+  "effect.cobblesafari.move_normal_1": {
+    "en": "Move Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_normal_2": {
+    "en": "Move Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_normal_3": {
+    "en": "Move Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_fire_1": {
+    "en": "Move Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_fire_2": {
+    "en": "Move Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_fire_3": {
+    "en": "Move Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_water_1": {
+    "en": "Move Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_water_2": {
+    "en": "Move Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_water_3": {
+    "en": "Move Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_grass_1": {
+    "en": "Move Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_grass_2": {
+    "en": "Move Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_grass_3": {
+    "en": "Move Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_electric_1": {
+    "en": "Move Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_electric_2": {
+    "en": "Move Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_electric_3": {
+    "en": "Move Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_ice_1": {
+    "en": "Move Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_ice_2": {
+    "en": "Move Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_ice_3": {
+    "en": "Move Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_fighting_1": {
+    "en": "Move Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_fighting_2": {
+    "en": "Move Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_fighting_3": {
+    "en": "Move Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_poison_1": {
+    "en": "Move Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_poison_2": {
+    "en": "Move Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_poison_3": {
+    "en": "Move Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_ground_1": {
+    "en": "Move Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_ground_2": {
+    "en": "Move Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_ground_3": {
+    "en": "Move Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_flying_1": {
+    "en": "Move Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_flying_2": {
+    "en": "Move Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_flying_3": {
+    "en": "Move Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_psychic_1": {
+    "en": "Move Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_psychic_2": {
+    "en": "Move Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_psychic_3": {
+    "en": "Move Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_bug_1": {
+    "en": "Move Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_bug_2": {
+    "en": "Move Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_bug_3": {
+    "en": "Move Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_rock_1": {
+    "en": "Move Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_rock_2": {
+    "en": "Move Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_rock_3": {
+    "en": "Move Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_ghost_1": {
+    "en": "Move Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_ghost_2": {
+    "en": "Move Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_ghost_3": {
+    "en": "Move Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_dragon_1": {
+    "en": "Move Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_dragon_2": {
+    "en": "Move Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_dragon_3": {
+    "en": "Move Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_dark_1": {
+    "en": "Move Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_dark_2": {
+    "en": "Move Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_dark_3": {
+    "en": "Move Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_steel_1": {
+    "en": "Move Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_steel_2": {
+    "en": "Move Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_steel_3": {
+    "en": "Move Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_fairy_1": {
+    "en": "Move Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_fairy_2": {
+    "en": "Move Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_fairy_3": {
+    "en": "Move Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.move_all_1": {
+    "en": "Move Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.move_all_2": {
+    "en": "Move Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.move_all_3": {
+    "en": "Move Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_normal_1": {
+    "en": "Resistance Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_normal_2": {
+    "en": "Resistance Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_normal_3": {
+    "en": "Resistance Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_fire_1": {
+    "en": "Resistance Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_fire_2": {
+    "en": "Resistance Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_fire_3": {
+    "en": "Resistance Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_water_1": {
+    "en": "Resistance Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_water_2": {
+    "en": "Resistance Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_water_3": {
+    "en": "Resistance Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_grass_1": {
+    "en": "Resistance Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_grass_2": {
+    "en": "Resistance Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_grass_3": {
+    "en": "Resistance Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_electric_1": {
+    "en": "Resistance Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_electric_2": {
+    "en": "Resistance Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_electric_3": {
+    "en": "Resistance Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_ice_1": {
+    "en": "Resistance Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_ice_2": {
+    "en": "Resistance Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_ice_3": {
+    "en": "Resistance Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_fighting_1": {
+    "en": "Resistance Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_fighting_2": {
+    "en": "Resistance Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_fighting_3": {
+    "en": "Resistance Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_poison_1": {
+    "en": "Resistance Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_poison_2": {
+    "en": "Resistance Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_poison_3": {
+    "en": "Resistance Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_ground_1": {
+    "en": "Resistance Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_ground_2": {
+    "en": "Resistance Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_ground_3": {
+    "en": "Resistance Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_flying_1": {
+    "en": "Resistance Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_flying_2": {
+    "en": "Resistance Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_flying_3": {
+    "en": "Resistance Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_psychic_1": {
+    "en": "Resistance Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_psychic_2": {
+    "en": "Resistance Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_psychic_3": {
+    "en": "Resistance Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_bug_1": {
+    "en": "Resistance Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_bug_2": {
+    "en": "Resistance Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_bug_3": {
+    "en": "Resistance Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_rock_1": {
+    "en": "Resistance Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_rock_2": {
+    "en": "Resistance Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_rock_3": {
+    "en": "Resistance Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_ghost_1": {
+    "en": "Resistance Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_ghost_2": {
+    "en": "Resistance Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_ghost_3": {
+    "en": "Resistance Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_dragon_1": {
+    "en": "Resistance Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_dragon_2": {
+    "en": "Resistance Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_dragon_3": {
+    "en": "Resistance Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_dark_1": {
+    "en": "Resistance Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_dark_2": {
+    "en": "Resistance Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_dark_3": {
+    "en": "Resistance Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_steel_1": {
+    "en": "Resistance Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_steel_2": {
+    "en": "Resistance Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_steel_3": {
+    "en": "Resistance Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_fairy_1": {
+    "en": "Resistance Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_fairy_2": {
+    "en": "Resistance Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_fairy_3": {
+    "en": "Resistance Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.resistance_all_1": {
+    "en": "Resistance Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.resistance_all_2": {
+    "en": "Resistance Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.resistance_all_3": {
+    "en": "Resistance Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_normal_1": {
+    "en": "Self-Attack Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_normal_2": {
+    "en": "Self-Attack Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_normal_3": {
+    "en": "Self-Attack Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_fire_1": {
+    "en": "Self-Attack Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_fire_2": {
+    "en": "Self-Attack Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_fire_3": {
+    "en": "Self-Attack Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_water_1": {
+    "en": "Self-Attack Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_water_2": {
+    "en": "Self-Attack Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_water_3": {
+    "en": "Self-Attack Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_grass_1": {
+    "en": "Self-Attack Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_grass_2": {
+    "en": "Self-Attack Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_grass_3": {
+    "en": "Self-Attack Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_electric_1": {
+    "en": "Self-Attack Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_electric_2": {
+    "en": "Self-Attack Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_electric_3": {
+    "en": "Self-Attack Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_ice_1": {
+    "en": "Self-Attack Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_ice_2": {
+    "en": "Self-Attack Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_ice_3": {
+    "en": "Self-Attack Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_fighting_1": {
+    "en": "Self-Attack Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_fighting_2": {
+    "en": "Self-Attack Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_fighting_3": {
+    "en": "Self-Attack Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_poison_1": {
+    "en": "Self-Attack Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_poison_2": {
+    "en": "Self-Attack Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_poison_3": {
+    "en": "Self-Attack Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_ground_1": {
+    "en": "Self-Attack Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_ground_2": {
+    "en": "Self-Attack Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_ground_3": {
+    "en": "Self-Attack Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_flying_1": {
+    "en": "Self-Attack Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_flying_2": {
+    "en": "Self-Attack Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_flying_3": {
+    "en": "Self-Attack Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_psychic_1": {
+    "en": "Self-Attack Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_psychic_2": {
+    "en": "Self-Attack Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_psychic_3": {
+    "en": "Self-Attack Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_bug_1": {
+    "en": "Self-Attack Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_bug_2": {
+    "en": "Self-Attack Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_bug_3": {
+    "en": "Self-Attack Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_rock_1": {
+    "en": "Self-Attack Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_rock_2": {
+    "en": "Self-Attack Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_rock_3": {
+    "en": "Self-Attack Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_ghost_1": {
+    "en": "Self-Attack Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_ghost_2": {
+    "en": "Self-Attack Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_ghost_3": {
+    "en": "Self-Attack Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_dragon_1": {
+    "en": "Self-Attack Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_dragon_2": {
+    "en": "Self-Attack Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_dragon_3": {
+    "en": "Self-Attack Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_dark_1": {
+    "en": "Self-Attack Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_dark_2": {
+    "en": "Self-Attack Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_dark_3": {
+    "en": "Self-Attack Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_steel_1": {
+    "en": "Self-Attack Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_steel_2": {
+    "en": "Self-Attack Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_steel_3": {
+    "en": "Self-Attack Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_fairy_1": {
+    "en": "Self-Attack Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_fairy_2": {
+    "en": "Self-Attack Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_fairy_3": {
+    "en": "Self-Attack Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_attack_all_1": {
+    "en": "Self-Attack Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_attack_all_2": {
+    "en": "Self-Attack Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_attack_all_3": {
+    "en": "Self-Attack Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_normal_1": {
+    "en": "Self-Defense Power (Normal) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_normal_2": {
+    "en": "Self-Defense Power (Normal) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_normal_3": {
+    "en": "Self-Defense Power (Normal) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_fire_1": {
+    "en": "Self-Defense Power (Fire) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_fire_2": {
+    "en": "Self-Defense Power (Fire) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_fire_3": {
+    "en": "Self-Defense Power (Fire) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_water_1": {
+    "en": "Self-Defense Power (Water) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_water_2": {
+    "en": "Self-Defense Power (Water) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_water_3": {
+    "en": "Self-Defense Power (Water) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_grass_1": {
+    "en": "Self-Defense Power (Grass) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_grass_2": {
+    "en": "Self-Defense Power (Grass) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_grass_3": {
+    "en": "Self-Defense Power (Grass) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_electric_1": {
+    "en": "Self-Defense Power (Electric) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_electric_2": {
+    "en": "Self-Defense Power (Electric) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_electric_3": {
+    "en": "Self-Defense Power (Electric) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_ice_1": {
+    "en": "Self-Defense Power (Ice) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_ice_2": {
+    "en": "Self-Defense Power (Ice) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_ice_3": {
+    "en": "Self-Defense Power (Ice) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_fighting_1": {
+    "en": "Self-Defense Power (Fighting) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_fighting_2": {
+    "en": "Self-Defense Power (Fighting) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_fighting_3": {
+    "en": "Self-Defense Power (Fighting) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_poison_1": {
+    "en": "Self-Defense Power (Poison) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_poison_2": {
+    "en": "Self-Defense Power (Poison) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_poison_3": {
+    "en": "Self-Defense Power (Poison) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_ground_1": {
+    "en": "Self-Defense Power (Ground) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_ground_2": {
+    "en": "Self-Defense Power (Ground) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_ground_3": {
+    "en": "Self-Defense Power (Ground) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_flying_1": {
+    "en": "Self-Defense Power (Flying) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_flying_2": {
+    "en": "Self-Defense Power (Flying) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_flying_3": {
+    "en": "Self-Defense Power (Flying) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_psychic_1": {
+    "en": "Self-Defense Power (Psychic) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_psychic_2": {
+    "en": "Self-Defense Power (Psychic) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_psychic_3": {
+    "en": "Self-Defense Power (Psychic) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_bug_1": {
+    "en": "Self-Defense Power (Bug) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_bug_2": {
+    "en": "Self-Defense Power (Bug) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_bug_3": {
+    "en": "Self-Defense Power (Bug) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_rock_1": {
+    "en": "Self-Defense Power (Rock) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_rock_2": {
+    "en": "Self-Defense Power (Rock) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_rock_3": {
+    "en": "Self-Defense Power (Rock) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_ghost_1": {
+    "en": "Self-Defense Power (Ghost) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_ghost_2": {
+    "en": "Self-Defense Power (Ghost) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_ghost_3": {
+    "en": "Self-Defense Power (Ghost) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_dragon_1": {
+    "en": "Self-Defense Power (Dragon) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_dragon_2": {
+    "en": "Self-Defense Power (Dragon) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_dragon_3": {
+    "en": "Self-Defense Power (Dragon) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_dark_1": {
+    "en": "Self-Defense Power (Dark) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_dark_2": {
+    "en": "Self-Defense Power (Dark) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_dark_3": {
+    "en": "Self-Defense Power (Dark) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_steel_1": {
+    "en": "Self-Defense Power (Steel) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_steel_2": {
+    "en": "Self-Defense Power (Steel) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_steel_3": {
+    "en": "Self-Defense Power (Steel) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_fairy_1": {
+    "en": "Self-Defense Power (Fairy) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_fairy_2": {
+    "en": "Self-Defense Power (Fairy) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_fairy_3": {
+    "en": "Self-Defense Power (Fairy) (Lv. 3)"
+  },
+  "effect.cobblesafari.self_defense_all_1": {
+    "en": "Self-Defense Power (All types) (Lv. 1)"
+  },
+  "effect.cobblesafari.self_defense_all_2": {
+    "en": "Self-Defense Power (All types) (Lv. 2)"
+  },
+  "effect.cobblesafari.self_defense_all_3": {
+    "en": "Self-Defense Power (All types) (Lv. 3)"
+  },
+  "effect.cobblesafari.humongo_1": {
+    "en": "Humungo Power (Lv. 1)"
+  },
+  "effect.cobblesafari.humongo_2": {
+    "en": "Humungo Power (Lv. 2)"
+  },
+  "effect.cobblesafari.humongo_3": {
+    "en": "Humungo Power (Lv. 3)"
+  },
+  "effect.cobblesafari.luck_1": {
+    "en": "Luck Power (Lv. 1)"
+  },
+  "effect.cobblesafari.luck_2": {
+    "en": "Luck Power (Lv. 2)"
+  },
+  "effect.cobblesafari.luck_3": {
+    "en": "Luck Power (Lv. 3)"
+  },
+  "effect.cobblesafari.teensy_1": {
+    "en": "Teensy Power (Lv. 1)"
+  },
+  "effect.cobblesafari.teensy_2": {
+    "en": "Teensy Power (Lv. 2)"
+  },
+  "effect.cobblesafari.teensy_3": {
+    "en": "Teensy Power (Lv. 3)"
+  },
+  "effect.cobblesafari.big_haul_1": {
+    "en": "Big Haul Power (Lv. 1)"
+  },
+  "effect.cobblesafari.big_haul_2": {
+    "en": "Big Haul Power (Lv. 2)"
+  },
+  "effect.cobblesafari.big_haul_3": {
+    "en": "Big Haul Power (Lv. 3)"
+  },
+  "effect.cobblesafari.item_berry_1": {
+    "en": "Item Power (Berries) (Lv. 1)"
+  },
+  "effect.cobblesafari.item_berry_2": {
+    "en": "Item Power (Berries) (Lv. 2)"
+  },
+  "effect.cobblesafari.item_berry_3": {
+    "en": "Item Power (Berries) (Lv. 3)"
+  },
+  "effect.cobblesafari.item_candy_1": {
+    "en": "Item Power (Candies) (Lv. 1)"
+  },
+  "effect.cobblesafari.item_candy_2": {
+    "en": "Item Power (Candies) (Lv. 2)"
+  },
+  "effect.cobblesafari.item_candy_3": {
+    "en": "Item Power (Candies) (Lv. 3)"
+  },
+  "effect.cobblesafari.item_balls_1": {
+    "en": "Item Power (Poké Balls) (Lv. 1)"
+  },
+  "effect.cobblesafari.item_balls_2": {
+    "en": "Item Power (Poké Balls) (Lv. 2)"
+  },
+  "effect.cobblesafari.item_balls_3": {
+    "en": "Item Power (Poké Balls) (Lv. 3)"
+  },
+  "effect.cobblesafari.item_treasures_1": {
+    "en": "Item Power (Treasures) (Lv. 1)"
+  },
+  "effect.cobblesafari.item_treasures_2": {
+    "en": "Item Power (Treasures) (Lv. 2)"
+  },
+  "effect.cobblesafari.item_treasures_3": {
+    "en": "Item Power (Treasures) (Lv. 3)"
+  },
+  "effect.cobblesafari.roto_fall": {
+    "en": "Roto-Fall"
+  },
+  "effect.cobblesafari.red_shackled": {
+    "en": "Red Shackled"
+  },
   "effect.cobblesafari.red_shackled.description": {
     "en": "Immobilized by red chains. Shackled wild Pokémon have a guaranteed catch."
+  },
+  "effect.cobblesafari.gluttonous": {
+    "en": "Gluttonous"
   },
   "cobblesafari.red_shackled.action_blocked": {
     "en": "You cannot move or act while immobilized by red chains"
@@ -2783,6 +6443,78 @@
   "dimension.cobblesafari.dungeon_ultra_crater": {
     "en": "Ultra Crater"
   },
+  "biome.cobblesafari.dungeon_underground": {
+    "en": "Underground"
+  },
+  "biome.cobblesafari.dungeon_distortion_biome": {
+    "en": "Distortion World"
+  },
+  "biome.cobblesafari.dungeon_jump": {
+    "en": "Bell Tower"
+  },
+  "biome.cobblesafari.dungeon_paris": {
+    "en": "Hyperspace Lumiose"
+  },
+  "biome.cobblesafari.bug": {
+    "en": "Bug Area"
+  },
+  "biome.cobblesafari.fairy": {
+    "en": "Fairy Area"
+  },
+  "biome.cobblesafari.grass": {
+    "en": "Grass Area"
+  },
+  "biome.cobblesafari.normal": {
+    "en": "Normal Area"
+  },
+  "biome.cobblesafari.poison": {
+    "en": "Poison Area"
+  },
+  "biome.cobblesafari.fire": {
+    "en": "Fire Area"
+  },
+  "biome.cobblesafari.water": {
+    "en": "Water Area"
+  },
+  "biome.cobblesafari.electric": {
+    "en": "Electric Area"
+  },
+  "biome.cobblesafari.ghost": {
+    "en": "Ghost Area"
+  },
+  "biome.cobblesafari.psychic": {
+    "en": "Psychic Area"
+  },
+  "biome.cobblesafari.rock": {
+    "en": "Rock Area"
+  },
+  "biome.cobblesafari.steel": {
+    "en": "Steel Area"
+  },
+  "biome.cobblesafari.ice": {
+    "en": "Ice Area"
+  },
+  "biome.cobblesafari.dragon": {
+    "en": "Dragon Area"
+  },
+  "biome.cobblesafari.flying": {
+    "en": "Flying Area"
+  },
+  "biome.cobblesafari.ground": {
+    "en": "Ground Area"
+  },
+  "biome.cobblesafari.dark": {
+    "en": "Dark Area"
+  },
+  "biome.cobblesafari.fighting": {
+    "en": "Fighting Area"
+  },
+  "subtitles.entity.generic.incense_spray": {
+    "en": "Incense sprays"
+  },
+  "subtitles.entity.generic.fart": {
+    "en": "Fart noise"
+  },
   "cobblesafari.rotomphone.no_rotom": {
     "en": "You need a Rotom in your party!"
   },
@@ -3544,6 +7276,15 @@
   },
   "death.attack.csboss_cowardice": {
     "en": "%1$s died while trying to run away"
+  },
+  "key.cobblesafari.open_rotom_phone": {
+    "en": "Open Rotom Phone"
+  },
+  "key.cobblesafari.objectives_hud_toggle": {
+    "en": "Toggle Objectives HUD"
+  },
+  "key.categories.cobblesafari": {
+    "en": "CobbleSafari"
   },
   "cobblesafari.dimensional_objectives.auspicious_pokeball_reward_display_name": {
     "en": "A Golden Pokéball"

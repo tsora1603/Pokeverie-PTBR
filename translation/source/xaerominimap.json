@@ -1,0 +1,2091 @@
+{
+  "gui.xaero_old_minecraft": {
+    "en": "This feature is not available on this old version of Minecraft."
+  },
+  "gui.xaero_delete": {
+    "en": "Delete",
+    "mod": "Excluir"
+  },
+  "gui.xaero_OK": {
+    "en": "OK"
+  },
+  "gui.xaero_add_edit": {
+    "en": "Add/Edit",
+    "mod": "Adic./Edit."
+  },
+  "gui.xaero_new_waypoint": {
+    "en": "New Waypoint",
+    "mod": "Novo waypoint"
+  },
+  "gui.xaero_initial": {
+    "en": "initials",
+    "mod": "inicial"
+  },
+  "gui.xaero_edit_waypoint": {
+    "en": "Edit Waypoint",
+    "mod": "Editar waypoint"
+  },
+  "gui.xaero_choose_a_preset": {
+    "en": "Choose a Preset",
+    "mod": "Escolher posição"
+  },
+  "gui.xaero_choose_an_interface": {
+    "en": "Choose an Interface",
+    "mod": "Escolha um módulo"
+  },
+  "gui.xaero_minimap": {
+    "en": "Minimap",
+    "mod": "Minimapa"
+  },
+  "gui.xaero_edit_mode": {
+    "en": "Edit Mode",
+    "mod": "Editar posição"
+  },
+  "gui.xaero_instructions": {
+    "en": "Instructions/Help",
+    "mod": "Instruções/Ajuda"
+  },
+  "gui.xaero_not_ingame": {
+    "en": "You have to be in game to be able to use the edit mode!",
+    "mod": "Entre no jogo para usar o editor!"
+  },
+  "gui.xaero_welcome_edit_mode": {
+    "en": "Welcome to the edit mode!",
+    "mod": "Bem-vindo ao editor de posição!"
+  },
+  "gui.xaero_howto_select": {
+    "en": "Left-click an interface to select it.",
+    "mod": "Clique com o botão esquerdo em um módulo para selecioná-lo."
+  },
+  "gui.xaero_howto_drag": {
+    "en": "Left-click and drag to move an interface around.",
+    "mod": "Clique com o botão esquerdo e arraste o módulo para movê-lo."
+  },
+  "gui.xaero_howto_deselect": {
+    "en": "Right-click to deselect an interface.",
+    "mod": "Clique com o botão direito para desmarcar um módulo."
+  },
+  "gui.xaero_howto_center": {
+    "en": "Press \"C\" to center or uncenter the selected interface.",
+    "mod": "Pressione \"C\" para centralizar/descentralizar o módulo selecionado."
+  },
+  "gui.xaero_different_centered": {
+    "en": "Some interfaces have a different centered look.",
+    "mod": "Alguns módulos podem divergir em aparência quando centralizados."
+  },
+  "gui.xaero_howto_flip": {
+    "en": "Press \"F\" to flip or unflip the selected interface.",
+    "mod": "Pressione \"F\" para inverter a posição do módulo selecionado."
+  },
+  "gui.xaero_howto_settings": {
+    "en": "Press \"S\" to quickly access settings of the selected interface.",
+    "mod": "Pressione \"S\" para o acesso rápido às configurações do módulo selecionado."
+  },
+  "gui.xaero_howto_preset": {
+    "en": "Select a preset by clicking the \"Choose a Preset\" button.",
+    "mod": "Selecione uma posição ao clicar no botão \"Escolher posição\"."
+  },
+  "gui.xaero_howto_save": {
+    "en": "Save your changes by clicking the \"Confirm\" button.",
+    "mod": "Salve as alterações ao clicar no botão \"Salvar\"."
+  },
+  "gui.xaero_howto_cancel": {
+    "en": "Discard your changes by clicking the \"Cancel\" button.",
+    "mod": "Cancele as alterações ao clicar no botão \"Cancelar\"."
+  },
+  "gui.xaero_minimap_settings": {
+    "en": "Minimap Settings",
+    "mod": "Configurações do minimapa"
+  },
+  "gui.xaero_server_disabled": {
+    "en": "The server might have disabled some of the mod features.",
+    "mod": "O servidor atual pode desativar certos recursos do mod."
+  },
+  "gui.xaero_waypoints": {
+    "en": "Waypoints",
+    "mod": "Waypoints (WPs)"
+  },
+  "gui.xaero_centered": {
+    "en": "Centered:",
+    "mod": "Central.:"
+  },
+  "gui.xaero_press_c": {
+    "en": "(pr. C)"
+  },
+  "gui.xaero_flipped": {
+    "en": "Flipped:",
+    "mod": "Invert.:"
+  },
+  "gui.xaero_press_f": {
+    "en": "(pr. F)"
+  },
+  "gui.xaero_reset_defaults": {
+    "en": "Restore Default Settings",
+    "mod": "Restaurar config."
+  },
+  "gui.xaero_cave_maps": {
+    "en": "Cave Mode",
+    "mod": "Mapas de cavernas"
+  },
+  "gui.xaero_display_waypoints": {
+    "en": "On-Map Waypoints",
+    "mod": "Waypoints no mapa"
+  },
+  "gui.xaero_zoom": {
+    "en": "Zoom"
+  },
+  "gui.xaero_minimap_size": {
+    "en": "Size",
+    "mod": "Tamanho do minimapa"
+  },
+  "gui.xaero_entity_amount": {
+    "en": "Entity Number",
+    "mod": "Quant. de entidades"
+  },
+  "gui.xaero_black": {
+    "en": "Black",
+    "mod": "Preta"
+  },
+  "gui.xaero_dark_blue": {
+    "en": "Dark Blue",
+    "mod": "Azul-escuro"
+  },
+  "gui.xaero_dark_green": {
+    "en": "Dark Green",
+    "mod": "Verde-escuro"
+  },
+  "gui.xaero_dark_aqua": {
+    "en": "Dark Aqua",
+    "mod": "Aqua-escuro"
+  },
+  "gui.xaero_dark_red": {
+    "en": "Dark Red",
+    "mod": "Vermelho-escuro"
+  },
+  "gui.xaero_dark_purple": {
+    "en": "Dark Purple",
+    "mod": "Roxo-escuro"
+  },
+  "gui.xaero_gold": {
+    "en": "Gold",
+    "mod": "Dourada"
+  },
+  "gui.xaero_gray": {
+    "en": "Gray",
+    "mod": "Cinza"
+  },
+  "gui.xaero_dark_gray": {
+    "en": "Dark Gray",
+    "mod": "Cinza-escuro"
+  },
+  "gui.xaero_blue": {
+    "en": "Blue",
+    "mod": "Azul"
+  },
+  "gui.xaero_green": {
+    "en": "Green",
+    "mod": "Verde"
+  },
+  "gui.xaero_aqua": {
+    "en": "Aqua"
+  },
+  "gui.xaero_red": {
+    "en": "Red",
+    "mod": "Vermelha"
+  },
+  "gui.xaero_purple": {
+    "en": "Light Purple",
+    "mod": "Roxa"
+  },
+  "gui.xaero_yellow": {
+    "en": "Yellow",
+    "mod": "Amarela"
+  },
+  "gui.xaero_white": {
+    "en": "White",
+    "mod": "Branca"
+  },
+  "gui.xaero_zoom_in": {
+    "en": "Zoom In Minimap",
+    "mod": "Aumentar zoom"
+  },
+  "gui.xaero_zoom_out": {
+    "en": "Zoom Out Minimap",
+    "mod": "Reduzir zoom"
+  },
+  "gui.xaero_preset_topleft": {
+    "en": "Top-Left Corner",
+    "mod": "Superior esquerdo"
+  },
+  "gui.xaero_preset_topright": {
+    "en": "Top-Right Corner",
+    "mod": "Superior direito"
+  },
+  "gui.xaero_waypoint_teleport": {
+    "en": "Teleport",
+    "mod": "Teletransportar"
+  },
+  "gui.xaero_waypoints_key": {
+    "en": "Open Waypoint Screen",
+    "mod": "Waypoints"
+  },
+  "gui.xaero_display_coords": {
+    "en": "Display Coordinates",
+    "mod": "Exibir coordenadas"
+  },
+  "gui.xaero_disable_enable": {
+    "en": "Disable/Enable",
+    "mod": "Desativar/Ativar"
+  },
+  "gui.xaero_disabled": {
+    "en": "disabled",
+    "mod": "desativado"
+  },
+  "gui.xaero_minimap_guide": {
+    "en": "Left-click and drag to move the minimap around.",
+    "mod": "Clique e arraste o minimapa."
+  },
+  "gui.xaero_change_position": {
+    "en": "Change Position",
+    "mod": "Alterar posição"
+  },
+  "gui.xaero_preset_bottom_left": {
+    "en": "Bottom-Left Corner",
+    "mod": "Inferior esquerdo"
+  },
+  "gui.xaero_preset_bottom_right": {
+    "en": "Bottom-Right Corner",
+    "mod": "Inferior direito"
+  },
+  "gui.xaero_ingame_waypoints": {
+    "en": "In-World Waypoints",
+    "mod": "Waypoints no jogo"
+  },
+  "gui.xaero_lock_north": {
+    "en": "Lock Minimap North",
+    "mod": "Fixar o norte"
+  },
+  "gui.xaero_deathpoint": {
+    "en": "Latest Death",
+    "mod": "Última morte"
+  },
+  "gui.xaero_deathpoint_old": {
+    "en": "Old Death",
+    "mod": "Deathpoint anterior"
+  },
+  "gui.xaero_deathpoints": {
+    "en": "Deathpoints"
+  },
+  "gui.xaero_chunkgrid": {
+    "en": "Chunk Grid",
+    "mod": "Grade de chunks"
+  },
+  "gui.xaero_players": {
+    "en": "Players",
+    "mod": "Jogadores"
+  },
+  "gui.xaero_mobs": {
+    "en": "Friendly Mobs",
+    "mod": "Criaturas inofensivas"
+  },
+  "gui.xaero_hostile": {
+    "en": "Hostile Mobs",
+    "mod": "Criaturas hostis"
+  },
+  "gui.xaero_items": {
+    "en": "Items",
+    "mod": "Itens"
+  },
+  "gui.xaero_other": {
+    "en": "Other Entities",
+    "mod": "Outras criaturas"
+  },
+  "gui.xaero_enlarge_map": {
+    "en": "Enlarge Minimap",
+    "mod": "Maximizar minimapa"
+  },
+  "gui.xaero_fbo": {
+    "en": "Beta"
+  },
+  "gui.xaero_opacity": {
+    "en": "Opacity",
+    "mod": "Opacidade"
+  },
+  "gui.xaero_slime_chunks": {
+    "en": "Slime Chunks",
+    "mod": "Chunks de slimes"
+  },
+  "gui.xaero_unlimited": {
+    "en": "Unlimited",
+    "mod": "Ilimitada"
+  },
+  "gui.xaero_old_deathpoints": {
+    "en": "Keep Old Deathpoints",
+    "mod": "Manter deathpoints"
+  },
+  "gui.xaero_toggle_map": {
+    "en": "Toggle Minimap",
+    "mod": "Exibir minimapa"
+  },
+  "gui.xaero_antialiasing": {
+    "en": "Anti-Aliasing",
+    "mod": "Antialiasing"
+  },
+  "gui.xaero_safe_mode": {
+    "en": "Safe Mode",
+    "mod": "Modo Seguro"
+  },
+  "gui.xaero_transfer": {
+    "en": "Transfer",
+    "mod": "Transferir"
+  },
+  "gui.xaero_transfer_all": {
+    "en": "Transfer All Waypoints",
+    "mod": "Transferir todos os WPs"
+  },
+  "gui.xaero_clear": {
+    "en": "Clear Set",
+    "mod": "Redefinir set"
+  },
+  "gui.xaero_from": {
+    "en": "From",
+    "mod": "De"
+  },
+  "gui.xaero_to": {
+    "en": "To",
+    "mod": "Para"
+  },
+  "gui.xaero_used_seed": {
+    "en": "Seed to Use:",
+    "mod": "Semente para uso:"
+  },
+  "gui.xaero_show_distance": {
+    "en": "Distance to WP",
+    "mod": "Distância do WP"
+  },
+  "gui.xaero_waypoints_scale": {
+    "en": "In-World Waypoint Scale",
+    "mod": "Escala de WPs no jogo"
+  },
+  "gui.xaero_block_colours": {
+    "en": "Block Color Mode",
+    "mod": "Cores de blocos"
+  },
+  "gui.xaero_accurate": {
+    "en": "Accurate",
+    "mod": "Suavizadas"
+  },
+  "gui.xaero_vanilla": {
+    "en": "Vanilla",
+    "mod": "Comuns"
+  },
+  "gui.xaero_lighting": {
+    "en": "Lighting",
+    "mod": "Iluminação"
+  },
+  "gui.xaero_looking_at": {
+    "en": "Looking At",
+    "mod": "Ao olhar"
+  },
+  "gui.xaero_all": {
+    "en": "All",
+    "mod": "Sim"
+  },
+  "gui.xaero_display_redstone": {
+    "en": "Show Redstone",
+    "mod": "Exibir redstone"
+  },
+  "gui.xaero_clear_set_message": {
+    "en": "Are you sure you would like to clear the current set",
+    "mod": "Deseja mesmo redefinir o set atual?"
+  },
+  "gui.xaero_clear_set_message2": {
+    "en": "All waypoints from this set will be deleted!",
+    "mod": "Todos os waypoints serão excluídos do set."
+  },
+  "gui.xaero_default": {
+    "en": "Default",
+    "mod": "Padrão"
+  },
+  "gui.xaero_create_set": {
+    "en": "New Waypoint Set",
+    "mod": "Novo set de waypoints"
+  },
+  "gui.xaero_delete_set": {
+    "en": "Delete Set",
+    "mod": "Excluir set"
+  },
+  "gui.xaero_delete_set_message": {
+    "en": "Are you sure you would like to delete the current set",
+    "mod": "Deseja mesmo excluir o set atual?"
+  },
+  "gui.xaero_delete_set_message2": {
+    "en": "This set will be removed from the current world.",
+    "mod": "O set será removido do mundo atual."
+  },
+  "gui.xaero_toggle_waypoints": {
+    "en": "Toggle In-World Waypoints",
+    "mod": "Alternar waypoints"
+  },
+  "gui.xaero_dots_size": {
+    "en": "Entity Dot Size",
+    "mod": "Escala de entidades"
+  },
+  "gui.xaero_toggle_slime": {
+    "en": "Toggle Slime Chunks",
+    "mod": "Modo chunks de slimes"
+  },
+  "gui.xaero_toggle_grid": {
+    "en": "Toggle Chunk Grid",
+    "mod": "Modo grade de chunks"
+  },
+  "gui.xaero_compass_over_wp": {
+    "en": "Compass Over Waypoints",
+    "mod": "Direções para WPs"
+  },
+  "gui.xaero_current_biome": {
+    "en": "Display Current Biome",
+    "mod": "Exibir bioma atual"
+  },
+  "gui.xaero_auto_map_size": {
+    "en": "Auto",
+    "mod": "Automático"
+  },
+  "gui.xaero_reset_message": {
+    "en": "Are you sure you would like to restore the default settings?",
+    "mod": "Deseja mesmo restaurar as configurações para os valores padrão?"
+  },
+  "gui.xaero_reset_message2": {
+    "en": "This action cannot be undone!",
+    "mod": "Pense bem! Esta ação é irreversível."
+  },
+  "gui.xaero_yaw": {
+    "en": "yaw",
+    "mod": "desviar"
+  },
+  "gui.xaero_true": {
+    "en": "true",
+    "mod": "verdadeiro"
+  },
+  "gui.xaero_false": {
+    "en": "false",
+    "mod": "falso"
+  },
+  "gui.xaero_team_colours": {
+    "en": "Team Colors",
+    "mod": "Cores das equipes"
+  },
+  "gui.xaero_instant_waypoint": {
+    "en": "Quick Waypoint",
+    "mod": "Waypoint rápido"
+  },
+  "gui.xaero_entity_depth": {
+    "en": "Show Entity Depth",
+    "mod": "Profund. de entidades"
+  },
+  "gui.xaero_show_flowers": {
+    "en": "Show Flowers",
+    "mod": "Exibir flores"
+  },
+  "gui.xaero_waypoint_names": {
+    "en": "WP Name Above Distance",
+    "mod": "Nomes acima do WP"
+  },
+  "gui.xaero_waypoints_distance": {
+    "en": "Max WP Render Dist.",
+    "mod": "Distância máx. do WP"
+  },
+  "gui.xaero_teleport_default_command": {
+    "en": "Default Teleport Command"
+  },
+  "gui.xaero_waypoints_distance_min": {
+    "en": "Min WP Render Dist.",
+    "mod": "Distância mín. do WP"
+  },
+  "gui.xaero_other_teams": {
+    "en": "Other Teams",
+    "mod": "Outras equipes"
+  },
+  "gui.xaero_arrow_scale": {
+    "en": "Arrow Scale",
+    "mod": "Escala das flechas"
+  },
+  "gui.xaero_arrow_colour": {
+    "en": "Arrow Color",
+    "mod": "Cor das flechas"
+  },
+  "gui.xaero_smooth_dots": {
+    "en": "Smooth Dots",
+    "mod": "Pontos suavizados"
+  },
+  "gui.xaero_cave_zoom": {
+    "en": "Cave Mode Zoom In",
+    "mod": "Zoom em cavernas"
+  },
+  "gui.xaero_safe_mode_box": {
+    "en": "Use Java-based (CPU) equivalent of this mod instead of the default, OpenGL-based (GPU) one. Safe mode is a plan B in case the mod does not function correctly. Not all features work in the safe mode. Do not use unless you have to.",
+    "mod": "Usa recursos do Java (CPU) equivalentes ao mod, ao invés do OpenGL (GPU). O Modo Seguro é um plano B em caso de falha do mod. Nem todos os recursos funcionam no Modo Seguro."
+  },
+  "gui.xaero_height_limit": {
+    "en": "Entity Height Limit",
+    "mod": "Lim. de alt. de entidades"
+  },
+  "gui.xaero_world_map": {
+    "en": "World Map"
+  },
+  "gui.xaero_use_world_map": {
+    "en": "Use World Map Mod Chunks",
+    "mod": "Chunks do World Map"
+  },
+  "gui.xaero_patron_capes": {
+    "en": "Patreon Capes",
+    "mod": "Capas do Patreon"
+  },
+  "gui.xaero_entity_radar": {
+    "en": "Entity Radar",
+    "mod": "Radar de entidades"
+  },
+  "gui.xaero_terrain_depth": {
+    "en": "Terrain Depth",
+    "mod": "Profund. do terreno"
+  },
+  "gui.xaero_terrain_slopes": {
+    "en": "Terrain Slopes",
+    "mod": "Inclin. do terreno"
+  },
+  "gui.xaero_block_transparency": {
+    "en": "Block Transparency",
+    "mod": "Transparência de blocos"
+  },
+  "gui.xaero_team": {
+    "en": "Team",
+    "mod": "Equipe"
+  },
+  "gui.xaero_world_server": {
+    "en": "World/Server",
+    "mod": "Mundo/Servidor"
+  },
+  "gui.xaero_subworld_dimension": {
+    "en": "Sub-World/Dimension",
+    "mod": "Submundo/Dimensão"
+  },
+  "gui.xaero_switch_waypoint_set": {
+    "en": "Switch Waypoint Set",
+    "mod": "Alternar set de WPs"
+  },
+  "gui.xaero_waypoint_opacity_ingame": {
+    "en": "Waypoint Opacity in World",
+    "mod": "Opacidade de WPs"
+  },
+  "gui.xaero_waypoint_opacity_map": {
+    "en": "Waypoint Opacity on Map",
+    "mod": "Opac. de WPs no mapa"
+  },
+  "gui.xaero_hide_world_names": {
+    "en": "Hide IPs/World Names",
+    "mod": "Ocultar nomes de Mundos"
+  },
+  "gui.xaero_open_slime": {
+    "en": "Open on Key Press",
+    "mod": "Abrir ao press. tecla"
+  },
+  "gui.xaero_options": {
+    "en": "Options",
+    "mod": "Opções"
+  },
+  "gui.xaero_make_automatic": {
+    "en": "Make World/Server Auto",
+    "mod": "Automatizar mundo/servidor"
+  },
+  "gui.xaero_make_automatic_msg1": {
+    "en": "Are you sure?",
+    "mod": "Deseja mesmo fazer isso?"
+  },
+  "gui.xaero_make_automatic_msg2": {
+    "en": "This will swap all waypoint data between the selected world/server and the auto one, thus simulate making the selected world/server automatic. Make sure you know what you are doing.",
+    "mod": "Os dados de waypoints do mundo/servidor selecionados e mundo/servidor automáticos serão repostos, simulando a automatização do mundo selecionado. Continue apenas caso você seja um usuário avançado."
+  },
+  "gui.xaero_make_multi_automatic": {
+    "en": "Make Sub-World Auto",
+    "mod": "Automatizar submundo"
+  },
+  "gui.xaero_make_multi_automatic_msg1": {
+    "en": "Are you sure?",
+    "mod": "Deseja mesmo fazer isso?"
+  },
+  "gui.xaero_make_multi_automatic_msg2": {
+    "en": "This will swap all waypoint data between the selected sub-world and the auto one, thus simulate making the selected sub-world automatic. Make sure you know what you are doing.",
+    "mod": "Os dados de waypoints do submundo selecionado e submundo automático serão repostos, simulando a automatização do submundo selecionado. Continue apenas caso você seja um usuário avançado."
+  },
+  "gui.xaero_delete_world": {
+    "en": "Delete World/Server",
+    "mod": "Excluir mundo/servidor"
+  },
+  "gui.xaero_delete_world_msg1": {
+    "en": "Would you like to delete all waypoint data for the selected world/server?",
+    "mod": "Deseja mesmo excluir todos os waypoints do mundo/servidor selecionado?"
+  },
+  "gui.xaero_delete_world_msg2": {
+    "en": "This action cannot be undone! Make sure you know what you are doing.",
+    "mod": "Cuidado! Esta ação é irreversível."
+  },
+  "gui.xaero_delete_multi_world": {
+    "en": "Delete Sub-World",
+    "mod": "Excluir submundo"
+  },
+  "gui.xaero_delete_multi_world_msg1": {
+    "en": "Would you like to delete all waypoint data for the selected sub-world?",
+    "mod": "Deseja mesmo excluir todos os waypoints do submundo selecionado?"
+  },
+  "gui.xaero_delete_multi_world_msg2": {
+    "en": "This action cannot be undone! Make sure you know what you are doing.",
+    "mod": "Cuidado! Esta ação é irreversível."
+  },
+  "gui.xaero_always_show_distance": {
+    "en": "Always Disp. Dist. to WP",
+    "mod": "Exibir distância do WP"
+  },
+  "gui.xaero_multiply_all_by_8": {
+    "en": "Sub-World Coordinates * 8"
+  },
+  "gui.xaero_divide_all_by_8": {
+    "en": "Sub-World Coordinates / 8"
+  },
+  "gui.xaero_multiply_msg1": {
+    "en": "This option should be used only to fix incorrect waypoint coordinates."
+  },
+  "gui.xaero_multiply_msg2": {
+    "en": "Are you sure you would like to MULTIPLY all sub-world coordinates by 8?"
+  },
+  "gui.xaero_divide_msg2": {
+    "en": "Are you sure you would like to DIVIDE all sub-world coordinates by 8?"
+  },
+  "gui.xaero_share": {
+    "en": "Share"
+  },
+  "gui.xaero_share_msg1": {
+    "en": "Are you sure you would like to share this waypoint with §cEVERYONE§f in the chat?"
+  },
+  "gui.xaero_share_msg2": {
+    "en": "Make sure you do not expose a secret location!"
+  },
+  "gui.xaero_roof": {
+    "en": "Ceiling"
+  },
+  "gui.xaero_partial": {
+    "en": "Partial"
+  },
+  "gui.xaero_full": {
+    "en": "Full"
+  },
+  "gui.xaero_show_light_level": {
+    "en": "Display Light Level"
+  },
+  "gui.xaero_up": {
+    "en": "[Go Up]"
+  },
+  "gui.xaero_down": {
+    "en": "[Go Down]"
+  },
+  "gui.xaero_display_all_sets": {
+    "en": "Toggle All WP Sets Render"
+  },
+  "gui.xaero_waypoint_name": {
+    "en": "waypoint name"
+  },
+  "gui.xaero_set_name": {
+    "en": "Set Name"
+  },
+  "gui.xaero_render_layer": {
+    "en": "Overlay Render Layer"
+  },
+  "gui.xaero_visit_needed": {
+    "en": "§eYou need to visit this dimension first to convert it to the new format!"
+  },
+  "gui.xaero_cross_tp": {
+    "en": "Cross-Dimensional TP"
+  },
+  "gui.xaero_unreachable_dimension": {
+    "en": "Unreachable destination dimension."
+  },
+  "gui.xaero_show_time": {
+    "en": "Display Game Time"
+  },
+  "gui.xaero_24h": {
+    "en": "24h"
+  },
+  "gui.xaero_12h": {
+    "en": "12h"
+  },
+  "gui.xaero_temporary": {
+    "en": "temporary"
+  },
+  "gui.xaero_temporary2": {
+    "en": "Temporary"
+  },
+  "gui.xaero_restore": {
+    "en": "Restore"
+  },
+  "gui.xaero_biomes_vanilla": {
+    "en": "Biomes in Vanilla Color Mode"
+  },
+  "gui.xaero_use_multiworld": {
+    "en": "Multiworld Detection"
+  },
+  "gui.xaero_close": {
+    "en": "Close"
+  },
+  "gui.xaero_waypoint_distance_visibility_angle": {
+    "en": "WP Dist. Horis. Angle"
+  },
+  "gui.xaero_waypoint_distance_vertical_visibility_angle": {
+    "en": "WP Dist. Vertic. Angle"
+  },
+  "gui.xaero_teleportation": {
+    "en": "Teleportation"
+  },
+  "gui.xaero_teleportation_tooltip": {
+    "en": "Once disabled, it can be enabled back only through the config file!"
+  },
+  "gui.xaero_use_multiworld_tooltip": {
+    "en": "Disable if this is a simple server with a single world (no separate lobby, game mode, or minigame worlds). Multiworld detection will cause only issues on such servers. However, installing this mod on the server side should prevent these issues."
+  },
+  "gui.xaero_world_teleport_command": {
+    "en": "Teleport Command"
+  },
+  "gui.xaero_use_default": {
+    "en": "Use Default"
+  },
+  "gui.xaero_centered_enlarged": {
+    "en": "Center When Enlarged"
+  },
+  "gui.xaero_zoomed_out_enlarged": {
+    "en": "Zoom Out When Enlarged"
+  },
+  "gui.xaero_sort": {
+    "en": "Sort By"
+  },
+  "gui.xaero_sort_reversed": {
+    "en": "Reversed Sort Order"
+  },
+  "gui.xaero_sort_unsorted": {
+    "en": "Unsorted"
+  },
+  "gui.xaero_sort_name": {
+    "en": "Name"
+  },
+  "gui.xaero_sort_symbol": {
+    "en": "Initials"
+  },
+  "gui.xaero_sort_distance": {
+    "en": "Distance"
+  },
+  "gui.xaero_box_cave_maps": {
+    "en": "Mapping mode that can go deeper than the surface blocks, mainly to display underground caves and interiors of buildings. The ceiling size refers to the size of a horizontal \"square\" of solid blocks that has to be detected above you to activate the cave mode."
+  },
+  "gui.xaero_box_cave_maps2": {
+    "en": "Mapping mode that can go deeper than the surface blocks, mainly to display underground caves and interiors of buildings. The ceiling size refers to the size of a square ceiling of solid blocks that has to be detected above you to activate the cave mode. The solid blocks don't have to be on the same Y level."
+  },
+  "gui.xaero_box_entity_amount": {
+    "en": "The limit per each entity category."
+  },
+  "gui.xaero_box_distance": {
+    "en": "Specifies, for which in-world waypoints to show the distance to."
+  },
+  "gui.xaero_box_distance2": {
+    "en": "Specifies, for which in-world waypoints to show the distance to. This does not guarantee that it will be shown for multiple waypoints at once. Check out the \"Multiple Waypoint Distances\" setting as well."
+  },
+  "gui.xaero_box_always_distance": {
+    "en": "Display distance even when the waypoint is very close. This setting does not override the \"Distance to WP\" option."
+  },
+  "gui.xaero_box_arrow_scale": {
+    "en": "Scale of the arrow used in the non-rotating variant of the minimap and several other cases."
+  },
+  "gui.xaero_box_arrow_color": {
+    "en": "Color of the arrow used in the non-rotating variant of the minimap and several other cases."
+  },
+  "gui.xaero_box_cave_zoom": {
+    "en": "Specifies, how much to zoom the minimap further in when the cave mode is active."
+  },
+  "gui.xaero_box_entity_depth": {
+    "en": "Display entities darker on the minimap depending on their Y level relative to you."
+  },
+  "gui.xaero_box_height_limit": {
+    "en": "Maximum Y-level distance for entities until they are no longer displayed on the minimap."
+  },
+  "gui.xaero_toggle_map_waypoints": {
+    "en": "Toggle On-Map Waypoints"
+  },
+  "gui.xaero_always_entity_nametags": {
+    "en": "Always Render Entity Name Tags"
+  },
+  "gui.xaero_minimap_text_align": {
+    "en": "Info Text Alignment"
+  },
+  "gui.xaero_center": {
+    "en": "Center"
+  },
+  "gui.xaero_left": {
+    "en": "Left"
+  },
+  "gui.xaero_right": {
+    "en": "Right"
+  },
+  "gui.xaero_show_angles": {
+    "en": "Display Facing Angles"
+  },
+  "gui.xaero_box_always_entity_nametags": {
+    "en": "Always render names for entities with name tags regardless of what the name setting is set to in the \"Entity Radar\" screen."
+  },
+  "gui.xaero_box_teleport_default_command": {
+    "en": "The command used for waypoint teleportation if a world-specific or a server-specific command is not set in the Options menu in the waypoint screen."
+  },
+  "gui.xaero_waypoints_edit_mode_individually": {
+    "en": "One by One"
+  },
+  "gui.xaero_waypoints_edit_mode_all": {
+    "en": "All at Once"
+  },
+  "gui.xaero_compass": {
+    "en": "Compass"
+  },
+  "gui.xaero_cave_maps_depth": {
+    "en": "Cave Mode Depth"
+  },
+  "gui.xaero_waypoints_edit_reset": {
+    "en": "Reset"
+  },
+  "gui.xaero_main_entity_as": {
+    "en": "Main Entity As"
+  },
+  "gui.xaero_arrow": {
+    "en": "Arrow"
+  },
+  "gui.xaero_dot": {
+    "en": "Dot"
+  },
+  "gui.xaero_crosshair": {
+    "en": "Crosshair"
+  },
+  "gui.xaero_teleport_coordinates_hidden": {
+    "en": "Unable to teleport, because it would expose the waypoint coordinates. Disable the \"Hide Waypoint Coordinates\" option to be able to freely teleport again."
+  },
+  "gui.xaero_hide_wp_coords": {
+    "en": "Hide Waypoint Coordinates"
+  },
+  "gui.xaero_waypoints_edit_show": {
+    "en": "Show"
+  },
+  "gui.xaero_waypoints_edit_hide": {
+    "en": "Hide"
+  },
+  "gui.xaero_teleport_anyway": {
+    "en": "Teleport Anyway"
+  },
+  "gui.xaero_teleport_shows_coordinates": {
+    "en": "It will expose the coordinates!"
+  },
+  "gui.xaero_render_all_wp_sets": {
+    "en": "Render All Waypoint Sets"
+  },
+  "gui.xaero_waypoints_global": {
+    "en": "Global"
+  },
+  "gui.xaero_waypoints_local": {
+    "en": "Local"
+  },
+  "gui.xaero_player_arrow_opacity": {
+    "en": "Arrow Opacity"
+  },
+  "gui.xaero_box_waypoints_distance": {
+    "en": "Maximum render distance for local waypoints. Global waypoints are not affected."
+  },
+  "gui.xaero_connect_with_auto": {
+    "en": "Add Sub-World Connection"
+  },
+  "gui.xaero_disconnect_from_auto": {
+    "en": "Delete Sub-World Connection"
+  },
+  "gui.xaero_world_connection_tooltip": {
+    "en": "Connect/disconnect selected sub-world to/from the current auto one. Connect only sub-worlds that are from the same sub-server/world save. For example, if a vanilla Nether portal takes you from sub-world A to sub-world B, then you can safely connect them. Other sub-worlds connected to the current one are always at the top of the list and are marked by an asterisk (symbol: *)."
+  },
+  "gui.xaero_connect_with_auto_msg": {
+    "en": "Would you like to create the following connection between sub-worlds?"
+  },
+  "gui.xaero_disconnect_from_auto_msg": {
+    "en": "Would you like to delete the following connection between sub-worlds?"
+  },
+  "gui.xaero_teleport_not_connected": {
+    "en": "You are trying to teleport to a sub-world that is not connected to the current auto one. If you are sure that this sub-world is from the same sub-server/world save as the auto one, then you can enable teleportation by adding a connection in the waypoint screen -> Options -> Add Sub-World Connection. But beware, if you connect unrelated sub-worlds and teleport, then there is a good chance you will suffocate in a block or die from fall damage, so be careful and connect only the right ones."
+  },
+  "gui.xaero_ignore_heightmaps": {
+    "en": "Ignore Server Heightmaps"
+  },
+  "gui.xaero_box_ignore_heightmaps": {
+    "en": "Some servers put custom values in the world heightmaps, which may result in incorrectly rendered maps. Sometimes it may even happen in heavily modded singleplayer worlds. This option should fix such issues at the expense of a bit of performance. Do not use unless you have to. Reenter the world after toggling this option! Stored per world/server, not part of the config profile."
+  },
+  "gui.xaero_error_loading_properties": {
+    "en": "Error loading server minimap properties. Please retry."
+  },
+  "gui.xaero_light_block": {
+    "en": "Block"
+  },
+  "gui.xaero_light_sky": {
+    "en": "Sky"
+  },
+  "gui.xaero_light_both": {
+    "en": "All"
+  },
+  "gui.xaero_light_all": {
+    "en": "All"
+  },
+  "gui.xaero_light_both2": {
+    "en": "Both"
+  },
+  "gui.xaero_waypoints_bottom": {
+    "en": "New Waypoints to Bottom"
+  },
+  "gui.xaero_box_waypoints_bottom": {
+    "en": "Put newly created waypoints at the bottom of the waypoint list instead of the default top."
+  },
+  "gui.xaero_minimap_shape": {
+    "en": "Shape"
+  },
+  "gui.xaero_minimap_shape_square": {
+    "en": "Square"
+  },
+  "gui.xaero_minimap_shape_circle": {
+    "en": "Circle"
+  },
+  "gui.xaero_slopes_legacy": {
+    "en": "Legacy"
+  },
+  "gui.xaero_names_list": {
+    "en": "Player List"
+  },
+  "gui.xaero_names_always": {
+    "en": "Always"
+  },
+  "gui.xaero_names_off": {
+    "en": "No Names"
+  },
+  "gui.xaero_entity_radar_type": {
+    "en": "Type:"
+  },
+  "gui.xaero_entity_radar_color": {
+    "en": "Color:"
+  },
+  "gui.xaero_entity_radar_visiblity": {
+    "en": "Visibility:"
+  },
+  "gui.xaero_entity_radar_names": {
+    "en": "Names:"
+  },
+  "gui.xaero_entity_radar_icons": {
+    "en": "Icons/Heads:"
+  },
+  "gui.xaero_box_entity_radar_names": {
+    "en": "Render entity names under the dots or icons/heads. \n \n Option \"Player List\" - render only when the \"List Players\" key binding (TAB by default) is pressed."
+  },
+  "gui.xaero_light_overlay_status": {
+    "en": "Using Light Overlay"
+  },
+  "gui.xaero_light_overlay": {
+    "en": "Light Overlay"
+  },
+  "gui.xaero_light_overlay_type": {
+    "en": "Light Overlay"
+  },
+  "gui.xaero_light_overlay_color": {
+    "en": "Color"
+  },
+  "gui.xaero_light_overlay_max_light": {
+    "en": "Max Light"
+  },
+  "gui.xaero_light_overlay_min_light": {
+    "en": "Min Light"
+  },
+  "gui.xaero_toggle_light_overlay": {
+    "en": "Toggle Light Overlay"
+  },
+  "gui.xaero_box_light_overlay_type": {
+    "en": "Using this overlay can negatively affect the game performance because it currently does not use the World Map mod chunks and increases the minimap updating frequency. Do not keep it active all the time."
+  },
+  "gui.xaero_day": {
+    "en": "Day"
+  },
+  "gui.xaero_tamed": {
+    "en": "Tamed Mobs"
+  },
+  "gui.xaero_untamed_color": {
+    "en": "Untamed Color"
+  },
+  "gui.xaero_icons_list": {
+    "en": "Player List"
+  },
+  "gui.xaero_icons_always": {
+    "en": "Always"
+  },
+  "gui.xaero_icons_off": {
+    "en": "No Icons"
+  },
+  "gui.xaero_box_entity_radar_icons": {
+    "en": "Render entity icons instead of colored dots. \n \n Option \"Player List\" - render only when the \"List Players\" key binding (TAB by default) is pressed."
+  },
+  "gui.xaero_dot_name_scale": {
+    "en": "Dot Name Scale"
+  },
+  "gui.xaero_entity_heads_scale": {
+    "en": "Entity Icon Scale"
+  },
+  "gui.xaero_box_minimap_size": {
+    "en": "Size of the minimap frame that affects how much is visible. Square-shaped minimap is forced into the non-rotating mode (option \"Lock Minimap North\") when the size is greater than 180. \n \n For the \"Auto\" option, go all the way to the left. \n \n Size values in older mod versions: \n Tiny - 57 \n Small - 85 \n Medium - 113 \n Large - 169"
+  },
+  "gui.xaero_auto_clamp_depth": {
+    "en": "Auto"
+  },
+  "gui.xaero_waypoints_clamp_depth": {
+    "en": "Clamp Depth"
+  },
+  "gui.xaero_waypoints_distance_scale": {
+    "en": "Waypoint Distance Text Scale"
+  },
+  "gui.xaero_waypoints_name_scale": {
+    "en": "Waypoint Name Text Scale"
+  },
+  "gui.xaero_box_waypoints_clamp_depth": {
+    "en": "The screen depth at which in-world waypoints stop getting smaller when you go further away from them. \n Use this if you want to make waypoints that are far away bigger/smaller on the screen. Use the \"Waypoint In-World Scale\" setting to also affect the size of waypoints when you are close to them. \n \n For the \"Auto\" option, go all the way to the left. \n The automatic option attempts to give you the best value for the default values of scale types, taking your FOV and screen height into account. \n \n Default values in older mod versions: \n Clamp Depth: 12 \n In-World Scale: 2.5 \n Name Text Scale: 0.5 \n Distance Text Scale: 0.8"
+  },
+  "gui.xaero_box_waypoints_distance_scale": {
+    "en": "Scale of the text displaying the distance to a waypoint in world. \n \n Default values in older mod versions: \n Clamp Depth: 12 \n In-World Scale: 2.5 \n Name Text Scale: 0.5 \n Distance Text Scale: 0.8"
+  },
+  "gui.xaero_box_waypoints_name_scale": {
+    "en": "Scale of the text displaying the name of a waypoint in world. \n \n Default values in older mod versions: \n Clamp Depth: 12 \n In-World Scale: 2.5 \n Name Text Scale: 0.5 \n Distance Text Scale: 0.8"
+  },
+  "gui.xaero_box_waypoints_scale": {
+    "en": "Scale of waypoints in world. Use this to change the scale of all waypoints in world, including those that are near you. Use the \"Clamp Depth\" setting to specifically affect the size of waypoints that are far away. \n \n Default values in older mod versions: \n Clamp Depth: 12 \n In-World Scale: 2.5 \n Name Text Scale: 0.5 \n Distance Text Scale: 0.8"
+  },
+  "gui.xaero_waypoint_shared": {
+    "en": "%1$s shared a waypoint called \"%2$s\"! §2§n[Add]"
+  },
+  "gui.xaero_waypoint_shared_dimension": {
+    "en": "%1$s shared a waypoint called \"%2$s\" from %3$s! §2§n[Add]"
+  },
+  "gui.xaero_waypoint_unknown_dimension": {
+    "en": "an unknown dimension"
+  },
+  "gui.xaero_uses_worldmap_value": {
+    "en": "Setting value is taken from the world map settings!"
+  },
+  "gui.xaero_uses_worldmap_hard_value": {
+    "en": "Setting value cannot be configured when using the world map chunks!"
+  },
+  "gui.xaero_dots_style": {
+    "en": "Entity Dots Style"
+  },
+  "gui.xaero_dots_style_default": {
+    "en": "Default"
+  },
+  "gui.xaero_dots_style_legacy": {
+    "en": "Legacy"
+  },
+  "gui.xaero_slopes_default_3d": {
+    "en": "Default 3D"
+  },
+  "gui.xaero_slopes_default_2d": {
+    "en": "Default 2D"
+  },
+  "gui.xaero_ui_scale": {
+    "en": "UI Scale"
+  },
+  "gui.xaero_ui_scale_auto": {
+    "en": "Auto"
+  },
+  "gui.xaero_ui_scale_mc": {
+    "en": "UI"
+  },
+  "gui.xaero_box_ui_scale": {
+    "en": "Scale of text and other minimap UI elements. Not made for zooming in or resizing. There are separate options for that."
+  },
+  "gui.xaero_pushbox_normal": {
+    "en": "Normal"
+  },
+  "gui.xaero_pushbox_screen_height": {
+    "en": "Screen Height"
+  },
+  "gui.xaero_pushbox_boss_health": {
+    "en": "Boss Health Push Box"
+  },
+  "gui.xaero_pushbox_potion_effects": {
+    "en": "Potion Effects Push Box"
+  },
+  "gui.xaero_box_pushbox_boss_health": {
+    "en": "An invisible box around the vanilla boss health display that pushes the mod's interfaces out of the way. \n \n Normal type's collision box is equal to its size and only pushes interfaces by the necessary distance. \n \n Screen Height type's collision box is stretched across the whole screen height and always shifts colliding interfaces vertically by the Normal type's height. This can be very useful when you have multiple interfaces in a column and want all of them to be pushed."
+  },
+  "gui.xaero_box_pushbox_potion_effects": {
+    "en": "An invisible box around the vanilla potion effects display that pushes the mod's interfaces out of the way. \n \n Normal type's collision box is equal to its size and only pushes interfaces by the necessary distance. \n \n Screen Height type's collision box is stretched across the whole screen height and always shifts colliding interfaces vertically by the Normal type's height. This can be very useful when you have multiple interfaces in a column and want all of them to be pushed."
+  },
+  "gui.xaero_minimap_frame": {
+    "en": "Frame Style"
+  },
+  "gui.xaero_minimap_frame_color": {
+    "en": "Frame Color"
+  },
+  "gui.xaero_box_minimap_frame_color": {
+    "en": "The color of the minimap frame for the non-default colored frame styles."
+  },
+  "gui.xaero_minimap_frame_default": {
+    "en": "Default"
+  },
+  "gui.xaero_minimap_frame_colored_thick": {
+    "en": "Colored"
+  },
+  "gui.xaero_minimap_frame_colored_thin": {
+    "en": "Colored Thin"
+  },
+  "gui.xaero_compass_north": {
+    "en": "N"
+  },
+  "gui.xaero_compass_east": {
+    "en": "E"
+  },
+  "gui.xaero_compass_south": {
+    "en": "S"
+  },
+  "gui.xaero_compass_west": {
+    "en": "W"
+  },
+  "gui.xaero_compass_scale": {
+    "en": "Compass Scale On-Map"
+  },
+  "gui.xaero_box_compass_scale": {
+    "en": "The scale of the compass letters NESW when using the on-map compass location."
+  },
+  "gui.xaero_minimap_compass_inside_frame": {
+    "en": "On Map"
+  },
+  "gui.xaero_minimap_compass_on_frame": {
+    "en": "On Frame"
+  },
+  "gui.xaero_compass_color": {
+    "en": "Compass Shadow Color"
+  },
+  "gui.xaero_box_compass_over_wp2": {
+    "en": "Render compass letters (N, E, S, W) over the on-map waypoints. This only works for the on-frame compass location."
+  },
+  "effect.xaerominimap.no_minimap": {
+    "en": "No Minimap"
+  },
+  "effect.xaerominimap.no_entity_radar": {
+    "en": "No Entity Radar"
+  },
+  "effect.xaerominimap.no_waypoints": {
+    "en": "No Waypoints"
+  },
+  "effect.xaerominimap.no_cave_maps": {
+    "en": "No Cave Maps"
+  },
+  "effect.xaerominimap.no_minimap_harmful": {
+    "en": "No Minimap"
+  },
+  "effect.xaerominimap.no_entity_radar_harmful": {
+    "en": "No Entity Radar"
+  },
+  "effect.xaerominimap.no_waypoints_harmful": {
+    "en": "No Waypoints"
+  },
+  "effect.xaerominimap.no_cave_maps_harmful": {
+    "en": "No Cave Maps"
+  },
+  "effect.xaerominimap.no_minimap_beneficial": {
+    "en": "No Minimap"
+  },
+  "effect.xaerominimap.no_entity_radar_beneficial": {
+    "en": "No Entity Radar"
+  },
+  "effect.xaerominimap.no_waypoints_beneficial": {
+    "en": "No Waypoints"
+  },
+  "effect.xaerominimap.no_cave_maps_beneficial": {
+    "en": "No Cave Maps"
+  },
+  "gui.xaero_radar_item_frames": {
+    "en": "Display Item Frame Dots"
+  },
+  "gui.xaero_show_dimension_name": {
+    "en": "Display Current Dimension"
+  },
+  "gui.xaero_unknown_biome": {
+    "en": "Unknown Biome"
+  },
+  "gui.xaero_light_value": {
+    "en": "Light: %d"
+  },
+  "gui.xaero_teleport_y_unknown": {
+    "en": "You can't teleport to a waypoint that doesn't specify the Y coordinate. Edit the waypoint to be able to teleport to it."
+  },
+  "gui.xaero_box_waypoints_distance_scale2": {
+    "en": "Scale of the text displaying the distance to a waypoint in world."
+  },
+  "gui.xaero_box_waypoints_name_scale2": {
+    "en": "Scale of the text displaying the name of a waypoint in world."
+  },
+  "gui.xaero_box_ingame_waypoint_icon_scale": {
+    "en": "Scale of the waypoint icons in world."
+  },
+  "gui.xaero_ingame_waypoint_icon_scale": {
+    "en": "In-World Waypoint Icon Scale"
+  },
+  "gui.xaero_ingame_waypoint_close_scale": {
+    "en": "In-World Waypoint Up-Close Scale"
+  },
+  "gui.xaero_box_ingame_waypoint_close_scale": {
+    "en": "Scale of the waypoints in world when you are very close to them. To change the scale of waypoints that are far away, use the \"In-World Waypoint Icon Scale\", \"Waypoint Distance Text Scale\" and \"Waypoint Name Text Scale\" settings."
+  },
+  "gui.xaero_entity_icon_name_fallback": {
+    "en": "Entity Name When Icon Fails"
+  },
+  "gui.xaero_minimap_view_settings": {
+    "en": "View Settings"
+  },
+  "gui.xaero_entity_radar_settings": {
+    "en": "Entity Radar Settings"
+  },
+  "gui.xaero_entity_radar_categories": {
+    "en": "Entity Category Settings"
+  },
+  "gui.xaero_minimap_block_map_settings": {
+    "en": "Block Map Settings"
+  },
+  "gui.xaero_overlay_settings": {
+    "en": "Overlay Settings"
+  },
+  "gui.xaero_minimap_info_settings": {
+    "en": "Information Settings"
+  },
+  "gui.xaero_waypoint_settings": {
+    "en": "Waypoint Settings"
+  },
+  "gui.xaero_minimap_misc_settings": {
+    "en": "Miscellaneous Settings"
+  },
+  "gui.xaero_entity_radar_category": {
+    "en": "Category:"
+  },
+  "gui.xaero_multiple_waypoint_info": {
+    "en": "Multiple Waypoint Distances"
+  },
+  "gui.xaero_box_multiple_waypoint_info": {
+    "en": "Whether the distance can be displayed for multiple waypoints in world at once. By default, only the distance to the closest waypoint to the crosshair is displayed. Use the \"Distance to WP\" setting to configure which waypoints the distance could even be shown for."
+  },
+  "gui.xaero_while_sneaking": {
+    "en": "Sneaking"
+  },
+  "gui.xaero_multiple_waypoints_always": {
+    "en": "Always"
+  },
+  "gui.xaero_narrator_select_nothing": {
+    "en": "Nothing"
+  },
+  "gui.xaero_category_expanded_options": {
+    "en": "%s (Choose an Option)"
+  },
+  "gui.xaero_entity_category_root": {
+    "en": "Any"
+  },
+  "gui.xaero_entity_category_living": {
+    "en": "Living"
+  },
+  "gui.xaero_entity_category_hostile": {
+    "en": "Hostile"
+  },
+  "gui.xaero_entity_category_friendly": {
+    "en": "Friendly"
+  },
+  "gui.xaero_entity_category_hostile_tamed": {
+    "en": "Tamed"
+  },
+  "gui.xaero_entity_category_friendly_tamed": {
+    "en": "Tamed"
+  },
+  "gui.xaero_entity_category_players": {
+    "en": "Player"
+  },
+  "gui.xaero_entity_category_same_team": {
+    "en": "From the Same Team"
+  },
+  "gui.xaero_entity_category_other_teams": {
+    "en": "From Other Teams"
+  },
+  "gui.xaero_entity_category_items": {
+    "en": "Item"
+  },
+  "gui.xaero_entity_category_other_entities": {
+    "en": "Other"
+  },
+  "gui.xaero_category_settings": {
+    "en": "Settings"
+  },
+  "gui.xaero_category_include_list": {
+    "en": "Include List"
+  },
+  "gui.xaero_box_category_include_list2": {
+    "en": "A list of entities to include in the (sub-)category on top of the entities included by the \"Hard Include\"."
+  },
+  "gui.xaero_category_exclude_list": {
+    "en": "Exclude List"
+  },
+  "gui.xaero_box_category_exclude_list2": {
+    "en": "A list of entities to exclude from the entities already included in the (sub-)category. Can work both as a \"whitelist\" and a \"blacklist\" depending on the exclusion mode you choose. This does not remove entities from the entity radar, unless you're excluding from the root \"Any\" category. The \"Display\" setting can remove entities from the radar."
+  },
+  "gui.xaero_category_add_subcategory": {
+    "en": "Add Sub-Category"
+  },
+  "gui.xaero_category_hard_include": {
+    "en": "Hard Include"
+  },
+  "gui.xaero_box_category_hard_include2": {
+    "en": "Controls which entities to automatically include in the (sub-)category without having to put them in the include list manually."
+  },
+  "gui.xaero_category_list_add": {
+    "en": "Add To List..."
+  },
+  "gui.xaero_category_exclude_list_mode": {
+    "en": "Exclusion Mode"
+  },
+  "gui.xaero_category_name": {
+    "en": "Category Name..."
+  },
+  "gui.xaero_category_confirm": {
+    "en": "Confirm"
+  },
+  "gui.xaero_category_delete": {
+    "en": "Delete Category"
+  },
+  "gui.xaero_category_delete_confirm": {
+    "en": "Delete the following category?"
+  },
+  "gui.xaero_category_enable_protection": {
+    "en": "Protection: OFF"
+  },
+  "gui.xaero_category_disable_protection": {
+    "en": "Protection: ON"
+  },
+  "gui.xaero_category_disable_protection_confirm": {
+    "en": "Disable protection for the following category?"
+  },
+  "gui.xaero_category_enable_protection_confirm": {
+    "en": "Enable protection for the following category?"
+  },
+  "gui.xaero_box_category_protection": {
+    "en": "Category protection prevents you from (accidentally) deleting, moving, renaming a category or changing its \"Hard Include\" setting."
+  },
+  "gui.xaero_category_protected_category": {
+    "en": "Protected!"
+  },
+  "gui.xaero_category_category_move_up": {
+    "en": "Increase Priority"
+  },
+  "gui.xaero_category_category_move_down": {
+    "en": "Decrease Priority"
+  },
+  "gui.xaero_category_delete_list_element": {
+    "en": "Delete"
+  },
+  "gui.xaero_category_settings_confirm": {
+    "en": "Confirm"
+  },
+  "gui.xaero_category_settings_cancel": {
+    "en": "Cancel"
+  },
+  "gui.xaero_category_settings_cancel_confirm": {
+    "en": "Leave without saving your changes?"
+  },
+  "gui.xaero_category_settings_reset": {
+    "en": "Reset Defaults"
+  },
+  "gui.xaero_category_settings_reset_confirm1": {
+    "en": "Reset the category configuration to default values?"
+  },
+  "gui.xaero_category_settings_reset_confirm2": {
+    "en": "Custom categories will be removed and the default ones will be reset."
+  },
+  "gui.xaero_radar_displayed": {
+    "en": "Display"
+  },
+  "gui.xaero_radar_dots_color": {
+    "en": "Dot Color"
+  },
+  "gui.xaero_radar_icons_displayed": {
+    "en": "Icons"
+  },
+  "gui.xaero_radar_names_displayed": {
+    "en": "Names"
+  },
+  "gui.xaero_radar_render_order": {
+    "en": "Render Order"
+  },
+  "gui.xaero_box_radar_render_order": {
+    "en": "Controls the order in which the radar categories are rendered. A lower number means being rendered earlier. However, in the newer Minecraft versions dots are always rendered on top of the icons. The order still applies within dot or icon rendering though."
+  },
+  "gui.xaero_radar_dots_color_team_colour": {
+    "en": "Team Color"
+  },
+  "gui.xaero_box_always_entity_nametags2": {
+    "en": "Always render names for entities with name tags regardless of what the name setting is set to."
+  },
+  "gui.xaero_radar_setting_displayed": {
+    "en": "Display Radar"
+  },
+  "gui.xaero_radar_setting_names": {
+    "en": "Display Names"
+  },
+  "gui.xaero_radar_setting_icons": {
+    "en": "Display Icons"
+  },
+  "gui.xaero_toggle_entity_radar": {
+    "en": "Toggle Entity Radar"
+  },
+  "narration.xaero_ui_list_left_right_usage": {
+    "en": "Press LEFT and RIGHT buttons to select a column within the entry."
+  },
+  "gui.xaero_category_help2": {
+    "en": "Select a sub-category and go to its Settings to configure things like dot color, names, icons etc. \n \n Sub-categories that are higher on the list are prioritized when multiple sub-categories include the same entity! Keep that in mind when creating custom categories. Usually, a new custom category should be placed at the top."
+  },
+  "gui.xaero_update_notification": {
+    "en": "Update Notifications"
+  },
+  "gui.xaero_category_cut": {
+    "en": "Cut/Move §e%1$s"
+  },
+  "gui.xaero_category_paste": {
+    "en": "Paste §e%1$s§r Into §e%2$s"
+  },
+  "gui.xaero_category_paste_cancel": {
+    "en": "Cancel Cut/Paste"
+  },
+  "gui.xaero_category_duplicate": {
+    "en": "Duplicate §e%1$s"
+  },
+  "gui.xaero_category_duplicate_confirm": {
+    "en": "Duplicate the following category?"
+  },
+  "gui.xaero_reverse_entity_radar": {
+    "en": "Reverse Radar Render Order"
+  },
+  "gui.xaero_adjust_height_for_carpetlike_blocks": {
+    "en": "Adjust Y For Short Blocks"
+  },
+  "gui.xaero_box_adjust_height_for_carpetlike_blocks": {
+    "en": "Subtract 1 from the height value for short carpetlike blocks, e.g. carpet, 1-layer snow, lilypad etc. This prevents such blocks from causing harsh shading on the map like a full block."
+  },
+  "gui.xaero_box_category": {
+    "en": "View/Edit §e%1$s"
+  },
+  "gui.xaero_box_category_settings": {
+    "en": "Settings For §e%1$s"
+  },
+  "gui.xaero_auto_convert_wp_distance_km": {
+    "en": "Convert Distance to KM at"
+  },
+  "gui.xaero_auto_convert_wp_distance_km_never": {
+    "en": "Never"
+  },
+  "gui.xaero_waypoint_distance_precision": {
+    "en": "Waypoint Distance Precision"
+  },
+  "gui.xaero_sort_angle": {
+    "en": "Angular Distance"
+  },
+  "gui.xaero_toggle_enabled": {
+    "en": "Enabled"
+  },
+  "gui.xaero_toggle_disabled": {
+    "en": "Disabled"
+  },
+  "gui.xaero_main_entity_dot_size": {
+    "en": "Main Entity Dot Size"
+  },
+  "gui.xaero_category_settings_save_confirm": {
+    "en": "Save changes before you exit?"
+  },
+  "gui.xaero_category_settings_save_confirm_warning": {
+    "en": "Warning: This confirmation screen was recently replaced!"
+  },
+  "gui.xaero_start_fading_at": {
+    "en": "Min Y Distance For Depth Fade"
+  },
+  "gui.xaero_box_start_fading_at": {
+    "en": "Minimum Y level difference requirement for an entity to start darkening on the radar when the \"Show Entity Depth\" setting is enabled."
+  },
+  "gui.xaero_start_fading_at_auto": {
+    "en": "Auto"
+  },
+  "gui.xaero_legacy_color": {
+    "en": "Legacy"
+  },
+  "gui.xaero_partial_y_teleportation": {
+    "en": "Use Y With Partial When TP"
+  },
+  "gui.xaero_box_partial_y_teleportation": {
+    "en": "When teleporting to a waypoint, offset the Y coordinate by 0.5 to avoid falling through carpet-like blocks into the void. Otherwise, the integer Y coordinate is used."
+  },
+  "gui.xaero_delete_reached_deathpoints": {
+    "en": "Delete Reached Deathpoints"
+  },
+  "gui.xaero_box_delete_reached_deathpoints": {
+    "en": "Automatically delete deathpoints when you are within 4 blocks from them. This requires the deathpoint to be visible in world or on the minimap. A deathpoint is protected from deletion for 5 seconds after its creation."
+  },
+  "gui.xaero_hide_minimap_under_screen": {
+    "en": "Hide When Under Screen"
+  },
+  "gui.xaero_box_hide_minimap_under_screen": {
+    "en": "Hide the minimap when a GUI screen is open, e.g. the inventory, with the exception of minimap-related screens and the chat screen."
+  },
+  "gui.xaero_north_compass_color": {
+    "en": "North Compass Color"
+  },
+  "gui.xaero_north_compass_color_default": {
+    "en": "Default"
+  },
+  "gui.xaero_category_add_to_list_custom": {
+    "en": "Confirm Custom Input: %1$s"
+  },
+  "gui.xaero_box_category_list_add": {
+    "en": "Supports player names, entity/item identifiers or patterns with special characters * ) ( and |. \n \n * - matches anything. \n )( - parenthesis, mostly for usage with |. \n | - the OR operator to match different sequences in the same location. \n \n For example: \n minecraft:creeper \n minecraft:zombie(_villager|_horse) - zombie villagers and horses. \n minecraft:a*l - any vanilla entity which starts with 'a' and ends with 'l'."
+  },
+  "gui.xaero_using_custom_subworld": {
+    "en": "Waypoints: %1$s"
+  },
+  "gui.xaero_hide_minimap_under_f3": {
+    "en": "Hide When Under F3"
+  },
+  "gui.xaero_box_hide_minimap_under_f3": {
+    "en": "Hide the minimap when the F3 debug screen is enabled."
+  },
+  "gui.xaero_entity_display_height": {
+    "en": "Display Height"
+  },
+  "gui.xaero_entity_display_height_full": {
+    "en": "Display Entity Height"
+  },
+  "gui.xaero_block_light_value": {
+    "en": "BL: %d"
+  },
+  "gui.xaero_sky_light_value": {
+    "en": "SL: %d"
+  },
+  "gui.xaero_all_light_value": {
+    "en": "L: %d"
+  },
+  "gui.xaero_both_light_value": {
+    "en": "BL: %d SL: %d"
+  },
+  "gui.xaero_toggle_manual_cave_mode": {
+    "en": "Toggle Manual Cave Mode"
+  },
+  "gui.xaero_manual_cave_mode": {
+    "en": "Manual Cave Mode"
+  },
+  "gui.xaero_manual_cave_mode_start": {
+    "en": "Manual Cave Mode Start Y"
+  },
+  "gui.xaero_box_manual_cave_mode_start": {
+    "en": "Which Y level to start mapping blocks from when the manual cave mode is enabled. Manual cave mode can be toggled with a key binding. For the \"Auto\" option, go all the way to the left."
+  },
+  "gui.xaero_manual_cave_mode_start_auto": {
+    "en": "Auto"
+  },
+  "gui.xaero_chunk_grid_line_width": {
+    "en": "Chunk Grid Line Width"
+  },
+  "gui.xaero_radar_render_over_minimap": {
+    "en": "Render Over Minimap Frame"
+  },
+  "gui.xaero_box_radar_render_over_minimap": {
+    "en": "Render the entities over the minimap frame instead of rendering them inside the frame. Entities rendered this way act similarly to the waypoints and stick to the border when out of bounds. Visible entities are still limited to the ones loaded on the game client side though. \n \n Option \"Player List\" - render over minimap only when the \"List Players\" key binding (TAB by default) is pressed."
+  },
+  "gui.xaero_radar_render_radar_over_frame": {
+    "en": "Render Radar Over Frame"
+  },
+  "gui.xaero_radar_over_map_never": {
+    "en": "Never"
+  },
+  "gui.xaero_radar_over_map_list": {
+    "en": "Player List"
+  },
+  "gui.xaero_radar_over_map_always": {
+    "en": "Always"
+  },
+  "gui.xaero_compass_over_everything": {
+    "en": "Compass Over Everything"
+  },
+  "gui.xaero_box_compass_over_everything": {
+    "en": "Render the cardinal direction letters (N, E, S, W) above all map elements, as opposed to under some, e.g. waypoints."
+  },
+  "gui.xaero_waypoint_server_shared": {
+    "en": "Server"
+  },
+  "gui.xaero_waypoint_somebody_shared": {
+    "en": "Somebody"
+  },
+  "gui.xaero_tracked_players": {
+    "en": "Display Tracked Players"
+  },
+  "gui.xaero_box_tracked_players": {
+    "en": "Display players whose locations are shared with you in one way or another (usually your party) when they are out of the minimap frame bounds or not visible for another reason."
+  },
+  "gui.xaero_toggle_pac_chunk_claims": {
+    "en": "Toggle Chunk Claims"
+  },
+  "gui.xaero_pac_marked_for_forceload": {
+    "en": " (Forceloadable)"
+  },
+  "gui.xaero_pac_claim_tooltip": {
+    "en": "%1$s's Claim%2$s"
+  },
+  "gui.xaero_pac_server_claim_tooltip": {
+    "en": "Server Claim%1$s"
+  },
+  "gui.xaero_pac_expired_claim_tooltip": {
+    "en": "Expired Claim%1$s"
+  },
+  "gui.xaero_pac_claims": {
+    "en": "Display Chunk Claims"
+  },
+  "gui.xaero_box_pac_claims": {
+    "en": "Display chunk claims from the Open Parties and Claims mod as a colored overlay."
+  },
+  "gui.xaero_pac_claims_border_opacity": {
+    "en": "Chunk Claims Border Opacity"
+  },
+  "gui.xaero_box_pac_claims_border_opacity": {
+    "en": "The opacity of the chunk claims overlay border color. Chunk claims require the Open Parties and Claims mod."
+  },
+  "gui.xaero_pac_claims_fill_opacity": {
+    "en": "Chunk Claims Fill Opacity"
+  },
+  "gui.xaero_box_pac_claims_fill_opacity": {
+    "en": "The opacity of the chunk claims overlay fill color. Chunk claims require the Open Parties and Claims mod."
+  },
+  "gui.xaero_pac_current_claim": {
+    "en": "Display Current Claim"
+  },
+  "gui.xaero_box_pac_current_claim": {
+    "en": "Display claim information about the chunk that you are in. Chunk claims require the Open Parties and Claims mod."
+  },
+  "gui.xaero_category_include_list_include_in_super": {
+    "en": "Include in Super-Category"
+  },
+  "gui.xaero_box_category_include_list_include_in_super": {
+    "en": "Automatically include all entities from this list, and other lists included in this category, in the super-category/parent of this category, except the entities in the exclude list. That way you don't have to manually add duplicates on each level."
+  },
+  "gui.xaero_box_category_include_list_include_in_super2": {
+    "en": "Automatically include all elements from this list, and other sub-lists included in this category, in the super-category/parent of this category. That way you don't have to manually add duplicates on each level. Keep in mind that super-categories are not going to check the exclusion lists of this category."
+  },
+  "gui.xaero_temp_waypoints_global": {
+    "en": "Global Temporary Waypoints"
+  },
+  "gui.xaero_box_temp_waypoints_global": {
+    "en": "When enabled, temporary waypoints are treated as global waypoints and ignore the waypoint render distance limits."
+  },
+  "gui.xaero_keep_enlarged_minimap_unlocked": {
+    "en": "Keep Rotation When Enlarged"
+  },
+  "gui.xaero_box_keep_enlarged_minimap_unlocked": {
+    "en": "Do not lock the minimap to north when enlarged if possible, which is only when using the circle shape at the time of writing this."
+  },
+  "gui.xaero_enlarged_minimap_a_toggle": {
+    "en": "Toggled Enlarged Minimap"
+  },
+  "gui.xaero_box_enlarged_minimap_a_toggle": {
+    "en": "Treat the \"Enlarge Minimap\" key binding as a toggle instead of having to hold it."
+  },
+  "gui.xaero_waypoint_visibility_type_world_map_local": {
+    "en": "World Map Loc."
+  },
+  "gui.xaero_waypoint_visibility_type_world_map_global": {
+    "en": "World Map Glo."
+  },
+  "gui.xaero_box_visibility_type": {
+    "en": "In-World/Minimap Visibility Type \n \n Local - only visible when in the maximum waypoint render distance \n Global - always visible \n World Map Loc. - not visible but is considered local \n World Map Glo. - not visible but is considered global"
+  },
+  "gui.xaero_option_requires_ingame": {
+    "en": "This option requires you to be in game."
+  },
+  "gui.xaero_alternative_list_players": {
+    "en": "\"List Players\" Alternative"
+  },
+  "gui.xaero_display_stained_glass": {
+    "en": "Display Stained Glass"
+  },
+  "gui.xaero_waypoint_onmap_scale": {
+    "en": "On-Map Waypoint Scale"
+  },
+  "gui.xaero_waypoint_onmap_scale_auto": {
+    "en": "Auto"
+  },
+  "gui.xaero_switch_to_auto_on_death": {
+    "en": "Auto Sub-World On Death"
+  },
+  "gui.xaero_box_switch_to_auto_on_death": {
+    "en": "Whether to switch the waypoint sub-world to auto on deathpoint creation. This doesn't affect what sub-world the deathpoint is created in."
+  },
+  "gui.xaero_zoom_on_enlarge": {
+    "en": "Zoom Level When Enlarged"
+  },
+  "gui.xaero_zoom_on_enlarge_auto": {
+    "en": "Auto"
+  },
+  "gui.xaero_sort_color": {
+    "en": "Color"
+  },
+  "gui.xaero_weather_display": {
+    "en": "Display Weather Info"
+  },
+  "gui.xaero_weather_raining": {
+    "en": "Raining/Snowing"
+  },
+  "gui.xaero_weather_thundering": {
+    "en": "Thundering"
+  },
+  "gui.xaero_dropdown_waypoint_color": {
+    "en": "Waypoint Color"
+  },
+  "gui.xaero_dropdown_waypoint_set": {
+    "en": "Waypoint Set"
+  },
+  "gui.xaero_dropdown_waypoint_container": {
+    "en": "Waypoint Server/World"
+  },
+  "gui.xaero_dropdown_waypoint_world": {
+    "en": "Waypoint Sub-World/Dimension"
+  },
+  "gui.xaero_dropdown_transfer_worlds1": {
+    "en": "From Sub-World/Dimension"
+  },
+  "gui.xaero_dropdown_transfer_worlds2": {
+    "en": "To Sub-World/Dimension"
+  },
+  "gui.xaero_dropdown_transfer_containers1": {
+    "en": "From Server/World"
+  },
+  "gui.xaero_dropdown_transfer_containers2": {
+    "en": "To Server/World"
+  },
+  "gui.xaero_dropdown_selected_narration": {
+    "en": "%1$s is selected."
+  },
+  "gui.xaero_infodisplay_coords": {
+    "en": "Coordinates"
+  },
+  "gui.xaero_infodisplay_dimension": {
+    "en": "Dimension"
+  },
+  "gui.xaero_infodisplay_biome": {
+    "en": "Biome"
+  },
+  "gui.xaero_infodisplay_weather": {
+    "en": "Weather"
+  },
+  "gui.xaero_infodisplay_light_level": {
+    "en": "Light Level"
+  },
+  "gui.xaero_infodisplay_time": {
+    "en": "Game Time"
+  },
+  "gui.xaero_infodisplay_highlights": {
+    "en": "Highlight Info (e.g. Claims)"
+  },
+  "gui.xaero_infodisplay_angles": {
+    "en": "Facing Angles"
+  },
+  "gui.xaero_infodisplay_light_overlay_indicator": {
+    "en": "Light Overlay Status"
+  },
+  "gui.xaero_infodisplay_manual_cave_mode_indicator": {
+    "en": "Manual Cave Mode Status"
+  },
+  "gui.xaero_infodisplay_custom_sub_world": {
+    "en": "Custom Waypoint Sub-World"
+  },
+  "gui.xaero_dropdown_info_display_text_color": {
+    "en": "Text Color"
+  },
+  "gui.xaero_dropdown_info_display_background_color": {
+    "en": "Text Background Color"
+  },
+  "gui.xaero_minimap_info_display_manager": {
+    "en": "Info Display Manager"
+  },
+  "gui.xaero_minimap_info_display_manager_help": {
+    "en": "Click and drag the elements to change the order of the displayed information."
+  },
+  "gui.xaero_info_display_background_opacity": {
+    "en": "Info Display Background Opacity"
+  },
+  "gui.xaero_box_info_display_background_opacity": {
+    "en": "The opacity of the colored backgrounds of information types that have a background enabled in the info display manager."
+  },
+  "gui.xaero_infodisplay_chunk_coords": {
+    "en": "Chunk Coordinates"
+  },
+  "gui.xaero_entity_display_height_actual": {
+    "en": "Actual"
+  },
+  "gui.xaero_entity_display_height_relative": {
+    "en": "Relative"
+  },
+  "gui.xaero_entity_display_height_direction": {
+    "en": "Direction"
+  },
+  "gui.xaero_destination": {
+    "en": "Destination"
+  },
+  "gui.xaero_box_waypoint_type": {
+    "en": "Enabled - regular waypoint \n Disabled - regular hidden waypoint \n Temporary - waypoint disappears on world exit \n Destination - waypoint disappears when reached"
+  },
+  "gui.xaero_infodisplay_real_time": {
+    "en": "Real Time"
+  },
+  "gui.xaero_cave_mode_toggle_timer": {
+    "en": "Cave Mode Toggle Timer"
+  },
+  "gui.xaero_box_cave_mode_toggle_timer": {
+    "en": "The minimum time to wait between toggles of cave mode to prevent flickering when quickly switching between being under blocks and not. The latest world map mod has a separate setting for this as well."
+  },
+  "gui.xaero_infodisplay_overworld_coords": {
+    "en": "Overworld Coordinates"
+  },
+  "gui.xaero_legible_cave_maps": {
+    "en": "Legible Cave Maps"
+  },
+  "gui.xaero_box_legible_cave_maps": {
+    "en": "Use depth-based lighting in cave mode instead of actual block lighting, making it easier to mentally separate the different cave layers."
+  },
+  "gui.xaero_uses_worldmap_screen_value": {
+    "en": "Setting value is taken from the world map screen!"
+  },
+  "gui.xaero_biome_blending": {
+    "en": "Biome Blending"
+  },
+  "gui.xaero_box_biome_blending": {
+    "en": "Smooth out biome color edges by sampling biome colors for multiple blocks for every block on the map. Turning this off can significantly improve performance when biome color calculation is modded to be much more heavyweight than vanilla."
+  },
+  "gui.xaero_box_minimap_info_display_manager": {
+    "en": "Configure and/or rearrange different types of info displayed under the minimap, such as current coordinates, facing angles, dimension, biome, weather, light level, game time, real time and more."
+  },
+  "gui.xaero_box_entity_radar_categories": {
+    "en": "Configure specific entity categories, which are usually players, hostile mobs, friendly mobs, items or other entities, separately instead of having the same configuration for every entity. You can even create your own custom categories for specific entity types."
+  },
+  "gui.xaero_box_compass": {
+    "en": "The cardinal directions displayed on the minimap."
+  },
+  "gui.xaero_box_compass_color": {
+    "en": "The color of the background/shadow under the cardinal directions displayed on the minimap."
+  },
+  "gui.xaero_box_north_compass_color": {
+    "en": "The color of the background/shadow under the north cardinal direction displayed on the minimap."
+  },
+  "gui.xaero_compass_scale_auto": {
+    "en": "Auto"
+  },
+  "gui.xaero_compass_scale2": {
+    "en": "Compass Scale"
+  },
+  "gui.xaero_box_compass_scale2": {
+    "en": "The scale of the cardinal direction letters NESW. For the \"Auto\" option, go all the way to the left."
+  },
+  "gui.xaero_entity_category_friend": {
+    "en": "Friend"
+  },
+  "gui.xaero_entity_category_tracked": {
+    "en": "Tracked (e.g. Party/Allies)"
+  },
+  "gui.xaero_dimension_scaled_max_waypoint_distance": {
+    "en": "Dimension-scaled Max WP Distance"
+  },
+  "gui.xaero_box_dimension_scaled_max_waypoint_distance": {
+    "en": "Scale the maximum waypoint render distance by the current dimension's coordinate scale (e.g. 1/8 in the Nether)."
+  },
+  "gui.xaero_box_waypoints_distance2": {
+    "en": "Maximum render distance for local waypoints. Global waypoints are not affected. By default, the maximum distance is scaled by the current dimension's coordinate scale. You can toggle this with \"Dimension-scaled Max WP Distance\"."
+  },
+  "gui.xaero_waypoint_shared2": {
+    "en": "%1$s shared a waypoint called \"%2$s\"!"
+  },
+  "gui.xaero_waypoint_shared_dimension2": {
+    "en": "%1$s shared a waypoint called \"%2$s\" from %3$s!"
+  },
+  "gui.xaero_waypoint_shared_add": {
+    "en": " [Add]"
+  },
+  "gui.xaero_tracked_players_on_map": {
+    "en": "On-Map Tracked Players"
+  },
+  "gui.xaero_box_tracked_players_on_map": {
+    "en": "Display markers on the minimap for players whose locations are shared with you in one way or another (usually your party) when they are out of the minimap frame bounds or not visible for another reason. The \"common\" config has an option \"everyoneTracksEveryone\" that enables tracking of every player."
+  },
+  "gui.xaero_tracked_players_in_world": {
+    "en": "In-World Tracked Players"
+  },
+  "gui.xaero_box_tracked_players_in_world": {
+    "en": "Display markers in the world for players whose locations are shared with you in one way or another (usually your party). The \"common\" config has an option \"everyoneTracksEveryone\" that enables tracking of every player."
+  },
+  "gui.xaero_tracked_player_world_icon_scale": {
+    "en": "Tracked Player In-World Scale"
+  },
+  "gui.xaero_box_tracked_player_world_icon_scale": {
+    "en": "Scale of the tracked player icons in world."
+  },
+  "gui.xaero_tracked_player_world_name_scale": {
+    "en": "Tracked Player Name Scale"
+  },
+  "gui.xaero_box_tracked_player_world_name_scale": {
+    "en": "Scale of the text displaying the name of a tracked player in world."
+  },
+  "gui.xaero_tracked_player_minimap_icon_scale": {
+    "en": "Tracked Player On-Map Scale"
+  },
+  "gui.xaero_box_tracked_player_minimap_icon_scale": {
+    "en": "Scale of the tracked player icons on the minimap."
+  },
+  "gui.xaero_toggle_tracked_players_on_map": {
+    "en": "Toggle Tracked Players On Map"
+  },
+  "gui.xaero_toggle_tracked_players_in_world": {
+    "en": "Toggle Tracked Players In World"
+  },
+  "gui.xaero_minimap_redirect_legacy": {
+    "en": "Disabled by a server plugin!"
+  },
+  "gui.xaero_minimap_redirect_item": {
+    "en": "Disabled because you're missing the configured required item in your hotbar: %1$s!"
+  },
+  "gui.xaero_minimap_item": {
+    "en": "Minimap Item"
+  },
+  "gui.xaero_box_minimap_item": {
+    "en": "The ID of an item required in the hotbar for the minimap and waypoints to function. Set it to \"-\" to have no item requirement."
+  },
+  "gui.xaero_category_editor_read_only": {
+    "en": "Read-only"
+  },
+  "gui.xaero_entity_category_editor_server_enforced": {
+    "en": "(Server-enforced)"
+  },
+  "gui.xaero_info_display_editor_server_enforced": {
+    "en": "(Server-enforced)"
+  },
+  "gui.xaero_config_redirect_fairplay": {
+    "en": "Disabled by fair-play mode enforced by the server!"
+  },
+  "gui.xaero_config_redirect_safe_mode": {
+    "en": "This value cannot be modified when the minimap is in safe mode."
+  },
+  "gui.xaero_teleport_default_command_rotation": {
+    "en": "Default Teleport Rotation Command"
+  },
+  "gui.xaero_box_teleport_default_command_rotation": {
+    "en": "The command used for waypoint teleportation with rotation if a world-specific or a server-specific command is not set in the Options menu in the waypoint screen."
+  },
+  "gui.xaero_unit_ms": {
+    "en": "ms"
+  },
+  "gui.xaero_unit_s": {
+    "en": "s"
+  },
+  "gui.xaero_hide_invisible_entities": {
+    "en": "Hide Invisible Entities"
+  },
+  "gui.xaero_minimap_server_profiles": {
+    "en": "Minimap Server Settings"
+  },
+  "gui.xaero_cave_mode_allowed_dimensions": {
+    "en": "Cave Mode Dimensions"
+  },
+  "gui.xaero_box_cave_mode_allowed_dimensions": {
+    "en": "A list of dimension IDs, separated by comas, where cave mode should work. If the list is empty (just []), cave mode works in every dimension."
+  },
+  "gui.xaero_mm_auto_cave_mode": {
+    "en": "Auto Cave Mode"
+  },
+  "gui.xaero_mm_box_auto_cave_mode": {
+    "en": "Enable cave mode automatically based on what's above you. The ceiling size refers to the size of a square ceiling of solid blocks that has to be detected above you to activate the cave mode. The solid blocks don't have to be on the same Y level."
+  },
+  "gui.xaero_box_cave_mode_allowed": {
+    "en": "Mapping mode that can go deeper than the surface blocks, mainly to display underground caves and interiors of buildings. Cave mode is usually enabled automatically (see \"Auto Cave Mode\"), but can also be toggled manually with a key binding (see \"Manual Cave Mode Start Y\")."
+  },
+  "gui.xaero_reset_config_profile_default": {
+    "en": "Reset Profile Defaults"
+  },
+  "gui.xaero_reset_config_profile_default_message": {
+    "en": "Are you sure you want to restore the default values in the config profile?"
+  },
+  "gui.xaero_reset_config_profile_default_message2": {
+    "en": "This action cannot be undone! Non-profile options aren't affected."
+  },
+  "gui.xaero_config_redirect_effect": {
+    "en": "Disabled by a status effect!"
+  },
+  "gui.xaero_further_zoomout": {
+    "en": "Further Zoom-out"
+  },
+  "gui.xaero_box_further_zoomout": {
+    "en": "Experimental! \n Not enabled by default due to potentially bad performance but will be in the future after some optimization."
+  },
+  "gui.xaero_minimap_undiscovered_opacity": {
+    "en": "Undiscovered Opacity"
+  },
+  "gui.xaero_box_minimap_undiscovered_opacity": {
+    "en": "The opacity of the black undiscovered areas on the map, relative to the main opacity setting."
+  },
+  "gui.xaero_waypoint_filter_box": {
+    "en": "Waypoint Filter"
+  },
+  "gui.xaero_waypoint_filter_box_suggestion": {
+    "en": "Filter..."
+  },
+  "gui.xaero_default_waystone_name": {
+    "en": "Waystone"
+  },
+  "gui.xaero_magenta": {
+    "en": "Magenta"
+  },
+  "gui.xaero_light_blue": {
+    "en": "Light Blue"
+  },
+  "gui.xaero_lime": {
+    "en": "Lime"
+  },
+  "gui.xaero_pink": {
+    "en": "Pink"
+  },
+  "gui.xaero_brown": {
+    "en": "Brown"
+  },
+  "gui.xaero_showing_third_party_deleted_waypoints": {
+    "en": "Show Deleted 3rd-Party WPs"
+  },
+  "gui.xaero_box_showing_third_party_deleted_waypoints": {
+    "en": "Show third-party waypoints that you have \"deleted\", e.g. waystone waypoints."
+  },
+  "gui.xaero_deleted": {
+    "en": "deleted"
+  },
+  "gui.xaero_discovered_waystone_waypoints": {
+    "en": "Discovered Waystone Waypoints"
+  },
+  "gui.xaero_box_discovered_waystone_waypoints": {
+    "en": "Automatically display discovered waystones (from the mods Waystones and Wraith Waystones) as waypoints. In Wraith Waystones, only activated ones are considered discovered."
+  },
+  "gui.xaero_other_waystone_waypoints": {
+    "en": "Other Waystone Waypoints"
+  },
+  "gui.xaero_box_other_waystone_waypoints": {
+    "en": "Automatically display other types of waystones (from the mods Waystones and Wraith Waystones) as waypoints. If supported (1.20.4+), this includes sharestones in the original Waystones mod. In Wraith Waystones, this includes unactivated global waystones."
+  },
+  "gui.xaero_waypoint_distance_in_menu": {
+    "en": "Waypoint Distance In Menu"
+  }
+}

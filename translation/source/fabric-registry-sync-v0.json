@@ -1,0 +1,22 @@
+{
+  "fabric-registry-sync-v0.unknown-remote.title.singular": {
+    "en": "Received a registry entry that is unknown to this client.\n",
+    "mod": "Entrada de registro recebida desconhecida pelo cliente."
+  },
+  "fabric-registry-sync-v0.unknown-remote.title.plural": {
+    "en": "Received %d registry entries that are unknown to this client.\n",
+    "mod": "%d entradas de registro recebidas desconhecidas pelo cliente."
+  },
+  "fabric-registry-sync-v0.unknown-remote.subtitle.1": {
+    "en": "This is usually caused by a mismatched mod set between the client and server.",
+    "mod": "A causa é uma incompatibilidade entre os mods do cliente e servidor."
+  },
+  "fabric-registry-sync-v0.unknown-remote.subtitle.2": {
+    "en": " See the client logs for more details.\nThe following registry entry namespaces may be related:\n\n",
+    "mod": " Veja os logs do cliente para saber mais.\nOs seguintes namespaces de entrada do registro podem estar relacionados:\n\n"
+  },
+  "fabric-registry-sync-v0.unknown-remote.footer": {
+    "en": "And %d more...",
+    "mod": "E mais %d..."
+  }
+}

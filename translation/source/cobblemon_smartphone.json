@@ -3,466 +3,617 @@
     "en": "Smartphone"
   },
   "cobblemon_smartphone.action.app_store": {
-    "en": "App Store"
+    "en": "App Store",
+    "mod": "Loja de Apps"
   },
   "cobblemon_smartphone.action.calculator": {
-    "en": "Calculator"
+    "en": "Calculator",
+    "mod": "Calculadora"
   },
   "cobblemon_smartphone.action.calendar": {
-    "en": "Calendar"
+    "en": "Calendar",
+    "mod": "Calendário"
   },
   "cobblemon_smartphone.action.cloud": {
-    "en": "Open Ender Chest"
+    "en": "Open Ender Chest",
+    "mod": "Abrir Ender Chest"
   },
   "cobblemon_smartphone.action.cobbledollars_shop": {
-    "en": "Open CobbleDollars Shop"
+    "en": "Open CobbleDollars Shop",
+    "mod": "Abrir Loja CobbleDollars"
   },
   "cobblemon_smartphone.action.cobblenav_fishingnav": {
-    "en": "Open FishingNav"
+    "en": "Open FishingNav",
+    "mod": "Abrir FishingNav"
   },
   "cobblemon_smartphone.action.cobblenav_pokenav": {
-    "en": "Open PokéNav"
+    "en": "Open PokéNav",
+    "mod": "Abrir PokéNav"
   },
   "cobblemon_smartphone.action.crafting": {
-    "en": "Open Crafting Table"
+    "en": "Open Crafting Table",
+    "mod": "Abrir Mesa de Crafting"
   },
   "cobblemon_smartphone.action.gps": {
-    "en": "Track Biomes"
+    "en": "Track Biomes",
+    "mod": "Rastrear Biomas"
   },
   "cobblemon_smartphone.action.heal": {
-    "en": "Heal Pokémon Party"
+    "en": "Heal Pokémon Party",
+    "mod": "Curar Pokémon da Equipe"
   },
   "cobblemon_smartphone.action.notes": {
-    "en": "Notes"
+    "en": "Notes",
+    "mod": "Notas"
   },
   "cobblemon_smartphone.action.pc": {
-    "en": "Open Pokémon Storage"
+    "en": "Open Pokémon Storage",
+    "mod": "Abrir Armazenamento de Pokémon"
   },
   "cobblemon_smartphone.action.pokedex": {
-    "en": "Open Pokédex"
+    "en": "Open Pokédex",
+    "mod": "Abrir Pokédex"
   },
   "cobblemon_smartphone.action.pokeinfo": {
-    "en": "View Pokémon Information"
+    "en": "View Pokémon Information",
+    "mod": "Ver Informações do Pokémon"
   },
   "cobblemon_smartphone.action.rct_trainer_card": {
-    "en": "Open Trainer Card"
+    "en": "Open Trainer Card",
+    "mod": "Abrir Trainer Card"
   },
   "cobblemon_smartphone.action.refinedstorage_grid": {
-    "en": "Open Refined Storage Grid"
+    "en": "Open Refined Storage Grid",
+    "mod": "Abrir Grid do Refined Storage"
   },
   "cobblemon_smartphone.action.rotom": {
     "en": "Rotom Radar"
   },
   "cobblemon_smartphone.action.social": {
-    "en": "Open Social"
+    "en": "Open Social",
+    "mod": "Abrir Social"
   },
   "cobblemon_smartphone.action.toms_storage_terminal": {
-    "en": "Open Storage Terminal"
+    "en": "Open Storage Terminal",
+    "mod": "Abrir Storage Terminal"
   },
   "cobblemon_smartphone.action.waystones_warp_stone": {
-    "en": "Open Waystones"
+    "en": "Open Waystones",
+    "mod": "Abrir Waystones"
   },
   "cobblemon_smartphone.app_store.button.install": {
-    "en": "Where to install"
+    "en": "Where to install",
+    "mod": "Instalar"
   },
   "cobblemon_smartphone.app_store.button.installed": {
-    "en": "Installed"
+    "en": "Installed",
+    "mod": "Instalado"
   },
   "cobblemon_smartphone.app_store.button.need_sd": {
-    "en": "Need SD"
+    "en": "Need SD",
+    "mod": "Sem SD"
   },
   "cobblemon_smartphone.app_store.desc.upgrade_ae2": {
-    "en": "Access your linked AE2 wireless terminal."
+    "en": "Access your linked AE2 wireless terminal.",
+    "mod": "Acesse seu terminal sem fio do AE2."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_ae2_crafting": {
-    "en": "Access your linked AE2 crafting terminal."
+    "en": "Access your linked AE2 crafting terminal.",
+    "mod": "Acesse seu terminal de crafting do AE2."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_crafting": {
-    "en": "Portable 3x3 Crafting Table anywhere."
+    "en": "Portable 3x3 Crafting Table anywhere.",
+    "mod": "Bancada de Trabalho 3x3 portátil em qualquer lugar."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_fishingnav": {
-    "en": "Access Cobblenav FishingNav directly on your phone."
+    "en": "Access Cobblenav FishingNav directly on your phone.",
+    "mod": "Acesse o FishingNav do Cobblenav direto no celular."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_gps": {
-    "en": "Locate biomes with live GPS tracking."
+    "en": "Locate biomes with live GPS tracking.",
+    "mod": "Localize biomas com rastreamento GPS ao vivo."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_pokenav": {
-    "en": "Access Cobblenav PokeNav directly on your phone."
+    "en": "Access Cobblenav PokeNav directly on your phone.",
+    "mod": "Acesse o PokeNav do Cobblenav direto no celular."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_refinedstorage": {
-    "en": "Access your linked Refined Storage grid."
+    "en": "Access your linked Refined Storage grid.",
+    "mod": "Acesse sua grade vinculada do Refined Storage."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_structure_compass": {
-    "en": "Locate nearby structures with a compass."
+    "en": "Locate nearby structures with a compass.",
+    "mod": "Encontre estruturas próximas com bússola."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_toms_storage": {
-    "en": "Access your linked Tom's Storage terminal."
+    "en": "Access your linked Tom's Storage terminal.",
+    "mod": "Acesse seu terminal vinculado do Tom's Storage."
   },
   "cobblemon_smartphone.app_store.desc.upgrade_waystone": {
-    "en": "Teleport remotely using Waystones."
+    "en": "Teleport remotely using Waystones.",
+    "mod": "Teleporte-se remotamente usando Waystones."
   },
   "cobblemon_smartphone.app_store.empty.all": {
-    "en": "No Apps Available"
+    "en": "No Apps Available",
+    "mod": "Nenhum app disponível"
   },
   "cobblemon_smartphone.app_store.empty.installed": {
-    "en": "No Apps Installed Yet"
+    "en": "No Apps Installed Yet",
+    "mod": "Nenhum app instalado ainda"
   },
   "cobblemon_smartphone.app_store.empty.ready": {
-    "en": "No SD Cards Ready"
+    "en": "No SD Cards Ready",
+    "mod": "Nenhum Cartão SD pronto"
   },
   "cobblemon_smartphone.app_store.empty.ready_hint": {
-    "en": "Bring a smartphone and an app SD card to the Lapilaz City phone shop for installation."
+    "en": "Bring a smartphone and an app SD card to the Lapilaz City phone shop for installation.",
+    "mod": "Crie um Cartão SD de app e mantenha no inventário para instalar."
   },
   "cobblemon_smartphone.app_store.status.installed": {
-    "en": "Installed"
+    "en": "Installed",
+    "mod": "Instalado"
   },
   "cobblemon_smartphone.app_store.status.sd_ready": {
-    "en": "SD Card ready for the clerk"
+    "en": "SD Card ready for the clerk",
+    "mod": "Cartão SD no inventário"
   },
   "cobblemon_smartphone.app_store.status.sd_required": {
-    "en": "Requires matching SD Card"
+    "en": "Requires matching SD Card",
+    "mod": "Requer Cartão SD correspondente"
   },
   "cobblemon_smartphone.app_store.subtitle": {
-    "en": "%s/%s Installed • %s Ready"
+    "en": "%s/%s Installed • %s Ready",
+    "mod": "%s/%s Instalados • %s Prontos"
   },
   "cobblemon_smartphone.app_store.tab.all": {
-    "en": "All"
+    "en": "All",
+    "mod": "Todos"
   },
   "cobblemon_smartphone.app_store.tab.installed": {
-    "en": "Installed"
+    "en": "Installed",
+    "mod": "Instalados"
   },
   "cobblemon_smartphone.app_store.tab.ready": {
-    "en": "Ready"
+    "en": "Ready",
+    "mod": "Prontos"
   },
   "cobblemon_smartphone.calculator.clear_history": {
-    "en": "Clear History"
+    "en": "Clear History",
+    "mod": "Limpar Histórico"
   },
   "cobblemon_smartphone.calculator.copied": {
-    "en": "Result copied!"
+    "en": "Result copied!",
+    "mod": "Resultado copiado!"
   },
   "cobblemon_smartphone.calculator.copy_hint": {
-    "en": "Click to copy result"
+    "en": "Click to copy result",
+    "mod": "Clique para copiar o resultado"
   },
   "cobblemon_smartphone.calculator.error": {
-    "en": "Error"
+    "en": "Error",
+    "mod": "Erro"
   },
   "cobblemon_smartphone.calculator.history": {
-    "en": "History"
+    "en": "History",
+    "mod": "Histórico"
   },
   "cobblemon_smartphone.calculator.history_empty": {
-    "en": "No calculations yet"
+    "en": "No calculations yet",
+    "mod": "Nenhum cálculo ainda"
   },
   "cobblemon_smartphone.calendar.announce_social": {
-    "en": "Announce in Social feed"
+    "en": "Announce in Social feed",
+    "mod": "Anunciar no feed do Social"
   },
   "cobblemon_smartphone.calendar.cancel": {
-    "en": "Cancel"
+    "en": "Cancel",
+    "mod": "Cancelar"
   },
   "cobblemon_smartphone.calendar.category.battle": {
-    "en": "Battle"
+    "en": "Battle",
+    "mod": "Batalha"
   },
   "cobblemon_smartphone.calendar.category.event": {
-    "en": "Event"
+    "en": "Event",
+    "mod": "Evento"
   },
   "cobblemon_smartphone.calendar.category.general": {
-    "en": "General"
+    "en": "General",
+    "mod": "Geral"
   },
   "cobblemon_smartphone.calendar.category.hunt": {
-    "en": "Hunt"
+    "en": "Hunt",
+    "mod": "Caçada"
   },
   "cobblemon_smartphone.calendar.category.reminder": {
-    "en": "Reminder"
+    "en": "Reminder",
+    "mod": "Lembrete"
   },
   "cobblemon_smartphone.calendar.category.tournament": {
-    "en": "Tournament"
+    "en": "Tournament",
+    "mod": "Torneio"
   },
   "cobblemon_smartphone.calendar.day_short": {
-    "en": "Day %s"
+    "en": "Day %s",
+    "mod": "Dia %s"
   },
   "cobblemon_smartphone.calendar.delete": {
-    "en": "Delete"
+    "en": "Delete",
+    "mod": "Excluir"
   },
   "cobblemon_smartphone.calendar.delete_confirm_body": {
-    "en": "Remove \"%s\" from the calendar?"
+    "en": "Remove \"%s\" from the calendar?",
+    "mod": "Remover \"%s\" do calendário?"
   },
   "cobblemon_smartphone.calendar.delete_confirm_title": {
-    "en": "Delete event?"
+    "en": "Delete event?",
+    "mod": "Excluir evento?"
   },
   "cobblemon_smartphone.calendar.desc_placeholder": {
-    "en": "Details, rules, or notes..."
+    "en": "Details, rules, or notes...",
+    "mod": "Detalhes, regras ou observações..."
   },
   "cobblemon_smartphone.calendar.edit": {
-    "en": "Edit"
+    "en": "Edit",
+    "mod": "Editar"
   },
   "cobblemon_smartphone.calendar.edit_event": {
-    "en": "Edit Event"
+    "en": "Edit Event",
+    "mod": "Editar Evento"
   },
   "cobblemon_smartphone.calendar.filter_all": {
-    "en": "All"
+    "en": "All",
+    "mod": "Todos"
   },
   "cobblemon_smartphone.calendar.filter_personal": {
-    "en": "Personal"
+    "en": "Personal",
+    "mod": "Pessoais"
   },
   "cobblemon_smartphone.calendar.filter_server": {
-    "en": "Server"
+    "en": "Server",
+    "mod": "Servidor"
   },
   "cobblemon_smartphone.calendar.limit_reached": {
-    "en": "Personal event limit reached"
+    "en": "Personal event limit reached",
+    "mod": "Limite de eventos pessoais atingido"
   },
   "cobblemon_smartphone.calendar.mode_real": {
-    "en": "Real Time"
+    "en": "Real Time",
+    "mod": "Tempo Real"
   },
   "cobblemon_smartphone.calendar.mode_world": {
-    "en": "World"
+    "en": "World",
+    "mod": "Mundo"
   },
   "cobblemon_smartphone.calendar.moon.0": {
-    "en": "Full Moon"
+    "en": "Full Moon",
+    "mod": "Lua Cheia"
   },
   "cobblemon_smartphone.calendar.moon.1": {
-    "en": "Waning Gibbous"
+    "en": "Waning Gibbous",
+    "mod": "Minguante Gibosa"
   },
   "cobblemon_smartphone.calendar.moon.2": {
-    "en": "Last Quarter"
+    "en": "Last Quarter",
+    "mod": "Quarto Minguante"
   },
   "cobblemon_smartphone.calendar.moon.3": {
-    "en": "Waning Crescent"
+    "en": "Waning Crescent",
+    "mod": "Minguante Crescente"
   },
   "cobblemon_smartphone.calendar.moon.4": {
-    "en": "New Moon"
+    "en": "New Moon",
+    "mod": "Lua Nova"
   },
   "cobblemon_smartphone.calendar.moon.5": {
-    "en": "Waxing Crescent"
+    "en": "Waxing Crescent",
+    "mod": "Lua Crescente"
   },
   "cobblemon_smartphone.calendar.moon.6": {
-    "en": "First Quarter"
+    "en": "First Quarter",
+    "mod": "Quarto Crescente"
   },
   "cobblemon_smartphone.calendar.moon.7": {
-    "en": "Waxing Gibbous"
+    "en": "Waxing Gibbous",
+    "mod": "Crescente Gibosa"
   },
   "cobblemon_smartphone.calendar.moon_phase_label": {
-    "en": "Moon Phase"
+    "en": "Moon Phase",
+    "mod": "Fase da Lua"
   },
   "cobblemon_smartphone.calendar.new": {
-    "en": "New"
+    "en": "New",
+    "mod": "Novo"
   },
   "cobblemon_smartphone.calendar.new_event": {
-    "en": "New Event"
+    "en": "New Event",
+    "mod": "Novo Evento"
   },
   "cobblemon_smartphone.calendar.no_events_day": {
-    "en": "No events on this day"
+    "en": "No events on this day",
+    "mod": "Nenhum evento neste dia"
   },
   "cobblemon_smartphone.calendar.no_upcoming": {
-    "en": "No upcoming events"
+    "en": "No upcoming events",
+    "mod": "Nenhum evento próximo"
   },
   "cobblemon_smartphone.calendar.no_upcoming_desc": {
-    "en": "Create a personal reminder or check back for server events."
+    "en": "Create a personal reminder or check back for server events.",
+    "mod": "Crie um lembrete pessoal ou acompanhe eventos do servidor."
   },
   "cobblemon_smartphone.calendar.period.all_day": {
-    "en": "All Day"
+    "en": "All Day",
+    "mod": "Dia todo"
   },
   "cobblemon_smartphone.calendar.period.evening": {
-    "en": "Evening"
+    "en": "Evening",
+    "mod": "Entardecer"
   },
   "cobblemon_smartphone.calendar.period.morning": {
-    "en": "Morning"
+    "en": "Morning",
+    "mod": "Manhã"
   },
   "cobblemon_smartphone.calendar.period.night": {
-    "en": "Night"
+    "en": "Night",
+    "mod": "Noite"
   },
   "cobblemon_smartphone.calendar.period.noon": {
-    "en": "Noon"
+    "en": "Noon",
+    "mod": "Meio-dia"
   },
   "cobblemon_smartphone.calendar.personal_event": {
-    "en": "Personal Event"
+    "en": "Personal Event",
+    "mod": "Evento Pessoal"
   },
   "cobblemon_smartphone.calendar.reminder_off": {
-    "en": "Reminder disabled"
+    "en": "Reminder disabled",
+    "mod": "Lembrete desativado"
   },
   "cobblemon_smartphone.calendar.reminder_on": {
-    "en": "Reminder enabled"
+    "en": "Reminder enabled",
+    "mod": "Lembrete ativado"
   },
   "cobblemon_smartphone.calendar.save": {
-    "en": "Save"
+    "en": "Save",
+    "mod": "Salvar"
   },
   "cobblemon_smartphone.calendar.saved": {
-    "en": "Event saved"
+    "en": "Event saved",
+    "mod": "Evento salvo"
   },
   "cobblemon_smartphone.calendar.server_event": {
-    "en": "Server Event"
+    "en": "Server Event",
+    "mod": "Evento do Servidor"
   },
   "cobblemon_smartphone.calendar.server_event_toggle": {
-    "en": "Server Event (visible to everyone)"
+    "en": "Server Event (visible to everyone)",
+    "mod": "Evento do Servidor (visível para todos)"
   },
   "cobblemon_smartphone.calendar.tab_grid": {
-    "en": "Grid"
+    "en": "Grid",
+    "mod": "Grade"
   },
   "cobblemon_smartphone.calendar.tab_upcoming": {
-    "en": "Upcoming"
+    "en": "Upcoming",
+    "mod": "Próximos"
   },
   "cobblemon_smartphone.calendar.time_label": {
-    "en": "Time"
+    "en": "Time",
+    "mod": "Hora"
   },
   "cobblemon_smartphone.calendar.title_placeholder": {
-    "en": "Event title..."
+    "en": "Event title...",
+    "mod": "Título do evento..."
   },
   "cobblemon_smartphone.calendar.title_required": {
-    "en": "Please enter a title"
+    "en": "Please enter a title",
+    "mod": "Informe um título"
   },
   "cobblemon_smartphone.calendar.today": {
-    "en": "Today"
+    "en": "Today",
+    "mod": "Hoje"
   },
   "cobblemon_smartphone.calendar.toggle_clock_format": {
-    "en": "Switch 12h / 24h format"
+    "en": "Switch 12h / 24h format",
+    "mod": "Alternar formato 12h / 24h"
   },
   "cobblemon_smartphone.calendar.world_range": {
-    "en": "Days %s - %s"
+    "en": "Days %s - %s",
+    "mod": "Dias %s - %s"
   },
   "cobblemon_smartphone.gps.any_dimension": {
-    "en": "All dimensions"
+    "en": "All dimensions",
+    "mod": "Todas as dimensões"
   },
   "cobblemon_smartphone.gps.back": {
-    "en": "« Back"
+    "en": "« Back",
+    "mod": "« Voltar"
   },
   "cobblemon_smartphone.gps.dimensions_label": {
-    "en": "Dimensions"
+    "en": "Dimensions",
+    "mod": "Dimensões"
   },
   "cobblemon_smartphone.gps.error.rate_limited": {
-    "en": "Too many requests, try again in a moment"
+    "en": "Too many requests, try again in a moment",
+    "mod": "Muitas requisições, aguarde um instante"
   },
   "cobblemon_smartphone.gps.error.server": {
-    "en": "Could not load biome list"
+    "en": "Could not load biome list",
+    "mod": "Não foi possível carregar a lista de biomas"
   },
   "cobblemon_smartphone.gps.error.timeout": {
-    "en": "Request timed out"
+    "en": "Request timed out",
+    "mod": "A requisição demorou demais"
   },
   "cobblemon_smartphone.gps.id_label": {
     "en": "ID"
   },
   "cobblemon_smartphone.gps.loading_biomes": {
-    "en": "Loading biomes…"
+    "en": "Loading biomes…",
+    "mod": "Carregando biomas..."
   },
   "cobblemon_smartphone.gps.mod_label": {
     "en": "Mod"
   },
   "cobblemon_smartphone.gps.not_found": {
-    "en": "Not found within the search radius"
+    "en": "Not found within the search radius",
+    "mod": "Não encontrado dentro do raio de busca"
   },
   "cobblemon_smartphone.gps.other_dimension": {
-    "en": "Available in other dimension"
+    "en": "Available in other dimension",
+    "mod": "Disponível apenas na dimensão atual"
   },
   "cobblemon_smartphone.gps.search": {
-    "en": "Search biomes…"
+    "en": "Search biomes…",
+    "mod": "Buscar biomas..."
   },
   "cobblemon_smartphone.gps.searching": {
-    "en": "Searching…"
+    "en": "Searching…",
+    "mod": "Procurando..."
   },
   "cobblemon_smartphone.gps.select": {
-    "en": "Click to track"
+    "en": "Click to track",
+    "mod": "Clique para rastrear"
   },
   "cobblemon_smartphone.gps.stop_tracking": {
-    "en": "Stop"
+    "en": "Stop",
+    "mod": "Parar"
   },
   "cobblemon_smartphone.interact.fuse_rotom": {
-    "en": "Fuse with Smartphone"
+    "en": "Fuse with Smartphone",
+    "mod": "Fundir com o Smartphone"
   },
   "cobblemon_smartphone.interact.fuse_rotom_no_phone": {
-    "en": "Requires an unfused Smartphone"
+    "en": "Requires an unfused Smartphone",
+    "mod": "Requer um smartphone não fundido"
   },
   "cobblemon_smartphone.notes.color.0": {
-    "en": "Cyan"
+    "en": "Cyan",
+    "mod": "Ciano"
   },
   "cobblemon_smartphone.notes.color.1": {
-    "en": "Red"
+    "en": "Red",
+    "mod": "Vermelho"
   },
   "cobblemon_smartphone.notes.color.2": {
-    "en": "Amber"
+    "en": "Amber",
+    "mod": "Âmbar"
   },
   "cobblemon_smartphone.notes.color.3": {
-    "en": "Green"
+    "en": "Green",
+    "mod": "Verde"
   },
   "cobblemon_smartphone.notes.color.4": {
-    "en": "Blue"
+    "en": "Blue",
+    "mod": "Azul"
   },
   "cobblemon_smartphone.notes.color.5": {
-    "en": "Purple"
+    "en": "Purple",
+    "mod": "Roxo"
   },
   "cobblemon_smartphone.notes.color_label": {
-    "en": "Tag:"
+    "en": "Tag:",
+    "mod": "Cor:"
   },
   "cobblemon_smartphone.notes.content_placeholder": {
-    "en": "Write your note here…"
+    "en": "Write your note here…",
+    "mod": "Escreva sua nota aqui…"
   },
   "cobblemon_smartphone.notes.coords_inserted": {
-    "en": "Coordinates inserted!"
+    "en": "Coordinates inserted!",
+    "mod": "Coordenadas inseridas!"
   },
   "cobblemon_smartphone.notes.delete": {
-    "en": "Delete"
+    "en": "Delete",
+    "mod": "Excluir"
   },
   "cobblemon_smartphone.notes.delete_confirm_body": {
-    "en": "Are you sure you want to permanently delete this note?"
+    "en": "Are you sure you want to permanently delete this note?",
+    "mod": "Tem certeza de que deseja excluir esta nota permanentemente?"
   },
   "cobblemon_smartphone.notes.delete_confirm_title": {
-    "en": "Delete Note"
+    "en": "Delete Note",
+    "mod": "Excluir Nota"
   },
   "cobblemon_smartphone.notes.deleted": {
-    "en": "Note deleted"
+    "en": "Note deleted",
+    "mod": "Nota excluída"
   },
   "cobblemon_smartphone.notes.edit_title": {
-    "en": "Edit Note"
+    "en": "Edit Note",
+    "mod": "Editar Nota"
   },
   "cobblemon_smartphone.notes.empty_desc": {
-    "en": "Jot down coordinates, trades, breeding plans, or reminders."
+    "en": "Jot down coordinates, trades, breeding plans, or reminders.",
+    "mod": "Anote coordenadas, trocas, planos de breeding ou lembretes."
   },
   "cobblemon_smartphone.notes.empty_title": {
-    "en": "No notes yet"
+    "en": "No notes yet",
+    "mod": "Nenhuma nota ainda"
   },
   "cobblemon_smartphone.notes.empty_warning": {
-    "en": "Add a title or content first"
+    "en": "Add a title or content first",
+    "mod": "Adicione um título ou conteúdo primeiro"
   },
   "cobblemon_smartphone.notes.filter_all": {
-    "en": "All"
+    "en": "All",
+    "mod": "Todas"
   },
   "cobblemon_smartphone.notes.insert_coords": {
-    "en": "Insert current coordinates"
+    "en": "Insert current coordinates",
+    "mod": "Inserir coordenadas atuais"
   },
   "cobblemon_smartphone.notes.limit_reached": {
-    "en": "Maximum number of notes reached"
+    "en": "Maximum number of notes reached",
+    "mod": "Limite máximo de notas atingido"
   },
   "cobblemon_smartphone.notes.new": {
-    "en": "New"
+    "en": "New",
+    "mod": "Nova"
   },
   "cobblemon_smartphone.notes.new_title": {
-    "en": "New Note"
+    "en": "New Note",
+    "mod": "Nova Nota"
   },
   "cobblemon_smartphone.notes.new_tooltip": {
-    "en": "Create new note"
+    "en": "Create new note",
+    "mod": "Criar nova nota"
   },
   "cobblemon_smartphone.notes.no_results": {
-    "en": "No matching notes"
+    "en": "No matching notes",
+    "mod": "Nenhuma nota encontrada"
   },
   "cobblemon_smartphone.notes.pin": {
-    "en": "Pin note"
+    "en": "Pin note",
+    "mod": "Fixar nota"
   },
   "cobblemon_smartphone.notes.save": {
-    "en": "Save"
+    "en": "Save",
+    "mod": "Salvar"
   },
   "cobblemon_smartphone.notes.saved": {
-    "en": "Note saved!"
+    "en": "Note saved!",
+    "mod": "Nota salva!"
   },
   "cobblemon_smartphone.notes.search": {
-    "en": "Search notes…"
+    "en": "Search notes…",
+    "mod": "Buscar notas…"
   },
   "cobblemon_smartphone.notes.title_placeholder": {
-    "en": "Title…"
+    "en": "Title…",
+    "mod": "Título…"
   },
   "cobblemon_smartphone.notes.unpin": {
-    "en": "Unpin note"
+    "en": "Unpin note",
+    "mod": "Desafixar nota"
   },
   "cobblemon_smartphone.notes.untitled": {
-    "en": "Untitled note"
+    "en": "Untitled note",
+    "mod": "Nota sem título"
   },
   "cobblemon_smartphone.pokeinfo.abilities": {
-    "en": "Abilities"
+    "en": "Abilities",
+    "mod": "Habilidades"
   },
   "cobblemon_smartphone.pokeinfo.ac": {
     "en": "Ac"
@@ -471,22 +622,28 @@
     "en": "Anti"
   },
   "cobblemon_smartphone.pokeinfo.back": {
-    "en": "« Back"
+    "en": "« Back",
+    "mod": "« Voltar"
   },
   "cobblemon_smartphone.pokeinfo.base_exp": {
-    "en": "Base Exp"
+    "en": "Base Exp",
+    "mod": "Exp Base"
   },
   "cobblemon_smartphone.pokeinfo.base_stats": {
-    "en": "Base Stats"
+    "en": "Base Stats",
+    "mod": "Atributos Base"
   },
   "cobblemon_smartphone.pokeinfo.biomes": {
-    "en": "Biomes"
+    "en": "Biomes",
+    "mod": "Biomas"
   },
   "cobblemon_smartphone.pokeinfo.breeding": {
-    "en": "Breeding"
+    "en": "Breeding",
+    "mod": "Reprodução"
   },
   "cobblemon_smartphone.pokeinfo.catch_rate": {
-    "en": "Catch Rate"
+    "en": "Catch Rate",
+    "mod": "Taxa de Captura"
   },
   "cobblemon_smartphone.pokeinfo.category.physical": {
     "en": "Phy"
@@ -501,295 +658,387 @@
     "en": "Cond"
   },
   "cobblemon_smartphone.pokeinfo.condition.bait": {
-    "en": "Bait: %s"
+    "en": "Bait: %s",
+    "mod": "Isca: %s"
   },
   "cobblemon_smartphone.pokeinfo.condition.base": {
     "en": "Base: %s"
   },
   "cobblemon_smartphone.pokeinfo.condition.clear_sky": {
-    "en": "Open Sky"
+    "en": "Open Sky",
+    "mod": "Abrir Céu"
   },
   "cobblemon_smartphone.pokeinfo.condition.depth": {
-    "en": "Depth %s-%s"
+    "en": "Depth %s-%s",
+    "mod": "Profundidade %s-%s"
   },
   "cobblemon_smartphone.pokeinfo.condition.fluid": {
-    "en": "Fluid: %s"
+    "en": "Fluid: %s",
+    "mod": "Fluido: %s"
   },
   "cobblemon_smartphone.pokeinfo.condition.height": {
-    "en": "Height %s-%s"
+    "en": "Height %s-%s",
+    "mod": "Altura %s-%s"
   },
   "cobblemon_smartphone.pokeinfo.condition.light": {
-    "en": "Light %s-%s"
+    "en": "Light %s-%s",
+    "mod": "Luz %s-%s"
   },
   "cobblemon_smartphone.pokeinfo.condition.lure": {
-    "en": "Lure %s-%s"
+    "en": "Lure %s-%s",
+    "mod": "Isca %s-%s"
   },
   "cobblemon_smartphone.pokeinfo.condition.moon": {
-    "en": "Moon Phase: %s"
+    "en": "Moon Phase: %s",
+    "mod": "Fase da Lua: %s"
   },
   "cobblemon_smartphone.pokeinfo.condition.no_rain": {
-    "en": "No Rain"
+    "en": "No Rain",
+    "mod": "Sem Chuva"
   },
   "cobblemon_smartphone.pokeinfo.condition.no_sky": {
-    "en": "No Open Sky"
+    "en": "No Open Sky",
+    "mod": "Sem Céu Aberto"
   },
   "cobblemon_smartphone.pokeinfo.condition.no_thunder": {
-    "en": "No Thunder"
+    "en": "No Thunder",
+    "mod": "Sem Trovão"
   },
   "cobblemon_smartphone.pokeinfo.condition.rain": {
-    "en": "Rain"
+    "en": "Rain",
+    "mod": "Chuva"
   },
   "cobblemon_smartphone.pokeinfo.condition.rod": {
-    "en": "Rod: %s"
+    "en": "Rod: %s",
+    "mod": "Varinha: %s"
   },
   "cobblemon_smartphone.pokeinfo.condition.rod_type": {
-    "en": "Rod Type: %s"
+    "en": "Rod Type: %s",
+    "mod": "Tipo de Varinha: %s"
   },
   "cobblemon_smartphone.pokeinfo.condition.slime_chunk": {
-    "en": "Slime Chunk"
+    "en": "Slime Chunk",
+    "mod": "Chunk de Slime"
   },
   "cobblemon_smartphone.pokeinfo.condition.source_fluid": {
-    "en": "Source Fluid"
+    "en": "Source Fluid",
+    "mod": "Fluido Fonte"
   },
   "cobblemon_smartphone.pokeinfo.condition.thunder": {
-    "en": "Thunder"
+    "en": "Thunder",
+    "mod": "Trovão"
   },
   "cobblemon_smartphone.pokeinfo.condition.value": {
     "en": "%s"
   },
   "cobblemon_smartphone.pokeinfo.context_label": {
-    "en": "Context"
+    "en": "Context",
+    "mod": "Contexto"
   },
   "cobblemon_smartphone.pokeinfo.ct": {
     "en": "Ct"
   },
   "cobblemon_smartphone.pokeinfo.default_weight": {
-    "en": "Default"
+    "en": "Default",
+    "mod": "Padrão"
   },
   "cobblemon_smartphone.pokeinfo.dimensions": {
-    "en": "H: %sm  W: %skg"
+    "en": "H: %sm  W: %skg",
+    "mod": "H: %sm  P: %skg"
   },
   "cobblemon_smartphone.pokeinfo.egg_cycles": {
-    "en": "Egg Cycles"
+    "en": "Egg Cycles",
+    "mod": "Ciclos de Ovo"
   },
   "cobblemon_smartphone.pokeinfo.egg_groups": {
-    "en": "Egg Groups"
+    "en": "Egg Groups",
+    "mod": "Grupos de Ovo"
   },
   "cobblemon_smartphone.pokeinfo.entry_count": {
-    "en": "  (%s entries)"
+    "en": "  (%s entries)",
+    "mod": "  (%s entradas)"
   },
   "cobblemon_smartphone.pokeinfo.error.not_found": {
-    "en": "Pokémon or form not found"
+    "en": "Pokémon or form not found",
+    "mod": "Pokémon ou forma não encontrado"
   },
   "cobblemon_smartphone.pokeinfo.error.rate_limited": {
-    "en": "Please wait a moment and try again"
+    "en": "Please wait a moment and try again",
+    "mod": "Aguarde um instante e tente novamente"
   },
   "cobblemon_smartphone.pokeinfo.error.server": {
-    "en": "Could not load Pokémon information"
+    "en": "Could not load Pokémon information",
+    "mod": "Não foi possível carregar as informações"
   },
   "cobblemon_smartphone.pokeinfo.error.timeout": {
-    "en": "The server took too long to respond"
+    "en": "The server took too long to respond",
+    "mod": "O servidor demorou para responder"
   },
   "cobblemon_smartphone.pokeinfo.ev": {
     "en": "EV"
   },
   "cobblemon_smartphone.pokeinfo.evolution": {
-    "en": "Evolution"
+    "en": "Evolution",
+    "mod": "Evolução"
   },
   "cobblemon_smartphone.pokeinfo.evolution.block_click": {
-    "en": "Interact with %s"
+    "en": "Interact with %s",
+    "mod": "Interagir com %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.friendship": {
-    "en": "High Friendship"
+    "en": "High Friendship",
+    "mod": "Amizade alta"
   },
   "cobblemon_smartphone.pokeinfo.evolution.item": {
-    "en": "Use Item"
+    "en": "Use Item",
+    "mod": "Usar item"
   },
   "cobblemon_smartphone.pokeinfo.evolution.level": {
-    "en": "Lv. %s"
+    "en": "Lv. %s",
+    "mod": "Nível %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.level_up": {
-    "en": "Level Up"
+    "en": "Level Up",
+    "mod": "Subir de nível"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.advancement": {
-    "en": "Advancement %s"
+    "en": "Advancement %s",
+    "mod": "Progresso %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.any": {
-    "en": "One of the special conditions"
+    "en": "One of the special conditions",
+    "mod": "Uma das condições especiais"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.biome": {
-    "en": "Biome %s"
+    "en": "Biome %s",
+    "mod": "Bioma %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.blocks": {
-    "en": "Travel %s blocks"
+    "en": "Travel %s blocks",
+    "mod": "Percorrer %s blocos"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.critical_hits": {
-    "en": "Land %s critical hits"
+    "en": "Land %s critical hits",
+    "mod": "Acertar %s críticos"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.damage": {
-    "en": "Take %s damage"
+    "en": "Take %s damage",
+    "mod": "Receber %s de dano"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.defeat": {
-    "en": "Defeat %s %s"
+    "en": "Defeat %s %s",
+    "mod": "Derrote %s %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.defeat_holding": {
-    "en": "Defeat %s %s holding %s"
+    "en": "Defeat %s %s holding %s",
+    "mod": "Derrote %s %s segurando %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.defeat_target": {
-    "en": "Defeat %s targets matching: %s"
+    "en": "Defeat %s targets matching: %s",
+    "mod": "Derrote %s alvos com: %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.defeat_type": {
-    "en": "Defeat %s %s-type Pokémon"
+    "en": "Defeat %s %s-type Pokémon",
+    "mod": "Derrote %s Pokémon do tipo %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.friendship": {
-    "en": "Friendship %s"
+    "en": "Friendship %s",
+    "mod": "Amizade %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.held_item": {
-    "en": "Hold a specific item"
+    "en": "Hold a specific item",
+    "mod": "Segurando item específico"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.moon": {
-    "en": "Moon %s"
+    "en": "Moon %s",
+    "mod": "Lua %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.move": {
-    "en": "Know %s"
+    "en": "Know %s",
+    "mod": "Conhecer %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.move_type": {
-    "en": "Know a %s-type move"
+    "en": "Know a %s-type move",
+    "mod": "Conhecer golpe do tipo %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.no_rain": {
-    "en": "No rain"
+    "en": "No rain",
+    "mod": "Sem chuva"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.not_biome": {
-    "en": "Outside biome %s"
+    "en": "Outside biome %s",
+    "mod": "Fora do bioma %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.not_party": {
-    "en": "Do not have %s in the party"
+    "en": "Do not have %s in the party",
+    "mod": "Não tenha %s na equipe"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.not_party.species": {
-    "en": "Do not have %s in the party"
+    "en": "Do not have %s in the party",
+    "mod": "Não tenha %s na equipe"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.not_party.type": {
-    "en": "Do not have a %s-type Pokémon in the party"
+    "en": "Do not have a %s-type Pokémon in the party",
+    "mod": "Não tenha Pokémon do tipo %s na equipe"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.not_structure": {
-    "en": "Not near structure %s"
+    "en": "Not near structure %s",
+    "mod": "Fora da estrutura %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.owner_item": {
-    "en": "Trainer holds a specific item"
+    "en": "Trainer holds a specific item",
+    "mod": "Treinador segurando item específico"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.party": {
-    "en": "Have %s in the party"
+    "en": "Have %s in the party",
+    "mod": "Tenha %s na equipe"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.party.species": {
-    "en": "Have %s in the party"
+    "en": "Have %s in the party",
+    "mod": "Tenha %s na equipe"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.party.type": {
-    "en": "Have a %s-type Pokémon in the party"
+    "en": "Have a %s-type Pokémon in the party",
+    "mod": "Tenha um Pokémon do tipo %s na equipe"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.properties": {
-    "en": "Match these properties: %s"
+    "en": "Match these properties: %s",
+    "mod": "Tenha as propriedades: %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.properties_holding": {
-    "en": "%s holding %s"
+    "en": "%s holding %s",
+    "mod": "%s segurando %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.properties_species": {
-    "en": "Be a %s"
+    "en": "Be a %s",
+    "mod": "Seja um %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.properties_type": {
-    "en": "Be %s type"
+    "en": "Be %s type",
+    "mod": "Seja do tipo %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.property_range": {
-    "en": "%s between %s and %s"
+    "en": "%s between %s and %s",
+    "mod": "%s entre %s e %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.rain": {
-    "en": "Rain"
+    "en": "Rain",
+    "mod": "Chuva"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.recoil": {
-    "en": "Take %s recoil"
+    "en": "Take %s recoil",
+    "mod": "Receber %s de recuo"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.stat_compare": {
-    "en": "%s higher than %s"
+    "en": "%s higher than %s",
+    "mod": "%s maior que %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.stat_equal": {
-    "en": "%s equals %s"
+    "en": "%s equals %s",
+    "mod": "%s igual a %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.stat_ratio.attack_higher": {
-    "en": "Attack higher than Defense"
+    "en": "Attack higher than Defense",
+    "mod": "Ataque maior que Defesa"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.stat_ratio.defence_higher": {
-    "en": "Defense higher than Attack"
+    "en": "Defense higher than Attack",
+    "mod": "Defesa maior que Ataque"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.stat_ratio.equal": {
-    "en": "Attack equals Defense"
+    "en": "Attack equals Defense",
+    "mod": "Ataque igual à Defesa"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.structure": {
-    "en": "Near structure %s"
+    "en": "Near structure %s",
+    "mod": "Perto da estrutura %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.thunder": {
-    "en": "Thunderstorm"
+    "en": "Thunderstorm",
+    "mod": "Tempestade"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.use_move": {
-    "en": "Use %s %s times"
+    "en": "Use %s %s times",
+    "mod": "Use %s %s vezes"
   },
   "cobblemon_smartphone.pokeinfo.evolution.requirement.world": {
-    "en": "Dimension %s"
+    "en": "Dimension %s",
+    "mod": "Dimensão %s"
   },
   "cobblemon_smartphone.pokeinfo.evolution.special": {
-    "en": "Special"
+    "en": "Special",
+    "mod": "Condição especial"
   },
   "cobblemon_smartphone.pokeinfo.evolution.trade": {
-    "en": "Trade"
+    "en": "Trade",
+    "mod": "Troca"
   },
   "cobblemon_smartphone.pokeinfo.friendship": {
-    "en": "Friendship"
+    "en": "Friendship",
+    "mod": "Amizade"
   },
   "cobblemon_smartphone.pokeinfo.gender": {
-    "en": "Gender"
+    "en": "Gender",
+    "mod": "Gênero"
   },
   "cobblemon_smartphone.pokeinfo.gender_female": {
-    "en": "%s%% Female"
+    "en": "%s%% Female",
+    "mod": "%s%% Fêmea"
   },
   "cobblemon_smartphone.pokeinfo.gender_male": {
-    "en": "%s%% Male"
+    "en": "%s%% Male",
+    "mod": "%s%% Macho"
   },
   "cobblemon_smartphone.pokeinfo.genderless": {
-    "en": "Genderless"
+    "en": "Genderless",
+    "mod": "Sem gênero"
   },
   "cobblemon_smartphone.pokeinfo.growth_rate": {
-    "en": "Growth Rate"
+    "en": "Growth Rate",
+    "mod": "Crescimento"
   },
   "cobblemon_smartphone.pokeinfo.hidden_ability_prefix": {
-    "en": "(Hidden) "
+    "en": "(Hidden) ",
+    "mod": "(Escondido) "
   },
   "cobblemon_smartphone.pokeinfo.immune": {
-    "en": "Immune"
+    "en": "Immune",
+    "mod": "Imune"
   },
   "cobblemon_smartphone.pokeinfo.learnable_moves": {
-    "en": "Learnable Moves"
+    "en": "Learnable Moves",
+    "mod": "Golpes Aprendíveis"
   },
   "cobblemon_smartphone.pokeinfo.level_label": {
-    "en": "Level"
+    "en": "Level",
+    "mod": "Nível"
   },
   "cobblemon_smartphone.pokeinfo.level_moves": {
-    "en": "Level Moves"
+    "en": "Level Moves",
+    "mod": "Golpes por Nível"
   },
   "cobblemon_smartphone.pokeinfo.loading_detail": {
-    "en": "Loading information from server..."
+    "en": "Loading information from server...",
+    "mod": "Carregando informações do servidor..."
   },
   "cobblemon_smartphone.pokeinfo.loading_spawn_data": {
-    "en": "Loading spawn data..."
+    "en": "Loading spawn data...",
+    "mod": "Carregando dados de spawn..."
   },
   "cobblemon_smartphone.pokeinfo.loading_species": {
-    "en": "Loading Pokémon from server..."
+    "en": "Loading Pokémon from server...",
+    "mod": "Carregando Pokémon do servidor..."
   },
   "cobblemon_smartphone.pokeinfo.lvl": {
-    "en": "Lvl"
+    "en": "Lvl",
+    "mod": "Nvl"
   },
   "cobblemon_smartphone.pokeinfo.met": {
     "en": "Met"
   },
   "cobblemon_smartphone.pokeinfo.method.egg": {
-    "en": "Egg"
+    "en": "Egg",
+    "mod": "Ovo"
   },
   "cobblemon_smartphone.pokeinfo.method.tm": {
     "en": "TM"
@@ -798,19 +1047,23 @@
     "en": "Tut"
   },
   "cobblemon_smartphone.pokeinfo.more_count": {
-    "en": " +%s more"
+    "en": " +%s more",
+    "mod": " +%s a mais"
   },
   "cobblemon_smartphone.pokeinfo.move": {
-    "en": "Move"
+    "en": "Move",
+    "mod": "Golpe"
   },
   "cobblemon_smartphone.pokeinfo.none": {
-    "en": "None"
+    "en": "None",
+    "mod": "Nenhum"
   },
   "cobblemon_smartphone.pokeinfo.page.info": {
     "en": "Info"
   },
   "cobblemon_smartphone.pokeinfo.page.moves": {
-    "en": "Moves"
+    "en": "Moves",
+    "mod": "Ataques"
   },
   "cobblemon_smartphone.pokeinfo.page.spawns": {
     "en": "Spawns"
@@ -819,40 +1072,52 @@
     "en": "Pw"
   },
   "cobblemon_smartphone.pokeinfo.resist": {
-    "en": "Resist"
+    "en": "Resist",
+    "mod": "Resiste"
   },
   "cobblemon_smartphone.pokeinfo.search": {
-    "en": "Search Pokemon..."
+    "en": "Search Pokemon...",
+    "mod": "Buscar Pokemon..."
   },
   "cobblemon_smartphone.pokeinfo.spawn.bucket.boss": {
-    "en": "Boss"
+    "en": "Boss",
+    "mod": "Chefe"
   },
   "cobblemon_smartphone.pokeinfo.spawn.bucket.common": {
-    "en": "Common"
+    "en": "Common",
+    "mod": "Comum"
   },
   "cobblemon_smartphone.pokeinfo.spawn.bucket.rare": {
-    "en": "Rare"
+    "en": "Rare",
+    "mod": "Raro"
   },
   "cobblemon_smartphone.pokeinfo.spawn.bucket.ultra_rare": {
-    "en": "Ultra Rare"
+    "en": "Ultra Rare",
+    "mod": "Ultra Raro"
   },
   "cobblemon_smartphone.pokeinfo.spawn.bucket.uncommon": {
-    "en": "Uncommon"
+    "en": "Uncommon",
+    "mod": "Incomum"
   },
   "cobblemon_smartphone.pokeinfo.spawn.context.fishing": {
-    "en": "Fishing"
+    "en": "Fishing",
+    "mod": "Pesca"
   },
   "cobblemon_smartphone.pokeinfo.spawn.context.grounded": {
-    "en": "Grounded"
+    "en": "Grounded",
+    "mod": "No Chão"
   },
   "cobblemon_smartphone.pokeinfo.spawn.context.submerged": {
-    "en": "Submerged"
+    "en": "Submerged",
+    "mod": "Submerso"
   },
   "cobblemon_smartphone.pokeinfo.spawn.context.surface": {
-    "en": "Water Surface"
+    "en": "Water Surface",
+    "mod": "Superfície da Água"
   },
   "cobblemon_smartphone.pokeinfo.spawning": {
-    "en": "Spawning"
+    "en": "Spawning",
+    "mod": "Spawns"
   },
   "cobblemon_smartphone.pokeinfo.stat.attack": {
     "en": "Atk"
@@ -873,187 +1138,246 @@
     "en": "Spe"
   },
   "cobblemon_smartphone.pokeinfo.time.afternoon": {
-    "en": "Afternoon"
+    "en": "Afternoon",
+    "mod": "Tarde"
   },
   "cobblemon_smartphone.pokeinfo.time.dawn": {
-    "en": "Dawn"
+    "en": "Dawn",
+    "mod": "Amanhecer"
   },
   "cobblemon_smartphone.pokeinfo.time.day": {
-    "en": "Day"
+    "en": "Day",
+    "mod": "Dia"
   },
   "cobblemon_smartphone.pokeinfo.time.dusk": {
-    "en": "Dusk"
+    "en": "Dusk",
+    "mod": "Crepúsculo"
   },
   "cobblemon_smartphone.pokeinfo.time.evening": {
-    "en": "Evening"
+    "en": "Evening",
+    "mod": "Noite"
   },
   "cobblemon_smartphone.pokeinfo.time.midnight": {
-    "en": "Midnight"
+    "en": "Midnight",
+    "mod": "Meia-Noite"
   },
   "cobblemon_smartphone.pokeinfo.time.morning": {
-    "en": "Morning"
+    "en": "Morning",
+    "mod": "Manhã"
   },
   "cobblemon_smartphone.pokeinfo.time.night": {
-    "en": "Night"
+    "en": "Night",
+    "mod": "Noite"
   },
   "cobblemon_smartphone.pokeinfo.time.noon": {
-    "en": "Noon"
+    "en": "Noon",
+    "mod": "Meio-Dia"
   },
   "cobblemon_smartphone.pokeinfo.time.predawn": {
-    "en": "Before Dawn"
+    "en": "Before Dawn",
+    "mod": "Antes do Amanhecer"
   },
   "cobblemon_smartphone.pokeinfo.time.twilight": {
-    "en": "Twilight"
+    "en": "Twilight",
+    "mod": "Crepúsculo"
   },
   "cobblemon_smartphone.pokeinfo.time_label": {
-    "en": "Time"
+    "en": "Time",
+    "mod": "Tempo"
   },
   "cobblemon_smartphone.pokeinfo.total": {
     "en": "Total: %s"
   },
   "cobblemon_smartphone.pokeinfo.training": {
-    "en": "Training"
+    "en": "Training",
+    "mod": "Treinamento"
   },
   "cobblemon_smartphone.pokeinfo.type": {
-    "en": "Type"
+    "en": "Type",
+    "mod": "Tipo"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.bug": {
-    "en": "Bug"
+    "en": "Bug",
+    "mod": "Inseto"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.dark": {
-    "en": "Dar"
+    "en": "Dar",
+    "mod": "Sombrio"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.dragon": {
-    "en": "Dra"
+    "en": "Dra",
+    "mod": "Dragão"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.electric": {
-    "en": "Ele"
+    "en": "Ele",
+    "mod": "Elétrico"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.fairy": {
-    "en": "Fai"
+    "en": "Fai",
+    "mod": "Fada"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.fighting": {
-    "en": "Fig"
+    "en": "Fig",
+    "mod": "Lutador"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.fire": {
-    "en": "Fir"
+    "en": "Fir",
+    "mod": "Fogo"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.flying": {
-    "en": "Fly"
+    "en": "Fly",
+    "mod": "Vôo"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.ghost": {
-    "en": "Gho"
+    "en": "Gho",
+    "mod": "Fantasma"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.grass": {
-    "en": "Gra"
+    "en": "Gra",
+    "mod": "Grama"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.ground": {
-    "en": "Gro"
+    "en": "Gro",
+    "mod": "Terra"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.ice": {
-    "en": "Ice"
+    "en": "Ice",
+    "mod": "Gelo"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.normal": {
-    "en": "Nor"
+    "en": "Nor",
+    "mod": "Normal"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.poison": {
-    "en": "Poi"
+    "en": "Poi",
+    "mod": "Venenoso"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.psychic": {
-    "en": "Psy"
+    "en": "Psy",
+    "mod": "Psíquico"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.rock": {
-    "en": "Roc"
+    "en": "Roc",
+    "mod": "Pedra"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.steel": {
-    "en": "Ste"
+    "en": "Ste",
+    "mod": "Aço"
   },
   "cobblemon_smartphone.pokeinfo.type_abbr.water": {
-    "en": "Wat"
+    "en": "Wat",
+    "mod": "Água"
   },
   "cobblemon_smartphone.pokeinfo.type_defenses": {
-    "en": "Type Defenses"
+    "en": "Type Defenses",
+    "mod": "Defesas de Tipo"
   },
   "cobblemon_smartphone.pokeinfo.weak": {
-    "en": "Weak"
+    "en": "Weak",
+    "mod": "Fraco"
   },
   "cobblemon_smartphone.quick_actions.hint": {
-    "en": "Right-click an app to bind a hotkey"
+    "en": "Right-click an app to bind a hotkey",
+    "mod": "Botão direito num app p/ vincular atalho"
   },
   "cobblemon_smartphone.quick_actions.none": {
-    "en": "None"
+    "en": "None",
+    "mod": "Nenhum"
   },
   "cobblemon_smartphone.rotom.alert_shiny": {
-    "en": "A wild SHINY Pokémon was detected nearby! (%s, %dm away)"
+    "en": "A wild SHINY Pokémon was detected nearby! (%s, %dm away)",
+    "mod": "Um Pokémon SHINY foi detectado por perto! (%s, a %dm)"
   },
   "cobblemon_smartphone.rotom.alert_target": {
-    "en": "A target Pokémon was detected! (%s, %d%% IV, %s, %dm away)"
+    "en": "A target Pokémon was detected! (%s, %d%% IV, %s, %dm away)",
+    "mod": "Um Pokémon desejado foi detectado! (%s, %d%% IV, %s, a %dm)"
   },
   "cobblemon_smartphone.rotom.back": {
-    "en": "« Back"
+    "en": "« Back",
+    "mod": "« Voltar"
   },
   "cobblemon_smartphone.rotom.badge_insert": {
-    "en": "Insert ↵"
+    "en": "Insert ↵",
+    "mod": "Inserir ↵"
   },
   "cobblemon_smartphone.rotom.btn_add_target": {
-    "en": "+ Add New Target"
+    "en": "+ Add New Target",
+    "mod": "+ Adicionar Novo Alvo"
   },
   "cobblemon_smartphone.rotom.btn_cancel": {
-    "en": "Cancel"
+    "en": "Cancel",
+    "mod": "Cancelar"
   },
   "cobblemon_smartphone.rotom.btn_confirm": {
-    "en": "Confirm"
+    "en": "Confirm",
+    "mod": "Confirmar"
   },
   "cobblemon_smartphone.rotom.btn_defuse": {
-    "en": "Defuse"
+    "en": "Defuse",
+    "mod": "Desfundir"
   },
   "cobblemon_smartphone.rotom.btn_launch_drone": {
-    "en": "Fly Drone"
+    "en": "Fly Drone",
+    "mod": "Voar Drone"
   },
   "cobblemon_smartphone.rotom.btn_save_target": {
-    "en": "Save Target"
+    "en": "Save Target",
+    "mod": "Salvar Alvo"
   },
   "cobblemon_smartphone.rotom.dialog_defuse_desc_1": {
-    "en": "Rotom will leave the smartphone"
+    "en": "Rotom will leave the smartphone",
+    "mod": "O Rotom deixará o smartphone"
   },
   "cobblemon_smartphone.rotom.dialog_defuse_desc_2": {
-    "en": "and return to your Pokémon party."
+    "en": "and return to your Pokémon party.",
+    "mod": "e retornará para sua equipe Pokémon."
   },
   "cobblemon_smartphone.rotom.dialog_defuse_title": {
-    "en": "Defuse Rotom?"
+    "en": "Defuse Rotom?",
+    "mod": "Desfundir Rotom?"
   },
   "cobblemon_smartphone.rotom.drone_hud_controls": {
-    "en": "WASD Move · Space/Shift Up/Down · ESC Return"
+    "en": "WASD Move · Space/Shift Up/Down · ESC Return",
+    "mod": "WASD Mover · Espaço/Shift Subir/Descer · ESC Voltar"
   },
   "cobblemon_smartphone.rotom.drone_hud_controls_photo": {
-    "en": "WASD Move · Space/Shift Up/Down · Right-Click Photo · ESC Return"
+    "en": "WASD Move · Space/Shift Up/Down · Right-Click Photo · ESC Return",
+    "mod": "WASD Mover · Espaço/Shift Subir/Descer · Clique Direito Foto · ESC Voltar"
   },
   "cobblemon_smartphone.rotom.drone_hud_title": {
     "en": "ROTOM DRONE"
   },
   "cobblemon_smartphone.rotom.filters_none": {
-    "en": "Any IV / Nature"
+    "en": "Any IV / Nature",
+    "mod": "Qualquer IV / Nature"
   },
   "cobblemon_smartphone.rotom.form_min_31s": {
-    "en": "Minimum Perfect (31) IVs:"
+    "en": "Minimum Perfect (31) IVs:",
+    "mod": "IVs Perfeitos (31s) Mínimos:"
   },
   "cobblemon_smartphone.rotom.form_min_iv": {
-    "en": "Minimum Total IV:"
+    "en": "Minimum Total IV:",
+    "mod": "IV Mínimo Total:"
   },
   "cobblemon_smartphone.rotom.form_nature": {
-    "en": "Nature:"
+    "en": "Nature:",
+    "mod": "Natureza:"
   },
   "cobblemon_smartphone.rotom.form_shiny_only": {
-    "en": "Shiny Only:"
+    "en": "Shiny Only:",
+    "mod": "Apenas Shiny:"
   },
   "cobblemon_smartphone.rotom.form_species": {
-    "en": "Pokémon Species:"
+    "en": "Pokémon Species:",
+    "mod": "Espécie do Pokémon:"
   },
   "cobblemon_smartphone.rotom.iv_any": {
-    "en": "Any"
+    "en": "Any",
+    "mod": "Qualquer"
   },
   "cobblemon_smartphone.rotom.mode_full": {
-    "en": "Full"
+    "en": "Full",
+    "mod": "Tudo"
   },
   "cobblemon_smartphone.rotom.mode_mini": {
     "en": "Mini"
@@ -1062,619 +1386,810 @@
     "en": "Off"
   },
   "cobblemon_smartphone.rotom.nature_any": {
-    "en": "Any"
+    "en": "Any",
+    "mod": "Qualquer"
   },
   "cobblemon_smartphone.rotom.setting_auto_direction_desc": {
-    "en": "Adjust to camera and players"
+    "en": "Adjust to camera and players",
+    "mod": "Ajustar conforme câmera e players"
   },
   "cobblemon_smartphone.rotom.setting_auto_direction_title": {
-    "en": "Auto Adjust Direction"
+    "en": "Auto Adjust Direction",
+    "mod": "Auto Ajuste de Direção"
   },
   "cobblemon_smartphone.rotom.setting_autoscan_desc": {
-    "en": "Scan nearby unregistered Pokémon"
+    "en": "Scan nearby unregistered Pokémon",
+    "mod": "Escaneia novos Pokémon próximos"
   },
   "cobblemon_smartphone.rotom.setting_autoscan_title": {
-    "en": "Auto Pokédex Scanner"
+    "en": "Auto Pokédex Scanner",
+    "mod": "Auto Scanner Pokédex"
   },
   "cobblemon_smartphone.rotom.setting_curiosity_desc": {
-    "en": "Full = Curiosity | Mini = Fast | Off = Silent"
+    "en": "Full = Curiosity | Mini = Fast | Off = Silent",
+    "mod": "Tudo = Curioso | Mini = Rápido | Off = Mudo"
   },
   "cobblemon_smartphone.rotom.setting_curiosity_title": {
-    "en": "Scan Display"
+    "en": "Scan Display",
+    "mod": "Exibição na Tela"
   },
   "cobblemon_smartphone.rotom.setting_defuse_desc": {
-    "en": "Release Rotom back into your party"
+    "en": "Release Rotom back into your party",
+    "mod": "Libertar Rotom de volta para a sua equipe"
   },
   "cobblemon_smartphone.rotom.setting_defuse_title": {
-    "en": "Defuse Rotom"
+    "en": "Defuse Rotom",
+    "mod": "Desfundir Rotom"
   },
   "cobblemon_smartphone.rotom.setting_drone_desc": {
-    "en": "Fly Rotom around as a fairplay camera (max %dm)"
+    "en": "Fly Rotom around as a fairplay camera (max %dm)",
+    "mod": "Voe com o Rotom como câmera fairplay (máx. %dm)"
   },
   "cobblemon_smartphone.rotom.setting_drone_title": {
     "en": "Rotom Drone Freecam"
   },
   "cobblemon_smartphone.rotom.setting_hud_tracker_desc": {
-    "en": "Rotom 3D direction arrow"
+    "en": "Rotom 3D direction arrow",
+    "mod": "Seta 3D e Rotom no HUD"
   },
   "cobblemon_smartphone.rotom.setting_hud_tracker_title": {
-    "en": "HUD Tracker Hologram"
+    "en": "HUD Tracker Hologram",
+    "mod": "Holograma no HUD"
   },
   "cobblemon_smartphone.rotom.setting_invert_direction_desc": {
-    "en": "Look away from the camera"
+    "en": "Look away from the camera",
+    "mod": "Olhar ao contrário da câmera"
   },
   "cobblemon_smartphone.rotom.setting_invert_direction_title": {
-    "en": "Invert Direction"
+    "en": "Invert Direction",
+    "mod": "Inverter Direção"
   },
   "cobblemon_smartphone.rotom.setting_language_desc": {
-    "en": "Curiosity language: English or Portuguese"
+    "en": "Curiosity language: English or Portuguese",
+    "mod": "Idioma das curiosidades: Inglês ou Português"
   },
   "cobblemon_smartphone.rotom.setting_language_title": {
-    "en": "Rotom Language"
+    "en": "Rotom Language",
+    "mod": "Idioma do Rotom"
   },
   "cobblemon_smartphone.rotom.setting_radar_desc": {
-    "en": "Scan nearby Pokémon"
+    "en": "Scan nearby Pokémon",
+    "mod": "Radar ao redor"
   },
   "cobblemon_smartphone.rotom.setting_radar_title": {
-    "en": "Master Radar"
+    "en": "Master Radar",
+    "mod": "Radar Geral"
   },
   "cobblemon_smartphone.rotom.setting_shiny_desc": {
-    "en": "Alert on Shinies"
+    "en": "Alert on Shinies",
+    "mod": "Alerta para Shinies"
   },
   "cobblemon_smartphone.rotom.setting_shiny_title": {
-    "en": "Shiny Alert"
+    "en": "Shiny Alert",
+    "mod": "Alerta de Shiny"
   },
   "cobblemon_smartphone.rotom.setting_sound_desc": {
-    "en": "Audio chime on alert"
+    "en": "Audio chime on alert",
+    "mod": "Som ao detectar"
   },
   "cobblemon_smartphone.rotom.setting_sound_title": {
-    "en": "Sound Effects"
+    "en": "Sound Effects",
+    "mod": "Efeitos Sonoros"
   },
   "cobblemon_smartphone.rotom.setting_targets_desc": {
-    "en": "Alert on targets"
+    "en": "Alert on targets",
+    "mod": "Alerta para alvos"
   },
   "cobblemon_smartphone.rotom.setting_targets_title": {
-    "en": "Target Alerts"
+    "en": "Target Alerts",
+    "mod": "Alerta de Alvos"
   },
   "cobblemon_smartphone.rotom.species_any": {
-    "en": "Any Species"
+    "en": "Any Species",
+    "mod": "Qualquer Espécie"
   },
   "cobblemon_smartphone.rotom.species_hint": {
-    "en": "e.g. ditto, pikachu"
+    "en": "e.g. ditto, pikachu",
+    "mod": "ex: ditto, pikachu"
   },
   "cobblemon_smartphone.rotom.status_no": {
-    "en": "NO"
+    "en": "NO",
+    "mod": "NÃO"
   },
   "cobblemon_smartphone.rotom.status_off": {
-    "en": "OFF"
+    "en": "OFF",
+    "mod": "DESAT."
   },
   "cobblemon_smartphone.rotom.status_on": {
-    "en": "ON"
+    "en": "ON",
+    "mod": "ATIVO"
   },
   "cobblemon_smartphone.rotom.status_yes": {
-    "en": "YES"
+    "en": "YES",
+    "mod": "SIM"
   },
   "cobblemon_smartphone.rotom.tab_settings": {
-    "en": "Settings"
+    "en": "Settings",
+    "mod": "Configurações"
   },
   "cobblemon_smartphone.rotom.tab_targets": {
-    "en": "Targets (%d)"
+    "en": "Targets (%d)",
+    "mod": "Alvos (%d)"
   },
   "cobblemon_smartphone.rotom.targets_empty_1": {
-    "en": "No targets configured."
+    "en": "No targets configured.",
+    "mod": "Nenhum alvo cadastrado."
   },
   "cobblemon_smartphone.rotom.targets_empty_2": {
-    "en": "Click the button above to add species,"
+    "en": "Click the button above to add species,",
+    "mod": "Clique no botão acima para adicionar espécies,"
   },
   "cobblemon_smartphone.rotom.targets_empty_3": {
-    "en": "minimum IVs, and desired natures!"
+    "en": "minimum IVs, and desired natures!",
+    "mod": "IVs mínimos e naturezas desejadas!"
   },
   "cobblemon_smartphone.rotom.title": {
     "en": "Rotom Radar"
   },
   "cobblemon_smartphone.rotom.tracker_close_hint": {
-    "en": "[%s] Close"
+    "en": "[%s] Close",
+    "mod": "[%s] Fechar"
   },
   "cobblemon_smartphone.rotom.tracker_in_range": {
-    "en": "IN RANGE!"
+    "en": "IN RANGE!",
+    "mod": "NO ALCANCE!"
   },
   "cobblemon_smartphone.rotom.tracker_level": {
-    "en": "Level"
+    "en": "Level",
+    "mod": "Nível"
   },
   "cobblemon_smartphone.rotom.tracker_resolved": {
-    "en": "RESOLVED!"
+    "en": "RESOLVED!",
+    "mod": "CONCLUÍDO!"
   },
   "cobblemon_smartphone.rotom.tracker_shiny_title": {
-    "en": "SHINY DETECTED!"
+    "en": "SHINY DETECTED!",
+    "mod": "SHINY DETECTADO!"
   },
   "cobblemon_smartphone.rotom.tracker_target_title": {
-    "en": "TARGET LOCATED!"
+    "en": "TARGET LOCATED!",
+    "mod": "ALVO LOCALIZADO!"
   },
   "cobblemon_smartphone.screen.app_store": {
-    "en": "App Store"
+    "en": "App Store",
+    "mod": "Loja de Apps"
   },
   "cobblemon_smartphone.screen.calculator": {
-    "en": "Calculator"
+    "en": "Calculator",
+    "mod": "Calculadora"
   },
   "cobblemon_smartphone.screen.calendar": {
-    "en": "Calendar"
+    "en": "Calendar",
+    "mod": "Calendário"
   },
   "cobblemon_smartphone.screen.gps": {
     "en": "GPS"
   },
   "cobblemon_smartphone.screen.notes": {
-    "en": "Notes"
+    "en": "Notes",
+    "mod": "Notas"
   },
   "cobblemon_smartphone.screen.pokeinfo": {
-    "en": "Pokémon Information"
+    "en": "Pokémon Information",
+    "mod": "Informações do Pokémon"
   },
   "cobblemon_smartphone.screen.pokeinfo_detail": {
-    "en": "Pokémon Details"
+    "en": "Pokémon Details",
+    "mod": "Detalhes do Pokémon"
   },
   "cobblemon_smartphone.screen.rotom": {
     "en": "Rotom Radar"
   },
   "cobblemon_smartphone.screen.settings": {
-    "en": "Smartphone Settings"
+    "en": "Smartphone Settings",
+    "mod": "Configurações do Smartphone"
   },
   "cobblemon_smartphone.screen.smartphone": {
     "en": "Smartphone"
   },
   "cobblemon_smartphone.screen.structure_compass": {
-    "en": "Structure Compass"
+    "en": "Structure Compass",
+    "mod": "Bússola de Estruturas"
   },
   "cobblemon_smartphone.settings.battery.button.need_item": {
-    "en": "Missing"
+    "en": "Missing",
+    "mod": "Sem item"
   },
   "cobblemon_smartphone.settings.battery.capacity_title": {
-    "en": "Battery Capacity"
+    "en": "Battery Capacity",
+    "mod": "Capacidade da Bateria"
   },
   "cobblemon_smartphone.settings.battery.capacity_value": {
     "en": "%s / %s FE"
   },
   "cobblemon_smartphone.settings.battery.energy_disabled_note": {
-    "en": "Energy consumption is currently disabled in server config, but battery upgrades can still be installed."
+    "en": "Energy consumption is currently disabled in server config, but battery upgrades can still be installed.",
+    "mod": "O consumo de energia está desativado na configuração do servidor, mas os upgrades de bateria ainda podem ser instalados."
   },
   "cobblemon_smartphone.settings.battery.status.installed": {
-    "en": "Installed"
+    "en": "Installed",
+    "mod": "Instalada"
   },
   "cobblemon_smartphone.settings.battery.status.ready": {
-    "en": "Battery in inventory"
+    "en": "Battery in inventory",
+    "mod": "Bateria no inventário"
   },
   "cobblemon_smartphone.settings.battery.status.required": {
-    "en": "Requires matching Battery item"
+    "en": "Requires matching Battery item",
+    "mod": "Requer o item de Bateria correspondente"
   },
   "cobblemon_smartphone.settings.display.scale_label": {
-    "en": "UI Scale"
+    "en": "UI Scale",
+    "mod": "Escala da Interface"
   },
   "cobblemon_smartphone.settings.display.scale_reset": {
-    "en": "Reset 100%"
+    "en": "Reset 100%",
+    "mod": "Resetar 100%"
   },
   "cobblemon_smartphone.settings.display.scale_reset_toast": {
-    "en": "UI Scale reset to 100%"
+    "en": "UI Scale reset to 100%",
+    "mod": "Escala da UI redefinida para 100%"
   },
   "cobblemon_smartphone.settings.display.scale_tip": {
-    "en": "Tip: You can also use Ctrl + Scroll on any screen."
+    "en": "Tip: You can also use Ctrl + Scroll on any screen.",
+    "mod": "Dica: você também pode usar Ctrl + Scroll em qualquer tela."
   },
   "cobblemon_smartphone.settings.display.style_desc": {
-    "en": "Switch between crisp Minecraft pixel-art UI and anti-aliased vector HD UI."
+    "en": "Switch between crisp Minecraft pixel-art UI and anti-aliased vector HD UI.",
+    "mod": "Alterne entre a interface pixel-art do Minecraft e a interface HD vetorial."
   },
   "cobblemon_smartphone.settings.display.style_hd": {
-    "en": "HD (Vector)"
+    "en": "HD (Vector)",
+    "mod": "HD (Vetorial)"
   },
   "cobblemon_smartphone.settings.display.style_pixel": {
     "en": "Pixel (Minecraft)"
   },
   "cobblemon_smartphone.settings.display.style_title": {
-    "en": "Interface Style"
+    "en": "Interface Style",
+    "mod": "Estilo da Interface"
   },
   "cobblemon_smartphone.settings.display.style_toast": {
-    "en": "UI Style: %s"
+    "en": "UI Style: %s",
+    "mod": "Estilo da UI: %s"
   },
   "cobblemon_smartphone.settings.no_skins": {
-    "en": "No Skins Found"
+    "en": "No Skins Found",
+    "mod": "Nenhuma capinha encontrada"
   },
   "cobblemon_smartphone.settings.no_themes": {
-    "en": "No Themes Found"
+    "en": "No Themes Found",
+    "mod": "Nenhum tema encontrado"
   },
   "cobblemon_smartphone.settings.skin_equipped": {
-    "en": "Equipped"
+    "en": "Equipped",
+    "mod": "Equipada"
   },
   "cobblemon_smartphone.settings.skin_locked": {
-    "en": "Locked"
+    "en": "Locked",
+    "mod": "Bloqueada"
   },
   "cobblemon_smartphone.settings.tab.apps": {
     "en": "Apps"
   },
   "cobblemon_smartphone.settings.tab.battery": {
-    "en": "Battery"
+    "en": "Battery",
+    "mod": "Bateria"
   },
   "cobblemon_smartphone.settings.tab.display": {
-    "en": "Display"
+    "en": "Display",
+    "mod": "Tela"
   },
   "cobblemon_smartphone.settings.tab.skins": {
-    "en": "Skins"
+    "en": "Skins",
+    "mod": "Capinhas"
   },
   "cobblemon_smartphone.settings.tab.themes": {
-    "en": "Themes"
+    "en": "Themes",
+    "mod": "Temas"
   },
   "cobblemon_smartphone.skin.default": {
-    "en": "Default"
+    "en": "Default",
+    "mod": "Padrão"
   },
   "cobblemon_smartphone.skin.hint": {
-    "en": "Select a 3D case skin"
+    "en": "Select a 3D case skin",
+    "mod": "Escolha uma capinha 3D"
   },
   "cobblemon_smartphone.skin.locked": {
-    "en": "Locked (unlock via craft/upgrade)"
+    "en": "Locked (unlock via craft/upgrade)",
+    "mod": "Bloqueada (desbloqueie via craft/upgrade)"
   },
   "cobblemon_smartphone.skin.locked_upgrade": {
-    "en": "Requires upgrade: %s"
+    "en": "Requires upgrade: %s",
+    "mod": "Requer upgrade: %s"
   },
   "cobblemon_smartphone.social.ability": {
-    "en": "Ability"
+    "en": "Ability",
+    "mod": "Habilidade"
   },
   "cobblemon_smartphone.social.accept": {
-    "en": "Accept"
+    "en": "Accept",
+    "mod": "Atender"
   },
   "cobblemon_smartphone.social.attach": {
-    "en": "Attach a Pokémon:"
+    "en": "Attach a Pokémon:",
+    "mod": "Anexar um Pokémon:"
   },
   "cobblemon_smartphone.social.attach_pokemon": {
     "en": "Pokémon"
   },
   "cobblemon_smartphone.social.back": {
-    "en": "« Back"
+    "en": "« Back",
+    "mod": "« Voltar"
   },
   "cobblemon_smartphone.social.banner_default": {
-    "en": "Default"
+    "en": "Default",
+    "mod": "Padrão"
   },
   "cobblemon_smartphone.social.banner_theme": {
-    "en": "Profile Banner Type"
+    "en": "Profile Banner Type",
+    "mod": "Cor do Banner (Tipo)"
   },
   "cobblemon_smartphone.social.battle_action": {
-    "en": "Battle"
+    "en": "Battle",
+    "mod": "Batalha"
   },
   "cobblemon_smartphone.social.bio_placeholder": {
-    "en": "Write your bio..."
+    "en": "Write your bio...",
+    "mod": "Escreva sobre você..."
   },
   "cobblemon_smartphone.social.call_calling": {
-    "en": "Calling…"
+    "en": "Calling…",
+    "mod": "Chamando…"
   },
   "cobblemon_smartphone.social.call_end": {
-    "en": "End"
+    "en": "End",
+    "mod": "Encerrar"
   },
   "cobblemon_smartphone.social.call_start": {
-    "en": "Call"
+    "en": "Call",
+    "mod": "Ligar"
   },
   "cobblemon_smartphone.social.camera": {
-    "en": "Camera"
+    "en": "Camera",
+    "mod": "Câmera"
   },
   "cobblemon_smartphone.social.camera_cancel": {
-    "en": "Cancel"
+    "en": "Cancel",
+    "mod": "Cancelar"
   },
   "cobblemon_smartphone.social.camera_first_person_mode": {
-    "en": "Landscape Mode • F5 for Selfie"
+    "en": "Landscape Mode • F5 for Selfie",
+    "mod": "Modo Paisagem • F5 para Selfie"
   },
   "cobblemon_smartphone.social.camera_hint": {
-    "en": "WASD to move • Drag to look"
+    "en": "WASD to move • Drag to look",
+    "mod": "WASD para mover • Arraste para olhar"
   },
   "cobblemon_smartphone.social.camera_right_click": {
-    "en": "Right-click to take the photo"
+    "en": "Right-click to take the photo",
+    "mod": "Clique direito para tirar a foto"
   },
   "cobblemon_smartphone.social.camera_selfie_mode": {
-    "en": "Selfie Mode • F5 to switch"
+    "en": "Selfie Mode • F5 to switch",
+    "mod": "Modo Selfie • F5 para alternar"
   },
   "cobblemon_smartphone.social.cancel": {
-    "en": "Cancel"
+    "en": "Cancel",
+    "mod": "Cancelar"
   },
   "cobblemon_smartphone.social.choose_partner": {
-    "en": "Choose Partner"
+    "en": "Choose Partner",
+    "mod": "Escolher Parceiro"
   },
   "cobblemon_smartphone.social.clear_partner": {
-    "en": "Remove"
+    "en": "Remove",
+    "mod": "Remover"
   },
   "cobblemon_smartphone.social.clear_team": {
-    "en": "Clear Team"
+    "en": "Clear Team",
+    "mod": "Limpar Time"
   },
   "cobblemon_smartphone.social.comment_placeholder": {
-    "en": "Write a comment..."
+    "en": "Write a comment...",
+    "mod": "Escreva um comentário..."
   },
   "cobblemon_smartphone.social.comments": {
-    "en": "Comments"
+    "en": "Comments",
+    "mod": "Comentários"
   },
   "cobblemon_smartphone.social.compose_title": {
-    "en": "New Post"
+    "en": "New Post",
+    "mod": "Novo Post"
   },
   "cobblemon_smartphone.social.days_ago": {
-    "en": "%s days ago"
+    "en": "%s days ago",
+    "mod": "há %s dias"
   },
   "cobblemon_smartphone.social.decline": {
-    "en": "Decline"
+    "en": "Decline",
+    "mod": "Recusar"
   },
   "cobblemon_smartphone.social.delete": {
-    "en": "Delete"
+    "en": "Delete",
+    "mod": "Apagar"
   },
   "cobblemon_smartphone.social.directory_all": {
-    "en": "All Trainers"
+    "en": "All Trainers",
+    "mod": "Todos"
   },
   "cobblemon_smartphone.social.dm_mutual_only_hint": {
-    "en": "Only mutual followers can message this trainer"
+    "en": "Only mutual followers can message this trainer",
+    "mod": "Apenas seguidores mútuos podem enviar DM para este treinador"
   },
   "cobblemon_smartphone.social.drone_photo": {
     "en": "Drone"
   },
   "cobblemon_smartphone.social.edit_bio": {
-    "en": "Edit Bio"
+    "en": "Edit Bio",
+    "mod": "Editar Bio"
   },
   "cobblemon_smartphone.social.edit_profile": {
-    "en": "Edit Profile"
+    "en": "Edit Profile",
+    "mod": "Editar Perfil"
   },
   "cobblemon_smartphone.social.empty": {
-    "en": "Nothing here yet. Be the first to post!"
+    "en": "Nothing here yet. Be the first to post!",
+    "mod": "Nada por aqui ainda. Seja o primeiro a postar!"
   },
   "cobblemon_smartphone.social.empty_following": {
-    "en": "No posts from trainers you follow yet."
+    "en": "No posts from trainers you follow yet.",
+    "mod": "Nenhum post dos treinadores que você segue ainda."
   },
   "cobblemon_smartphone.social.explore_trainers": {
-    "en": "Trainers"
+    "en": "Trainers",
+    "mod": "Treinadores"
   },
   "cobblemon_smartphone.social.favorite_pokemon": {
-    "en": "Partner Pokémon"
+    "en": "Partner Pokémon",
+    "mod": "Pokémon Parceiro"
   },
   "cobblemon_smartphone.social.feed_following": {
-    "en": "Following"
+    "en": "Following",
+    "mod": "Seguindo"
   },
   "cobblemon_smartphone.social.feed_global": {
     "en": "Global"
   },
   "cobblemon_smartphone.social.follow": {
-    "en": "Follow"
+    "en": "Follow",
+    "mod": "Seguir"
   },
   "cobblemon_smartphone.social.followers": {
-    "en": "%d Followers"
+    "en": "%d Followers",
+    "mod": "%d Seguidores"
   },
   "cobblemon_smartphone.social.followers_label": {
-    "en": "Followers"
+    "en": "Followers",
+    "mod": "Seguidores"
   },
   "cobblemon_smartphone.social.following": {
-    "en": "%d Following"
+    "en": "%d Following",
+    "mod": "%d Seguindo"
   },
   "cobblemon_smartphone.social.following_label": {
-    "en": "Following"
+    "en": "Following",
+    "mod": "Seguindo"
   },
   "cobblemon_smartphone.social.gender_female": {
-    "en": "Gender: Female"
+    "en": "Gender: Female",
+    "mod": "Gênero: Fêmea"
   },
   "cobblemon_smartphone.social.gender_male": {
-    "en": "Gender: Male"
+    "en": "Gender: Male",
+    "mod": "Gênero: Macho"
   },
   "cobblemon_smartphone.social.genderless": {
-    "en": "Genderless"
+    "en": "Genderless",
+    "mod": "Sem gênero"
   },
   "cobblemon_smartphone.social.in_call": {
-    "en": "In call"
+    "en": "In call",
+    "mod": "Em chamada"
   },
   "cobblemon_smartphone.social.incoming_call": {
-    "en": "is calling…"
+    "en": "is calling…",
+    "mod": "está ligando…"
   },
   "cobblemon_smartphone.social.interactions_private_hint": {
-    "en": "This trainer has disabled battle & trade invites"
+    "en": "This trainer has disabled battle & trade invites",
+    "mod": "Este treinador desativou convites de batalha e troca"
   },
   "cobblemon_smartphone.social.key_unbound": {
-    "en": "No Key"
+    "en": "No Key",
+    "mod": "Sem Tecla"
   },
   "cobblemon_smartphone.social.loading": {
-    "en": "Loading..."
+    "en": "Loading...",
+    "mod": "Carregando..."
   },
   "cobblemon_smartphone.social.mark_all_read": {
-    "en": "Mark All as Read"
+    "en": "Mark All as Read",
+    "mod": "Marcar Todas como Lidas"
   },
   "cobblemon_smartphone.social.message_action": {
     "en": "Chat"
   },
   "cobblemon_smartphone.social.mutual_badge": {
-    "en": "Mutual"
+    "en": "Mutual",
+    "mod": "Mútuo"
   },
   "cobblemon_smartphone.social.my_profile": {
-    "en": "My Profile"
+    "en": "My Profile",
+    "mod": "Meu Perfil"
   },
   "cobblemon_smartphone.social.nature": {
-    "en": "Nature"
+    "en": "Nature",
+    "mod": "Natureza"
   },
   "cobblemon_smartphone.social.new_alerts": {
-    "en": "new"
+    "en": "new",
+    "mod": "novas"
   },
   "cobblemon_smartphone.social.new_message": {
-    "en": "New Message"
+    "en": "New Message",
+    "mod": "Nova Mensagem"
   },
   "cobblemon_smartphone.social.no_bio": {
-    "en": "No bio yet."
+    "en": "No bio yet.",
+    "mod": "Nenhuma biografia ainda."
   },
   "cobblemon_smartphone.social.no_comments": {
-    "en": "No comments yet. Be the first to comment!"
+    "en": "No comments yet. Be the first to comment!",
+    "mod": "Nenhum comentário ainda. Seja o primeiro a comentar!"
   },
   "cobblemon_smartphone.social.no_followers": {
-    "en": "No followers yet."
+    "en": "No followers yet.",
+    "mod": "Nenhum seguidor ainda."
   },
   "cobblemon_smartphone.social.no_following": {
-    "en": "Not following anyone yet."
+    "en": "Not following anyone yet.",
+    "mod": "Não segue ninguém ainda."
   },
   "cobblemon_smartphone.social.no_messages": {
-    "en": "No messages yet. Say hi!"
+    "en": "No messages yet. Say hi!",
+    "mod": "Nenhuma mensagem ainda. Diga oi!"
   },
   "cobblemon_smartphone.social.no_notifications": {
-    "en": "No notifications yet"
+    "en": "No notifications yet",
+    "mod": "Nenhuma notificação ainda"
   },
   "cobblemon_smartphone.social.no_photos": {
-    "en": "No photos posted yet."
+    "en": "No photos posted yet.",
+    "mod": "Nenhuma foto publicada ainda."
   },
   "cobblemon_smartphone.social.no_posts_profile": {
-    "en": "No posts yet."
+    "en": "No posts yet.",
+    "mod": "Nenhum post ainda."
   },
   "cobblemon_smartphone.social.no_threads": {
-    "en": "No conversations yet"
+    "en": "No conversations yet",
+    "mod": "Nenhuma conversa ainda"
   },
   "cobblemon_smartphone.social.no_trainers_found": {
-    "en": "No trainers found."
+    "en": "No trainers found.",
+    "mod": "Nenhum treinador encontrado."
   },
   "cobblemon_smartphone.social.nobody_online": {
-    "en": "Nobody else is online"
+    "en": "Nobody else is online",
+    "mod": "Ninguém mais está online"
   },
   "cobblemon_smartphone.social.notif_commented": {
-    "en": "%s commented: \"%s\""
+    "en": "%s commented: \"%s\"",
+    "mod": "%s comentou: \"%s\""
   },
   "cobblemon_smartphone.social.notif_followed": {
-    "en": "%s started following you"
+    "en": "%s started following you",
+    "mod": "%s começou a seguir você"
   },
   "cobblemon_smartphone.social.notif_followed_desc": {
-    "en": "Started following you"
+    "en": "Started following you",
+    "mod": "Começou a seguir você"
   },
   "cobblemon_smartphone.social.notif_liked": {
-    "en": "%s liked your post"
+    "en": "%s liked your post",
+    "mod": "%s curtiu sua publicação"
   },
   "cobblemon_smartphone.social.notif_liked_desc": {
-    "en": "Liked your post"
+    "en": "Liked your post",
+    "mod": "Curtiu sua publicação"
   },
   "cobblemon_smartphone.social.notif_mentioned": {
-    "en": "%s mentioned you in a post"
+    "en": "%s mentioned you in a post",
+    "mod": "%s mencionou você em uma publicação"
   },
   "cobblemon_smartphone.social.notif_mentioned_desc": {
-    "en": "Mentioned you"
+    "en": "Mentioned you",
+    "mod": "Mencionou você"
   },
   "cobblemon_smartphone.social.notif_pref_calls": {
-    "en": "Voice Calls"
+    "en": "Voice Calls",
+    "mod": "Chamadas de Voz"
   },
   "cobblemon_smartphone.social.notif_pref_calls_desc": {
-    "en": "Allow incoming voice calls"
+    "en": "Allow incoming voice calls",
+    "mod": "Permitir receber chamadas de voz"
   },
   "cobblemon_smartphone.social.notif_pref_comments": {
-    "en": "Comments"
+    "en": "Comments",
+    "mod": "Comentários"
   },
   "cobblemon_smartphone.social.notif_pref_comments_desc": {
-    "en": "When someone comments on your post"
+    "en": "When someone comments on your post",
+    "mod": "Quando comentarem na sua publicação"
   },
   "cobblemon_smartphone.social.notif_pref_dms": {
-    "en": "Direct Messages"
+    "en": "Direct Messages",
+    "mod": "Mensagens Diretas"
   },
   "cobblemon_smartphone.social.notif_pref_dms_desc": {
-    "en": "Notify when receiving new DMs"
+    "en": "Notify when receiving new DMs",
+    "mod": "Avisar ao receber novas mensagens"
   },
   "cobblemon_smartphone.social.notif_pref_dnd": {
-    "en": "Do Not Disturb"
+    "en": "Do Not Disturb",
+    "mod": "Não Perturbe"
   },
   "cobblemon_smartphone.social.notif_pref_dnd_desc": {
-    "en": "Silence all alerts and block incoming calls"
+    "en": "Silence all alerts and block incoming calls",
+    "mod": "Silencia todos os alertas e bloqueia chamadas"
   },
   "cobblemon_smartphone.social.notif_pref_follows": {
-    "en": "New Followers"
+    "en": "New Followers",
+    "mod": "Novos Seguidores"
   },
   "cobblemon_smartphone.social.notif_pref_follows_desc": {
-    "en": "When someone starts following you"
+    "en": "When someone starts following you",
+    "mod": "Quando alguém começar a seguir você"
   },
   "cobblemon_smartphone.social.notif_pref_likes": {
-    "en": "Likes"
+    "en": "Likes",
+    "mod": "Curtidas"
   },
   "cobblemon_smartphone.social.notif_pref_likes_desc": {
-    "en": "When someone likes your post"
+    "en": "When someone likes your post",
+    "mod": "Quando alguém curtir sua publicação"
   },
   "cobblemon_smartphone.social.notif_pref_mentions": {
-    "en": "Mentions (@)"
+    "en": "Mentions (@)",
+    "mod": "Menções (@)"
   },
   "cobblemon_smartphone.social.notif_pref_mentions_desc": {
-    "en": "When someone mentions you"
+    "en": "When someone mentions you",
+    "mod": "Quando mencionarem você"
   },
   "cobblemon_smartphone.social.notif_pref_sounds": {
-    "en": "Notification Sounds"
+    "en": "Notification Sounds",
+    "mod": "Sons de Notificação"
   },
   "cobblemon_smartphone.social.notif_pref_sounds_desc": {
-    "en": "Play alert sound for new notifications"
+    "en": "Play alert sound for new notifications",
+    "mod": "Toca alerta sonoro ao receber notificações"
   },
   "cobblemon_smartphone.social.notif_settings_comms": {
-    "en": "Messages & Calls"
+    "en": "Messages & Calls",
+    "mod": "Mensagens e Chamadas"
   },
   "cobblemon_smartphone.social.notif_settings_general": {
-    "en": "General"
+    "en": "General",
+    "mod": "Geral"
   },
   "cobblemon_smartphone.social.notif_settings_social": {
-    "en": "Interactions"
+    "en": "Interactions",
+    "mod": "Interações"
   },
   "cobblemon_smartphone.social.notif_settings_tab": {
-    "en": "Settings"
+    "en": "Settings",
+    "mod": "Configurar"
   },
   "cobblemon_smartphone.social.notifications": {
-    "en": "Notifications"
+    "en": "Notifications",
+    "mod": "Notificações"
   },
   "cobblemon_smartphone.social.now": {
-    "en": "now"
+    "en": "now",
+    "mod": "agora"
   },
   "cobblemon_smartphone.social.offline": {
     "en": "Offline"
   },
   "cobblemon_smartphone.social.one_day_ago": {
-    "en": "one day ago"
+    "en": "one day ago",
+    "mod": "há um dia"
   },
   "cobblemon_smartphone.social.online": {
     "en": "Online"
   },
   "cobblemon_smartphone.social.photo": {
-    "en": "Photo"
+    "en": "Photo",
+    "mod": "Foto"
   },
   "cobblemon_smartphone.social.photo_failed": {
-    "en": "Upload failed"
+    "en": "Upload failed",
+    "mod": "Falha no envio"
   },
   "cobblemon_smartphone.social.photo_load": {
-    "en": "Load photo"
+    "en": "Load photo",
+    "mod": "Carregar foto"
   },
   "cobblemon_smartphone.social.photo_loading": {
-    "en": "Loading photo..."
+    "en": "Loading photo...",
+    "mod": "Carregando foto..."
   },
   "cobblemon_smartphone.social.photo_ready": {
-    "en": "Photo ready"
+    "en": "Photo ready",
+    "mod": "Foto pronta"
   },
   "cobblemon_smartphone.social.photo_uploading": {
-    "en": "Uploading photo..."
+    "en": "Uploading photo...",
+    "mod": "Enviando foto..."
   },
   "cobblemon_smartphone.social.photos_tab": {
-    "en": "Photos"
+    "en": "Photos",
+    "mod": "Fotos"
   },
   "cobblemon_smartphone.social.pin_post": {
-    "en": "Pin Post"
+    "en": "Pin Post",
+    "mod": "Fixar Post"
   },
   "cobblemon_smartphone.social.pinned_post": {
-    "en": "Pinned Post"
+    "en": "Pinned Post",
+    "mod": "Post Fixado"
   },
   "cobblemon_smartphone.social.placeholder": {
-    "en": "What's happening?"
+    "en": "What's happening?",
+    "mod": "O que está acontecendo?"
   },
   "cobblemon_smartphone.social.pokemon_details": {
-    "en": "Pokémon Details"
+    "en": "Pokémon Details",
+    "mod": "Dados do Pokémon"
   },
   "cobblemon_smartphone.social.poll": {
-    "en": "Poll"
+    "en": "Poll",
+    "mod": "Enquete"
   },
   "cobblemon_smartphone.social.poll_opt1_hint": {
-    "en": "Option 1..."
+    "en": "Option 1...",
+    "mod": "Opção 1..."
   },
   "cobblemon_smartphone.social.poll_opt2_hint": {
-    "en": "Option 2..."
+    "en": "Option 2...",
+    "mod": "Opção 2..."
   },
   "cobblemon_smartphone.social.poll_opt3_hint": {
-    "en": "Option 3 (optional)..."
+    "en": "Option 3 (optional)...",
+    "mod": "Opção 3 (opcional)..."
   },
   "cobblemon_smartphone.social.poll_opt4_hint": {
-    "en": "Option 4 (optional)..."
+    "en": "Option 4 (optional)...",
+    "mod": "Opção 4 (opcional)..."
   },
   "cobblemon_smartphone.social.poll_question_hint": {
-    "en": "Poll question..."
+    "en": "Poll question...",
+    "mod": "Pergunta da enquete..."
   },
   "cobblemon_smartphone.social.poll_votes": {
-    "en": "votes"
+    "en": "votes",
+    "mod": "votos"
   },
   "cobblemon_smartphone.social.post": {
-    "en": "Post"
+    "en": "Post",
+    "mod": "Postar"
   },
   "cobblemon_smartphone.social.post_detail": {
-    "en": "Post Details"
+    "en": "Post Details",
+    "mod": "Detalhes da Publicação"
   },
   "cobblemon_smartphone.social.posts_count": {
     "en": "%d Posts"
@@ -1683,76 +2198,98 @@
     "en": "Posts"
   },
   "cobblemon_smartphone.social.privacy_dm_mutual": {
-    "en": "Mutual-Only DMs"
+    "en": "Mutual-Only DMs",
+    "mod": "DMs apenas de Mútuos"
   },
   "cobblemon_smartphone.social.privacy_dm_mutual_desc": {
-    "en": "Only allow direct messages from mutual followers"
+    "en": "Only allow direct messages from mutual followers",
+    "mod": "Aceitar mensagens privadas somente de seguidores mútuos"
   },
   "cobblemon_smartphone.social.privacy_interactions": {
-    "en": "Battle & Trade Challenges"
+    "en": "Battle & Trade Challenges",
+    "mod": "Convites de Batalha e Troca"
   },
   "cobblemon_smartphone.social.privacy_interactions_desc": {
-    "en": "Allow mutual followers to send battle or trade invites"
+    "en": "Allow mutual followers to send battle or trade invites",
+    "mod": "Permitir que seguidores mútuos enviem convites"
   },
   "cobblemon_smartphone.social.privacy_section": {
-    "en": "Privacy"
+    "en": "Privacy",
+    "mod": "Privacidade"
   },
   "cobblemon_smartphone.social.privacy_show_team": {
-    "en": "Show Team Showcase"
+    "en": "Show Team Showcase",
+    "mod": "Mostrar Vitrine do Time"
   },
   "cobblemon_smartphone.social.privacy_show_team_desc": {
-    "en": "Allow other trainers to view your showcased team"
+    "en": "Allow other trainers to view your showcased team",
+    "mod": "Permitir que outros treinadores vejam seu time"
   },
   "cobblemon_smartphone.social.profile": {
-    "en": "Profile"
+    "en": "Profile",
+    "mod": "Perfil"
   },
   "cobblemon_smartphone.social.save_bio": {
-    "en": "Save"
+    "en": "Save",
+    "mod": "Salvar"
   },
   "cobblemon_smartphone.social.search_trainers": {
-    "en": "Search trainers..."
+    "en": "Search trainers...",
+    "mod": "Pesquisar treinador..."
   },
   "cobblemon_smartphone.social.send": {
-    "en": "Send"
+    "en": "Send",
+    "mod": "Enviar"
   },
   "cobblemon_smartphone.social.shiny": {
     "en": "Shiny"
   },
   "cobblemon_smartphone.social.show_more": {
-    "en": "Show More"
+    "en": "Show More",
+    "mod": "Mostrar Mais"
   },
   "cobblemon_smartphone.social.stat_battles": {
-    "en": "PvP Battles"
+    "en": "PvP Battles",
+    "mod": "Batalhas PvP"
   },
   "cobblemon_smartphone.social.stat_pokedex": {
     "en": "Pokédex"
   },
   "cobblemon_smartphone.social.stat_shinies": {
-    "en": "Rare Captures"
+    "en": "Rare Captures",
+    "mod": "Capturas Raras"
   },
   "cobblemon_smartphone.social.stat_trades": {
-    "en": "Trades"
+    "en": "Trades",
+    "mod": "Trocas"
   },
   "cobblemon_smartphone.social.status_placeholder": {
-    "en": "e.g. Open to Trades..."
+    "en": "e.g. Open to Trades...",
+    "mod": "Ex: Aberto para Trocas..."
   },
   "cobblemon_smartphone.social.status_preset_battle": {
-    "en": "Looking for Battle"
+    "en": "Looking for Battle",
+    "mod": "Procurando Batalha"
   },
   "cobblemon_smartphone.social.status_preset_breeding": {
-    "en": "Breeding"
+    "en": "Breeding",
+    "mod": "Fazendo Breeding"
   },
   "cobblemon_smartphone.social.status_preset_exploring": {
-    "en": "Exploring"
+    "en": "Exploring",
+    "mod": "Explorando"
   },
   "cobblemon_smartphone.social.status_preset_shiny": {
-    "en": "Shiny Hunting"
+    "en": "Shiny Hunting",
+    "mod": "Caçando Shiny"
   },
   "cobblemon_smartphone.social.status_preset_trades": {
-    "en": "Open to Trades"
+    "en": "Open to Trades",
+    "mod": "Aberto para Trocas"
   },
   "cobblemon_smartphone.social.sync_party": {
-    "en": "Sync Party"
+    "en": "Sync Party",
+    "mod": "Sincronizar Time"
   },
   "cobblemon_smartphone.social.tab_dms": {
     "en": "DMs"
@@ -1761,34 +2298,43 @@
     "en": "Feed"
   },
   "cobblemon_smartphone.social.tab_notifications": {
-    "en": "Alerts"
+    "en": "Alerts",
+    "mod": "Alertas"
   },
   "cobblemon_smartphone.social.take_photo": {
-    "en": "TAKE PHOTO"
+    "en": "TAKE PHOTO",
+    "mod": "TIRAR FOTO"
   },
   "cobblemon_smartphone.social.team_empty": {
-    "en": "No team showcased yet."
+    "en": "No team showcased yet.",
+    "mod": "Nenhum time exibido ainda."
   },
   "cobblemon_smartphone.social.team_private": {
-    "en": "This trainer's team is private."
+    "en": "This trainer's team is private.",
+    "mod": "O time deste treinador é privado."
   },
   "cobblemon_smartphone.social.team_showcase": {
-    "en": "Team Showcase"
+    "en": "Team Showcase",
+    "mod": "Vitrine do Time"
   },
   "cobblemon_smartphone.social.team_stats_tab": {
-    "en": "Team & Stats"
+    "en": "Team & Stats",
+    "mod": "Time e Stats"
   },
   "cobblemon_smartphone.social.title": {
     "en": "Social"
   },
   "cobblemon_smartphone.social.trade_action": {
-    "en": "Trade"
+    "en": "Trade",
+    "mod": "Troca"
   },
   "cobblemon_smartphone.social.trainer_role": {
-    "en": "Trainer"
+    "en": "Trainer",
+    "mod": "Treinador"
   },
   "cobblemon_smartphone.social.trainer_stats": {
-    "en": "Trainer Stats"
+    "en": "Trainer Stats",
+    "mod": "Estatísticas do Treinador"
   },
   "cobblemon_smartphone.social.trainer_status": {
     "en": "Status / Tag"
@@ -1797,832 +2343,1251 @@
     "en": "IVs/EVs"
   },
   "cobblemon_smartphone.social.types": {
-    "en": "Types"
+    "en": "Types",
+    "mod": "Tipos"
   },
   "cobblemon_smartphone.social.unfollow": {
-    "en": "Unfollow"
+    "en": "Unfollow",
+    "mod": "Deixar de Seguir"
   },
   "cobblemon_smartphone.social.unpin_post": {
-    "en": "Unpin Post"
+    "en": "Unpin Post",
+    "mod": "Desafixar Post"
   },
   "cobblemon_smartphone.social.user_posts": {
-    "en": "Posts by %s"
+    "en": "Posts by %s",
+    "mod": "Publicações de %s"
   },
   "cobblemon_smartphone.structure_compass.any_dimension": {
-    "en": "All dimensions"
+    "en": "All dimensions",
+    "mod": "Todas as dimensões"
   },
   "cobblemon_smartphone.structure_compass.back": {
-    "en": "« Back"
+    "en": "« Back",
+    "mod": "« Voltar"
   },
   "cobblemon_smartphone.structure_compass.dimensions_label": {
-    "en": "Dimensions"
+    "en": "Dimensions",
+    "mod": "Dimensões"
   },
   "cobblemon_smartphone.structure_compass.error.rate_limited": {
-    "en": "Too many requests, try again in a moment"
+    "en": "Too many requests, try again in a moment",
+    "mod": "Muitas requisições, aguarde um instante"
   },
   "cobblemon_smartphone.structure_compass.error.server": {
-    "en": "Could not load structure list"
+    "en": "Could not load structure list",
+    "mod": "Não foi possível carregar a lista de estruturas"
   },
   "cobblemon_smartphone.structure_compass.error.timeout": {
-    "en": "Request timed out"
+    "en": "Request timed out",
+    "mod": "A requisição demorou demais"
   },
   "cobblemon_smartphone.structure_compass.id_label": {
     "en": "ID"
   },
   "cobblemon_smartphone.structure_compass.loading_structures": {
-    "en": "Loading structures…"
+    "en": "Loading structures…",
+    "mod": "Carregando estruturas..."
   },
   "cobblemon_smartphone.structure_compass.mod_label": {
     "en": "Mod"
   },
   "cobblemon_smartphone.structure_compass.not_found": {
-    "en": "Not found within the search radius"
+    "en": "Not found within the search radius",
+    "mod": "Não encontrado dentro do raio de busca"
   },
   "cobblemon_smartphone.structure_compass.other_dimension": {
-    "en": "Available in other dimension"
+    "en": "Available in other dimension",
+    "mod": "Disponível apenas na dimensão atual"
   },
   "cobblemon_smartphone.structure_compass.search": {
-    "en": "Search structures…"
+    "en": "Search structures…",
+    "mod": "Buscar estruturas..."
   },
   "cobblemon_smartphone.structure_compass.searching": {
-    "en": "Searching…"
+    "en": "Searching…",
+    "mod": "Procurando..."
   },
   "cobblemon_smartphone.structure_compass.select": {
-    "en": "Click to track"
+    "en": "Click to track",
+    "mod": "Clique para rastrear"
   },
   "cobblemon_smartphone.structure_compass.stop_tracking": {
-    "en": "Stop"
+    "en": "Stop",
+    "mod": "Parar"
   },
   "cobblemon_smartphone.theme.hint": {
-    "en": "Click to apply theme"
+    "en": "Click to apply theme",
+    "mod": "Clique para aplicar o tema"
   },
   "cobblemon_smartphone.tooltip.back_to_phone": {
-    "en": "Back to Smartphone"
+    "en": "Back to Smartphone",
+    "mod": "Voltar para o Smartphone"
   },
   "cobblemon_smartphone.tooltip.back_to_pokemon_list": {
-    "en": "Back to Pokémon List"
+    "en": "Back to Pokémon List",
+    "mod": "Voltar para a Lista de Pokémon"
   },
   "cobblemon_smartphone.tooltip.collapse_spawn_details": {
-    "en": "Collapse Spawn Details"
+    "en": "Collapse Spawn Details",
+    "mod": "Ocultar Detalhes de Spawn"
   },
   "cobblemon_smartphone.tooltip.expand_spawn_details": {
-    "en": "Expand Spawn Details"
+    "en": "Expand Spawn Details",
+    "mod": "Expandir Detalhes de Spawn"
   },
   "cobblemon_smartphone.tooltip.first_page": {
-    "en": "First Page"
+    "en": "First Page",
+    "mod": "Primeira Página"
   },
   "cobblemon_smartphone.tooltip.hide_app": {
-    "en": "Hide App"
+    "en": "Hide App",
+    "mod": "Ocultar aplicativo"
   },
   "cobblemon_smartphone.tooltip.next_form": {
-    "en": "Next Form"
+    "en": "Next Form",
+    "mod": "Próxima Forma"
   },
   "cobblemon_smartphone.tooltip.next_page": {
-    "en": "Next Page"
+    "en": "Next Page",
+    "mod": "Próxima Página"
   },
   "cobblemon_smartphone.tooltip.previous_form": {
-    "en": "Previous Form"
+    "en": "Previous Form",
+    "mod": "Forma Anterior"
   },
   "cobblemon_smartphone.tooltip.previous_page": {
-    "en": "Previous Page"
+    "en": "Previous Page",
+    "mod": "Página Anterior"
   },
   "cobblemon_smartphone.tooltip.reorder_app": {
-    "en": "Drag to Reorder App"
+    "en": "Drag to Reorder App",
+    "mod": "Arraste para Reordenar o App"
   },
   "cobblemon_smartphone.tooltip.settings": {
-    "en": "Open Settings"
+    "en": "Open Settings",
+    "mod": "Abrir Configurações"
   },
   "cobblemon_smartphone.tooltip.show_app": {
-    "en": "Show App"
+    "en": "Show App",
+    "mod": "Mostrar aplicativo"
   },
   "cobblemon_smartphone.tooltip.social_back_to_social": {
-    "en": "Back to Social"
+    "en": "Back to Social",
+    "mod": "Voltar para Social"
   },
   "cobblemon_smartphone.tooltip.social_battle_challenge": {
-    "en": "Challenge to Pokémon Battle"
+    "en": "Challenge to Pokémon Battle",
+    "mod": "Desafiar para Batalha Pokémon"
   },
   "cobblemon_smartphone.tooltip.social_call_end": {
-    "en": "End Call"
+    "en": "End Call",
+    "mod": "Encerrar Chamada"
   },
   "cobblemon_smartphone.tooltip.social_call_start": {
-    "en": "Start Call"
+    "en": "Start Call",
+    "mod": "Iniciar Chamada"
   },
   "cobblemon_smartphone.tooltip.social_cancel": {
-    "en": "Cancel"
+    "en": "Cancel",
+    "mod": "Cancelar"
   },
   "cobblemon_smartphone.tooltip.social_clear_hashtag": {
-    "en": "Clear hashtag filter"
+    "en": "Clear hashtag filter",
+    "mod": "Limpar filtro de hashtag"
   },
   "cobblemon_smartphone.tooltip.social_comments": {
-    "en": "View Comments"
+    "en": "View Comments",
+    "mod": "Ver Comentários"
   },
   "cobblemon_smartphone.tooltip.social_create_post": {
-    "en": "Create Post"
+    "en": "Create Post",
+    "mod": "Criar Postagem"
   },
   "cobblemon_smartphone.tooltip.social_delete": {
-    "en": "Delete Post"
+    "en": "Delete Post",
+    "mod": "Excluir Postagem"
   },
   "cobblemon_smartphone.tooltip.social_explore": {
-    "en": "Discover Trainers"
+    "en": "Discover Trainers",
+    "mod": "Descobrir Treinadores"
   },
   "cobblemon_smartphone.tooltip.social_feed_following": {
-    "en": "Following Feed"
+    "en": "Following Feed",
+    "mod": "Feed de Quem Você Segue"
   },
   "cobblemon_smartphone.tooltip.social_feed_global": {
-    "en": "Global Feed"
+    "en": "Global Feed",
+    "mod": "Feed Global"
   },
   "cobblemon_smartphone.tooltip.social_follow": {
-    "en": "Follow Trainer"
+    "en": "Follow Trainer",
+    "mod": "Seguir Treinador"
   },
   "cobblemon_smartphone.tooltip.social_like": {
-    "en": "Like"
+    "en": "Like",
+    "mod": "Curtir"
   },
   "cobblemon_smartphone.tooltip.social_mute": {
-    "en": "Toggle Do Not Disturb"
+    "en": "Toggle Do Not Disturb",
+    "mod": "Ativar Não Perturbe"
   },
   "cobblemon_smartphone.tooltip.social_mute_player": {
-    "en": "Mute Player"
+    "en": "Mute Player",
+    "mod": "Silenciar Jogador"
   },
   "cobblemon_smartphone.tooltip.social_my_profile": {
-    "en": "My Profile"
+    "en": "My Profile",
+    "mod": "Meu Perfil"
   },
   "cobblemon_smartphone.tooltip.social_new_message": {
-    "en": "New Message"
+    "en": "New Message",
+    "mod": "Nova Mensagem"
   },
   "cobblemon_smartphone.tooltip.social_new_post": {
-    "en": "New Post"
+    "en": "New Post",
+    "mod": "Nova Postagem"
   },
   "cobblemon_smartphone.tooltip.social_open_conversation": {
-    "en": "Open Conversation"
+    "en": "Open Conversation",
+    "mod": "Abrir Conversa"
   },
   "cobblemon_smartphone.tooltip.social_report": {
-    "en": "Report content"
+    "en": "Report content",
+    "mod": "Denunciar conteúdo"
   },
   "cobblemon_smartphone.tooltip.social_select_pokemon": {
-    "en": "Attach Pokémon"
+    "en": "Attach Pokémon",
+    "mod": "Anexar Pokémon"
   },
   "cobblemon_smartphone.tooltip.social_send": {
-    "en": "Send Message"
+    "en": "Send Message",
+    "mod": "Enviar Mensagem"
   },
   "cobblemon_smartphone.tooltip.social_send_comment": {
-    "en": "Send Comment"
+    "en": "Send Comment",
+    "mod": "Enviar Comentário"
   },
   "cobblemon_smartphone.tooltip.social_start_conversation": {
-    "en": "Start Conversation"
+    "en": "Start Conversation",
+    "mod": "Iniciar Conversa"
   },
   "cobblemon_smartphone.tooltip.social_trade_challenge": {
-    "en": "Request Pokémon Trade"
+    "en": "Request Pokémon Trade",
+    "mod": "Solicitar Troca Pokémon"
   },
   "cobblemon_smartphone.tooltip.social_unfollow": {
-    "en": "Unfollow Trainer"
+    "en": "Unfollow Trainer",
+    "mod": "Deixar de Seguir"
   },
   "cobblemon_smartphone.tooltip.social_unlike": {
-    "en": "Unlike"
+    "en": "Unlike",
+    "mod": "Descurtir"
   },
   "cobblemon_smartphone.tooltip.social_view_post": {
-    "en": "View Post"
+    "en": "View Post",
+    "mod": "Ver Publicação"
   },
   "cobblemon_smartphone.tooltip.social_view_profile": {
-    "en": "View Profile"
+    "en": "View Profile",
+    "mod": "Ver Perfil"
   },
   "cobblemon_smartphone.tooltip.stop_gps_tracking": {
-    "en": "Stop Tracking"
+    "en": "Stop Tracking",
+    "mod": "Parar Rastreamento"
   },
   "cobblemon_smartphone.tooltip.stop_structure_tracking": {
-    "en": "Stop Tracking"
+    "en": "Stop Tracking",
+    "mod": "Parar Rastreamento"
   },
   "cobblemon_smartphone.tooltip.view_pokemon_details": {
-    "en": "View Pokémon Details"
+    "en": "View Pokémon Details",
+    "mod": "Ver Detalhes do Pokémon"
   },
   "cobblemon_smartphone.wallpaper.hint": {
-    "en": "Click to select wallpaper"
+    "en": "Click to select wallpaper",
+    "mod": "Clique para aplicar o plano de fundo"
   },
   "curios.identifier.smartphone": {
     "en": "Smartphone"
   },
+  "item.cobblemon_smartphone.battery_tier1": {
+    "en": "Smartphone Battery I",
+    "mod": "Bateria de Smartphone I"
+  },
+  "item.cobblemon_smartphone.battery_tier2": {
+    "en": "Smartphone Battery II",
+    "mod": "Bateria de Smartphone II"
+  },
+  "item.cobblemon_smartphone.battery_tier3": {
+    "en": "Smartphone Battery III",
+    "mod": "Bateria de Smartphone III"
+  },
+  "item.cobblemon_smartphone.black_smartphone": {
+    "en": "Black Smartphone",
+    "mod": "Smartphone Preto"
+  },
+  "item.cobblemon_smartphone.blue_smartphone": {
+    "en": "Blue Smartphone",
+    "mod": "Smartphone Azul"
+  },
+  "item.cobblemon_smartphone.brown_smartphone": {
+    "en": "Brown Smartphone",
+    "mod": "Smartphone Marrom"
+  },
+  "item.cobblemon_smartphone.cyan_smartphone": {
+    "en": "Cyan Smartphone",
+    "mod": "Smartphone Ciano"
+  },
+  "item.cobblemon_smartphone.gps_arrow": {
+    "en": "GPS Arrow",
+    "mod": "Seta do GPS"
+  },
+  "item.cobblemon_smartphone.gray_smartphone": {
+    "en": "Gray Smartphone",
+    "mod": "Smartphone Cinza"
+  },
+  "item.cobblemon_smartphone.green_smartphone": {
+    "en": "Green Smartphone",
+    "mod": "Smartphone Verde"
+  },
+  "item.cobblemon_smartphone.light_blue_smartphone": {
+    "en": "Light Blue Smartphone",
+    "mod": "Smartphone Azul Claro"
+  },
+  "item.cobblemon_smartphone.light_gray_smartphone": {
+    "en": "Light Gray Smartphone",
+    "mod": "Smartphone Cinza Claro"
+  },
+  "item.cobblemon_smartphone.lime_smartphone": {
+    "en": "Lime Smartphone",
+    "mod": "Smartphone Verde Limão"
+  },
+  "item.cobblemon_smartphone.magenta_smartphone": {
+    "en": "Magenta Smartphone",
+    "mod": "Smartphone Magenta"
+  },
+  "item.cobblemon_smartphone.orange_smartphone": {
+    "en": "Orange Smartphone",
+    "mod": "Smartphone Laranja"
+  },
+  "item.cobblemon_smartphone.pink_smartphone": {
+    "en": "Pink Smartphone",
+    "mod": "Smartphone Rosa"
+  },
+  "item.cobblemon_smartphone.purple_smartphone": {
+    "en": "Purple Smartphone",
+    "mod": "Smartphone Roxo"
+  },
+  "item.cobblemon_smartphone.red_smartphone": {
+    "en": "Red Smartphone",
+    "mod": "Smartphone Vermelho"
+  },
+  "item.cobblemon_smartphone.rotom_accessory_remover": {
+    "en": "Rotom Accessory Remover",
+    "mod": "Removedor de Acessório do Rotom"
+  },
+  "item.cobblemon_smartphone.rotom_bowtie": {
+    "en": "Rotom Bowtie",
+    "mod": "Gravata Borboleta do Rotom"
+  },
   "item.cobblemon_smartphone.rotom_bowtie.colored": {
     "en": "%s (%s)"
+  },
+  "item.cobblemon_smartphone.rotom_ribbon": {
+    "en": "Rotom Head Ribbon",
+    "mod": "Laço de Cabeça do Rotom"
   },
   "item.cobblemon_smartphone.rotom_ribbon.colored": {
     "en": "%s (%s)"
   },
+  "item.cobblemon_smartphone.sd_card": {
+    "en": "SD Card",
+    "mod": "Cartão SD"
+  },
   "item.cobblemon_smartphone.sd_card.named": {
-    "en": "SD Card (%s)"
+    "en": "SD Card (%s)",
+    "mod": "Cartão SD (%s)"
   },
   "item.cobblemon_smartphone.smartphone.desc": {
-    "en": "A versatile smart device with Pokédex, PC, and healing features."
+    "en": "A versatile smart device with Pokédex, PC, and healing features.",
+    "mod": "Um dispositivo inteligente com Pokédex, PC e cura de Pokémon."
+  },
+  "item.cobblemon_smartphone.white_smartphone": {
+    "en": "White Smartphone",
+    "mod": "Smartphone Branco"
+  },
+  "item.cobblemon_smartphone.yellow_smartphone": {
+    "en": "Yellow Smartphone",
+    "mod": "Smartphone Amarelo"
+  },
+  "itemGroup.cobblemon_smartphone.smartphone_group": {
+    "en": "Cobblemon Smartphone",
+    "mod": "Smartphone Cobblemon"
+  },
+  "key.categories.cobblemon_smartphone": {
+    "en": "Cobblemon Smartphone",
+    "mod": "Smartphone Cobblemon"
+  },
+  "key.cobblemon_smartphone.answer_call": {
+    "en": "Answer Call",
+    "mod": "Atender Chamada"
+  },
+  "key.cobblemon_smartphone.decline_call": {
+    "en": "Decline / Hang Up Call",
+    "mod": "Recusar / Encerrar Chamada"
+  },
+  "key.cobblemon_smartphone.dismiss_dialogue": {
+    "en": "Dismiss Rotom Dialogue",
+    "mod": "Fechar Diálogo do Rotom"
+  },
+  "key.cobblemon_smartphone.open": {
+    "en": "Open Smartphone",
+    "mod": "Abrir Smartphone"
+  },
+  "key.cobblemon_smartphone.quick_action_1": {
+    "en": "Quick Action 1",
+    "mod": "Atalho Rápido 1"
+  },
+  "key.cobblemon_smartphone.quick_action_2": {
+    "en": "Quick Action 2",
+    "mod": "Atalho Rápido 2"
+  },
+  "key.cobblemon_smartphone.quick_action_3": {
+    "en": "Quick Action 3",
+    "mod": "Atalho Rápido 3"
+  },
+  "key.cobblemon_smartphone.quick_action_4": {
+    "en": "Quick Action 4",
+    "mod": "Atalho Rápido 4"
+  },
+  "key.cobblemon_smartphone.quick_action_5": {
+    "en": "Quick Action 5",
+    "mod": "Atalho Rápido 5"
+  },
+  "key.cobblemon_smartphone.quick_action_6": {
+    "en": "Quick Action 6",
+    "mod": "Atalho Rápido 6"
+  },
+  "key.cobblemon_smartphone.rotom_drone": {
+    "en": "Toggle Rotom Drone Freecam",
+    "mod": "Ativar/Desativar Rotom Drone"
+  },
+  "key.cobblemon_smartphone.scanner": {
+    "en": "Pokédex Scanner",
+    "mod": "Scanner de Pokédex"
   },
   "message.cobblemon_smartphone.accessory_applied_bow": {
-    "en": "⚡ Head ribbon equipped on Rotom Phone! (Female 🎀)"
+    "en": "⚡ Head ribbon equipped on Rotom Phone! (Female 🎀)",
+    "mod": "⚡ Laço de cabeça equipado no Rotom Phone! (Fêmea 🎀)"
   },
   "message.cobblemon_smartphone.accessory_applied_tie": {
-    "en": "⚡ Bowtie equipped on Rotom Phone! (Male 👔)"
+    "en": "⚡ Bowtie equipped on Rotom Phone! (Male 👔)",
+    "mod": "⚡ Gravata borboleta equipada no Rotom Phone! (Macho 👔)"
   },
   "message.cobblemon_smartphone.accessory_removed": {
-    "en": "✂️ Accessory and gender removed from Rotom Phone!"
+    "en": "✂️ Accessory and gender removed from Rotom Phone!",
+    "mod": "✂️ Acessório e gênero removidos do Rotom Phone!"
   },
   "message.cobblemon_smartphone.already_has_accessory": {
-    "en": "Your Rotom Phone already has this accessory equipped!"
+    "en": "Your Rotom Phone already has this accessory equipped!",
+    "mod": "O seu Rotom Phone já está com este acessório!"
   },
   "message.cobblemon_smartphone.already_rotom": {
-    "en": "This Smartphone is already a Rotom Phone!"
+    "en": "This Smartphone is already a Rotom Phone!",
+    "mod": "Este Smartphone já é um Rotom Phone!"
   },
   "message.cobblemon_smartphone.app_store.already_installed": {
-    "en": "This app is already installed."
+    "en": "This app is already installed.",
+    "mod": "Este app já está instalado."
   },
   "message.cobblemon_smartphone.app_store.installed": {
-    "en": "App installed successfully!"
+    "en": "App installed successfully!",
+    "mod": "App instalado com sucesso!"
   },
   "message.cobblemon_smartphone.app_store.invalid_upgrade": {
-    "en": "Invalid app upgrade."
+    "en": "Invalid app upgrade.",
+    "mod": "Upgrade de app inválido."
   },
   "message.cobblemon_smartphone.app_store.missing_sd_card": {
-    "en": "You need the matching SD Card in your inventory."
+    "en": "You need the matching SD Card in your inventory.",
+    "mod": "Você precisa do Cartão SD correspondente no inventário."
   },
   "message.cobblemon_smartphone.app_store.no_smartphone": {
-    "en": "No smartphone found to install this app."
+    "en": "No smartphone found to install this app.",
+    "mod": "Nenhum smartphone encontrado para instalar o app."
   },
   "message.cobblemon_smartphone.battery.already_installed": {
-    "en": "This battery upgrade is already installed."
+    "en": "This battery upgrade is already installed.",
+    "mod": "Este upgrade de bateria já está instalado."
   },
   "message.cobblemon_smartphone.battery.installed": {
-    "en": "Battery upgrade installed!"
+    "en": "Battery upgrade installed!",
+    "mod": "Upgrade de bateria instalado!"
   },
   "message.cobblemon_smartphone.battery.missing_item": {
-    "en": "You need the matching Battery item in your inventory."
+    "en": "You need the matching Battery item in your inventory.",
+    "mod": "Você precisa do item de Bateria correspondente no inventário."
   },
   "message.cobblemon_smartphone.became_rotom": {
-    "en": "⚡ Your Smartphone was possessed by a Rotom and became a Rotom Phone!"
+    "en": "⚡ Your Smartphone was possessed by a Rotom and became a Rotom Phone!",
+    "mod": "⚡ Seu Smartphone foi possuído por um Rotom e se transformou em um Rotom Phone!"
   },
   "message.cobblemon_smartphone.calendar.reminder_now": {
-    "en": "[Calendar] \"%s\" is starting now!"
+    "en": "[Calendar] \"%s\" is starting now!",
+    "mod": "[Calendário] \"%s\" está começando agora!"
   },
   "message.cobblemon_smartphone.calendar.reminder_soon": {
-    "en": "[Calendar] \"%s\" starts in %s minutes!"
+    "en": "[Calendar] \"%s\" starts in %s minutes!",
+    "mod": "[Calendário] \"%s\" começa em %s minutos!"
   },
   "message.cobblemon_smartphone.calendar.reminder_world": {
-    "en": "[Calendar] World Day %s: \"%s\"!"
+    "en": "[Calendar] World Day %s: \"%s\"!",
+    "mod": "[Calendário] Dia %s do Mundo: \"%s\"!"
   },
   "message.cobblemon_smartphone.cannot_defuse_in_battle": {
-    "en": "You cannot defuse Rotom while in battle!"
+    "en": "You cannot defuse Rotom while in battle!",
+    "mod": "Você não pode desfundir o Rotom durante uma batalha!"
   },
   "message.cobblemon_smartphone.insufficient_energy": {
-    "en": "Low battery! Requires %d FE"
+    "en": "Low battery! Requires %d FE",
+    "mod": "Bateria fraca! Necessário %d FE"
   },
   "message.cobblemon_smartphone.no_accessory_to_remove": {
-    "en": "Your Rotom Phone does not have any accessory equipped!"
+    "en": "Your Rotom Phone does not have any accessory equipped!",
+    "mod": "O seu Rotom Phone não possui nenhum acessório equipado!"
   },
   "message.cobblemon_smartphone.no_rotom_phone_equipped": {
-    "en": "You need to have an equipped Rotom Phone or in your inventory!"
+    "en": "You need to have an equipped Rotom Phone or in your inventory!",
+    "mod": "Você precisa ter um Rotom Phone equipado ou no inventário!"
   },
   "message.cobblemon_smartphone.no_smartphone": {
-    "en": "You don't have a smartphone!"
+    "en": "You don't have a smartphone!",
+    "mod": "Você não possui um smartphone!"
   },
   "message.cobblemon_smartphone.no_smartphone_to_fuse": {
-    "en": "You don't have an eligible smartphone to fuse with Rotom!"
+    "en": "You don't have an eligible smartphone to fuse with Rotom!",
+    "mod": "Você não tem um smartphone compatível para fundir com o Rotom!"
   },
   "message.cobblemon_smartphone.not_enough_energy": {
-    "en": "Not enough battery energy!"
+    "en": "Not enough battery energy!",
+    "mod": "Bateria insuficiente!"
   },
   "message.cobblemon_smartphone.remover_defuse_hint": {
-    "en": "No accessory to remove. Sneak and use to defuse Rotom!"
+    "en": "No accessory to remove. Sneak and use to defuse Rotom!",
+    "mod": "Nenhum acessório para remover. Agache e use para desfundir o Rotom!"
   },
   "message.cobblemon_smartphone.rotom_defused_party": {
-    "en": "⚡ Rotom was defused from the smartphone and returned to your party!"
+    "en": "⚡ Rotom was defused from the smartphone and returned to your party!",
+    "mod": "⚡ Rotom foi desfundido do smartphone e retornou para a sua equipe!"
   },
   "message.cobblemon_smartphone.rotom_defused_pc": {
-    "en": "⚡ Your party was full! Rotom was defused and sent to your PC."
+    "en": "⚡ Your party was full! Rotom was defused and sent to your PC.",
+    "mod": "⚡ Sua equipe estava cheia! Rotom foi desfundido e enviado para o seu PC."
   },
   "message.cobblemon_smartphone.rotom_drone.dimension_blocked": {
-    "en": "[Rotom Drone] Drone flight is disabled in this dimension."
+    "en": "[Rotom Drone] Drone flight is disabled in this dimension.",
+    "mod": "[Rotom Drone] O voo de drone está desativado nesta dimensão."
   },
   "message.cobblemon_smartphone.rotom_drone.disabled": {
-    "en": "[Rotom Drone] Rotom Drone is disabled on this server."
+    "en": "[Rotom Drone] Rotom Drone is disabled on this server.",
+    "mod": "[Rotom Drone] O Rotom Drone está desativado neste servidor."
   },
   "message.cobblemon_smartphone.rotom_drone.out_of_range": {
-    "en": "[Rotom Drone] Signal lost — Rotom returned to you."
+    "en": "[Rotom Drone] Signal lost — Rotom returned to you.",
+    "mod": "[Rotom Drone] Sinal perdido — o Rotom voltou até você."
   },
   "message.cobblemon_smartphone.rotom_drone.requires_rotom": {
-    "en": "[Rotom Drone] Requires a Smartphone fused with Rotom."
+    "en": "[Rotom Drone] Requires a Smartphone fused with Rotom.",
+    "mod": "[Rotom Drone] Requer um Smartphone fundido com um Rotom."
   },
   "message.cobblemon_smartphone.rotom_not_in_party": {
-    "en": "This Rotom does not belong to your party!"
+    "en": "This Rotom does not belong to your party!",
+    "mod": "Este Rotom não pertence ao seu time!"
   },
   "message.cobblemon_smartphone.rotom_scan.already_registered_disabled": {
-    "en": "[Rotom Dex] This Pokémon is already registered and re-scanning is disabled on this server."
+    "en": "[Rotom Dex] This Pokémon is already registered and re-scanning is disabled on this server.",
+    "mod": "[Rotom Dex] Este Pokémon já está registrado e o servidor desativou a reanálise."
   },
   "message.cobblemon_smartphone.rotom_scan.info": {
-    "en": "[Rotom Dex] %s (Info) - Lv.%d | Nature: %s | IVs: %s"
+    "en": "[Rotom Dex] %s (Info) - Lv.%d | Nature: %s | IVs: %s",
+    "mod": "[Rotom Dex] %s (Info) - Nv.%d | Natureza: %s | IVs: %s"
   },
   "message.cobblemon_smartphone.rotom_scan.manual_disabled": {
-    "en": "[Rotom Dex] Manual scan targeting is disabled on this server."
+    "en": "[Rotom Dex] Manual scan targeting is disabled on this server.",
+    "mod": "[Rotom Dex] A mira manual de escaneamento está desativada neste servidor."
   },
   "message.cobblemon_smartphone.rotom_scan.registered": {
-    "en": "[Rotom Dex] %s scanned and registered in Pokédex successfully! (100%%)"
+    "en": "[Rotom Dex] %s scanned and registered in Pokédex successfully! (100%%)",
+    "mod": "[Rotom Dex] %s escaneado e registrado na Pokédex com sucesso! (100%%)"
   },
   "message.cobblemon_smartphone.rotom_scan.target_already_registered": {
-    "en": "[Rotom Dex] Target locked: %s (Already registered). Analyzing..."
+    "en": "[Rotom Dex] Target locked: %s (Already registered). Analyzing...",
+    "mod": "[Rotom Dex] Alvo fixado: %s (Já registrado). Analisando..."
   },
   "message.cobblemon_smartphone.rotom_scan.target_locked": {
-    "en": "[Rotom Dex] Priority target locked: %s! Starting scan..."
+    "en": "[Rotom Dex] Priority target locked: %s! Starting scan...",
+    "mod": "[Rotom Dex] Alvo prioritário fixado: %s! Iniciando scan..."
   },
   "message.cobblemon_smartphone.rotom_scan.target_lost": {
-    "en": "[Rotom Dex] Target lost or out of range! Scan aborted."
+    "en": "[Rotom Dex] Target lost or out of range! Scan aborted.",
+    "mod": "[Rotom Dex] Alvo fora de alcance ou perdido! Scan cancelado."
   },
   "message.cobblemon_smartphone.rotom_social.data_received": {
-    "en": "[Rotom Dex] While socializing, your Rotom received %s Pokédex data from %s!"
+    "en": "[Rotom Dex] While socializing, your Rotom received %s Pokédex data from %s!",
+    "mod": "[Rotom Dex] Durante a conversa entre os Rotoms, seu Rotom recebeu os dados de %s da Pokédex de %s!"
   },
   "message.cobblemon_smartphone.rotom_social.data_shared": {
-    "en": "[Rotom Dex] While socializing, your Rotom shared %s Pokédex data with %s!"
+    "en": "[Rotom Dex] While socializing, your Rotom shared %s Pokédex data with %s!",
+    "mod": "[Rotom Dex] Durante a conversa entre os Rotoms, seu Rotom compartilhou os dados de %s com a Pokédex de %s!"
   },
   "message.nbp.ae2.bound": {
-    "en": "Smartphone bound to this network"
+    "en": "Smartphone bound to this network",
+    "mod": "Smartphone vinculado a esta rede"
   },
   "message.nbp.ae2.cooldown": {
-    "en": "You need to wait %d seconds before using Applied Energistics 2 again"
+    "en": "You need to wait %d seconds before using Applied Energistics 2 again",
+    "mod": "Você precisa esperar %d segundos antes de usar o Applied Energistics 2 novamente"
   },
   "message.nbp.ae2.disabled": {
-    "en": "The Applied Energistics 2 feature is disabled on this server"
+    "en": "The Applied Energistics 2 feature is disabled on this server",
+    "mod": "A função do Applied Energistics 2 está desativada neste servidor"
   },
   "message.nbp.ae2.no_ae2_upgrade": {
-    "en": "Your smartphone needs the Applied Energistics 2 app installed via SD Card in the App Store"
+    "en": "Your smartphone needs the Applied Energistics 2 app installed via SD Card in the App Store",
+    "mod": "Seu smartphone precisa do app Applied Energistics 2 instalado via Cartão SD na Loja de Apps"
   },
   "message.nbp.ae2.not_linked": {
-    "en": "Your smartphone isn't bound to a network yet — sneak-right-click a Wireless Access Point to bind it"
+    "en": "Your smartphone isn't bound to a network yet — sneak-right-click a Wireless Access Point to bind it",
+    "mod": "Seu smartphone ainda não está vinculado a uma rede — agache e clique com o botão direito em um Wireless Access Point para vincular"
   },
   "message.nbp.ae2.not_reachable": {
-    "en": "The bound network could not be found — is the Wireless Access Point still there?"
+    "en": "The bound network could not be found — is the Wireless Access Point still there?",
+    "mod": "A rede vinculada não foi encontrada — o Wireless Access Point ainda está lá?"
   },
   "message.nbp.ae2.unavailable": {
-    "en": "Applied Energistics 2 is not installed on this server"
+    "en": "Applied Energistics 2 is not installed on this server",
+    "mod": "O Applied Energistics 2 não está instalado neste servidor"
   },
   "message.nbp.cloud.cooldown": {
-    "en": "You need to wait %d seconds before open your Ender Chest again"
+    "en": "You need to wait %d seconds before open your Ender Chest again",
+    "mod": "Você precisa esperar %d segundos antes de abrir sua Ender Chest novamente"
   },
   "message.nbp.cloud.disabled": {
-    "en": "The cloud feature is disabled on this server"
+    "en": "The cloud feature is disabled on this server",
+    "mod": "O recurso de nuvem está desativado neste servidor"
   },
   "message.nbp.cobbledollars.disabled": {
-    "en": "The CobbleDollars feature is disabled on this server"
+    "en": "The CobbleDollars feature is disabled on this server",
+    "mod": "O recurso de CobbleDollars está desativado neste servidor"
   },
   "message.nbp.cobbledollars.open_failed": {
-    "en": "Could not open CobbleDollars shop"
+    "en": "Could not open CobbleDollars shop",
+    "mod": "Não foi possível abrir a loja de CobbleDollars"
   },
   "message.nbp.cobbledollars.unavailable": {
-    "en": "CobbleDollars is not installed on this server"
+    "en": "CobbleDollars is not installed on this server",
+    "mod": "CobbleDollars não está instalado neste servidor"
   },
   "message.nbp.cobblenav.disabled": {
-    "en": "The PokeNav feature is disabled on this server"
+    "en": "The PokeNav feature is disabled on this server",
+    "mod": "O recurso de PokeNav está desativado neste servidor"
   },
   "message.nbp.cobblenav.no_pokenav_item": {
-    "en": "You need a CobbleNav PokeNav item in your inventory"
+    "en": "You need a CobbleNav PokeNav item in your inventory",
+    "mod": "Você precisa de um item CobbleNav PokeNav no seu inventário"
   },
   "message.nbp.cobblenav.no_pokenav_upgrade": {
-    "en": "Your smartphone needs the PokeNav app installed via SD Card in the App Store"
+    "en": "Your smartphone needs the PokeNav app installed via SD Card in the App Store",
+    "mod": "Seu smartphone precisa do app PokeNav instalado via Cartão SD na Loja de Apps"
   },
   "message.nbp.cobblenav.open_failed": {
-    "en": "Could not open PokeNav from smartphone upgrade"
+    "en": "Could not open PokeNav from smartphone upgrade",
+    "mod": "Não foi possível abrir o PokeNav a partir da atualização do smartphone"
   },
   "message.nbp.cobblenav.unavailable": {
-    "en": "CobbleNav is not installed on this server"
+    "en": "CobbleNav is not installed on this server",
+    "mod": "CobbleNav não está instalado neste servidor"
   },
   "message.nbp.crafting.disabled": {
-    "en": "The crafting feature is disabled on this server"
+    "en": "The crafting feature is disabled on this server",
+    "mod": "O crafting está desabilitado neste servidor"
   },
   "message.nbp.datapack_action.cooldown": {
-    "en": "You need to wait %d seconds before using this action again"
+    "en": "You need to wait %d seconds before using this action again",
+    "mod": "Você precisa esperar %d segundos antes de usar esta ação novamente"
   },
   "message.nbp.fishingnav.disabled": {
-    "en": "The FishingNav feature is disabled on this server"
+    "en": "The FishingNav feature is disabled on this server",
+    "mod": "O recurso FishingNav está desativado neste servidor"
   },
   "message.nbp.fishingnav.no_fishingnav_upgrade": {
-    "en": "Your smartphone needs the FishingNav app installed via SD Card in the App Store"
+    "en": "Your smartphone needs the FishingNav app installed via SD Card in the App Store",
+    "mod": "Seu smartphone precisa do app FishingNav instalado via Cartão SD na Loja de Apps"
   },
   "message.nbp.fishingnav.open_failed": {
-    "en": "Could not open FishingNav from smartphone upgrade"
+    "en": "Could not open FishingNav from smartphone upgrade",
+    "mod": "Não foi possível abrir o FishingNav na atualização do smartphone"
   },
   "message.nbp.fishingnav.unavailable": {
-    "en": "CobbleNav is not installed on this server"
+    "en": "CobbleNav is not installed on this server",
+    "mod": "O CobbleNav não está instalado neste servidor"
   },
   "message.nbp.heal.battle_error": {
-    "en": "You cannot heal Pokémon during a battle!"
+    "en": "You cannot heal Pokémon during a battle!",
+    "mod": "Você não pode curar Pokémon durante uma batalha!"
   },
   "message.nbp.heal.cooldown": {
-    "en": "You need to wait %d seconds before using heal again"
+    "en": "You need to wait %d seconds before using heal again",
+    "mod": "Você precisa esperar %d segundos antes de curar novamente"
   },
   "message.nbp.heal.disabled": {
-    "en": "The healing feature is disabled on this server"
+    "en": "The healing feature is disabled on this server",
+    "mod": "O recurso de cura está desativado neste servidor"
   },
   "message.nbp.heal.success": {
-    "en": "Your Pokémon have been healed!"
+    "en": "Your Pokémon have been healed!",
+    "mod": "Seus Pokémon foram curados!"
   },
   "message.nbp.patchouli.invalid_book": {
-    "en": "The Patchouli book '%s' is invalid"
+    "en": "The Patchouli book '%s' is invalid",
+    "mod": "O livro do Patchouli '%s' é inválido"
   },
   "message.nbp.patchouli.not_configured": {
-    "en": "No Patchouli guidebook specified for this action"
+    "en": "No Patchouli guidebook specified for this action",
+    "mod": "Nenhum guia do Patchouli configurado para esta ação"
   },
   "message.nbp.patchouli.open_failed": {
-    "en": "Could not open Patchouli guidebook"
+    "en": "Could not open Patchouli guidebook",
+    "mod": "Não foi possível abrir o guia do Patchouli"
   },
   "message.nbp.patchouli.unavailable": {
-    "en": "Patchouli is not installed on this server"
+    "en": "Patchouli is not installed on this server",
+    "mod": "Patchouli não está instalado neste servidor"
   },
   "message.nbp.pc.battle_error": {
-    "en": "You cannot open your PC during a battle!"
+    "en": "You cannot open your PC during a battle!",
+    "mod": "Você não pode abrir seu PC durante uma batalha!"
   },
   "message.nbp.pc.cooldown": {
-    "en": "You need to wait %d seconds before open your PC again"
+    "en": "You need to wait %d seconds before open your PC again",
+    "mod": "Você precisa esperar %d segundos antes de abrir seu PC novamente"
   },
   "message.nbp.pc.disabled": {
-    "en": "The PC feature is disabled on this server"
+    "en": "The PC feature is disabled on this server",
+    "mod": "O recurso de PC está desativado neste servidor"
   },
   "message.nbp.pokedex.cooldown": {
-    "en": "You need to wait %d seconds before opening the Pokedex again"
+    "en": "You need to wait %d seconds before opening the Pokedex again",
+    "mod": "Você precisa esperar %d segundos antes de abrir a Pokedex novamente"
   },
   "message.nbp.pokedex.disabled": {
-    "en": "The Pokedex feature is disabled on this server"
+    "en": "The Pokedex feature is disabled on this server",
+    "mod": "O recurso da Pokedex está desativado neste servidor"
   },
   "message.nbp.quick_action.no_phone": {
-    "en": "You don't have a smartphone"
+    "en": "You don't have a smartphone",
+    "mod": "Você não possui um smartphone"
   },
   "message.nbp.quick_action.unassigned": {
-    "en": "This quick action slot isn't assigned to an app"
+    "en": "This quick action slot isn't assigned to an app",
+    "mod": "Este atalho rápido não está vinculado a nenhum app"
   },
   "message.nbp.quick_action.unavailable": {
-    "en": "This quick action's app is currently unavailable"
+    "en": "This quick action's app is currently unavailable",
+    "mod": "O app deste atalho rápido está indisponível no momento"
   },
   "message.nbp.rct.disabled": {
-    "en": "The Trainer Card feature is disabled on this server"
+    "en": "The Trainer Card feature is disabled on this server",
+    "mod": "O Trainer Card está desabilitado neste servidor"
   },
   "message.nbp.rct.unavailable": {
-    "en": "Radical Cobblemon Trainers is not installed on this server"
+    "en": "Radical Cobblemon Trainers is not installed on this server",
+    "mod": "O Radical Cobblemon Trainers não está instalado neste servidor"
   },
   "message.nbp.refinedstorage.bound": {
-    "en": "Smartphone bound to this network"
+    "en": "Smartphone bound to this network",
+    "mod": "Smartphone vinculado a esta rede"
   },
   "message.nbp.refinedstorage.cooldown": {
-    "en": "You need to wait %d seconds before using Refined Storage again"
+    "en": "You need to wait %d seconds before using Refined Storage again",
+    "mod": "Você precisa esperar %d segundos antes de usar o Refined Storage novamente"
   },
   "message.nbp.refinedstorage.disabled": {
-    "en": "The Refined Storage feature is disabled on this server"
+    "en": "The Refined Storage feature is disabled on this server",
+    "mod": "A função do Refined Storage está desativada neste servidor"
   },
   "message.nbp.refinedstorage.no_refinedstorage_upgrade": {
-    "en": "Your smartphone needs the Refined Storage app installed via SD Card in the App Store"
+    "en": "Your smartphone needs the Refined Storage app installed via SD Card in the App Store",
+    "mod": "Seu smartphone precisa do app Refined Storage instalado via Cartão SD na Loja de Apps"
   },
   "message.nbp.refinedstorage.not_linked": {
-    "en": "Your smartphone isn't bound to a network yet — sneak-right-click a Refined Storage network block to bind it"
+    "en": "Your smartphone isn't bound to a network yet — sneak-right-click a Refined Storage network block to bind it",
+    "mod": "Seu smartphone ainda não está vinculado a uma rede — agache e clique com o botão direito em um bloco de rede do Refined Storage para vincular"
   },
   "message.nbp.refinedstorage.not_reachable": {
-    "en": "The bound network isn't reachable — you need to be in range of a Wireless Transmitter"
+    "en": "The bound network isn't reachable — you need to be in range of a Wireless Transmitter",
+    "mod": "A rede vinculada está fora de alcance — você precisa estar perto de um Wireless Transmitter"
   },
   "message.nbp.refinedstorage.unavailable": {
-    "en": "Refined Storage is not installed on this server"
+    "en": "Refined Storage is not installed on this server",
+    "mod": "O Refined Storage não está instalado neste servidor"
   },
   "message.nbp.rotom.disabled": {
-    "en": "The Rotom feature is disabled on this server"
+    "en": "The Rotom feature is disabled on this server",
+    "mod": "O recurso do Rotom está desativado neste servidor"
   },
   "message.nbp.scanner.disabled": {
-    "en": "The Pokedex scanner feature is disabled on this server"
+    "en": "The Pokedex scanner feature is disabled on this server",
+    "mod": "O recurso do scanner da Pokedex está desativado neste servidor"
   },
   "message.nbp.social.already_in_battle": {
-    "en": "Cannot start battle: a trainer is already in battle!"
+    "en": "Cannot start battle: a trainer is already in battle!",
+    "mod": "Não foi possível iniciar a batalha: treinador já está em batalha!"
   },
   "message.nbp.social.already_trading": {
-    "en": "One of the trainers is already in a trade session."
+    "en": "One of the trainers is already in a trade session.",
+    "mod": "Um dos treinadores já está em uma sessão de troca."
   },
   "message.nbp.social.battle_disabled": {
-    "en": "Remote battles via Social are disabled on this server"
+    "en": "Remote battles via Social are disabled on this server",
+    "mod": "Batalhas remotas pelo Social estão desabilitadas neste servidor"
   },
   "message.nbp.social.battle_prompt": {
-    "en": "%s has challenged you to a Pokémon Battle!"
+    "en": "%s has challenged you to a Pokémon Battle!",
+    "mod": "%s desafiou você para uma Batalha Pokémon!"
   },
   "message.nbp.social.battle_sent": {
-    "en": "Battle challenge sent to %s! Waiting for response..."
+    "en": "Battle challenge sent to %s! Waiting for response...",
+    "mod": "Desafio de batalha enviado para %s! Aguardando resposta..."
   },
   "message.nbp.social.battle_started": {
-    "en": "Battle started with %s!"
+    "en": "Battle started with %s!",
+    "mod": "Batalha iniciada com %s!"
   },
   "message.nbp.social.btn_accept": {
-    "en": "ACCEPT"
+    "en": "ACCEPT",
+    "mod": "ACEITAR"
   },
   "message.nbp.social.btn_accept_hover": {
-    "en": "Click to accept the request from %s"
+    "en": "Click to accept the request from %s",
+    "mod": "Clique para aceitar o pedido de %s"
   },
   "message.nbp.social.btn_decline": {
-    "en": "DECLINE"
+    "en": "DECLINE",
+    "mod": "RECUSAR"
   },
   "message.nbp.social.btn_decline_hover": {
-    "en": "Click to decline this request"
+    "en": "Click to decline this request",
+    "mod": "Clique para recusar este pedido"
   },
   "message.nbp.social.call_busy": {
-    "en": "That player is busy"
+    "en": "That player is busy",
+    "mod": "Esse jogador está ocupado"
   },
   "message.nbp.social.call_connected": {
-    "en": "In call with %s"
+    "en": "In call with %s",
+    "mod": "Em chamada com %s"
   },
   "message.nbp.social.call_ended": {
-    "en": "Call with %s ended"
+    "en": "Call with %s ended",
+    "mod": "Chamada com %s encerrada"
   },
   "message.nbp.social.call_in_progress": {
-    "en": "You are already in a call"
+    "en": "You are already in a call",
+    "mod": "Você já está em uma chamada"
   },
   "message.nbp.social.call_muted": {
-    "en": "That player isn't accepting calls"
+    "en": "That player isn't accepting calls",
+    "mod": "Esse jogador não está aceitando chamadas"
   },
   "message.nbp.social.call_no_phone": {
-    "en": "You need a smartphone to make calls"
+    "en": "You need a smartphone to make calls",
+    "mod": "Você precisa de um smartphone para fazer ligações"
   },
   "message.nbp.social.call_no_phone_target": {
-    "en": "That player doesn't have a smartphone"
+    "en": "That player doesn't have a smartphone",
+    "mod": "Esse jogador não possui um smartphone"
   },
   "message.nbp.social.call_not_connected": {
-    "en": "Both players must be connected to voice chat"
+    "en": "Both players must be connected to voice chat",
+    "mod": "Os dois jogadores precisam estar conectados ao voice chat"
   },
   "message.nbp.social.call_offline": {
-    "en": "That player is offline"
+    "en": "That player is offline",
+    "mod": "Esse jogador está offline"
   },
   "message.nbp.social.call_unavailable": {
-    "en": "Voice calls are not available on this server"
+    "en": "Voice calls are not available on this server",
+    "mod": "Chamadas de voz não estão disponíveis neste servidor"
   },
   "message.nbp.social.captured_legendary": {
-    "en": "★ Extraordinary! You caught the Legendary %s! Share your achievement on Social!"
+    "en": "★ Extraordinary! You caught the Legendary %s! Share your achievement on Social!",
+    "mod": "★ Extraordinário! Você capturou o Lendário %s! Compartilhe na rede social pelo Smartphone!"
   },
   "message.nbp.social.captured_shiny": {
-    "en": "★ Congratulations! You caught a Shiny %s! Share your achievement on Social!"
+    "en": "★ Congratulations! You caught a Shiny %s! Share your achievement on Social!",
+    "mod": "★ Parabéns! Você capturou um %s Shiny! Compartilhe na rede social pelo Smartphone!"
   },
   "message.nbp.social.cooldown": {
-    "en": "You need to wait %d seconds before posting again"
+    "en": "You need to wait %d seconds before posting again",
+    "mod": "Você precisa esperar %d segundos para postar de novo"
   },
   "message.nbp.social.delete_comment_denied": {
-    "en": "You can only delete your own comments"
+    "en": "You can only delete your own comments",
+    "mod": "Você só pode apagar os seus próprios comentários"
   },
   "message.nbp.social.delete_denied": {
-    "en": "You can only delete your own posts"
+    "en": "You can only delete your own posts",
+    "mod": "Você só pode apagar os seus próprios posts"
   },
   "message.nbp.social.disabled": {
-    "en": "The social feature is disabled on this server"
+    "en": "The social feature is disabled on this server",
+    "mod": "O recurso social está desabilitado neste servidor"
   },
   "message.nbp.social.dm_banned": {
-    "en": "You are banned from sending messages"
+    "en": "You are banned from sending messages",
+    "mod": "Você está banido de enviar mensagens"
   },
   "message.nbp.social.dm_mutual_only": {
-    "en": "This trainer only accepts DMs from mutual followers!"
+    "en": "This trainer only accepts DMs from mutual followers!",
+    "mod": "Este treinador aceita DMs apenas de seguidores mútuos!"
   },
   "message.nbp.social.empty_comment": {
-    "en": "Your comment is empty"
+    "en": "Your comment is empty",
+    "mod": "Seu comentário está vazio"
   },
   "message.nbp.social.empty_post": {
-    "en": "Your post is empty"
+    "en": "Your post is empty",
+    "mod": "Seu post está vazio"
   },
   "message.nbp.social.insufficient_pokemon_sender": {
-    "en": "You need at least one conscious Pokémon in your party!"
+    "en": "You need at least one conscious Pokémon in your party!",
+    "mod": "Você precisa de pelo menos um Pokémon consciente na sua equipe!"
   },
   "message.nbp.social.insufficient_pokemon_target": {
-    "en": "The other trainer does not have any conscious Pokémon ready for battle!"
+    "en": "The other trainer does not have any conscious Pokémon ready for battle!",
+    "mod": "O outro treinador não possui Pokémon conscientes prontos para batalhar!"
   },
   "message.nbp.social.interactions_disabled_target": {
-    "en": "This trainer is not accepting battle or trade requests right now."
+    "en": "This trainer is not accepting battle or trade requests right now.",
+    "mod": "Este treinador não está aceitando convites de batalha ou troca no momento."
   },
   "message.nbp.social.mod_alert": {
-    "en": "[Social Moderation] New report from %s against %s #%d: \"%s\""
+    "en": "[Social Moderation] New report from %s against %s #%d: \"%s\"",
+    "mod": "[Moderação Social] Nova denúncia de %s contra %s #%d: \"%s\""
   },
   "message.nbp.social.mutual_follow_required": {
-    "en": "You and this trainer must follow each other to battle or trade via smartphone!"
+    "en": "You and this trainer must follow each other to battle or trade via smartphone!",
+    "mod": "Você e este treinador precisam seguir um ao outro para batalhar ou trocar pelo smartphone!"
   },
   "message.nbp.social.new_dm": {
-    "en": "New message from %s"
+    "en": "New message from %s",
+    "mod": "Nova mensagem de %s"
   },
   "message.nbp.social.no_pokemon_sender": {
-    "en": "You need at least one Pokémon in your party to trade!"
+    "en": "You need at least one Pokémon in your party to trade!",
+    "mod": "Você precisa de pelo menos um Pokémon na sua equipe para trocar!"
   },
   "message.nbp.social.no_pokemon_target": {
-    "en": "The other trainer has no Pokémon in their party to trade!"
+    "en": "The other trainer has no Pokémon in their party to trade!",
+    "mod": "O outro treinador não possui Pokémon na equipe para trocar!"
   },
   "message.nbp.social.photo_failed": {
-    "en": "The photo could not be taken."
+    "en": "The photo could not be taken.",
+    "mod": "Não foi possível tirar a foto."
   },
   "message.nbp.social.photo_too_large": {
-    "en": "The photo was too large."
+    "en": "The photo was too large.",
+    "mod": "A foto ficou grande demais."
   },
   "message.nbp.social.post_banned": {
-    "en": "You are banned from posting"
+    "en": "You are banned from posting",
+    "mod": "Você está banido de postar"
   },
   "message.nbp.social.report_sent": {
-    "en": "Report submitted to moderators"
+    "en": "Report submitted to moderators",
+    "mod": "Denúncia enviada aos moderadores"
   },
   "message.nbp.social.request_already_sent": {
-    "en": "You already sent a pending request to this trainer. Please wait."
+    "en": "You already sent a pending request to this trainer. Please wait.",
+    "mod": "Você já enviou um pedido pendente para este treinador. Aguarde."
   },
   "message.nbp.social.request_declined_receiver": {
-    "en": "You declined the request from %s."
+    "en": "You declined the request from %s.",
+    "mod": "Você recusou o pedido de %s."
   },
   "message.nbp.social.request_declined_sender": {
-    "en": "%s declined your request."
+    "en": "%s declined your request.",
+    "mod": "%s recusou o seu pedido."
   },
   "message.nbp.social.request_expired": {
-    "en": "The interaction request has expired."
+    "en": "The interaction request has expired.",
+    "mod": "A solicitação expirou ou não é mais válida."
   },
   "message.nbp.social.result.banned": {
-    "en": "You are not allowed to perform this action"
+    "en": "You are not allowed to perform this action",
+    "mod": "Você não tem permissão para realizar esta ação"
   },
   "message.nbp.social.result.disabled": {
-    "en": "Social is disabled on this server"
+    "en": "Social is disabled on this server",
+    "mod": "O Social está desabilitado no servidor"
   },
   "message.nbp.social.result.empty": {
-    "en": "The content is empty"
+    "en": "The content is empty",
+    "mod": "O conteúdo está vazio"
   },
   "message.nbp.social.result.error": {
-    "en": "The action could not be completed"
+    "en": "The action could not be completed",
+    "mod": "Não foi possível concluir a ação"
   },
   "message.nbp.social.result.invalid_target": {
-    "en": "Player not found"
+    "en": "Player not found",
+    "mod": "Jogador não encontrado"
   },
   "message.nbp.social.result.private": {
-    "en": "This trainer only accepts messages from mutual followers"
+    "en": "This trainer only accepts messages from mutual followers",
+    "mod": "Este treinador aceita mensagens apenas de seguidores mútuos"
   },
   "message.nbp.social.result.rate_limited": {
-    "en": "Please wait a moment and try again"
+    "en": "Please wait a moment and try again",
+    "mod": "Aguarde um instante e tente novamente"
   },
   "message.nbp.social.target_offline": {
-    "en": "That trainer is offline right now!"
+    "en": "That trainer is offline right now!",
+    "mod": "Esse treinador está offline no momento!"
   },
   "message.nbp.social.trade_busy": {
-    "en": "Could not send trade request right now."
+    "en": "Could not send trade request right now.",
+    "mod": "Não foi possível enviar o pedido de troca no momento."
   },
   "message.nbp.social.trade_disabled": {
-    "en": "Remote trades via Social are disabled on this server"
+    "en": "Remote trades via Social are disabled on this server",
+    "mod": "Trocas remotas pelo Social estão desabilitadas neste servidor"
   },
   "message.nbp.social.trade_error": {
-    "en": "Failed to initiate remote trade session."
+    "en": "Failed to initiate remote trade session.",
+    "mod": "Falha ao iniciar sessão de troca remota."
   },
   "message.nbp.social.trade_prompt": {
-    "en": "%s has requested a Pokémon Trade with you!"
+    "en": "%s has requested a Pokémon Trade with you!",
+    "mod": "%s convidou você para uma Troca Pokémon!"
   },
   "message.nbp.social.trade_sent": {
-    "en": "Trade request sent to %s! Waiting for response..."
+    "en": "Trade request sent to %s! Waiting for response...",
+    "mod": "Pedido de troca enviado para %s! Aguardando resposta..."
   },
   "message.nbp.social.trade_started": {
-    "en": "Trading started with %s!"
+    "en": "Trading started with %s!",
+    "mod": "Troca iniciada com %s!"
   },
   "message.nbp.toms_storage.bound": {
-    "en": "Smartphone bound to this terminal"
+    "en": "Smartphone bound to this terminal",
+    "mod": "Smartphone vinculado a este terminal"
   },
   "message.nbp.toms_storage.cooldown": {
-    "en": "You need to wait %d seconds before using Tom's Storage again"
+    "en": "You need to wait %d seconds before using Tom's Storage again",
+    "mod": "Você precisa esperar %d segundos antes de usar o Tom's Storage novamente"
   },
   "message.nbp.toms_storage.disabled": {
-    "en": "The Tom's Storage feature is disabled on this server"
+    "en": "The Tom's Storage feature is disabled on this server",
+    "mod": "A função do Tom's Storage está desativada neste servidor"
   },
   "message.nbp.toms_storage.invalid_block": {
-    "en": "The bound block is no longer a valid Storage Terminal"
+    "en": "The bound block is no longer a valid Storage Terminal",
+    "mod": "O bloco vinculado não é mais um Storage Terminal válido"
   },
   "message.nbp.toms_storage.no_toms_storage_upgrade": {
-    "en": "Your smartphone needs the Tom's Storage app installed via SD Card in the App Store"
+    "en": "Your smartphone needs the Tom's Storage app installed via SD Card in the App Store",
+    "mod": "Seu smartphone precisa do app Tom's Storage instalado via Cartão SD na Loja de Apps"
   },
   "message.nbp.toms_storage.not_linked": {
-    "en": "Your smartphone isn't bound to a terminal yet — sneak-right-click a Storage Terminal to bind it"
+    "en": "Your smartphone isn't bound to a terminal yet — sneak-right-click a Storage Terminal to bind it",
+    "mod": "Seu smartphone ainda não está vinculado a um terminal — agache e clique com o botão direito em um Storage Terminal para vincular"
   },
   "message.nbp.toms_storage.not_loaded": {
-    "en": "The bound terminal's chunk isn't loaded right now"
+    "en": "The bound terminal's chunk isn't loaded right now",
+    "mod": "O chunk do terminal vinculado não está carregado no momento"
   },
   "message.nbp.toms_storage.unavailable": {
-    "en": "Tom's Storage is not installed on this server"
+    "en": "Tom's Storage is not installed on this server",
+    "mod": "O Tom's Storage não está instalado neste servidor"
   },
   "message.nbp.waystones.cooldown": {
-    "en": "You need to wait %d seconds before using Waystones again"
+    "en": "You need to wait %d seconds before using Waystones again",
+    "mod": "Você precisa esperar %d segundos antes de usar os Waystones novamente"
   },
   "message.nbp.waystones.disabled": {
-    "en": "The Waystones feature is disabled on this server"
+    "en": "The Waystones feature is disabled on this server",
+    "mod": "O recurso dos Waystones está desativado neste servidor"
   },
   "message.nbp.waystones.no_warp_stone_item": {
-    "en": "You need a Waystones Warp Stone in your inventory"
+    "en": "You need a Waystones Warp Stone in your inventory",
+    "mod": "Você precisa de uma Waystones Warp Stone no seu inventário"
   },
   "message.nbp.waystones.no_waystone_upgrade": {
-    "en": "Your smartphone needs the Waystone app installed via SD Card in the App Store"
+    "en": "Your smartphone needs the Waystone app installed via SD Card in the App Store",
+    "mod": "Seu smartphone precisa do app Waystone instalado via Cartão SD na Loja de Apps"
   },
   "message.nbp.waystones.open_failed": {
-    "en": "Could not open Waystones Warp Stone interface"
+    "en": "Could not open Waystones Warp Stone interface",
+    "mod": "Não foi possível abrir a interface da Waystones Warp Stone"
   },
   "message.nbp.waystones.unavailable": {
-    "en": "Waystones is not installed on this server"
+    "en": "Waystones is not installed on this server",
+    "mod": "Waystones não está instalado neste servidor"
   },
   "resourcePack.cobblemon_smartphone.oldsmartphone": {
-    "en": "Old Smartphone Textures"
+    "en": "Old Smartphone Textures",
+    "mod": "Texturas de Smartphone Antigo"
   },
   "theme.cobblemon_smartphone.black": {
-    "en": "Black"
+    "en": "Black",
+    "mod": "Preto"
   },
   "theme.cobblemon_smartphone.blue": {
-    "en": "Blue"
+    "en": "Blue",
+    "mod": "Azul"
   },
   "theme.cobblemon_smartphone.brown": {
-    "en": "Brown"
+    "en": "Brown",
+    "mod": "Marrom"
   },
   "theme.cobblemon_smartphone.cyan": {
-    "en": "Cyan"
+    "en": "Cyan",
+    "mod": "Ciano"
   },
   "theme.cobblemon_smartphone.default": {
-    "en": "Default"
+    "en": "Default",
+    "mod": "Padrão"
   },
   "theme.cobblemon_smartphone.gray": {
-    "en": "Gray"
+    "en": "Gray",
+    "mod": "Cinza"
   },
   "theme.cobblemon_smartphone.green": {
-    "en": "Green"
+    "en": "Green",
+    "mod": "Verde"
   },
   "theme.cobblemon_smartphone.light_blue": {
-    "en": "Light Blue"
+    "en": "Light Blue",
+    "mod": "Azul Claro"
   },
   "theme.cobblemon_smartphone.light_gray": {
-    "en": "Light Gray"
+    "en": "Light Gray",
+    "mod": "Cinza Claro"
   },
   "theme.cobblemon_smartphone.lime": {
-    "en": "Lime"
+    "en": "Lime",
+    "mod": "Verde Limão"
   },
   "theme.cobblemon_smartphone.magenta": {
     "en": "Magenta"
   },
   "theme.cobblemon_smartphone.orange": {
-    "en": "Orange"
+    "en": "Orange",
+    "mod": "Laranja"
   },
   "theme.cobblemon_smartphone.pink": {
-    "en": "Pink"
+    "en": "Pink",
+    "mod": "Rosa"
   },
   "theme.cobblemon_smartphone.purple": {
-    "en": "Purple"
+    "en": "Purple",
+    "mod": "Roxo"
   },
   "theme.cobblemon_smartphone.red": {
-    "en": "Red"
+    "en": "Red",
+    "mod": "Vermelho"
   },
   "theme.cobblemon_smartphone.white": {
-    "en": "White"
+    "en": "White",
+    "mod": "Branco"
   },
   "theme.cobblemon_smartphone.yellow": {
-    "en": "Yellow"
+    "en": "Yellow",
+    "mod": "Amarelo"
   },
   "tooltip.cobblemon_smartphone.battery_upgrade.bonus": {
-    "en": "+%s FE Max Capacity"
+    "en": "+%s FE Max Capacity",
+    "mod": "+%s FE de Capacidade Máxima"
   },
   "tooltip.cobblemon_smartphone.battery_upgrade.usage": {
-    "en": "Install in Smartphone Settings -> Battery"
+    "en": "Install in Smartphone Settings -> Battery",
+    "mod": "Instale nas Configurações do Smartphone -> Bateria"
   },
   "tooltip.cobblemon_smartphone.energy": {
-    "en": "⚡ Energy: %s / %s FE"
+    "en": "⚡ Energy: %s / %s FE",
+    "mod": "⚡ Energia: %s / %s FE"
   },
   "tooltip.cobblemon_smartphone.energy_cost": {
-    "en": "Energy: %d FE"
+    "en": "Energy: %d FE",
+    "mod": "Energia: %d FE"
   },
   "tooltip.cobblemon_smartphone.energy_cost_rotom_free": {
-    "en": "(Free - Rotom Phone)"
+    "en": "(Free - Rotom Phone)",
+    "mod": "(Gratuito - Rotom Phone)"
   },
   "tooltip.cobblemon_smartphone.energy_rotom_infinite": {
-    "en": "⚡ Rotom Phone: Infinite Battery (Self-Powered)"
+    "en": "⚡ Rotom Phone: Infinite Battery (Self-Powered)",
+    "mod": "⚡ Rotom Phone: Bateria Infinita (Autoalimentado)"
   },
   "tooltip.cobblemon_smartphone.energy_status": {
     "en": "⚡ %s / %s FE (%d%%)"
   },
   "tooltip.cobblemon_smartphone.rotom_accessory.bow": {
-    "en": "Female 🎀"
+    "en": "Female 🎀",
+    "mod": "Fêmea 🎀"
   },
   "tooltip.cobblemon_smartphone.rotom_accessory.tie": {
-    "en": "Male 👔"
+    "en": "Male 👔",
+    "mod": "Macho 👔"
   },
   "tooltip.cobblemon_smartphone.rotom_accessory.usage": {
-    "en": "Use while having an equipped Rotom Phone"
+    "en": "Use while having an equipped Rotom Phone",
+    "mod": "Use na mão tendo um Rotom Phone equipado"
   },
   "tooltip.cobblemon_smartphone.rotom_accessory_remover.desc": {
-    "en": "Removes the accessory from Rotom Phone (sneak-use to defuse)"
+    "en": "Removes the accessory from Rotom Phone (sneak-use to defuse)",
+    "mod": "Remove o acessório do Rotom Phone (agache e use para desfundir)"
   },
   "tooltip.cobblemon_smartphone.rotom_bowtie.color": {
-    "en": "Color: %s"
+    "en": "Color: %s",
+    "mod": "Cor: %s"
   },
   "tooltip.cobblemon_smartphone.rotom_bowtie.desc": {
-    "en": "Accessory for the Rotom Phone (Male)"
+    "en": "Accessory for the Rotom Phone (Male)",
+    "mod": "Acessório para o Rotom Phone (Macho)"
   },
   "tooltip.cobblemon_smartphone.rotom_bowtie.dye_hint": {
-    "en": "Can be dyed in 16 colors with any Minecraft dye"
+    "en": "Can be dyed in 16 colors with any Minecraft dye",
+    "mod": "Pode ser tingida nas 16 cores com qualquer corante"
   },
   "tooltip.cobblemon_smartphone.rotom_phone": {
     "en": "⚡ Rotom Phone"
   },
   "tooltip.cobblemon_smartphone.rotom_ribbon.color": {
-    "en": "Color: %s"
+    "en": "Color: %s",
+    "mod": "Cor: %s"
   },
   "tooltip.cobblemon_smartphone.rotom_ribbon.desc": {
-    "en": "Accessory for the Rotom Phone (Female)"
+    "en": "Accessory for the Rotom Phone (Female)",
+    "mod": "Acessório para o Rotom Phone (Fêmea)"
   },
   "tooltip.cobblemon_smartphone.rotom_ribbon.dye_hint": {
-    "en": "Can be dyed in 16 colors with any Minecraft dye"
+    "en": "Can be dyed in 16 colors with any Minecraft dye",
+    "mod": "Pode ser tingido nas 16 cores com qualquer corante"
   },
   "tooltip.cobblemon_smartphone.sd_card.contains": {
     "en": "App: %s"
   },
   "tooltip.cobblemon_smartphone.sd_card.empty": {
-    "en": "Empty SD Card"
+    "en": "Empty SD Card",
+    "mod": "Cartão SD vazio"
   },
   "tooltip.cobblemon_smartphone.sd_card.usage": {
-    "en": "Open the App Store on your Smartphone to install"
+    "en": "Open the App Store on your Smartphone to install",
+    "mod": "Abra a Loja de Apps no Smartphone para instalar"
   },
   "trinkets.slot.legs.smartphone": {
     "en": "Smartphone"
@@ -2631,40 +3596,49 @@
     "en": "Upgrade: Applied Energistics 2"
   },
   "upgrade.cobblemon_smartphone.upgrade_ae2_crafting": {
-    "en": "Upgrade: Applied Energistics 2 Wireless Crafting"
+    "en": "Upgrade: Applied Energistics 2 Wireless Crafting",
+    "mod": "Upgrade: Crafting Wireless do Applied Energistics 2"
   },
   "upgrade.cobblemon_smartphone.upgrade_battery_tier1": {
-    "en": "Battery Upgrade I (+1,000 FE)"
+    "en": "Battery Upgrade I (+1,000 FE)",
+    "mod": "Upgrade de Bateria I (+1.000 FE)"
   },
   "upgrade.cobblemon_smartphone.upgrade_battery_tier2": {
-    "en": "Battery Upgrade II (+5,000 FE)"
+    "en": "Battery Upgrade II (+5,000 FE)",
+    "mod": "Upgrade de Bateria II (+5.000 FE)"
   },
   "upgrade.cobblemon_smartphone.upgrade_battery_tier3": {
-    "en": "Battery Upgrade III (+15,000 FE)"
+    "en": "Battery Upgrade III (+15,000 FE)",
+    "mod": "Upgrade de Bateria III (+15.000 FE)"
   },
   "upgrade.cobblemon_smartphone.upgrade_crafting": {
-    "en": "Upgrade: Crafting Table"
+    "en": "Upgrade: Crafting Table",
+    "mod": "Upgrade: Bancada de Trabalho"
   },
   "upgrade.cobblemon_smartphone.upgrade_fishingnav": {
-    "en": "Upgrade: FishingNav"
+    "en": "Upgrade: FishingNav",
+    "mod": "Atualização: FishingNav"
   },
   "upgrade.cobblemon_smartphone.upgrade_gps": {
     "en": "Upgrade: GPS"
   },
   "upgrade.cobblemon_smartphone.upgrade_pokenav": {
-    "en": "Upgrade: PokeNav"
+    "en": "Upgrade: PokeNav",
+    "mod": "Atualização: PokeNav"
   },
   "upgrade.cobblemon_smartphone.upgrade_refinedstorage": {
     "en": "Upgrade: Refined Storage"
   },
   "upgrade.cobblemon_smartphone.upgrade_structure_compass": {
-    "en": "Upgrade: Structure Compass"
+    "en": "Upgrade: Structure Compass",
+    "mod": "Upgrade: Bússola de Estruturas"
   },
   "upgrade.cobblemon_smartphone.upgrade_toms_storage": {
     "en": "Upgrade: Tom's Storage"
   },
   "upgrade.cobblemon_smartphone.upgrade_waystone": {
-    "en": "Upgrade: Waystone"
+    "en": "Upgrade: Waystone",
+    "mod": "Atualização: Waystone"
   },
   "message.pokeverie.smartphone.install_at_shop": {
     "en": "Ask the clerk at the Lapilaz City phone shop to install this app."

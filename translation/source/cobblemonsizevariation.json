@@ -1,0 +1,20 @@
+{
+  "itemGroup.cobblemonsizevariation": {
+    "en": "Cobblemon Size Variations"
+  },
+  "item.cobblemonsizevariation.tiny_essence": {
+    "en": "Tiny Essence"
+  },
+  "item.cobblemonsizevariation.normal_essence": {
+    "en": "Normal Essence"
+  },
+  "item.cobblemonsizevariation.huge_essence": {
+    "en": "Huge Essence"
+  },
+  "item.cobblemonsizevariation.shrink_essence": {
+    "en": "Shrink Essence"
+  },
+  "item.cobblemonsizevariation.growth_essence": {
+    "en": "Growth Essence"
+  }
+}

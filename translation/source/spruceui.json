@@ -1,0 +1,32 @@
+{
+  "spruceui.reset": {
+    "en": "Reset"
+  },
+  "spruceui.gui.unbind": {
+    "en": "Unbind"
+  },
+  "spruceui.narrator.separator": {
+    "en": "%s separator"
+  },
+  "spruceui.narration.toggle_switch": {
+    "en": "Toggle Switch: %s, with state %s"
+  },
+  "spruceui.options.generic": {
+    "en": "%s: %s"
+  },
+  "spruceui.options.generic.fancy": {
+    "en": "Fancy"
+  },
+  "spruceui.options.generic.fast": {
+    "en": "Fast"
+  },
+  "spruceui.options.generic.fastest": {
+    "en": "Fastest"
+  },
+  "spruceui.options.generic.simple": {
+    "en": "Simple"
+  },
+  "spruceui.widget.separator": {
+    "en": "Separator"
+  }
+}

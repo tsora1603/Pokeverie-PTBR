@@ -1,0 +1,376 @@
+{
+  "sidebar_button.ftbessentials.trash_can": {
+    "en": "Trash Can",
+    "mod": "Lixeira"
+  },
+  "ftbessentials.chat.status.start_record": {
+    "en": "is now recording!",
+    "mod": "agora está gravando!"
+  },
+  "ftbessentials.chat.status.stop_record": {
+    "en": "is no longer recording!",
+    "mod": "parou de gravar!"
+  },
+  "ftbessentials.chat.status.start_stream": {
+    "en": "is now streaming!",
+    "mod": "agora está transmitindo!"
+  },
+  "ftbessentials.chat.status.stop_stream": {
+    "en": "is no longer streaming!",
+    "mod": "parou de transmitir!"
+  },
+  "ftbessentials.messages.kick_self": {
+    "en": "You kicked yourself!",
+    "mod": "Você se expulsou!"
+  },
+  "ftbessentials.feedback.limit_radius": {
+    "en": "Limiting radius to %s",
+    "mod": "Limitando raio para %s"
+  },
+  "ftbessentials.near.players_within": {
+    "en": "%s player(s) within %sm",
+    "mod": "%s jogador(es) em até %sm"
+  },
+  "ftbessentials.teleport_prevented": {
+    "en": "Teleportation was prevented!",
+    "mod": "Teleporte foi impedido!"
+  },
+  "ftbessentials.tpa.expired": {
+    "en": "TPA request expired!",
+    "mod": "Solicitação de TPA expirada!"
+  },
+  "ftbessentials.muted": {
+    "en": "You can't use chat, you've been muted by an admin!",
+    "mod": "Você não pode usar o chat, foi silenciado por um administrador!"
+  },
+  "ftbessentials.mute_expiry": {
+    "en": "Mute expiry in: %s",
+    "mod": "Fim do silêncio em: %s"
+  },
+  "ftbessentials.enderchest.unable": {
+    "en": "Unable to open enderchest inventory!",
+    "mod": "Não foi possível abrir o inventário do baú do Ender!"
+  },
+  "ftbessentials.flight.disabled": {
+    "en": "Flight disabled",
+    "mod": "Voo desativado"
+  },
+  "ftbessentials.flight.enabled": {
+    "en": "Flight enabled",
+    "mod": "Voo ativado"
+  },
+  "ftbessentials.god_mode.disabled": {
+    "en": "God mode disabled",
+    "mod": "Modo deus desativado"
+  },
+  "ftbessentials.god_mode.enabled": {
+    "en": "God mode enabled",
+    "mod": "Modo deus ativado"
+  },
+  "ftbessentials.teleport.history_empty": {
+    "en": "Teleportation history is empty!",
+    "mod": "Histórico de teleporte vazio!"
+  },
+  "ftbessentials.teleport.max_less_than_min": {
+    "en": "Maximum teleport distance cannot be less than minimum!",
+    "mod": "A distância máxima de teleporte não pode ser menor que a mínima!"
+  },
+  "ftbessentials.rtp.not_here": {
+    "en": "You may not use /rtp in this dimension!",
+    "mod": "Você não pode usar /rtp nesta dimensão!"
+  },
+  "ftbessentials.rtp.looking": {
+    "en": "Looking for random location...",
+    "mod": "Procurando por uma localização aleatória..."
+  },
+  "ftbessentials.rtp.found": {
+    "en": "Found good location after %s attempt(s) @ %s",
+    "mod": "Localização válida encontrada após %s tentativa(s) em %s"
+  },
+  "ftbessentials.rtp.failed": {
+    "en": "Could not find a valid location to teleport to!",
+    "mod": "Não foi possível encontrar uma localização válida para teleporte!"
+  },
+  "ftbessentials.jump.failed": {
+    "en": "Can't jump: %s",
+    "mod": "Não é possível pular: %s"
+  },
+  "ftbessentials.kit.added_items": {
+    "en": "Added item(s) from kit '%s' to focused inventory",
+    "mod": "Itens do kit '%s' adicionados ao inventário ativo"
+  },
+  "ftbessentials.kit.no_items": {
+    "en": "No items to add to kit!",
+    "mod": "Nenhum item para adicionar ao kit!"
+  },
+  "ftbessentials.kit.cant_store": {
+    "en": "Can't store kit in inventory: %s",
+    "mod": "Não foi possível armazenar o kit no inventário: %s"
+  },
+  "ftbessentials.kit.created": {
+    "en": "Kit '%s' created",
+    "mod": "Kit '%s' criado"
+  },
+  "ftbessentials.kit.deleted": {
+    "en": "Kit '%s' deleted",
+    "mod": "Kit '%s' deletado"
+  },
+  "ftbessentials.kit.autogrant_modified": {
+    "en": "Kit '%s' autogrant modified: %s",
+    "mod": "Entrega automática do kit '%s' modificada: %s"
+  },
+  "ftbessentials.kit.cooldown_modified": {
+    "en": "Kit '%s' cooldown modified: %s",
+    "mod": "Cooldown do kit '%s' modificado: %s"
+  },
+  "ftbessentials.kit.gave_to_players": {
+    "en": "Kit '%s' given to %s player(s)",
+    "mod": "Kit '%s' entregue para %s jogador(es)"
+  },
+  "ftbessentials.kit.no_permission": {
+    "en": "No permission to give kit '%s'",
+    "mod": "Sem permissão para entregar o kit '%s'"
+  },
+  "ftbessentials.kit.not_looking_at_block": {
+    "en": "Not looking at a block",
+    "mod": "Você não está olhando para um bloco"
+  },
+  "ftbessentials.kit.not_enough_space": {
+    "en": "Not enough space in inventory to store kit",
+    "mod": "Sem espaço suficiente no inventário para armazenar o kit"
+  },
+  "ftbessentials.kit_name": {
+    "en": "Kit Name: %s",
+    "mod": "Nome do Kit: %s"
+  },
+  "ftbessentials.kit.count": {
+    "en": "%s kit(s)"
+  },
+  "ftbessentials.kit.cooldown": {
+    "en": "Cooldown: %s"
+  },
+  "ftbessentials.kit.cooldown.none": {
+    "en": "No Cooldown",
+    "mod": "Sem cooldown"
+  },
+  "ftbessentials.kit.one_time": {
+    "en": "One-Time Use",
+    "mod": "Uso Único"
+  },
+  "ftbessentials.kit.one_time_only": {
+    "en": "Kit \"%s\" is a one-time use kit (already given to \"%s\")",
+    "mod": "Kit \"%s\" é de uso único (já entregue para \"%s\")"
+  },
+  "ftbessentials.kit.on_cooldown": {
+    "en": "Kit \"%s\" is on cooldown - %s remaining",
+    "mod": "Kit \"%s\" está em cooldown - %s restante"
+  },
+  "ftbessentials.kit.autogranted": {
+    "en": "Autogranted on player login",
+    "mod": "Entregue automaticamente ao entrar"
+  },
+  "ftbessentials.kit.items": {
+    "en": "Items:",
+    "mod": "Itens:"
+  },
+  "ftbessentials.kit.no_such_kit": {
+    "en": "No such kit: '%s'",
+    "mod": "Kit inexistente: '%s'"
+  },
+  "ftbessentials.kit.already_exists": {
+    "en": "Kit '%s' already exists",
+    "mod": "Kit '%s' já existe"
+  },
+  "ftbessentials.kit.cooldown_reset": {
+    "en": "Cooldown for %s reset for UUID %s",
+    "mod": "Cooldown de %s redefinido para UUID %s"
+  },
+  "ftbessentials.kit.cooldown_reset_all": {
+    "en": "Cooldown for %s reset for all players",
+    "mod": "Cooldown de %s redefinido para todos os jogadores"
+  },
+  "ftbessentials.muted.muted": {
+    "en": "Player %s has been muted by %s - duration: %s",
+    "mod": "Jogador %s foi silenciado por %s - duração: %s"
+  },
+  "ftbessentials.muted.unmuted": {
+    "en": "Player %s has been unmuted by %s",
+    "mod": "Jogador %s foi dessilenciado por %s"
+  },
+  "ftbessentials.nick.too_long": {
+    "en": "Nickname too long!",
+    "mod": "Apelido muito longo!"
+  },
+  "ftbessentials.nick.reset": {
+    "en": "Nickname reset!",
+    "mod": "Apelido redefinido!"
+  },
+  "ftbessentials.nick.changed": {
+    "en": "Nickname changed to '%s'",
+    "mod": "Apelido alterado para '%s'"
+  },
+  "ftbessentials.duration.indefinite": {
+    "en": "until further notice",
+    "mod": "até segunda ordem"
+  },
+  "ftbessentials.duration.expected_format": {
+    "en": "Invalid duration format. Expected: <number>[smhdw]",
+    "mod": "Formato de duração inválido. Esperado: <número>[smhdw]"
+  },
+  "ftbessentials.speed_boost": {
+    "en": "Speed boost for %s (%s) = %s%%",
+    "mod": "Impulso de velocidade para %s (%s) = %s%%"
+  },
+  "ftbessentials.speed_boost.none": {
+    "en": "No speed boost for %s",
+    "mod": "Sem impulso de velocidade para %s"
+  },
+  "ftbessentials.leaderboard": {
+    "en": "Leaderboard [ %s ]",
+    "mod": "Ranking [ %s ]"
+  },
+  "ftbessentials.leaderboard.no_data": {
+    "en": "No data!",
+    "mod": "Sem dados!"
+  },
+  "ftbessentials.home.set": {
+    "en": "Home set!",
+    "mod": "Casa definida!"
+  },
+  "ftbessentials.home.too_many": {
+    "en": "Can't add any more homes!",
+    "mod": "Não é possível adicionar mais casas!"
+  },
+  "ftbessentials.home.deleted": {
+    "en": "Home deleted!",
+    "mod": "Casa removida!"
+  },
+  "ftbessentials.home.not_found": {
+    "en": "Home not found!",
+    "mod": "Casa não encontrada!"
+  },
+  "ftbessentials.home.show_home": {
+    "en": "%s: %s away",
+    "mod": "%s: a %s de distância"
+  },
+  "ftbessentials.home.y_too_low": {
+    "en": "Y-level too low! Homes must be set above Y=%s",
+    "mod": "Nível Y muito baixo! Casas devem ser definidas acima de Y=%s"
+  },
+  "ftbessentials.none": {
+    "en": "None",
+    "mod": "Nenhum"
+  },
+  "ftbessentials.home.for_player": {
+    "en": "Homes for %s",
+    "mod": "Casas de %s"
+  },
+  "ftbessentials.click_to_teleport": {
+    "en": "Click to teleport",
+    "mod": "Clique para se teleportar"
+  },
+  "ftbessentials.unknown_player_id": {
+    "en": "Unknown player ID: %s",
+    "mod": "ID de jogador desconhecido: %s"
+  },
+  "ftbessentials.unknown_player": {
+    "en": "Unknown player: %s",
+    "mod": "Jogador desconhecido: %s"
+  },
+  "ftbessentials.tp_offline.player_is_online": {
+    "en": "Player is online! Use regular /tp command instead",
+    "mod": "O jogador está online! Use o comando /tp normal"
+  },
+  "ftbessentials.tp_offline.moved": {
+    "en": "Offline player %s moved to %s in %s",
+    "mod": "Jogador offline %s movido para %s em %s"
+  },
+  "ftbessentials.tp_offline.cant_update": {
+    "en": "Can't update dat file: %s",
+    "mod": "Não foi possível atualizar o arquivo dat: %s"
+  },
+  "ftbessentials.tpa.already_sent": {
+    "en": "Request already sent!",
+    "mod": "Solicitação já enviada!"
+  },
+  "ftbessentials.tpa.notify": {
+    "en": "TPA request! [ %s ➡ %s ]",
+    "mod": "Pedido de TPA! [ %s ➡ %s ]"
+  },
+  "ftbessentials.tpa.click_one": {
+    "en": "Click one of these: ",
+    "mod": "Clique em uma opção: "
+  },
+  "ftbessentials.tpa.accept": {
+    "en": "Accept ✔",
+    "mod": "Aceitar ✔"
+  },
+  "ftbessentials.tpa.accept.tooltip": {
+    "en": "Click to Accept",
+    "mod": "Clique para aceitar"
+  },
+  "ftbessentials.tpa.deny": {
+    "en": "Deny ❌",
+    "mod": "Recusar ❌"
+  },
+  "ftbessentials.tpa.deny.tooltip": {
+    "en": "Click to Deny",
+    "mod": "Clique para recusar"
+  },
+  "ftbessentials.tpa.request_sent": {
+    "en": "Request sent!",
+    "mod": "Solicitação enviada!"
+  },
+  "ftbessentials.tpa.invalid_request": {
+    "en": "Invalid request!",
+    "mod": "Solicitação inválida!"
+  },
+  "ftbessentials.tpa.gone_offline": {
+    "en": "Player has gone offline!",
+    "mod": "O jogador saiu do jogo!"
+  },
+  "ftbessentials.tpa.denied": {
+    "en": "Request denied!",
+    "mod": "Solicitação recusada!"
+  },
+  "ftbessentials.warp.set": {
+    "en": "Warp set!",
+    "mod": "Ponto de teleporte definido!"
+  },
+  "ftbessentials.warp.deleted": {
+    "en": "Warp deleted!",
+    "mod": "Ponto de teleporte removido!"
+  },
+  "ftbessentials.warp.not_found": {
+    "en": "Warp not found!",
+    "mod": "Ponto de teleporte não encontrado!"
+  },
+  "ftbessentials.dimension_not_found": {
+    "en": "Dimension not found!",
+    "mod": "Dimensão não encontrada!"
+  },
+  "ftbessentials.unknown_dest": {
+    "en": "Unknown destination!",
+    "mod": "Destino desconhecido!"
+  },
+  "ftbessentials.teleport.not_from_here": {
+    "en": "Teleportation from your dimension is not allowed!",
+    "mod": "Teleporte a partir desta dimensão não é permitido!"
+  },
+  "ftbessentials.teleport.not_to_here": {
+    "en": "Teleportation to this dimension is not allowed!",
+    "mod": "Teleporte para esta dimensão não é permitido!"
+  },
+  "ftbessentials.teleport.on_cooldown": {
+    "en": "Can't teleport yet! Cooldown: %s",
+    "mod": "Não é possível se teleportar ainda! Tempo de espera: %s"
+  },
+  "ftbessentials.teleport.interrupted": {
+    "en": "Teleportation interrupted!",
+    "mod": "Teleporte interrompido!"
+  },
+  "ftbessentials.teleport.notify": {
+    "en": "Teleporting in %ss",
+    "mod": "Teleportando em %ss"
+  }
+}

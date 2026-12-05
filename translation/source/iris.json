@@ -1,0 +1,286 @@
+{
+  "iris.shaders.reloaded": {
+    "en": "Shaders Reloaded!",
+    "mod": "Sombreadores recarregados!"
+  },
+  "iris.shaders.disabled": {
+    "en": "Shaders disabled!",
+    "mod": "Sombreadores desativados!"
+  },
+  "iris.shaders.toggled": {
+    "en": "Toggled shaders to %s!",
+    "mod": "Sombreadores alternados para %s!"
+  },
+  "iris.shaders.debug.enabled": {
+    "en": "Debugging has been enabled, debug logging will be more verbose!",
+    "mod": "A depuração foi ativada, seus registros serão mais detalhados!"
+  },
+  "iris.shaders.debug.disabled": {
+    "en": "Debugging has been disabled.",
+    "mod": "A depuração foi desativada."
+  },
+  "iris.shaders.debug.failure": {
+    "en": "Cannot enable client debugging, your computer does not support debug features. Shader debugging has been enabled.",
+    "mod": "Não foi possível ativar a depuração pois seu computador não suporta os recursos necessários."
+  },
+  "iris.shaders.debug.restart": {
+    "en": "You do not have a debug context, please restart to enable OpenGL client debugging.",
+    "mod": "Você não tem o contexto de depuração, reinicie o jogo para ativá-lo."
+  },
+  "iris.shaders.debug.restartNoDebug": {
+    "en": "Shader debugging has been enabled; OpenGL debugging is unsupported on NeoForge."
+  },
+  "iris.load.failure.shader": {
+    "en": "The shaderpack failed to load! Please report the error to the shader developer. "
+  },
+  "iris.load.failure.generic": {
+    "en": "Iris encountered an issue trying to load the shader; please report this to Iris developers. "
+  },
+  "iris.shaders.ssbofailure": {
+    "en": "The shader requested a specific feature (SSBO) that is not supported by your GPU, it may not work correctly.",
+    "mod": "O recurso requisitado pelo sombreador (SSBO) não é suportado pelo seu GPU e pode não funcionar corretamente."
+  },
+  "iris.keybind.reload": {
+    "en": "Reload Shaders",
+    "mod": "Recarregar sombreadores"
+  },
+  "iris.keybind.shaderPackSelection": {
+    "en": "Shaderpack Selection Screen",
+    "mod": "Abrir/Fechar tela de pacotes de sombreadores"
+  },
+  "iris.keybind.wireframe": {
+    "en": "Wireframe (SP only)"
+  },
+  "iris.keybind.toggleShaders": {
+    "en": "Toggle Shaders",
+    "mod": "Alternar sombreadores"
+  },
+  "iris.keybinds": {
+    "en": "Iris"
+  },
+  "iris.shaders.reloaded.failure": {
+    "en": "Failed to reload shaders! Reason: %s",
+    "mod": "Falha ao recarregar sombreadores! Motivo: %s"
+  },
+  "iris.shaders.toggled.failure": {
+    "en": "Failed to toggle shaders! Reason: %s",
+    "mod": "Falha ao alternar sombreadores! Motivo: %s"
+  },
+  "iris.sodium.failure.title": {
+    "en": "Iris failed to load!",
+    "mod": "Iris falhou!"
+  },
+  "iris.sodium.failure.download": {
+    "en": "Download Sodium",
+    "mod": "Baixar Sodium"
+  },
+  "iris.sodium.failure.reason.notFound": {
+    "en": "Iris requires Sodium for good performance, but Sodium is not installed. Please download Sodium, place it in your mods folder, and re-launch the game.",
+    "mod": "O Iris requer o Sodium para um bom desempenho, mas o Sodium não está instalado. Instale-o, coloque-o na pasta de mods e inicie o jogo."
+  },
+  "iris.sodium.failure.reason.incompatible": {
+    "en": "Iris requires Sodium for good performance, but an incompatible version was found. Please download the correct version of Sodium, place it in your mods folder, remove the incorrect version, and re-launch the game.",
+    "mod": "O Iris requer o Sodium para um bom desempenho, mas uma versão incompatível dele foi encontrada. Instale a versão correta, coloque-a na pasta de mods, remova a versão incorreta e inicie o jogo."
+  },
+  "iris.nec.failure.title": {
+    "en": "[%s] Not Enough Crashes detected!",
+    "mod": "[%s] Not Enough Crashes detectado!"
+  },
+  "iris.nec.failure.description": {
+    "en": "Not Enough Crashes can severely break the game while handling crashes, and does not provide accurate results.\nA good alternative is MixinTrace, which can identify the cause of a crash more reliably and does not put the game in an invalid state.",
+    "mod": "O Not Enough Crashes pode quebrar gravemente como o jogo lida com os interrompimentos e não fornece resultados precisos.\nBoas alternativas são MixinTrace, que pode identificar a causa de uma falha de forma mais confiável e não coloca o jogo em um estado inválido."
+  },
+  "iris.unsupported.irisorpc": {
+    "en": "Iris or your PC",
+    "mod": "Iris ou seu computador"
+  },
+  "iris.unsupported.iris": {
+    "en": "Iris"
+  },
+  "iris.unsupported.pc": {
+    "en": "your PC",
+    "mod": "seu computador"
+  },
+  "iris.unsupported.pack": {
+    "en": "Shaderpack incompatible!",
+    "mod": "Sombreadores incompatíveis!"
+  },
+  "iris.unsupported.pack.description": {
+    "en": "The shaderpack you are trying to load contains features unsupported by %s. Please try another pack. List %s",
+    "mod": "Este pacote de sombreadores possui recursos não suportados pelo %s, tente outro pacote. Lista: %s"
+  },
+  "iris.unsupported.pack.macos": {
+    "en": "\nmacOS is known to have issues with many shader packs.",
+    "mod": "\nO macOS é conhecido por apresentar problemas com vários sombreadores."
+  },
+  "options.iris.apply": {
+    "en": "Apply",
+    "mod": "Aplicar"
+  },
+  "options.iris.refresh": {
+    "en": "Refresh",
+    "mod": "Recarregar"
+  },
+  "options.iris.openShaderPackFolder": {
+    "en": "Open Shader Pack Folder...",
+    "mod": "Abrir pasta de pacotes"
+  },
+  "options.iris.shaderPackSettings": {
+    "en": "Shader Pack Settings...",
+    "mod": "Configurações do pacote"
+  },
+  "options.iris.shaderPackList": {
+    "en": "Shader Pack List...",
+    "mod": "Pacotes de sombreadores"
+  },
+  "options.iris.refreshShaderPacks": {
+    "en": "Refresh Shader Packs",
+    "mod": "Recarregar pacotes de sombreadores"
+  },
+  "options.iris.shaderPackSelection": {
+    "en": "Shader Packs...",
+    "mod": "Pacote de sombreadores..."
+  },
+  "options.iris.shaderPackSelection.title": {
+    "en": "Shader Packs",
+    "mod": "Pacote de sombreadores"
+  },
+  "options.iris.shaderPackSelection.addedPack": {
+    "en": "Added Shader Pack \"%s\"",
+    "mod": "Pacote de sombreadores \"%s\" adicionado"
+  },
+  "options.iris.shaderPackSelection.addedPacks": {
+    "en": "Added %s Shader Packs",
+    "mod": "%s pacotes de sombreadores adicionados"
+  },
+  "options.iris.shaderPackSelection.failedAdd": {
+    "en": "Files were not valid Shader Packs",
+    "mod": "Os arquivos não eram pacotes de sombreadores válidos"
+  },
+  "options.iris.shaderPackSelection.failedAddSingle": {
+    "en": "\"%s\" is not a valid Shader Pack",
+    "mod": "\"%s\" não é um pacote de sombreadores válido"
+  },
+  "options.iris.shaderPackSelection.copyError": {
+    "en": "Could not add Shader Pack \"%s\"",
+    "mod": "Não foi possível adicionar o pacote de sombreadores \"%s\""
+  },
+  "options.iris.shaderPackSelection.copyErrorAlreadyExists": {
+    "en": "\"%s\" is already in your Shader Packs folder!",
+    "mod": "\"%s\" já está na sua pasta de pacotes de sombreadores!"
+  },
+  "options.iris.shaderPackOptions.tooManyFiles": {
+    "en": "Cannot import multiple Shader Settings files!",
+    "mod": "Não é possível importar várias configurações de sombreadores ao mesmo tempo!"
+  },
+  "options.iris.shaderPackOptions.failedImport": {
+    "en": "Failed to import Shader Settings file \"%s\"",
+    "mod": "Falha ao importar o arquivo de configurações do sombreadores \"%s\""
+  },
+  "options.iris.shaderPackOptions.importedSettings": {
+    "en": "Imported Shader Settings from \"%s\"",
+    "mod": "As configurações do sombreadores foram importadas de \"%s\""
+  },
+  "options.iris.shaders.disabled": {
+    "en": "Shaders: Disabled",
+    "mod": "Sombreadores: Desativado"
+  },
+  "options.iris.shaders.enabled": {
+    "en": "Shaders: Enabled",
+    "mod": "Sombreadores: Ativado"
+  },
+  "options.iris.shaders.nonePresent": {
+    "en": "Shaders: No Packs Present",
+    "mod": "Sombreadores: Sem pacotes disponíveis"
+  },
+  "options.iris.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "options.iris.reset": {
+    "en": "Reset",
+    "mod": "Redefinir"
+  },
+  "options.iris.reset.tooltip": {
+    "en": "Reset ALL options and apply?",
+    "mod": "Deseja redefinir TODAS as opções e aplicá-las?"
+  },
+  "options.iris.reset.tooltip.holdShift": {
+    "en": "Hold SHIFT and click to reset",
+    "mod": "Segure SHIFT e clique para redefinir"
+  },
+  "options.iris.importSettings.tooltip": {
+    "en": "Import settings from file",
+    "mod": "Importe configurações de um arquivo"
+  },
+  "options.iris.exportSettings.tooltip": {
+    "en": "Export applied settings to file",
+    "mod": "Exporte configurações aplicadas para um arquivo"
+  },
+  "options.iris.mustDisableFullscreen": {
+    "en": "Please disable fullscreen first!",
+    "mod": "Saia da tela cheia primeiro!"
+  },
+  "options.iris.setToDefault": {
+    "en": "Set option to default value?",
+    "mod": "Deseja definir a opção ao padrão?"
+  },
+  "options.iris.profile": {
+    "en": "Profile",
+    "mod": "Perfil"
+  },
+  "options.iris.profile.custom": {
+    "en": "Custom",
+    "mod": "Personalizado"
+  },
+  "options.iris.shadowDistance": {
+    "en": "Max Shadow Distance",
+    "mod": "Distância das sombras"
+  },
+  "options.iris.shadowDistance.enabled": {
+    "en": "Allows you to change the maximum distance for shadows. Terrain and entities beyond this distance will not cast shadows. Lowering the shadow distance can significantly increase performance.",
+    "mod": "Permite alterar a distância máxima das sombras. O terreno e as entidades além dessa distância não projetarão sombras. O desempenho do jogo pode ser melhorado significativamente ao reduzir este valor."
+  },
+  "options.iris.shadowDistance.disabled": {
+    "en": "Your current shader pack has already set a render distance for shadows; you cannot change it.",
+    "mod": "Seu pacote de sombreadores já definiu um valor da distância das sombras e você não poderá alterá-lo."
+  },
+  "options.iris.shadowDistance.sodium_tooltip": {
+    "en": "The shadow render distance controls how far away terrain can potentially be rendered in the shadow pass. Lower distances mean that less terrain will be rendered, improving frame rates. This option cannot be changed on packs which explicitly specify a shadow render distance. The actual shadow render distance is capped by the View Distance setting.",
+    "mod": "A distância das sombras permite controlar o quão longe o terreno será carregado com sombras. Distâncias menores significam menos terrenos sendo carregados, o que melhora o desempenho do jogo. Esta opção não pode ser alterada por pacotes que definem uma distância das sombras e ela é limitada pelo alcance visual."
+  },
+  "options.iris.colorSpace": {
+    "en": "Color Space"
+  },
+  "options.iris.colorSpace.sodium_tooltip": {
+    "en": "The color space to transform the screen to. Works on top of shader packs. Use SRGB if unsure."
+  },
+  "options.iris.gui.hide": {
+    "en": "Hide GUI",
+    "mod": "Ocultar interface"
+  },
+  "options.iris.gui.show": {
+    "en": "Show GUI",
+    "mod": "Exibir interface"
+  },
+  "pack.iris.select.title": {
+    "en": "Select",
+    "mod": "Selecionar um pacote"
+  },
+  "pack.iris.configure.title": {
+    "en": "Configure",
+    "mod": "Configurando um pacote"
+  },
+  "pack.iris.list.label": {
+    "en": "+ Drag and Drop Shader Packs to add",
+    "mod": "Arraste os pacotes até esta janela para adicioná-los"
+  },
+  "label.iris.true": {
+    "en": "On",
+    "mod": "Sim"
+  },
+  "label.iris.false": {
+    "en": "Off",
+    "mod": "Não"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "itemGroup.fancytabsections.fancy_things": {
+    "en": "[FTS dev only] Shiny Things"
+  },
+  "itemGroup.fancytabsections.dirty_tools": {
+    "en": "[FTS dev only] Dirty Tools"
+  },
+  "section.fancytabsections.shiny_things": {
+    "en": "Shiny Things"
+  },
+  "section.fancytabsections.pretty_things": {
+    "en": "Pretty Things!"
+  },
+  "section.fancytabsections.secret_things": {
+    "en": "Secret section which has a very long name to showcase scrolling..."
+  },
+  "section.fancytabsections.hotbar": {
+    "en": "Correct Hotbar Order"
+  },
+  "section.fancytabsections.dirt": {
+    "en": "Dirt"
+  },
+  "section.fancytabsections.stone": {
+    "en": "Stone"
+  },
+  "section.fancytabsections.colors": {
+    "en": "COLOR!"
+  },
+  "section.fancytabsections.empty": {
+    "en": "Empty Section..."
+  },
+  "section.fancytabsections.very_dirty_tools": {
+    "en": "Very Dirty Tools"
+  },
+  "section.fancytabsections.decently_dirty_tools": {
+    "en": "Decently Dirty Tools"
+  }
+}

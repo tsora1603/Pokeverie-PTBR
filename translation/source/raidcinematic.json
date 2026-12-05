@@ -1,32 +1,41 @@
 {
   "screen.raidcinematic.team.title": {
-    "en": "Prepare Raid"
+    "en": "Prepare Raid",
+    "mod": "Preparar Raid"
   },
   "screen.raidcinematic.team.boss_label": {
-    "en": "RAID BOSS"
+    "en": "RAID BOSS",
+    "mod": "CHEFE DA RAID"
   },
   "screen.raidcinematic.team.tiers": {
     "en": "TIERS"
   },
   "screen.raidcinematic.team.select": {
-    "en": "Choose your team"
+    "en": "Choose your team",
+    "mod": "Escolha seu time"
   },
   "screen.raidcinematic.team.rules.party": {
-    "en": "Up to %s Pokémon"
+    "en": "Up to %s Pokémon",
+    "mod": "Até %s Pokémon"
   },
   "screen.raidcinematic.team.rules.lives": {
-    "en": "%s faint allowed"
+    "en": "%s faint allowed",
+    "mod": "%s desmaio permitido"
   },
   "screen.raidcinematic.team.rules.lives_shared": {
-    "en": "%s faints (shared)"
+    "en": "%s faints (shared)",
+    "mod": "%s desmaios (compartilhados)"
   },
   "screen.raidcinematic.team.players": {
-    "en": "%s/%s players"
+    "en": "%s/%s players",
+    "mod": "%s/%s jogadores"
   },
   "screen.raidcinematic.team.start": {
-    "en": "Start Raid"
+    "en": "Start Raid",
+    "mod": "Começar Raid"
   },
   "screen.raidcinematic.team.leave": {
-    "en": "Leave"
+    "en": "Leave",
+    "mod": "Sair"
   }
 }

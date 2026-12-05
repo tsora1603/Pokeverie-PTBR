@@ -68,6 +68,30 @@
   "container.berrypouch.pokeball_gun": {
     "en": "Pokéball Launcher"
   },
+  "item.berrypouch.apricorn_basket": {
+    "en": "Apricorn Basket"
+  },
+  "item.berrypouch.berry_pouch": {
+    "en": "Berry Pouch"
+  },
+  "item.berrypouch.pokeball_gun": {
+    "en": "Pokéball Launcher"
+  },
+  "key.berrypouch.cycle_bait_left": {
+    "en": "Switch Left"
+  },
+  "key.berrypouch.cycle_bait_right": {
+    "en": "Switch Right"
+  },
+  "key.berrypouch.open_pouch": {
+    "en": "Open equipped Berry Pouch."
+  },
+  "key.berrypouch.toggle_auto_berry": {
+    "en": "Auto-equipped Bait"
+  },
+  "key.categories.berrypouch": {
+    "en": "Berry Pouch"
+  },
   "message.berrypouch.auto_berry_toggled.false": {
     "en": "Auto-equipped bait False"
   },

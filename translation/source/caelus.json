@@ -1,0 +1,9 @@
+{
+  "caelus.fallFlying": {
+    "en": "Fall Flying",
+    "mod": "Voo Élitro"
+  },
+  "caelus.networking.failed": {
+    "en": "Caelus Networking Failure: %s"
+  }
+}

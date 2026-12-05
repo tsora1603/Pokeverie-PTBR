@@ -2,11 +2,26 @@
   "accessories.slot.exp_all": {
     "en": "Exp All"
   },
+  "item.cobblemonexpall.exp_all": {
+    "en": "Exp. All"
+  },
   "item.cobblemonexpall.exp_all.desc": {
     "en": "When equipped by the trainer, shares battle experience and effort values with eligible party members."
   },
   "curios.identifier.exp_all": {
     "en": "Exp All"
+  },
+  "itemGroup.cobblemonexpall": {
+    "en": "Cobblemon Exp All"
+  },
+  "key.categories.cobblemonexpall": {
+    "en": "Cobblemon Exp All"
+  },
+  "key.cobblemonexpall.toggle_exp_share": {
+    "en": "Toggle EXP Sharing"
+  },
+  "key.cobblemonexpall.toggle_ev_share": {
+    "en": "Toggle EV Sharing"
   },
   "message.cobblemonexpall.exp_sharing.enabled": {
     "en": "EXP sharing enabled"

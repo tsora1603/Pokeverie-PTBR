@@ -1,4 +1,13 @@
 {
+  "block.bca.pokemon_spawner": {
+    "en": "Pokemon Spawner"
+  },
+  "block.bca.pokemon_trial_spawner": {
+    "en": "Pokemon Trial Spawner"
+  },
+  "itemGroup.bca": {
+    "en": "Cobblemon Additions"
+  },
   "npc.kaydenbreak.name": {
     "en": "Elite Four Bug Type Trainer KaydenBreak"
   },
@@ -73,6 +82,360 @@
   },
   "npc.s1_xxmoonflowerxx1.name": {
     "en": "Season 1 Lady XxMoonflowerxX1"
+  },
+  "painting.bca.arcanine_fiery_run.title": {
+    "en": "Arcanines Fiery Run"
+  },
+  "painting.bca.arcanine_fiery_run.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.arcanine_fiery_run_2.title": {
+    "en": "Arcanine Fiery Run 2"
+  },
+  "painting.bca.arcanine_fiery_run_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.cyndaquil_pixel_art.title": {
+    "en": "Cyndaquil Pixel Art"
+  },
+  "painting.bca.cyndaquil_pixel_art.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.cyndaquil_pixel_art_2.title": {
+    "en": "Cyndaquil Pixel Art 2"
+  },
+  "painting.bca.cyndaquil_pixel_art_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.frozen_ocean_panorama.title": {
+    "en": "Frozen Ocean Panorama"
+  },
+  "painting.bca.frozen_ocean_panorama.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.frozen_ocean_panorama_2.title": {
+    "en": "Frozen Ocean Panorama 2"
+  },
+  "painting.bca.frozen_ocean_panorama_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.ho-oh_rainbow_flight.title": {
+    "en": "Ho-Oh Rainbow Flight"
+  },
+  "painting.bca.ho-oh_rainbow_flight.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.ho-oh_rainbow_flight_2.title": {
+    "en": "Ho-Oh Rainbow Flight 2"
+  },
+  "painting.bca.ho-oh_rainbow_flight_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.leafeon_forest_nap.title": {
+    "en": "Leafeon Forest Nap"
+  },
+  "painting.bca.leafeon_forest_nap.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.leafeon_in_blocky_forest.title": {
+    "en": "Leafeon in Blocky Forest"
+  },
+  "painting.bca.leafeon_in_blocky_forest.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.leafeon_in_blocky_forest_2.title": {
+    "en": "Leafeon in Blocky Forest 2"
+  },
+  "painting.bca.leafeon_in_blocky_forest_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.leafeon_pixel_adventure.title": {
+    "en": "Leafeon Pixel Adventure"
+  },
+  "painting.bca.leafeon_pixel_adventure.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.leafeon_pixel_adventure_2.title": {
+    "en": "Leafeon Pixel Adventure 2"
+  },
+  "painting.bca.leafeon_pixel_adventure_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.lugia_over_blocky_ocean.title": {
+    "en": "Lugia Over Blocky Ocean"
+  },
+  "painting.bca.lugia_over_blocky_ocean.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.lugia_over_blocky_ocean_2.title": {
+    "en": "Lugia Over Blocky Ocean 2"
+  },
+  "painting.bca.lugia_over_blocky_ocean_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.mewtwo_pixel_aura.title": {
+    "en": "Mewtwo Pixel Aura"
+  },
+  "painting.bca.mewtwo_pixel_aura.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.mewtwo_pixel_aura_2.title": {
+    "en": "Mewtwo Pixel Aura 2"
+  },
+  "painting.bca.mewtwo_pixel_aura_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_coastal_adventure.title": {
+    "en": "Minecraft Coastal Adventure"
+  },
+  "painting.bca.minecraft_coastal_adventure.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_coastal_adventure_2.title": {
+    "en": "Minecraft Coastal Adventure 2"
+  },
+  "painting.bca.minecraft_coastal_adventure_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_gyarados_painting.title": {
+    "en": "Minecraft Gyarados Painting"
+  },
+  "painting.bca.minecraft_gyarados_painting.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_gyarados_painting_2.title": {
+    "en": "Minecraft Gyarados Painting 2"
+  },
+  "painting.bca.minecraft_gyarados_painting_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_icy_landscape.title": {
+    "en": "Minecraft Icy Landscape"
+  },
+  "painting.bca.minecraft_icy_landscape.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_icy_landscape_2.title": {
+    "en": "Minecraft Icy Landscape 2"
+  },
+  "painting.bca.minecraft_icy_landscape_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_island_panorama.title": {
+    "en": "Minecraft Island Panorama"
+  },
+  "painting.bca.minecraft_island_panorama.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_island_panorama_2.title": {
+    "en": "Minecraft Island Panorama 2"
+  },
+  "painting.bca.minecraft_island_panorama_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_lapras_adventure.title": {
+    "en": "Minecraft Lapras Adventure"
+  },
+  "painting.bca.minecraft_lapras_adventure.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.minecraft_squirtle_splash.title": {
+    "en": "Minecraft Squirtle Splash"
+  },
+  "painting.bca.minecraft_squirtle_splash.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.mystical_forest_dusk.title": {
+    "en": "Mystical Forest Dusk"
+  },
+  "painting.bca.mystical_forest_dusk.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.mystical_forest_dusk_2.title": {
+    "en": "Mystical Forest Dusk 2"
+  },
+  "painting.bca.mystical_forest_dusk_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.mystical_stone_courtyard.title": {
+    "en": "Mystical Stone Courtyard"
+  },
+  "painting.bca.mystical_stone_courtyard.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.mystical_stone_courtyard_2.title": {
+    "en": "Mystical Stone Courtyard 2"
+  },
+  "painting.bca.mystical_stone_courtyard_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pidgeot_sky_adventure.title": {
+    "en": "Pidgeot Sky Adventure"
+  },
+  "painting.bca.pidgeot_sky_adventure.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pidgeot_sky_adventure_2.title": {
+    "en": "Pidgeot Sky Adventure 2"
+  },
+  "painting.bca.pidgeot_sky_adventure_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_canyon_adventure.title": {
+    "en": "Pixelated Canyon Adventure"
+  },
+  "painting.bca.pixelated_canyon_adventure.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_canyon_adventure_2.title": {
+    "en": "Pixelated Canyon Adventure 2"
+  },
+  "painting.bca.pixelated_canyon_adventure_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_charizard_volcano.title": {
+    "en": "Pixelated Charizard Volcano"
+  },
+  "painting.bca.pixelated_charizard_volcano.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_charizard_volcano_2.title": {
+    "en": "Pixelated Charizard Volcano 2"
+  },
+  "painting.bca.pixelated_charizard_volcano_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_jolteon_adventure.title": {
+    "en": "Pixelated Jolteon Adventure"
+  },
+  "painting.bca.pixelated_jolteon_adventure.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_jolteon_adventure_2.title": {
+    "en": "Pixelated Jolteon Adventure 2"
+  },
+  "painting.bca.pixelated_jolteon_adventure_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_pikachu_scene.title": {
+    "en": "Pixelated Pikachu Scene"
+  },
+  "painting.bca.pixelated_pikachu_scene.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_pikachu_scene_2.title": {
+    "en": "Pixelated Pikachu Scene 2"
+  },
+  "painting.bca.pixelated_pikachu_scene_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_sunset_pokemon.title": {
+    "en": "Pixelated Sunset Pokemon"
+  },
+  "painting.bca.pixelated_sunset_pokemon.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixelated_sunset_pokemon_2.title": {
+    "en": "Pixelated Sunset Pokemon 2"
+  },
+  "painting.bca.pixelated_sunset_pokemon_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixel_art_bulbasaur.title": {
+    "en": "Pixel Art Bulbasaur"
+  },
+  "painting.bca.pixel_art_bulbasaur.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixel_pikachu_thunderstorm.title": {
+    "en": "Pixel Pikachu Thunderstorm"
+  },
+  "painting.bca.pixel_pikachu_thunderstorm.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.pixel_pikachu_thunderstorm_2.title": {
+    "en": "Pixel Pikachu Thunderstorm 2"
+  },
+  "painting.bca.pixel_pikachu_thunderstorm_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.raichu_minecraft_vista.title": {
+    "en": "Raichu Minecraft Vista"
+  },
+  "painting.bca.raichu_minecraft_vista.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.raichu_minecraft_vista_2.title": {
+    "en": "Raichu Minecraft Vista 2"
+  },
+  "painting.bca.raichu_minecraft_vista_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.ruined_futuristic_lab.title": {
+    "en": "Ruined Futuristic Lab"
+  },
+  "painting.bca.ruined_futuristic_lab.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.ruined_futuristic_lab_2.title": {
+    "en": "Ruined Futuristic Lab 2"
+  },
+  "painting.bca.ruined_futuristic_lab_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.salamence_over_pixel_peaks.title": {
+    "en": "Salamence Over Pixel Peaks"
+  },
+  "painting.bca.salamence_over_pixel_peaks.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.salamence_over_pixel_peaks_2.title": {
+    "en": "Salamence Over Pixel Peaks 2"
+  },
+  "painting.bca.salamence_over_pixel_peaks_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.snivy_in_pixel_meadow.title": {
+    "en": "Snivy in Pixel Meadow"
+  },
+  "painting.bca.snivy_in_pixel_meadow.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.snivy_pixel_art.title": {
+    "en": "Snivy Pixel Art"
+  },
+  "painting.bca.snivy_pixel_art.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.torterra_pixel_landscape.title": {
+    "en": "Torterra Pixel Landscape"
+  },
+  "painting.bca.torterra_pixel_landscape.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.torterra_pixel_landscape_2.title": {
+    "en": "Torterra Pixel Landscape 2"
+  },
+  "painting.bca.torterra_pixel_landscape_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.vaporeon_cove_adventure.title": {
+    "en": "Vaporeon Cove Adventure"
+  },
+  "painting.bca.vaporeon_cove_adventure.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.vaporeon_cove_adventure_2.title": {
+    "en": "Vaporeon Cove Adventure 2"
+  },
+  "painting.bca.vaporeon_cove_adventure_2.author": {
+    "en": "IronBoundJam03"
+  },
+  "painting.bca.vaporeon_cove_pixel_art.title": {
+    "en": "Vaporeon Cove Pixel Art"
+  },
+  "painting.bca.vaporeon_cove_pixel_art.author": {
+    "en": "IronBoundJam03"
   },
   "dialogue.bca.npc-example.player-chat.line.1": {
     "en": "Hello!"

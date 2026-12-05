@@ -1,4 +1,10 @@
 {
+  "item.cobbledollars.cobble_merchant_spawn_egg": {
+    "en": "Cobble Merchant Spawn Egg"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool": {
+    "en": "CobbleDollars Omnitool"
+  },
   "item.cobbledollars.cobble_dollars_omnitool.edit_shop": {
     "en": "Edit Shop"
   },
@@ -62,7 +68,13 @@
   "item.cobbledollars.cobble_dollars_omnitool.save_infos_2": {
     "en": " - The file will be created in %s"
   },
+  "key.cobbledollars.scroll": {
+    "en": "Scroll Up/Down"
+  },
   "entity.cobbledollars.cobble_merchant": {
+    "en": "Cobble Merchant"
+  },
+  "entity.minecraft.villager.cobble_merchant": {
     "en": "Cobble Merchant"
   },
   "gui.cobbledollars.shop": {

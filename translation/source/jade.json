@@ -1,0 +1,709 @@
+{
+  "modmenu.nameTranslation.jade": {
+    "en": "Jade"
+  },
+  "modmenu.descriptionTranslation.jade": {
+    "en": "Shows information about what you are looking at.",
+    "mod": "Mostra informações sobre o que você está olhando."
+  },
+  "tooltip.jade.crop_growth": {
+    "en": "Growth: %s",
+    "mod": "Crescimento: %s"
+  },
+  "tooltip.jade.crop_mature": {
+    "en": "Mature",
+    "mod": "Madura"
+  },
+  "tooltip.jade.empty": {
+    "en": "Empty",
+    "mod": "Vazia"
+  },
+  "tooltip.jade.delay": {
+    "en": "Delay: %d",
+    "mod": "Atraso: %d"
+  },
+  "tooltip.jade.mode": {
+    "en": "Mode: %s",
+    "mod": "Modo: %s"
+  },
+  "tooltip.jade.mode_comparator": {
+    "en": "Comparator",
+    "mod": "Comparadora"
+  },
+  "tooltip.jade.mode_subtractor": {
+    "en": "Subtractor",
+    "mod": "Subtrutor"
+  },
+  "tooltip.jade.state": {
+    "en": "State: %s",
+    "mod": "Estado: %s"
+  },
+  "tooltip.jade.state_on": {
+    "en": "On"
+  },
+  "tooltip.jade.state_off": {
+    "en": "Off"
+  },
+  "tooltip.jade.power": {
+    "en": "Power: %d",
+    "mod": "Poder: %d"
+  },
+  "jade.input_signal": {
+    "en": "Input: %d",
+    "mod": "Entrada: %d"
+  },
+  "tooltip.jade.villager_profession": {
+    "en": "Profession: %s",
+    "mod": "Profissão: %s"
+  },
+  "gui.jade.by": {
+    "en": "Made with %s by Snownee",
+    "mod": "Feito com %s por Snownee"
+  },
+  "gui.jade.by.hovered": {
+    "en": "Check out all my works!"
+  },
+  "gui.jade.translated_by": {
+    "en": "English Localization by %s",
+    "mod": "placeholder %s"
+  },
+  "gui.jade.translators": {
+    "en": "Bob, Alice, Charlie",
+    "mod": "FITFC"
+  },
+  "gui.jade.configuration": {
+    "en": "Jade Configuration",
+    "mod": "Configuração do Jade"
+  },
+  "gui.jade.jade_settings": {
+    "en": "Mod Settings",
+    "mod": "Config. do mod"
+  },
+  "gui.jade.plugin_settings": {
+    "en": "Plugin Settings",
+    "mod": "Config. do plug-in"
+  },
+  "gui.jade.save_and_quit": {
+    "en": "Save & Quit",
+    "mod": "Salvar & Sair"
+  },
+  "gui.jade.invalid_value_cant_save": {
+    "en": "Invalid value found. Please correct it before saving."
+  },
+  "gui.jade.forced_plugin_config": {
+    "en": "This option is controlled by the server",
+    "mod": "Esta opção é controlada pelo servidor"
+  },
+  "gui.jade.disabled_by_mods": {
+    "en": "This option is disabled by the following mods:",
+    "mod": "Esta opção é desativada pelos seguintes mods:"
+  },
+  "gui.jade.server_feature": {
+    "en": "This feature requires the server to have Jade installed",
+    "mod": "Este recurso requer que o servidor tenha o Jade instalado"
+  },
+  "gui.jade.search": {
+    "en": "Search",
+    "mod": "Procurar"
+  },
+  "gui.jade.search.hint": {
+    "en": "Search...",
+    "mod": "Procurar..."
+  },
+  "gui.jade.preview": {
+    "en": "Preview",
+    "mod": "Visualização"
+  },
+  "gui.jade.no_results": {
+    "en": "No results :(",
+    "mod": "Sem resultados :("
+  },
+  "key.jade.show_overlay": {
+    "en": "Show Overlay",
+    "mod": "Mostre sobreposição"
+  },
+  "key.jade.toggle_liquid": {
+    "en": "Toggle Fluid",
+    "mod": "Alternar o líquido"
+  },
+  "key.jade.show_details": {
+    "en": "Show Details",
+    "mod": "Mostrar detalhes"
+  },
+  "key.jade.show_details_alternative": {
+    "en": "Show Details (Alternative)",
+    "mod": "Mostrar detalhes (Alternativa)"
+  },
+  "key.jade.show_recipes": {
+    "en": "Show Recipes",
+    "mod": "Mostrar Receitas"
+  },
+  "key.jade.show_uses": {
+    "en": "Show Uses",
+    "mod": "Mostrar usos"
+  },
+  "key.jade.narrate": {
+    "en": "Narrate",
+    "mod": "Narrar"
+  },
+  "narration.jade.health": {
+    "en": "Health: %s",
+    "mod": "Vida: %s"
+  },
+  "narration.jade.armor": {
+    "en": "Armor: %s",
+    "mod": "Armadura: %s"
+  },
+  "narration.jade.bookName": {
+    "en": "Book Name: %s",
+    "mod": "Nome do livro: %s"
+  },
+  "narration.jade.blockpos": {
+    "en": "X%s Y%s Z%s "
+  },
+  "narration.jade.negative": {
+    "en": "negative %s",
+    "mod": "negativa %s"
+  },
+  "narration.jade.distance": {
+    "en": "D%s"
+  },
+  "narration.jade.category": {
+    "en": "%s category",
+    "mod": "%s categoria"
+  },
+  "narration.jade.brewingStand.fuel": {
+    "en": "Fuel: %s"
+  },
+  "narration.jade.clear_content.usage": {
+    "en": "Left click to clear content",
+    "mod": "Clique com o botão esquerdo p/ limpar o conteúdo"
+  },
+  "narration.jade.by": {
+    "en": "Made with Love by Snownee. Press button to check out all my works!"
+  },
+  "narration.jade.adjusting_position": {
+    "en": "Drag to adjust position. Press ESC to exit"
+  },
+  "jade.customNameEntity": {
+    "en": "%s (%s)"
+  },
+  "jade.typeNameEntity": {
+    "en": "%s (%s)"
+  },
+  "entity.minecraft.villager.none": {
+    "en": "Unemployed",
+    "mod": "Desempregado"
+  },
+  "entity.minecraft.villager.nitwit": {
+    "en": "Nitwit",
+    "mod": "Palerma"
+  },
+  "jade.horseStat.jump": {
+    "en": "Jump height: %s",
+    "mod": "Altura do salto: %s"
+  },
+  "jade.horseStat.speed": {
+    "en": "Speed: %s",
+    "mod": "Velocidade: %s"
+  },
+  "jade.potion": {
+    "en": "%s (%s)"
+  },
+  "jade.llamaStrength": {
+    "en": "Strength: %s",
+    "mod": "Força: %s"
+  },
+  "jade.mobgrowth.time": {
+    "en": "Growing time: %s",
+    "mod": "Tempo de crescimento: %s"
+  },
+  "jade.mobbreeding.time": {
+    "en": "Breeding CD: %s",
+    "mod": "CD de reprodução: %s"
+  },
+  "jade.mobduplication.time": {
+    "en": "Duplication CD: %s",
+    "mod": "CD de duplicação: %s"
+  },
+  "jade.tnt.unstable": {
+    "en": "Unstable",
+    "mod": "Instável"
+  },
+  "jade.fraction": {
+    "en": "%d / %d"
+  },
+  "jade.beehive.bees": {
+    "en": "Bees: %s",
+    "mod": "Abelhas: %s"
+  },
+  "jade.beehive.honey": {
+    "en": "Honey: %s",
+    "mod": "Mel: %s"
+  },
+  "jade.instrument.bass": {
+    "en": "Bass",
+    "mod": "Baixo"
+  },
+  "jade.instrument.snare": {
+    "en": "Snare Drum",
+    "mod": "Tambor de Caixa"
+  },
+  "jade.instrument.hat": {
+    "en": "Clicks and Sticks",
+    "mod": "Cliques e Varas"
+  },
+  "jade.instrument.basedrum": {
+    "en": "Bass Drum",
+    "mod": "Bumbo"
+  },
+  "jade.instrument.bell": {
+    "en": "Bells",
+    "mod": "Sinos"
+  },
+  "jade.instrument.flute": {
+    "en": "Flute",
+    "mod": "Flauta"
+  },
+  "jade.instrument.chime": {
+    "en": "Chimes",
+    "mod": "Sinos"
+  },
+  "jade.instrument.guitar": {
+    "en": "Guitar",
+    "mod": "Guitarra"
+  },
+  "jade.instrument.xylophone": {
+    "en": "Xylophone",
+    "mod": "Xilofone"
+  },
+  "jade.instrument.iron_xylophone": {
+    "en": "Vibraphone"
+  },
+  "jade.instrument.cow_bell": {
+    "en": "Cow Bell",
+    "mod": "Sino da Vaca"
+  },
+  "jade.instrument.didgeridoo": {
+    "en": "Didgeridoo"
+  },
+  "jade.instrument.bit": {
+    "en": "Square Wave"
+  },
+  "jade.instrument.banjo": {
+    "en": "Banjo"
+  },
+  "jade.instrument.pling": {
+    "en": "Electric Piano",
+    "mod": "Piano Elétrico"
+  },
+  "jade.instrument.harp": {
+    "en": "Harp",
+    "mod": "Harpa"
+  },
+  "jade.instrument.zombie": {
+    "en": "Zombie",
+    "mod": "Zumbi"
+  },
+  "jade.instrument.skeleton": {
+    "en": "Skeleton",
+    "mod": "Esqueleto"
+  },
+  "jade.instrument.creeper": {
+    "en": "Creeper"
+  },
+  "jade.instrument.dragon": {
+    "en": "Dragon",
+    "mod": "Dragão"
+  },
+  "jade.instrument.wither_skeleton": {
+    "en": "Wither Skeleton",
+    "mod": "Esqueleto Wither"
+  },
+  "jade.instrument.piglin": {
+    "en": "Piglin"
+  },
+  "jade.instrument.custom_head": {
+    "en": "Custom Head",
+    "mod": "Cabeça Personalizada"
+  },
+  "jade.nextEgg": {
+    "en": "Next egg: %s",
+    "mod": "Próximo Ovo: %s"
+  },
+  "jade.nextScute": {
+    "en": "Next scute: %s"
+  },
+  "jade.harvest_tool.unbreakable": {
+    "en": "Unbreakable",
+    "mod": "Inquebrável"
+  },
+  "jade.ench_power": {
+    "en": "Ench Power: %s",
+    "mod": "Poder do Encantamento: %s"
+  },
+  "jade.locked": {
+    "en": "Inventory is locked",
+    "mod": "O inventário está bloqueado"
+  },
+  "jade.loot_not_generated": {
+    "en": "Loot not generated yet"
+  },
+  "jade.fe": {
+    "en": "%s / %s"
+  },
+  "jade.energy.text": {
+    "en": "Energy: %s"
+  },
+  "jade.fluid": {
+    "en": "%s %s"
+  },
+  "jade.fluid.with_capacity": {
+    "en": "%s / %s"
+  },
+  "jade.fluid.empty": {
+    "en": "Empty",
+    "mod": "Vazio"
+  },
+  "jade.fluid.text": {
+    "en": "%s: %s"
+  },
+  "jade.fluid.more_tanks": {
+    "en": "%s more tanks"
+  },
+  "jade.owner": {
+    "en": "Owner: %s",
+    "mod": "Dono: %s"
+  },
+  "jade.seconds": {
+    "en": "{0}s"
+  },
+  "jade.minutes": {
+    "en": "{0}m"
+  },
+  "jade.minutes_seconds": {
+    "en": "{0}m {1}s"
+  },
+  "jade.error": {
+    "en": "<Error occurred, plz report to %s>",
+    "mod": "<Erro do mod %s, informe por favor>"
+  },
+  "jade.blockpos": {
+    "en": "%s %s %s"
+  },
+  "jade.distance1": {
+    "en": " [%s]"
+  },
+  "jade.distance2": {
+    "en": "Distance: %s",
+    "mod": "Distância: %s"
+  },
+  "jade.blockFace": {
+    "en": " (%s)"
+  },
+  "jade.up": {
+    "en": "Up",
+    "mod": "Cima"
+  },
+  "jade.down": {
+    "en": "Down",
+    "mod": "Baixo"
+  },
+  "jade.north": {
+    "en": "North",
+    "mod": "Norte"
+  },
+  "jade.south": {
+    "en": "South",
+    "mod": "Sul"
+  },
+  "jade.east": {
+    "en": "East",
+    "mod": "Leste"
+  },
+  "jade.west": {
+    "en": "West",
+    "mod": "Oeste"
+  },
+  "jade.spawner": {
+    "en": "%s (%s)"
+  },
+  "jade.trial_spawner_cd": {
+    "en": "Cooldown: %s"
+  },
+  "jade.zombieConversion.time": {
+    "en": "Conversion time: %s",
+    "mod": "Tempo p/ conversão: %s"
+  },
+  "jade.waxed": {
+    "en": "Waxed %s"
+  },
+  "jade.access.sign.front": {
+    "en": "Front:"
+  },
+  "jade.access.sign.back": {
+    "en": "Back:"
+  },
+  "jade.access.sign.line1": {
+    "en": "First line: %s"
+  },
+  "jade.access.sign.line2": {
+    "en": "Second line: %s"
+  },
+  "jade.access.sign.line3": {
+    "en": "Third line: %s"
+  },
+  "jade.access.sign.line4": {
+    "en": "Fourth line: %s"
+  },
+  "jade.access.block.door_open": {
+    "en": "%s"
+  },
+  "jade.access.block.door_closed": {
+    "en": "Closed %s"
+  },
+  "jade.access.block.waterlogged": {
+    "en": "Waterlogged %s"
+  },
+  "jade.access.block.lit": {
+    "en": "Lit %s"
+  },
+  "jade.access.block.inverted": {
+    "en": "Inverted %s"
+  },
+  "jade.access.block.eye": {
+    "en": "%s with Eye"
+  },
+  "jade.access.block.ominous": {
+    "en": "Ominous %s"
+  },
+  "jade.access.block.active": {
+    "en": "Active %s"
+  },
+  "jade.access.block.hydrated": {
+    "en": "Hydrated %s"
+  },
+  "jade.access.block.locked": {
+    "en": "Locked %s"
+  },
+  "jade.access.block.extended": {
+    "en": "Extended %s"
+  },
+  "jade.access.block.powered": {
+    "en": "Powered %s"
+  },
+  "jade.access.block.summonable": {
+    "en": "Summonable %s"
+  },
+  "jade.access.block.hatch.1": {
+    "en": "Slightly Cracked %s"
+  },
+  "jade.access.block.hatch.2": {
+    "en": "Cracked %s"
+  },
+  "jade.access.block.amount": {
+    "en": "Amount: %s"
+  },
+  "jade.access.block.level": {
+    "en": "Level: %s"
+  },
+  "jade.access.block.layers": {
+    "en": "Layers: %s"
+  },
+  "jade.access.block.bites": {
+    "en": "Bites: %s"
+  },
+  "jade.access.block.facing": {
+    "en": "Facing: %s"
+  },
+  "jade.access.block.redstone_wire": {
+    "en": "Shape: %s"
+  },
+  "jade.access.block.redstone_wire.dot": {
+    "en": "Shape: Dot"
+  },
+  "jade.access.creeper.powered": {
+    "en": "Charged %s"
+  },
+  "jade.access.zombie_villager.curing": {
+    "en": "Curing %s"
+  },
+  "jade.access.goat.hornless": {
+    "en": "Hornless %s"
+  },
+  "jade.access.wither.powered": {
+    "en": "Powered %s"
+  },
+  "jade.access.entity.sheared": {
+    "en": "Sheared %s"
+  },
+  "jade.access.entity.saddled": {
+    "en": "Saddled %s"
+  },
+  "jade.access.entity.baby": {
+    "en": "Baby %s"
+  },
+  "jade.access.entity.angry": {
+    "en": "Angry %s"
+  },
+  "jade.access.bee.nectar": {
+    "en": "Nectarean %s"
+  },
+  "jade.access.slime.size": {
+    "en": "{1,choice,1#Small|2≤Medium|4≤Large|8≤Huge} {0}"
+  },
+  "jade.access.entity.white": {
+    "en": "White %s"
+  },
+  "jade.access.entity.light_gray": {
+    "en": "Light Gray %s"
+  },
+  "jade.access.entity.gray": {
+    "en": "Gray %s"
+  },
+  "jade.access.entity.black": {
+    "en": "Black %s"
+  },
+  "jade.access.entity.brown": {
+    "en": "Brown %s"
+  },
+  "jade.access.entity.red": {
+    "en": "Red %s"
+  },
+  "jade.access.entity.orange": {
+    "en": "Orange %s"
+  },
+  "jade.access.entity.yellow": {
+    "en": "Yellow %s"
+  },
+  "jade.access.entity.lime": {
+    "en": "Lime %s"
+  },
+  "jade.access.entity.green": {
+    "en": "Green %s"
+  },
+  "jade.access.entity.cyan": {
+    "en": "Cyan %s"
+  },
+  "jade.access.entity.light_blue": {
+    "en": "Light Blue %s"
+  },
+  "jade.access.entity.blue": {
+    "en": "Blue %s"
+  },
+  "jade.access.entity.purple": {
+    "en": "Purple %s"
+  },
+  "jade.access.entity.magenta": {
+    "en": "Magenta %s"
+  },
+  "jade.access.entity.pink": {
+    "en": "Pink %s"
+  },
+  "jade.access.entity.variant": {
+    "en": "Variant: %s"
+  },
+  "jade.access.entity.pose": {
+    "en": "Pose: %s"
+  },
+  "jade.access.entity.pose.2": {
+    "en": "Sleeping"
+  },
+  "jade.access.entity.pose.3": {
+    "en": "Swimming"
+  },
+  "jade.access.entity.pose.5": {
+    "en": "Crouching"
+  },
+  "jade.access.entity.pose.7": {
+    "en": "Dying"
+  },
+  "jade.access.entity.pose.10": {
+    "en": "Sitting"
+  },
+  "jade.access.entity.pose.1000": {
+    "en": "Playing Dead"
+  },
+  "jade.access.entity.pose.1001": {
+    "en": "Rolling Up"
+  },
+  "jade.access.entity.leashed_to": {
+    "en": "Leashed to: %s"
+  },
+  "jade.access.held_item.main": {
+    "en": "Main Hand: %s"
+  },
+  "jade.access.held_item.off": {
+    "en": "Off Hand: %s"
+  },
+  "toast.jade.toggle_hint.1": {
+    "en": "Jade is now closed",
+    "mod": "Jade agora está fechado"
+  },
+  "toast.jade.toggle_hint.2": {
+    "en": "Press %s again to reopen",
+    "mod": "Pressione %s novamente p/ reabrir"
+  },
+  "toast.jade.tts_hint.1": {
+    "en": "Jade's narrator is now open",
+    "mod": "O narrador do Jade agora está aberto"
+  },
+  "toast.jade.tts_hint.2": {
+    "en": "Press %s again to disable",
+    "mod": "Pressione %s novamente p/ desativar"
+  },
+  "toast.jade.please_wait.1": {
+    "en": "Please wait..."
+  },
+  "toast.jade.please_wait.2": {
+    "en": "This may take a few seconds."
+  },
+  "jade.theme.jade.waila": {
+    "en": "Classic",
+    "mod": "Clássico"
+  },
+  "jade.theme.jade.dark": {
+    "en": "Dark",
+    "mod": "Escuro"
+  },
+  "jade.theme.jade.top": {
+    "en": "One Probe"
+  },
+  "jade.theme.jade.create": {
+    "en": "Create"
+  },
+  "jade.collectingItems": {
+    "en": "Collecting items..."
+  },
+  "jade.block_explosion_resistance": {
+    "en": "Explosion resistance: %s"
+  },
+  "jade.block_destroy_time": {
+    "en": "Destroy time: %s"
+  },
+  "jade.block_jump_factor": {
+    "en": "Jump factor: %s"
+  },
+  "jade.block_speed_factor": {
+    "en": "Speed factor: %s"
+  },
+  "jade.block_ignite_odds": {
+    "en": "Ignite odds: %s"
+  },
+  "jade.block_burn_odds": {
+    "en": "Burn odds: %s"
+  },
+  "jade.ignore_list.comment": {
+    "en": "This is an ignore list for the target of Jade. You can add registry ids to the \"values\" list."
+  },
+  "__comment": {
+    "en": "Only for testing:"
+  },
+  "jade.modName.cpp": {
+    "en": "Crafting++"
+  },
+  "mymod.fuel": {
+    "en": "Fuel: %d ticks",
+    "mod": "Combustível: %d ticks"
+  }
+}

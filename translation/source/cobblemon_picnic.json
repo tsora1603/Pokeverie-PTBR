@@ -1,4 +1,85 @@
 {
+  "block.cobblemon_picnic.basic_picnic_table": {
+    "en": "Basic Picnic Table"
+  },
+  "block.cobblemon_picnic.advanced_picnic_table": {
+    "en": "Advanced Picnic Table"
+  },
+  "block.cobblemon_picnic.expert_picnic_table": {
+    "en": "Expert Picnic Table"
+  },
+  "block.cobblemon_picnic.diving_picnic_table": {
+    "en": "Diving Picnic Table"
+  },
+  "block.cobblemon_picnic.hot_picnic_table": {
+    "en": "Hot Picnic Table"
+  },
+  "block.cobblemon_picnic.strange_picnic_table": {
+    "en": "Strange Picnic Table"
+  },
+  "item.cobblemon_picnic.battle_seeker": {
+    "en": "Battle Seeker"
+  },
+  "item.cobblemon_picnic.fetchball": {
+    "en": "Fetchball"
+  },
+  "item.cobblemon_picnic.poke_sponge": {
+    "en": "Poke-sponge"
+  },
+  "block.cobblemon_picnic.oak_dining_bench": {
+    "en": "Oak Dining Bench"
+  },
+  "block.cobblemon_picnic.acacia_dining_bench": {
+    "en": "Acacia Dining Bench"
+  },
+  "block.cobblemon_picnic.bamboo_dining_bench": {
+    "en": "Bamboo Dining Bench"
+  },
+  "block.cobblemon_picnic.birch_dining_bench": {
+    "en": "Birch Dining Bench"
+  },
+  "block.cobblemon_picnic.cherry_dining_bench": {
+    "en": "Cherry Dining Bench"
+  },
+  "block.cobblemon_picnic.crimson_dining_bench": {
+    "en": "Crimson Dining Bench"
+  },
+  "block.cobblemon_picnic.dark_oak_dining_bench": {
+    "en": "Dark Oak Dining Bench"
+  },
+  "block.cobblemon_picnic.jungle_dining_bench": {
+    "en": "Jungle Dining Bench"
+  },
+  "block.cobblemon_picnic.mangrove_dining_bench": {
+    "en": "Mangrove Dining Bench"
+  },
+  "block.cobblemon_picnic.spruce_dining_bench": {
+    "en": "Spruce Dining Bench"
+  },
+  "block.cobblemon_picnic.warped_dining_bench": {
+    "en": "Warped Dining Bench"
+  },
+  "block.cobblemon_picnic.white_picnic_basket": {
+    "en": "White Picnic Basket"
+  },
+  "block.cobblemon_picnic.black_picnic_basket": {
+    "en": "Black Picnic Basket"
+  },
+  "block.cobblemon_picnic.blue_picnic_basket": {
+    "en": "Blue Picnic Basket"
+  },
+  "block.cobblemon_picnic.green_picnic_basket": {
+    "en": "Green Picnic Basket"
+  },
+  "block.cobblemon_picnic.pink_picnic_basket": {
+    "en": "Pink Picnic Basket"
+  },
+  "block.cobblemon_picnic.red_picnic_basket": {
+    "en": "Red Picnic Basket"
+  },
+  "block.cobblemon_picnic.yellow_picnic_basket": {
+    "en": "Yellow Picnic Basket"
+  },
   "container.cobblemon_picnic.basic_picnic_table": {
     "en": "Basic Picnic Table"
   },
@@ -17,8 +98,14 @@
   "container.cobblemon_picnic.strange_picnic_table": {
     "en": "Strange Picnic Table"
   },
+  "itemGroup.cobblemon_picnic.general": {
+    "en": "Cobblemon Picnic"
+  },
   "category.cobblemon_picnic": {
     "en": "Cobblemon Picnic"
+  },
+  "key.cobblemon_picnic.recall_party": {
+    "en": "Recall Party (Picnic)"
   },
   "gui.cobblemon_picnic.count": {
     "en": "Pokémon per reroll"
@@ -37,6 +124,9 @@
   },
   "gui.cobblemon_picnic.fuel_free": {
     "en": "Free"
+  },
+  "effect.cobblemon_picnic.shiny_aura": {
+    "en": "Shiny Aura"
   },
   "hud.cobblemon_picnic.shiny_aura": {
     "en": "Shiny Aura ✦ %s odds"
@@ -166,6 +256,543 @@
   },
   "message.cobblemon_picnic.slimeball_no_table": {
     "en": "You need an Advanced picnic table nearby to play — a Basic one won't do."
+  },
+  "block.cobblemon_picnic.acacia_white_table": {
+    "en": "Acacia White Table"
+  },
+  "block.cobblemon_picnic.acacia_orange_table": {
+    "en": "Acacia Orange Table"
+  },
+  "block.cobblemon_picnic.acacia_magenta_table": {
+    "en": "Acacia Magenta Table"
+  },
+  "block.cobblemon_picnic.acacia_light_blue_table": {
+    "en": "Acacia Light Blue Table"
+  },
+  "block.cobblemon_picnic.acacia_yellow_table": {
+    "en": "Acacia Yellow Table"
+  },
+  "block.cobblemon_picnic.acacia_lime_table": {
+    "en": "Acacia Lime Table"
+  },
+  "block.cobblemon_picnic.acacia_pink_table": {
+    "en": "Acacia Pink Table"
+  },
+  "block.cobblemon_picnic.acacia_gray_table": {
+    "en": "Acacia Gray Table"
+  },
+  "block.cobblemon_picnic.acacia_light_gray_table": {
+    "en": "Acacia Light Gray Table"
+  },
+  "block.cobblemon_picnic.acacia_cyan_table": {
+    "en": "Acacia Cyan Table"
+  },
+  "block.cobblemon_picnic.acacia_purple_table": {
+    "en": "Acacia Purple Table"
+  },
+  "block.cobblemon_picnic.acacia_blue_table": {
+    "en": "Acacia Blue Table"
+  },
+  "block.cobblemon_picnic.acacia_brown_table": {
+    "en": "Acacia Brown Table"
+  },
+  "block.cobblemon_picnic.acacia_green_table": {
+    "en": "Acacia Green Table"
+  },
+  "block.cobblemon_picnic.acacia_red_table": {
+    "en": "Acacia Red Table"
+  },
+  "block.cobblemon_picnic.acacia_black_table": {
+    "en": "Acacia Black Table"
+  },
+  "block.cobblemon_picnic.bamboo_white_table": {
+    "en": "Bamboo White Table"
+  },
+  "block.cobblemon_picnic.bamboo_orange_table": {
+    "en": "Bamboo Orange Table"
+  },
+  "block.cobblemon_picnic.bamboo_magenta_table": {
+    "en": "Bamboo Magenta Table"
+  },
+  "block.cobblemon_picnic.bamboo_light_blue_table": {
+    "en": "Bamboo Light Blue Table"
+  },
+  "block.cobblemon_picnic.bamboo_yellow_table": {
+    "en": "Bamboo Yellow Table"
+  },
+  "block.cobblemon_picnic.bamboo_lime_table": {
+    "en": "Bamboo Lime Table"
+  },
+  "block.cobblemon_picnic.bamboo_pink_table": {
+    "en": "Bamboo Pink Table"
+  },
+  "block.cobblemon_picnic.bamboo_gray_table": {
+    "en": "Bamboo Gray Table"
+  },
+  "block.cobblemon_picnic.bamboo_light_gray_table": {
+    "en": "Bamboo Light Gray Table"
+  },
+  "block.cobblemon_picnic.bamboo_cyan_table": {
+    "en": "Bamboo Cyan Table"
+  },
+  "block.cobblemon_picnic.bamboo_purple_table": {
+    "en": "Bamboo Purple Table"
+  },
+  "block.cobblemon_picnic.bamboo_blue_table": {
+    "en": "Bamboo Blue Table"
+  },
+  "block.cobblemon_picnic.bamboo_brown_table": {
+    "en": "Bamboo Brown Table"
+  },
+  "block.cobblemon_picnic.bamboo_green_table": {
+    "en": "Bamboo Green Table"
+  },
+  "block.cobblemon_picnic.bamboo_red_table": {
+    "en": "Bamboo Red Table"
+  },
+  "block.cobblemon_picnic.bamboo_black_table": {
+    "en": "Bamboo Black Table"
+  },
+  "block.cobblemon_picnic.birch_white_table": {
+    "en": "Birch White Table"
+  },
+  "block.cobblemon_picnic.birch_orange_table": {
+    "en": "Birch Orange Table"
+  },
+  "block.cobblemon_picnic.birch_magenta_table": {
+    "en": "Birch Magenta Table"
+  },
+  "block.cobblemon_picnic.birch_light_blue_table": {
+    "en": "Birch Light Blue Table"
+  },
+  "block.cobblemon_picnic.birch_yellow_table": {
+    "en": "Birch Yellow Table"
+  },
+  "block.cobblemon_picnic.birch_lime_table": {
+    "en": "Birch Lime Table"
+  },
+  "block.cobblemon_picnic.birch_pink_table": {
+    "en": "Birch Pink Table"
+  },
+  "block.cobblemon_picnic.birch_gray_table": {
+    "en": "Birch Gray Table"
+  },
+  "block.cobblemon_picnic.birch_light_gray_table": {
+    "en": "Birch Light Gray Table"
+  },
+  "block.cobblemon_picnic.birch_cyan_table": {
+    "en": "Birch Cyan Table"
+  },
+  "block.cobblemon_picnic.birch_purple_table": {
+    "en": "Birch Purple Table"
+  },
+  "block.cobblemon_picnic.birch_blue_table": {
+    "en": "Birch Blue Table"
+  },
+  "block.cobblemon_picnic.birch_brown_table": {
+    "en": "Birch Brown Table"
+  },
+  "block.cobblemon_picnic.birch_green_table": {
+    "en": "Birch Green Table"
+  },
+  "block.cobblemon_picnic.birch_red_table": {
+    "en": "Birch Red Table"
+  },
+  "block.cobblemon_picnic.birch_black_table": {
+    "en": "Birch Black Table"
+  },
+  "block.cobblemon_picnic.cherry_white_table": {
+    "en": "Cherry White Table"
+  },
+  "block.cobblemon_picnic.cherry_orange_table": {
+    "en": "Cherry Orange Table"
+  },
+  "block.cobblemon_picnic.cherry_magenta_table": {
+    "en": "Cherry Magenta Table"
+  },
+  "block.cobblemon_picnic.cherry_light_blue_table": {
+    "en": "Cherry Light Blue Table"
+  },
+  "block.cobblemon_picnic.cherry_yellow_table": {
+    "en": "Cherry Yellow Table"
+  },
+  "block.cobblemon_picnic.cherry_lime_table": {
+    "en": "Cherry Lime Table"
+  },
+  "block.cobblemon_picnic.cherry_pink_table": {
+    "en": "Cherry Pink Table"
+  },
+  "block.cobblemon_picnic.cherry_gray_table": {
+    "en": "Cherry Gray Table"
+  },
+  "block.cobblemon_picnic.cherry_light_gray_table": {
+    "en": "Cherry Light Gray Table"
+  },
+  "block.cobblemon_picnic.cherry_cyan_table": {
+    "en": "Cherry Cyan Table"
+  },
+  "block.cobblemon_picnic.cherry_purple_table": {
+    "en": "Cherry Purple Table"
+  },
+  "block.cobblemon_picnic.cherry_blue_table": {
+    "en": "Cherry Blue Table"
+  },
+  "block.cobblemon_picnic.cherry_brown_table": {
+    "en": "Cherry Brown Table"
+  },
+  "block.cobblemon_picnic.cherry_green_table": {
+    "en": "Cherry Green Table"
+  },
+  "block.cobblemon_picnic.cherry_red_table": {
+    "en": "Cherry Red Table"
+  },
+  "block.cobblemon_picnic.cherry_black_table": {
+    "en": "Cherry Black Table"
+  },
+  "block.cobblemon_picnic.crimson_white_table": {
+    "en": "Crimson White Table"
+  },
+  "block.cobblemon_picnic.crimson_orange_table": {
+    "en": "Crimson Orange Table"
+  },
+  "block.cobblemon_picnic.crimson_magenta_table": {
+    "en": "Crimson Magenta Table"
+  },
+  "block.cobblemon_picnic.crimson_light_blue_table": {
+    "en": "Crimson Light Blue Table"
+  },
+  "block.cobblemon_picnic.crimson_yellow_table": {
+    "en": "Crimson Yellow Table"
+  },
+  "block.cobblemon_picnic.crimson_lime_table": {
+    "en": "Crimson Lime Table"
+  },
+  "block.cobblemon_picnic.crimson_pink_table": {
+    "en": "Crimson Pink Table"
+  },
+  "block.cobblemon_picnic.crimson_gray_table": {
+    "en": "Crimson Gray Table"
+  },
+  "block.cobblemon_picnic.crimson_light_gray_table": {
+    "en": "Crimson Light Gray Table"
+  },
+  "block.cobblemon_picnic.crimson_cyan_table": {
+    "en": "Crimson Cyan Table"
+  },
+  "block.cobblemon_picnic.crimson_purple_table": {
+    "en": "Crimson Purple Table"
+  },
+  "block.cobblemon_picnic.crimson_blue_table": {
+    "en": "Crimson Blue Table"
+  },
+  "block.cobblemon_picnic.crimson_brown_table": {
+    "en": "Crimson Brown Table"
+  },
+  "block.cobblemon_picnic.crimson_green_table": {
+    "en": "Crimson Green Table"
+  },
+  "block.cobblemon_picnic.crimson_red_table": {
+    "en": "Crimson Red Table"
+  },
+  "block.cobblemon_picnic.crimson_black_table": {
+    "en": "Crimson Black Table"
+  },
+  "block.cobblemon_picnic.dark_oak_white_table": {
+    "en": "Dark Oak White Table"
+  },
+  "block.cobblemon_picnic.dark_oak_orange_table": {
+    "en": "Dark Oak Orange Table"
+  },
+  "block.cobblemon_picnic.dark_oak_magenta_table": {
+    "en": "Dark Oak Magenta Table"
+  },
+  "block.cobblemon_picnic.dark_oak_light_blue_table": {
+    "en": "Dark Oak Light Blue Table"
+  },
+  "block.cobblemon_picnic.dark_oak_yellow_table": {
+    "en": "Dark Oak Yellow Table"
+  },
+  "block.cobblemon_picnic.dark_oak_lime_table": {
+    "en": "Dark Oak Lime Table"
+  },
+  "block.cobblemon_picnic.dark_oak_pink_table": {
+    "en": "Dark Oak Pink Table"
+  },
+  "block.cobblemon_picnic.dark_oak_gray_table": {
+    "en": "Dark Oak Gray Table"
+  },
+  "block.cobblemon_picnic.dark_oak_light_gray_table": {
+    "en": "Dark Oak Light Gray Table"
+  },
+  "block.cobblemon_picnic.dark_oak_cyan_table": {
+    "en": "Dark Oak Cyan Table"
+  },
+  "block.cobblemon_picnic.dark_oak_purple_table": {
+    "en": "Dark Oak Purple Table"
+  },
+  "block.cobblemon_picnic.dark_oak_blue_table": {
+    "en": "Dark Oak Blue Table"
+  },
+  "block.cobblemon_picnic.dark_oak_brown_table": {
+    "en": "Dark Oak Brown Table"
+  },
+  "block.cobblemon_picnic.dark_oak_green_table": {
+    "en": "Dark Oak Green Table"
+  },
+  "block.cobblemon_picnic.dark_oak_red_table": {
+    "en": "Dark Oak Red Table"
+  },
+  "block.cobblemon_picnic.dark_oak_black_table": {
+    "en": "Dark Oak Black Table"
+  },
+  "block.cobblemon_picnic.jungle_white_table": {
+    "en": "Jungle White Table"
+  },
+  "block.cobblemon_picnic.jungle_orange_table": {
+    "en": "Jungle Orange Table"
+  },
+  "block.cobblemon_picnic.jungle_magenta_table": {
+    "en": "Jungle Magenta Table"
+  },
+  "block.cobblemon_picnic.jungle_light_blue_table": {
+    "en": "Jungle Light Blue Table"
+  },
+  "block.cobblemon_picnic.jungle_yellow_table": {
+    "en": "Jungle Yellow Table"
+  },
+  "block.cobblemon_picnic.jungle_lime_table": {
+    "en": "Jungle Lime Table"
+  },
+  "block.cobblemon_picnic.jungle_pink_table": {
+    "en": "Jungle Pink Table"
+  },
+  "block.cobblemon_picnic.jungle_gray_table": {
+    "en": "Jungle Gray Table"
+  },
+  "block.cobblemon_picnic.jungle_light_gray_table": {
+    "en": "Jungle Light Gray Table"
+  },
+  "block.cobblemon_picnic.jungle_cyan_table": {
+    "en": "Jungle Cyan Table"
+  },
+  "block.cobblemon_picnic.jungle_purple_table": {
+    "en": "Jungle Purple Table"
+  },
+  "block.cobblemon_picnic.jungle_blue_table": {
+    "en": "Jungle Blue Table"
+  },
+  "block.cobblemon_picnic.jungle_brown_table": {
+    "en": "Jungle Brown Table"
+  },
+  "block.cobblemon_picnic.jungle_green_table": {
+    "en": "Jungle Green Table"
+  },
+  "block.cobblemon_picnic.jungle_red_table": {
+    "en": "Jungle Red Table"
+  },
+  "block.cobblemon_picnic.jungle_black_table": {
+    "en": "Jungle Black Table"
+  },
+  "block.cobblemon_picnic.mangrove_white_table": {
+    "en": "Mangrove White Table"
+  },
+  "block.cobblemon_picnic.mangrove_orange_table": {
+    "en": "Mangrove Orange Table"
+  },
+  "block.cobblemon_picnic.mangrove_magenta_table": {
+    "en": "Mangrove Magenta Table"
+  },
+  "block.cobblemon_picnic.mangrove_light_blue_table": {
+    "en": "Mangrove Light Blue Table"
+  },
+  "block.cobblemon_picnic.mangrove_yellow_table": {
+    "en": "Mangrove Yellow Table"
+  },
+  "block.cobblemon_picnic.mangrove_lime_table": {
+    "en": "Mangrove Lime Table"
+  },
+  "block.cobblemon_picnic.mangrove_pink_table": {
+    "en": "Mangrove Pink Table"
+  },
+  "block.cobblemon_picnic.mangrove_gray_table": {
+    "en": "Mangrove Gray Table"
+  },
+  "block.cobblemon_picnic.mangrove_light_gray_table": {
+    "en": "Mangrove Light Gray Table"
+  },
+  "block.cobblemon_picnic.mangrove_cyan_table": {
+    "en": "Mangrove Cyan Table"
+  },
+  "block.cobblemon_picnic.mangrove_purple_table": {
+    "en": "Mangrove Purple Table"
+  },
+  "block.cobblemon_picnic.mangrove_blue_table": {
+    "en": "Mangrove Blue Table"
+  },
+  "block.cobblemon_picnic.mangrove_brown_table": {
+    "en": "Mangrove Brown Table"
+  },
+  "block.cobblemon_picnic.mangrove_green_table": {
+    "en": "Mangrove Green Table"
+  },
+  "block.cobblemon_picnic.mangrove_red_table": {
+    "en": "Mangrove Red Table"
+  },
+  "block.cobblemon_picnic.mangrove_black_table": {
+    "en": "Mangrove Black Table"
+  },
+  "block.cobblemon_picnic.white_table": {
+    "en": "White Table"
+  },
+  "block.cobblemon_picnic.orange_table": {
+    "en": "Orange Table"
+  },
+  "block.cobblemon_picnic.magenta_table": {
+    "en": "Magenta Table"
+  },
+  "block.cobblemon_picnic.light_blue_table": {
+    "en": "Light Blue Table"
+  },
+  "block.cobblemon_picnic.yellow_table": {
+    "en": "Yellow Table"
+  },
+  "block.cobblemon_picnic.lime_table": {
+    "en": "Lime Table"
+  },
+  "block.cobblemon_picnic.pink_table": {
+    "en": "Pink Table"
+  },
+  "block.cobblemon_picnic.gray_table": {
+    "en": "Gray Table"
+  },
+  "block.cobblemon_picnic.light_gray_table": {
+    "en": "Light Gray Table"
+  },
+  "block.cobblemon_picnic.cyan_table": {
+    "en": "Cyan Table"
+  },
+  "block.cobblemon_picnic.purple_table": {
+    "en": "Purple Table"
+  },
+  "block.cobblemon_picnic.blue_table": {
+    "en": "Blue Table"
+  },
+  "block.cobblemon_picnic.brown_table": {
+    "en": "Brown Table"
+  },
+  "block.cobblemon_picnic.green_table": {
+    "en": "Green Table"
+  },
+  "block.cobblemon_picnic.red_table": {
+    "en": "Red Table"
+  },
+  "block.cobblemon_picnic.black_table": {
+    "en": "Black Table"
+  },
+  "block.cobblemon_picnic.spruce_white_table": {
+    "en": "Spruce White Table"
+  },
+  "block.cobblemon_picnic.spruce_orange_table": {
+    "en": "Spruce Orange Table"
+  },
+  "block.cobblemon_picnic.spruce_magenta_table": {
+    "en": "Spruce Magenta Table"
+  },
+  "block.cobblemon_picnic.spruce_light_blue_table": {
+    "en": "Spruce Light Blue Table"
+  },
+  "block.cobblemon_picnic.spruce_yellow_table": {
+    "en": "Spruce Yellow Table"
+  },
+  "block.cobblemon_picnic.spruce_lime_table": {
+    "en": "Spruce Lime Table"
+  },
+  "block.cobblemon_picnic.spruce_pink_table": {
+    "en": "Spruce Pink Table"
+  },
+  "block.cobblemon_picnic.spruce_gray_table": {
+    "en": "Spruce Gray Table"
+  },
+  "block.cobblemon_picnic.spruce_light_gray_table": {
+    "en": "Spruce Light Gray Table"
+  },
+  "block.cobblemon_picnic.spruce_cyan_table": {
+    "en": "Spruce Cyan Table"
+  },
+  "block.cobblemon_picnic.spruce_purple_table": {
+    "en": "Spruce Purple Table"
+  },
+  "block.cobblemon_picnic.spruce_blue_table": {
+    "en": "Spruce Blue Table"
+  },
+  "block.cobblemon_picnic.spruce_brown_table": {
+    "en": "Spruce Brown Table"
+  },
+  "block.cobblemon_picnic.spruce_green_table": {
+    "en": "Spruce Green Table"
+  },
+  "block.cobblemon_picnic.spruce_red_table": {
+    "en": "Spruce Red Table"
+  },
+  "block.cobblemon_picnic.spruce_black_table": {
+    "en": "Spruce Black Table"
+  },
+  "block.cobblemon_picnic.warped_white_table": {
+    "en": "Warped White Table"
+  },
+  "block.cobblemon_picnic.warped_orange_table": {
+    "en": "Warped Orange Table"
+  },
+  "block.cobblemon_picnic.warped_magenta_table": {
+    "en": "Warped Magenta Table"
+  },
+  "block.cobblemon_picnic.warped_light_blue_table": {
+    "en": "Warped Light Blue Table"
+  },
+  "block.cobblemon_picnic.warped_yellow_table": {
+    "en": "Warped Yellow Table"
+  },
+  "block.cobblemon_picnic.warped_lime_table": {
+    "en": "Warped Lime Table"
+  },
+  "block.cobblemon_picnic.warped_pink_table": {
+    "en": "Warped Pink Table"
+  },
+  "block.cobblemon_picnic.warped_gray_table": {
+    "en": "Warped Gray Table"
+  },
+  "block.cobblemon_picnic.warped_light_gray_table": {
+    "en": "Warped Light Gray Table"
+  },
+  "block.cobblemon_picnic.warped_cyan_table": {
+    "en": "Warped Cyan Table"
+  },
+  "block.cobblemon_picnic.warped_purple_table": {
+    "en": "Warped Purple Table"
+  },
+  "block.cobblemon_picnic.warped_blue_table": {
+    "en": "Warped Blue Table"
+  },
+  "block.cobblemon_picnic.warped_brown_table": {
+    "en": "Warped Brown Table"
+  },
+  "block.cobblemon_picnic.warped_green_table": {
+    "en": "Warped Green Table"
+  },
+  "block.cobblemon_picnic.warped_red_table": {
+    "en": "Warped Red Table"
+  },
+  "block.cobblemon_picnic.warped_black_table": {
+    "en": "Warped Black Table"
+  },
+  "item.cobblemon_picnic.diving_basket": {
+    "en": "Water Basket"
+  },
+  "item.cobblemon_picnic.hot_basket": {
+    "en": "Fire Basket"
+  },
+  "item.cobblemon_picnic.strange_basket": {
+    "en": "Strange Basket"
   },
   "gui.cobblemon_picnic.basket_hint": {
     "en": "Basket: water, fire or strange make an Expert table at home underwater, in the Nether or in the End; Alpha brings alphas; Combat (Expert) brings trainers"

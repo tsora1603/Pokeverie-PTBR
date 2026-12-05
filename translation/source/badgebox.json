@@ -2,6 +2,69 @@
   "gui.badgebox.badge_box_gui.label": {
     "en": "League Badges"
   },
+  "item.badgebox.badgesbox": {
+    "en": "Badge Box"
+  },
+  "item.badgebox.badgesbox_ribbon": {
+    "en": "Badge Box"
+  },
+  "item.badgebox.fairy_badge": {
+    "en": "Aether Badge"
+  },
+  "item.badgebox.ghost_badge": {
+    "en": "Soul Badge"
+  },
+  "item.badgebox.grass_badge": {
+    "en": "Botanical Badge"
+  },
+  "item.badgebox.ice_badge": {
+    "en": "Hoarfrost Badge"
+  },
+  "item.badgebox.mountain_badge": {
+    "en": "Ridge Badge"
+  },
+  "item.badgebox.poison_badge": {
+    "en": "Pestilence Badge"
+  },
+  "item.badgebox.steel_badge": {
+    "en": "Engrenage Badge"
+  },
+  "item.badgebox.thunder_badge": {
+    "en": "Surge Badge"
+  },
+  "item.badgebox.wave_badge": {
+    "en": "Torrent Badge"
+  },
+  "item.badgebox.wyvern_badge": {
+    "en": "Wyvern Badge"
+  },
+  "item.badgebox.bug_badge": {
+    "en": "Beetle Badge"
+  },
+  "item.badgebox.dark_badge": {
+    "en": "Sinester Badge"
+  },
+  "item.badgebox.fighting_badge": {
+    "en": "Brawl Badge"
+  },
+  "item.badgebox.fire_badge": {
+    "en": "Ember Badge"
+  },
+  "item.badgebox.flying_badge": {
+    "en": "Zephyr Badge"
+  },
+  "item.badgebox.normal_badge": {
+    "en": "Balance Badge"
+  },
+  "item.badgebox.psychic_badge": {
+    "en": "Astral Badge"
+  },
+  "item.badgebox.rock_badge": {
+    "en": "Monolith Badge"
+  },
+  "item.badgebox.master_ribbon": {
+    "en": "Master Ribbon"
+  },
   "item_group.badgebox.badge_box_tab": {
     "en": "Badges"
   },
