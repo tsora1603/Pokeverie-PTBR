@@ -105,7 +105,7 @@
   "message.legendarymonuments.app_already_unlocked": "§e✓ O app %s já está desbloqueado.",
   "item.legendarymonuments.sacred_ash.heal_success": "Seus Pokémon foram totalmente recuperados!",
   "item.legendarymonuments.sacred_ash.no_effect": "Seus Pokémon já estão com HP e PP no máximo!",
-  "item.legendarymonuments.sacred_ash.drop": "Você recolheu as cinzas do Pokémon e recebeu uma bolsa de Sacred Ash",
+  "item.legendarymonuments.sacred_ash.drop": "Você coletou as cinzas do Pokémon e recebeu uma bolsa de Sacred Ash",
   "item.legendarymonuments.sacred_ash.tooltip": "Obtido ao derrotar Pokémon com Ho-Oh na equipe. Recupera o HP e o PP de toda a equipe. Só pode ser usado fora de batalha",
   "message.legendarymonuments.system_upgrades.missing_items": "Você precisa ter os itens exigidos no inventário.",
   "message.legendarymonuments.enter_hall_of_origin": "Uma melodia suave leva você ao Hall of Origin...",

@@ -9,7 +9,7 @@
   "tooltip.structure_rewind_watch.inhibitor_range": "Blocos Estrutura Rebobinar Assista ao uso dentro de %s blocos (incluindo proprietário e operadores).",
   "tooltip.structure_rewind_watch.inhibitor_default": "Blocos de observação usar nas proximidades. Raio padrão: 100 blocos; servidor configurável.",
   "tooltip.structure_rewind_watch.inhibitor_owner": "Apenas o placer ou um operador (nível 2+) pode quebrar este bloco.",
-  "tooltip.structure_rewind_watch.inhibitor_tick": "Activo durante a marcação; verifica a cada segundo. À prova de explosão e imóvel por pistões.",
+  "tooltip.structure_rewind_watch.inhibitor_tick": "Ativo enquanto marca o tempo; verifica a cada segundo. À prova de explosões e imóvel por pistões.",
   "message.structure_rewind_watch.inhibited": "Um Inibidor Rewind nas proximidades impede que o relógio rewinding tempo.",
   "message.structure_rewind_watch.inhibitor_owner_only": "Somente o placer ou um operador de servidor pode quebrar este inibidor."
 }

@@ -16,7 +16,7 @@
   "item.fightorflight.pokestaff.command.clear_cmd": "Limpar Todos os Comandos",
   "item.fightorflight.pokestaff.move": "[ %s ] golpe seleccionado: %s",
   "item.fightorflight.pokestaff.move.failed.choice_item": "[ %s ] O item atual apenas permite o uso de um único golpe.",
-  "item.fightorflight.pokestaff.move.failed.busy": "[ %s ] está a usar um golpe. Não podes mudar a jogada dele agora.",
+  "item.fightorflight.pokestaff.move.failed.busy": "[ %s ] está usando um golpe. Você não pode trocar o golpe dele agora.",
   "item.fightorflight.pokestaff.command": "%s Comando seleccionado: %s",
   "item.fightorflight.oran_lucky_egg.tooltip": "Aumenta a quantidade de experiência adquirida pelo detentor após derrotar sem uma batalha. O montante é igual ao Lucky Egg",
   "fightorflight.behaviour.fights_range.name": "Attack de alcance (FOF)",
