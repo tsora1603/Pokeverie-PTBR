@@ -248,6 +248,11 @@
       "include": [
         "^virtualloot\\.msg\\."
       ]
+    },
+    "travelerstitles": {
+      "exclude": [
+        "^(?!travelerstitles\\.(minecraft|commands)\\.)"
+      ]
     }
   },
   "lang_namespace": {

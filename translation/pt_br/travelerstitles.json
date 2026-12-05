@@ -1,0 +1,9 @@
+{
+  "travelerstitles.commands.biometitle.invalid": "\"%s\" não parece ser um bioma válido",
+  "travelerstitles.commands.biometitle.notfound": "Nenhum título encontrado para o bioma \"%s\"",
+  "travelerstitles.minecraft.overworld.color": "ffffff",
+  "travelerstitles.minecraft.overworld": "Superfície",
+  "travelerstitles.minecraft.the_nether": "O Nether",
+  "travelerstitles.minecraft.the_end.color": "4f219e",
+  "travelerstitles.minecraft.the_end": "O End"
+}
