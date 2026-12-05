@@ -20,15 +20,15 @@ O guia mostra a tecla que você configurou. Para trocá-la, procure nos controle
 
 ### Dimensão pessoal
 <!-- guide: personal_dimension | soulhome:soulkey -->
-> Use a Soul Key para entrar e sair do seu espaço exclusivo e conheça as regras básicas da dimensão pessoal.
+> Use a Chave da Alma para entrar e sair do seu espaço exclusivo e conheça as regras básicas da dimensão pessoal.
 
 #### 1. Entrar e sair
-Depois de concluir a missão secundária “Dimensão pessoal” da Associação de Treinadores, use a Soul Key para entrar e sair da sua dimensão pessoal. A Soul Key guarda o lugar onde você estava antes de entrar e leva você de volta para lá quando você sai.
+Depois de concluir a missão secundária “Dimensão pessoal” da Associação de Treinadores, use a Chave da Alma para entrar e sair da sua dimensão pessoal. A Chave da Alma guarda o lugar onde você estava antes de entrar e leva você de volta para lá quando você sai.
 
 #### 2. Restrições
-Cada jogador tem sua própria dimensão pessoal. Enquanto a missão não for concluída, a Soul Key não teleporta. Siga as instruções da missão para receber os benefícios de membro da Associação.
+Cada jogador tem sua própria dimensão pessoal. Enquanto a missão não for concluída, a Chave da Alma não teleporta. Siga as instruções da missão para receber os benefícios de membro da Associação.
 
-Para mais regras e detalhes sobre a estrutura da dimensão, abra o livro-guia do SoulHome e consulte o verbete “Personal Soul Key”.
+Para mais regras e detalhes sobre a estrutura da dimensão, abra o livro-guia do SoulHome e consulte o verbete “Personal Chave da Alma”.
 
 ### Sinal de socorro
 <!-- guide: rescue_signal | minecraft:firework_rocket -->
@@ -44,21 +44,21 @@ O texto do sinal pode ser configurado no Fast TPA.
 
 ### Restaurar estruturas
 <!-- guide: structure_refresh | structure_rewind_watch:structure_rewind_watch -->
-> Use o Structure Rewind Watch para restaurar construções antigas e o Rewind Inhibitor para proteger a área ao redor.
+> Use o Relógio de Retrocesso de Estruturas para restaurar construções antigas e o Inibidor de Retrocesso para proteger a área ao redor.
 
-#### 1. Structure Rewind Watch
-Os benefícios de inscrição da Associação de Treinadores incluem um Structure Rewind Watch e um Rewind Inhibitor.
+#### 1. Relógio de Retrocesso de Estruturas
+Os benefícios de inscrição da Associação de Treinadores incluem um Relógio de Retrocesso de Estruturas e um Inibidor de Retrocesso.
 
-Perto de uma estrutura que permita restauração, segure o Structure Rewind Watch e pressione {{key:key.use|Right Button}} para que ela volte ao estado original. Quando a restauração terminar, você e outros treinadores podem explorar a construção de novo.
+Perto de uma estrutura que permita restauração, segure o Relógio de Retrocesso de Estruturas e pressione {{key:key.use|Right Button}} para que ela volte ao estado original. Quando a restauração terminar, você e outros treinadores podem explorar a construção de novo.
 
 O relógio só restaura as estruturas permitidas pelo mod e avisa quando não há nenhuma por perto. A restauração redefine a estrutura inteira, então retire antes os itens valiosos que tiver guardado nela.
 
-#### 2. Rewind Inhibitor
-Com um Rewind Inhibitor colocado, ninguém por perto consegue usar o Structure Rewind Watch, nem quem o colocou nem a administração. O raio padrão é de 100 blocos, mas o valor real depende da configuração do servidor.
+#### 2. Inibidor de Retrocesso
+Com um Inibidor de Retrocesso colocado, ninguém por perto consegue usar o Relógio de Retrocesso de Estruturas, nem quem o colocou nem a administração. O raio padrão é de 100 blocos, mas o valor real depende da configuração do servidor.
 
 Ele só funciona enquanto o chunk onde está estiver carregado e verifica a área uma vez por segundo. Só quem o colocou ou a administração do servidor pode quebrá-lo. Ele resiste a explosões e não pode ser empurrado por Pistons.
 
-Ao viajar com outros treinadores, use o relógio para explorar ruínas de novo. Onde as construções precisarem ser preservadas, coloque um Rewind Inhibitor para que ninguém por perto as restaure.
+Ao viajar com outros treinadores, use o relógio para explorar ruínas de novo. Onde as construções precisarem ser preservadas, coloque um Inibidor de Retrocesso para que ninguém por perto as restaure.
 
 ### Primeiros passos como treinador
 <!-- guide: trainer_basics | cobblemon:poke_ball -->
@@ -204,7 +204,7 @@ A Cápsula de Habilidade troca entre as habilidades comuns disponíveis, e o Ade
 > Aprenda a recuperar PV e PP, curar problemas de status e reanimar Pokémon.
 
 #### 1. Escolher o item certo
-Potions e itens parecidos recuperam o PV de Pokémon que ainda podem batalhar. Itens como Antidote e Antiqueimadura curam o problema de status correspondente. Revive e Max Revive só funcionam em Pokémon nocauteados. Itens de PP restauram os usos dos golpes.
+Potions e itens parecidos recuperam o PV de Pokémon que ainda podem batalhar. Itens como Antídoto e Antiqueimadura curam o problema de status correspondente. Revive e Max Revive só funcionam em Pokémon nocauteados. Itens de PP restauram os usos dos golpes.
 
 Envie seu Pokémon e interaja com ele segurando o item. Em batalha, o uso de itens também depende da dificuldade e das regras dos locais oficiais de desafio. Se não for possível usar, confira o aviso na tela.
 
@@ -246,12 +246,12 @@ O Cartão SD do Explorer's Compass custa 2.500 CobbleDollars. Depois de instalad
 
 Algumas missões informam o ID da estrutura. Digitar o ID exato costuma ser mais confiável do que procurar a construção pela aparência.
 
-#### 3. Waystones
-O Cartão SD de Waystones custa 2.500 CobbleDollars. Depois de instalado, você pode usar pelo smartphone as Waystones que já liberou.
+#### 3. Obeliscos
+O Cartão SD de Obeliscos custa 2.500 CobbleDollars. Depois de instalado, você pode usar pelo smartphone os Obeliscos que já liberou.
 
-Os destinos, o tempo de recarga e as regras de viagem entre dimensões seguem o sistema das Waystones.
+Os destinos, o tempo de recarga e as regras de viagem entre dimensões seguem o sistema dos Obeliscos.
 
-Depois de vencer o Ginásio do tipo Pedra, a história principal dá a você o Cartão SD de Waystones. Peça ao atendente da loja de celulares da Cidade de Lapilaz para instalá-lo.
+Depois de vencer o Ginásio do tipo Pedra, a história principal dá a você o Cartão SD de Obeliscos. Peça ao atendente da loja de celulares da Cidade de Lapilaz para instalá-lo.
 
 #### 4. Cura
 O Cartão SD de Cura custa 8.000 CobbleDollars. Depois de instalado, você pode curar seus Pokémon pelo smartphone.
@@ -360,7 +360,7 @@ Antes de trocar, confira seu saldo de pontos e para que serve o item. Os pontos 
 > Desafie Ginásios virtuais dos dezoito tipos, ganhe experiência e recompensas de verdade e, no fim, enfrente a Elite dos Quatro e o Campeão da Liga.
 
 #### 1. Começar o desafio
-Depois de concluir a história do Ginásio do tipo Pedra e instalar o app de Waystones no smartphone, o Professor P1nero vai convidar você para testar o simulador de treinamento do Instituto de Pesquisa. Interaja com a máquina para escolher um dos Ginásios virtuais disponíveis.
+Depois de concluir a história do Ginásio do tipo Pedra e instalar o app de Obeliscos no smartphone, o Professor P1nero vai convidar você para testar o simulador de treinamento do Instituto de Pesquisa. Interaja com a máquina para escolher um dos Ginásios virtuais disponíveis.
 
 A missão de teste libera os Ginásios dos dezoito tipos, sem precisar coletar nem gastar Training Disks. No primeiro teste, escolha o Ginásio do tipo Pedra, como o Professor pediu.
 
@@ -404,22 +404,22 @@ Se sua equipe tiver uma vaga, o Pokémon entra nela. Caso contrário, vai para o
 
 <!-- group: trade_and_currency | Trocas e moedas -->
 
-### Wonder Trade
+### Troca Surpresa
 <!-- guide: wonder_trade | cobblesafari:online_feature_pc_wonder -->
 > Envie um Pokémon e receba outro de um treinador desconhecido.
 
 #### 1. Liberar a máquina
-A máquina de Wonder Trade do Centro Pokémon da Cidade de Lapilaz só abre depois que você conseguir a primeira insígnia e concluir a missão secundária relacionada. A partir daí, a Enfermeira Joy também vende Wonder Trade Tickets.
+A máquina de Troca Surpresa do Centro Pokémon da Cidade de Lapilaz só abre depois que você conseguir a primeira insígnia e concluir a missão secundária relacionada. A partir daí, a Enfermeira Joy também vende Troca Surpresa Tickets.
 
 Antes de trocar, confira o Pokémon e o item que ele está segurando. Depois de confirmar, não há como saber qual parceiro você vai receber.
 
 #### 2. Como trocar
-Clique com o botão direito na máquina para abrir a tela de Wonder Trade no smartphone Rotom. Escolha um Pokémon da equipe para enviar, confirme e, quando a troca terminar, receba o novo parceiro na mesma tela.
+Clique com o botão direito na máquina para abrir a tela de Troca Surpresa no smartphone Rotom. Escolha um Pokémon da equipe para enviar, confirme e, quando a troca terminar, receba o novo parceiro na mesma tela.
 
-Cada troca gasta um dos usos do dia. Quando eles acabarem, um Wonder Trade Ticket dá mais uma troca. Os usos extras não somem na renovação diária e podem acumular até 64. Os Wonder Trade Tickets custam 2.000 CobbleDollars cada e são vendidos pela Enfermeira Joy no Centro Pokémon da Cidade de Lapilaz.
+Cada troca gasta um dos usos do dia. Quando eles acabarem, um Bilhete de Troca Surpresa dá mais uma troca. Os usos extras não somem na renovação diária e podem acumular até 64. As Troca Surpresa Tickets custam 2.000 CobbleDollars cada e são vendidos pela Enfermeira Joy no Centro Pokémon da Cidade de Lapilaz.
 
 #### 3. Regras atuais
-Você pode trocar 3 vezes por dia. Os usos são renovados no horário definido pelo servidor. Os Pokémon disponíveis têm entre o nível 5 e o 55 e IVs entre 20 e 31. Cerca de 1% deles tem IVs perfeitos, e outro 1% vem segurando uma medalha especial do Wonder Trade.
+Você pode trocar 3 vezes por dia. Os usos são renovados no horário definido pelo servidor. Os Pokémon disponíveis têm entre o nível 5 e o 55 e IVs entre 20 e 31. Cerca de 1% deles tem IVs perfeitos, e outro 1% vem segurando uma medalha especial da Troca Surpresa.
 
 Quando novos Pokémon entram na troca, 98% vêm do grupo comum e 2% do grupo de Lendários. Pokémon que ninguém recebe saem da troca depois de 7 dias. O Pokémon enviado precisa estar entre os níveis 1 e 100, com no máximo 252 EVs em cada stat e 510 no total. A lista de Pokémon proibidos depende da configuração do servidor.
 
@@ -448,26 +448,26 @@ A loja misteriosa é renovada a cada dia do jogo (cerca de 20 minutos) e oferece
 As chances, da menor para a maior, são: mínima, muito baixa, baixa, média, alta, muito alta e garantida. Itens na mesma faixa têm o mesmo peso no sorteio, e a faixa não corresponde a uma porcentagem fixa. Os itens garantidos entram primeiro na lista, e as vagas restantes são preenchidas com itens sorteados.
 
 #### 2. Itens garantidos e combinados
-Void Bottle Cap: garantido, 10.000.
+Tampinha do Vazio: garantido, 10.000.
 
-Carats (seis tipos): dois tipos sorteados por rodada. Axiom Baga: garantido, 50.000. Phoenix Feathers (seis tipos): dois tipos sorteados por rodada. Mac and Cheese de sabor: um sabor sorteado por rodada, 20.000. Tutor Hidden Machine: garantido, 100.000.
+Carats (seis tipos): dois tipos sorteados por rodada. Axiom Baga: garantido, 50.000. Phoenix Feathers (seis tipos): dois tipos sorteados por rodada. Mac and Cheese de sabor: um sabor sorteado por rodada, 20.000. Máquina Oculta de Tutor: garantido, 100.000.
 
 A versão 1.2 do Horizon Cobblemon Items registra só cinco sabores de Mac and Cheese (Spicy, Dry, Sweet, Bitter e Sour), então o sorteio usa esses cinco. Um sexto sabor só entra quando o mod o adicionar.
 
 #### 3. Itens raros
-Golden Bottle Cap: garantido, 500.000. Silver Bottle Cap de qualquer tipo: garantido, 100.000. Prismatic Carat: chance muito baixa, 250.000. Ultimate Mac and Cheese: chance baixa, 100.000. Omnipotent Hidden Machine: chance muito baixa, 400.000.
+Tampinha Dourada: garantido, 500.000. Tampinha Prateada de qualquer tipo: garantido, 100.000. Quilate Prismático: chance muito baixa, 250.000. Macarrão com Queijo Supremo: chance baixa, 100.000. Máquina Oculta Onipotente: chance muito baixa, 400.000.
 
-TM Hidden Machine, Egg Hidden Machine, Legacy Hidden Machine e Special Hidden Machine: chance baixa, 100.000 cada. Baskét Ball: chance muito baixa, 1.000.000. Bola Mestra e Ancient Origin Ball: chance muito baixa, 100.000 cada.
+Máquina Oculta de TM, Máquina Oculta de Ovo, Máquina Oculta de Legado e Máquina Oculta Especial: chance baixa, 100.000 cada. Bola Basquete: chance muito baixa, 1.000.000. Bola Mestra e Ancient Origin Ball: chance muito baixa, 100.000 cada.
 
 #### 4. Itens comuns
-Poké Treat: chance média, 50.000. Stale Poké Treat: chance média, 50. Devolution Spray: chance baixa, 100.000. Gender Change Potion e Magic 8 Ball: chance média, 10.000 cada.
+Poké Petisco: chance média, 50.000. Poké Petisco Velho: chance média, 50. Spray de Involução: chance baixa, 100.000. Poção de Troca de Gênero e Bola 8 Mágica: chance média, 10.000 cada.
 
 Cápsula de Habilidade: chance alta, 20.000. Adesivo de Habilidade: chance alta, 50.000. Doce Raro: chance alta, 9.000. Doce de Exp. GG: chance alta, 10.000. Zygarde Cell: chance alta, 10.000. Zygarde Core: chance baixa, 50.000.
 
-Essência de Aurora Jar e Soul Jar: chance média, 5.000 cada. Mega Pedra em branco e Z-Crystal em branco: chance baixa, 10.000 cada. Fragmentos Tera (19 tipos): chance muito alta, 1.000 cada.
+Essência de Aurora Jar e Soul Jar: chance média, 5.000 cada. Mega Pedra em branco e Cristal Z em branco: chance baixa, 10.000 cada. Fragmentos Tera (19 tipos): chance muito alta, 1.000 cada.
 
 #### 5. Fósseis
-Random Fossil: chance média, 10.000. Fóssil de Habilidade Oculta: chance baixa, 20.000. Shiny Fossil: chance muito baixa, 50.000. Max IV Fossil: chance muito baixa, 80.000. Perfect Fossil: chance mínima, 200.000.
+Fóssil Aleatório: chance média, 10.000. Fóssil de Habilidade Oculta: chance baixa, 20.000. Fóssil Shiny: chance muito baixa, 50.000. Fóssil de IV Máximo: chance muito baixa, 80.000. Fóssil Perfeito: chance mínima, 200.000.
 
 Shrink Essence e Growth Essence: chance baixa, 5.000 cada. Se o mod de algum item não estiver carregado, a loja pula esse item e completa a rodada com os itens válidos.
 
@@ -493,14 +493,14 @@ Quando o Pokémon que está lutando ganha experiência, os companheiros de equip
 
 
 <!-- category: pokemon_growth | #f29b4b -->
-<!-- group: pokemon_growth_evolution_items | Evolution Stones -->
+<!-- group: pokemon_growth_evolution_items | Pedras Evolutivas -->
 
-### Evolution Stones
+### Pedras Evolutivas
 <!-- guide: evolution_stones | cobblemon:fire_stone -->
-> Use Evolution Stones para fazer certos Pokémon evoluírem. Quais Pokémon evoluem depende dos dados de evolução.
+> Use Pedras Evolutivas para fazer certos Pokémon evoluírem. Quais Pokémon evoluem depende dos dados de evolução.
 
 #### 1. Usar uma Evolution Stone
-Evolution Stones como Pedra de Fogo, Water Stone, Pedra do Trovão, Leaf Stone, Pedra de Gelo, Moon Stone, Sun Stone, Shiny Stone, Dusk Stone e Dawn Stone devem ser usadas em um Pokémon que cumpra as condições. Cada Pokémon precisa de uma pedra diferente. Antes de usar, confira no resumo do Pokémon o aviso de evolução disponível.
+Pedras Evolutivas como Pedra de Fogo, Water Stone, Pedra do Trovão, Leaf Stone, Pedra de Gelo, Moon Stone, Sun Stone, Shiny Stone, Dusk Stone e Dawn Stone devem ser usadas em um Pokémon que cumpra as condições. Cada Pokémon precisa de uma pedra diferente. Antes de usar, confira no resumo do Pokémon o aviso de evolução disponível.
 
 #### 2. Como liberar este guia
 Este guia é liberado quando você obtém um Pokémon que evolui com uma Evolution Stone, ou quando pega ou fabrica uma Evolution Stone. Condições como troca, item segurado, golpe, horário, clima e local não dependem da pedra. Para essas, consulte o guia “Evoluções especiais”.
@@ -540,29 +540,29 @@ Antes de dar o item ao Pokémon, decida como quer treiná-lo, para não espalhar
 <!-- guide: hidden_machines | horizoncobblemonitems:tm_hidden_machine -->
 > Libere de uma vez todos os golpes válidos de uma fonte para um Pokémon e adicione-os à lista de golpes disponíveis.
 
-#### 1. TM Hidden Machine
+#### 1. Máquina Oculta de TM
 Quando usada em um Pokémon, adiciona à lista de golpes disponíveis todos os golpes que ele pode aprender por TM e ainda não conhece.
 
 O item é gasto quando o uso dá certo. Ele não substitui à força os quatro golpes em uso. Você escolhe os golpes de novo no resumo do Pokémon.
 
-#### 2. Tutor Hidden Machine
-A Tutor Hidden Machine cobre os golpes ensinados por Tutores de Golpes. Quando usada, libera de uma vez todos os golpes de tutor que a forma atual do Pokémon pode aprender.
+#### 2. Máquina Oculta de Tutor
+A Máquina Oculta de Tutor cobre os golpes ensinados por Tutores de Golpes. Quando usada, libera de uma vez todos os golpes de tutor que a forma atual do Pokémon pode aprender.
 
-#### 3. Legacy Hidden Machine
-A Legacy Hidden Machine libera golpes antigos que o Pokémon podia aprender em gerações passadas, mas que não estão mais disponíveis pelos meios normais.
+#### 3. Máquina Oculta de Legado
+A Máquina Oculta de Legado libera golpes antigos que o Pokémon podia aprender em gerações passadas, mas que não estão mais disponíveis pelos meios normais.
 
 Cada espécie e cada forma têm sua própria lista de golpes válidos. Se não houver golpes correspondentes, o item não tem efeito.
 
-#### 4. Egg Hidden Machine
-A Egg Hidden Machine libera todos os golpes de ovo da forma atual do Pokémon, isto é, os golpes normalmente herdados na reprodução.
+#### 4. Máquina Oculta de Ovo
+A Máquina Oculta de Ovo libera todos os golpes de ovo da forma atual do Pokémon, isto é, os golpes normalmente herdados na reprodução.
 
-#### 5. Special Hidden Machine
-A Special Hidden Machine libera todos os golpes especiais listados nos dados atuais do Pokémon.
+#### 5. Máquina Oculta Especial
+A Máquina Oculta Especial libera todos os golpes especiais listados nos dados atuais do Pokémon.
 
 Ela só usa a lista de golpes especiais que a espécie realmente tem e não permite que o Pokémon ignore as próprias condições de aprendizado.
 
-#### 6. Omnipotent Hidden Machine
-A Omnipotent Hidden Machine libera todos os golpes que o Pokémon pode aprender no momento, incluindo as categorias cobertas pelas outras Hidden Machines.
+#### 6. Máquina Oculta Onipotente
+A Máquina Oculta Onipotente libera todos os golpes que o Pokémon pode aprender no momento, incluindo as categorias cobertas pelas outras Hidden Machines.
 
 Antes de usar uma Hidden Machine, confira o Pokémon e a fonte dos golpes, para não gastar um item raro no parceiro errado. Depois de liberar os golpes, você ainda precisa escolher no resumo do Pokémon os quatro que ele vai usar em batalha.
 
@@ -586,7 +586,7 @@ A página mostra as teclas configuradas no AutoBattle e no EZ Actions. Se você 
 O parceiro procura alvos adequados em um raio de 32 blocos e tenta ficar a até 40 blocos de você. Ele enfrenta alvos até 5 níveis acima do dele.
 
 #### 3. Recuar e proteger
-Quando o PV cai para 20%, o parceiro tenta recuar. A batalha automática também evita Pokémon Shiny, Lendários, Míticos, Ultra Beasts e Pokémon Paradoxo.
+Quando o PV cai para 20%, o parceiro tenta recuar. A batalha automática também evita Pokémon Shiny, Lendários, Míticos, Ultracriaturas e Pokémon Paradoxo.
 
 #### 4. O que você ganha
 A batalha automática dá experiência, EVs e drops. É boa para o treino do dia a dia, mas contra adversários importantes é mais seguro comandar a batalha você mesmo.
@@ -605,7 +605,7 @@ Concluir a missão secundária “Ovo selvagem” libera a missão de tutorial d
 Agache e interaja com a Pastagem para abrir a tela de armazenamento. A Pastagem também pode ser ligado o Funis e Chests para organizar os materiais coletados pelos Pokémon.
 
 #### 3. Reprodução
-Ative a reprodução no canto superior direito da tela da Pastagem. Pokémon com Egg Groups e gêneros compatíveis vão tentar botar Ovos Pokémon. O Ditto pode cruzar com Pokémon de muitos Egg Groups diferentes. Na configuração atual, cada ciclo de reprodução da Pastagem leva de 1.200 a 3.600 ticks.
+Ative a reprodução no canto superior direito da tela da Pastagem. Pokémon com Grupos de Ovos e gêneros compatíveis vão tentar botar Ovos Pokémon. O Ditto pode cruzar com Pokémon de muitos Grupos de Ovos diferentes. Na configuração atual, cada ciclo de reprodução da Pastagem leva de 1.200 a 3.600 ticks.
 
 A espécie, os golpes, a nature, os IVs, a habilidade e a aparência dos filhotes seguem as regras atuais do Cobbreeding. Itens como Fio do Destino, Everstone, Power Items e Erva Imitadora participam de diferentes mecânicas de reprodução ou de herança de golpes. Antes de usar, confira no JEI para que serve cada item.
 
@@ -631,7 +631,7 @@ O Cabo de Ligação substitui algumas evoluções por troca. Outras ainda exigem
 #### 1. Crystal Onix
 Quando o valor de “Cristal” do Crystal Onix chega a 600, ele está no nível 40 ou acima e sobe de nível ao amanhecer, ele evolui para Crystal Steelix. O valor de Cristal aumenta quando você usa nele Amethyst Buds, Amethyst Clusters ou Amethyst Shards: Small Amethyst Bud dá 2 pontos, Medium Amethyst Bud dá 4, Large Amethyst Bud dá 6, Amethyst Cluster dá 8 e Amethyst Shard dá 1.
 
-O Crystal Steelix também pode Mega Evoluir com a Crystalline Steelixite. Essa Mega Evolução e a evolução de Crystal Onix para Crystal Steelix têm condições separadas.
+O Crystal Steelix também pode Mega Evoluir com a Steelixita Cristalina. Essa Mega Evolução e a evolução de Crystal Onix para Crystal Steelix têm condições separadas.
 
 #### 2. Greninja
 Um Greninja que cumpra as condições de Forte Vínculo vira Ash-Greninja durante a batalha ao nocautear um adversário. Depois de obter um Greninja, consulte as regras de batalha do Forte Vínculo no guia “Formas de batalha”.
@@ -642,11 +642,11 @@ Alguns Pokémon evoluem para a forma de Alola, Galar, Hisui ou Paldea em certas 
 #### 4. Evolução por troca
 Algumas evoluções exigem uma troca, e algumas também exigem que o Pokémon esteja segurando um item específico durante a troca. O Cabo de Ligação substitui parte das trocas, mas evoluções que pedem um item segurado continuam exigindo esse item.
 
-<!-- group: pokemon_growth_evolution_items | Evolution Stones -->
+<!-- group: pokemon_growth_evolution_items | Pedras Evolutivas -->
 
 ### Pokémon que evoluem com itens
 <!-- guide: evolution_stone_species | cobblemon:fire_stone -->
-> Veja por nome quais Pokémon usam Evolution Stones ou outros itens de evolução direta.
+> Veja por nome quais Pokémon usam Pedras Evolutivas ou outros itens de evolução direta.
 
 #### 1. Pokémon compatíveis
 Clefairy, Eevee, Exeggcute, Gloom, Growlithe, Jigglypuff, Magneton, Nidorina, Nidorino, Pikachu, Poliwhirl, Scyther, Shellder, Staryu, Vulpix, Weepinbell, Misdreavus, Murkrow, Sunkern, Togetic, Lombre, Nuzleaf, Roselia, Kirlia, Skitty, Snorunt, Cottonee, Eelektrik, Karrablast, Lampent, Minccino, Munna, Panpour, Pansage, Pansear, Petilil, Shelmet, Doublade, Floette, Helioptile, Vikavolt, Crabrawler, Applin, Duraludon, Kubfu, Sinistea, Capsakid, Cetoddle, Charcadet, Poltchageist e Tadbulb têm ramos de evolução que usam um item diretamente.
@@ -991,7 +991,7 @@ Ursaring evolui para Ursaluna quando recebe um Peat Block em uma noite de lua ch
 > Alguns Pokémon precisam coletar recursos especiais ou cumprir condições próprias para evoluir.
 
 #### 1. Gimmighoul
-Gimmighoul evolui para Gholdengo depois de coletar 999 Relic Coins. Um Gimmighoul com o valor de característica de Netherite também gera formas de Gholdengo com revestimentos diferentes, conforme a faixa desse valor.
+Gimmighoul evolui para Gholdengo depois de coletar 999 Relic Coins. Um Gimmighoul com o valor de característica de Netherita também gera formas de Gholdengo com revestimentos diferentes, conforme a faixa desse valor.
 
 #### 2. Crystal Onix
 Quando o valor de Cristal do Crystal Onix chega a 600, ele está no nível 40 ou acima e sobe de nível ao amanhecer, ele evolui para Crystal Steelix. Small Amethyst Bud, Medium Amethyst Bud, Large Amethyst Bud, Amethyst Cluster e Amethyst Shard dão 2, 4, 6, 8 e 1 ponto de Cristal, respectivamente.
@@ -1001,7 +1001,7 @@ Quando o valor de Cristal do Crystal Onix chega a 600, ele está no nível 40 ou
 > Estes itens aplicam a certos Pokémon formas especiais ou condições de fusão que não fazem parte da linha de evolução.
 
 #### 1. Mudança de forma
-Usar a Binding Armor em Mewtwo ativa a forma Armored. Usar o Corrupted Wish em Groudon ativa a forma Viral. Usar a Shadow Energy em Mewtwo ou Lugia ativa a forma Shadow. Esses itens não gastam nem substituem as condições normais de evolução do Pokémon.
+Usar a Armadura de Ligação em Mewtwo ativa a forma Armored. Usar o Desejo Corrompido em Groudon ativa a forma Viral. Usar a Energia Shadow em Mewtwo ou Lugia ativa a forma Shadow. Esses itens não gastam nem substituem as condições normais de evolução do Pokémon.
 
 #### 2. Fusão dos sonhos
 Usar o Apanhador de Devaneios em Mismagius prepara a forma de fusão fantasma ligada a Rayquaza. Se o Pokémon já estiver em uma forma especial incompatível, a tela recusa a ação. Resolva primeiro as condições da forma atual.
@@ -1013,15 +1013,15 @@ Usar o Apanhador de Devaneios em Mismagius prepara a forma de fusão fantasma li
 > Itens especiais do Lost Lore usados em formas, golpes e mecânicas da história. Cada um serve a uma mecânica própria, explicada abaixo.
 
 #### 1. Aparência e decoração
-As Costume Boxes (Lucario e Incineroar) trocam a roupa do Pokémon correspondente. A Magical Music Sheet muda a aparência de Meloetta, e o Water Shuriken muda a de Greninja. A Ancient Bola de Luz e o Pledge Fragment servem para a aparência ou para cenas da história dos Pokémon correspondentes.
+As Costume Boxes (Lucario e Incineroar) trocam a roupa do Pokémon correspondente. A Partitura Mágica muda a aparência de Meloetta, e o Shuriken de Água muda a de Greninja. A Bola de Luz Ancestral e o Fragmento do Juramento servem para a aparência ou para cenas da história dos Pokémon correspondentes.
 
-O Project Star Kit serve para modificar Varoom. O Red Scarf, o Green Scarf e o Ripped Cape são itens de aparência do time de resgate ou da história. Nenhum desses itens ativa Mega Evolução.
+O Kit do Projeto Estrela serve para modificar Varoom. O Cachecol Vermelho, o Cachecol Verde e a Capa Rasgada são itens de aparência do time de resgate ou da história. Nenhum desses itens ativa Mega Evolução.
 
 #### 2. Z-Moves e reforço de tipo
-Shadowium-Z, Crystalium-Z e Dark Tyranitarium-Z são Z-Crystals usados nos Z-Moves exclusivos do tipo Shadow, do tipo Crystal e do Tyranitar sombrio, respectivamente. A Shadow Gem e a Crystal Gem aumentam a potência dos golpes do tipo correspondente e também não são Mega Stones. Use-os seguindo as regras de Z-Moves ou de reforço de tipo.
+Shadowium-Z, Cristalium-Z e Tyranitarium-Z Sombrio são Cristais Z usados nos Z-Moves exclusivos do tipo Shadow, do tipo Crystal e do Tyranitar sombrio, respectivamente. A Gema Shadow e a Gema de Cristal aumentam a potência dos golpes do tipo correspondente e também não são Mega Pedras. Use-os seguindo as regras de Z-Moves ou de reforço de tipo.
 
 #### 3. Formas com item segurado
-O Time Gear faz parte da mecânica de formas com item segurado. Quando equipado, muda a aparência do Pokémon compatível que cumprir as condições. Confira os Pokémon compatíveis na descrição do item e no resumo do Pokémon.
+O Engrenagem do Tempo faz parte da mecânica de formas com item segurado. Quando equipado, muda a aparência do Pokémon compatível que cumprir as condições. Confira os Pokémon compatíveis na descrição do item e no resumo do Pokémon.
 
 <!-- group: pokemon_growth_training | Stats e treinamento -->
 
@@ -1055,8 +1055,8 @@ Envie um Pokémon seu e interaja com ele segurando a essência. Cada ajuste bem-
 #### 1. Chance base
 A chance base de um Pokémon aparecer Shiny na natureza é de 1/8192. Ao encontrar um, capture-o manualmente: a batalha automática não ataca Pokémon Shiny.
 
-#### 2. Shiny Incense
-Os três níveis de Shiny Incense do CobbleSafari multiplicam a chance por 4, 8 e 12 e duram 9.000 ticks, cerca de 7 minutos e 30 segundos.
+#### 2. Incenso Shiny
+Os três níveis de Incenso Shiny do CobbleSafari multiplicam a chance por 4, 8 e 12 e duram 9.000 ticks, cerca de 7 minutos e 30 segundos.
 
 #### 3. Shiny na Zona Safári
 Na Zona Safári, Pokémon Shiny podem fugir, mas têm o dobro da taxa de captura.
@@ -1089,10 +1089,10 @@ Os Poké-lanches também aumentam a densidade de spawns ao redor. No momento, o 
 
 ### Pedra de Jade e Pokébola Ancestral
 <!-- guide: tumblestones | cobblemon:tumblestone -->
-> Explore as cavernas da Superfície em busca das três Tumblestones usadas para fazer Ancient Pokébolas.
+> Explore as cavernas da Superfície em busca das três Jaspes usadas para fazer Ancient Pokébolas.
 
-#### 1. Tumblestone
-A Tumblestone comum pode ser encontrada em cavernas da Superfície e é um dos materiais da pesquisa do Professor sobre as Ancient Pokébolas.
+#### 1. Jaspe
+O Jaspe comum pode ser encontrada em cavernas da Superfície e é um dos materiais da pesquisa do Professor sobre as Ancient Pokébolas.
 
 #### 2. Jaspe Preto
 O Jaspe Preto também é aceita na missão de pesquisa e serve de material para as Ancient Pokébolas correspondentes.
@@ -1103,7 +1103,7 @@ O Jaspe Celeste é o terceiro material da pesquisa. Ao explorar cavernas, fique 
 #### 4. Pesquisa das Ancient Pokébolas
 Você pode participar da pesquisa depois de conseguir a primeira insígnia. Depois de entregar os materiais, espere um dia do jogo para o Professor concluir cada etapa.
 
-A recompensa da missão inclui Ancient Great Balls, 3 de cada uma das três Tumblestones e Magma Blocks.
+A recompensa da missão inclui Ancient Great Balls, 3 de cada uma das três Jaspes e Magma Blocks.
 
 
 
@@ -1162,24 +1162,24 @@ Use um Brush nos blocos suspeitos e leve os fósseis encontrados ao equipamento 
 
 ### Zona Safári
 <!-- guide: safari_zone | cobblesafari:ticket_safari -->
-> Capture Pokémon com tempo limitado e regras especiais, avaliando o risco de usar Bait e Mud Balls.
+> Capture Pokémon com tempo limitado e regras especiais, avaliando o risco de usar Bait e Bolas de Lama.
 
 #### 1. Como entrar
-O comerciante e a entrada da Zona Safári só abrem depois que você conseguir 4 insígnias. Para entrar, é preciso gastar um Safari Ticket.
+O comerciante e a entrada da Zona Safári só abrem depois que você conseguir 4 insígnias. Para entrar, é preciso gastar um Ingresso do Safári.
 
 Cada visita dura 900 segundos, ou seja, 15 minutos.
 
 #### 2. Suprimentos diários
-A cota diária atual é de 32 Safari Balls, 32 Baits e 32 Mud Balls. Os suprimentos que sobrarem podem ser levados para fora da Zona Safári.
+A cota diária atual é de 32 Bolas Safári, 32 Baits e 32 Bolas de Lama. Os suprimentos que sobrarem podem ser levados para fora da Zona Safári.
 
 #### 3. Bait
 O Bait diminui a vontade do Pokémon de fugir, mas não aumenta a taxa de captura. Contra Pokémon que fogem fácil, ele dá mais chances de tentar.
 
-#### 4. Mud Ball
-A Mud Ball aumenta a chance de captura, mas também deixa o Pokémon mais propenso a fugir. Arriscar ou não depende da raridade do alvo e de quantos suprimentos ainda restam.
+#### 4. Bola de Lama
+A Bola de Lama aumenta a chance de captura, mas também deixa o Pokémon mais propenso a fugir. Arriscar ou não depende da raridade do alvo e de quantos suprimentos ainda restam.
 
 #### 5. Proteção para Shiny
-A configuração atual permite que Pokémon Shiny fujam, mas dá a eles o dobro da taxa de captura. O valor base de fuga é 20. O Bait e a Mud Ball continuam alterando a tendência de fuga e de captura.
+A configuração atual permite que Pokémon Shiny fujam, mas dá a eles o dobro da taxa de captura. O valor base de fuga é 20. O Bait e a Bola de Lama continuam alterando a tendência de fuga e de captura.
 
 
 ### Incubadora de ovos selvagens
@@ -1187,7 +1187,7 @@ A configuração atual permite que Pokémon Shiny fujam, mas dá a eles o dobro 
 > Traga ovos selvagens misteriosos da Zona Safári e deixe a Incubadora de Ovo cuidar deles.
 
 #### 1. Obter ovos selvagens
-Concluir a missão da Zona Safári dá um ovo selvagem. Ninhos selvagens (Wild Egg Nests) também aparecem naturalmente dentro da dimensão. Depois que o ovo é retirado, o ninho volta a ter ovo depois de 12.000 a 36.000 ticks.
+Concluir a missão da Zona Safári dá um ovo selvagem. Ninhos selvagens (Ovo Selvagem Nests) também aparecem naturalmente dentro da dimensão. Depois que o ovo é retirado, o ninho volta a ter ovo depois de 12.000 a 36.000 ticks.
 
 #### 2. Chocar o ovo
 Coloque o ovo selvagem na Incubadora de Ovo do CobbleSafari. No momento, é preciso esperar 14.400 ticks, cerca de 12 minutos.
@@ -1207,7 +1207,7 @@ Quando o ovo chocar, interaja com a incubadora segurando uma Pokébola para pega
 Depois de conseguir a 5ª insígnia, mostre suas insígnias no balcão de ingressos dos Hoopa Rings na Cidade de Lapilaz e receba um ingresso. Depois disso, você pode comprar mais ingressos no balcão.
 
 #### 2. Destinos
-Com um ingresso, clique com o botão direito em qualquer Hoopa Ring e escolha um destino: Grand Underground, Distortion World, Bell Tower ou Hyperspace Lumiose. Cada entrada gasta um ingresso. Os Hoopa Rings não aparecem aleatoriamente na Superfície, mas os Ultra Wormholes que levam a Ultra Megalopolis continuam aparecendo.
+Com um ingresso, clique com o botão direito em qualquer Anel do Hoopa e escolha um destino: Grande Subterrâneo, Mundo Distorcido, Torre do Sino ou Lumiose Hiperespacial. Cada entrada gasta um ingresso. Os Hoopa Rings não aparecem aleatoriamente na Superfície, mas as Ultrafendas que levam a Ultramegalópole continuam aparecendo.
 
 
 
@@ -1224,20 +1224,20 @@ Observe as bordas que já apareceram, descubra o formato do tesouro e só então
 Cada golpe deixa a parede mais perto de desabar. Quando ela desaba de vez, os tesouros que ainda estiverem enterrados não podem mais ser retirados.
 
 #### 3. Tesouros do Underground
-No Underground dá para encontrar esferas, fósseis, Evolution Stones, Plates, Heart Scales e outros itens.
+No Underground dá para encontrar esferas, fósseis, Pedras Evolutivas, Plates, Heart Scales e outros itens.
 
 Os tesouros de cada parede dependem dos dados atuais do Underground. Paredes diferentes não garantem os mesmos tipos nem as mesmas quantidades.
 
 #### 4. Primeira escavação
-Depois da primeira escavação no Underground, a missão secundária do projeto dá um Secret Base PC, que libera os bônus de área.
+Depois da primeira escavação no Underground, a missão secundária do projeto dá um PC da Base Secreta, que libera os bônus de área.
 
 
-### Secret Base PC
+### PC da Base Secreta
 <!-- guide: secret_base_pc | cobblesafari:secretbase_pc -->
 > Funciona como um Beacon, dando à área ao redor da base bônus ligados aos Pokémon.
 
 #### 1. Colocar e abastecer
-O Secret Base PC é abastecido com bandeiras. Depois de escolher um efeito, o PC afeta a área ao redor da base enquanto tiver energia.
+O PC da Base Secreta é abastecido com bandeiras. Depois de escolher um efeito, o PC afeta a área ao redor da base enquanto tiver energia.
 
 #### 2. Efeitos disponíveis
 Os efeitos atuais são: afastar os spawns comuns, aumentar a chance de aparecerem Pokémon incomuns, raros ou muito raros e aumentar a chance de Shiny.
@@ -1247,15 +1247,15 @@ As bandeiras comum, de bronze, de prata, de ouro e de platina dão 10, 20, 50, 1
 
 
 
-### Distortion World e Corrente Vermelha
+### Mundo Distorcido e Corrente Vermelha
 <!-- guide: distortion_world | cobblesafari:red_chain -->
 > Procure materiais da Corrente Vermelha no espaço distorcido, sem esquecer que o tempo de exploração é limitado.
 
-#### 1. Distortion World
-O Distortion World é acessado pelos Hoopa Rings. Cada exploração dura 900 segundos no momento. Antes de entrar, prepare itens de cura e uma equipe confiável.
+#### 1. Mundo Distorcido
+O Mundo Distorcido é acessado pelos Hoopa Rings. Cada exploração dura 900 segundos no momento. Antes de entrar, prepare itens de cura e uma equipe confiável.
 
 #### 2. Corrente Vermelha Fragments
-Servem para trocar itens especiais com o Hoopa que fica depois do portal do Distortion World.
+Servem para trocar itens especiais com o Hoopa que fica depois do portal do Mundo Distorcido.
 
 
 
@@ -1285,17 +1285,17 @@ O Dimensional Network Pathway se vincula sozinho à rede de quem o colocou e pod
 A XP Rod não precisa ser vinculada a uma rede. Clique com o botão direito em um slot da tela da rede de dimensões para transformar seus níveis em experiência líquida e guardá-la no slot. Também dá para clicar com o botão direito em um slot marcado. Clique com o botão do meio em um fluido com a tag `c:experience` para transformar a experiência de volta em níveis. Segure a XP Rod e clique com o botão direito para guardar sua experiência na rede atual. Agache e clique com o botão direito para alternar entre converter 1, 10, 30 ou 100 níveis por vez. Cada ponto de experiência equivale a 20 mB de experiência líquida.
 
 <!-- category: dimensions | #8ab4f8 -->
-<!-- group: ultra_dimension | Ultra Wormholes -->
+<!-- group: ultra_dimension | Ultrafendas -->
 
-### Ultra Wormholes e Ultra Beasts
+### Ultrafendas e Ultracriaturas
 <!-- guide: ultra_space | cobblemon:beast_ball -->
-> Comece pelo Poipole na varanda do Instituto de Pesquisa e use os Hoopa Rings da Cidade de Lapilaz para explorar o Ultra Space.
+> Comece pelo Poipole na varanda do Instituto de Pesquisa e use os Hoopa Rings da Cidade de Lapilaz para explorar o Ultraespaço.
 
 #### 1. Visita na varanda
-Depois de conseguir a Ember Badge, volte ao Instituto de Pesquisa com a Bola Criatura que Kaslana deu a você. Conte a novidade ao Professor P1nero e siga o marcador até a varanda para falar com Poipole e batalhar com ele. Depois de vencer, fale com ele de novo e use uma Bola Criatura para convidá-lo para a equipe. Deixe uma vaga livre na equipe ou no PC.
+Depois de conseguir a Insígnia da Brasa, volte ao Instituto de Pesquisa com a Bola Criatura que Kaslana deu a você. Conte a novidade ao Professor P1nero e siga o marcador até a varanda para falar com Poipole e batalhar com ele. Depois de vencer, fale com ele de novo e use uma Bola Criatura para convidá-lo para a equipe. Deixe uma vaga livre na equipe ou no PC.
 
-#### 2. Ir para Ultra Megalopolis
-Ajude o Professor a coletar amostras e volte ao Instituto no dia seguinte para ouvir o resultado da pesquisa. Depois, escolha “Ultra Megalopolis” em um Hoopa Ring da Cidade de Lapilaz. Lá você pode usar os túneis do Ultra Space. Durante o voo, cada saída mostra para qual área ela leva. Registre na Pokédex diferentes espécies de Ultra Beasts para concluir o pedido de pesquisa do Professor.
+#### 2. Ir para Ultramegalópole
+Ajude o Professor a coletar amostras e volte ao Instituto no dia seguinte para ouvir o resultado da pesquisa. Depois, escolha “Ultramegalópole” em um Anel do Hoopa da Cidade de Lapilaz. Lá você pode usar os túneis do Ultraespaço. Durante o voo, cada saída mostra para qual área ela leva. Registre na Pokédex diferentes espécies de Ultracriaturas para concluir o pedido de pesquisa do Professor.
 
 
 ## V. Mecânicas de batalha
@@ -1376,49 +1376,49 @@ No momento, podem acontecer até 5 batalhas ao mesmo tempo, e cada uma dura no m
 
 ### Megaevolução
 <!-- guide: mega_evolution | mega_showdown:mega_bracelet -->
-> Explicação completa de Key Stones, Mega Stones e Mega Evolução.
+> Explicação completa de Pedras-Chave, Mega Pedras e Mega Evolução.
 
 #### 1. Mecânica, acessórios e recursos
 <!-- media: pokeverie:textures/gui/guide/mega_showdown/mega_evolution_battle.png | 440 | 171 -->
 [Visão geral]
 A Mega Evolução transforma o Pokémon em uma forma mais forte até o fim da batalha. Equipe qualquer acessório de Mega Evolução e faça o Pokémon segurar a Mega Pedra correspondente. Antes de escolher o golpe, pressione “Mega Evoluir” e então escolha o golpe. Só é possível usar uma mecânica especial por batalha, e o mesmo Pokémon não pode combinar outra mecânica especial na mesma batalha. Fora de batalha, com o acessório equipado, agache e clique com o botão direito no Pokémon que segura a Mega Pedra certa e escolha o ícone de Mega Evolução.
 
-[Key Stone e acessórios]
+[Pedra-Chave e acessórios]
 A Keystone é o material principal para fabricar o Mega Bracelete e outros acessórios. O Mega Bracelete, o Mega Ring e os acessórios com Keystone no estilo de outros treinadores funcionam do mesmo jeito. Eles só permitem Mega Evoluir quando estão no slot de acessório do MegaShowdown. O Omni Anel também é compatível com essa mecânica.
 
-[Mega Stones]
-Pegue Mega Stones brutas dos Mega Crystals nos Mega Sites e transforme-as, pela receita, na Mega Pedra de cada espécie. O Pokémon precisa segurar a Mega Pedra que combina com ele e com a forma desejada. Por exemplo, Charizardita X e Charizardite Y levam a formas diferentes. Consulte as receitas no JEI/REI.
+[Mega Pedras]
+Pegue Mega Pedras brutas dos Mega Crystals nos Mega Sites e transforme-as, pela receita, na Mega Pedra de cada espécie. O Pokémon precisa segurar a Mega Pedra que combina com ele e com a forma desejada. Por exemplo, Charizardita X e Charizardite Y levam a formas diferentes. Consulte as receitas no JEI/REI.
 
 [Pokémon compatíveis]
 A versão atual inclui: Venusaur, Charizard X/Y, Blastoise, Beedrill, Pidgeot, Alakazam, Slowbro, Gengar, Kangaskhan, Pinsir, Gyarados, Aerodactyl, Mewtwo X/Y, Ampharos, Steelix, Scizor, Heracross, Houndoom, Tyranitar, Sceptile, Blaziken, Swampert, Gardevoir, Sableye, Mawile, Aggron, Medicham, Manectric, Sharpedo, Camerupt, Altaria, Banette, Absol, Glalie, Salamence, Metagross, Latias, Latios, Lopunny, Garchomp, Lucario, Gallade, Audino, Diancie e Abomasnow. Rayquaza não precisa de Mega Pedra, mas precisa conhecer Dragon Ascent, e o treinador continua precisando de um acessório com Keystone.
 
 [Blocos relacionados]
-O Keystone Ore dá as Keystones usadas nos acessórios. O Mega Cristal guarda Mega Stones brutas e precisa ser minerado com uma picareta de diamante ou melhor. Fortune não aumenta a quantidade. O Mega Meteoroid Block e suas variações servem principalmente para decoração.
+O Keystone Ore dá as Keystones usadas nos acessórios. O Mega Cristal guarda Mega Pedras brutas e precisa ser minerado com uma picareta de diamante ou melhor. Fortune não aumenta a quantidade. O Mega Meteoroid Block e suas variações servem principalmente para decoração.
 
 #### 2. Mega Site
 <!-- media: pokeverie:textures/gui/guide/mega_showdown/megasite.png | 1920 | 1009 -->
 [Estruturas relacionadas]
-O ID de estrutura do Mega Site é mega_showdown:mega_site. Ele costuma ser gerado no subsolo da Superfície, entre Y=5 e Y=-19, e tem no centro um Mega Cristal e vários minérios de Evolution Stones. O Megaroid, de ID mega_showdown:megaroid, é outro ponto de referência fácil de ver na busca por recursos de Mega Evolução.
+O ID de estrutura do Mega Site é mega_showdown:mega_site. Ele costuma ser gerado no subsolo da Superfície, entre Y=5 e Y=-19, e tem no centro um Mega Cristal e vários minérios de Pedras Evolutivas. O Megaroid, de ID mega_showdown:megaroid, é outro ponto de referência fácil de ver na busca por recursos de Mega Evolução.
 
 ### Z-Moves
 <!-- guide: z_moves | mega_showdown:z_ring -->
-> Z-Rings, Z-Crystals e Z-Moves exclusivos.
+> Pulseiras Z, Cristais Z e Z-Moves exclusivos.
 
-#### 1. Z-Moves e Z-Crystals
+#### 1. Z-Moves e Cristais Z
 [Visão geral]
-Os Z-Moves transformam um golpe comum que cumpra as condições em um golpe muito poderoso. O treinador precisa usar uma Pulseira Z ou Super Pulseira Z, e o Pokémon precisa segurar um Z-Crystal compatível com o tipo do golpe ou com a condição exclusiva. Na tela de golpes, ative o Z-Move e escolha o golpe que acender. Só é possível usar uma mecânica especial por batalha.
+Os Z-Moves transformam um golpe comum que cumpra as condições em um golpe muito poderoso. O treinador precisa usar uma Pulseira Z ou Super Pulseira Z, e o Pokémon precisa segurar um Cristal Z compatível com o tipo do golpe ou com a condição exclusiva. Na tela de golpes, ative o Z-Move e escolha o golpe que acender. Só é possível usar uma mecânica especial por batalha.
 
 [Pulseira Z]
-A Sparkling Stone é o material principal da Pulseira Z. Os Z-Rings e Z-Power Rings de cores e estilos de treinador diferentes funcionam do mesmo jeito e só ativam Z-Moves quando estão no slot de acessório Z. O Omni Anel também é compatível.
+A Pedra Cintilante é o material principal da Pulseira Z. As Pulseiras Z e Poder Z Rings de cores e estilos de treinador diferentes funcionam do mesmo jeito e só ativam Z-Moves quando estão no slot de acessório Z. O Omni Anel também é compatível.
 
-[Z-Crystals de tipo]
-Os Z-Crystals comuns correspondem aos dezoito tipos. Se o Pokémon segurar um Z-Crystal do mesmo tipo de um golpe que conhece, pode transformar esse golpe no Z-Move daquele tipo. O Cristal-Z Vazio pode ser transformado, pela receita, no Z-Crystal de cada tipo.
+[Cristais Z de tipo]
+Os Cristais Z comuns correspondem aos dezoito tipos. Se o Pokémon segurar um Cristal Z do mesmo tipo de um golpe que conhece, pode transformar esse golpe no Z-Move daquele tipo. O Cristal-Z Vazio pode ser transformado, pela receita, no Cristal Z de cada tipo.
 
-[Z-Crystals exclusivos e Pokémon]
-Os Z-Crystals exclusivos também conferem a espécie e o golpe exigidos. As combinações atuais incluem Raichu de Alola, Decidueye, Eevee, Incineroar, Kommo-o, Lunala, Lycanroc, Marshadow, Mew, Mimikyu, Pikachu, Pikachu de boné, Primarina, Snorlax, Solgaleo, os Tapus e Necrozma. O Ultra Burst de Necrozma está no guia “Formas por fusão”.
+[Cristais Z exclusivos e Pokémon]
+Os Cristais Z exclusivos também conferem a espécie e o golpe exigidos. As combinações atuais incluem Raichu de Alola, Decidueye, Eevee, Incineroar, Kommo-o, Lunala, Lycanroc, Marshadow, Mew, Mimikyu, Pikachu, Pikachu de boné, Primarina, Snorlax, Solgaleo, os Tapus e Necrozma. A Ultraexplosão de Necrozma está no guia “Formas por fusão”.
 
 [Estruturas relacionadas]
-O ID de estrutura do sítio arqueológico é mega_showdown:archaeological_site. Os sítios são o principal lugar para procurar Sparkling Stones, Cristal-Z Vazio e pistas sobre Z-Moves. Cada modelo de sítio tem um cenário um pouco diferente.
+O ID de estrutura do sítio arqueológico é mega_showdown:archaeological_site. Os sítios são o principal lugar para procurar Pedras Cintilantes, Cristal-Z Vazio e pistas sobre Z-Moves. Cada modelo de sítio tem um cenário um pouco diferente.
 
 ### Dynamax
 <!-- guide: dynamax | mega_showdown:dynamax_band -->
@@ -1430,15 +1430,15 @@ O ID de estrutura do sítio arqueológico é mega_showdown:archaeological_site. 
 O Dynamax deixa o Pokémon gigante por três turnos, aumenta o PV e transforma os golpes em Max Moves com efeitos extras. Na batalha, pressione o botão de Dynamax na tela de golpes e então escolha o golpe. O Dynamax não pode ser usado fora de batalha e conta para o limite de uma mecânica especial por batalha.
 
 [Estrela dos Desejos e Pulseira Dynamax]
-A Estrela dos Desejos é o material principal da Pulseira Dynamax e é obtida no Cristal da Estrela dos Desejos da Wishing Weald. Com a Pulseira Dynamax no slot de acessório de Dynamax, você pode usar Dynamax nas batalhas permitidas. O Omni Anel também substitui a Pulseira Dynamax.
+A Estrela dos Desejos é o material principal da Pulseira Dynamax e é obtida no Cristal da Estrela dos Desejos do Bosque dos Desejos. Com a Pulseira Dynamax no slot de acessório de Dynamax, você pode usar Dynamax nas batalhas permitidas. O Omni Anel também substitui a Pulseira Dynamax.
 
 [Dynamax Level e Doce Dynamax]
 No Dynamax, o Pokémon ganha 50% de PV extra de base. Cada Dynamax Level acrescenta mais 5%, até 100% no nível máximo. Use Doce Dynamax no Pokémon para aumentar o Dynamax Level.
 
-#### 2. Wishing Weald
+#### 2. Bosque dos Desejos
 <!-- media: pokeverie:textures/gui/guide/mega_showdown/wishing_weald.png | 1009 | 1009 -->
-[Wishing Weald]
-O ID de estrutura da Wishing Weald é mega_showdown:wishing_weald. Ela aparece em biomas com a tag de floresta sombria, como a Dark Forest. Dentro dela há Estrela dos Desejos Crystals, que dão Wishing Stars quando minerados com uma picareta de diamante ou melhor.
+[Bosque dos Desejos]
+O ID de estrutura do Bosque dos Desejos é mega_showdown:wishing_weald. Ela aparece em biomas com a tag de floresta sombria, como a Dark Forest. Dentro dela há Estrela dos Desejos Crystals, que dão Wishing Stars quando minerados com uma picareta de diamante ou melhor.
 
 [Pokémon compatíveis e exceções]
 Quase todos os Pokémon podem usar Dynamax, mas Zacian, Zamazenta e Eternatus não usam o Dynamax comum: eles têm suas formas Crowned ou a forma Eternamax. Pokémon com o fator Gigantamax usam o Gigantamax, explicado em um guia próprio.
@@ -1452,7 +1452,7 @@ Quase todos os Pokémon podem usar Dynamax, mas Zacian, Zamazenta e Eternatus n�
 O Gigantamax é a forma de Dynamax de certas espécies. Ele muda a aparência e troca o Max Move do tipo correspondente por um G-Max Move com efeito único. As condições e os comandos são os mesmos do Dynamax comum, e ele gasta a chance de Dynamax da batalha.
 
 [Sopa Max]
-Usar Sopa Max em uma espécie compatível dá ou remove o fator Gigantamax. Os Max Mushrooms podem ser plantados em Moss Blocks e servem para fazer Sopa Max. O Mel Max é usado na Sopa Max Doce. Urshifu precisa de Sopa Max Doce, e não da Sopa Max comum.
+Usar Sopa Max em uma espécie compatível dá ou remove o fator Gigantamax. Os Max Mushrooms podem ser plantados em Blocos de musgo e servem para fazer Sopa Max. O Mel Max é usado na Sopa Max Doce. Urshifu precisa de Sopa Max Doce, e não da Sopa Max comum.
 
 [Pokémon compatíveis]
 Os 25 com modelo próprio no momento são: Alcremie, Blastoise, Butterfree, Charizard, Cinderace, Coalossal, Copperajah, Corviknight, Drednaw, Duraludon, Eevee, Garbodor, Gengar, Machamp, Melmetal, Meowth, Orbeetle, Pikachu, Rillaboom, Sandaconda, Snorlax, Toxtricity, os dois estilos de Urshifu e Venusaur. Flapple, Centiskorch, Appletun, Grimmsnarl, Hatterene, Inteleon, Kingler e Lapras já têm a mecânica, mas ainda não têm modelo próprio nesta versão e usam a aparência normal.
@@ -1515,7 +1515,7 @@ Ogerpon segurando a Máscara do Poço, a Máscara da Fornalha ou a Máscara do A
 Primeiro, clique com o botão direito em Zekrom ou Reshiram com os Emendadores de DNA para guardá-lo no item. Depois, clique com o botão direito em Kyurem com os Emendadores de DNA carregados para obter Black Kyurem ou White Kyurem, respectivamente. A forma fundida mantém o nível, os IVs, os EVs e o status Shiny do Kyurem.
 
 [Fusão de Necrozma]
-Guarde Solgaleo no N-Solarizer e use-o em Necrozma para obter Necrozma Dusk Mane. Guarde Lunala no N-Lunarizer e use-o em Necrozma para obter Necrozma Dawn Wings. A forma fundida mantém o nível, os IVs, os EVs e o status Shiny do Necrozma. O Ultra Burst está no guia “Formas de batalha”.
+Guarde Solgaleo no N-Solarizer e use-o em Necrozma para obter Necrozma Dusk Mane. Guarde Lunala no N-Lunarizer e use-o em Necrozma para obter Necrozma Dawn Wings. A forma fundida mantém o nível, os IVs, os EVs e o status Shiny do Necrozma. A Ultraexplosão está no guia “Formas de batalha”.
 
 [Ice Rider e Shadow Rider: Calyrex]
 Guarde Glastrier ou Spectrier nas Rédeas da União e use-as em Calyrex para obter Calyrex Ice Rider ou Calyrex Shadow Rider, respectivamente. A forma fundida mantém o nível, os IVs, os EVs e o status Shiny do Calyrex.
@@ -1564,8 +1564,8 @@ Com mais da metade do PV, Minior fica na forma Meteor, mais defensiva. Abaixo da
 [Disguise: Mimikyu]
 Na primeira vez que o Disguise recebe um ataque no lugar de Mimikyu, o disfarce se rompe e ele passa para a forma Busted. Essa proteção só funciona uma vez por batalha.
 
-[Ultra Burst: Necrozma]
-Com Necrozma Dusk Mane ou Necrozma Dawn Wings segurando o Ultranecrozium Z e o treinador usando uma Pulseira Z, escolha Ultra Burst na batalha para virar Ultra Necrozma. Depois, Photon Geyser pode virar o Z-Move exclusivo Light That Burns the Sky. A fusão está no guia “Formas por fusão”.
+[Ultraexplosão: Necrozma]
+Com Necrozma Dusk Mane ou Necrozma Dawn Wings segurando o Ultranecrozium Z e o treinador usando uma Pulseira Z, escolha Ultraexplosão na batalha para virar Ultra Necrozma. Depois, Photon Geyser pode virar o Z-Move exclusivo Light That Burns the Sky. A fusão está no guia “Formas por fusão”.
 
 [Míssil Glutão: Cramorant]
 Depois de usar Surf ou Dive, Cramorant volta com uma presa. Com PV alto, costuma ficar na forma Gulping. Com PV baixo, pode ficar na forma Gorging. Ao ser atacado, cospe a presa com efeitos diferentes.
@@ -1632,24 +1632,24 @@ Depois de cada batalha, Burmy troca de capa conforme o ambiente da batalha mais 
 > Mudam por um tempo quais Pokémon aparecem por perto. A duração dos efeitos pode ser acumulada.
 
 #### 1. Perfumes de raridade
-O Uncommon Perfume, o Rare Perfume e o Ultra Rare Perfume multiplicam a chance por 16 no momento, com alcance de 80 blocos.
+O Perfume Incomum, o Perfume Raro e o Perfume Ultrarraro multiplicam a chance por 16 no momento, com alcance de 80 blocos.
 
 #### 2. Repel
 O Repel impede por um tempo os spawns comuns ao redor. A duração atual é de 9.000 ticks, cerca de 7 minutos e 30 segundos, com alcance de 80 blocos.
 
 
-### Shiny Incense
+### Incenso Shiny
 <!-- guide: shiny_incense | cobblesafari:ultrashinyincense -->
 > Três níveis de bônus temporário de Shiny. Quanto maior o multiplicador, mais difícil pode ser conseguir o incenso.
 
-#### 1. Shiny Incense
-O Shiny Incense básico multiplica a chance de Shiny por 4 no momento e dura cerca de 7 minutos e 30 segundos.
+#### 1. Incenso Shiny
+O Incenso Shiny básico multiplica a chance de Shiny por 4 no momento e dura cerca de 7 minutos e 30 segundos.
 
-#### 2. Great Shiny Incense
-O Great Shiny Incense multiplica a chance por 8 no momento e dura cerca de 7 minutos e 30 segundos.
+#### 2. Incenso Shiny Grande
+O Incenso Shiny Grande multiplica a chance por 8 no momento e dura cerca de 7 minutos e 30 segundos.
 
-#### 3. Ultra Shiny Incense
-O Ultra Shiny Incense multiplica a chance por 12 no momento e dura cerca de 7 minutos e 30 segundos.
+#### 3. Incenso Shiny Ultra
+O Incenso Shiny Ultra multiplica a chance por 12 no momento e dura cerca de 7 minutos e 30 segundos.
 
 
 
@@ -1671,7 +1671,7 @@ Podem ser vendidas para qualquer comerciante.
 
 ### Bandeiras da Base Secreta
 <!-- guide: secret_base_flags | cobblesafari:underground_flag_platinum -->
-> Os cinco níveis de bandeira que abastecem o Secret Base PC.
+> Os cinco níveis de bandeira que abastecem o PC da Base Secreta.
 
 #### 1. Bandeira comum
 A bandeira comum dá 10 pontos de carga.
@@ -1697,19 +1697,19 @@ As bandeiras podem ser encontradas no Underground de Sinnoh, retiradas de Secret
 <!-- guide: special_fossils | cobblesafari:fossil_perfect -->
 > Fósseis raros com regras extras de resultado, diferentes dos fósseis comuns de arqueologia.
 
-#### 1. Random Fossil
-Ao ser restaurado, o Random Fossil sorteia o resultado entre os Pokémon fósseis disponíveis. Não é possível escolher a espécie antes.
+#### 1. Fóssil Aleatório
+Ao ser restaurado, o Fóssil Aleatório sorteia o resultado entre os Pokémon fósseis disponíveis. Não é possível escolher a espécie antes.
 
-#### 2. Perfect Fossil
-Depois de resgatar Yoyo no capítulo 7, o Professor dá a você um Perfect Fossil. Ele gera um Pokémon aleatório Shiny, com todos os IVs perfeitos e a Habilidade Oculta.
+#### 2. Fóssil Perfeito
+Depois de resgatar Yoyo no capítulo 7, o Professor dá a você um Fóssil Perfeito. Ele gera um Pokémon aleatório Shiny, com todos os IVs perfeitos e a Habilidade Oculta.
 
-#### 3. Max IV Fossil
+#### 3. Fóssil de IV Máximo
 Gera um Pokémon aleatório com todos os IVs perfeitos.
 
 #### 4. Fóssil de Habilidade Oculta
 Gera um Pokémon aleatório com a Habilidade Oculta.
 
-#### 5. Shiny Fossil
+#### 5. Fóssil Shiny
 Gera um Pokémon aleatório Shiny.
 
 
@@ -1717,19 +1717,19 @@ Gera um Pokémon aleatório Shiny.
 
 ### Itens de captura e de calmaria
 <!-- guide: safari_tools | cobblesafari:mud_ball -->
-> Saiba a diferença entre a Mud Ball e o Bait, usados na captura, e as bolas calmantes, usadas nas batalhas contra chefes de arena.
+> Saiba a diferença entre a Bola de Lama e o Bait, usados na captura, e as bolas calmantes, usadas nas batalhas contra chefes de arena.
 
 #### 1. Bait
 O Bait diminui a vontade dos Pokémon da Zona Safári de fugir, mas não aumenta a taxa de captura diretamente.
 
-#### 2. Mud Ball
-A Mud Ball aumenta a chance de captura, mas também aumenta a vontade de fugir.
+#### 2. Bola de Lama
+A Bola de Lama aumenta a chance de captura, mas também aumenta a vontade de fugir.
 
 #### 3. Bola calmante
 A bola calmante é usada nas batalhas contra chefes de arena do CobbleSafari. No momento, cada acerto tira 5% do valor máximo da barra do chefe.
 
 #### 4. Bola calmante distorcida
-A bola calmante distorcida é usada nas batalhas contra chefes de arena ligadas ao Distortion World. Ela usa um distribuidor e uma arena diferentes da bola calmante comum e não pode ser usada como Pokébola para capturar Pokémon selvagens.
+A bola calmante distorcida é usada nas batalhas contra chefes de arena ligadas ao Mundo Distorcido. Ela usa um distribuidor e uma arena diferentes da bola calmante comum e não pode ser usada como Pokébola para capturar Pokémon selvagens.
 
 
 <!-- group: exploration_rewards | Recompensas de exploração -->

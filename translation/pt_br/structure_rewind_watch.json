@@ -1,4 +1,5 @@
 {
+  "item.structure_rewind_watch.structure_rewind_watch": "Relógio de Retrocesso de Estruturas",
   "tooltip.structure_rewind_watch.watch": "Volta o tempo e restaura a estrutura ao estado original.",
   "message.structure_rewind_watch.started": "O tempo volta... a estrutura está sendo restaurada.",
   "message.structure_rewind_watch.complete": "A estrutura foi restaurada.",
@@ -6,10 +7,15 @@
   "message.structure_rewind_watch.busy": "Uma estrutura já está sendo restaurada.",
   "message.structure_rewind_watch.no_structure": "Não há nenhuma estrutura permitida por perto.",
   "message.structure_rewind_watch.too_large": "Esta estrutura passa do tamanho máximo configurado.",
-  "tooltip.structure_rewind_watch.inhibitor_range": "Impede o uso do Structure Rewind Watch num raio de %s blocos (inclusive pelo dono e por operadores).",
+  "effect.structure_rewind_watch.title": "O  T E M P O  V O L T A",
+  "effect.structure_rewind_watch.restoring": "Restaurando a estrutura…",
+  "effect.structure_rewind_watch.complete": "COMO ERA ANTES",
+  "effect.structure_rewind_watch.failed": "O tempo volta a correr",
+  "block.structure_rewind_watch.rewind_inhibitor": "Inibidor de Retrocesso",
+  "tooltip.structure_rewind_watch.inhibitor_range": "Impede o uso do Relógio de Retrocesso de Estruturas num raio de %s blocos (inclusive pelo dono e por operadores).",
   "tooltip.structure_rewind_watch.inhibitor_default": "Impede o uso do relógio por perto. Raio padrão: 100 blocos; o servidor pode mudar.",
   "tooltip.structure_rewind_watch.inhibitor_owner": "Só quem colocou o bloco ou um operador (nível 2 ou mais) pode quebrá-lo.",
   "tooltip.structure_rewind_watch.inhibitor_tick": "Funciona enquanto o chunk está carregado e verifica a área a cada segundo. Resiste a explosões e não pode ser movido por pistões.",
-  "message.structure_rewind_watch.inhibited": "Um Rewind Inhibitor por perto impede o relógio de voltar o tempo.",
+  "message.structure_rewind_watch.inhibited": "Um Inibidor de Retrocesso por perto impede o relógio de voltar o tempo.",
   "message.structure_rewind_watch.inhibitor_owner_only": "Só quem colocou este inibidor ou um operador do servidor pode quebrá-lo."
 }

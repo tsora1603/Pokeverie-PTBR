@@ -1,0 +1,25 @@
+{
+ "cobblemon": {
+  "item.cobblemon.adamant_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Adamant",
+  "item.cobblemon.bold_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Bold",
+  "item.cobblemon.brave_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Brave",
+  "item.cobblemon.calm_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Calm",
+  "item.cobblemon.careful_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Careful",
+  "item.cobblemon.gentle_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Gentle",
+  "item.cobblemon.hasty_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Hasty",
+  "item.cobblemon.impish_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Impish",
+  "item.cobblemon.jolly_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Jolly",
+  "item.cobblemon.lax_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Lax",
+  "item.cobblemon.lonely_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Lonely",
+  "item.cobblemon.mild_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Mild",
+  "item.cobblemon.modest_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Modest",
+  "item.cobblemon.naive_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Naive",
+  "item.cobblemon.naughty_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Naughty",
+  "item.cobblemon.quiet_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Quiet",
+  "item.cobblemon.rash_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Rash",
+  "item.cobblemon.relaxed_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Relaxed",
+  "item.cobblemon.sassy_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Sassy",
+  "item.cobblemon.serious_mint.tooltip": "Neutra",
+  "item.cobblemon.timid_mint.tooltip": "Muda os atributos de um Pokémon para os da natureza Timid"
+ }
+}

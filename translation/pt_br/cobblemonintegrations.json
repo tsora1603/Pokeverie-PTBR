@@ -31,7 +31,7 @@
   "cobblemonintegrations.jade.tm_machine.ready": "Pronto",
   "cobblemonintegrations.jade.tm_machine.missing_materials": "Faltam materiais",
   "cobblemonintegrations.jade.tm_machine.output_blocked": "Saída bloqueada",
-  "cobblemonintegrations.ui.interact.teleport": "Teleporte por Waystone",
+  "cobblemonintegrations.ui.interact.teleport": "Teleporte por Obelisco",
   "cobblemonintegrations.jei.evo_items.requirements": "Requisitos:",
   "cobblemonintegrations.jei.evo_items.none": "Nenhum requisito adicional.",
   "cobblemonintegrations.jei.evo_items.unknown": "Desconhecido: %s",

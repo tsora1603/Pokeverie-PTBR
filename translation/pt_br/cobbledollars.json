@@ -1,4 +1,6 @@
 {
+  "item.cobbledollars.cobble_merchant_spawn_egg": "Ovo Gerador de Mercador Cobble",
+  "item.cobbledollars.cobble_dollars_omnitool": "Onitool de CobbleDollars",
   "item.cobbledollars.cobble_dollars_omnitool.edit_shop": "Editar Loja",
   "item.cobbledollars.cobble_dollars_omnitool.copy_paste_shop": "Copiar/Pasto",
   "item.cobbledollars.cobble_dollars_omnitool.save_shop": "Salvar loja",
@@ -20,7 +22,9 @@
   "item.cobbledollars.cobble_dollars_omnitool.clear_bank_infos": "%s no ar para limpar o banco contido",
   "item.cobbledollars.cobble_dollars_omnitool.save_infos": "%s em um Mercador para salvar sua Loja em um Arquivo Json",
   "item.cobbledollars.cobble_dollars_omnitool.save_infos_2": " - O arquivo será criado em %s",
+  "key.cobbledollars.scroll": "Rolar para cima/baixo",
   "entity.cobbledollars.cobble_merchant": "Mercador Cobble",
+  "entity.minecraft.villager.cobble_merchant": "Mercador Cobble",
   "gui.cobbledollars.shop": "Loja",
   "gui.cobbledollars.bank": "Banco",
   "gui.cobbledollars.buy": "Comprar",

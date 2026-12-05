@@ -1,8 +1,16 @@
 {
+  "effect.maxrepel.repel": "Repelente",
+  "effect.maxrepel.super_repel": "Super Repelente",
+  "effect.maxrepel.max_repel": "Repelente Máximo",
+  "item.maxrepel.repel": "Repelente",
+  "item.maxrepel.super_repel": "Super Repelente",
+  "item.maxrepel.max_repel": "Repelente Máximo",
+  "block.maxrepel.repel_sprayer": "Borrifador de Repelente",
+  "block.maxrepel.creative_sprayer": "Borrifador do Criativo",
   "effect.maxrepel.repel.description": "Impede que Pokémon selvagens apareçam por perto.",
   "effect.maxrepel.super_repel.description": "Impede que Pokémon selvagens apareçam por perto.",
   "effect.maxrepel.max_repel.description": "Impede que Pokémon selvagens apareçam por perto.",
   "item.maxrepel.repel.tooltip": "Um item que afasta selvagem Pokémon para que você não vai encontrá-los por um curto período de tempo.",
   "item.maxrepel.super_repel.tooltip": "Um item que afasta selvagem Pokémon para que você não vai encontrá-los. Dura mais do que um Repel.",
-  "item.maxrepel.max_repel.tooltip": "Um item que afasta selvagem Pokémon para que você não vai encontrá-los. Dura mais do que um Super Repel."
+  "item.maxrepel.max_repel.tooltip": "Um item que afasta selvagem Pokémon para que você não vai encontrá-los. Dura mais do que um Super Repelente."
 }
