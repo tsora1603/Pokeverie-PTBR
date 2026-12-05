@@ -1,0 +1,25 @@
+{
+  "name": "O ritmo da construção",
+  "icon": "yuushya:extra_shapes_blueprint",
+  "category": "yuushya:building_techniques",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "\"Ritmo\" é um termo informal das artes visuais para descrever uma imagem: dizemos que ela \"tem ritmo\", que o \"ritmo é ágil\" ou que o \"ritmo é confuso\". Numa obra com \"ritmo\", os elementos se distribuem com cadência, alternando altos e baixos: num trecho, tudo se entrelaça em detalhes e cores; noutro, há espaço vazio e cores calmas. A construção, que também é arte, segue o mesmo princípio."
+    },
+    {
+      "type": "text",
+      "text": "O Yuushya oferece muitos materiais e uma poderosa modelagem de blocos, para você adicionar detalhes sem fim às suas construções. Mas isso não quer dizer que uma construção cheia de detalhes em todo canto seja agradável de ver. Sem ritmo, ela cansa os olhos e não tem um ponto de foco.$(br2)Tenho certeza de que quem usa o mod já é um ótimo construtor e conhece bem isso. Então aqui vão só algumas notas sobre os dois pontos ligados ao ritmo: a distribuição dos elementos e a das cores."
+    },
+    {
+      "type": "text",
+      "text": "Distribuição dos elementos: o olho sempre vê primeiro a parte mais complexa de uma imagem. Então capriche nos detalhes onde quer chamar a atenção, criando contraste de densidade com as áreas mais vazias ao redor, como uma mesa cheia de objetos numa sala ampla.$(br2)Distribuição das cores: o olho sempre vê primeiro onde há mais contraste, mais variedade de tons ou cores mais vivas. Contraste: entre um grupo de ursos-pardos e um de pandas, você olha primeiro para os pandas, porque"
+    },
+    {
+      "type": "text",
+      "text": "o contraste deles é forte. Variedade de tons: entre um monte de mangas, laranjas e mamões e outro de morangos, mirtilos e ameixas verdes, você olha primeiro para o segundo. Cores vivas: como alguns flamingos no meio de um bando de cisnes brancos.$(br2)$(br2)Experimente fazer suas vielas estreitas chamarem mais atenção que as avenidas!"
+    }
+  ]
+}

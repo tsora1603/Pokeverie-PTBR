@@ -1,0 +1,27 @@
+{
+  "advancement": "soulhome:main/obtained_soul_key",
+  "category": "soulhome:basics",
+  "icon": "soulhome:soulkey",
+  "name": "Chave da Alma",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Ei, muito bem! Você conseguiu obter a peça central deste mod. Agora só falta entrar na sua alma segurando [$(k:use)]. Algumas partículas vão aparecer aos seus pés, num círculo que vai se alargando e mostra a área de efeito."
+    },
+    {
+      "type": "text",
+      "text": "Se você segurar [$(k:use)] pela duração completa, você e todas as outras entidades dentro do círculo serão transportados para a sua alma. É assim que você leva amigos e animais para a sua alma."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "soulhome:soulkey",
+      "text": "Basta um pouco de ferro e uma pérola do ender",
+      "title": "Chave da Alma"
+    }
+  ],
+  "priority": false,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": 3,
+  "turnin": "soulhome:main/obtained_soul_key"
+}

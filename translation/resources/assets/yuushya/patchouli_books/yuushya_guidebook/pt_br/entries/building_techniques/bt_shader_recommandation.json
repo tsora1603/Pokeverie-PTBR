@@ -1,0 +1,25 @@
+{
+  "name": "Efeitos PBR e shaders recomendados",
+  "icon": "yuushya:oriental_lantern",
+  "category": "yuushya:building_techniques",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Hoje os principais mods de shaders do Minecraft são o Optifine e o Iris Shaders. Nós recomendamos o Optifine, porque ele traz o efeito CTM de que o Yuushya precisa, algo que o Iris Shaders ainda não faz."
+    },
+    {
+      "type": "text",
+      "text": "Alguns blocos do Yuushya têm efeitos PBR, como o asfalto molhado que reflete a luz, o aço com reflexo, as janelas etc. Por isso, recomendamos instalar um shader com suporte a esse efeito, como o BSL. No BSL o PBR precisa ser ativado à mão: no BSL_V8.0, por exemplo, ative a opção Advanced Materials em Configurações de vídeo > Shaders > Configurações do shader > Material."
+    },
+    {
+      "type": "text",
+      "text": "Shaders recomendados:$(br2)BSL$(br)Complementary Shaders$(br)Chocapic13’s Shaders$(br)Kappa$(br2)Recomendamos evitar pacotes de shaders da família SEUS, porque a maioria deles não lida muito bem com blocos translúcidos"
+    },
+    {
+      "type": "text",
+      "text": "."
+    }
+  ]
+}

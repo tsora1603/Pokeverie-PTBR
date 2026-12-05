@@ -1,0 +1,19 @@
+{
+  "category": "soulhome:basics",
+  "icon": "soulhome:guide",
+  "name": "Guia",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Seu guia para tudo no mod! Ainda não há muita coisa, mas versões futuras vão permitir construir estruturas dentro da sua alma para ganhar benefícios quando você estiver fora dela. "
+    },
+    {
+      "type": "text",
+      "text": "Por exemplo, construir uma fazenda numa estrutura multibloco específica pode fazer você ganhar mais saciedade com tudo o que comer. Ou talvez você construa um arsenal para ganhar um bônus de resistência. Por enquanto, porém, só existe a $(l:soulhome:category.basics/entry.soul_key)$(item)Chave da Alma$(0) $(/l)"
+    }
+  ],
+  "priority": false,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": 2
+}

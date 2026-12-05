@@ -1,0 +1,17 @@
+{
+  "advancement": "soulhome:main/blank",
+  "category": "soulhome:multiblocks",
+  "icon": "soulhome:guide",
+  "name": "Em branco",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Em branco, em branco, em branco! ",
+      "title": "soulhome:guide"
+    }
+  ],
+  "priority": true,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": -10
+}

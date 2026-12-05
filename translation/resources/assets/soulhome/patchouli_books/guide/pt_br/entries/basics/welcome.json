@@ -1,0 +1,29 @@
+{
+  "category": "soulhome:basics",
+  "icon": "soulhome:guide",
+  "name": "Boas-vindas",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Ei, obrigado por conferir este mod! Ele nasceu do meu amor pela $(item)Spectre Key$(0) do $(thing)RandomThings$(0). $(p)A ideia de ter uma área segura numa outra dimensão, para onde você pode ir e voltar, era muito atraente. "
+    },
+    {
+      "type": "text",
+      "text": "Esta versão atual do SoulHome é bem básica, com uma barreira de entrada baixa de propósito. $(p)Mas há coisas empolgantes chegando nas próximas versões, então espero que você continue por aqui!"
+    },
+    {
+      "type": "text",
+      "text": "Se ainda não souber por onde começar, este livro (e as conquistas) deve ajudar a descobrir qual é o próximo passo. O livro desbloqueia novas entradas a cada conquista concluída.$(p) $(p)Por enquanto, aqui vai uma dica:"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "soulhome:soulkey",
+      "text": "Basta um pouco de ferro e uma pérola do ender",
+      "title": "Chave da Alma"
+    }
+  ],
+  "priority": true,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": -10
+}

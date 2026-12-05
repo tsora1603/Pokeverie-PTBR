@@ -1,0 +1,23 @@
+{
+  "advancement": "soulhome:main/obtained_soul_key",
+  "category": "soulhome:basics",
+  "icon": "soulhome:personal_soulkey",
+  "name": "Chave da Alma Pessoal",
+  "pages": [
+    {
+      "type": "text",
+      "text": "E se você tiver amigos que queira deixar acessar a sua alma? Parece perigoso para mim, mas tudo bem, sem julgamentos. $(p)$(p)Assim como a outra, segure [$(k:use)] pela duração completa: você e todas as outras entidades dentro do círculo serão transportados para a alma definida na chave."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "soulhome:personal_soulkey",
+      "text": "Parecida com a chave padrão, mas usa um olho do ender.",
+      "title": "Chave da Alma"
+    }
+  ],
+  "priority": false,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": 3,
+  "turnin": "soulhome:main/obtained_soul_key"
+}

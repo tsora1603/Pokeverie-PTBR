@@ -1,0 +1,30 @@
+{
+  "name": "Modelagem de blocos: operações básicas",
+  "icon": "yuushya:pos_trans_item",
+  "category": "yuushya:mod_functions",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "yuushya:pos_trans_item",
+      "title": "Mover",
+      "link_recipe": false,
+      "text": "Com o 【Deslocador de Camada de Bloco de Entidade】 na mão principal, use os botões esquerdo e direito num 【bloco de entidade】 para deslocá-lo num eixo; com ele na mão secundária, clique com o botão direito no ar para alternar entre os eixos X, Y e Z."
+    },
+    {
+      "type": "spotlight",
+      "item": "yuushya:rot_trans_item",
+      "title": "Girar",
+      "link_recipe": false,
+      "text": "Com o 【Rotacionador de Camada de Bloco de Entidade】 na mão principal, use os botões esquerdo e direito num 【bloco de entidade】 para girá-lo num eixo; com ele na mão secundária, clique com o botão direito no ar para alternar entre os eixos X, Y e Z.$(br2)Em geral, para materiais colocados no chão, use o eixo Y"
+    },
+    {
+      "type": "spotlight",
+      "item": "yuushya:scale_trans_item",
+      "title": "Redimensionar",
+      "link_recipe": false,
+      "text": "Com o 【Dimensionador de Camada de Bloco de Entidade】 na mão principal, clique com o botão esquerdo num 【bloco de entidade】 para diminuí-lo e com o direito para aumentá-lo."
+    }
+  ]
+}

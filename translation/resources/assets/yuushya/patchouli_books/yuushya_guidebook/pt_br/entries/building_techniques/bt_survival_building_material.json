@@ -1,0 +1,36 @@
+{
+  "name": "Materiais no modo sobrevivência",
+  "icon": "yuushya:the_encyclopedia",
+  "category": "yuushya:building_techniques",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Esta seção mostra como obter todos os materiais de construção no modo sobrevivência.$(br2)No jogo, você fabrica facilmente os 【protótipos】 dos materiais. Coloque um protótipo no cortador de pedras para escolher o material que quiser.$(br2)Cada protótipo dá acesso aos materiais da aba correspondente do inventário criativo. As receitas dos 【protótipos】 (sem formato fixo) estão abaixo."
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:block_blueprint",
+      "recipe2": "yuushya:deco_blueprint",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:dailylife_stuff_blueprint",
+      "recipe2": "yuushya:sign_blueprint",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:furniture_blueprint",
+      "recipe2": "yuushya:facility_blueprint",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:extra_shapes_blueprint",
+      "title": ""
+    }
+  ]
+}

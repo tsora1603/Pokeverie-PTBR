@@ -1,0 +1,61 @@
+{
+  "name": "Ferramentas no modo sobrevivência",
+  "icon": "yuushya:the_encyclopedia",
+  "category": "yuushya:building_techniques",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Esta seção mostra como obter as ferramentas no modo sobrevivência.$(br2)Você, que já deixou pegadas em todos os cantos do mundo, entendeu a essência do mundo dos blocos e ganhou o reconhecimento dele."
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:the_encyclopedia",
+      "recipe2": "yuushya:shimmering_pearl",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:everlasting_wood",
+      "recipe2": "yuushya:sprouting_dirt",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:floating_bloom",
+      "recipe2": "yuushya:sparking_flame",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:pos_trans_item",
+      "recipe2": "yuushya:micro_pos_trans_item",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:rot_trans_item",
+      "recipe2": "yuushya:scale_trans_item",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:slot_trans_item",
+      "recipe2": "yuushya:get_showblock_item",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:get_blockstate_item",
+      "recipe2": "yuushya:move_transformdata_item",
+      "title": ""
+    },
+    {
+      "type": "crafting",
+      "recipe": "yuushya:get_lit_item",
+      "recipe2": "yuushya:form_trans_item",
+      "title": ""
+    }
+  ]
+}

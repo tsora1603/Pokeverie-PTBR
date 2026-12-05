@@ -1,0 +1,17 @@
+{
+  "name": "Blocos idênticos?",
+  "icon": "yuushya:a_pink_blindwall",
+  "category": "yuushya:building_techniques",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "No inventário criativo do mod, você sempre encontra alguns blocos idênticos: há 2 esteiras iguais, 2 painéis de parede iguais e até 3 janelas iguais! Por quê?$(br2)"
+    },
+    {
+      "type": "text",
+      "text": "Esses blocos idênticos costumam ter o efeito de textura conectada do Optifine, e cada um tem sua própria textura conectada, independente da do outro. Assim, um bloco pode interromper a conexão de textura do outro, dando mais variedade às fachadas.$(br2)Experimente combinar esses blocos \"idênticos\"! Além disso, transformar um bloco com textura conectada em bloco de entidade com a Cabaça de Entitização é outra forma de interromper a conexão. Teste as duas!"
+    }
+  ]
+}

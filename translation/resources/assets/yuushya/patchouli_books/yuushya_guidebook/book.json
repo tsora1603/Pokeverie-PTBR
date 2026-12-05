@@ -1,0 +1,9 @@
+{
+  "name": "Guia do Yuushya",
+  "landing_text": "Boas-vindas ao guia do Yuushya! Aqui você encontra como usar as funções do mod e algumas dicas de construção.$(br)$(br)$(l:http://yuushya.com/t/)Site oficial do Yuushya$(/l)",
+  "version": 1,
+  "show_toasts": false,
+  "show_progress": false,
+  "use_resource_pack": true,
+  "model": "yuushya:yuushya_guidebook"
+}

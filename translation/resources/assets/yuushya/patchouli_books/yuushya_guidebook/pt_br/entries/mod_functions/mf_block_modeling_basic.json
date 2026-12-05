@@ -1,0 +1,20 @@
+{
+  "name": "Modelagem de blocos: básico",
+  "icon": "yuushya:get_showblock_item",
+  "category": "yuushya:mod_functions",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Esta seção apresenta a 【modelagem de blocos】 do mod, um sistema para deslocar, girar e mesclar modelos de blocos que muda o jeito tradicional de construir no Minecraft.$(br2)Com algumas ferramentas, você pode mover, girar, redimensionar ou combinar qualquer modelo de bloco dentro de certos limites, como num programa de modelagem. Isso vale até para blocos de outros mods!"
+    },
+    {
+      "type": "spotlight",
+      "item": "yuushya:get_showblock_item",
+      "title": "Transforme blocos em blocos de entidade com a Cabaça de Entitização",
+      "link_recipe": false,
+      "text": "A 【Cabaça de Entitização】 é o item mais importante da modelagem de blocos. As ferramentas de deslocamento, rotação etc. do Yuushya não funcionam em blocos comuns: antes, a 【Cabaça de Entitização】 precisa transformar o bloco comum num 【bloco de entidade】, um estado editável, para depois ele poder ser modificado.$(br2)Segurando a 【Cabaça de Entitização】 na mão principal, clique com o botão direito num bloco para transformá-lo num 【bloco de entidade】."
+    }
+  ]
+}

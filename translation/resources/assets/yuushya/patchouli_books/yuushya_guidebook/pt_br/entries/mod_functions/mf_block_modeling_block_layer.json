@@ -1,0 +1,53 @@
+{
+  "name": "Modelagem de blocos: camadas",
+  "icon": "yuushya:pos_trans_item",
+  "category": "yuushya:mod_functions",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "text",
+      "text": "A ideia de 【camadas do bloco de entidade】 veio da função 【mesclar blocos】 das versões antigas do Yuushya. Ela dá ao 【bloco de entidade】 algo parecido com as camadas do Photoshop: o 【bloco de entidade】 vira uma \"tela\", e os blocos dentro dele viram \"camadas\", permitindo mesclar vários (infinitos) blocos no espaço de 1 bloco."
+    },
+    {
+      "type": "spotlight",
+      "item": "yuushya:slot_trans_item",
+      "link_recipe": false,
+      "title": "Trocar a camada selecionada",
+      "text": "Atenção: quase todas as operações num 【bloco de entidade】, como deslocar, redimensionar e girar, valem para a 【camada】 selecionada no momento.$(br2)Quando você transforma um bloco em 【bloco de entidade】 com a 【Cabaça de Entitização】 (um bloco de grama, por exemplo), a camada selecionada por padrão é justamente a do bloco de grama, então tudo o que você fizer vai valer para ele, como esperado."
+    },
+    {
+      "type": "text",
+      "text": "Na prática: para adicionar outro bloco a um 【bloco de entidade】 e mesclar os dois, o bloco novo ocupa uma 【camada】, então ele precisa ser colocado numa camada vazia.$(br2)A regra é: a camada mais alta de qualquer 【bloco de entidade】 é sempre vazia (não importa quantas camadas de blocos ele já tenha, a mais alta é sempre uma camada vazia)."
+    },
+    {
+      "type": "spotlight",
+      "item": "yuushya:slot_trans_item",
+      "link_recipe": false,
+      "title": "Alternador de Camada para Bloco de Entidade",
+      "text": "Com o 【Alternador de Camada para Bloco de Entidade】, clique com o botão esquerdo num 【bloco de entidade】 para selecionar a camada vazia, ou seja, a mais alta."
+    },
+    {
+      "type": "spotlight",
+      "item": "yuushya:get_blockstate_item",
+      "link_recipe": false,
+      "title": "Copiar e colar blocos comuns",
+      "text": "Segurando a 【Cabaça de Copiar&Colar】 na mão principal, clique com o botão direito num bloco comum para copiar o estado dele (direção e outros dados) para a cabaça.$(br2)Depois, com a camada vazia de um 【bloco de entidade】 selecionada, segure a 【Cabaça de Copiar&Colar】 na mão secundária e clique com o botão direito nesse 【bloco de entidade】 para colar o bloco copiado na camada vazia, mesclando os dois blocos."
+    },
+    {
+      "type": "text",
+      "title": "Mesclar mais blocos",
+      "text": "$(br)Na prática: para adicionar um 3º bloco a esse 【bloco de entidade】, use de novo o 【Alternador de Camada para Bloco de Entidade】 para selecionar a camada vazia mais alta e cole mais um bloco copiado com a 【Cabaça de Copiar&Colar】.$(br2)Repetindo isso, você mescla vários modelos de blocos no espaço de 1 bloco."
+    },
+    {
+      "type": "text",
+      "title": "Ajustar cada camada separadamente",
+      "text": "$(br)Segurando o 【Alternador de Camada para Bloco de Entidade】, use os botões esquerdo e direito num 【bloco de entidade】 com várias camadas para subir ou descer entre elas. A dica na tela mostra o conteúdo da camada atual. Depois de selecionar, use as ferramentas para deslocá-la, girá-la etc."
+    },
+    {
+      "type": "text",
+      "title": "Excluir uma camada",
+      "text": "$(br)Segurando a 【Cabaça de Copiar&Colar】, clique com o botão direito num 【bloco de entidade】 para excluir a camada selecionada (ela é recortada para a cabaça).$(br2)Ou, com o 【Alternador de Camada para Bloco de Entidade】 na mão secundária, clique com o botão direito num 【bloco de entidade】 para excluir a camada selecionada."
+    }
+  ]
+}

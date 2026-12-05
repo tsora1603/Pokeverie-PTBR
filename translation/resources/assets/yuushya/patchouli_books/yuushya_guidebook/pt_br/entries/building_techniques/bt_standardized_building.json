@@ -1,0 +1,17 @@
+{
+  "name": "Os padrões de construção do Yuushya",
+  "icon": "yuushya:extra_shapes_blueprint",
+  "category": "yuushya:building_techniques",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "O Yuushya tem seus próprios padrões de construção? Por exemplo, quantos blocos de largura tem uma pista de carros ou quantos blocos de altura tem uma casa comum?$(br2)A resposta é: sim e não. O jeito de construir com o mod não é rígido; você pode seguir o seu gosto e soltar a criatividade. Mas vale notar que, para combinar com modelos e texturas de 16x, a maioria dos modelos do mod foi ampliada."
+    },
+    {
+      "type": "text",
+      "text": "Na prática, a escala fica um pouco maior (normalmente 1 bloco equivale a 1 metro, mas com a maioria dos materiais do Yuushya 1 bloco equivale a uns 0,8 metro). Por isso, recomendamos aumentar um pouco as medidas de pistas, a altura dos andares etc., para combinar com a escala dos materiais do mod. O mundo de demonstração e as construções geradas com um clique são ótimos exemplos."
+    }
+  ]
+}
