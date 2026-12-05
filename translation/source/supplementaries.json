@@ -1820,6 +1820,27 @@
     "en": "Unknown",
     "mod": "Desconhecido"
   },
+  "commands.supplementaries.configs": {
+    "en": "Install Configured to access configs"
+  },
+  "commands.supplementaries.cage": {
+    "en": "Added %s to temporary Cage and Jars catchable list"
+  },
+  "commands.supplementaries.configs_reloaded": {
+    "en": "Supplementaries Configs reloaded!"
+  },
+  "commands.supplementaries.globe_changed": {
+    "en": "Globe seed changed"
+  },
+  "commands.supplementaries.globe_reset": {
+    "en": "Globe seed reset"
+  },
+  "commands.supplementaries.record.start": {
+    "en": "Noteblocks recording started"
+  },
+  "commands.supplementaries.record.stop": {
+    "en": "Noteblocks recording stopped: saved song at recorded_songs/%s"
+  },
   "message.supplementaries.compass": {
     "en": "X: %d, Z: %d"
   },

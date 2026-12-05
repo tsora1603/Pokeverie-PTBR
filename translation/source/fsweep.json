@@ -191,6 +191,69 @@
   "message.fsweep.nothing_to_store": {
     "en": "No storable items found in this container."
   },
+  "command.fsweep.usage": {
+    "en": "Usage: /fset <list|set|swap|reset>"
+  },
+  "command.fsweep.usage.list": {
+    "en": "- /fset list: show the default order and current custom order."
+  },
+  "command.fsweep.usage.set": {
+    "en": "- /fset set <id,id,id...>: set custom order (example: /fset set network,ae2,rs2,toms,sb,fxnt)."
+  },
+  "command.fsweep.usage.swap": {
+    "en": "- /fset swap <id1> <id2>: swap the positions of two targets."
+  },
+  "command.fsweep.usage.reset": {
+    "en": "- /fset reset: reset the custom order to the default order."
+  },
+  "command.fsweep.list.header": {
+    "en": "F-Sweep mode info"
+  },
+  "command.fsweep.list.cycle": {
+    "en": "- Mode cycle order: %s"
+  },
+  "command.fsweep.list.default_order": {
+    "en": "- Default mode order:"
+  },
+  "command.fsweep.list.custom_order": {
+    "en": "- Current custom order:"
+  },
+  "command.fsweep.list.order_entry": {
+    "en": "  %s. %s (%s)"
+  },
+  "command.fsweep.list.hint": {
+    "en": "- Available target IDs: %s"
+  },
+  "command.fsweep.list.priority_hint": {
+    "en": "- Hint: Custom mode follows this list from top to bottom; earlier targets are tried first, and settings are saved per player."
+  },
+  "command.fsweep.player_only": {
+    "en": "This command can only be used by an in-game player."
+  },
+  "command.fsweep.set.empty": {
+    "en": "Provide a target order, for example: /fset set network,ae2,rs2,toms,sb,fxnt"
+  },
+  "command.fsweep.set.unknown": {
+    "en": "Unknown target ID(s): %s"
+  },
+  "command.fsweep.set.deduped": {
+    "en": "Duplicate targets were found and kept only by first appearance."
+  },
+  "command.fsweep.set.success": {
+    "en": "Custom order updated: %s"
+  },
+  "command.fsweep.set.auto_append": {
+    "en": "Missing targets were automatically added to the end."
+  },
+  "command.fsweep.swap.same": {
+    "en": "Swap failed: the two targets must be different."
+  },
+  "command.fsweep.swap.success": {
+    "en": "Swap complete. Current custom order: %s"
+  },
+  "command.fsweep.reset.success": {
+    "en": "Custom order reset: %s"
+  },
   "value.fsweep.enabled": {
     "en": "Enabled"
   },
@@ -202,5 +265,53 @@
   },
   "value.fbutton.blacklist": {
     "en": "Blacklist"
+  },
+  "command.fbutton.status.header": {
+    "en": "F-Sweep button control"
+  },
+  "command.fbutton.status.system": {
+    "en": "- Button control system: %s"
+  },
+  "command.fbutton.status.button": {
+    "en": "- Global button: %s"
+  },
+  "command.fbutton.status.hotkey": {
+    "en": "- Global F hotkey: %s"
+  },
+  "command.fbutton.status.mode": {
+    "en": "- Rule mode: %s"
+  },
+  "command.fbutton.status.safe_guard": {
+    "en": "- High-risk menu guard: %s"
+  },
+  "command.fbutton.status.custom_rules": {
+    "en": "- Custom rule file: %s"
+  },
+  "command.fbutton.status.rule_count": {
+    "en": "- Loaded rule count: %s"
+  },
+  "command.fbutton.status.hint": {
+    "en": "- Usage: /fbutton reload, /fbutton on, /fbutton off, /fbutton button <on|off>, /fbutton hotkey <on|off>, /fbutton mode <whitelist|blacklist>"
+  },
+  "command.fbutton.reload.success": {
+    "en": "Reloaded button control config and synced it to online players."
+  },
+  "command.fbutton.on.success": {
+    "en": "Globally enabled both the button and the F hotkey."
+  },
+  "command.fbutton.off.success": {
+    "en": "Globally disabled both the button and the F hotkey."
+  },
+  "command.fbutton.button.success": {
+    "en": "Global button state set to: %s"
+  },
+  "command.fbutton.hotkey.success": {
+    "en": "Global F hotkey state set to: %s"
+  },
+  "command.fbutton.mode.success": {
+    "en": "Rule mode switched to: %s"
+  },
+  "command.fbutton.mode.unknown": {
+    "en": "Unknown rule mode. Use whitelist or blacklist."
   }
 }

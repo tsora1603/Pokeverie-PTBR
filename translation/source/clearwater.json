@@ -1,4 +1,10 @@
 {
+  "text.resourcefulconfig.clearwater.config.title": {
+    "en": "Clear Water"
+  },
+  "text.resourcefulconfig.clearwater.config.description": {
+    "en": "Clear Water is a mod that allows you to fully control the fog settings of Water, Lava, and even Powdered Snow!"
+  },
   "text.resourcefulconfig.clearwater.category.water": {
     "en": "Water Settings"
   },

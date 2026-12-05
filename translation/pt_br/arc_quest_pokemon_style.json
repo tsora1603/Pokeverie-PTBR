@@ -1,4 +1,10 @@
 {
   "gui.arc_quest_pokemon_style.hud_style.pokemon_day": "Pokémon Dia",
-  "gui.arc_quest_pokemon_style.hud_style.pokemon_night": "Pokémon Noite"
+  "gui.arc_quest_pokemon_style.hud_style.pokemon_night": "Pokémon Noite",
+  "arc_quest_pokemon_style.configuration.title": "Configuração do Arc Quest: Pokémon Style",
+  "arc_quest_pokemon_style.configuration.section.arc.quest.pokemon.style.client.toml": "Configurações do cliente",
+  "arc_quest_pokemon_style.configuration.section.arc.quest.pokemon.style.client.toml.title": "Configurações do estilo Pokémon",
+  "arc_quest_pokemon_style.configuration.style_visibility": "Visibilidade dos estilos",
+  "arc_quest_pokemon_style.configuration.hide_other_styles": "Ocultar outros estilos de HUD",
+  "arc_quest_pokemon_style.configuration.hide_other_styles.tooltip": "Quando ativado, as configurações do Arc Quest mostram só Pokémon Dia e Pokémon Noite."
 }

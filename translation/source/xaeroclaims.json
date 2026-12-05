@@ -14,6 +14,27 @@
   "xaeroclaims.boolean.true": {
     "en": "Yes"
   },
+  "xaeroclaims.config.forceLoadOnlyWhileOwnerOnline": {
+    "en": "Force-load only while owner is online"
+  },
+  "xaeroclaims.config.forceLoadOnlyWhileOwnerOnline.tooltip": {
+    "en": "Activate tickets only while the original owner is online. Teammates do not count. Quotas still apply when disabled."
+  },
+  "xaeroclaims.config.maxClaimChunks": {
+    "en": "Claim chunk quota"
+  },
+  "xaeroclaims.config.maxClaimChunks.tooltip": {
+    "en": "Cross-dimension claim quota per original owner UUID. Lowering it retains existing claims."
+  },
+  "xaeroclaims.config.maxForceLoadedChunks": {
+    "en": "Force-load chunk quota"
+  },
+  "xaeroclaims.config.maxForceLoadedChunks.tooltip": {
+    "en": "Cross-dimension force-load quota per original owner UUID. Zero disables addon tickets and retains marks."
+  },
+  "xaeroclaims.configuration.title": {
+    "en": "XaeroClaims server configuration"
+  },
   "xaeroclaims.error.claimed_by_other": {
     "en": "This chunk belongs to another player."
   },
@@ -325,5 +346,11 @@
   },
   "xaeroclaims.ui.unload_description": {
     "en": "Retain claims and remove force-load marks and their tickets."
+  },
+  "xaeroclaims.config.panelCollapsed": {
+    "en": "Collapse claims panel by default"
+  },
+  "xaeroclaims.config.panelCollapsed.tooltip": {
+    "en": "Show the green square when enabled. Double-clicking the icon saves the new state for the next launch."
   }
 }

@@ -148,5 +148,167 @@
   },
   "smsn.mod.aquamirae": {
     "en": "Aquamirae"
+  },
+  "config.smsn.@title": {
+    "en": "Save My Shit Network"
+  },
+  "config.smsn.sponsor.description": {
+    "en": "❤ Enjoy %1$s ? Support the author on %2$s ! ❤"
+  },
+  "config.smsn.sponsor.description.afdian": {
+    "en": "AFDIAN"
+  },
+  "config.smsn.unsupported.description": {
+    "en": "§6§lUnsupported field type: %s"
+  },
+  "config.smsn.@switch.true": {
+    "en": "§aAllow"
+  },
+  "config.smsn.@switch.false": {
+    "en": "§cNot allowed"
+  },
+  "config.smsn.@switch.enable": {
+    "en": "§aEnable"
+  },
+  "config.smsn.@switch.disabled": {
+    "en": "§cDisabled"
+  },
+  "config.smsn.mixins": {
+    "en": "Mixins"
+  },
+  "config.smsn.mixins.@description": {
+    "en": "§eDisabling the relevant Mixins will cause the associated features to stop working"
+  },
+  "config.smsn.mixins.modIdTooltip": {
+    "en": "Mod ID: §6%s"
+  },
+  "config.smsn.mixins.modLoaded": {
+    "en": " §aLoaded"
+  },
+  "config.smsn.general": {
+    "en": "General"
+  },
+  "config.smsn.general.aetherMoaSkinsFeature": {
+    "en": "The Aether MOA Skins Feature"
+  },
+  "config.smsn.general.ipnUpdateCheckAndUserTracking": {
+    "en": "Inventory Profiles Next update Check & user tracking"
+  },
+  "config.smsn.general.xaeroMapPatreonCheck": {
+    "en": "Xaero's Maps Patreon Check"
+  },
+  "config.smsn.general.xaeroMapVersionCheck": {
+    "en": "Xaero's Maps Update Check"
+  },
+  "config.smsn.general.petrolparkBadgeCheck": {
+    "en": "Petrolpark's Mods Badges Check"
+  },
+  "config.smsn.general.supplementariesCreditsCheck": {
+    "en": "Supplementaries supporter check"
+  },
+  "config.smsn.general.bagusLibSupportersCheck": {
+    "en": "Bagus Lib supporter check"
+  },
+  "config.smsn.general.immersiveEngineeringSpecialRevolvers": {
+    "en": "ImmersiveEngineering special revolver request"
+  },
+  "config.smsn.general.placeboTrails": {
+    "en": "Placebo Patreon Trails request"
+  },
+  "config.smsn.general.placeboWings": {
+    "en": "Placebo Patreon Wings request"
+  },
+  "config.smsn.general.irisUpdateCheck": {
+    "en": "Iris Shaders update check"
+  },
+  "config.smsn.general.actuallyAdditionsSpecialPeopleStuff": {
+    "en": "Actually Additions special people stuff"
+  },
+  "config.smsn.general.exposureGoldenCameraSkin": {
+    "en": "Exposure golden camera skin request"
+  },
+  "config.smsn.general.titaniumReward": {
+    "en": "Titanium reward request"
+  },
+  "config.smsn.general.ribbitsSupporterHat": {
+    "en": "Ribbits supporter hat request"
+  },
+  "config.smsn.general.mruApi": {
+    "en": "M.R.U API request"
+  },
+  "config.smsn.general.projecteUUIDCheck": {
+    "en": "ProjectE UUID request"
+  },
+  "config.smsn.general.hexereiSupporter": {
+    "en": "Hexerei supporter request"
+  },
+  "config.smsn.general.XxRexRaptorxXModsSupporterCheck": {
+    "en": "XxRexRaptorxX mods supporter check"
+  },
+  "config.smsn.general.tenshilibPatreon": {
+    "en": "TenshiLib Patreon check"
+  },
+  "config.smsn.general.arsnouveauRewards": {
+    "en": "Ars Nouveau reward request"
+  },
+  "config.smsn.general.immersiveportalsModInfoChecking": {
+    "en": "Immersive Portals mod info request"
+  },
+  "config.smsn.general.quarkContributorCheck": {
+    "en": "Quark Contributor Check"
+  },
+  "config.smsn.general.kiwiTier": {
+    "en": "Kiwi contributor reward"
+  },
+  "config.smsn.general.unionLibCosmeticsFeature": {
+    "en": "UnionLib cosmetics feature"
+  },
+  "config.smsn.general.unionLibSupporterCheck": {
+    "en": "UnionLib supporter check"
+  },
+  "config.smsn.general.alexModsContributorCheck": {
+    "en": "Alex's Mods Contributor Check"
+  },
+  "config.smsn.general.voidscapeDonator": {
+    "en": "Voidscape donator request"
+  },
+  "config.smsn.general.ironsLibPatreon": {
+    "en": "Iron's Lib Patreon check"
+  },
+  "config.smsn.general.aquamiraeKeepsakeCheck": {
+    "en": "Aquamirae keepsake check"
+  },
+  "config.smsn.qol": {
+    "en": "QoL"
+  },
+  "config.smsn.qol.versionCheckWarn": {
+    "en": "Version Check Warning"
+  },
+  "config.smsn.qol.citadelAprilFoolsContent": {
+    "en": "Citadel April Fools Content"
+  },
+  "config.smsn.qol.immersiveCavesDiscordMessage": {
+    "en": "Immersive Caves discord message"
+  },
+  "config.smsn.qol.quarkCelebration": {
+    "en": "Quark \"Celebration\""
+  },
+  "config.smsn.qol.quarkCelebration.ShowAll": {
+    "en": "Show All"
+  },
+  "config.smsn.qol.quarkCelebration.HideAll": {
+    "en": "Hide All"
+  },
+  "config.smsn.qol.quarkCelebration.HideLGBTQIA": {
+    "en": "Hide LGBTQIA+"
+  },
+  "config.smsn.qol.zetaSpamLogs": {
+    "en": "Zeta spam logs"
+  },
+  "config.smsn.qol.ribbitsNoMorePrideMonth": {
+    "en": "Ribbits Pride Month"
+  },
+  "config.smsn.qol.stopModRepostsMessages": {
+    "en": "StopModReposts Messages"
   }
 }

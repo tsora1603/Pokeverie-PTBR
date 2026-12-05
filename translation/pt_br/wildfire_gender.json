@@ -52,5 +52,8 @@
   "wildfire_gender.tooltip.bounce_warning": "Deixar a \"Intensidade do balanço\" num valor alto vai parecer bem artificial!",
   "wildfire_gender.cancer_awareness.title": "Ei, é o mês de conscientização sobre o câncer de mama!",
   "wildfire_gender.cancer_awareness.description": "Clique aqui para doar para a §dSusan G. Komen Foundation§f!",
-  "wildfire_gender.coming_soon": "Em breve"
+  "wildfire_gender.coming_soon": "Em breve",
+  "wildfire_gender.config.client": "Configuração do cliente. Esta configuração só existe no cliente",
+  "wildfire_gender.config.client.disable_rendering": "Substituição global que desativa toda a renderização relacionada ao mod (inclusive nos menus de gênero)",
+  "wildfire_gender.config.client.disable_sound_replacement": "Substituição global que desativa a troca dos sons dos jogadores por variantes femininas"
 }

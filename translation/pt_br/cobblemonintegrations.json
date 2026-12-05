@@ -1,6 +1,12 @@
 {
   "jei.cobblemon_drops.title": "Drops de Pokémon",
   "jei.evo_items.title": "Itens de Evolução",
+  "config.jade.plugin_cobblemonintegrations.pokemon_entity": "Entidade Pokémon",
+  "config.jade.plugin_cobblemonintegrations.healer": "Máquina de Cura",
+  "config.jade.plugin_cobblemonintegrations.berry_bush": "Arbusto de Baga",
+  "config.jade.plugin_cobblemonintegrations.fossil_analyzer": "Analisador de Fósseis",
+  "config.jade.plugin_cobblemonintegrations.campfire_pot": "Panela de Fogueira",
+  "config.jade.plugin_cobblemonintegrations.tm_machine": "Máquina de TM",
   "cobblemonintegrations.jade.pokemon_entity.dex_status": "%s",
   "cobblemonintegrations.jade.pokemon_entity.display_name": "%s",
   "cobblemonintegrations.jade.pokemon_entity.nickname": "§f\"%s§f\"",

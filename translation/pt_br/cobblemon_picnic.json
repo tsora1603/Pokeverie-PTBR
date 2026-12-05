@@ -45,6 +45,7 @@
   "hud.cobblemon_picnic.shiny_aura": "Shiny Aura ✦ %s de chance",
   "hud.cobblemon_picnic.shiny_aura_seats": "Shiny Aura ✦ %s sentados",
   "hud.cobblemon_picnic.shiny_aura_detail": "%s/%s sentados · 1 em %s",
+  "title.cobblemon_picnic.config": "Configuração do Cobblemon Picnic",
   "category.cobblemon_picnic.general": "Geral",
   "category.cobblemon_picnic.tiers": "Categorias",
   "category.cobblemon_picnic.aura": "Shiny Aura",

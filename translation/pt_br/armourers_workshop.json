@@ -1,6 +1,7 @@
 {
   "chat.armourers_workshop.updateDownload": "[Baixar]",
   "colourFamily.armourers_workshop.minecraft": "Minecraft",
+  "commands.armourers_workshop.armourers.error.notFoundSkin": "Não foi possível encontrar o arquivo de skin '%s'",
   "exception.armourers_workshop.load.notSupportContent": "O armoreiro não consegue carregar skins avançadas.",
   "inventory.armourers_workshop.armourer.displaySettings.textureModel.wide": "Larga",
   "inventory.armourers_workshop.armourer.displaySettings.textureModel.slim": "Fina",

@@ -39,7 +39,13 @@
   ],
   "namespaces": {
     "pokeverie": {
-      "priority": 1
+      "priority": 1,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\.",
+        "^commands?\\."
+      ]
     },
     "arc_quest": {
       "priority": 1,
@@ -48,7 +54,12 @@
       ]
     },
     "arc_quest_pokemon_style": {
-      "priority": 1
+      "priority": 1,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "cobblemonnpcarcquestcompat": {
       "priority": 1
@@ -90,10 +101,20 @@
         "^item\\.decs1",
         "^cobblemon\\.ui\\.edit\\.",
         "^cobblemon\\.ui\\.entity\\.behaviour_editor(?:\\.|$)"
+      ],
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
       ]
     },
     "mega_showdown": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "cobblemon_battle_tower": {
       "priority": 2
@@ -103,22 +124,48 @@
       "exclude": [
         "^cobblesafari\\.test\\.",
         "^cobblesafari\\.command\\."
+      ],
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
       ]
     },
     "cobbledollars": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "^commands?\\."
+      ]
     },
     "cobbledollars_villagers_overhaul_rca": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "^commands?\\."
+      ]
     },
     "cobblemon-battle-extras": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "cobblemon_party_extras": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "cobblemonraiddens": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "raidcinematic": {
       "priority": 2
@@ -130,13 +177,21 @@
       "priority": 2
     },
     "cobblebadges": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "^commands?\\."
+      ]
     },
     "badgebox": {
       "priority": 2
     },
     "cobblenav": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "cobbreeding": {
       "priority": 2
@@ -145,7 +200,12 @@
       "priority": 2
     },
     "cobblemon_picnic": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "cobbleloots": {
       "priority": 2
@@ -154,7 +214,12 @@
       "priority": 2
     },
     "cobblebash": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "cobblebash_screen": {
       "priority": 2
@@ -169,7 +234,12 @@
       "priority": 2
     },
     "more_cobblemon_tweaks": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "horizoncobblemonitems": {
       "priority": 2
@@ -202,13 +272,23 @@
       "priority": 2
     },
     "cobblemonintegrations": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "ezactions": {
       "priority": 2
     },
     "mine_chat": {
-      "priority": 2
+      "priority": 2,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     },
     "charta": {
       "priority": 3
@@ -239,6 +319,11 @@
       "priority": 2,
       "exclude": [
         "^asymmetricbattles\\.mod\\."
+      ],
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
       ]
     },
     "cobblemon_move_filter": {
@@ -253,15 +338,156 @@
     "travelerstitles": {
       "exclude": [
         "^(?!travelerstitles\\.(minecraft|commands)\\.)"
+      ],
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
       ]
     },
     "jeed": {
       "exclude": [
         "^effect\\.(?!(minecraft|mowziesmobs|quark)\\.)"
       ]
+    },
+    "artifacts": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "appleskin": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "jei": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "zeta": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "accessories_compat_layer": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "supplementaries": {
+      "allow": [
+        "^commands?\\."
+      ]
+    },
+    "smsn": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "quark": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "taxfreelevels": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "explorerscompass": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "jade": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "accessories": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "xaeroclaims": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "armourers_workshop": {
+      "allow": [
+        "^commands?\\."
+      ]
+    },
+    "beltborne_lanterns": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "fsweep": {
+      "allow": [
+        "^commands?\\."
+      ]
+    },
+    "lootr": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "wildfire_gender": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "waystones": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\.",
+        "^commands?\\."
+      ]
+    },
+    "clearwater": {
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     }
   },
   "lang_namespace": {
     "_arceus_custom": "cobblemon"
-  }
+  },
+  "_doc_allow": "allow (por namespace): padrões que voltam ao escopo mesmo batendo em global_exclude/exclude (telas de configuração e comandos que o jogador vê)."
 }

@@ -5,6 +5,87 @@
   "key.more_cobblemon_tweaks.open_config": {
     "en": "Open Config"
   },
+  "more_cobblemon_tweaks.config.option.overridden_tooltip": {
+    "en": "Overridden by Server"
+  },
+  "more_cobblemon_tweaks.config.option.pc_iv_display": {
+    "en": "IV Display"
+  },
+  "more_cobblemon_tweaks.config.option.pc_iv_display.tooltip": {
+    "en": "Adds a small widget to the pc menu showing the iv's of the previewed pokemon."
+  },
+  "more_cobblemon_tweaks.config.option.pc_colored_ivs": {
+    "en": "Colored IVs"
+  },
+  "more_cobblemon_tweaks.config.option.pc_colored_ivs.tooltip": {
+    "en": "If enabled, the IVs in the iv display will be colored matching their respective power items."
+  },
+  "more_cobblemon_tweaks.config.option.pc_colored_ivs.requirements": {
+    "en": "Colored IVs requires IV Display to be enabled!"
+  },
+  "more_cobblemon_tweaks.config.option.pc_multi_select": {
+    "en": "Multi-Select"
+  },
+  "more_cobblemon_tweaks.config.option.pc_multi_select.tooltip": {
+    "en": "If enabled, adds a button to the PC to allow selecting multiple pokemon at once for moving or releasing."
+  },
+  "more_cobblemon_tweaks.config.option.pc_box_view": {
+    "en": "PC Box View"
+  },
+  "more_cobblemon_tweaks.config.option.pc_box_view.tooltip": {
+    "en": "If enabled, adds a button to the PC to allow opening a pc box view."
+  },
+  "more_cobblemon_tweaks.config.option.enhanced_egg_lore": {
+    "en": "Enhanced Egg Lore"
+  },
+  "more_cobblemon_tweaks.config.option.enhanced_egg_lore.tooltip": {
+    "en": "Adds lore describing various information about the pokemon contained in an egg."
+  },
+  "more_cobblemon_tweaks.config.option.egg_encryption_warning": {
+    "en": "Egg Encryption Warning"
+  },
+  "more_cobblemon_tweaks.config.option.egg_encryption_warning.tooltip": {
+    "en": "If Enhanced Egg Lore is enabled, and an egg's encrypted, should MoreCobblemonTweaks warn you in the lore that it cannot read the egg's data?"
+  },
+  "more_cobblemon_tweaks.config.option.shiny_egg_indicator": {
+    "en": "Shiny Egg Indicator"
+  },
+  "more_cobblemon_tweaks.config.option.shiny_egg_indicator.tooltip": {
+    "en": "If Enhanced Egg Lore is enabled, should it display if an egg is shiny with a gold star?"
+  },
+  "more_cobblemon_tweaks.config.option.shiny_egg_indicator.requirements": {
+    "en": "Shiny Egg Indicator requires Enhanced Egg Lore to be enabled!"
+  },
+  "more_cobblemon_tweaks.config.option.perfect_iv_egg_indicator": {
+    "en": "Perfect IV Egg Indicator"
+  },
+  "more_cobblemon_tweaks.config.option.perfect_iv_egg_indicator.tooltip": {
+    "en": "If Enhanced Egg Lore is enabled, should it display if an egg has perfect IVs with a aqua triangle?"
+  },
+  "more_cobblemon_tweaks.config.option.perfect_iv_egg_indicator.requirements": {
+    "en": "Perfect IV Egg Indicator requires Enhanced Egg Lore to be enabled!"
+  },
+  "more_cobblemon_tweaks.config.option.minimum_iv_egg_indicator": {
+    "en": "Minimum IV Egg Indicator"
+  },
+  "more_cobblemon_tweaks.config.option.minimum_iv_egg_indicator.tooltip": {
+    "en": "If Enhanced Egg Lore is enabled, should it display if an egg has all 0 IVs with a red hazard triangle?"
+  },
+  "more_cobblemon_tweaks.config.option.minimum_iv_egg_indicator.requirements": {
+    "en": "Minimum IV Egg Indicator requires Enhanced Egg Lore to be enabled!"
+  },
+  "more_cobblemon_tweaks.config.option.text_egg_indicators": {
+    "en": "Text Egg Indicators"
+  },
+  "more_cobblemon_tweaks.config.option.text_egg_indicators.tooltip": {
+    "en": "If Enhanced Egg Lore is enabled, and an egg has any of the previous indicators, should they render as text instead of symbols?"
+  },
+  "more_cobblemon_tweaks.config.option.text_egg_indicators.requirements": {
+    "en": "Text Egg Indicators requires Enhanced Egg Lore to be enabled!"
+  },
+  "more_cobblemon_tweaks.config.option.waiting_for_updates": {
+    "en": "Waiting on cobblemon egg side-mods to update to 1.7.1!"
+  },
   "more_cobblemon_tweaks.pc_enhancements.iv_display.hp": {
     "en": "HP:"
   },

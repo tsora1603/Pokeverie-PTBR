@@ -4,6 +4,13 @@
   "xaeroclaims.batch.waiting": "%s/%s processados. Aguardando confirmação.",
   "xaeroclaims.boolean.false": "Não",
   "xaeroclaims.boolean.true": "Sim",
+  "xaeroclaims.config.forceLoadOnlyWhileOwnerOnline": "Forçar carregamento só com o dono online",
+  "xaeroclaims.config.forceLoadOnlyWhileOwnerOnline.tooltip": "Ativa os tickets só enquanto o dono original estiver online. Colegas de equipe não contam. As cotas continuam valendo quando desativado.",
+  "xaeroclaims.config.maxClaimChunks": "Cota de chunks reivindicados",
+  "xaeroclaims.config.maxClaimChunks.tooltip": "Cota de reivindicação entre dimensões por UUID do dono original. Diminuí-la mantém os territórios existentes.",
+  "xaeroclaims.config.maxForceLoadedChunks": "Cota de chunks com carregamento forçado",
+  "xaeroclaims.config.maxForceLoadedChunks.tooltip": "Cota de carregamento forçado entre dimensões por UUID do dono original. Zero desativa os tickets do complemento e mantém as marcações.",
+  "xaeroclaims.configuration.title": "Configuração do servidor do XaeroClaims",
   "xaeroclaims.error.claimed_by_other": "Este chunk pertence a outro jogador.",
   "xaeroclaims.error.cross_dimension": "Pedidos entre dimensões estão desativados.",
   "xaeroclaims.error.data_unavailable": "Não foi possível ler os dados de território. A proteção somente leitura está ativa; conserte o arquivo e reinicie o servidor.",
@@ -107,5 +114,7 @@
   "xaeroclaims.ui.unclaimed": "Não reivindicado",
   "xaeroclaims.ui.unknown": "Desconhecido (aguardando consulta)",
   "xaeroclaims.ui.unload": "Remover marcas de carregamento forçado",
-  "xaeroclaims.ui.unload_description": "Mantém os territórios e remove as marcas de carregamento forçado e os tickets delas."
+  "xaeroclaims.ui.unload_description": "Mantém os territórios e remove as marcas de carregamento forçado e os tickets delas.",
+  "xaeroclaims.config.panelCollapsed": "Recolher o painel de territórios por padrão",
+  "xaeroclaims.config.panelCollapsed.tooltip": "Mostra o quadrado verde quando ativado. Clicar duas vezes no ícone salva o novo estado para a próxima inicialização."
 }

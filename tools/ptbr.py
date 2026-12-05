@@ -153,6 +153,8 @@ def in_scope(key, rules):
     inc = rules.get('include')
     if inc and not any(re.search(p, key) for p in inc):
         return False
+    if any(re.search(p, key) for p in rules.get('allow', [])):
+        return True
     return not any(re.search(p, key) for p in rules.get('exclude', []))
 
 

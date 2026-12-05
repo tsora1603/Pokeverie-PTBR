@@ -5,6 +5,24 @@
   "jei.evo_items.title": {
     "en": "Evolution Items"
   },
+  "config.jade.plugin_cobblemonintegrations.pokemon_entity": {
+    "en": "Pokemon Entity"
+  },
+  "config.jade.plugin_cobblemonintegrations.healer": {
+    "en": "Healer"
+  },
+  "config.jade.plugin_cobblemonintegrations.berry_bush": {
+    "en": "Berry Bush"
+  },
+  "config.jade.plugin_cobblemonintegrations.fossil_analyzer": {
+    "en": "Fossil Analyzer"
+  },
+  "config.jade.plugin_cobblemonintegrations.campfire_pot": {
+    "en": "Campfire Pot"
+  },
+  "config.jade.plugin_cobblemonintegrations.tm_machine": {
+    "en": "TM Machine"
+  },
   "cobblemonintegrations.jade.pokemon_entity.dex_status": {
     "en": "%s"
   },

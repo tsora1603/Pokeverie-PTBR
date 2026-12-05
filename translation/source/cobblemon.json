@@ -10487,6 +10487,1109 @@
     "en": "Press %1$s to battle.",
     "mod": "Pressione %1$s para batalhar."
   },
+  "cobblemon.config.ui.allow_experience_from_pvp": {
+    "en": "Allow Experience from PvP",
+    "mod": "Permitir Experiência de PvP"
+  },
+  "cobblemon.config.ui.allow_experience_from_pvp.tooltip": {
+    "en": "Whether to allow Exp. gain from PvP battles.",
+    "mod": "Permitir ou não o ganho de experiência em batalhas PvP."
+  },
+  "cobblemon.config.ui.allow_spectating": {
+    "en": "Allow Spectating",
+    "mod": "Permitir Visualização"
+  },
+  "cobblemon.config.ui.allow_spectating.tooltip": {
+    "en": "Whether to allow battles to be spectated.",
+    "mod": "Permitir ou não que as batalhas sejam assistidas."
+  },
+  "cobblemon.config.ui.allow_starter_on_join": {
+    "en": "Allow Starter on Join",
+    "mod": "Permitir Inicial ao Entrar"
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_extra_large_multiplier": {
+    "en": "Alpha Size Extra Large Multiplier",
+    "mod": "Multiplicador de Tamanho de Alfa Enorme"
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_extra_large_multiplier.tooltip": {
+    "en": "Alpha size multiplier for Pokémon with hitboxes larger than 10 blocks.",
+    "mod": "Multiplicador de tamanho de alfa para Pokémon com hitbox maior que 10 blocos."
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_large_multiplier": {
+    "en": "Alpha Size Large Multiplier",
+    "mod": "Multiplicador de Tamanho de Alfa Grande"
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_large_multiplier.tooltip": {
+    "en": "Alpha size multiplier for Pokémon with hitboxes between 1.5 and 10 blocks.",
+    "mod": "Multiplicador de tamanho de alfa para Pokémon com hitbox entre que 1,5 e 10 blocos."
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_medium_multiplier": {
+    "en": "Alpha Size Medium Multiplier",
+    "mod": "Multiplicador de Tamanho de Alfa Médio"
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_medium_multiplier.tooltip": {
+    "en": "Alpha size multiplier for Pokémon with hitboxes between 0.5 and 1.5 blocks.",
+    "mod": "Multiplicador de tamanho de alfa para Pokémon com hitbox entre 0,5 e 1,5 blocos."
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_small_multiplier": {
+    "en": "Alpha Size Small Multiplier",
+    "mod": "Multiplicador de Tamanho de Alfa Pequeno"
+  },
+  "cobblemon.config.ui.alpha_pokemon_size_small_multiplier.tooltip": {
+    "en": "Alpha size multiplier for Pokémon with hitboxes less than 0.5 blocks.",
+    "mod": "Multiplicador de tamanho de alfa para Pokémon com hitbox menor que 0,5 blocos."
+  },
+  "cobblemon.config.ui.ambient_pokemon_cry_ticks": {
+    "en": "Ambient Pokémon Cry Ticks",
+    "mod": "Tiques do som ambiente dos Pokémon"
+  },
+  "cobblemon.config.ui.ambient_pokemon_cry_ticks.tooltip": {
+    "en": "Ticks between Pokémon cries. (Currently unused)",
+    "mod": "Períodos entre os sons dos Pokémon. (Atualmente sem uso)"
+  },
+  "cobblemon.config.ui.animate_battle_tiles": {
+    "en": "Animate Battle Tiles",
+    "mod": "Animar Blocos de Batalha"
+  },
+  "cobblemon.config.ui.animate_battle_tiles.tooltip": {
+    "en": "Whether or not the battle portraits of Pokemon should be animated.",
+    "mod": "Animar ou não os retratos de batalha do Pokémon."
+  },
+  "cobblemon.config.ui.announce_drop_items": {
+    "en": "Announce Drop Items",
+    "mod": "Anunciar Itens Descartados"
+  },
+  "cobblemon.config.ui.announce_drop_items.tooltip": {
+    "en": "Whether to notify the Player of dropped items from defeating wild Pokémon.",
+    "mod": "Notificar ou não o jogador sobre itens descartados ao derrotar Pokémon selvagens."
+  },
+  "cobblemon.config.ui.apple_leftovers_chance": {
+    "en": "Apple Leftovers Chance",
+    "mod": "Chance de Sobras em Maçãs"
+  },
+  "cobblemon.config.ui.apple_leftovers_chance.tooltip": {
+    "en": "The chance to drop Leftovers when a Player eats an item that has #cobblemon:held/leaves_leftovers.",
+    "mod": "A chance de Sobras serem largadas quando um jogador come um item que tem #cobblemon:held/leaves_leftovers."
+  },
+  "cobblemon.config.ui.auto_update_showdown": {
+    "en": "Auto Update Showdown",
+    "mod": "Atualização Automática do Showdown"
+  },
+  "cobblemon.config.ui.auto_update_showdown.tooltip": {
+    "en": "Whether to automatically update Showdown to the version shipped in the current Cobblemon version.",
+    "mod": "Atualizar automaticamente o Showdown para a versão fornecida na versão atual do Cobblemon."
+  },
+  "cobblemon.config.ui.automatic_righting_delay": {
+    "en": "Automatic Righting Delay",
+    "mod": "Atraso de Correção Automática"
+  },
+  "cobblemon.config.ui.automatic_righting_delay.tooltip": {
+    "en": "The delay before rolling is undone in seconds. A negative value means righting is disabled, while a value of 0 means whenever mouse movement stops it will start undoing roll immediately.",
+    "mod": "O atraso antes do rolamento é desfeito em segundos. Um valor negativo significa que o endireitamento está desativado, enquanto um valor 0 significa que sempre que o movimento do mouse parar, ele começará a desfazer o rolamento imediatamente."
+  },
+  "cobblemon.config.ui.award_experience_on_battle_loss": {
+    "en": "Award Exp. on Battle Loss",
+    "mod": "Recompensar Exp. em Batalha Perdida"
+  },
+  "cobblemon.config.ui.award_experience_on_battle_loss.tooltip": {
+    "en": "Whether Pokémon receive Exp. for opponents they defeated even if the battle is lost. Requires 'Award Exp. to Fainted Pokémon' to be enabled for fainted Pokémon to benefit.",
+    "mod": "Se Pokémon recebem Exp. por oponentes que derrotaram mesmo se a batalha for perdida. Requer que 'Recompensar Exp. para Pokémon Desmaiados' seja habilitado para que Pokémon desmaiados se beneficiem."
+  },
+  "cobblemon.config.ui.award_experience_to_fainted_pokemon": {
+    "en": "Award Exp. to Fainted Pokémon",
+    "mod": "Recompensar Exp. para Pokémon Desmaiados"
+  },
+  "cobblemon.config.ui.award_experience_to_fainted_pokemon.tooltip": {
+    "en": "Whether fainted Pokémon receive Exp. for opponents they helped defeat before fainting.",
+    "mod": "Se Pokémon desmaiados recebem ou não Exp. de oponentes que ajudaram a derrotar antes de desmaiar."
+  },
+  "cobblemon.config.ui.baby_pokemon_level_duration": {
+    "en": "Baby Pokémon Level Duration",
+    "mod": "Duração de Nível para Pokémon Bebê"
+  },
+  "cobblemon.config.ui.baby_pokemon_level_duration.tooltip": {
+    "en": "The number of levels that a Pokémon is considered a baby for the purposes of appearing smaller than usual.",
+    "mod": "O número de níveis em que um Pokémon é considerado um bebê para os propósitos de parecer menor do que o comum."
+  },
+  "cobblemon.config.ui.baby_pokemon_size_multiplier": {
+    "en": "Baby Pokémon Minimum Size",
+    "mod": "Tamanho Mínimo para Pokémon Bebê"
+  },
+  "cobblemon.config.ui.baby_pokemon_size_multiplier.tooltip": {
+    "en": "The size multiplier applied to a level 1 Pokémon.",
+    "mod": "O multiplicador de tamanho aplicado à um Pokémon nível 1."
+  },
+  "cobblemon.config.ui.base_apricorn_tree_generation_chance": {
+    "en": "Base Apricorn Tree Generation Chance",
+    "mod": "Chance Base de Geração da Árvore de Azinheira"
+  },
+  "cobblemon.config.ui.base_apricorn_tree_generation_chance.tooltip": {
+    "en": "Multiplier on biome-based chance for Apricorn trees to spawn during world generation.",
+    "mod": "Multiplicador da chance por bioma de árvores de azinheira surgirem durante a geração de mundos."
+  },
+  "cobblemon.config.ui.battle_pvp_max_distance": {
+    "en": "Battle PvP Max Distance",
+    "mod": "Distância Máxima de Batalha PvP"
+  },
+  "cobblemon.config.ui.battle_pvp_max_distance.tooltip": {
+    "en": "The maximum distance at which PvP battles can occur.",
+    "mod": "A distância máxima em que as batalhas PvP podem ocorrer."
+  },
+  "cobblemon.config.ui.battle_spectate_max_distance": {
+    "en": "Battle Spectate Max Distance",
+    "mod": "Distância Máxima do Espectador de Batalha"
+  },
+  "cobblemon.config.ui.battle_spectate_max_distance.tooltip": {
+    "en": "The maximum distance at which players can spectate battles.",
+    "mod": "A distância máxima na qual os jogadores podem assistir às batalhas."
+  },
+  "cobblemon.config.ui.battle_wild_max_distance": {
+    "en": "Battle Wild Max Distance",
+    "mod": "Distância Máxima de Batalhas Selvagens"
+  },
+  "cobblemon.config.ui.battle_wild_max_distance.tooltip": {
+    "en": "The maximum distance at which wild battles can occur.",
+    "mod": "A distância máxima em que batalhas selvagens podem ocorrer."
+  },
+  "cobblemon.config.ui.big_root_propagation_chance": {
+    "en": "Big Root Propagation Chance",
+    "mod": "Chance de Propagação da Raiz Grande"
+  },
+  "cobblemon.config.ui.big_root_propagation_chance.tooltip": {
+    "en": "The chance that Big Roots will grow more roots where possible.",
+    "mod": "A chance de que as Raízes Grandes criem mais raízes onde for possível."
+  },
+  "cobblemon.config.ui.capture_calculator": {
+    "en": "Capture Calculator",
+    "mod": "Calculador de Captura"
+  },
+  "cobblemon.config.ui.capture_calculator.tooltip": {
+    "en": "The ID of the capture calculator. Can be added by another mod. If the ID doesn't exist it uses the default capture calculator.",
+    "mod": "O ID do calculador de captura. Pode ser adicionado por outro moderador. Se o ID não existir, ele usa o calculador de captura padrão."
+  },
+  "cobblemon.config.ui.category.battles": {
+    "en": "Battles",
+    "mod": "Batalhas"
+  },
+  "cobblemon.config.ui.category.debug": {
+    "en": "Debug",
+    "mod": "Depuração"
+  },
+  "cobblemon.config.ui.category.healing": {
+    "en": "Healing",
+    "mod": "Cura"
+  },
+  "cobblemon.config.ui.category.interface": {
+    "en": "Interface"
+  },
+  "cobblemon.config.ui.category.passive_status": {
+    "en": "Passive Status",
+    "mod": "Estado Passivo"
+  },
+  "cobblemon.config.ui.category.pokedex": {
+    "en": "Pokédex"
+  },
+  "cobblemon.config.ui.category.pokemon": {
+    "en": "Pokémon"
+  },
+  "cobblemon.config.ui.category.riding": {
+    "en": "Riding",
+    "mod": "Montarias"
+  },
+  "cobblemon.config.ui.category.spawning": {
+    "en": "Spawning",
+    "mod": "Geração"
+  },
+  "cobblemon.config.ui.category.starter": {
+    "en": "Starter",
+    "mod": "Inicial"
+  },
+  "cobblemon.config.ui.category.storage": {
+    "en": "Storage",
+    "mod": "Armazenamento"
+  },
+  "cobblemon.config.ui.category.world": {
+    "en": "World",
+    "mod": "Mundo"
+  },
+  "cobblemon.config.ui.data_monitor_alpha_rate": {
+    "en": "Data Monitor Alpha Rate",
+    "mod": "Taxa de Alfa no Monitor de Dados"
+  },
+  "cobblemon.config.ui.data_monitor_alpha_rate.tooltip": {
+    "en": "The chance for a Data Monitor Pokémon to be alpha. Calculated as 1/x.",
+    "mod": "A chance de um Pokémon do Monitor de Dados ser alfa. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.data_monitor_shiny_rate": {
+    "en": "Data Monitor Shiny Rate",
+    "mod": "Taxa de Shiny do Monitor de Dados"
+  },
+  "cobblemon.config.ui.data_monitor_shiny_rate.tooltip": {
+    "en": "The chance for a Data Monitor Pokémon to be shiny. Calculated as 1/x.",
+    "mod": "A chance de um Pokémon do Monitor de Dados ser um shiny. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.default_box_count": {
+    "en": "Default Box Count",
+    "mod": "Contagem Padrão de Caixas"
+  },
+  "cobblemon.config.ui.default_box_count.tooltip": {
+    "en": "The number of boxes available in the PC.",
+    "mod": "O número de caixas disponíveis no PC."
+  },
+  "cobblemon.config.ui.default_drop_item_method": {
+    "en": "Default Drop Item Method",
+    "mod": "Método Padrão de Descarte de Item"
+  },
+  "cobblemon.config.ui.default_drop_item_method.on_entity": {
+    "en": "On Entity",
+    "mod": "Na Entidade"
+  },
+  "cobblemon.config.ui.default_drop_item_method.on_entity.tooltip": {
+    "en": "Drops the item on the entity that is dying, if it exists. If not, drops at the position parsed into drops.",
+    "mod": "Larga o item na entidade que está morrendo, se ela existir. Caso contrário, solta na posição analisada em drops."
+  },
+  "cobblemon.config.ui.default_drop_item_method.on_player": {
+    "en": "On Player",
+    "mod": "No Jogador"
+  },
+  "cobblemon.config.ui.default_drop_item_method.on_player.tooltip": {
+    "en": "Drops the item on the player that caused the drop, if they exist. If not, drops at the position parsed into drops.",
+    "mod": "Solta o item no jogador que causou o descarte, se existir. Caso contrário, solta na posição analisada em drops."
+  },
+  "cobblemon.config.ui.default_drop_item_method.to_inventory": {
+    "en": "To Inventory",
+    "mod": "Para o Inventário"
+  },
+  "cobblemon.config.ui.default_drop_item_method.to_inventory.tooltip": {
+    "en": "Puts the item in the player's inventory or drops it on the ground if the inventory is full. If the player that caused the drop doesn't exist, it drops at the position parsed into drops.",
+    "mod": "Coloca o item no inventário do jogador ou o larga no chão se o inventário estiver cheio. Se o jogador que causou o descarte não existir, ele cairá na posição analisada em drops."
+  },
+  "cobblemon.config.ui.default_drop_item_method.tooltip": {
+    "en": "Defines how items are dropped (entity, player, or inventory).",
+    "mod": "Define como os itens são largados (entidade, jogador ou inventário)."
+  },
+  "cobblemon.config.ui.default_faint_timer": {
+    "en": "Default Faint Timer",
+    "mod": "Temporizador de Desmaio Padrão"
+  },
+  "cobblemon.config.ui.default_faint_timer.tooltip": {
+    "en": "How many seconds before reviving a fainted Pokémon.",
+    "mod": "Quantos segundos antes de um Pokémon desmaiado despertar."
+  },
+  "cobblemon.config.ui.default_flee_distance": {
+    "en": "Default Flee Distance",
+    "mod": "Distância de Fuga Padrão"
+  },
+  "cobblemon.config.ui.default_flee_distance.tooltip": {
+    "en": "How far away a Player must get to flee a battle (non-PvP). If the value is -1, battles cannot be fled.",
+    "mod": "A distância que um jogador deve percorrer para fugir de uma batalha (não PvP). Se o valor for -1, não é possível fugir das batalhas."
+  },
+  "cobblemon.config.ui.default_key_items": {
+    "en": "Default Key Items",
+    "mod": "Itens-Chave Padrão"
+  },
+  "cobblemon.config.ui.default_key_items.tooltip": {
+    "en": "The key items that players start with by default.",
+    "mod": "Os itens-chave que os jogadores recebem por padrão ao iniciar."
+  },
+  "cobblemon.config.ui.default_pastured_pokemon_limit": {
+    "en": "Default Pastured Pokémon Limit",
+    "mod": "Limite Padrão de Pokémon na Pastagem"
+  },
+  "cobblemon.config.ui.default_pastured_pokemon_limit.tooltip": {
+    "en": "The maximum Pokémon that can be placed in a Pasture block.",
+    "mod": "O máximo de Pokémon que pode ser colocado em um bloco de Pastagem."
+  },
+  "cobblemon.config.ui.despawner_far_distance": {
+    "en": "Far Distance",
+    "mod": "Longa Distância"
+  },
+  "cobblemon.config.ui.despawner_far_distance.tooltip": {
+    "en": "The maximum distance from a player where Pokémon can be despawned if they are older than the minimum age.",
+    "mod": "A distância máxima de um jogador onde Pokémon podem sumir se ele for mais velho que a idade mínima."
+  },
+  "cobblemon.config.ui.despawner_max_age_ticks": {
+    "en": "Max Age (Ticks)",
+    "mod": "Idade Máxima (Tiques)"
+  },
+  "cobblemon.config.ui.despawner_max_age_ticks.tooltip": {
+    "en": "The age (in game ticks) a Pokémon must reach before it can be despawned at the near distance boundary.",
+    "mod": "A idade (no tempo do jogo) que um Pokémon deve atingir antes de desaparecer em um limite de curta distância."
+  },
+  "cobblemon.config.ui.despawner_min_age_ticks": {
+    "en": "Min Age (Ticks)",
+    "mod": "Idade Mínima (Tiques)"
+  },
+  "cobblemon.config.ui.despawner_min_age_ticks.tooltip": {
+    "en": "The minimum age (in game ticks) a Pokémon must reach before it can be despawned at the far distance.",
+    "mod": "O mínimo de idade (no tempo do jogo) que um Pokémon deve alcançar antes de desaparecer em longa distância."
+  },
+  "cobblemon.config.ui.despawner_near_distance": {
+    "en": "Near Distance",
+    "mod": "Curta Distância"
+  },
+  "cobblemon.config.ui.despawner_near_distance.tooltip": {
+    "en": "The minimum distance from a player within which Pokémon are not despawned, regardless of age.",
+    "mod": "A distância mínima de um jogador onde Pokemón não desaparecem, independentemente da idade."
+  },
+  "cobblemon.config.ui.disable_roll": {
+    "en": "Disable Roll",
+    "mod": "Desativar Rolagem"
+  },
+  "cobblemon.config.ui.disable_roll.tooltip": {
+    "en": "Stop the camera from rolling.",
+    "mod": "Impedir que a câmera role."
+  },
+  "cobblemon.config.ui.display_controls_duration_seconds": {
+    "en": "Display Controls Overlay Duration",
+    "mod": "Duração da Sobreposição de Controles"
+  },
+  "cobblemon.config.ui.display_controls_duration_seconds.tooltip": {
+    "en": "How long in seconds the display controls overlay should stay on screen after mounting a Pokémon.",
+    "mod": "Por quanto tempo em segundos a sobreposição de controles deve permanecer na tela após montar um Pokémon."
+  },
+  "cobblemon.config.ui.display_entity_labels_when_crouching_only": {
+    "en": "Display Entity Labels When Crouching Only",
+    "mod": "Exibir Rótulos de Entidade Somente ao Agachar"
+  },
+  "cobblemon.config.ui.display_entity_labels_when_crouching_only.tooltip": {
+    "en": "Whether to display the name above a Pokémon only when crouching or at all times.",
+    "mod": "Se o nome acima de um Pokémon deve ser exibido somente quando agachado ou o tempo todo."
+  },
+  "cobblemon.config.ui.display_entity_level_label": {
+    "en": "Display Entity Level Label",
+    "mod": "Exibir Rótulo de Nível de Entidade"
+  },
+  "cobblemon.config.ui.display_entity_level_label.tooltip": {
+    "en": "Whether to display the level above a Pokémon.",
+    "mod": "Se deve ou não exibir o nível acima de um Pokémon."
+  },
+  "cobblemon.config.ui.display_entity_name_label": {
+    "en": "Display Entity Name Label",
+    "mod": "Exibir Rótulo do Nome da Entidade"
+  },
+  "cobblemon.config.ui.display_entity_name_label.tooltip": {
+    "en": "Whether to display the name above a Pokémon.",
+    "mod": "Se o nome acima de um Pokémon deve ser exibido."
+  },
+  "cobblemon.config.ui.display_name_for_unknown_pokemon": {
+    "en": "Display Name for Unknown Pokémon",
+    "mod": "Mostrar o nome de Pokémon desconhecidos"
+  },
+  "cobblemon.config.ui.display_name_for_unknown_pokemon.tooltip": {
+    "en": "Whether to display the name above a Pokémon if it has not been scanned with the Pokédex yet.",
+    "mod": "Se deve ou não exibir o nome acima de um Pokémon caso ele ainda não tenha sido escaneado com o Pokédex."
+  },
+  "cobblemon.config.ui.drops_after_death_animation": {
+    "en": "Drops After Death Animation",
+    "mod": "Descartado Após Animação de Morte"
+  },
+  "cobblemon.config.ui.drops_after_death_animation.tooltip": {
+    "en": "Whether Pokémon drop loot and Minecraft XP after their death animations are finished playing, or instantly upon death like vanilla mobs.",
+    "mod": "Se os Pokémon largam itens e XP do Minecraft após o término das animações de morte, ou instantaneamente após a morte, como os mobs da versão original."
+  },
+  "cobblemon.config.ui.enable_debug_keys": {
+    "en": "Enable Debug Keys",
+    "mod": "Habilitar Chaves de Depuração"
+  },
+  "cobblemon.config.ui.enable_debug_keys.tooltip": {
+    "en": "Enables additional commands and chat logging to assist with implementing Pokémon (see the wiki for a list of commands).",
+    "mod": "Habilita comandos adicionais e registro de bate-papo para auxiliar na implementação de Pokémon (consulte a wiki para obter uma lista de comandos)."
+  },
+  "cobblemon.config.ui.enable_in_flight_dismounting": {
+    "en": "Enable In-Flight Dismounting",
+    "mod": "Habilitar Descer da Montaria Durante o Voo"
+  },
+  "cobblemon.config.ui.enable_in_flight_dismounting.tooltip": {
+    "en": "Allows players to dismount while riding a Pokémon in the air. When disabled, dismounting is only possible while on the ground.",
+    "mod": "Permite que os jogadores desmontem um Pokémon enquanto estão no ar. Quando desativado, desmontar só é possível enquanto estiver no chão."
+  },
+  "cobblemon.config.ui.enable_spawning": {
+    "en": "Enable Spawning",
+    "mod": "Habilitar Geração"
+  },
+  "cobblemon.config.ui.enable_spawning.tooltip": {
+    "en": "Whether to allow Pokémon to spawn.",
+    "mod": "Permitir ou não que os Pokémon apareçam."
+  },
+  "cobblemon.config.ui.energy_root_chance": {
+    "en": "Energy Root Chance",
+    "mod": "Chance de Raiz de Energia"
+  },
+  "cobblemon.config.ui.energy_root_chance.tooltip": {
+    "en": "The chance that a Big Root will grow an Energy Root.",
+    "mod": "A chance de uma Raiz Grande desenvolver uma Raiz de Energia."
+  },
+  "cobblemon.config.ui.error.int_constraint": {
+    "en": "The value must be between %1$s and %2$s.",
+    "mod": "O valor deve estar entre %1$s e %2$s."
+  },
+  "cobblemon.config.ui.experience_multiplier": {
+    "en": "Experience Multiplier",
+    "mod": "Multiplicador de Experiência"
+  },
+  "cobblemon.config.ui.experience_multiplier.tooltip": {
+    "en": "Additional Exp. multiplier for Exp. calculation.",
+    "mod": "Multiplicador de Exp. adicional para cálculo de Exp."
+  },
+  "cobblemon.config.ui.experience_share_multiplier": {
+    "en": "Experience Share Multiplier",
+    "mod": "Multiplicador de Compartilhamento de Experiência"
+  },
+  "cobblemon.config.ui.experience_share_multiplier.tooltip": {
+    "en": "Multiplier of how much of the total Exp is given to a Pokémon holding an Exp. Share.",
+    "mod": "Multiplicador de quanto de Exp. total é dado a um Pokémon segurando um Compartilhador de Exp."
+  },
+  "cobblemon.config.ui.export_spawn_config": {
+    "en": "Export Spawn Config",
+    "mod": "Exportar Configuração de Geração"
+  },
+  "cobblemon.config.ui.export_spawn_config.tooltip": {
+    "en": "Whether to generate the spawn config for more specific spawning settings.",
+    "mod": "Se deve ou não gerar as definições de geração para configurações de geração mais específicas."
+  },
+  "cobblemon.config.ui.export_starter_config": {
+    "en": "Export Starter Config",
+    "mod": "Exportar Configuração Inicial"
+  },
+  "cobblemon.config.ui.export_starter_config.tooltip": {
+    "en": "Whether to generate starter.json for editing the starter list.",
+    "mod": "Se deve ou não gerar starter.json para editar a lista de iniciais."
+  },
+  "cobblemon.config.ui.faint_awaken_health_percent": {
+    "en": "Faint Awaken Health Percent",
+    "mod": "Porcentagem de Saúde ao Despertar do Desmaio"
+  },
+  "cobblemon.config.ui.faint_awaken_health_percent.tooltip": {
+    "en": "How much HP to restore when defaultFaintTimer is up.",
+    "mod": "Quanto PV restaurar quando o defaultFaintTimer estiver ativo."
+  },
+  "cobblemon.config.ui.fossil_machine_alpha_chance": {
+    "en": "Fossil Machine Alpha Chance",
+    "mod": "Chance de Alfa na Máquina de Fósseis"
+  },
+  "cobblemon.config.ui.fossil_machine_alpha_chance.tooltip": {
+    "en": "The chance for Pokémon from Fossil Machines to be an Alpha. Calculated as 1/x.",
+    "mod": "A chance de Pokémon vindos da Máquina de Fósseis serem Alfa. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.fossil_machine_shiny_chance": {
+    "en": "Fossil Machine Shiny Chance",
+    "mod": "Chance de Shiny da Máquina de Fósseis"
+  },
+  "cobblemon.config.ui.fossil_machine_shiny_chance.tooltip": {
+    "en": "The chance for Pokémon from Fossil Machines to be shiny. Calculated as 1/x.",
+    "mod": "A chance de Pokémon vindos da Máquina de Fósseis serem shiny. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.heal_percent": {
+    "en": "Heal Percent",
+    "mod": "Porcentagem de Cura"
+  },
+  "cobblemon.config.ui.heal_percent.tooltip": {
+    "en": "How much HP to restore when healTimer is up.",
+    "mod": "Quanto PV restaurar quando o healTimer estiver ativo."
+  },
+  "cobblemon.config.ui.heal_timer": {
+    "en": "Heal Timer",
+    "mod": "Temporizador de Cura"
+  },
+  "cobblemon.config.ui.heal_timer.tooltip": {
+    "en": "How many seconds between HP naturally restoring.",
+    "mod": "Quantos segundos entre a restauração natural de PV."
+  },
+  "cobblemon.config.ui.hide_unimplemented_pokemon_in_the_pokedex": {
+    "en": "Hide Unimplemented Pokémon in the Pokédex",
+    "mod": "Ocultar Pokémon não implementados no Pokédex"
+  },
+  "cobblemon.config.ui.hide_unimplemented_pokemon_in_the_pokedex.tooltip": {
+    "en": "Whether to hide unimplemented Pokémon from the Pokédex.",
+    "mod": "Ocultar ou não Pokémon não implementados do Pokédex."
+  },
+  "cobblemon.config.ui.honey_slather_alpha_chance": {
+    "en": "Honey Slather Alpha Chance",
+    "mod": "Chance de Alfa em Mel"
+  },
+  "cobblemon.config.ui.honey_slather_alpha_chance.tooltip": {
+    "en": "The chance for Pokémon influenced by slathered honey logs to be an Alpha. Calculated as 1/x.",
+    "mod": "A chance de Pokémon influenciados por troncos lambuzados de mel serem Alfa. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.honey_slather_shiny_chance": {
+    "en": "Honey Slather Shiny Chance",
+    "mod": "Chance de Shiny em Mel"
+  },
+  "cobblemon.config.ui.honey_slather_shiny_chance.tooltip": {
+    "en": "The chance for Pokémon influenced by slathered honey logs to be shiny. Calculated as 1/x.",
+    "mod": "A chance de Pokémon influenciados por troncos lambuzados de mel serem shiny. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.infinite_healer_charge": {
+    "en": "Infinite Healer Charge",
+    "mod": "Carga de Cura Infinita"
+  },
+  "cobblemon.config.ui.infinite_healer_charge.tooltip": {
+    "en": "Whether Healing Machines have infinite charges to heal Pokémon.",
+    "mod": "Se as Máquinas de Cura têm cargas infinitas para curar Pokémon."
+  },
+  "cobblemon.config.ui.infinite_ride_stamina": {
+    "en": "Infinite Ride Stamina",
+    "mod": "Energia da Corrida Infinita"
+  },
+  "cobblemon.config.ui.infinite_ride_stamina.tooltip": {
+    "en": "Whether rideable Pokémon have infinite stamina.",
+    "mod": "Se Pokémon montados têm energia infinita."
+  },
+  "cobblemon.config.ui.infinite_tm_uses": {
+    "en": "Infinite TM Uses",
+    "mod": "Usos Infinitos para TM"
+  },
+  "cobblemon.config.ui.infinite_tm_uses.tooltip": {
+    "en": "TMs are not consumed when teaching moves.",
+    "mod": "TMs não são consumidos ao ensinar movimentos."
+  },
+  "cobblemon.config.ui.invert_pitch": {
+    "en": "Invert Pitch",
+    "mod": "Inverter Inclinação"
+  },
+  "cobblemon.config.ui.invert_pitch.tooltip": {
+    "en": "Invert the direction for pitch (up and down).",
+    "mod": "Inverte a direção da inclinação (para cima e para baixo)."
+  },
+  "cobblemon.config.ui.invert_roll": {
+    "en": "Invert Roll",
+    "mod": "Inverter Rolamento"
+  },
+  "cobblemon.config.ui.invert_roll.tooltip": {
+    "en": "Invert the direction for Roll (rotating left and right).",
+    "mod": "Inverter a direção do rolamento (girando para a esquerda e para a direita)."
+  },
+  "cobblemon.config.ui.invert_yaw": {
+    "en": "Invert Yaw",
+    "mod": "Inverter Guinada"
+  },
+  "cobblemon.config.ui.invert_yaw.tooltip": {
+    "en": "Invert the direction for yaw (left and right).",
+    "mod": "Inverte a direção da guinada (esquerda e direita)."
+  },
+  "cobblemon.config.ui.lucky_egg_multiplier": {
+    "en": "Lucky Egg Multiplier",
+    "mod": "Multiplicador do Ovo da Sorte"
+  },
+  "cobblemon.config.ui.lucky_egg_multiplier.tooltip": {
+    "en": "Multiplier of how much of the total Exp is given to a Pokémon holding a Lucky Egg.",
+    "mod": "Multiplicador de quanto de Exp. total é dada a um Pokémon segurando um Ovo da Sorte."
+  },
+  "cobblemon.config.ui.max_dynamax_level": {
+    "en": "Max Dynamax Level",
+    "mod": "Nível Máximo do Dynamax"
+  },
+  "cobblemon.config.ui.max_dynamax_level.tooltip": {
+    "en": "The maximum Dynamax level Pokémon can be upgraded to.",
+    "mod": "O nível máximo de Dynamax para o qual um Pokémon pode ser melhorado."
+  },
+  "cobblemon.config.ui.max_healer_charge": {
+    "en": "Max Healer Charge",
+    "mod": "Carga Máxima da Máquina de Cura"
+  },
+  "cobblemon.config.ui.max_healer_charge.tooltip": {
+    "en": "The maximum amount of full HP restoration Healing Machines can have. 1 charge is equivalent to a Max Revive, plus PP restoration.",
+    "mod": "A quantidade máxima de restauração total de PV que Máquinas de Cura podem ter. 1 carga é equivalente a uma Reanimação Máxima, mais restauração de PP."
+  },
+  "cobblemon.config.ui.max_inserted_fossil_items": {
+    "en": "Max Inserted Fossil Items",
+    "mod": "Máximo de Itens Fósseis Inseridos"
+  },
+  "cobblemon.config.ui.max_inserted_fossil_items.tooltip": {
+    "en": "The maximum amount of fossils that can be added to the FossilAnalyzer.",
+    "mod": "A quantidade máxima de fósseis que podem ser adicionados ao Analisador de Fósseis."
+  },
+  "cobblemon.config.ui.max_nearby_blocks_horizontal_range": {
+    "en": "Max Nearby Blocks Horizontal Range",
+    "mod": "Alcance Horizontal Máximo de Blocos Próximos"
+  },
+  "cobblemon.config.ui.max_nearby_blocks_horizontal_range.tooltip": {
+    "en": "The maximum number of horizontal blocks away that a block can be for it to still be considered 'nearby' in a spawn condition. Lowering this value can slightly improve performance.",
+    "mod": "O número máximo de blocos horizontais que um bloco pode estar de outro para que ainda seja considerado 'próximo' em uma condição de spawn. Reduzir esse valor pode melhorar um pouco o desempenho."
+  },
+  "cobblemon.config.ui.max_nearby_blocks_vertical_range": {
+    "en": "Max Nearby Blocks Vertical Range",
+    "mod": "Alcance vertical máximo de blocos próximos"
+  },
+  "cobblemon.config.ui.max_nearby_blocks_vertical_range.tooltip": {
+    "en": "The maximum number of vertical blocks away that a block can be for it to still be considered 'nearby' in a spawn condition. Lowering this value can slightly improve performance.",
+    "mod": "O número máximo de blocos verticais de distância que um bloco pode estar para que ainda seja considerado 'próximo' em uma condição de geração. Reduzir esse valor pode melhorar um pouco o desempenho."
+  },
+  "cobblemon.config.ui.max_pokedex_scanning_detection_range": {
+    "en": "Max Pokédex Scanning Detection Range",
+    "mod": "Alcance Máximo de Detecção de Varredura do Pokédex"
+  },
+  "cobblemon.config.ui.max_pokedex_scanning_detection_range.tooltip": {
+    "en": "The maximum distance at which the Pokédex can detect and scan Pokémon.",
+    "mod": "A distância máxima na qual o Pokédex pode detectar e escanear Pokémon."
+  },
+  "cobblemon.config.ui.max_pokemon_friendship": {
+    "en": "Max Pokémon Friendship",
+    "mod": "Amizade Máxima do Pokémon"
+  },
+  "cobblemon.config.ui.max_pokemon_friendship.tooltip": {
+    "en": "The maximum friendship value.",
+    "mod": "O valor máximo de amizade."
+  },
+  "cobblemon.config.ui.max_pokemon_level": {
+    "en": "Max Pokémon Level",
+    "mod": "Nível máximo do Pokémon"
+  },
+  "cobblemon.config.ui.max_pokemon_level.tooltip": {
+    "en": "The maximum level Pokémon can get to.",
+    "mod": "O nível máximo que um Pokémon pode atingir."
+  },
+  "cobblemon.config.ui.max_roots_in_area": {
+    "en": "Max Roots in Area",
+    "mod": "Raízes Máximas na Área"
+  },
+  "cobblemon.config.ui.max_roots_in_area.tooltip": {
+    "en": "The maximum number of #cobblemon:roots that can generate within a 8x2x8 sphere.",
+    "mod": "O número máximo de #cobblemon:roots que podem ser gerados em uma esfera de 8x2x8."
+  },
+  "cobblemon.config.ui.max_vertical_correction_blocks": {
+    "en": "Max Vertical Correction Blocks",
+    "mod": "Blocos de Correção Vertical Máximo"
+  },
+  "cobblemon.config.ui.max_vertical_correction_blocks.tooltip": {
+    "en": "The maximum number of blocks that can be corrected when choosing a spawning area. The larger this value, the more reliably spawning will work in vertically bumpy terrain such as mountains. Raising this value only has a very small, negative impact on performance.",
+    "mod": "O número máximo de blocos que podem ser corrigidos ao escolher uma área de spawn. Quanto maior este valor, mais confiável será o spawn em terrenos com irregularidades verticais, como montanhas. Aumentar este valor tem apenas um impacto negativo muito pequeno no desempenho."
+  },
+  "cobblemon.config.ui.max_vertical_space": {
+    "en": "Max Vertical Space",
+    "mod": "Espaço vertical máximo"
+  },
+  "cobblemon.config.ui.max_vertical_space.tooltip": {
+    "en": "How far to check above a spawn location to investigate head room. This value exists for performance reasons but should never be less than the largest 'height'/'depth' condition in a spawn file.",
+    "mod": "A que distância verificar acima de um local de geração para investigar o espaço livre. Este valor existe por motivos de desempenho, mas nunca deve ser menor que a maior condição de 'altura'/'profundidade' em um arquivo de geração."
+  },
+  "cobblemon.config.ui.maximum_spawning_zone_distance_from_player": {
+    "en": "Maximum Spawning Zone Distance From Player",
+    "mod": "Distância Máxima de uma Zona de Geração a partir do Jogador"
+  },
+  "cobblemon.config.ui.maximum_spawning_zone_distance_from_player.tooltip": {
+    "en": "Maximum amount of blocks from the Player that Pokémon can spawn.",
+    "mod": "Quantidade máxima de blocos de um Jogador que um Pokémon pode surgir."
+  },
+  "cobblemon.config.ui.maximum_spawns_per_pass": {
+    "en": "Maximum Spawns Per Pass",
+    "mod": "Máximo de Spawns Por Passe"
+  },
+  "cobblemon.config.ui.maximum_spawns_per_pass.tooltip": {
+    "en": "The maximum number of spawns that can occur in a single pass of the spawning system. If the spawning zone dimensions are small, this option does very little.",
+    "mod": "O número máximo de gerações que podem ocorrer em um único passe do sistema de geração. Se as dimensões da zona de geração forem pequenas, essa opção não faz muita coisa."
+  },
+  "cobblemon.config.ui.minimum_distance_between_entities": {
+    "en": "Minimum Distance Between Entities",
+    "mod": "Distância Mínima entre Entidades"
+  },
+  "cobblemon.config.ui.minimum_distance_between_entities.tooltip": {
+    "en": "The minimum block distance between spawning Pokémon and existing Entities in the World. This prevents clustered Pokémon spawning.",
+    "mod": "A distância mínima de bloco entre Pokémon em geração e Entidades existentes no Mundo. Isso evita a geração de Pokémon agrupados."
+  },
+  "cobblemon.config.ui.minimum_level_range_max": {
+    "en": "Minimum Level Range Max",
+    "mod": "Intervalo Máximo de Nível Mínimo"
+  },
+  "cobblemon.config.ui.minimum_level_range_max.tooltip": {
+    "en": "The value considered to be the highest party Pokémon level when a player's party is empty or extremely low level. The higher this value, the higher the levels of Pokémon can be around players with no or very weak Pokémon.",
+    "mod": "O valor considerado como o nível máximo de Pokémon do grupo quando o grupo de um jogador está vazio ou com nível extremamente baixo. Quanto maior esse valor, maiores os níveis dos Pokémon ao redor de jogadores sem Pokémon ou com Pokémon muito fracos."
+  },
+  "cobblemon.config.ui.minimum_riding_scale": {
+    "en": "Minimum Pokémon Scale Modifier to Ride",
+    "mod": "Modificador de Escala de Pokémon Mínima para Montar"
+  },
+  "cobblemon.config.ui.minimum_riding_scale.tooltip": {
+    "en": "The scale at which a Pokémon can no longer be ridden.",
+    "mod": "A escala na qual um Pokémon não pode mais ser montado."
+  },
+  "cobblemon.config.ui.minimum_spawning_zone_distance_from_player": {
+    "en": "Minimum Spawning Zone Distance From Player",
+    "mod": "Distância Mínima de Zona de Geração a partir do Jogador"
+  },
+  "cobblemon.config.ui.minimum_spawning_zone_distance_from_player.tooltip": {
+    "en": "Minimum amount of blocks from the Player that Pokémon can spawn.",
+    "mod": "Quantidade mínima de blocos de um jogador que um Pokémon pode surgir."
+  },
+  "cobblemon.config.ui.mongo_db_connection_string": {
+    "en": "MongoDB Connection String",
+    "mod": "String de Conexão do MongoDB"
+  },
+  "cobblemon.config.ui.mongo_db_database_name": {
+    "en": "MongoDB Database Name",
+    "mod": "Nome do Banco de Dados MongoDB"
+  },
+  "cobblemon.config.ui.mongodb_connection_string.tooltip": {
+    "en": "The database connection string for your MongoDB database for Cobblemon data storage.",
+    "mod": "A string de conexão do banco de dados MongoDB para armazenamento de dados Cobblemon."
+  },
+  "cobblemon.config.ui.mongodb_database_name.tooltip": {
+    "en": "The name of the MongoDB for Cobblemon data storage.",
+    "mod": "O nome do MongoDB para armazenamento de dados do Cobblemon."
+  },
+  "cobblemon.config.ui.party_portrait_animations": {
+    "en": "Party Portrait Animations",
+    "mod": "Animações de Retratos da Equipe"
+  },
+  "cobblemon.config.ui.party_portrait_animations.always_animate": {
+    "en": "Always animate",
+    "mod": "Sempre Animar"
+  },
+  "cobblemon.config.ui.party_portrait_animations.always_animate.tooltip": {
+    "en": "Entire party animates unless fainted",
+    "mod": "Toda a equipe é animada, a menos que estejam desmaiados"
+  },
+  "cobblemon.config.ui.party_portrait_animations.animate_selected": {
+    "en": "Animate Selected",
+    "mod": "Animar Selecionados"
+  },
+  "cobblemon.config.ui.party_portrait_animations.animate_selected.tooltip": {
+    "en": "Selected Pokémon animates unless fainted",
+    "mod": "Pokémon selecionados são animados, a menos que estejam desmaiados"
+  },
+  "cobblemon.config.ui.party_portrait_animations.never_animate": {
+    "en": "Never Animate",
+    "mod": "Nunca Animar"
+  },
+  "cobblemon.config.ui.party_portrait_animations.never_animate.tooltip": {
+    "en": "No portraits animate",
+    "mod": "Nenhum retrato animado"
+  },
+  "cobblemon.config.ui.passive_statuses": {
+    "en": "Passive Statuses",
+    "mod": "Estados Passivos"
+  },
+  "cobblemon.config.ui.passive_statuses.tooltip": {
+    "en": "Range of seconds before clearing the status effect. The value is selected randomly from the range each time an effect is applied.",
+    "mod": "Intervalo de segundos antes de limpar o efeito de estado. O valor é selecionado aleatoriamente a partir do intervalo sempre que um efeito é aplicado."
+  },
+  "cobblemon.config.ui.pasture_block_update_ticks": {
+    "en": "Pasture Block Update Ticks",
+    "mod": "Tiques de Atualização em Blocos de Pastagem"
+  },
+  "cobblemon.config.ui.pasture_block_update_ticks.tooltip": {
+    "en": "The number of server ticks between Pasture block updates.",
+    "mod": "O número de tiques do servidor entre as atualizações do bloco de Pastagem."
+  },
+  "cobblemon.config.ui.pasture_max_per_chunk": {
+    "en": "Pasture Max per Chunk",
+    "mod": "Pastagem Máxima por Chunk"
+  },
+  "cobblemon.config.ui.pasture_max_per_chunk.tooltip": {
+    "en": "The maximum number of pastured Pokémon that can be sent out in a chunk.",
+    "mod": "O número máximo de Pokémon na Pastagem que podem ser enviados em uma chunk."
+  },
+  "cobblemon.config.ui.pasture_max_wander_distance": {
+    "en": "Pasture Max Wander Distance",
+    "mod": "Distância Máxima de Caminhada na Pastagem"
+  },
+  "cobblemon.config.ui.pasture_max_wander_distance.tooltip": {
+    "en": "The maximum amount of blocks a Pokémon can move from the Pasture block.",
+    "mod": "A quantidade máxima de blocos que um Pokémon pode se afastar do bloco de Pastagem."
+  },
+  "cobblemon.config.ui.pc_profile_animations": {
+    "en": "PC Profile Animations",
+    "mod": "Animações no Perfil do PC"
+  },
+  "cobblemon.config.ui.pc_profile_animations.always_animate": {
+    "en": "Always animate",
+    "mod": "Sempre Animar"
+  },
+  "cobblemon.config.ui.pc_profile_animations.always_animate.tooltip": {
+    "en": "Entire PC animates unless fainted",
+    "mod": "Todo o PC é animado, a menos que estejam desmaiados"
+  },
+  "cobblemon.config.ui.pc_profile_animations.animate_selected": {
+    "en": "Animate Selected",
+    "mod": "Animar Selecionados"
+  },
+  "cobblemon.config.ui.pc_profile_animations.animate_selected.tooltip": {
+    "en": "Selected Pokémon animates unless fainted",
+    "mod": "Pokémon selecionados são animados, a menos que estejam desmaiados"
+  },
+  "cobblemon.config.ui.pc_profile_animations.never_animate": {
+    "en": "Never Animate",
+    "mod": "Nunca Animar"
+  },
+  "cobblemon.config.ui.pc_profile_animations.never_animate.tooltip": {
+    "en": "No profiles animate",
+    "mod": "Nenhum retrato animado"
+  },
+  "cobblemon.config.ui.player_damage_pokemon": {
+    "en": "Player Damage Pokémon",
+    "mod": "Jogadores Causam Dano a Pokémon"
+  },
+  "cobblemon.config.ui.player_damage_pokemon.tooltip": {
+    "en": "Whether Players can attack Pokémon like normal Minecraft entities.",
+    "mod": "Se os jogadores podem atacar Pokémon como entidades normais do Minecraft."
+  },
+  "cobblemon.config.ui.poke_snack_pokemon_per_chunk": {
+    "en": "Poké Snack Pokémon per Chunk",
+    "mod": "Pokémon por Chunk de Poké Lanche"
+  },
+  "cobblemon.config.ui.poke_snack_pokemon_per_chunk.tooltip": {
+    "en": "The amount of Pokémon allowed within a Chunk when spawning via Poké Snacks.",
+    "mod": "A quantidade de Pokémon permitida em uma Chunk através de Poké Lanches."
+  },
+  "cobblemon.config.ui.pokemon_intrinsic_size_max": {
+    "en": "Pokémon Intrinsic Size Max",
+    "mod": "Tamanho Intrínseco Máximo de Pokémon"
+  },
+  "cobblemon.config.ui.pokemon_intrinsic_size_max.tooltip": {
+    "en": "Maximum intrinsic size multiplier for spawned Pokémon.",
+    "mod": "Multiplicador máximo de tamanho intrínseco para Pokémon gerados."
+  },
+  "cobblemon.config.ui.pokemon_intrinsic_size_min": {
+    "en": "Pokémon Intrinsic Size Min",
+    "mod": "Tamanho Intrínseco Mínimo de Pokémon"
+  },
+  "cobblemon.config.ui.pokemon_intrinsic_size_min.tooltip": {
+    "en": "Minimum intrinsic size multiplier for spawned Pokémon.",
+    "mod": "Multiplicador mínimo de tamanho intrínseco para Pokémon gerados."
+  },
+  "cobblemon.config.ui.pokemon_per_chunk": {
+    "en": "Pokémon per Chunk",
+    "mod": "Pokémon por Chunk"
+  },
+  "cobblemon.config.ui.pokemon_per_chunk.tooltip": {
+    "en": "The amount of Pokémon allowed within a Chunk when spawning.",
+    "mod": "A quantidade de Pokémon permitida em uma Chunk durante a geração."
+  },
+  "cobblemon.config.ui.pokemon_save_interval_seconds": {
+    "en": "Pokémon Save Interval Seconds",
+    "mod": "Intervalo de Segundos de Salvamento de Pokémon"
+  },
+  "cobblemon.config.ui.pokemon_save_interval_seconds.tooltip": {
+    "en": "Seconds between saving storage data to file. eg Party & PC data.",
+    "mod": "Segundos entre salvar dados armazenados em um arquivo. Por exemplo, dados do grupo e do PC."
+  },
+  "cobblemon.config.ui.predation_chance": {
+    "en": "Pokémon predation chance"
+  },
+  "cobblemon.config.ui.predation_chance.tooltip": {
+    "en": "Chance of Pokémon predating the enemy"
+  },
+  "cobblemon.config.ui.prevent_complete_party_deposit": {
+    "en": "Prevent Complete Party Deposit",
+    "mod": "Impedir Depósito Completo de Equipe"
+  },
+  "cobblemon.config.ui.prevent_complete_party_deposit.tooltip": {
+    "en": "Whether to prevent Players from depositing their last Party Pokémon into the PC.",
+    "mod": "Se deve ou não impedir que os jogadores depositem seus últimos Pokémon da Equipe no PC."
+  },
+  "cobblemon.config.ui.prompt_starter_once_only": {
+    "en": "Prompt Starter Once Only",
+    "mod": "Apresentar Inicial Apenas uma Vez"
+  },
+  "cobblemon.config.ui.remember_riding_camera": {
+    "en": "Remember Riding Camera",
+    "mod": "Lembrar Câmera de Montaria"
+  },
+  "cobblemon.config.ui.remember_riding_camera.tooltip": {
+    "en": "Whether the camera mode will automatically switch to the last used camera mode when mounting a rideable Pokémon.",
+    "mod": "Se o modo de câmera deve ou não mudar automaticamente para o último modo de câmera usado ao montar um Pokémon."
+  },
+  "cobblemon.config.ui.reset": {
+    "en": "Reset",
+    "mod": "Redefinir"
+  },
+  "cobblemon.config.ui.save_pokemon_to_world": {
+    "en": "Save Pokémon to World",
+    "mod": "Salvar Pokémon no Mundo"
+  },
+  "cobblemon.config.ui.save_pokemon_to_world.tooltip": {
+    "en": "Whether to save Pokémon to the World so they exist after a Chunk/World is reloaded.",
+    "mod": "Se os Pokémon devem ser salvos no Mundo para que eles existam depois que um Chunk/Mundo for recarregado."
+  },
+  "cobblemon.config.ui.search_configurations": {
+    "en": "Search Configurations",
+    "mod": "Buscar configuração"
+  },
+  "cobblemon.config.ui.seconds_to_charge_healing_machine": {
+    "en": "Seconds to Fully Charge a Healing Machine",
+    "mod": "Segundos para Carregar Completamente uma Máquina de Cura"
+  },
+  "cobblemon.config.ui.seconds_to_charge_healing_machine.tooltip": {
+    "en": "The amount of seconds that takes for a Healing Machine to fully charge.",
+    "mod": "A quantidade de segundos que uma Máquina de Cura leva para carregar completamente."
+  },
+  "cobblemon.config.ui.shiny_notice_particles_distance": {
+    "en": "Shiny Notice Particles Distance",
+    "mod": "Distância das Partículas de Alerta de Shiny"
+  },
+  "cobblemon.config.ui.shiny_notice_particles_distance.tooltip": {
+    "en": "The distance at which shiny particles for Pokémon will start appearing.",
+    "mod": "A distância em que as partículas de shiny dos Pokémon começarão a aparecer."
+  },
+  "cobblemon.config.ui.shiny_rate": {
+    "en": "Shiny Rate",
+    "mod": "Taxa de Shiny"
+  },
+  "cobblemon.config.ui.shiny_rate.tooltip": {
+    "en": "The chance for a spawned Pokémon to be shiny. If 0 no spawned Pokémon will be shiny. Calculated as 1/x.",
+    "mod": "A chance de um Pokémon gerado ser shiny. Se 0, nenhum Pokémon gerado será shiny. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.spawning_zone_diameter": {
+    "en": "Spawning Zone Diameter",
+    "mod": "Diâmetro da Zona de Spawn"
+  },
+  "cobblemon.config.ui.spawning_zone_diameter.tooltip": {
+    "en": "The diameter of the spawning zones that a spawn action can occur in. When this value is large, there is more reliably frequent spawning at the cost of performance.",
+    "mod": "O diâmetro das zonas de geração onde uma geração pode acontecer. Quando esse valor é grande, há mais constância na frequência de geração apesar da performance."
+  },
+  "cobblemon.config.ui.spawning_zone_height": {
+    "en": "Spawning Zone Height",
+    "mod": "Altura da Zona de Geração"
+  },
+  "cobblemon.config.ui.spawning_zone_height.tooltip": {
+    "en": "The height of the spawning zones that a spawn action can occur in. When this value is large, there is more reliably frequent spawning at the cost of performance.",
+    "mod": "A altura das zonas de geração onde uma geração pode acontecer. Quando esse valor é grande, há mais constância na frequência de geração apesar da perfomance."
+  },
+  "cobblemon.config.ui.starters": {
+    "en": "Starters",
+    "mod": "Iniciais"
+  },
+  "cobblemon.config.ui.storage_format": {
+    "en": "Storage Format",
+    "mod": "Formato de Armazenamento"
+  },
+  "cobblemon.config.ui.storage_format.tooltip": {
+    "en": "The storage format used for storing Cobblemon data. (nbt/json/mongodb)",
+    "mod": "O formato de armazenamento usado para armazenar dados do Cobblemon. (nbt/json/mongodb)"
+  },
+  "cobblemon.config.ui.summary_pokemon_follow_cursor": {
+    "en": "Make Pokémon Follow Cursor",
+    "mod": "Fazer o Pokémon Seguir o Cursor"
+  },
+  "cobblemon.config.ui.summary_pokemon_follow_cursor.tooltip": {
+    "en": "Whether or not Pokémon should follow the mouse cursor with their heads in the Summary screen.",
+    "mod": "Se os Pokémon devem ou não seguir o cursor do mouse com suas cabeças na tela de Resumo."
+  },
+  "cobblemon.config.ui.summary_profile_animations": {
+    "en": "Summary Profile Animations",
+    "mod": "Animações no Perfil do Resumo"
+  },
+  "cobblemon.config.ui.summary_profile_animations.always_animate": {
+    "en": "Always animate",
+    "mod": "Sempre Animar"
+  },
+  "cobblemon.config.ui.summary_profile_animations.always_animate.tooltip": {
+    "en": "Entire party animates unless fainted",
+    "mod": "Toda a equipe é animada, a menos que estejam desmaiados"
+  },
+  "cobblemon.config.ui.summary_profile_animations.animate_selected": {
+    "en": "Animate Selected",
+    "mod": "Animar Selecionados"
+  },
+  "cobblemon.config.ui.summary_profile_animations.animate_selected.tooltip": {
+    "en": "Selected Pokémon animates unless fainted",
+    "mod": "Pokémon selecionados são animados, a menos que estejam desmaiados"
+  },
+  "cobblemon.config.ui.summary_profile_animations.never_animate": {
+    "en": "Never Animate",
+    "mod": "Nunca Animar"
+  },
+  "cobblemon.config.ui.summary_profile_animations.never_animate.tooltip": {
+    "en": "No portraits animate",
+    "mod": "Nenhum retrato animado"
+  },
+  "cobblemon.config.ui.swap_x_and_y_axes": {
+    "en": "Swap X and Y Axes",
+    "mod": "Trocar Eixos X e Y"
+  },
+  "cobblemon.config.ui.swap_x_and_y_axes.tooltip": {
+    "en": "Swap the X and Y input axes.",
+    "mod": "Troca as entradas dos eixos X e Y."
+  },
+  "cobblemon.config.ui.tera_type_rate": {
+    "en": "Tera Type Rate",
+    "mod": "Taxa de Tipo Tera"
+  },
+  "cobblemon.config.ui.tera_type_rate.tooltip": {
+    "en": "The chance for a spawned Pokémon to have a Tera type that doesn't match it's typing. Calculated as 1/x.",
+    "mod": "A chance de um Pokémon gerado ter um tipo Tera que não corresponde ao seu tipo. Calculado como 1/x."
+  },
+  "cobblemon.config.ui.third_person_view_bobbing": {
+    "en": "Third Person View Bobbing",
+    "mod": "Oscilação da Visão em Terceira Pessoa"
+  },
+  "cobblemon.config.ui.third_person_view_bobbing.tooltip": {
+    "en": "If true then use default Minecraft behavior to follow directly behind the player's head. If false then follow a fixed offset from the Pokémon.",
+    "mod": "Se verdadeiro, use o comportamento padrão do Minecraft para seguir diretamente atrás da cabeça do jogador. Se falso, siga um deslocamento fixo do Pokémon."
+  },
+  "cobblemon.config.ui.ticks_between_spawn_attempts": {
+    "en": "Ticks Between Spawn Attempts",
+    "mod": "Tiques entre Tentativas de Spawn"
+  },
+  "cobblemon.config.ui.ticks_between_spawn_attempts.tooltip": {
+    "en": "The amount of ticks (~20/second) between spawn attempts.",
+    "mod": "A quantidade de tiques (~20/segundo) entre as tentativas de geração."
+  },
+  "cobblemon.config.ui.trade_max_distance": {
+    "en": "Trade Max Distance",
+    "mod": "Distância Máxima de Troca"
+  },
+  "cobblemon.config.ui.trade_max_distance.tooltip": {
+    "en": "The maximum distance at which trades are allowed.",
+    "mod": "A distância máxima em que as trocas são permitidas."
+  },
+  "cobblemon.config.ui.type_gem_growth_chance": {
+    "en": "Type Gem Growth Chance",
+    "mod": "Chance de Crescimento de Gema de Tipo"
+  },
+  "cobblemon.config.ui.type_gem_initial_expansion_cycles": {
+    "en": "Type Gem Initial Expansion Cycles",
+    "mod": "Cíclos de Expansão Iniciais de Gemas de Tipo"
+  },
+  "cobblemon.config.ui.type_gem_max_connected": {
+    "en": "Max Connected Type Gem Blocks",
+    "mod": "Máximo de Blocos de Gema de Tipo Conectados"
+  },
+  "cobblemon.config.ui.type_gem_min_growth": {
+    "en": "Min Type Gem Growth",
+    "mod": "Mínimo de Crescimento de Gema de Tipo"
+  },
+  "cobblemon.config.ui.unlock_all_move_dex_moves_by_default": {
+    "en": "Unlock All Moves",
+    "mod": "Desbloquear Todos os Movimentos"
+  },
+  "cobblemon.config.ui.unlock_all_move_dex_moves_by_default.tooltip": {
+    "en": "If enabled, TM and level-up moves are unlocked and discovered in the TM Machine and Pokédex Move Dex.",
+    "mod": "Se habilitado, movimentos de TM e aumento de nível são desbloqueados e descobertos na Máquina de TM e Dex de Movimentos da Pokédex."
+  },
+  "cobblemon.config.ui.walking_in_battle_animations": {
+    "en": "Walking in Battle Animations",
+    "mod": "Animações de Caminhada em Batalha"
+  },
+  "cobblemon.config.ui.walking_in_battle_animations.tooltip": {
+    "en": "Whether to allow walking animations to play during battle animations.",
+    "mod": "Permitir ou não que animações de caminhada sejam reproduzidas durante animações de batalha."
+  },
+  "cobblemon.config.ui.world_spawning_blocklist": {
+    "en": "Per-World Spawning Blocklist",
+    "mod": "Permissões de Geração em Mundos"
+  },
+  "cobblemon.config.ui.world_spawning_blocklist.tooltip": {
+    "en": "Worlds to disable Pokémon spawning logic in.",
+    "mod": "Mundos nos quais desabilitar a geração de Pokémon."
+  },
+  "cobblemon.config.ui.x_axis_sensitivity": {
+    "en": "X-Axis Sensitivity",
+    "mod": "Sensibilidade do Eixo X"
+  },
+  "cobblemon.config.ui.x_axis_sensitivity.tooltip": {
+    "en": "Multiply X-Axis input by this amount.",
+    "mod": "Multiplica a entrada do Eixo X por este valor."
+  },
+  "cobblemon.config.ui.y_axis_sensitivity": {
+    "en": "Y-Axis Sensitivity",
+    "mod": "Sensibilidade do Eixo Y"
+  },
+  "cobblemon.config.ui.y_axis_sensitivity.tooltip": {
+    "en": "Multiply Y-Axis input by this amount.",
+    "mod": "Multiplica a entrada do Eixo Y por este valor."
+  },
   "cobblemon.container.campfire_pot": {
     "en": "Campfire Pot",
     "mod": "Panela de Fogueira"

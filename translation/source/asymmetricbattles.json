@@ -32,6 +32,12 @@
   "asymmetricbattles.battle.types.raid_sextuples": {
     "en": "Sextuple Battle"
   },
+  "asymmetricbattles.config.enable_pvp_challenges": {
+    "en": "Enable PvP Challenges"
+  },
+  "asymmetricbattles.config.enable_debug": {
+    "en": "Enable Debugging"
+  },
   "cobblemon.battle.invalid_dummy": {
     "en": "Attempted to start a battle without at least one valid actor on one side."
   },

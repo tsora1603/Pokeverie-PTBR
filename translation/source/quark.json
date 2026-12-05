@@ -90,6 +90,37 @@
     "en": "Quark Emotes",
     "mod": "Emojis do Quark"
   },
+  "quark.gui.config.social.website": {
+    "en": "Quark Website",
+    "mod": "Site do Quark"
+  },
+  "quark.gui.config.social.discord": {
+    "en": "Quark/Violet Moon Discord",
+    "mod": "Discord do Quark/Violet Moon"
+  },
+  "quark.gui.config.social.patreon": {
+    "en": "Vazkii's Patreon",
+    "mod": "Patreon do Vazkii"
+  },
+  "quark.gui.config.social.forum": {
+    "en": "Violet Moon Forums",
+    "mod": "Fóruns da Violet Moon"
+  },
+  "quark.gui.config.social.bluesky": {
+    "en": "@violetmoon.org on Bluesky",
+    "mod": "@violetmoon.org no Bluesky"
+  },
+  "quark.gui.config.social.github": {
+    "en": "Quark's GitHub"
+  },
+  "quark.gui.config.subheader1": {
+    "en": "Quark is possible thanks to the support of %s%s%s and others.",
+    "mod": "O Quark é possível graças ao apoio de %s%s%s e outros."
+  },
+  "quark.gui.config.subheader2": {
+    "en": "Consider supporting us on Patreon for cool ingame rewards like this!",
+    "mod": "Considere nos apoiar no Patreon para recompensas legais no jogo como esta!"
+  },
   "quark.gui.celebration.quark": {
     "en": "Happy Birthday to Quark!",
     "mod": "Feliz aniversário, Quark!"
@@ -281,6 +312,53 @@
   },
   "quark.category.experimental": {
     "en": "Experimental"
+  },
+  "_quark.config.tl_note1": {
+    "en": "Additional translation keys for config elements can be added here",
+    "mod": "Chaves de tradução adicionais para elementos de configuração podem ser adicionadas aqui"
+  },
+  "_quark.config.tl_note2": {
+    "en": "The format is quark.config.[(category).]+.(name).<name|desc>",
+    "mod": "O formato é quark.config.[(categoria).]+.(nome).<nome|desc>"
+  },
+  "_quark.config.tl_note3": {
+    "en": "where (name) is lower case, with spaces replaced with underscores, and all non alphanumerical characters stripped",
+    "mod": "onde (nome) é em letras minúsculas, com espaços substituídos por sublinhados, e todos os caracteres não alfanuméricos removidos"
+  },
+  "_quark.config.tl_note4": {
+    "en": "Any non localized entries will revert to the default english values in the config",
+    "mod": "Entradas não localizadas reverterão para os valores padrão em inglês na configuração"
+  },
+  "_quark.config.tl_note5": {
+    "en": "This localization is only for the ingame viewer, and will not affect the config file. Additional .descs can be added at will",
+    "mod": "Esta localização é apenas para o visualizador no jogo e não afetará o arquivo de configuração. Descrições adicionais .desc podem ser adicionadas à vontade"
+  },
+  "_quark.config.tl_note6": {
+    "en": "Descriptions can be removed by translating them to an empty key, if desired. Use \n to split lines",
+    "mod": "Descrições podem ser removidas traduzindo-as para uma chave vazia, se desejado. Use \n para dividir linhas"
+  },
+  "_quark.config.tl_note7": {
+    "en": "See below for examples (with the key prefixed by _) so it doesnt load ingame: ",
+    "mod": "Veja abaixo exemplos (com a chave prefixada por _) para não carregar no jogo:"
+  },
+  "_quark.config.automation.feeding_trough.name": {
+    "en": "Test 100",
+    "mod": "Teste 100"
+  },
+  "_quark.config.automation.feeding_trough.desc": {
+    "en": "Yeah I'm testing\nWith multiple lines too!",
+    "mod": "Sim, estou testando\nCom várias linhas também!"
+  },
+  "_quark.config.automation.feeding_trough.max_animals.name": {
+    "en": "Testeroni"
+  },
+  "_quark.config.automation.feeding_trough.max_animals.desc": {
+    "en": "Testerino with one line",
+    "mod": "Testerino com uma linha"
+  },
+  "_quark.config.automation.feeding_trough.love_chance.name": {
+    "en": "This do be a test doe",
+    "mod": "Isto é um teste mesmo"
   },
   "quark.camera.filter": {
     "en": "Filter: ",
@@ -985,6 +1063,9 @@
   },
   "quark.jade.eating_cooldown": {
     "en": "Eating Cooldown: %ds"
+  },
+  "config.jade.plugin_quark.oretoise_eating_cooldown": {
+    "en": "Oretoise Eating Cooldown"
   },
   "quark.keybind.change_hotbar": {
     "en": "Hotbar Swapper",

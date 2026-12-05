@@ -1,4 +1,6 @@
 {
+  "text.resourcefulconfig.clearwater.config.title": "Clear Water",
+  "text.resourcefulconfig.clearwater.config.description": "O Clear Water é um mod que permite controlar totalmente as configurações de névoa da água, da lava e até da neve fofa!",
   "text.resourcefulconfig.clearwater.category.water": "Configurações de água",
   "text.resourcefulconfig.clearwater.category.lava": "Configurações de lava",
   "text.resourcefulconfig.clearwater.category.powderedSnow": "Configurações de neve fofa",

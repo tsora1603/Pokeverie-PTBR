@@ -16,5 +16,59 @@
   },
   "message.beltborne_lanterns.hold_lantern": {
     "en": "Hold a compatible lantern in your hand to equip it on your belt"
+  },
+  "text.autoconfig.beltborne_lanterns.category.default": {
+    "en": "General Settings"
+  },
+  "text.autoconfig.beltborne_lanterns.category.lamps": {
+    "en": "Custom Lamps"
+  },
+  "text.autoconfig.beltborne_lanterns.option.ExtraLampEntry": {
+    "en": "Lamp Entry"
+  },
+  "text.autoconfig.beltborne_lanterns.option.ExtraLampEntry.id": {
+    "en": "Item ID"
+  },
+  "text.autoconfig.beltborne_lanterns.option.ExtraLampEntry.luminance": {
+    "en": "Luminance"
+  },
+  "text.autoconfig.beltborne_lanterns.option.debug": {
+    "en": "Enable Debug"
+  },
+  "text.autoconfig.beltborne_lanterns.option.extraLampLight": {
+    "en": "Extra Lamps"
+  },
+  "text.autoconfig.beltborne_lanterns.option.offsetX100": {
+    "en": "Offset X"
+  },
+  "text.autoconfig.beltborne_lanterns.option.offsetY100": {
+    "en": "Offset Y"
+  },
+  "text.autoconfig.beltborne_lanterns.option.offsetZ100": {
+    "en": "Offset Z"
+  },
+  "text.autoconfig.beltborne_lanterns.option.pivotX100": {
+    "en": "Pivot X"
+  },
+  "text.autoconfig.beltborne_lanterns.option.pivotY100": {
+    "en": "Pivot Y"
+  },
+  "text.autoconfig.beltborne_lanterns.option.pivotZ100": {
+    "en": "Pivot Z"
+  },
+  "text.autoconfig.beltborne_lanterns.option.rotXDeg": {
+    "en": "Rotation X (deg)"
+  },
+  "text.autoconfig.beltborne_lanterns.option.rotYDeg": {
+    "en": "Rotation Y (deg)"
+  },
+  "text.autoconfig.beltborne_lanterns.option.rotZDeg": {
+    "en": "Rotation Z (deg)"
+  },
+  "text.autoconfig.beltborne_lanterns.option.scale100": {
+    "en": "Scale"
+  },
+  "text.autoconfig.beltborne_lanterns.title": {
+    "en": "Beltborne Lanterns Config"
   }
 }

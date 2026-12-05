@@ -17,6 +17,27 @@
   "block.cobblebash.training_simulator": {
     "en": "Training Simulator"
   },
+  "cobblebash.configuration.items": {
+    "en": "Item List"
+  },
+  "cobblebash.configuration.logDirtBlock": {
+    "en": "Log Dirt Block"
+  },
+  "cobblebash.configuration.magicNumber": {
+    "en": "Magic Number"
+  },
+  "cobblebash.configuration.magicNumberIntroduction": {
+    "en": "Magic Number Text"
+  },
+  "cobblebash.configuration.section.cobblebash.common.toml": {
+    "en": "CobbleBash Configs"
+  },
+  "cobblebash.configuration.section.cobblebash.common.toml.title": {
+    "en": "CobbleBash Configs"
+  },
+  "cobblebash.configuration.title": {
+    "en": "CobbleBash Configs"
+  },
   "cobblebash.dialogue.action.battle": {
     "en": "Battle"
   },

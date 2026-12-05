@@ -3,6 +3,9 @@
     "en": "CobbleNav",
     "mod": "Cobblenav"
   },
+  "gui.cobblenav.config.title": {
+    "en": "Config Screen"
+  },
   "gui.cobblenav.edit.context": {
     "en": "Edit %1$s"
   },

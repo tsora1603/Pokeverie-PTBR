@@ -10,6 +10,8 @@
   "asymmetricbattles.battle.types.raid_quadruples": "Batalha Quádrupla",
   "asymmetricbattles.battle.types.raid_pentuples": "Batalha Quíntupla",
   "asymmetricbattles.battle.types.raid_sextuples": "Batalha Sêxtupla",
+  "asymmetricbattles.config.enable_pvp_challenges": "Ativar desafios PvP",
+  "asymmetricbattles.config.enable_debug": "Ativar depuração",
   "cobblemon.battle.invalid_dummy": "Tentativa de iniciar uma batalha sem nenhum participante válido em um dos lados.",
   "cobblemon.battle.pokeball_not_alone": "Você só pode capturar um Pokémon selvagem quando ele estiver sozinho!"
 }

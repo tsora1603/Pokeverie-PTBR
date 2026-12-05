@@ -1,4 +1,34 @@
 {
+  "mine_chat.configuration.display_settings": {
+    "en": "Display Settings"
+  },
+  "mine_chat.configuration.display_recent_messages": {
+    "en": "Display recent messages"
+  },
+  "mine_chat.configuration.recent_messages_size": {
+    "en": "Recent message size"
+  },
+  "mine_chat.configuration.recent_messages_offset_x": {
+    "en": "Recent message offset X"
+  },
+  "mine_chat.configuration.recent_messages_offset_y": {
+    "en": "Recent message offset Y"
+  },
+  "mine_chat.configuration.max_displayed_message": {
+    "en": "Max recent message display"
+  },
+  "mine_chat.configuration.mirrored": {
+    "en": "Mirrored recent message "
+  },
+  "mine_chat.configuration.align_position": {
+    "en": "Recent message align position"
+  },
+  "mine_chat.configuration.enable_network_picture": {
+    "en": "Enable network picture receiving"
+  },
+  "mine_chat.configuration.enable_network_announcements": {
+    "en": "Enable network announcements display"
+  },
   "mine_chat.network.client_missing": {
     "en": "MineChat client is required to join this server."
   },

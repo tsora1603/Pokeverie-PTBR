@@ -896,6 +896,433 @@
     "en": "Warp Plate",
     "mod": "Placa de Teletransporte"
   },
+  "commands.waystones.count": {
+    "en": "%s has %d waystones activated and owns %d of those",
+    "mod": "%s possui %d obeliscos ativados e é dono de %d deles"
+  },
+  "commands.waystones.list.header": {
+    "en": "Waystones (x, y, z) by %s (owned only):",
+    "mod": "Obeliscos (x, y, z) de %s (apenas próprios):"
+  },
+  "commands.waystones.list.entry.owned": {
+    "en": "-     owned %s (%s): %s",
+    "mod": "-     próprio %s (%s): %s"
+  },
+  "commands.waystones.list.entry.activated": {
+    "en": "- activated %s (%s): %s",
+    "mod": "- ativado %s (%s): %s"
+  },
+  "commands.waystones.list.footer": {
+    "en": "%d waystones owned",
+    "mod": "%d obeliscos próprios"
+  },
+  "commands.waystones.list.all.header": {
+    "en": "Waystones (x, y, z) by %s:",
+    "mod": "Obeliscos (x, y, z) de %s:"
+  },
+  "commands.waystones.list.all.footer": {
+    "en": "%d waystones total, %d owned",
+    "mod": "%d obeliscos no total, %d próprios"
+  },
+  "commands.waystones.list.coordinates": {
+    "en": "%d, %d, %d"
+  },
+  "commands.waystones.list.in_dimension": {
+    "en": "in %s",
+    "mod": "em %s"
+  },
+  "commands.waystones.list.at_distance": {
+    "en": "at %d blocks away",
+    "mod": "a %d blocos de distância"
+  },
+  "commands.waystones.activate.success.single": {
+    "en": "Activated waystone %s for %s",
+    "mod": "Obelisco %s ativado para %s"
+  },
+  "commands.waystones.activate.success.multiple": {
+    "en": "Activated waystone %s for %d players",
+    "mod": "Obelisco %s ativado para %d jogadores"
+  },
+  "commands.waystones.forget.success.single": {
+    "en": "Deactivated waystone %s for %s",
+    "mod": "Obelisco %s desativado para %s"
+  },
+  "commands.waystones.forget.success.multiple": {
+    "en": "Deactivated waystone %s for %d players",
+    "mod": "Obelisco %s desativado para %d jogadores"
+  },
+  "commands.waystones.forget.all.success.single": {
+    "en": "Deactivated all waystones for %s",
+    "mod": "Desativados todos os obeliscos para %s"
+  },
+  "commands.waystones.forget.all.success.multiple": {
+    "en": "Deactivated all waystones for %d players",
+    "mod": "Desativados todos os obeliscos para %d jogadores"
+  },
+  "commands.waystones.cooldown.reset.all.success.single": {
+    "en": "Reset all cooldowns for %s",
+    "mod": "Resetadas todas as recargas para %s"
+  },
+  "commands.waystones.cooldown.reset.all.success.multiple": {
+    "en": "Reset all cooldowns for %d players",
+    "mod": "Resetadas todas as recargas para %d jogadores"
+  },
+  "commands.waystones.cooldown.reset.success.single": {
+    "en": "Reset cooldown %s for %s",
+    "mod": "Resetada recarga %s para %s"
+  },
+  "commands.waystones.cooldown.reset.success.multiple": {
+    "en": "Reset cooldown %s for %d players",
+    "mod": "Resetada recarga %s para %d jogadores"
+  },
+  "commands.waystones.cooldown.add.success.single": {
+    "en": "Added %d seconds to cooldown %s for %s"
+  },
+  "commands.waystones.cooldown.add.success.multiple": {
+    "en": "Added %d seconds to cooldown %s for %d players"
+  },
+  "commands.waystones.cooldown.set.success.single": {
+    "en": "Set cooldown %s to %d seconds for %s"
+  },
+  "commands.waystones.cooldown.set.success.multiple": {
+    "en": "Set cooldown %s to %d seconds for %d players"
+  },
+  "commands.waystones.twinbound.success": {
+    "en": "Linked Twinbound Feathers for %s and %s"
+  },
+  "commands.waystones.twinbound.already_linked": {
+    "en": "%s and %s already have linked Twinbound Feathers"
+  },
+  "commands.waystones.twinbound.same_player": {
+    "en": "Choose two different players"
+  },
+  "commands.waystones.twinbound.no_space": {
+    "en": "%s needs a free inventory slot for a Twinbound Feather"
+  },
+  "commands.waystones.waystone_not_found": {
+    "en": "Waystone not found at this position",
+    "mod": "Obelisco não encontrado nesta posição"
+  },
+  "waystones.configuration.title": {
+    "en": "Waystones"
+  },
+  "waystones.configuration.general": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "waystones.configuration.general.restrictedWaystones": {
+    "en": "Restricted Waystones",
+    "mod": "Obeliscos Restritos"
+  },
+  "waystones.configuration.general.restrictedWaystones.tooltip": {
+    "en": "List of waystone origins that should prevent others from editing. PLAYER is special in that it allows only edits by the owner of the waystone.",
+    "mod": "Lista de origens do obelisco que devem impedir outros de editar. PLAYER é especial, pois permite edições apenas pelo dono do obelisco."
+  },
+  "waystones.configuration.general.allowEveryoneToManageGlobalWaystones": {
+    "en": "Allow Global Waystones for Everyone"
+  },
+  "waystones.configuration.general.allowEveryoneToManageGlobalWaystones.tooltip": {
+    "en": "Set to true to allow everyone to manage global waystones."
+  },
+  "waystones.configuration.general.allowedVisibilities": {
+    "en": "Allowed Visibilities (Deprecated)",
+    "mod": "Visibilidades Permitidas"
+  },
+  "waystones.configuration.general.allowedVisibilities.tooltip": {
+    "en": "Deprecated - use allowEveryoneToManageGlobalWaystones instead.",
+    "mod": "Adicione \"GLOBAL\" para permitir que todos os jogadores criem obelisco globais."
+  },
+  "waystones.configuration.general.defaultVisibility": {
+    "en": "Default Visibility",
+    "mod": "Visibilidades Padrão"
+  },
+  "waystones.configuration.general.defaultVisibility.tooltip": {
+    "en": "Set to \"GLOBAL\" to have newly placed or found waystones be global by default.",
+    "mod": "Defina como \"GLOBAL\" para que os obelisco recém-colocadas ou encontradas sejam globais por padrão."
+  },
+  "waystones.configuration.general.warpStoneUseTime": {
+    "en": "Warp Stone Use Time",
+    "mod": "Tempo de Uso da Pedra de Teleporte"
+  },
+  "waystones.configuration.general.warpStoneUseTime.tooltip": {
+    "en": "The time in ticks that it takes to use a warp stone. This is the charge-up time when holding right-click.",
+    "mod": "O tempo em ticks que leva para usar uma pedra de teleporte. Este é o tempo de carregamento ao segurar o botão direito."
+  },
+  "waystones.configuration.general.scrollUseTime": {
+    "en": "Scroll Use Time",
+    "mod": "Tempo de Uso do Pergaminho"
+  },
+  "waystones.configuration.general.scrollUseTime.tooltip": {
+    "en": "The time in ticks it takes to use a scroll. This is the charge-up time when holding right-click.",
+    "mod": "O tempo em ticks que leva para usar um pergaminho. Este é o tempo de carregamento ao segurar o botão direito."
+  },
+  "waystones.configuration.general.warpPlateUseTime": {
+    "en": "Warp Plate Use Time",
+    "mod": "Tempo de Uso da Chapa de Teleporte"
+  },
+  "waystones.configuration.general.warpPlateUseTime.tooltip": {
+    "en": "The time in ticks that it takes to use a warp plate. This is the time the player has to stand on top for.",
+    "mod": "O tempo em ticks que leva para usar uma chapa de teleporte. Este é o tempo que o jogador deve ficar em cima dela."
+  },
+  "waystones.configuration.general.warpPlateCooldownTime": {
+    "en": "Warp Plate Cooldown Time"
+  },
+  "waystones.configuration.general.warpPlateCooldownTime.tooltip": {
+    "en": "The time in ticks that an entity has to be off of a target warp plate before it can teleport from that same warp plate again."
+  },
+  "waystones.configuration.teleports": {
+    "en": "Teleports",
+    "mod": "Teletransportes"
+  },
+  "waystones.configuration.teleports.enableCosts": {
+    "en": "Enable Costs",
+    "mod": "Habilitar Custos"
+  },
+  "waystones.configuration.teleports.enableCosts.tooltip": {
+    "en": "Set to false to simply disable all xp costs. See warpRequirements for more fine-grained control.",
+    "mod": "Defina como falso para simplesmente desativar todos os custos de XP. Veja warpRequirements para um controle mais detalhado."
+  },
+  "waystones.configuration.teleports.enableCooldowns": {
+    "en": "Enable Cooldowns",
+    "mod": "Habilitar Recargas"
+  },
+  "waystones.configuration.teleports.enableCooldowns.tooltip": {
+    "en": "Set to false to simply disable all cooldowns. See warpRequirements for more fine-grained control.",
+    "mod": "Defina como falso para simplesmente desativar todas as recargas. Veja warpRequirements para um controle mais detalhado."
+  },
+  "waystones.configuration.teleports.enableDurability": {
+    "en": "Enable Durability"
+  },
+  "waystones.configuration.teleports.enableDurability.tooltip": {
+    "en": "Set to false to disable durability loss on warp stones."
+  },
+  "waystones.configuration.teleports.enableModifiers": {
+    "en": "Enable Modifiers",
+    "mod": "Habilitar Modificadores"
+  },
+  "waystones.configuration.teleports.enableModifiers.tooltip": {
+    "en": "Set to true to enable warp modifier items for applying status effects on teleports.",
+    "mod": "Defina como verdadeiro para ativar itens modificadores de teleporte para aplicar efeitos de status ao se teleportar."
+  },
+  "waystones.configuration.teleports.warpRequirements": {
+    "en": "Warp Requirements",
+    "mod": "Requisitos de Teleporte"
+  },
+  "waystones.configuration.teleports.warpRequirements.tooltip": {
+    "en": "List of warp requirements with comma-separated parameters in parentheses. Conditions can be defined as comma-separated list in square brackets. Will be applied in order.",
+    "mod": "Lista de requisitos de teleporte com parâmetros separados por vírgula entre parênteses. As condições podem ser definidas como uma lista separada por vírgulas entre colchetes. Serão aplicadas em ordem."
+  },
+  "waystones.configuration.teleports.transportPets": {
+    "en": "Transport Pets",
+    "mod": "Transportar Pets"
+  },
+  "waystones.configuration.teleports.transportPets.tooltip": {
+    "en": "Set to ENABLED to have nearby pets teleport with you. Set to SAME_DIMENSION to have nearby pets teleport with you only if you're not changing dimensions. Set to DISABLED to disable.",
+    "mod": "Defina como ENABLED para que pets próximos se teleportem com você. Defina como SAME_DIMENSION para que se teleportem apenas se você não mudar de dimensão. Defina como DISABLED para desativar."
+  },
+  "waystones.configuration.teleports.transportLeashed": {
+    "en": "Transport Leashed",
+    "mod": "Transportar Criaturas na Coleira"
+  },
+  "waystones.configuration.teleports.transportLeashed.tooltip": {
+    "en": "Set to ENABLED to have leashed mobs teleport with you. Set to SAME_DIMENSION to have leashed mobs teleport with you only if you're not changing dimensions. Set to DISABLED to disable.",
+    "mod": "Defina como ENABLED para que criaturas na coleira se teleportem com você. Defina como SAME_DIMENSION para que se teleportem apenas se você não mudar de dimensão. Defina como DISABLED para desativar."
+  },
+  "waystones.configuration.teleports.entityDenyList": {
+    "en": "Entity Deny List",
+    "mod": "Lista de Entidades Negadas"
+  },
+  "waystones.configuration.teleports.entityDenyList.tooltip": {
+    "en": "List of entities that cannot be teleported, either as pet, leashed, or on warp plates.",
+    "mod": "Lista de entidades que não podem ser teleportadas, seja como pet, na coleira ou em chapas de teleporte."
+  },
+  "waystones.configuration.inventoryButton": {
+    "en": "Inventory Button",
+    "mod": "Botão do Inventário"
+  },
+  "waystones.configuration.inventoryButton.inventoryButton": {
+    "en": "Inventory Button Mode",
+    "mod": "Modo do Botão de Inventário"
+  },
+  "waystones.configuration.inventoryButton.inventoryButton.tooltip": {
+    "en": "Set to 'NONE' for no inventory button. Set to 'NEAREST' for an inventory button that teleports to the nearest waystone. Set to 'ANY' for an inventory button that opens the waystone selection menu. Set to a waystone name for an inventory button that teleports to a specifically named waystone.",
+    "mod": "Defina como 'NONE' para nenhum botão. 'NEAREST' para um botão que teleporta para o obelisco mais próxima. 'ANY' para abrir o menu de seleção. Defina o nome de um obelisco para teleportar para um específico."
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonX": {
+    "en": "Warp Button X Position",
+    "mod": "Posição X do Botão de Teleporte"
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonX.tooltip": {
+    "en": "The x position of the inventory button in the inventory.",
+    "mod": "A posição X do botão de teleporte no inventário."
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonY": {
+    "en": "Warp Button Y Position",
+    "mod": "Posição Y do Botão de Teleporte"
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonY.tooltip": {
+    "en": "The y position of the inventory button in the inventory.",
+    "mod": "A posição Y do botão de teleporte no inventário."
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonX": {
+    "en": "Creative Mode Warp Button X Position",
+    "mod": "Posição X do Botão no Criativo"
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonX.tooltip": {
+    "en": "The x position of the inventory button in the creative menu.",
+    "mod": "A posição X do botão de teleporte no menu do criativo."
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonY": {
+    "en": "Creative Mode Warp Button Y Position",
+    "mod": "Posição Y do Botão no Criativo"
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonY.tooltip": {
+    "en": "The y position of the inventory button in the creative menu.",
+    "mod": "A posição Y do botão de teleporte no menu do criativo."
+  },
+  "waystones.configuration.worldGen": {
+    "en": "World Generation",
+    "mod": "Geração de Mundo"
+  },
+  "waystones.configuration.worldGen.wildWaystoneStyle": {
+    "en": "Wild Waystone Style",
+    "mod": "Estilo de Obelisco Selvagem"
+  },
+  "waystones.configuration.worldGen.wildWaystoneStyle.tooltip": {
+    "en": "Set to 'DEFAULT' to only generate the normally textured waystones. Set to 'MOSSY' or 'SANDY' to generate all as that variant. Set to 'BIOME' to make the style depend on the biome it is generated in.",
+    "mod": "Defina como 'DEFAULT' para gerar apenas obeliscos normais. 'MOSSY' ou 'SANDY' para gerar todas dessa variante. 'BIOME' para depender do bioma onde for gerada."
+  },
+  "waystones.configuration.worldGen.chunksBetweenWildWaystones": {
+    "en": "Chunks Between Wild Waystones",
+    "mod": "Chunks entre Obeliscos Selvagens"
+  },
+  "waystones.configuration.worldGen.chunksBetweenWildWaystones.tooltip": {
+    "en": "Approximate chunk distance between wild waystones being generated. Set to 0 to disable generation.",
+    "mod": "Distância aproximada em chunks entre obeliscos selvagens geradas. Defina como 0 para desativar a geração."
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionAllowList": {
+    "en": "Dimension Allow List",
+    "mod": "Lista de Dimensões Permitidas"
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionAllowList.tooltip": {
+    "en": "List of dimensions that wild waystones are allowed to spawn in. If left empty, all dimensions except those in wildWaystonesDimensionDenyList will be able to spawn waystones, provided the biomes are in the `has_structure/waystone` tag.",
+    "mod": "Lista de dimensões onde os obeliscos selvagens podem surgir. Se vazio, todas exceto as da lista de negadas serão permitidas."
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionDenyList": {
+    "en": "Dimension Deny List",
+    "mod": "Lista de Dimensões Negadas"
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionDenyList.tooltip": {
+    "en": "List of dimensions that wild waystones are not allowed to spawn in, even if the biome is in the `has_structure/waystone` tag. Only used if wildWaystonesDimensionAllowList is empty.",
+    "mod": "Lista de dimensões onde os obeliscos selvagens não podem surgir. Usada apenas se a lista de permitidas estiver vazia."
+  },
+  "waystones.configuration.worldGen.nameGenerationMode": {
+    "en": "Name Generation Mode",
+    "mod": "Modo de Geração de Nomes"
+  },
+  "waystones.configuration.worldGen.nameGenerationMode.tooltip": {
+    "en": "Set to 'PRESET_FIRST' to first use names from the nameGenerationPresets. Set to 'PRESET_ONLY' to use only those custom names. Set to 'MIXED' to have some waystones use custom names, and others random names.",
+    "mod": "Defina como 'PRESET_FIRST' para usar nomes pré-definidos primeiro. 'PRESET_ONLY' para usar apenas nomes customizados. 'MIXED' para misturar nomes customizados e aleatórios."
+  },
+  "waystones.configuration.worldGen.nameGenerationTemplate": {
+    "en": "Name Generation Template",
+    "mod": "Modelo de Geração de Nomes"
+  },
+  "waystones.configuration.worldGen.nameGenerationTemplate.tooltip": {
+    "en": "The template to use when generating new names. Supported placeholders are {Biome} (english biome name) and {MrPork} (the default name generator).",
+    "mod": "O modelo a ser usado ao gerar novos nomes. Espaços reservados suportados: {Biome} (nome do bioma em inglês) e {MrPork} (gerador de nomes padrão)."
+  },
+  "waystones.configuration.worldGen.nameGenerationPresets": {
+    "en": "Name Generation Presets",
+    "mod": "Nomes Pré-definidos"
+  },
+  "waystones.configuration.worldGen.nameGenerationPresets.tooltip": {
+    "en": "These names will be used for the PRESET name generation mode. See the nameGenerationMode option for more info.",
+    "mod": "Estes nomes serão usados para o modo de geração PRESET."
+  },
+  "waystones.configuration.worldGen.spawnInVillages": {
+    "en": "Spawn in Villages",
+    "mod": "Gerar em Vilas"
+  },
+  "waystones.configuration.worldGen.spawnInVillages.tooltip": {
+    "en": "Set to REGULAR to have waystones spawn in some villages. Set to FREQUENT to have waystones spawn in most villages. Set to DISABLED to disable waystone generation in villages. Waystones will only spawn in vanilla or supported villages.",
+    "mod": "Defina como REGULAR para gerar em algumas vilas. FREQUENT para a maioria das vilas. DISABLED para desativar. Funciona apenas em vilas Vanilla ou suportadas."
+  },
+  "waystones.configuration.client": {
+    "en": "Client Options",
+    "mod": "Opções do Cliente"
+  },
+  "waystones.configuration.client.disableTextGlow": {
+    "en": "Disable Text Glow",
+    "mod": "Desativar Brilho do Texto"
+  },
+  "waystones.configuration.client.disableTextGlow.tooltip": {
+    "en": "If enabled, the text overlay on waystones will no longer always render at full brightness.",
+    "mod": "Se ativado, a sobreposição de texto nos obeliscos não brilhará mais intensamente o tempo todo."
+  },
+  "waystones.configuration.compatibility": {
+    "en": "Mod Integrations",
+    "mod": "Integrações de Mods"
+  },
+  "waystones.configuration.compatibility.journeyMap": {
+    "en": "Enable JourneyMap Support",
+    "mod": "Habilitar Suporte ao JourneyMap"
+  },
+  "waystones.configuration.compatibility.journeyMap.tooltip": {
+    "en": "If enabled, JourneyMap waypoints will be created for each activated waystone.",
+    "mod": "Se ativado, marcos do JourneyMap serão criados para cada obelisco ativada."
+  },
+  "waystones.configuration.compatibility.preferJourneyMapIntegrationMod": {
+    "en": "Prefer 'JourneyMap Integration' mod",
+    "mod": "Preferir o mod 'JourneyMap Integration'"
+  },
+  "waystones.configuration.compatibility.preferJourneyMapIntegrationMod.tooltip": {
+    "en": "If enabled, JourneyMap waypoints will only be created if the mod 'JourneyMap Integration' is not installed.",
+    "mod": "Se ativado, marcos só serão criados se o mod 'JourneyMap Integration' não estiver instalado."
+  },
+  "waystones.configuration.compatibility.dynmap": {
+    "en": "Enable Dynmap Support",
+    "mod": "Habilitar Suporte ao Dynmap"
+  },
+  "waystones.configuration.compatibility.dynmap.tooltip": {
+    "en": "If enabled, Waystones will add markers for waystones and sharestones to Dynmap.",
+    "mod": "Se ativado, os obeliscos e Pedra de Compartilhamento aparecerão no Dynmap."
+  },
+  "waystones.configuration.blueMap": {
+    "en": "BlueMap"
+  },
+  "waystones.configuration.blueMap.enabled": {
+    "en": "Enable BlueMap Support",
+    "mod": "Habilitar Suporte ao BlueMap"
+  },
+  "waystones.configuration.blueMap.enabled.tooltip": {
+    "en": "Controls whether Waystones' BlueMap integration should be loaded",
+    "mod": "Controla se a integração dos obeliscos com o BlueMap deve ser carregada"
+  },
+  "waystones.configuration.blueMap.includeWaystones": {
+    "en": "Include Waystones",
+    "mod": "Incluir obeliscos"
+  },
+  "waystones.configuration.blueMap.includeWaystones.tooltip": {
+    "en": "If enabled, waystones will be tracked as markers on BlueMap",
+    "mod": "Se ativado, os obeliscos serão rastreados como marcadores no BlueMap"
+  },
+  "waystones.configuration.blueMap.includeSharestones": {
+    "en": "Include Sharestones",
+    "mod": "Incluir Pedras de Compartilhamento"
+  },
+  "waystones.configuration.blueMap.includeSharestones.tooltip": {
+    "en": "If enabled, sharestones will be tracked as markers on BlueMap",
+    "mod": "Se ativado, as Pedras de Compartilhamento serão rastreados como marcadores no BlueMap"
+  },
+  "waystones.configuration.blueMap.includeUndiscoveredWaystones": {
+    "en": "Include Undiscovered Waystones",
+    "mod": "Incluir obeliscos não descobertos"
+  },
+  "waystones.configuration.blueMap.includeUndiscoveredWaystones.tooltip": {
+    "en": "If enabled, undiscovered waystones will be tracked as markers on BlueMap",
+    "mod": "Se ativado, obeliscos não descobertos serão rastreados como marcadores no BlueMap"
+  },
   "waystones.iconCredits": {
     "en": "Icons by JoeCreates (CC-BY-SA 3.0)",
     "mod": "Ícones por JoeCreates (CC-BY-SA 3.0)"
@@ -903,5 +1330,8 @@
   "waystones.map.untitled_waystone": {
     "en": "Untitled Waystone",
     "mod": "Obelisco Sem Título"
+  },
+  "config.jade.plugin_waystones.waystone": {
+    "en": "Waystones"
   }
 }

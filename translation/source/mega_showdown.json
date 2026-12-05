@@ -2857,6 +2857,9 @@
   "cobblemon.species.raichu-mega-x": {
     "en": "Mega Raichu X"
   },
+  "config.jade.plugin_mega_showdown.jade": {
+    "en": "MSD Jade"
+  },
   "ui.mega_showdown.idle": {
     "en": "Idle",
     "mod": "Ociosa"

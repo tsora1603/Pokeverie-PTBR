@@ -333,5 +333,213 @@
   "accessories.reset.group_filter": {
     "en": "Reset Group Filters",
     "mod": "Redefinir Filtros de Grupo"
+  },
+  "text.config.accessories.title": {
+    "en": "Accessories Config",
+    "mod": "Configuração de Acessórios"
+  },
+  "text.config.accessories.option.useExperimentalCaching": {
+    "en": "Use Experimental Caching",
+    "mod": "Usar Cache Experimental"
+  },
+  "text.config.accessories.category.clientOptions": {
+    "en": "Client Options",
+    "mod": "Opções do Cliente"
+  },
+  "text.config.accessories.option.clientOptions.forceNullRenderReplacement": {
+    "en": "Force Empty Render Replacement",
+    "mod": "Forçar Substituição de Renderização Vazia"
+  },
+  "text.config.accessories.option.clientOptions.disableEmptySlotScreenError": {
+    "en": "Disable Empty Accessory Error",
+    "mod": "Desabilitar erro de tela de espaço vazio"
+  },
+  "text.config.accessories.option.clientOptions.showCosmeticAccessories": {
+    "en": "Show Item Cosmetic Rendering",
+    "mod": "Mostrar renderização cosmética de item"
+  },
+  "text.config.accessories.option.clientOptions.disabledDefaultRenders": {
+    "en": "Disabled Default Rendering",
+    "mod": "Renderizações padrão desabilitadas"
+  },
+  "text.config.accessories.option.clientOptions.equipControl": {
+    "en": "Quick Hand Equip Mode",
+    "mod": "Modo de equipar rápido da mão"
+  },
+  "text.config.accessories.enum.playerEquipControl.must_crouch": {
+    "en": "Requires Crouch",
+    "mod": "Requer Agachar"
+  },
+  "text.config.accessories.enum.playerEquipControl.must_not_crouch": {
+    "en": "Without Crouch",
+    "mod": "Sem Agachar"
+  },
+  "text.config.accessories.enum.playerEquipControl.disabled": {
+    "en": "Disabled",
+    "mod": "Desabilitado"
+  },
+  "text.config.accessories.category.screenOptions": {
+    "en": "Screen Options",
+    "mod": "Opções de Tela"
+  },
+  "text.config.accessories.option.screenOptions.selectedScreenType": {
+    "en": "Selected Screen Type",
+    "mod": "Tipo de Tela Selecionado"
+  },
+  "text.config.accessories.enum.screenType.none": {
+    "en": "Undecided",
+    "mod": "Não Decidido"
+  },
+  "text.config.accessories.enum.screenType.original": {
+    "en": "Original"
+  },
+  "text.config.accessories.enum.screenType.experimental_v1": {
+    "en": "Experimental"
+  },
+  "text.config.accessories.option.screenOptions.showUnusedSlots": {
+    "en": "Show Unused Slots",
+    "mod": "Mostrar Espaços Não Utilizados"
+  },
+  "text.config.accessories.option.screenOptions.showUnusedSlots.tooltip": {
+    "en": "Toggles filtering of unused slots",
+    "mod": "Alterna a filtragem de espaços não utilizados"
+  },
+  "text.config.accessories.option.screenOptions.allowSlotScrolling": {
+    "en": "Allow Screen Slot Scrolling",
+    "mod": "Permitir Rolagem de Espaços na Tela"
+  },
+  "text.config.accessories.option.screenOptions.showEquippedStackSlotType": {
+    "en": "Show Equipped Stacks Slot Type",
+    "mod": "Mostrar Tipo de Espaço dos Itens Equipados"
+  },
+  "text.config.accessories.option.screenOptions.entityLooksAtMouseCursor": {
+    "en": "Make Entity follow the Mouse Cursor",
+    "mod": "Fazer Entidade Seguir o Cursor do Mouse"
+  },
+  "text.config.accessories.option.screenOptions.allowSideBarCraftingGrid": {
+    "en": "Allow Crafting Grid within Sidebar",
+    "mod": "Permitir Grade de Criação na Barra Lateral"
+  },
+  "text.config.accessories.section.button_offsets": {
+    "en": "Injected Button Offsets",
+    "mod": "Deslocamentos de Botão Injetado"
+  },
+  "text.config.accessories.option.screenOptions.inventoryButtonOffset": {
+    "en": "Inventory Button Offset",
+    "mod": "Deslocamento do Botão do Inventário"
+  },
+  "text.config.accessories.option.screenOptions.inventoryButtonOffset.x": {
+    "en": "X Offset",
+    "mod": "Deslocamento X"
+  },
+  "text.config.accessories.option.screenOptions.inventoryButtonOffset.y": {
+    "en": "Y Offset",
+    "mod": "Deslocamento Y"
+  },
+  "text.config.accessories.option.screenOptions.creativeInventoryButtonOffset": {
+    "en": "Creative Inventory Button Offset",
+    "mod": "Deslocamento do Botão do Inventário Criativo"
+  },
+  "text.config.accessories.option.screenOptions.creativeInventoryButtonOffset.x": {
+    "en": "X Offset",
+    "mod": "Deslocamento X"
+  },
+  "text.config.accessories.option.screenOptions.creativeInventoryButtonOffset.y": {
+    "en": "Y Offset",
+    "mod": "Deslocamento Y"
+  },
+  "text.config.accessories.section.experimental": {
+    "en": "Experimental Screen",
+    "mod": "Tela Experimental"
+  },
+  "text.config.accessories.option.screenOptions.isDarkMode": {
+    "en": "Use Dark mode theme",
+    "mod": "Usar tema Modo Escuro"
+  },
+  "text.config.accessories.section.legacy": {
+    "en": "Original Screen",
+    "mod": "Tela Original"
+  },
+  "text.config.accessories.option.screenOptions.showGroupTabs": {
+    "en": "Show quick seeking group tabs",
+    "mod": "Mostrar abas de grupo para busca rápida"
+  },
+  "text.config.accessories.section.hover": {
+    "en": "Hovered Effects",
+    "mod": "Efeitos ao passar o mouse"
+  },
+  "text.config.accessories.category.screenOptions.hoveredOptions": {
+    "en": "Hovered Options",
+    "mod": "Opções ao passar o mouse"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.brightenHovered": {
+    "en": "Brighten Hovered",
+    "mod": "Clarear ao passar o mouse"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.cycleBrightness": {
+    "en": "Cycle Brightness",
+    "mod": "Alternar brilho"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.line": {
+    "en": "Draw Line",
+    "mod": "Desenhar Linha"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.clickbait": {
+    "en": "Clickbait"
+  },
+  "text.config.accessories.category.screenOptions.unHoveredOptions": {
+    "en": "UnHovered Options",
+    "mod": "Opções fora do cursor"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.renderUnHovered": {
+    "en": "Render UnHovered",
+    "mod": "Renderizar fora do cursor"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.darkenUnHovered": {
+    "en": "Darken UnHovered",
+    "mod": "Escurecer fora do cursor"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.darkenedBrightness": {
+    "en": "Darkened Brightness",
+    "mod": "Brilho escurecido"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.darkenedOpacity": {
+    "en": "Darkened Opacity",
+    "mod": "Opacidade escurecida"
+  },
+  "text.config.accessories.option.disabledDefaultRenders": {
+    "en": "Disabled Default Renderers",
+    "mod": "Renderizadores Padrão Desabilitados"
+  },
+  "text.config.accessories.option.clientOptions.disabledDefaultRenders.slotType": {
+    "en": "Slot",
+    "mod": "Espaço"
+  },
+  "text.config.accessories.option.clientOptions.disabledDefaultRenders.targetType": {
+    "en": "Type",
+    "mod": "Tipo"
+  },
+  "text.config.accessories.enum.targetType.item": {
+    "en": "Item"
+  },
+  "text.config.accessories.enum.targetType.block": {
+    "en": "Block",
+    "mod": "Bloco"
+  },
+  "text.config.accessories.enum.targetType.all": {
+    "en": "All",
+    "mod": "Todos"
+  },
+  "text.config.accessories.option.modifiers": {
+    "en": "Slot Amount Modifiers",
+    "mod": "Modificadores de Quantidade de Espaço"
+  },
+  "text.config.accessories.option.modifiers.slotType": {
+    "en": "Slot",
+    "mod": "Espaço"
+  },
+  "text.config.accessories.option.modifiers.amount": {
+    "en": "Offset",
+    "mod": "Deslocamento"
   }
 }

@@ -205,6 +205,89 @@
     "en": "Shades",
     "mod": "Tons de sombra"
   },
+  "commands.armourers.fileNotFound": {
+    "en": "The file %1$s was not found.",
+    "mod": "O arquivo %1$s não foi encontrando."
+  },
+  "commands.armourers.invalidDyeFormat": {
+    "en": "%1$s is not a valid dye format.",
+    "mod": "%1$s não é um formato de tintura válido."
+  },
+  "commands.armourers.invalidColorFormat": {
+    "en": "%1$s is not a valid color format.",
+    "mod": "%1$s não é um formato de cor válido."
+  },
+  "commands.armourers_workshop.armourers.error.missingItemSkinnable": {
+    "en": "Unable found item stack in your main hand.",
+    "mod": "Incapaz de encontrar pilha de itens em sua mão principal."
+  },
+  "commands.armourers_workshop.armourers.error.missingSkin": {
+    "en": "Not a valid skin.",
+    "mod": "Capa não encontrada na mão principal"
+  },
+  "commands.armourers_workshop.armourers.error.notFoundSkin": {
+    "en": "Unable found skin file '%s'"
+  },
+  "commands.armourers_workshop.armourers.error.notEnoughSlot": {
+    "en": "Not Enough Slot.",
+    "mod": "Sem espaço suficiente."
+  },
+  "commands.armourers_workshop.armourers.error.missingDyeSlot": {
+    "en": "Unable found dye slot.",
+    "mod": "Incapaz de encontrar espaço de tintura."
+  },
+  "commands.armourers_workshop.armourers.error.notRunningInServer": {
+    "en": "Not running in the server.",
+    "mod": "Não está rodando no servidor."
+  },
+  "commands.armourers_workshop.armourers.error.notExportInServer": {
+    "en": "§rYou can't export this skin.",
+    "mod": "§rVocê não pode exportar esta skin."
+  },
+  "commands.armourers_workshop.armourers.exportSkin.failure": {
+    "en": "Export task occurred fatal error!",
+    "mod": "Tarefa de exportação ocorreu um erro fatal!"
+  },
+  "commands.armourers_workshop.armourers.exportSkin.processing": {
+    "en": "Start export '%s'",
+    "mod": "Iniciar exportação '%s'"
+  },
+  "commands.armourers_workshop.armourers.exportSkin.success": {
+    "en": "Export task has been completed!",
+    "mod": "Tarefa de exportação foi concluída!"
+  },
+  "commands.armourers_workshop.armourers.setItemSkinnable.add": {
+    "en": "Add %1$s as skinnable %2$s",
+    "mod": "Adicione %1$s como %2$s decorável"
+  },
+  "commands.armourers_workshop.armourers.setItemSkinnable.remove": {
+    "en": "Remove %1$s as skinnable %2$s",
+    "mod": "Remover %1$s como skinnable %2$s"
+  },
+  "commands.armourers_workshop.armourers.library.printToken": {
+    "en": "Auth Code is %1$s",
+    "mod": "Código de autenticação %1$s"
+  },
+  "commands.armourers_workshop.notify.title": {
+    "en": "Message",
+    "mod": "mensagem"
+  },
+  "commands.armourers_workshop.notify.confirm": {
+    "en": "OK",
+    "mod": "Certo"
+  },
+  "commands.armourers_workshop.notify.exportSkin.failure": {
+    "en": "Export skin failure.",
+    "mod": "Falha na exportação."
+  },
+  "commands.armourers_workshop.notify.exportSkin.processing": {
+    "en": "Export processing...",
+    "mod": "Processamento de exportação..."
+  },
+  "commands.armourers_workshop.notify.exportSkin.success": {
+    "en": "Export skin completed.",
+    "mod": "Exportar skin completa."
+  },
   "entity.armourers_workshop.mannequin": {
     "en": "Mannequin",
     "mod": "Manequim"

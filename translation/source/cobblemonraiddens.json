@@ -194,6 +194,10 @@
     "en": "%1$s succumbed to the onslaught and broke its stance!",
     "mod": "%1$s sucumbiu ao ataque e quebrou sua postura!"
   },
+  "config.jade.plugin_cobblemonraiddens.raid_crystal": {
+    "en": "Raid Den",
+    "mod": "Toca de Invasão"
+  },
   "error.cobblemonraiddens.command_blacklist": {
     "en": "You cannot use that command in a raid.",
     "mod": "Você não pode usar esse comando em uma invasão."
@@ -667,6 +671,89 @@
   },
   "stat.cobblemonraiddens.adventure_completed": {
     "en": "Raid Adventures Completed"
+  },
+  "text.autoconfig.cobblemonraiddens/client.title": {
+    "en": "Cobblemon Raid Dens Config",
+    "mod": "Configurações do Cobblemon Raid Dens"
+  },
+  "text.autoconfig.cobblemonraiddens/client.category.beacon_beam": {
+    "en": "Beacon Beams",
+    "mod": "Feixes de sinalizador"
+  },
+  "text.autoconfig.cobblemonraiddens/client.category.gui": {
+    "en": "Gui",
+    "mod": "Interface"
+  },
+  "text.autoconfig.cobblemonraiddens/client.category.raiding": {
+    "en": "Raiding",
+    "mod": "Invasão"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_one": {
+    "en": "Tier One Beacon",
+    "mod": "Sinalizador de Nível Um"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_two": {
+    "en": "Tier Two Beacon",
+    "mod": "Sinalizador de Nível Dois"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_three": {
+    "en": "Tier Three Beacon",
+    "mod": "Sinalizador de Nível Três"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_four": {
+    "en": "Tier Four Beacon",
+    "mod": "Sinalizador de Nível Quatro"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_five": {
+    "en": "Tier Five Beacon",
+    "mod": "Sinalizador de Nível Cinco"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_six": {
+    "en": "Tier Six Beacon",
+    "mod": "Sinalizador de Nível Seis"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_seven": {
+    "en": "Tier Seven Beacon",
+    "mod": "Sinalizador de Nível Sete"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_adventure": {
+    "en": "Raid Adventure Beacon"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.show_legacy_beacon": {
+    "en": "Render the legacy beacon effect",
+    "mod": "Renderizar o efeito de sinalizador legado"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.show_particles": {
+    "en": "Render the raid crystal particle effects",
+    "mod": "Renderizar os efeitos de partículas do cristal de invasão"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.auto_accept_requests": {
+    "en": "Auto-Accept Join Requests",
+    "mod": "Aceitar pedidos de entrada automaticamente"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.enable_raid_logs": {
+    "en": "Show Raid Logs",
+    "mod": "Mostrar logs da Invasão"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.enable_health_bars": {
+    "en": "Show Health Bars",
+    "mod": "Mostrar Barras de Vida"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_popup_x": {
+    "en": "Raid Popup X (%)",
+    "mod": "Popup da Invasão X (%)"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_popup_y": {
+    "en": "Raid Popup Y (%)",
+    "mod": "Popup da Invasão Y (%)"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_status_x": {
+    "en": "Raid Status X (%)",
+    "mod": "Status da Invasão X (%)"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_status_y": {
+    "en": "Raid Status Y (%)",
+    "mod": "Status da Invasão Y (%)"
   },
   "xei.cobblemonraiddens.raid_shard": {
     "en": "Clear raids with this in your inventory to slowly gain Raid Energy. Once the raid shard is full, right clicking it will transform it into a Raid Den Crystal, which can be placed in the world.",

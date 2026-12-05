@@ -152,5 +152,6 @@
   "stat.cobblemonraiddens.tier_six_completed": "Invasões de nível seis concluídas",
   "stat.cobblemonraiddens.tier_seven_completed": "Invasões de nível sete concluídas",
   "stat.cobblemonraiddens.adventure_completed": "Aventuras de Raid concluídas",
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_adventure": "Sinalizador de Aventura de Raid",
   "xei.cobblemonraiddens.raid_shard": "Conclua Invasões com este item no inventário para acumular energia de Invasão aos poucos. Quando o Fragmento de Invasão estiver cheio, clique com o botão direito para transformá-lo em um Cristal da Toca de Invasão, que pode ser colocado no mundo."
 }

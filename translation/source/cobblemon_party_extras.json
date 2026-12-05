@@ -287,6 +287,259 @@
     "en": "Generation %s (Let's Go)",
     "mod": "Geração %s (Let's Go)"
   },
+  "screen.cobblemon_party_extras.config.title": {
+    "en": "Party Extras"
+  },
+  "screen.cobblemon_party_extras.config.section.general": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "screen.cobblemon_party_extras.config.show_level_up_moves": {
+    "en": "Show level-up moves",
+    "mod": "Mostrar golpes por nível"
+  },
+  "screen.cobblemon_party_extras.config.show_level_up_moves.tooltip": {
+    "en": "Show future level-up moves in the move swap screen.",
+    "mod": "Mostrar futuros golpes por nível na tela de troca de golpes."
+  },
+  "screen.cobblemon_party_extras.config.show_egg_moves": {
+    "en": "Show egg moves",
+    "mod": "Mostrar golpes de ovo"
+  },
+  "screen.cobblemon_party_extras.config.show_egg_moves.tooltip": {
+    "en": "Show egg moves in the move swap screen.",
+    "mod": "Mostrar golpes de ovo na tela de troca de golpes."
+  },
+  "screen.cobblemon_party_extras.config.show_tm_moves": {
+    "en": "Show TM moves",
+    "mod": "Mostrar golpes de MT"
+  },
+  "screen.cobblemon_party_extras.config.show_tm_moves.tooltip": {
+    "en": "Show TM moves in the move swap screen.",
+    "mod": "Mostrar golpes de MT na tela de troca de golpes."
+  },
+  "screen.cobblemon_party_extras.config.show_party_type_icons": {
+    "en": "Show party type icons",
+    "mod": "Mostrar ícones de tipo da equipe"
+  },
+  "screen.cobblemon_party_extras.config.show_party_type_icons.tooltip": {
+    "en": "Display each Pokemon's type(s) on the party overlay.",
+    "mod": "Exibir os tipos de cada Pokémon na sobreposição da equipe."
+  },
+  "screen.cobblemon_party_extras.config.show_base_stats": {
+    "en": "Show base stats overlay"
+  },
+  "screen.cobblemon_party_extras.config.show_base_stats.tooltip": {
+    "en": "Display base stats (HP, Attack, Defense, etc.) on the summary screen portrait."
+  },
+  "screen.cobblemon_party_extras.config.show_ivs": {
+    "en": "Show IV overlay"
+  },
+  "screen.cobblemon_party_extras.config.show_ivs.tooltip": {
+    "en": "Display Individual Values (IVs) on the summary screen portrait."
+  },
+  "screen.cobblemon_party_extras.config.show_weakness_icons": {
+    "en": "Show weakness icons"
+  },
+  "screen.cobblemon_party_extras.config.show_weakness_icons.tooltip": {
+    "en": "Display type weakness icons (x2 and x4) on the summary screen."
+  },
+  "screen.cobblemon_party_extras.config.show_mega_icon": {
+    "en": "Show mega evolution icon"
+  },
+  "screen.cobblemon_party_extras.config.show_mega_icon.tooltip": {
+    "en": "Display a small icon if the Pokemon can mega evolve."
+  },
+  "screen.cobblemon_party_extras.config.show_egg_group_happiness": {
+    "en": "Show egg group & happiness"
+  },
+  "screen.cobblemon_party_extras.config.show_egg_group_happiness.tooltip": {
+    "en": "Display egg groups and friendship level in the info widget."
+  },
+  "screen.cobblemon_party_extras.config.stats_display_mode": {
+    "en": "Stats display mode"
+  },
+  "screen.cobblemon_party_extras.config.stats_display_mode.tooltip": {
+    "en": "OFF: Hidden | Default: Portrait overlay | Alternate: Species tooltip"
+  },
+  "screen.cobblemon_party_extras.config.section.text_coloring": {
+    "en": "Text coloring",
+    "mod": "Coloração de texto"
+  },
+  "screen.cobblemon_party_extras.config.color_ability_text": {
+    "en": "Color ability text",
+    "mod": "Colorir texto de habilidade"
+  },
+  "screen.cobblemon_party_extras.config.color_ability_text.tooltip": {
+    "en": "Color ability names (regular vs hidden).",
+    "mod": "Colorir nomes de habilidades (normal vs oculta)."
+  },
+  "screen.cobblemon_party_extras.config.color_nature_text": {
+    "en": "Color nature text",
+    "mod": "Colorir texto de natureza"
+  },
+  "screen.cobblemon_party_extras.config.color_nature_text.tooltip": {
+    "en": "Color nature names.",
+    "mod": "Colorir nomes de naturezas."
+  },
+  "screen.cobblemon_party_extras.config.color_ot_text": {
+    "en": "Color OT text",
+    "mod": "Colorir texto de TO"
+  },
+  "screen.cobblemon_party_extras.config.color_ot_text.tooltip": {
+    "en": "Color Original Trainer names.",
+    "mod": "Colorir nomes de Treinador Original."
+  },
+  "screen.cobblemon_party_extras.config.color_species_text": {
+    "en": "Color species text",
+    "mod": "Colorir texto de espécie"
+  },
+  "screen.cobblemon_party_extras.config.color_species_text.tooltip": {
+    "en": "Color species names using their primary type.",
+    "mod": "Colorir nomes de espécies usando seu tipo primário."
+  },
+  "screen.cobblemon_party_extras.config.color_dex_text": {
+    "en": "Color dex number",
+    "mod": "Colorir número da dex"
+  },
+  "screen.cobblemon_party_extras.config.color_dex_text.tooltip": {
+    "en": "Color Pokédex numbers.",
+    "mod": "Colorir números da Pokédex."
+  },
+  "screen.cobblemon_party_extras.config.color_type_text": {
+    "en": "Color type text",
+    "mod": "Colorir texto de tipo"
+  },
+  "screen.cobblemon_party_extras.config.color_type_text.tooltip": {
+    "en": "Color type names in the info widget.",
+    "mod": "Colorir nomes de tipos no widget de informações."
+  },
+  "screen.cobblemon_party_extras.config.section.custom_colors": {
+    "en": "Custom colors",
+    "mod": "Cores personalizadas"
+  },
+  "screen.cobblemon_party_extras.config.color.ability": {
+    "en": "Ability",
+    "mod": "Habilidade"
+  },
+  "screen.cobblemon_party_extras.config.color.ability.tooltip": {
+    "en": "Override the regular ability text color.",
+    "mod": "Substituir a cor do texto da habilidade normal."
+  },
+  "screen.cobblemon_party_extras.config.color.hidden_ability": {
+    "en": "Hidden Ability",
+    "mod": "Habilidade Oculta"
+  },
+  "screen.cobblemon_party_extras.config.color.hidden_ability.tooltip": {
+    "en": "Override the hidden ability text color.",
+    "mod": "Substituir a cor do texto da habilidade oculta."
+  },
+  "screen.cobblemon_party_extras.config.color.nature": {
+    "en": "Nature",
+    "mod": "Natureza"
+  },
+  "screen.cobblemon_party_extras.config.color.nature.tooltip": {
+    "en": "Override the nature text color.",
+    "mod": "Substituir a cor do texto da natureza."
+  },
+  "screen.cobblemon_party_extras.config.color.ot": {
+    "en": "OT",
+    "mod": "TO"
+  },
+  "screen.cobblemon_party_extras.config.color.ot.tooltip": {
+    "en": "Override the Original Trainer text color.",
+    "mod": "Substituir a cor do texto do Treinador Original."
+  },
+  "screen.cobblemon_party_extras.config.color.species": {
+    "en": "Species",
+    "mod": "Espécie"
+  },
+  "screen.cobblemon_party_extras.config.color.species.tooltip": {
+    "en": "Override the species text color.",
+    "mod": "Substituir a cor do texto da espécie."
+  },
+  "screen.cobblemon_party_extras.config.color.dex": {
+    "en": "Dex Number",
+    "mod": "Número Dex"
+  },
+  "screen.cobblemon_party_extras.config.color.dex.tooltip": {
+    "en": "Override the Pokédex number color.",
+    "mod": "Substituir a cor do número da Pokédex."
+  },
+  "screen.cobblemon_party_extras.config.color.type": {
+    "en": "Type",
+    "mod": "Tipo"
+  },
+  "screen.cobblemon_party_extras.config.color.type.tooltip": {
+    "en": "Override the type text color.",
+    "mod": "Substituir a cor do texto do tipo."
+  },
+  "screen.cobblemon_party_extras.config.preview.title": {
+    "en": "Preview",
+    "mod": "Visualização"
+  },
+  "screen.cobblemon_party_extras.config.preview.ability": {
+    "en": "Ability:",
+    "mod": "Habilidade:"
+  },
+  "screen.cobblemon_party_extras.config.preview.ability_example": {
+    "en": "Overgrow",
+    "mod": "Supercrescimento"
+  },
+  "screen.cobblemon_party_extras.config.preview.ability_example_alt": {
+    "en": "/ Chlorophyll",
+    "mod": "/ Clorofila"
+  },
+  "screen.cobblemon_party_extras.config.preview.nature": {
+    "en": "Nature:",
+    "mod": "Natureza:"
+  },
+  "screen.cobblemon_party_extras.config.preview.nature_example": {
+    "en": "Jolly",
+    "mod": "Alegre"
+  },
+  "screen.cobblemon_party_extras.config.preview.ot": {
+    "en": "OT:",
+    "mod": "TO:"
+  },
+  "screen.cobblemon_party_extras.config.preview.ot_example": {
+    "en": "PlayerName",
+    "mod": "NomeJogador"
+  },
+  "screen.cobblemon_party_extras.config.preview.dex": {
+    "en": "Dex:"
+  },
+  "screen.cobblemon_party_extras.config.preview.species_example": {
+    "en": "Pikachu"
+  },
+  "screen.cobblemon_party_extras.config.preview.type_example": {
+    "en": "Electric",
+    "mod": "Elétrico"
+  },
+  "screen.cobblemon_party_extras.config.toggle.on": {
+    "en": "ON",
+    "mod": "LIGADO"
+  },
+  "screen.cobblemon_party_extras.config.toggle.off": {
+    "en": "OFF",
+    "mod": "DESLIGADO"
+  },
+  "screen.cobblemon_party_extras.config.custom_toggle": {
+    "en": "Custom: %s",
+    "mod": "Personalizado: %s"
+  },
+  "screen.cobblemon_party_extras.config.rgb.a": {
+    "en": "A"
+  },
+  "screen.cobblemon_party_extras.config.rgb.r": {
+    "en": "R"
+  },
+  "screen.cobblemon_party_extras.config.rgb.g": {
+    "en": "G"
+  },
+  "screen.cobblemon_party_extras.config.rgb.b": {
+    "en": "B"
+  },
   "screen.cobblemon_party_extras.presets.title": {
     "en": "Party Preset"
   },

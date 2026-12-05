@@ -220,6 +220,51 @@
   "cobblemon_smartphone.app_store.desc.pokeverie_waystone": {
     "en": "Travel to unlocked Waystones."
   },
+  "command.pokeverie.debug.get_data.success": {
+    "en": "%s's data key %s is currently %s."
+  },
+  "command.pokeverie.debug.hall_of_fame.player_only": {
+    "en": "This command can only be run by a player."
+  },
+  "command.pokeverie.debug.hall_of_fame.success": {
+    "en": "Hall of Fame presentation test started."
+  },
+  "command.pokeverie.debug.hall_of_fame_record.empty_party": {
+    "en": "Your party is empty, so no Hall of Fame record was created."
+  },
+  "command.pokeverie.debug.hall_of_fame_record.success": {
+    "en": "Your local Hall of Fame debug record was replaced with your current party."
+  },
+  "command.pokeverie.debug.level_cap_banner.player_only": {
+    "en": "This command can only be run by a player."
+  },
+  "command.pokeverie.debug.level_cap_banner.success": {
+    "en": "Level cap banner test played for Lv.%s to Lv.%s."
+  },
+  "command.pokeverie.debug.refresh_npc.success": {
+    "en": "Story NPCs in dimension %s are marked as not generated. Reload that dimension to generate a new set."
+  },
+  "command.pokeverie.debug.set_data.invalid_value": {
+    "en": "Invalid value %s for Pokéverie player data key %s."
+  },
+  "command.pokeverie.debug.set_data.success": {
+    "en": "Set %s's data key %s to %s."
+  },
+  "command.pokeverie.debug.set_data.unknown_key": {
+    "en": "Unknown Pokéverie player data key: %s"
+  },
+  "config.jade.plugin_cobblesafari.base_pc": {
+    "en": "Base PC"
+  },
+  "config.jade.plugin_cobblesafari.dungeon_portal": {
+    "en": "Hoopa Ring"
+  },
+  "config.jade.plugin_cobblesafari.incubator": {
+    "en": "Egg Incubator"
+  },
+  "config.jade.plugin_cobblesafari.pokemon_statue": {
+    "en": "Pokémon Statue"
+  },
   "dialogue.pokeverie.archaeology.choice.ask.10d174515c76": {
     "en": "What is Sparkling Stone?"
   },

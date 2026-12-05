@@ -7469,6 +7469,21 @@
   "cobblesafari.hyperspace.zone_info": {
     "en": "Hyperspace Lumiose %1$s - %2$s"
   },
+  "config.jade.plugin_cobblesafari.base_pc": {
+    "en": "Secret Base PC"
+  },
+  "config.jade.plugin_cobblesafari.dungeon_portal": {
+    "en": "Hoopa Ring"
+  },
+  "config.jade.plugin_cobblesafari.incubator": {
+    "en": "Egg Incubator"
+  },
+  "config.jade.plugin_cobblesafari.pokemon_statue": {
+    "en": "Pokémon Statue"
+  },
+  "config.jade.plugin_cobblesafari.ultra_crop_name": {
+    "en": "Ultra Crop Name"
+  },
   "message.cobblesafari.warpride.tutorial_time_out": {
     "en": "Your time in this dimension ran out while you were reading the tutorial - the Ultra Warp Ride was cancelled."
   }

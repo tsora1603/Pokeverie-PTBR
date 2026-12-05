@@ -1,3 +1,7 @@
 {
-  "#comment": "Configurações relacionadas abaixo"
+  "#comment": "Configurações relacionadas abaixo",
+  "text.config.accessories.enum.screenType.original": "Original",
+  "text.config.accessories.enum.screenType.experimental_v1": "Experimental",
+  "text.config.accessories.option.screenOptions.hoveredOptions.clickbait": "Clickbait",
+  "text.config.accessories.enum.targetType.item": "Item"
 }

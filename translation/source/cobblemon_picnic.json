@@ -137,6 +137,9 @@
   "hud.cobblemon_picnic.shiny_aura_detail": {
     "en": "%s/%s seated · 1 in %s"
   },
+  "title.cobblemon_picnic.config": {
+    "en": "Cobblemon Picnic Config"
+  },
   "category.cobblemon_picnic.general": {
     "en": "General"
   },

@@ -1,4 +1,8 @@
 {
+  "jei.tooltip.config": {
+    "en": "JEI Config",
+    "mod": "Configurações do JEI"
+  },
   "jei.tooltip.show.recipes": {
     "en": "Show all recipes",
     "mod": "Mostrar receitas"
@@ -51,6 +55,10 @@
   "jei.tooltip.cheat.mode.how.to.disable.hotkey": {
     "en": "Press \"%s\" to toggle it.",
     "mod": "Pressione \"%s\" para alternar."
+  },
+  "jei.tooltip.cheat.mode.how.to.disable.hover.config.button.hotkey": {
+    "en": "Press \"%s\" here to toggle it.",
+    "mod": "Pressione \"%s\" aqui para alternar."
   },
   "jei.tooltip.recipe.by": {
     "en": "Recipe By: %s",
@@ -146,6 +154,18 @@
   "jei.tooltip.recipe.sort.craftable.first.disabled": {
     "en": "Show craftable recipes first (disabled).",
     "mod": "Mostrar receitas fabricáveis primeiro (desativado)."
+  },
+  "jei.config.client.ingredientList.toastReflowEnabled": {
+    "en": "Move Ingredient List Away from Toasts"
+  },
+  "jei.config.client.ingredientList.toastReflowEnabled.description": {
+    "en": "Move the top-right ingredient list when a toast notification appears, so the toast does not cover it."
+  },
+  "jei.config.client.ingredientList.toastReflowEnabled.value.true.description": {
+    "en": "Move the ingredient list when toasts appear."
+  },
+  "jei.config.client.ingredientList.toastReflowEnabled.value.false.description": {
+    "en": "Leave the ingredient list where it is."
   },
   "jei.tooltip.error.recipe.transfer.missing": {
     "en": "Missing Items",
@@ -379,6 +399,10 @@
   "key.jei.cheatItemStack2.context": {
     "en": "hovering over an ingredient with cheat mode available"
   },
+  "jei.key.category.hover.config.button": {
+    "en": "JEI (Hovering With Mouse Over Config Button)",
+    "mod": "JEI (Mouse sobre botão de config)"
+  },
   "key.jei.toggleCheatModeConfigButton": {
     "en": "Toggle Cheat Mode",
     "mod": "Alternar modo trapaça"
@@ -575,6 +599,1044 @@
   "key.jei.copy.recipe.id.context": {
     "en": "a GUI is open"
   },
+  "jei.config": {
+    "en": "JEI Config",
+    "mod": "Configurações do JEI"
+  },
+  "jei.config.client.ingredientList.overlaysEnabled": {
+    "en": "Show JEI Overlays"
+  },
+  "jei.config.client.ingredientList.overlaysEnabled.description": {
+    "en": "Show or hide the ingredient and bookmark overlays for the current session. This value is not saved to the configuration file."
+  },
+  "jei.config.client.ingredientList.overlaysEnabled.value.true.description": {
+    "en": "Show JEI's ingredient and bookmark overlays."
+  },
+  "jei.config.client.ingredientList.overlaysEnabled.value.false.description": {
+    "en": "Hide JEI's ingredient and bookmark overlays."
+  },
+  "jei.config.client.bookmarkList.bookmarkOverlayEnabled": {
+    "en": "Show Bookmark Overlay"
+  },
+  "jei.config.client.bookmarkList.bookmarkOverlayEnabled.description": {
+    "en": "Show or hide the bookmark overlay for the current session when JEI overlays are enabled. This value is not saved to the configuration file."
+  },
+  "jei.config.client.bookmarkList.bookmarkOverlayEnabled.value.true.description": {
+    "en": "Show bookmarked ingredients when JEI overlays are enabled."
+  },
+  "jei.config.client.bookmarkList.bookmarkOverlayEnabled.value.false.description": {
+    "en": "Hide the bookmark overlay."
+  },
+  "jei.config.client.cheating.cheatModeEnabled": {
+    "en": "Enable Cheat Mode"
+  },
+  "jei.config.client.cheating.cheatModeEnabled.description": {
+    "en": "Turn cheat mode on or off for the current session. This value is not saved to the configuration file. The server must allow JEI cheats."
+  },
+  "jei.config.client.cheating.cheatModeEnabled.value.true.description": {
+    "en": "Enable cheat mode, subject to server permission."
+  },
+  "jei.config.client.cheating.cheatModeEnabled.value.false.description": {
+    "en": "Disable cheat mode."
+  },
+  "jei.config.client.advanced.editModeEnabled": {
+    "en": "Enable Hide Ingredients Mode"
+  },
+  "jei.config.client.advanced.editModeEnabled.description": {
+    "en": "Turn ingredient hiding mode on or off for the current session. This value is not saved to the configuration file."
+  },
+  "jei.config.client.advanced.editModeEnabled.value.true.description": {
+    "en": "Allow ingredients to be hidden or unhidden from JEI."
+  },
+  "jei.config.client.advanced.editModeEnabled.value.false.description": {
+    "en": "Use ingredients normally without hiding or unhiding them."
+  },
+  "jei.config.client.appearance": {
+    "en": "Interface",
+    "mod": "Aparência"
+  },
+  "jei.config.client.appearance.description": {
+    "en": "Options for JEI layout and screen behavior.",
+    "mod": "Opções para mudar a aparência do JEI."
+  },
+  "jei.config.client.search.centerSearch": {
+    "en": "JEI Search Bar Position"
+  },
+  "jei.config.client.search.centerSearch.description": {
+    "en": "Choose where the JEI search bar appears."
+  },
+  "jei.config.client.search.centerSearch.standard": {
+    "en": "Bottom Right"
+  },
+  "jei.config.client.search.centerSearch.standard.description": {
+    "en": "Place the search bar in the lower-right corner."
+  },
+  "jei.config.client.search.centerSearch.centered": {
+    "en": "Bottom Center"
+  },
+  "jei.config.client.search.centerSearch.centered.description": {
+    "en": "Center the search bar at the bottom of the screen."
+  },
+  "jei.config.client.recipes.recipeGuiHeight": {
+    "en": "Maximum Recipe Screen Height"
+  },
+  "jei.config.client.recipes.recipeGuiHeight.description": {
+    "en": "Limit how tall the recipe screen can grow."
+  },
+  "jei.config.client.cheating": {
+    "en": "Cheats",
+    "mod": "Trapaça"
+  },
+  "jei.config.client.cheating.description": {
+    "en": "Options for giving ingredients from JEI in cheat mode.",
+    "mod": "Opções relacionadas à trapaça."
+  },
+  "jei.config.client.cheating.giveMode": {
+    "en": "Cheated Ingredient Destination",
+    "mod": "Modo de entrega"
+  },
+  "jei.config.client.cheating.giveMode.description": {
+    "en": "Choose where cheated ingredients go after they are taken from JEI.",
+    "mod": "Escolher se o JEI entrega itens direto no inventário ou pega com o mouse."
+  },
+  "jei.config.client.cheating.giveMode.inventory.description": {
+    "en": "Add cheated ingredients directly to your inventory."
+  },
+  "jei.config.client.cheating.giveMode.mouse_pickup.description": {
+    "en": "Put cheated ingredients on your cursor, as if picked up from a slot."
+  },
+  "jei.config.client.cheating.cheatToHotbarUsingHotkeysEnabled": {
+    "en": "Cheat Items into Hotbar with Hotkeys",
+    "mod": "Trapaça na barra rápida com teclas"
+  },
+  "jei.config.client.cheating.cheatToHotbarUsingHotkeysEnabled.description": {
+    "en": "Allow JEI hotkeys to place cheated ingredients directly into hotbar slots.",
+    "mod": "Permite trapacear itens na barra rápida usando Shift + teclas numéricas."
+  },
+  "jei.config.client.cheating.cheatToHotbarUsingHotkeysEnabled.value.true.description": {
+    "en": "Allow cheating ingredients into hotbar slots."
+  },
+  "jei.config.client.cheating.cheatToHotbarUsingHotkeysEnabled.value.false.description": {
+    "en": "Do not cheat ingredients directly into hotbar slots."
+  },
+  "jei.config.client.cheating.showHiddenIngredients": {
+    "en": "Show Hidden Ingredients in JEI",
+    "mod": "Mostrar ingredientes ocultos"
+  },
+  "jei.config.client.cheating.showHiddenIngredients.description": {
+    "en": "Show ingredients that normally do not appear in the creative inventory.",
+    "mod": "Exibe ingredientes que não aparecem no menu criativo."
+  },
+  "jei.config.client.cheating.showHiddenIngredients.value.true.description": {
+    "en": "Show ingredients that are hidden from the creative inventory."
+  },
+  "jei.config.client.cheating.showHiddenIngredients.value.false.description": {
+    "en": "Hide ingredients that are not in the creative inventory."
+  },
+  "jei.config.client.recipes": {
+    "en": "Recipes"
+  },
+  "jei.config.client.recipes.description": {
+    "en": "Options for recipe pages and recipe lookup behavior."
+  },
+  "jei.config.client.recipes.showTagRecipesEnabled": {
+    "en": "Show Tag Recipes"
+  },
+  "jei.config.client.recipes.showTagRecipesEnabled.description": {
+    "en": "Show recipe pages for tags, so recipes that accept a group of ingredients can show every matching ingredient."
+  },
+  "jei.config.client.recipes.showTagRecipesEnabled.value.true.description": {
+    "en": "Show recipe pages for tags."
+  },
+  "jei.config.client.recipes.showTagRecipesEnabled.value.false.description": {
+    "en": "Hide recipe pages for tags."
+  },
+  "jei.config.client.bookmarks": {
+    "en": "Bookmarks",
+    "mod": "Favoritos"
+  },
+  "jei.config.client.bookmarks.description": {
+    "en": "Options for saving ingredients to the bookmark list.",
+    "mod": "Opções relacionadas a favoritos de ingredientes e receitas."
+  },
+  "jei.config.client.bookmarkList.addBookmarksToFrontEnabled": {
+    "en": "New Bookmark Placement"
+  },
+  "jei.config.client.bookmarkList.addBookmarksToFrontEnabled.description": {
+    "en": "Choose where newly added bookmarks appear in the bookmark list."
+  },
+  "jei.config.client.bookmarkList.addBookmarksToFrontEnabled.end": {
+    "en": "End of List"
+  },
+  "jei.config.client.bookmarkList.addBookmarksToFrontEnabled.end.description": {
+    "en": "Add new bookmarks to the end of the bookmark list."
+  },
+  "jei.config.client.bookmarkList.addBookmarksToFrontEnabled.front": {
+    "en": "Front of List"
+  },
+  "jei.config.client.bookmarkList.addBookmarksToFrontEnabled.front.description": {
+    "en": "Add new bookmarks to the front of the bookmark list."
+  },
+  "jei.config.client.bookmarkList.bookmarkOutputAsRecipe": {
+    "en": "Bookmark Output as Recipe"
+  },
+  "jei.config.client.bookmarkList.bookmarkOutputAsRecipe.description": {
+    "en": "When true, pressing the bookmark key on a recipe's output will bookmark the recipe instead of the ingredient."
+  },
+  "jei.config.client.bookmarkList.dragToRearrangeBookmarksEnabled": {
+    "en": "Drag to Rearrange Bookmarks"
+  },
+  "jei.config.client.bookmarkList.dragToRearrangeBookmarksEnabled.description": {
+    "en": "Allow bookmarks to be reordered by dragging them in the bookmark list."
+  },
+  "jei.config.client.bookmarkList.dragToRearrangeBookmarksEnabled.value.true.description": {
+    "en": "Allow bookmarks to be reordered by dragging."
+  },
+  "jei.config.client.bookmarkList.dragToRearrangeBookmarksEnabled.value.false.description": {
+    "en": "Keep bookmarks in place while dragging."
+  },
+  "jei.config.client.tooltips": {
+    "en": "Tooltips",
+    "mod": "Dicas de ferramentas"
+  },
+  "jei.config.client.tooltips.description": {
+    "en": "Options for extra information shown in tooltips.",
+    "mod": "Opções relacionadas às dicas de ferramentas no JEI."
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipPreview": {
+    "en": "Show Bookmark Recipe Preview"
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipPreview.description": {
+    "en": "Show a small recipe preview when hovering over recipe bookmarks."
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipPreview.value.true.description": {
+    "en": "Show recipe previews on recipe bookmarks."
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipPreview.value.false.description": {
+    "en": "Hide recipe previews on recipe bookmarks."
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipIngredients": {
+    "en": "Show Bookmark Recipe Ingredients"
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipIngredients.description": {
+    "en": "Show the ingredients needed to craft a recipe bookmark."
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipIngredients.value.true.description": {
+    "en": "Show ingredients needed by recipe bookmarks."
+  },
+  "jei.config.client.bookmarkList.bookmarkTooltipIngredients.value.false.description": {
+    "en": "Hide ingredients needed by recipe bookmarks."
+  },
+  "jei.config.client.bookmarkList.holdShiftToShowBookmarkTooltipFeatures": {
+    "en": "Require Key for Bookmark Details"
+  },
+  "jei.config.client.bookmarkList.holdShiftToShowBookmarkTooltipFeatures.description": {
+    "en": "Require the configured bookmark details key before showing extra bookmark details and transfer shortcuts."
+  },
+  "jei.config.client.bookmarkList.holdShiftToShowBookmarkTooltipFeatures.value.true.description": {
+    "en": "Show extra bookmark details only while the configured key is held."
+  },
+  "jei.config.client.bookmarkList.holdShiftToShowBookmarkTooltipFeatures.value.false.description": {
+    "en": "Always show extra bookmark details."
+  },
+  "jei.config.client.tooltips.showCreativeTabNamesEnabled": {
+    "en": "Show Creative Tab Names",
+    "mod": "Mostrar nomes de abas criativas"
+  },
+  "jei.config.client.tooltips.showCreativeTabNamesEnabled.description": {
+    "en": "Show which creative inventory tab an ingredient appears in.",
+    "mod": "Mostra nomes das abas criativas nas dicas de ingredientes."
+  },
+  "jei.config.client.tooltips.showCreativeTabNamesEnabled.value.true.description": {
+    "en": "Show creative inventory tab names in ingredient tooltips."
+  },
+  "jei.config.client.tooltips.showCreativeTabNamesEnabled.value.false.description": {
+    "en": "Hide creative inventory tab names in ingredient tooltips."
+  },
+  "jei.config.client.tooltips.tagContentTooltipEnabled": {
+    "en": "Show Tag Contents",
+    "mod": "Mostrar conteúdo das tags"
+  },
+  "jei.config.client.tooltips.tagContentTooltipEnabled.description": {
+    "en": "When a recipe accepts any ingredient from a tag, show the matching ingredients in the tooltip.",
+    "mod": "Mostra conteúdo das tags nas dicas ao navegar por ingredientes de receitas."
+  },
+  "jei.config.client.tooltips.tagContentTooltipEnabled.value.true.description": {
+    "en": "Show matching ingredients for recipe tags."
+  },
+  "jei.config.client.tooltips.tagContentTooltipEnabled.value.false.description": {
+    "en": "Hide matching ingredients for recipe tags."
+  },
+  "jei.config.client.tooltips.hideSingleTagContentTooltipEnabled": {
+    "en": "Hide One-Item Tag Contents",
+    "mod": "Ocultar conteúdo de tag com um único ingrediente"
+  },
+  "jei.config.client.tooltips.hideSingleTagContentTooltipEnabled.description": {
+    "en": "Hide the tag contents line when a recipe tag only accepts one ingredient.",
+    "mod": "Oculta conteúdo da tag nas dicas quando há apenas um ingrediente na tag."
+  },
+  "jei.config.client.tooltips.hideSingleTagContentTooltipEnabled.value.true.description": {
+    "en": "Hide tag contents when there is only one matching ingredient."
+  },
+  "jei.config.client.tooltips.hideSingleTagContentTooltipEnabled.value.false.description": {
+    "en": "Show tag contents even when there is only one matching ingredient."
+  },
+  "jei.config.client.recipes.enableRecipesGuiIngredientsSummary": {
+    "en": "Show Recipe Ingredient Summary in Tooltips"
+  },
+  "jei.config.client.recipes.enableRecipesGuiIngredientsSummary.description": {
+    "en": "Show a quick summary of ingredients needed for a recipe when hovering over the recipe output."
+  },
+  "jei.config.client.recipes.enableRecipesGuiIngredientsSummary.value.true.description": {
+    "en": "Show the ingredient summary on recipe outputs."
+  },
+  "jei.config.client.recipes.enableRecipesGuiIngredientsSummary.value.false.description": {
+    "en": "Hide the ingredient summary on recipe outputs."
+  },
+  "jei.config.client.lookups": {
+    "en": "Lookups",
+    "mod": "Buscas"
+  },
+  "jei.config.client.lookups.description": {
+    "en": "Options for choosing which related recipes and uses JEI includes.",
+    "mod": "Opções relacionadas a buscas de usos e receitas de ingredientes no JEI."
+  },
+  "jei.config.client.lookups.lookupFluidContentsEnabled": {
+    "en": "Look Up Fluids Inside Items",
+    "mod": "Buscar conteúdo de fluidos"
+  },
+  "jei.config.client.lookups.lookupFluidContentsEnabled.description": {
+    "en": "When looking up recipes for a bucket or other fluid container, also include recipes for the fluid inside.",
+    "mod": "Ao buscar receitas de itens com fluidos, também busca receitas dos fluidos."
+  },
+  "jei.config.client.lookups.lookupFluidContentsEnabled.value.true.description": {
+    "en": "Include recipes for fluids inside items."
+  },
+  "jei.config.client.lookups.lookupFluidContentsEnabled.value.false.description": {
+    "en": "Only look up recipes for the item itself."
+  },
+  "jei.config.client.lookups.lookupBlockTagsEnabled": {
+    "en": "Look Up Matching Block Tags",
+    "mod": "Buscar tags de blocos de itens"
+  },
+  "jei.config.client.lookups.lookupBlockTagsEnabled.description": {
+    "en": "When looking up recipes for a block item, also include recipes that use matching block tags.",
+    "mod": "Ao buscar tags de itens, inclui também tags dos blocos padrão contidos nos itens."
+  },
+  "jei.config.client.lookups.lookupBlockTagsEnabled.value.true.description": {
+    "en": "Include recipes that use matching block tags."
+  },
+  "jei.config.client.lookups.lookupBlockTagsEnabled.value.false.description": {
+    "en": "Only use item tags when looking up block items."
+  },
+  "jei.config.client.lookupHistory": {
+    "en": "History",
+    "mod": "Histórico de buscas"
+  },
+  "jei.config.client.lookupHistory.description": {
+    "en": "Options for the list of ingredients recently used for recipe and use lookups.",
+    "mod": "Opções para mostrar histórico de buscas de ingredientes no JEI."
+  },
+  "jei.config.client.lookups.enabled": {
+    "en": "Show Lookup History"
+  },
+  "jei.config.client.lookups.enabled.description": {
+    "en": "Show a list of ingredients recently used for recipe and use lookups."
+  },
+  "jei.config.client.lookups.enabled.value.true.description": {
+    "en": "Show recent recipe and use lookups."
+  },
+  "jei.config.client.lookups.enabled.value.false.description": {
+    "en": "Hide recent recipe and use lookups."
+  },
+  "jei.config.client.lookups.maxRows": {
+    "en": "Maximum Lookup History Rows"
+  },
+  "jei.config.client.lookups.maxRows.description": {
+    "en": "Limit how many rows of recent lookups are shown on screen."
+  },
+  "jei.config.client.lookups.maxIngredients": {
+    "en": "Maximum Saved Lookup History Ingredients"
+  },
+  "jei.config.client.lookups.maxIngredients.description": {
+    "en": "Limit how many recent lookup ingredients JEI remembers."
+  },
+  "jei.config.client.lookups.displaySide": {
+    "en": "Lookup History Side"
+  },
+  "jei.config.client.lookups.displaySide.description": {
+    "en": "Choose the side of the screen that shows recent lookups."
+  },
+  "jei.config.client.lookups.displaySide.left.description": {
+    "en": "Show lookup history on the left side of the screen."
+  },
+  "jei.config.client.lookups.displaySide.right.description": {
+    "en": "Show lookup history on the right side of the screen."
+  },
+  "jei.config.client.input": {
+    "en": "Controls",
+    "mod": "Entrada"
+  },
+  "jei.config.client.input.description": {
+    "en": "Keyboard, mouse, and scrolling options.",
+    "mod": "Opções relacionadas a entradas no JEI."
+  },
+  "jei.config.client.input.dragDelayInMilliseconds": {
+    "en": "Mouse Drag Start Delay",
+    "mod": "Atraso de arrasto"
+  },
+  "jei.config.client.input.dragDelayInMilliseconds.description": {
+    "en": "How long a mouse button must be held before JEI treats the action as dragging.",
+    "mod": "Milissegundos antes de um clique longo ser considerado arrasto."
+  },
+  "jei.config.client.input.smoothScrollRate": {
+    "en": "Smooth Scroll Distance",
+    "mod": "Velocidade de rolagem suave"
+  },
+  "jei.config.client.input.smoothScrollRate.description": {
+    "en": "How far JEI scrolls for each mouse-wheel step when smooth scrolling is enabled.",
+    "mod": "Velocidade de rolagem com a roda do mouse em caixas suaves (em pixels)."
+  },
+  "jei.config.client.input.recipeSlotCyclingEnabled": {
+    "en": "Recipe Slot Cycling"
+  },
+  "jei.config.client.input.recipeSlotCyclingEnabled.description": {
+    "en": "Automatically cycle through ingredients in recipe slots over time."
+  },
+  "jei.config.client.performance": {
+    "en": "Performance",
+    "mod": "Desempenho"
+  },
+  "jei.config.client.performance.description": {
+    "en": "Options that trade speed for lower memory use.",
+    "mod": "Opções de otimização de desempenho no JEI."
+  },
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled": {
+    "en": "Use Less Memory for Search"
+  },
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled.description": {
+    "en": "Use less memory for ingredient search. Searching will be slower."
+  },
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled.value.true.description": {
+    "en": "Use less memory and search more slowly."
+  },
+  "jei.config.client.advanced.lowMemorySlowSearchEnabled.value.false.description": {
+    "en": "Use normal search speed and memory."
+  },
+  "jei.config.client.advanced": {
+    "en": "Advanced",
+    "mod": "Avançado"
+  },
+  "jei.config.client.advanced.description": {
+    "en": "Options for troubleshooting and unusual cases.",
+    "mod": "Opções avançadas que mudam o funcionamento do JEI."
+  },
+  "jei.config.client.advanced.catchRenderErrorsEnabled": {
+    "en": "Prevent Ingredient Render Crashes",
+    "mod": "Capturar erros de renderização"
+  },
+  "jei.config.client.advanced.catchRenderErrorsEnabled.description": {
+    "en": "Show an error placeholder when an ingredient fails to draw, instead of crashing the game.",
+    "mod": "Captura erros de renderização de ingredientes modificados e tenta recuperar em vez de travar."
+  },
+  "jei.config.client.advanced.catchRenderErrorsEnabled.value.true.description": {
+    "en": "Show an error placeholder instead of crashing."
+  },
+  "jei.config.client.advanced.catchRenderErrorsEnabled.value.false.description": {
+    "en": "Let ingredient drawing errors crash the game."
+  },
+  "jei.config.client.advanced.recipeSyncWarningEnabled": {
+    "en": "Recipe Sync Warning"
+  },
+  "jei.config.client.advanced.recipeSyncWarningEnabled.description": {
+    "en": "Show a chat warning when the server doesn't provide synced recipes to JEI (e.g. vanilla servers, or servers without JEI installed)."
+  },
+  "jei.config.client.sorting": {
+    "en": "Sorting",
+    "mod": "Ordenação"
+  },
+  "jei.config.client.sorting.description": {
+    "en": "Options for ordering recipes and ingredients.",
+    "mod": "Opções de como o JEI ordena receitas e ingredientes."
+  },
+  "jei.config.client.ingredientSorting": {
+    "en": "Ingredient List Sorting"
+  },
+  "jei.config.client.ingredientSorting.description": {
+    "en": "Options for ordering ingredients in JEI's ingredient list."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages": {
+    "en": "Ingredient List Sorting Order"
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.description": {
+    "en": "Choose the order of rules JEI uses to sort the ingredient list. Put Ingredient Type first to group item, fluid, and custom ingredient types globally."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.mod_name.description": {
+    "en": "Keep ingredients from the same mod together."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.ingredient_type.description": {
+    "en": "Keep items, fluids, and other ingredient types separate."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.alphabetical.description": {
+    "en": "Sort ingredients by name."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.creative_menu": {
+    "en": "Creative Inventory"
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.creative_menu.description": {
+    "en": "Sort items in the same order as the creative inventory."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.tag.description": {
+    "en": "Keep ingredients with the same tags together."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.armor.description": {
+    "en": "Sort armor by armor slot and protection."
+  },
+  "jei.config.client.ingredientList.ingredientSortStages.max_durability.description": {
+    "en": "Show items with higher maximum durability first."
+  },
+  "jei.config.client.recipes.recipeSortingBookmarks": {
+    "en": "Show Bookmarked Recipes First"
+  },
+  "jei.config.client.recipes.recipeSortingBookmarks.description": {
+    "en": "Show recipes for bookmarked ingredients before other recipes."
+  },
+  "jei.config.client.recipes.recipeSortingBookmarks.value.true.description": {
+    "en": "Put bookmarked recipes first."
+  },
+  "jei.config.client.recipes.recipeSortingBookmarks.value.false.description": {
+    "en": "Keep bookmarked recipes in the normal order."
+  },
+  "jei.config.client.recipes.recipeSortingCraftable": {
+    "en": "Show Craftable Recipes First"
+  },
+  "jei.config.client.recipes.recipeSortingCraftable.description": {
+    "en": "Show recipes with available ingredients before recipes with missing ingredients."
+  },
+  "jei.config.client.recipes.recipeSortingCraftable.value.true.description": {
+    "en": "Put craftable recipes first."
+  },
+  "jei.config.client.recipes.recipeSortingCraftable.value.false.description": {
+    "en": "Keep craftable recipes in the normal order."
+  },
+  "jei.config.client.recipeCategorySorting": {
+    "en": "Recipe Category Sorting"
+  },
+  "jei.config.client.recipeCategorySorting.description": {
+    "en": "Ordering for JEI recipe category tabs."
+  },
+  "jei.config.client.sorting.recipeCategorySortOrder": {
+    "en": "Recipe Category Sort Order"
+  },
+  "jei.config.client.sorting.recipeCategorySortOrder.description": {
+    "en": "Choose the order that JEI uses for recipe categories."
+  },
+  "jei.config.client.sorting.recipeCategorySortOrder.value": {
+    "en": "%s: %s"
+  },
+  "jei.config.client.sorting.recipeCategorySortOrder.value.description": {
+    "en": "Recipe category ID: %s"
+  },
+  "jei.config.client.sorting.ingredientModNameSortOrder": {
+    "en": "Ingredient Mod Sort Order"
+  },
+  "jei.config.client.sorting.ingredientModNameSortOrder.description": {
+    "en": "Choose the order that JEI uses for ingredient mod names."
+  },
+  "jei.config.client.sorting.ingredientModNameSortOrder.value.description": {
+    "en": "Ingredients from %s."
+  },
+  "jei.config.client.sorting.ingredientTypeSortOrder": {
+    "en": "Ingredient Type Sort Order"
+  },
+  "jei.config.client.sorting.ingredientTypeSortOrder.description": {
+    "en": "Choose the order that JEI uses for ingredient types."
+  },
+  "jei.config.client.sorting.ingredientTypeSortOrder.value": {
+    "en": "%s (%s)"
+  },
+  "jei.config.client.sorting.ingredientTypeSortOrder.value.description": {
+    "en": "Ingredient type class: %s"
+  },
+  "jei.config.client.search": {
+    "en": "Search",
+    "mod": "Busca"
+  },
+  "jei.config.client.search.description": {
+    "en": "Options for what JEI checks when filtering the ingredient list.",
+    "mod": "Opções de como o JEI busca receitas."
+  },
+  "jei.config.client.search.modNameSearchMode": {
+    "en": "Search Mod Names",
+    "mod": "Modo de busca por nome do mod (@)"
+  },
+  "jei.config.client.search.modNameSearchMode.description": {
+    "en": "Search by the name of the mod that adds each ingredient. Prefix: @",
+    "mod": "Modo de busca para nomes de mods (prefixo: @)."
+  },
+  "jei.config.client.search.modNameSearchMode.enabled.description": {
+    "en": "Match mod names from normal search text."
+  },
+  "jei.config.client.search.modNameSearchMode.require_prefix.description": {
+    "en": "Match mod names only when @ is typed first, like @minecraft."
+  },
+  "jei.config.client.search.modNameSearchMode.disabled.description": {
+    "en": "Do not search mod names."
+  },
+  "jei.config.client.search.tagSearchMode": {
+    "en": "Search Ingredient Tags",
+    "mod": "Modo de busca por tag (#)"
+  },
+  "jei.config.client.search.tagSearchMode.description": {
+    "en": "Search tags that group related ingredients, such as logs or ingots. Prefix: #",
+    "mod": "Modo de busca para tags (prefixo: #)."
+  },
+  "jei.config.client.search.tagSearchMode.enabled.description": {
+    "en": "Match ingredient tags from normal search text."
+  },
+  "jei.config.client.search.tagSearchMode.require_prefix.description": {
+    "en": "Match ingredient tags only when # is typed first, like #forge."
+  },
+  "jei.config.client.search.tagSearchMode.disabled.description": {
+    "en": "Do not search ingredient tags."
+  },
+  "jei.config.client.search.tooltipSearchMode": {
+    "en": "Search Tooltip Text",
+    "mod": "Modo de busca por dica ($)"
+  },
+  "jei.config.client.search.tooltipSearchMode.description": {
+    "en": "Search words shown in ingredient tooltips. Prefix: $",
+    "mod": "Modo de busca para dicas de ferramentas (prefixo: $)."
+  },
+  "jei.config.client.search.tooltipSearchMode.enabled.description": {
+    "en": "Match tooltip text from normal search text."
+  },
+  "jei.config.client.search.tooltipSearchMode.require_prefix.description": {
+    "en": "Match tooltip text only when $ is typed first, like $damage."
+  },
+  "jei.config.client.search.tooltipSearchMode.disabled.description": {
+    "en": "Do not search ingredient tooltips."
+  },
+  "jei.config.client.search.colorSearchMode": {
+    "en": "Search Color Names",
+    "mod": "Modo de busca por cor (^)"
+  },
+  "jei.config.client.search.colorSearchMode.description": {
+    "en": "Search ingredients by their main color. Prefix: ^",
+    "mod": "Modo de busca para cores (prefixo: ^)."
+  },
+  "jei.config.client.search.colorSearchMode.enabled.description": {
+    "en": "Match color names from normal search text."
+  },
+  "jei.config.client.search.colorSearchMode.require_prefix.description": {
+    "en": "Match color names only when ^ is typed first, like ^red."
+  },
+  "jei.config.client.search.colorSearchMode.disabled.description": {
+    "en": "Do not search ingredients by color name."
+  },
+  "jei.config.client.search.resourceLocationSearchMode": {
+    "en": "Search Ingredient IDs",
+    "mod": "Modo de busca por identificador (&)"
+  },
+  "jei.config.client.search.resourceLocationSearchMode.description": {
+    "en": "Search ingredient IDs like minecraft:stone. Prefix: &",
+    "mod": "Modo de busca para IDs de recursos (prefixo: &)."
+  },
+  "jei.config.client.search.resourceLocationSearchMode.enabled.description": {
+    "en": "Match ingredient IDs from normal search text."
+  },
+  "jei.config.client.search.resourceLocationSearchMode.require_prefix.description": {
+    "en": "Match ingredient IDs only when & is typed first, like &minecraft:stone."
+  },
+  "jei.config.client.search.resourceLocationSearchMode.disabled.description": {
+    "en": "Do not search ingredient IDs."
+  },
+  "jei.config.client.search.creativeTabSearchMode": {
+    "en": "Search Creative Inventory Tabs",
+    "mod": "Modo de busca por aba criativa (%)"
+  },
+  "jei.config.client.search.creativeTabSearchMode.description": {
+    "en": "Search by the creative inventory tab that contains an ingredient. Prefix: %",
+    "mod": "Modo de busca para nomes de abas criativas (prefixo: %)."
+  },
+  "jei.config.client.search.creativeTabSearchMode.enabled.description": {
+    "en": "Match creative inventory tab names from normal search text."
+  },
+  "jei.config.client.search.creativeTabSearchMode.require_prefix.description": {
+    "en": "Match creative inventory tab names only when % is typed first, like %building."
+  },
+  "jei.config.client.search.creativeTabSearchMode.disabled.description": {
+    "en": "Do not search creative inventory tab names."
+  },
+  "jei.config.client.search.searchAdvancedTooltips": {
+    "en": "Search Advanced Tooltip Text",
+    "mod": "Buscar em dicas avançadas"
+  },
+  "jei.config.client.search.searchAdvancedTooltips.description": {
+    "en": "Include the extra tooltip text shown when Minecraft advanced tooltips are enabled with F3 + H.",
+    "mod": "Busca em dicas avançadas (visíveis com F3 + H)."
+  },
+  "jei.config.client.search.searchAdvancedTooltips.value.true.description": {
+    "en": "Include advanced tooltip text."
+  },
+  "jei.config.client.search.searchAdvancedTooltips.value.false.description": {
+    "en": "Ignore advanced tooltip text."
+  },
+  "jei.config.client.search.searchModIds": {
+    "en": "Search Mod IDs",
+    "mod": "Buscar IDs de mods"
+  },
+  "jei.config.client.search.searchModIds.description": {
+    "en": "Let mod-name search also match mod IDs, like minecraft.",
+    "mod": "Busca IDs de mods além dos nomes."
+  },
+  "jei.config.client.search.searchModIds.value.true.description": {
+    "en": "Include mod IDs."
+  },
+  "jei.config.client.search.searchModIds.value.false.description": {
+    "en": "Ignore mod IDs."
+  },
+  "jei.config.client.search.searchModAliases": {
+    "en": "Search Extra Mod Names",
+    "mod": "Buscar sinônimos de mods"
+  },
+  "jei.config.client.search.searchModAliases.description": {
+    "en": "Let mod-name search match extra names added by mods and plugins.",
+    "mod": "Busca nomes alternativos de mods adicionados por plugins."
+  },
+  "jei.config.client.search.searchModAliases.value.true.description": {
+    "en": "Include extra mod names."
+  },
+  "jei.config.client.search.searchModAliases.value.false.description": {
+    "en": "Ignore extra mod names."
+  },
+  "jei.config.client.search.searchShortModNames": {
+    "en": "Search Mod Name Initials",
+    "mod": "Buscar nomes curtos de mods"
+  },
+  "jei.config.client.search.searchShortModNames.description": {
+    "en": "Let mod-name search match the first letters of each word in a mod name.",
+    "mod": "Busca pelas iniciais do nome do mod."
+  },
+  "jei.config.client.search.searchShortModNames.value.true.description": {
+    "en": "Include mod name initials."
+  },
+  "jei.config.client.search.searchShortModNames.value.false.description": {
+    "en": "Ignore mod name initials."
+  },
+  "jei.config.client.search.searchIngredientAliases": {
+    "en": "Search Extra Ingredient Names",
+    "mod": "Buscar sinônimos de ingredientes"
+  },
+  "jei.config.client.search.searchIngredientAliases.description": {
+    "en": "Let ingredient search match extra names added by mods and plugins.",
+    "mod": "Busca nomes alternativos de ingredientes adicionados por plugins."
+  },
+  "jei.config.client.search.searchIngredientAliases.value.true.description": {
+    "en": "Include extra ingredient names."
+  },
+  "jei.config.client.search.searchIngredientAliases.value.false.description": {
+    "en": "Ignore extra ingredient names."
+  },
+  "jei.config.client.lists": {
+    "en": "Lists"
+  },
+  "jei.config.client.lists.description": {
+    "en": "Options shared by the ingredient and bookmark lists."
+  },
+  "jei.config.client.lists.drawBackground": {
+    "en": "Background Style"
+  },
+  "jei.config.client.lists.drawBackground.description": {
+    "en": "Choose the background behind the ingredient, bookmark, and lookup history lists."
+  },
+  "jei.config.client.lists.navigationMode": {
+    "en": "Navigation Mode"
+  },
+  "jei.config.client.lists.navigationMode.description": {
+    "en": "Choose how to move through the ingredient and bookmark lists."
+  },
+  "jei.config.client.lists.navigationMode.paged.description": {
+    "en": "Use page buttons to move through both lists."
+  },
+  "jei.config.client.lists.navigationMode.scrolling.description": {
+    "en": "Use scroll bars to move through both lists."
+  },
+  "jei.config.client.lists.navigationVisibility": {
+    "en": "Navigation Visibility"
+  },
+  "jei.config.client.lists.navigationVisibility.description": {
+    "en": "Choose when navigation controls are shown for the ingredient and bookmark lists. Also sets the default for recipe scrollbars."
+  },
+  "jei.config.client.lists.navigationVisibility.enabled": {
+    "en": "Always Show"
+  },
+  "jei.config.client.lists.navigationVisibility.enabled.description": {
+    "en": "Always show navigation controls and recipe scrollbars."
+  },
+  "jei.config.client.lists.navigationVisibility.auto_hide": {
+    "en": "Auto Hide"
+  },
+  "jei.config.client.lists.navigationVisibility.auto_hide.description": {
+    "en": "Show navigation controls and recipe scrollbars only when their contents overflow."
+  },
+  "jei.config.client.lists.navigationVisibility.disabled": {
+    "en": "Hide"
+  },
+  "jei.config.client.lists.navigationVisibility.disabled.description": {
+    "en": "Hide navigation controls and recipe scrollbars."
+  },
+  "jei.config.client.ingredientList": {
+    "en": "Ingredient List",
+    "mod": "Lista de ingredientes"
+  },
+  "jei.config.client.ingredientList.description": {
+    "en": "Options for the ingredient list shown on the right side of the screen.",
+    "mod": "Opções da lista de ingredientes (lado direito da tela)."
+  },
+  "jei.config.client.ingredientList.maxRows": {
+    "en": "Maximum Ingredient List Rows",
+    "mod": "Máximo de linhas"
+  },
+  "jei.config.client.ingredientList.maxRows.description": {
+    "en": "Limit how many ingredient rows can be shown at once.",
+    "mod": "Número máximo de linhas exibidas."
+  },
+  "jei.config.client.ingredientList.maxColumns": {
+    "en": "Maximum Ingredient List Columns",
+    "mod": "Máximo de colunas"
+  },
+  "jei.config.client.ingredientList.maxColumns.description": {
+    "en": "Limit how many ingredient columns can be shown at once.",
+    "mod": "Número máximo de colunas exibidas."
+  },
+  "jei.config.client.ingredientList.alignment": {
+    "en": "Ingredient List Alignment"
+  },
+  "jei.config.client.ingredientList.alignment.description": {
+    "en": "Choose where the ingredient list sits when there is extra space around it."
+  },
+  "jei.config.client.ingredientList.horizontalAlignment": {
+    "en": "Horizontal Alignment",
+    "mod": "Alinhamento horizontal"
+  },
+  "jei.config.client.ingredientList.horizontalAlignment.description": {
+    "en": "Horizontal alignment of the ingredient list inside the available area.",
+    "mod": "Alinhamento horizontal da lista na área disponível."
+  },
+  "jei.config.client.ingredientList.verticalAlignment": {
+    "en": "Vertical Alignment",
+    "mod": "Alinhamento vertical"
+  },
+  "jei.config.client.ingredientList.verticalAlignment.description": {
+    "en": "Vertical alignment of the ingredient list inside the available area.",
+    "mod": "Alinhamento vertical da lista na área disponível."
+  },
+  "jei.config.client.ingredientList.layoutMode": {
+    "en": "Layout Mode"
+  },
+  "jei.config.client.ingredientList.layoutMode.description": {
+    "en": "Choose how the ingredient list uses the available screen space."
+  },
+  "jei.config.client.ingredientList.layoutMode.rectangular.description": {
+    "en": "Keep navigation aligned to a rectangular grid while allowing excluded slots to be cut out."
+  },
+  "jei.config.client.ingredientList.layoutMode.maximize_available_space.description": {
+    "en": "Resize and shift navigation around excluded areas to use more space."
+  },
+  "jei.config.client.bookmarkList": {
+    "en": "Bookmark List",
+    "mod": "Lista de favoritos"
+  },
+  "jei.config.client.bookmarkList.description": {
+    "en": "Options for saved bookmarks and the bookmark list shown on the left side of the screen.",
+    "mod": "Opções da lista de favoritos (lado esquerdo da tela)."
+  },
+  "jei.config.client.bookmarkList.maxRows": {
+    "en": "Maximum Bookmark List Rows",
+    "mod": "Máximo de linhas"
+  },
+  "jei.config.client.bookmarkList.maxRows.description": {
+    "en": "Limit how many bookmark rows can be shown at once.",
+    "mod": "Número máximo de linhas exibidas."
+  },
+  "jei.config.client.bookmarkList.maxColumns": {
+    "en": "Maximum Bookmark List Columns",
+    "mod": "Máximo de colunas"
+  },
+  "jei.config.client.bookmarkList.maxColumns.description": {
+    "en": "Limit how many bookmark columns can be shown at once.",
+    "mod": "Número máximo de colunas exibidas."
+  },
+  "jei.config.client.bookmarkList.alignment": {
+    "en": "Bookmark List Alignment"
+  },
+  "jei.config.client.bookmarkList.alignment.description": {
+    "en": "Choose where the bookmark list sits when there is extra space around it."
+  },
+  "jei.config.client.bookmarkList.horizontalAlignment": {
+    "en": "Horizontal Alignment",
+    "mod": "Alinhamento horizontal"
+  },
+  "jei.config.client.bookmarkList.horizontalAlignment.description": {
+    "en": "Horizontal alignment of the bookmark list inside the available area.",
+    "mod": "Alinhamento horizontal da lista na área disponível."
+  },
+  "jei.config.client.bookmarkList.verticalAlignment": {
+    "en": "Vertical Alignment",
+    "mod": "Alinhamento vertical"
+  },
+  "jei.config.client.bookmarkList.verticalAlignment.description": {
+    "en": "Vertical alignment of the bookmark list inside the available area.",
+    "mod": "Alinhamento vertical da lista na área disponível."
+  },
+  "jei.config.client.bookmarkList.layoutMode": {
+    "en": "Layout Mode"
+  },
+  "jei.config.client.bookmarkList.layoutMode.description": {
+    "en": "Choose how the bookmark list uses the available screen space."
+  },
+  "jei.config.client.bookmarkList.layoutMode.rectangular.description": {
+    "en": "Keep navigation aligned to a rectangular grid while allowing excluded slots to be cut out."
+  },
+  "jei.config.client.bookmarkList.layoutMode.maximize_available_space.description": {
+    "en": "Resize and shift navigation around excluded areas to use more space."
+  },
+  "jei.config.value.Alignment.TOP_LEFT.name": {
+    "en": "Top Left"
+  },
+  "jei.config.value.Alignment.TOP_CENTER.name": {
+    "en": "Top Center"
+  },
+  "jei.config.value.Alignment.TOP_RIGHT.name": {
+    "en": "Top Right"
+  },
+  "jei.config.value.Alignment.CENTER_LEFT.name": {
+    "en": "Center Left"
+  },
+  "jei.config.value.Alignment.CENTER.name": {
+    "en": "Center"
+  },
+  "jei.config.value.Alignment.CENTER_RIGHT.name": {
+    "en": "Center Right"
+  },
+  "jei.config.value.Alignment.BOTTOM_LEFT.name": {
+    "en": "Bottom Left"
+  },
+  "jei.config.value.Alignment.BOTTOM_CENTER.name": {
+    "en": "Bottom Center"
+  },
+  "jei.config.value.Alignment.BOTTOM_RIGHT.name": {
+    "en": "Bottom Right"
+  },
+  "jei.config.modIdFormat.modName": {
+    "en": "Mod Names",
+    "mod": "Nome do mod"
+  },
+  "jei.config.modIdFormat.modName.description": {
+    "en": "Options for showing mod names in item tooltips.",
+    "mod": "Opções relacionadas à exibição de nomes de mods"
+  },
+  "jei.config.modIdFormat.modName.modNameFormat": {
+    "en": "Mod Name Tooltip Style",
+    "mod": "Formato do nome do mod"
+  },
+  "jei.config.modIdFormat.modName.modNameFormat.description": {
+    "en": "Choose how mod names appear in item tooltips. Remove all styles to hide mod names.",
+    "mod": "Formatação dos nomes de mods nas dicas do JEI. Deixe em branco para desativar."
+  },
+  "jei.config.debug.debug": {
+    "en": "Debug",
+    "mod": "Depuração"
+  },
+  "jei.config.debug.debug.description": {
+    "en": "Options for testing and debugging JEI.",
+    "mod": "Opções para ajudar desenvolvedores a depurar o JEI"
+  },
+  "jei.config.debug.debug.debugIngredientsEnabled": {
+    "en": "Debug Ingredients"
+  },
+  "jei.config.debug.debug.debugIngredientsEnabled.description": {
+    "en": "Log added and updated ingredients in JEI's ingredient filter."
+  },
+  "jei.config.debug.debug.debugIngredientsEnabled.value.true.description": {
+    "en": "Log JEI ingredient updates."
+  },
+  "jei.config.debug.debug.debugIngredientsEnabled.value.false.description": {
+    "en": "Do not log JEI ingredient updates."
+  },
+  "jei.config.debug.debug.debugGuis": {
+    "en": "Debug GUIs",
+    "mod": "Depuração de GUIs"
+  },
+  "jei.config.debug.debug.debugGuis.description": {
+    "en": "Show extra GUI debugging tools.",
+    "mod": "Ativa modo de depuração de interfaces"
+  },
+  "jei.config.debug.debug.debugGuis.value.true.description": {
+    "en": "Show extra GUI debugging tools."
+  },
+  "jei.config.debug.debug.debugGuis.value.false.description": {
+    "en": "Hide extra GUI debugging tools."
+  },
+  "jei.config.debug.debug.debugInputs": {
+    "en": "Debug Inputs",
+    "mod": "Depuração de entradas"
+  },
+  "jei.config.debug.debug.debugInputs.description": {
+    "en": "Show extra input debugging tools.",
+    "mod": "Ativa modo de depuração de entradas"
+  },
+  "jei.config.debug.debug.debugInputs.value.true.description": {
+    "en": "Show extra input debugging tools."
+  },
+  "jei.config.debug.debug.debugInputs.value.false.description": {
+    "en": "Hide extra input debugging tools."
+  },
+  "jei.config.debug.debug.debugInfoTooltipsEnabled": {
+    "en": "Debug Info Tooltips",
+    "mod": "Dicas com info de depuração"
+  },
+  "jei.config.debug.debug.debugInfoTooltipsEnabled.description": {
+    "en": "Add debug information to ingredient tooltips when advanced tooltips are enabled.",
+    "mod": "Adiciona informações de depuração nas dicas quando dicas avançadas estão ativadas."
+  },
+  "jei.config.debug.debug.debugInfoTooltipsEnabled.value.true.description": {
+    "en": "Add debug information to advanced ingredient tooltips."
+  },
+  "jei.config.debug.debug.debugInfoTooltipsEnabled.value.false.description": {
+    "en": "Do not add debug information to ingredient tooltips."
+  },
+  "jei.config.debug.debug.logSuffixTreeStats": {
+    "en": "Log Search Statistics",
+    "mod": "Registrar estatísticas da árvore de sufixos"
+  },
+  "jei.config.debug.debug.logSuffixTreeStats.description": {
+    "en": "Write search performance information to the log.",
+    "mod": "Registra informações sobre as árvores de sufixos usadas na busca."
+  },
+  "jei.config.debug.debug.logSuffixTreeStats.value.true.description": {
+    "en": "Write search performance information to the log."
+  },
+  "jei.config.debug.debug.logSuffixTreeStats.value.false.description": {
+    "en": "Do not write search performance information to the log."
+  },
+  "jei.config.colors.colors": {
+    "en": "Colors",
+    "mod": "Cores"
+  },
+  "jei.config.colors.colors.description": {
+    "en": "Options for color-name search.",
+    "mod": "Opções relacionadas à busca por cores de itens no JEI"
+  },
+  "jei.config.colors.colors.searchColors": {
+    "en": "Color Names for Search",
+    "mod": "Buscar cores"
+  },
+  "jei.config.colors.colors.searchColors.description": {
+    "en": "Choose the color names JEI can match when color search is enabled.",
+    "mod": "Valores de cores para busca."
+  },
   "gui.jei.search": {
     "en": "Ingredient Filter"
   },
@@ -677,6 +1739,10 @@
   "jei.message.mezzConfigGui": {
     "en": "Install the \"MezzConfig GUI\" mod to access the in-game config"
   },
+  "jei.message.config.folder": {
+    "en": "Or click here to open the JEI config folder instead",
+    "mod": "Ou clique aqui para abrir a pasta de config do JEI"
+  },
   "jei.message.copy.recipe.id.success": {
     "en": "The following recipe ID was copied to the clipboard: %s",
     "mod": "O seguinte ID de receita foi copiado para a área de transferência: %s"
@@ -759,6 +1825,12 @@
   "jei.alias.villager.spawn.egg": {
     "en": "HMMM"
   },
+  "jei.config.client.search.searchCompletionEnabled": {
+    "en": "Search Completion"
+  },
+  "jei.config.client.search.searchCompletionEnabled.description": {
+    "en": "Show search completion suggestions in the JEI search bar."
+  },
   "jei.search.completion.prefix.modName": {
     "en": "Search mod names"
   },
@@ -782,5 +1854,164 @@
   },
   "jei.search.completion.operator.or": {
     "en": "OR: combine with another search group"
+  },
+  "jei.config.client.search.maxSearchCompletionRows": {
+    "en": "Maximum Visible Suggestions"
+  },
+  "jei.config.client.search.maxSearchCompletionRows.description": {
+    "en": "Maximum number of search completion suggestions shown at once."
+  },
+  "jei.config.client.input.smoothScrollingEnabled": {
+    "en": "Smooth Scrolling"
+  },
+  "jei.config.client.input.smoothScrollingEnabled.description": {
+    "en": "Scroll JEI lists smoothly instead of moving one row at a time."
+  },
+  "jei.config.client.input.guiResizeEnabled": {
+    "en": "Enable GUI Resizing"
+  },
+  "jei.config.client.input.guiResizeEnabled.description": {
+    "en": "Resize the recipe screen, ingredient list, bookmarks, and lookup history by dragging their edges or corners."
+  },
+  "jei.config.client.recipes.recipeGuiWidth": {
+    "en": "Recipe Screen Width"
+  },
+  "jei.config.client.recipes.recipeGuiWidth.description": {
+    "en": "Preferred recipe screen width. The screen expands when a recipe needs more room. Drag its edges or corners to resize it."
+  },
+  "jei.config.client.lookups.maxColumns": {
+    "en": "Maximum Lookup History Columns"
+  },
+  "jei.config.client.lookups.maxColumns.description": {
+    "en": "Limit how many columns of recent lookups are shown."
+  },
+  "jei.config.client.lists.drawBackground.none": {
+    "en": "None"
+  },
+  "jei.config.client.lists.drawBackground.none.description": {
+    "en": "Show the lists without borders or backgrounds."
+  },
+  "jei.config.client.lists.drawBackground.background": {
+    "en": "Background"
+  },
+  "jei.config.client.lists.drawBackground.background.description": {
+    "en": "Show the lists with the standard panel background."
+  },
+  "jei.config.client.lists.drawBackground.border_only": {
+    "en": "Border Only"
+  },
+  "jei.config.client.lists.drawBackground.border_only.description": {
+    "en": "Show a border around the lists with a transparent interior."
+  },
+  "jei.config.client.lists.drawBackground.grid": {
+    "en": "Background with Grid"
+  },
+  "jei.config.client.lists.drawBackground.grid.description": {
+    "en": "Show a panel background with a grid of ingredient slots."
+  },
+  "jei.config.client.recipes.maxRecipeGuiColumns": {
+    "en": "Maximum Recipe Columns"
+  },
+  "jei.config.client.recipes.maxRecipeGuiColumns.description": {
+    "en": "Limit how many columns of recipes can appear when the recipe screen is wide enough. Drag its edges or corners to make room for more columns."
+  },
+  "jei.config.client.input.mouse": {
+    "en": "Mouse"
+  },
+  "jei.config.client.input.mouse.description": {
+    "en": "Options for dragging and resizing with the mouse."
+  },
+  "jei.config.client.input.scrolling": {
+    "en": "Scrolling"
+  },
+  "jei.config.client.input.scrolling.description": {
+    "en": "Options for mouse-wheel scrolling."
+  },
+  "jei.config.client.input.keyBindings": {
+    "en": "Key Bindings"
+  },
+  "jei.config.client.input.keyBindings.description": {
+    "en": "Keyboard and mouse shortcuts for JEI actions."
+  },
+  "jei.config.client.search.completion": {
+    "en": "Completion"
+  },
+  "jei.config.client.search.completion.description": {
+    "en": "Options for suggestions shown while typing in the search bar."
+  },
+  "jei.config.client.search.matching": {
+    "en": "Matching"
+  },
+  "jei.config.client.search.matching.description": {
+    "en": "Choose which ingredient details and alternate names are searched."
+  },
+  "jei.config.client.recipes.appearance": {
+    "en": "Appearance"
+  },
+  "jei.config.client.recipes.appearance.description": {
+    "en": "Options for recipe screen size and ingredient animations."
+  },
+  "jei.config.client.recipes.navigationMode": {
+    "en": "Recipe Navigation Mode"
+  },
+  "jei.config.client.recipes.navigationMode.description": {
+    "en": "Choose how to move through recipes within a category. Categories always use pages."
+  },
+  "jei.config.client.recipes.navigationMode.paged": {
+    "en": "Paged"
+  },
+  "jei.config.client.recipes.navigationMode.paged.description": {
+    "en": "Use page buttons to move through recipes."
+  },
+  "jei.config.client.recipes.navigationMode.scrolling": {
+    "en": "Scrolling"
+  },
+  "jei.config.client.recipes.navigationMode.scrolling.description": {
+    "en": "Use the mouse wheel or scroll bar to move through recipes within the selected category."
+  },
+  "jei.config.server": {
+    "en": "JEI Server Config"
+  },
+  "jei.config.server.permissions": {
+    "en": "Server Cheat Permissions"
+  },
+  "jei.config.server.permissions.description": {
+    "en": "Choose who can use JEI cheat mode on this server."
+  },
+  "jei.config.server.permissions.enableCheatModeForOp": {
+    "en": "Allow Cheat Mode for Operators"
+  },
+  "jei.config.server.permissions.enableCheatModeForOp.description": {
+    "en": "Allow players with operator status (/op) to use JEI cheat mode."
+  },
+  "jei.config.server.permissions.enableCheatModeForCreative": {
+    "en": "Allow Cheat Mode in Creative Mode"
+  },
+  "jei.config.server.permissions.enableCheatModeForCreative.description": {
+    "en": "Allow players in Creative Mode to use JEI cheat mode."
+  },
+  "jei.config.server.permissions.enableCheatModeForGive": {
+    "en": "Allow Cheat Mode with Give Permission"
+  },
+  "jei.config.server.permissions.enableCheatModeForGive.description": {
+    "en": "Allow players who can use the /give command to use JEI cheat mode."
+  },
+  "jei.config.client.lists.shrinkToFit": {
+    "en": "Shrink to Fit"
+  },
+  "jei.config.client.lists.shrinkToFit.description": {
+    "en": "Reduce the height of the ingredient and bookmark lists when fewer rows are needed to show all ingredients."
+  },
+  "jei.config.client.ingredientList.compactInventoryEffects": {
+    "en": "Compact Inventory Effects When Needed"
+  },
+  "jei.config.client.ingredientList.compactInventoryEffects.description": {
+    "en": "Use compact status effect icons when the full bars would overlap JEI. Disable to let JEI move around the full bars instead."
+  },
+  "jei.config.client.ingredientList.compactInventoryEffects.value.true.description": {
+    "en": "Compact status effects only when they overlap JEI."
+  },
+  "jei.config.client.ingredientList.compactInventoryEffects.value.false.description": {
+    "en": "Let Minecraft choose the status effect bar size."
   }
 }

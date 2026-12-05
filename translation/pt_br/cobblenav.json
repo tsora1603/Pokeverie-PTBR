@@ -1,5 +1,6 @@
 {
   "category.cobblenav.general": "Cobblenav",
+  "gui.cobblenav.config.title": "Tela de configuração",
   "gui.cobblenav.edit.context": "Editar %1$s",
   "gui.cobblenav.search.context": "Pesquisar %1$s",
   "gui.cobblenav.reset": "Redefinir",

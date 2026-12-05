@@ -160,5 +160,14 @@
   },
   "wildfire_gender.coming_soon": {
     "en": "Coming soon"
+  },
+  "wildfire_gender.config.client": {
+    "en": "Client Config. This config only exists on the client"
+  },
+  "wildfire_gender.config.client.disable_rendering": {
+    "en": "Global override to disable all rendering related to the mod (including in gender menus)"
+  },
+  "wildfire_gender.config.client.disable_sound_replacement": {
+    "en": "Global override to disable replacing sounds of players with female variants"
   }
 }

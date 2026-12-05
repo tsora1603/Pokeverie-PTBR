@@ -23,6 +23,1013 @@
     "en": "Chest Slayer",
     "mod": "Matador de baús"
   },
+  "artifacts.config.client.cooldownOverlayOffset.description.0": {
+    "en": "Location of the artifact cooldown gui element",
+    "mod": "Localização do elemento de interface de recarga do artefato"
+  },
+  "artifacts.config.client.cooldownOverlayOffset.description.1": {
+    "en": "Distance from the hotbar measured in pixels",
+    "mod": "Distância da barra rápida medida em pixels"
+  },
+  "artifacts.config.client.cooldownOverlayOffset.description.2": {
+    "en": "Negative values place the element left of the hotbar",
+    "mod": "Valores negativos colocam o elemento à esquerda da barra rápida"
+  },
+  "artifacts.config.client.cooldownOverlayOffset.title": {
+    "en": "Cooldown Overlay Offset",
+    "mod": "Deslocamento da Sobreposição de Recarga"
+  },
+  "artifacts.config.client.enableCooldownOverlay.description": {
+    "en": "Whether artifacts on cooldown should be displayed next to the hotbar",
+    "mod": "Se os artefatos em recarga devem ser exibidos ao lado da barra rápida"
+  },
+  "artifacts.config.client.enableCooldownOverlay.title": {
+    "en": "Enable Cooldown Overlay",
+    "mod": "Habilitar Sobreposição de Recarga"
+  },
+  "artifacts.config.client.heliumFlamingoOverlayOffset.description": {
+    "en": "Controls the vertical position of the Helium Flamingo's charge meter",
+    "mod": "Controla a posição vertical do medidor de carga do Flamingo de Hélio"
+  },
+  "artifacts.config.client.heliumFlamingoOverlayOffset.title": {
+    "en": "Helium Flamingo Overlay Offset",
+    "mod": "Deslocamento da Sobreposição do Flamingo de Hélio"
+  },
+  "artifacts.config.client.showArtifactsOnPlayers.description.0": {
+    "en": "Whether worn artifacts should be displayed on players"
+  },
+  "artifacts.config.client.showArtifactsOnPlayers.description.1": {
+    "en": "This config option is purely client-side, it does not change what other players see"
+  },
+  "artifacts.config.client.showArtifactsOnPlayers.title": {
+    "en": "Show Artifacts on Players"
+  },
+  "artifacts.config.client.showFirstPersonGloves.description": {
+    "en": "Whether models for gloves are shown in first person",
+    "mod": "Se os modelos das luvas são mostrados em primeira pessoa"
+  },
+  "artifacts.config.client.showFirstPersonGloves.title": {
+    "en": "Show First Person Gloves",
+    "mod": "Mostrar Luvas em Primeira Pessoa"
+  },
+  "artifacts.config.client.showTooltips.description": {
+    "en": "Whether artifacts have tooltips explaining their effects",
+    "mod": "Se os artefatos têm tooltips explicando seus efeitos"
+  },
+  "artifacts.config.client.showTooltips.title": {
+    "en": "Show Tooltips",
+    "mod": "Mostrar Dicas"
+  },
+  "artifacts.config.client.title": {
+    "en": "Client",
+    "mod": "Cliente"
+  },
+  "artifacts.config.client.useModdedMimicTextures.description": {
+    "en": "Whether mimics can use textures from Quark",
+    "mod": "Se os mímicos podem usar texturas do Lootr ou Quark"
+  },
+  "artifacts.config.client.useModdedMimicTextures.title": {
+    "en": "Use Modded Mimic Textures",
+    "mod": "Usar Texturas de Mímico Modificadas"
+  },
+  "artifacts.config.cooldown.title": {
+    "en": "Cooldown",
+    "mod": "Recarga"
+  },
+  "artifacts.config.enabled.title": {
+    "en": "Enabled",
+    "mod": "Habilitado"
+  },
+  "artifacts.config.general.archaeologyChance.description": {
+    "en": "The chance that an artifact generates in suspicious sand or gravel",
+    "mod": "A chance de um artefato gerar em areia ou cascalho suspeito"
+  },
+  "artifacts.config.general.archaeologyChance.title": {
+    "en": "Archaeology Chance",
+    "mod": "Chance de Arqueologia"
+  },
+  "artifacts.config.general.artifactRarity.description.0": {
+    "en": "Affects how common artifacts are in chests",
+    "mod": "Afeta o quão comuns são os artefatos em baús"
+  },
+  "artifacts.config.general.artifactRarity.description.1": {
+    "en": "Values above 1 will make artifacts rarer, values between 0 and 1 will make artifacts more common",
+    "mod": "Valores acima de 1 tornarão os artefatos mais raros, valores entre 0 e 1 tornarão os artefatos mais comuns"
+  },
+  "artifacts.config.general.artifactRarity.description.2": {
+    "en": "Doubling this value will make artifacts approximately twice as hard to find, and vice versa",
+    "mod": "Dobrar este valor tornará os artefatos aproximadamente duas vezes mais difíceis de encontrar, e vice-versa"
+  },
+  "artifacts.config.general.artifactRarity.description.3": {
+    "en": "To prevent artifacts from appearing as chest loot, set this to 10000.",
+    "mod": "Para impedir que artefatos apareçam como saques em baús, defina isso como 10000."
+  },
+  "artifacts.config.general.artifactRarity.title": {
+    "en": "Artifact Rarity",
+    "mod": "Raridade dos Artefatos"
+  },
+  "artifacts.config.general.campsite.allowLightSources.description": {
+    "en": "Whether campsites can contain blocks that emit light",
+    "mod": "Se acampamentos podem conter blocos que emitem luz"
+  },
+  "artifacts.config.general.campsite.allowLightSources.title": {
+    "en": "Allow Light Sources",
+    "mod": "Permitir Fontes de Luz"
+  },
+  "artifacts.config.general.campsite.campsiteCount.description.0": {
+    "en": "How many times a campsite will attempt to generate per chunk",
+    "mod": "Quantas vezes um acampamento tentará gerar por chunk"
+  },
+  "artifacts.config.general.campsite.campsiteCount.description.1": {
+    "en": "Set this to 0 to prevent campsites from generating",
+    "mod": "Defina como 0 para impedir que acampamentos gerem"
+  },
+  "artifacts.config.general.campsite.campsiteCount.title": {
+    "en": "Campsite Count",
+    "mod": "Contagem de Acampamentos"
+  },
+  "artifacts.config.general.campsite.maxY.description": {
+    "en": "The maximum height campsites can spawn at",
+    "mod": "A altura máxima em que os acampamentos podem surgir"
+  },
+  "artifacts.config.general.campsite.maxY.title": {
+    "en": "Max Y",
+    "mod": "Y Máximo"
+  },
+  "artifacts.config.general.campsite.mimicChance.description": {
+    "en": "The probability that a campsite has a mimic instead of a chest",
+    "mod": "A probabilidade de um acampamento ter um mímico em vez de um baú"
+  },
+  "artifacts.config.general.campsite.mimicChance.title": {
+    "en": "Mimic Chance",
+    "mod": "Chance de Mímico"
+  },
+  "artifacts.config.general.campsite.minY.description": {
+    "en": "The minimum height campsites can spawn at",
+    "mod": "A altura mínima em que os acampamentos podem surgir"
+  },
+  "artifacts.config.general.campsite.minY.title": {
+    "en": "Min Y",
+    "mod": "Y Mínimo"
+  },
+  "artifacts.config.general.campsite.minimalistCampsites.description": {
+    "en": "Replaces campsites with a single chest/mimic",
+    "mod": "Substitui acampamentos por um único baú/mímico"
+  },
+  "artifacts.config.general.campsite.minimalistCampsites.title": {
+    "en": "Minimalist Campsites",
+    "mod": "Acampamentos Minimalistas"
+  },
+  "artifacts.config.general.campsite.title": {
+    "en": "Campsite",
+    "mod": "Acampamento"
+  },
+  "artifacts.config.general.campsite.useModdedChests.description": {
+    "en": "Whether to use wooden chests from other mods when generating campsites",
+    "mod": "Se deve usar baús de madeira de outros mods ao gerar acampamentos"
+  },
+  "artifacts.config.general.campsite.useModdedChests.title": {
+    "en": "Use Modded Chests",
+    "mod": "Usar Baús de Mods"
+  },
+  "artifacts.config.general.entityEquipmentChance.description": {
+    "en": "The chance that a skeleton, zombie or piglin spawns with an artifact equipped",
+    "mod": "A chance de um esqueleto, zumbi ou piglin surgir equipado com um artefato"
+  },
+  "artifacts.config.general.entityEquipmentChance.title": {
+    "en": "Entity Equipment Chance",
+    "mod": "Chance de Equipamento em Entidade"
+  },
+  "artifacts.config.general.slots.addFaceSlot.description.0": {
+    "en": "When enabled, adds a separate slot for the Snorkel and Night Vision Goggles",
+    "mod": "Quando ativado, adiciona um espaço separado para o Snorkel e Óculos de Visão Noturna"
+  },
+  "artifacts.config.general.slots.addFaceSlot.description.1": {
+    "en": "(Trinkets only, currently not compatible with Curios or Accessories)",
+    "mod": "(Apenas Trinkets, atualmente não compatível com Curios ou Accessories)"
+  },
+  "artifacts.config.general.slots.addFaceSlot.title": {
+    "en": "Add Face Slot",
+    "mod": "Adicionar Espaço de Rosto"
+  },
+  "artifacts.config.general.slots.enableAccessoriesCompat.description.0": {
+    "en": "Whether Artifacts should add slots to the Accessories menu,",
+    "mod": "Se Artifacts deve adicionar espaços ao menu Accessories,"
+  },
+  "artifacts.config.general.slots.enableAccessoriesCompat.description.1": {
+    "en": "and allow artifacts to be equipped in them",
+    "mod": "e permitir que artefatos sejam equipados neles"
+  },
+  "artifacts.config.general.slots.enableAccessoriesCompat.title": {
+    "en": "Enable Accessories Compat",
+    "mod": "Habilitar Compatibilidade com Accessories"
+  },
+  "artifacts.config.general.slots.enableCuriosCompat.description.0": {
+    "en": "Whether Artifacts should add slots to the Curios menu,",
+    "mod": "Se Artifacts deve adicionar espaços ao menu Curios,"
+  },
+  "artifacts.config.general.slots.enableCuriosCompat.description.1": {
+    "en": "and allow artifacts to be equipped in them",
+    "mod": "e permitir que artefatos sejam equipados neles"
+  },
+  "artifacts.config.general.slots.enableCuriosCompat.title": {
+    "en": "Enable Curios Compat",
+    "mod": "Habilitar Compatibilidade com Curios"
+  },
+  "artifacts.config.general.slots.enableTrinketsCompat.description.0": {
+    "en": "Whether Artifacts should add slots to the Trinket menu,",
+    "mod": "Se Artifacts deve adicionar espaços ao menu Trinkets,"
+  },
+  "artifacts.config.general.slots.enableTrinketsCompat.description.1": {
+    "en": "and allow artifacts to be equipped in them",
+    "mod": "e permitir que artefatos sejam equipados neles"
+  },
+  "artifacts.config.general.slots.enableTrinketsCompat.title": {
+    "en": "Enable Trinkets Compat",
+    "mod": "Habilitar Compatibilidade com Trinkets"
+  },
+  "artifacts.config.general.slots.removeSlotRestrictions.description.0": {
+    "en": "When enabled, allows any artifact to be equipped in any slot",
+    "mod": "Quando ativado, permite que qualquer artefato seja equipado em qualquer espaço"
+  },
+  "artifacts.config.general.slots.removeSlotRestrictions.description.1": {
+    "en": "(Requires Curios or Trinkets, currently not compatible with Accessories)",
+    "mod": "(Requer Curios ou Trinkets, atualmente não compatível com Accessories)"
+  },
+  "artifacts.config.general.slots.removeSlotRestrictions.title": {
+    "en": "Remove Slot Restrictions",
+    "mod": "Remover Restrições de Espaço"
+  },
+  "artifacts.config.general.slots.title": {
+    "en": "Slots",
+    "mod": "Espaços"
+  },
+  "artifacts.config.general.title": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "artifacts.config.generateAsLoot.description": {
+    "en": "Whether this item can be found in structures or drop from entities",
+    "mod": "Se este item pode ser encontrado em estruturas ou cair de entidades"
+  },
+  "artifacts.config.generateAsLoot.title": {
+    "en": "Generate as loot",
+    "mod": "Gerar como saques"
+  },
+  "artifacts.config.items.anglers_hat.luckOfTheSeaLevelBonus.description": {
+    "en": "The amount of extra levels of luck of the sea that are granted by the Angler's Hat",
+    "mod": "A quantidade de níveis extras de Sorte do Mar concedidos pelo Chapéu de Pescador"
+  },
+  "artifacts.config.items.anglers_hat.luckOfTheSeaLevelBonus.title": {
+    "en": "Luck of the Sea Level Bonus",
+    "mod": "Bônus de Nível de Sorte do Mar"
+  },
+  "artifacts.config.items.anglers_hat.lureLevelBonus.description": {
+    "en": "The amount of extra levels of lure that are granted by the Angler's Hat",
+    "mod": "A quantidade de níveis extras de Isca concedidos pelo Chapéu de Pescador"
+  },
+  "artifacts.config.items.anglers_hat.lureLevelBonus.title": {
+    "en": "Lure Level Bonus",
+    "mod": "Bônus de Nível de Isca"
+  },
+  "artifacts.config.items.antidote_vessel.enabled.description": {
+    "en": "Whether the Antidote Vessel reduces the duration of negative effects",
+    "mod": "Se o Receptáculo de Antídoto reduz a duração de efeitos negativos"
+  },
+  "artifacts.config.items.antidote_vessel.maxEffectDuration.description": {
+    "en": "The maximum duration in seconds negative mob effects can last when wearing the Antidote Vessel",
+    "mod": "A duração máxima em segundos que os efeitos negativos de mobs podem durar ao usar o Receptáculo de Antídoto"
+  },
+  "artifacts.config.items.antidote_vessel.maxEffectDuration.title": {
+    "en": "Max Effect Duration",
+    "mod": "Duração Máxima do Efeito"
+  },
+  "artifacts.config.items.aqua_dashers.enabled.description": {
+    "en": "Whether the Aqua-Dashers allow the wearer to sprint on water",
+    "mod": "Se os Corredores Aquáticos permitem ao usuário correr sobre a água"
+  },
+  "artifacts.config.items.bunny_hoppers.fallDamageMultiplier.description.0": {
+    "en": "How much the Bunny Hoppers reduce or increase fall damage",
+    "mod": "Quanto os Saltadores de Coelho reduzem ou aumentam o dano de queda"
+  },
+  "artifacts.config.items.bunny_hoppers.fallDamageMultiplier.description.1": {
+    "en": "Values between -1 and 0 reduce fall damage",
+    "mod": "Valores entre -1 e 0 reduzem o dano de queda"
+  },
+  "artifacts.config.items.bunny_hoppers.fallDamageMultiplier.description.2": {
+    "en": "Values above 0 increase fall damage",
+    "mod": "Valores acima de 0 aumentam o dano de queda"
+  },
+  "artifacts.config.items.bunny_hoppers.fallDamageMultiplier.title": {
+    "en": "Fall Damage Multiplier",
+    "mod": "Multiplicador de Dano de Queda"
+  },
+  "artifacts.config.items.bunny_hoppers.jumpStrengthBonus.description": {
+    "en": "The amount of extra jump strength the Bunny Hoppers apply to players",
+    "mod": "A quantidade de força de pulo extra que os Saltadores de Coelho aplicam aos jogadores"
+  },
+  "artifacts.config.items.bunny_hoppers.jumpStrengthBonus.title": {
+    "en": "Jump Strength Bonus",
+    "mod": "Bônus de Força do Pulo"
+  },
+  "artifacts.config.items.bunny_hoppers.modifyHurtSounds.description": {
+    "en": "Whether the Bunny Hoppers change the player's hurt sounds",
+    "mod": "Se os Saltadores de Coelho alteram os sons de dano do jogador"
+  },
+  "artifacts.config.items.bunny_hoppers.modifyHurtSounds.title": {
+    "en": "Modify Hurt Sounds",
+    "mod": "Modificar Sons de Dano"
+  },
+  "artifacts.config.items.bunny_hoppers.safeFallDistanceBonus.description": {
+    "en": "The amount of extra safe fall distance in blocks that is granted by the Bunny Hoppers",
+    "mod": "A quantidade de distância segura de queda extra em blocos concedida pelos Saltadores de Coelho"
+  },
+  "artifacts.config.items.bunny_hoppers.safeFallDistanceBonus.title": {
+    "en": "Safe Fall Distance Bonus",
+    "mod": "Bônus de Distância de Queda Segura"
+  },
+  "artifacts.config.items.charm_of_shrinking.scaleModifier.description.0": {
+    "en": "How much the Charm of Shrinking decreases or increases the player's Scale",
+    "mod": "Quanto o Amuleto do Encolhimento diminui ou aumenta a escala do jogador"
+  },
+  "artifacts.config.items.charm_of_shrinking.scaleModifier.description.1": {
+    "en": "Values between -1 and 0 reduce the player's scale",
+    "mod": "Valores entre -1 e 0 reduzem a escala do jogador"
+  },
+  "artifacts.config.items.charm_of_shrinking.scaleModifier.description.2": {
+    "en": "Values above 0 increase the player's scale",
+    "mod": "Valores acima de 0 aumentam a escala do jogador"
+  },
+  "artifacts.config.items.charm_of_shrinking.scaleModifier.title": {
+    "en": "Scale Modifier",
+    "mod": "Modificador de Escala"
+  },
+  "artifacts.config.items.charm_of_sinking.enabled.description": {
+    "en": "Whether the Charm of Sinking removes the wearer's collision with water",
+    "mod": "Se o Amuleto do Afundamento remove a colisão do usuário com a água"
+  },
+  "artifacts.config.items.charm_of_sinking.oxygenBonus.description": {
+    "en": "How much longer players wearing the Charm of Sinking can stay underwater",
+    "mod": "Quanto tempo a mais os jogadores usando o Amuleto do Afundamento podem ficar debaixo d'água"
+  },
+  "artifacts.config.items.charm_of_sinking.oxygenBonus.title": {
+    "en": "Oxygen Bonus",
+    "mod": "Bônus de Oxigênio"
+  },
+  "artifacts.config.items.charm_of_sinking.underwaterFallDamage.description": {
+    "en": "Whether it is possible to take fall damage underwater when wearing the Charm of Sinking",
+    "mod": "Se é possível levar dano de queda debaixo d'água ao usar o Amuleto do Afundamento"
+  },
+  "artifacts.config.items.charm_of_sinking.underwaterFallDamage.title": {
+    "en": "Underwater Fall Damage",
+    "mod": "Dano de Queda Subaquático"
+  },
+  "artifacts.config.items.chorus_totem.consumeOnUse.description": {
+    "en": "Whether the Chorus Totem is consumed after activating",
+    "mod": "Se o Totem do Coro é consumido após a ativação"
+  },
+  "artifacts.config.items.chorus_totem.consumeOnUse.title": {
+    "en": "Consume on Use",
+    "mod": "Consumir ao Usar"
+  },
+  "artifacts.config.items.chorus_totem.cooldown.description": {
+    "en": "The duration in seconds the Chorus Totem goes on cooldown for after activating",
+    "mod": "A duração em segundos que o Totem do Coro entra em recarga após a ativação"
+  },
+  "artifacts.config.items.chorus_totem.healthRestored.description": {
+    "en": "The amount of health points that are restored after the Chorus Totem activates",
+    "mod": "A quantidade de pontos de vida restaurados após a ativação do Totem do Coro"
+  },
+  "artifacts.config.items.chorus_totem.healthRestored.title": {
+    "en": "Health Restored",
+    "mod": "Vida Restaurada"
+  },
+  "artifacts.config.items.chorus_totem.teleportationChance.description": {
+    "en": "The probability that the Chorus Totem activates when a player dies",
+    "mod": "A probabilidade de o Totem do Coro ativar quando um jogador morre"
+  },
+  "artifacts.config.items.chorus_totem.teleportationChance.title": {
+    "en": "Teleportation Chance",
+    "mod": "Chance de Teletransporte"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.enabled.description": {
+    "en": "Whether the Cloud in a Bottle allows the wearer to double jump",
+    "mod": "Se a Nuvem na Garrafa permite ao usuário dar pulo duplo"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.fallDamageMultiplier.description": {
+    "en": "How much fall damage is dealt when double jumping with the Cloud in a Bottle",
+    "mod": "Quanto dano de queda é causado ao dar pulo duplo com a Nuvem na Garrafa"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.fallDamageMultiplier.title": {
+    "en": "Fall Damage Multiplier",
+    "mod": "Multiplicador de Dano de Queda"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.safeFallDistanceBonus.description": {
+    "en": "The amount of extra safe fall distance in blocks that is granted by the Cloud in a Bottle",
+    "mod": "A quantidade de distância segura de queda extra em blocos concedida pela Nuvem na Garrafa"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.safeFallDistanceBonus.title": {
+    "en": "Safe Fall Distance Bonus",
+    "mod": "Bônus de Distância de Queda Segura"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.sprintJumpHorizontalVelocity.description": {
+    "en": "The amount of extra horizontal velocity that is applied to players that double jump while sprinting using the Cloud in a Bottle",
+    "mod": "A quantidade de velocidade horizontal extra aplicada aos jogadores que dão pulo duplo enquanto correm usando a Nuvem na Garrafa"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.sprintJumpHorizontalVelocity.title": {
+    "en": "Sprint Jump Horizontal Velocity",
+    "mod": "Velocidade Horizontal do Pulo Correndo"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.sprintJumpVerticalVelocity.description": {
+    "en": "The amount of extra vertical velocity that is applied to players that double jump while sprinting using the Cloud in a Bottle",
+    "mod": "A quantidade de velocidade vertical extra aplicada aos jogadores que dão pulo duplo enquanto correm usando a Nuvem na Garrafa"
+  },
+  "artifacts.config.items.cloud_in_a_bottle.sprintJumpVerticalVelocity.title": {
+    "en": "Sprint Jump Vertical Velocity",
+    "mod": "Velocidade Vertical do Pulo Correndo"
+  },
+  "artifacts.config.items.cowboy_hat.mountSpeedBonus.description": {
+    "en": "How much the Cowboy Hat increases the speed of ridden mounts",
+    "mod": "Quanto o Chapéu de Cowboy aumenta a velocidade das montarias"
+  },
+  "artifacts.config.items.cowboy_hat.mountSpeedBonus.title": {
+    "en": "Mount Speed Bonus",
+    "mod": "Bônus de Velocidade de Montaria"
+  },
+  "artifacts.config.items.cross_necklace.bonusInvincibilityTicks.description": {
+    "en": "The amount of extra ticks the player stays invincible for after taking damage while wearing the Cross Necklace",
+    "mod": "A quantidade de tiques extras que o jogador permanece invencível após receber dano usando o Colar da Cruz"
+  },
+  "artifacts.config.items.cross_necklace.bonusInvincibilityTicks.title": {
+    "en": "Bonus Invincibility Ticks",
+    "mod": "Tiques de Invencibilidade Bônus"
+  },
+  "artifacts.config.items.cross_necklace.cooldown.description": {
+    "en": "The duration in seconds the Cross Necklace goes on cooldown for after activating",
+    "mod": "A duração em segundos que o Colar da Cruz entra em recarga após a ativação"
+  },
+  "artifacts.config.items.crystal_heart.healthBonus.description": {
+    "en": "The amount of extra health points that are granted by the Crystal Heart",
+    "mod": "A quantidade de pontos de vida extras concedidos pelo Coração de Cristal"
+  },
+  "artifacts.config.items.crystal_heart.healthBonus.title": {
+    "en": "Health Bonus",
+    "mod": "Bônus de Vida"
+  },
+  "artifacts.config.items.digging_claws.blockBreakSpeedBonus.description": {
+    "en": "How much the Digging Claws increase the wearer's mining speed",
+    "mod": "Quanto as Garras de Escavação aumentam a velocidade de mineração do usuário"
+  },
+  "artifacts.config.items.digging_claws.blockBreakSpeedBonus.title": {
+    "en": "Block Break Speed Bonus",
+    "mod": "Bônus de Velocidade de Mineração"
+  },
+  "artifacts.config.items.digging_claws.toolTier.description": {
+    "en": "The tool tier that the Digging Claws increase the wearer's mining level to",
+    "mod": "O nível de ferramenta para o qual as Garras de Escavação aumentam o nível de mineração do usuário"
+  },
+  "artifacts.config.items.digging_claws.toolTier.title": {
+    "en": "Tool Tier",
+    "mod": "Nível da Ferramenta"
+  },
+  "artifacts.config.items.eternal_steak.cooldown.description": {
+    "en": "The duration in seconds the Eternal Steak goes on cooldown for after being eaten",
+    "mod": "A duração em segundos que o Bife Eterno entra em recarga após ser comido"
+  },
+  "artifacts.config.items.eternal_steak.enabled.description": {
+    "en": "Whether the Eternal Steak can be eaten",
+    "mod": "Se o Bife Eterno pode ser comido"
+  },
+  "artifacts.config.items.everlasting_beef.cooldown.description": {
+    "en": "The duration in seconds the Everlasting Beef goes on cooldown for after being eaten",
+    "mod": "A duração em segundos que a Carne Eterna entra em recarga após ser comida"
+  },
+  "artifacts.config.items.everlasting_beef.dropRate.description": {
+    "en": "The probability that Everlasting Beef drops when a cow or mooshroom is killed by a player",
+    "mod": "A probabilidade de a Carne Eterna cair quando uma vaca ou coguvaca é morta por um jogador"
+  },
+  "artifacts.config.items.everlasting_beef.dropRate.title": {
+    "en": "Drop Rate",
+    "mod": "Taxa de Drop"
+  },
+  "artifacts.config.items.everlasting_beef.enabled.description": {
+    "en": "Whether the Everlasting Beef can be eaten",
+    "mod": "Se a Carne Eterna pode ser comida"
+  },
+  "artifacts.config.items.feral_claws.attackSpeedBonus.description": {
+    "en": "How much the Feral Claws increase the wearer's attack speed",
+    "mod": "Quanto as Garras Ferais aumentam a velocidade de ataque do usuário"
+  },
+  "artifacts.config.items.feral_claws.attackSpeedBonus.title": {
+    "en": "Attack Speed Bonus",
+    "mod": "Bônus de Velocidade de Ataque"
+  },
+  "artifacts.config.items.fire_gauntlet.fireDuration.description": {
+    "en": "How long an entity is set on fire for after being attacked by an entity wearing the Fire Gauntlet",
+    "mod": "Quanto tempo uma entidade fica pegando fogo após ser atacada por uma entidade usando a Manopla de Fogo"
+  },
+  "artifacts.config.items.fire_gauntlet.fireDuration.title": {
+    "en": "Fire Duration",
+    "mod": "Duração do Fogo"
+  },
+  "artifacts.config.items.flame_pendant.cooldown.description": {
+    "en": "The duration in seconds the Flame Pendant goes on cooldown for after setting an entity on fire",
+    "mod": "A duração em segundos que o Pingente de Chamas entra em recarga após incendiar uma entidade"
+  },
+  "artifacts.config.items.flame_pendant.fireDuration.description": {
+    "en": "How long an attacking entity is set on fire for when the Flame Pendant activates",
+    "mod": "Quanto tempo uma entidade atacante fica pegando fogo quando o Pingente de Chamas ativa"
+  },
+  "artifacts.config.items.flame_pendant.fireDuration.title": {
+    "en": "Fire Duration",
+    "mod": "Duração do Fogo"
+  },
+  "artifacts.config.items.flame_pendant.grantFireResistance.description": {
+    "en": "Whether the Flame Pendant grants Fire Resistance after igniting an entity",
+    "mod": "Se o Pingente de Chamas concede Resistência ao Fogo após incendiar uma entidade"
+  },
+  "artifacts.config.items.flame_pendant.grantFireResistance.title": {
+    "en": "Grant Fire Resistance",
+    "mod": "Conceder Resistência ao Fogo"
+  },
+  "artifacts.config.items.flame_pendant.strikeChance.description": {
+    "en": "The probability that the Flame Pendant lights an attacker on fire",
+    "mod": "A probabilidade de o Pingente de Chamas incendiar um atacante"
+  },
+  "artifacts.config.items.flame_pendant.strikeChance.title": {
+    "en": "Strike Chance",
+    "mod": "Chance de Acerto"
+  },
+  "artifacts.config.items.flippers.swimSpeedBonus.description": {
+    "en": "How much the Flippers increase the wearer's swim speed",
+    "mod": "Quanto os Pés de Pato aumentam a velocidade de nado do usuário"
+  },
+  "artifacts.config.items.flippers.swimSpeedBonus.title": {
+    "en": "Swim Speed Bonus",
+    "mod": "Bônus de Velocidade de Nado"
+  },
+  "artifacts.config.items.golden_hook.entityExperienceBonus.description": {
+    "en": "The amount of extra experience dropped by entities that are killed by players wearing the Golden Hook",
+    "mod": "A quantidade de experiência extra deixada por entidades mortas por jogadores usando o Gancho Dourado"
+  },
+  "artifacts.config.items.golden_hook.entityExperienceBonus.title": {
+    "en": "Entity Experience Bonus",
+    "mod": "Bônus de Experiência de Entidade"
+  },
+  "artifacts.config.items.helium_flamingo.cooldown.description": {
+    "en": "The duration in seconds the Helium Flamingo goes on cooldown for when stopping flight",
+    "mod": "A duração em segundos que o Flamingo de Hélio entra em recarga ao parar de voar"
+  },
+  "artifacts.config.items.helium_flamingo.flightDuration.description": {
+    "en": "The amount of time in seconds a player can fly with the Helium Flamingo before needing to recharge",
+    "mod": "A quantidade de tempo em segundos que um jogador pode voar com o Flamingo de Hélio antes de precisar recarregar"
+  },
+  "artifacts.config.items.helium_flamingo.flightDuration.title": {
+    "en": "Flight Duration",
+    "mod": "Duração do Voo"
+  },
+  "artifacts.config.items.helium_flamingo.rechargeDuration.description": {
+    "en": "The amount of time in seconds it takes for the Helium Flamingo to recharge",
+    "mod": "A quantidade de tempo em segundos necessária para o Flamingo de Hélio recarregar"
+  },
+  "artifacts.config.items.helium_flamingo.rechargeDuration.title": {
+    "en": "Recharge Duration",
+    "mod": "Duração da Recarga"
+  },
+  "artifacts.config.items.kitty_slippers.modifyHurtSounds.description": {
+    "en": "Whether the Kitty Slippers change the player's hurt sounds",
+    "mod": "Se as Pantufas de Gatinho alteram os sons de dano do jogador"
+  },
+  "artifacts.config.items.kitty_slippers.modifyHurtSounds.title": {
+    "en": "Modify Hurt Sounds",
+    "mod": "Modificar Sons de Dano"
+  },
+  "artifacts.config.items.kitty_slippers.repelCreepers.description": {
+    "en": "Whether the Kitty Slippers scare nearby creepers",
+    "mod": "Se as Pantufas de Gatinho espantam creepers próximos"
+  },
+  "artifacts.config.items.kitty_slippers.repelCreepers.title": {
+    "en": "Repel Creepers",
+    "mod": "Repelir Creepers"
+  },
+  "artifacts.config.items.kitty_slippers.repelPhantoms.description": {
+    "en": "Whether the Kitty Slippers hiss at nearby phantoms",
+    "mod": "Se as Pantufas de Gatinho chiam para espectros próximos"
+  },
+  "artifacts.config.items.kitty_slippers.repelPhantoms.title": {
+    "en": "Repel Phantoms",
+    "mod": "Repelir Espectros"
+  },
+  "artifacts.config.items.lucky_scarf.fortuneLevelBonus.description": {
+    "en": "The amount of extra levels of fortune that are granted by the Lucky Scarf",
+    "mod": "A quantidade de níveis extras de Fortuna concedidos pelo Cachecol da Sorte"
+  },
+  "artifacts.config.items.lucky_scarf.fortuneLevelBonus.title": {
+    "en": "Fortune Level Bonus",
+    "mod": "Bônus de Nível de Fortuna"
+  },
+  "artifacts.config.items.night_vision_goggles.strength.description": {
+    "en": "The strength of the night vision effect applied by the Night Vision Goggles",
+    "mod": "A força do efeito de visão noturna aplicado pelos Óculos de Visão Noturna"
+  },
+  "artifacts.config.items.night_vision_goggles.strength.title": {
+    "en": "Strength",
+    "mod": "Força"
+  },
+  "artifacts.config.items.novelty_drinking_hat.drinkingSpeedBonus.description": {
+    "en": "How much the Novelty Drinking Hat increases the wearer's drinking speed",
+    "mod": "Quanto o Chapéu de Bebidas Divertido aumenta a velocidade de beber do usuário"
+  },
+  "artifacts.config.items.novelty_drinking_hat.drinkingSpeedBonus.title": {
+    "en": "Drinking Speed Bonus",
+    "mod": "Bônus de Velocidade de Beber"
+  },
+  "artifacts.config.items.novelty_drinking_hat.eatingSpeedBonus.description": {
+    "en": "How much the Novelty Drinking Hat increases the wearer's eating speed",
+    "mod": "Quanto o Chapéu de Bebidas Divertido aumenta a velocidade de comer do usuário"
+  },
+  "artifacts.config.items.novelty_drinking_hat.eatingSpeedBonus.title": {
+    "en": "Eating Speed Bonus",
+    "mod": "Bônus de Velocidade de Comer"
+  },
+  "artifacts.config.items.obsidian_skull.cooldown.description": {
+    "en": "The amount of time in seconds the Obsidian Skull goes on cooldown for after taking fire damage",
+    "mod": "A quantidade de tempo em segundos que o Crânio de Obsidiana entra em recarga após receber dano de fogo"
+  },
+  "artifacts.config.items.obsidian_skull.fireResistanceDuration.description": {
+    "en": "The duration of the fire resistance effect that is applied when taking fire damage while wearing the Obsidian Skull",
+    "mod": "A duração do efeito de resistência ao fogo aplicado ao receber dano de fogo enquanto usa o Crânio de Obsidiana"
+  },
+  "artifacts.config.items.obsidian_skull.fireResistanceDuration.title": {
+    "en": "Fire Resistance Duration",
+    "mod": "Duração da Resistência ao Fogo"
+  },
+  "artifacts.config.items.onion_ring.hasteDurationPerFoodPoint.description": {
+    "en": "The duration of haste that is applied per food point eaten while wearing the Onion Ring",
+    "mod": "A duração de Pressa aplicada por ponto de comida ingerido ao usar o Anel de Cebola"
+  },
+  "artifacts.config.items.onion_ring.hasteDurationPerFoodPoint.title": {
+    "en": "Haste Duration per Food Point",
+    "mod": "Duração de Pressa por Ponto de Comida"
+  },
+  "artifacts.config.items.onion_ring.hasteLevel.description": {
+    "en": "The level of the haste effect that is applied by the Onion Ring",
+    "mod": "O nível do efeito de Pressa aplicado pelo Anel de Cebola"
+  },
+  "artifacts.config.items.onion_ring.hasteLevel.title": {
+    "en": "Haste Level",
+    "mod": "Nível de Pressa"
+  },
+  "artifacts.config.items.panic_necklace.cooldown.description": {
+    "en": "The duration in seconds the Panic Necklace goes on cooldown for after taking damage",
+    "mod": "A duração em segundos que o Colar do Pânico entra em recarga após receber dano"
+  },
+  "artifacts.config.items.panic_necklace.speedDuration.description": {
+    "en": "The duration in seconds of the speed effect that is applied when taking damage while wearing the Panic Necklace",
+    "mod": "A duração em segundos do efeito de velocidade aplicado ao receber dano usando o Colar do Pânico"
+  },
+  "artifacts.config.items.panic_necklace.speedDuration.title": {
+    "en": "Speed Duration",
+    "mod": "Duração da Velocidade"
+  },
+  "artifacts.config.items.panic_necklace.speedLevel.description": {
+    "en": "The level of the speed effect that is applied by the Panic Necklace",
+    "mod": "O nível do efeito de velocidade aplicado pelo Colar do Pânico"
+  },
+  "artifacts.config.items.panic_necklace.speedLevel.title": {
+    "en": "Speed Level",
+    "mod": "Nível de Velocidade"
+  },
+  "artifacts.config.items.pickaxe_heater.enabled.description": {
+    "en": "Whether the Pickaxe Heater smelts mined ores",
+    "mod": "Se o Aquecedor de Picareta funde minérios minerados"
+  },
+  "artifacts.config.items.plastic_drinking_hat.drinkingSpeedBonus.description": {
+    "en": "How much the Plastic Drinking Hat increases the wearer's drinking speed",
+    "mod": "Quanto o Chapéu de Bebidas de Plástico aumenta a velocidade de beber do usuário"
+  },
+  "artifacts.config.items.plastic_drinking_hat.drinkingSpeedBonus.title": {
+    "en": "Drinking Speed Bonus",
+    "mod": "Bônus de Velocidade de Beber"
+  },
+  "artifacts.config.items.plastic_drinking_hat.eatingSpeedBonus.description": {
+    "en": "How much the Plastic Drinking Hat increases the wearer's eating speed",
+    "mod": "Quanto o Chapéu de Bebidas de Plástico aumenta a velocidade de comer do usuário"
+  },
+  "artifacts.config.items.plastic_drinking_hat.eatingSpeedBonus.title": {
+    "en": "Eating Speed Bonus",
+    "mod": "Bônus de Velocidade de Comer"
+  },
+  "artifacts.config.items.pocket_piston.attackKnockbackBonus.description": {
+    "en": "The amount of extra knockback that is granted by the Pocket Piston",
+    "mod": "A quantidade de repulsão extra concedida pelo Pistão de Bolso"
+  },
+  "artifacts.config.items.pocket_piston.attackKnockbackBonus.title": {
+    "en": "Attack Knockback Bonus",
+    "mod": "Bônus de Repulsão de Ataque"
+  },
+  "artifacts.config.items.power_glove.attackDamageBonus.description": {
+    "en": "The amount of extra damage that is dealt by melee attacks from players wearing the Power Glove",
+    "mod": "A quantidade de dano extra causado por ataques corpo a corpo de jogadores usando a Luva do Poder"
+  },
+  "artifacts.config.items.power_glove.attackDamageBonus.title": {
+    "en": "Attack Damage Bonus",
+    "mod": "Bônus de Dano de Ataque"
+  },
+  "artifacts.config.items.rooted_boots.enabled.description": {
+    "en": "Whether the Rooted Boots replenish hunger when standing on grass",
+    "mod": "Se as Botas Enraizadas reabastecem a fome ao ficar na grama"
+  },
+  "artifacts.config.items.rooted_boots.growPlantsAfterEating.description": {
+    "en": "Whether the Rooted Boots apply a bone meal effect after eating food",
+    "mod": "Se as Botas Enraizadas aplicam efeito de farinha de osso após comer"
+  },
+  "artifacts.config.items.rooted_boots.growPlantsAfterEating.title": {
+    "en": "Grow Plants After Eating",
+    "mod": "Crescer Plantas Após Comer"
+  },
+  "artifacts.config.items.rooted_boots.hungerReplenishingDuration.description": {
+    "en": "The amount of time in seconds it takes to replenish a single point of hunger while wearing the Rooted Boots",
+    "mod": "A quantidade de tempo em segundos para reabastecer um único ponto de fome usando as Botas Enraizadas"
+  },
+  "artifacts.config.items.rooted_boots.hungerReplenishingDuration.title": {
+    "en": "Hunger Replenishing Duration",
+    "mod": "Duração da Recuperação de Fome"
+  },
+  "artifacts.config.items.running_shoes.sprintingSpeedBonus.description": {
+    "en": "How much the Running Shoes increase the wearer's sprinting speed",
+    "mod": "Quanto os Tênis de Corrida aumentam a velocidade de corrida do usuário"
+  },
+  "artifacts.config.items.running_shoes.sprintingSpeedBonus.title": {
+    "en": "Sprinting Speed Bonus",
+    "mod": "Bônus de Velocidade de Corrida"
+  },
+  "artifacts.config.items.running_shoes.sprintingStepHeightBonus.description": {
+    "en": "How much the Running Shoes increase the wearer's step height while sprinting",
+    "mod": "Quanto os Tênis de Corrida aumentam a altura do passo do usuário enquanto corre"
+  },
+  "artifacts.config.items.running_shoes.sprintingStepHeightBonus.title": {
+    "en": "Sprinting Step Height Bonus",
+    "mod": "Bônus de Altura do Passo ao Correr"
+  },
+  "artifacts.config.items.scarf_of_invisibility.enabled.description": {
+    "en": "Whether the Scarf of Invisibility makes players invisible",
+    "mod": "Se o Cachecol da Invisibilidade torna os jogadores invisíveis"
+  },
+  "artifacts.config.items.scarf_of_invisibility.hideWhenInvisible.description": {
+    "en": "Whether the Scarf of Invisibility is hidden when the wearer is invisible",
+    "mod": "Se o Cachecol da Invisibilidade fica oculto quando o usuário está invisível"
+  },
+  "artifacts.config.items.scarf_of_invisibility.hideWhenInvisible.title": {
+    "en": "Hide When Invisible",
+    "mod": "Ocultar Quando Invisível"
+  },
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.description": {
+    "en": "Whether the Scarf of Invisibility should prevent all status effects from spawning particles"
+  },
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.title": {
+    "en": "Hides Effect Particles"
+  },
+  "artifacts.config.items.shock_pendant.cancelLightningDamage.description": {
+    "en": "Whether the Shock Pendant cancels damage from lightning",
+    "mod": "Se o Pingente de Choque cancela dano de raios"
+  },
+  "artifacts.config.items.shock_pendant.cancelLightningDamage.title": {
+    "en": "Cancel Lightning Damage",
+    "mod": "Cancelar Dano de Raios"
+  },
+  "artifacts.config.items.shock_pendant.cooldown.description": {
+    "en": "The amount of time in seconds the Shock Pendant goes on cooldown for after striking an attacker with lightning",
+    "mod": "A quantidade de tempo em segundos que o Pingente de Choque entra em recarga após atingir um atacante com um raio"
+  },
+  "artifacts.config.items.shock_pendant.strikeChance.description": {
+    "en": "The probability that the Shock Pendant strikes an attacking entity with lightning",
+    "mod": "A probabilidade de o Pingente de Choque atingir uma entidade atacante com um raio"
+  },
+  "artifacts.config.items.shock_pendant.strikeChance.title": {
+    "en": "Strike Chance",
+    "mod": "Chance de Acerto"
+  },
+  "artifacts.config.items.snorkel.isInfinite.description": {
+    "en": "Whether the Snorkel's water breathing effect depletes when underwater",
+    "mod": "Se o efeito de respiração aquática do Snorkel se esgota debaixo d'água"
+  },
+  "artifacts.config.items.snorkel.isInfinite.title": {
+    "en": "Is Infinite",
+    "mod": "É Infinito"
+  },
+  "artifacts.config.items.snorkel.waterBreathingDuration.description": {
+    "en": "The duration of the water breathing effect that is applied by the Snorkel",
+    "mod": "A duração do efeito de respiração aquática aplicado pelo Snorkel"
+  },
+  "artifacts.config.items.snorkel.waterBreathingDuration.title": {
+    "en": "Water Breathing Duration",
+    "mod": "Duração da Respiração Aquática"
+  },
+  "artifacts.config.items.snowshoes.allowWalkingOnPowderedSnow.description": {
+    "en": "Whether the Snowshoes allow the wearer to walk on powdered snow",
+    "mod": "Se as Raquetes de Neve permitem ao usuário andar sobre neve fofa"
+  },
+  "artifacts.config.items.snowshoes.allowWalkingOnPowderedSnow.title": {
+    "en": "Allow Walking on Powdered Snow",
+    "mod": "Permitir Andar na Neve Fofa"
+  },
+  "artifacts.config.items.snowshoes.movementSpeedOnSnowBonus.description": {
+    "en": "How much the Snowshoes increase the wearer's movement speed on snow blocks",
+    "mod": "Quanto as Raquetes de Neve aumentam a velocidade de movimento do usuário em blocos de neve"
+  },
+  "artifacts.config.items.snowshoes.movementSpeedOnSnowBonus.title": {
+    "en": "Movement Speed on Snow Bonus",
+    "mod": "Bônus de Velocidade de Movimento na Neve"
+  },
+  "artifacts.config.items.steadfast_spikes.knockbackResistance.description": {
+    "en": "How much knockback resistance is granted by the Steadfast Spikes",
+    "mod": "Quanta resistência à repulsão é concedida pelos Espinhos Firmes"
+  },
+  "artifacts.config.items.steadfast_spikes.knockbackResistance.title": {
+    "en": "Knockback Resistance",
+    "mod": "Resistência à Repulsão"
+  },
+  "artifacts.config.items.steadfast_spikes.slipperinessReduction.description": {
+    "en": "How much the Steadfast Spikes reduce the slipperiness of ice",
+    "mod": "Quanto os Espinhos Firmes reduzem o escorregamento do gelo"
+  },
+  "artifacts.config.items.steadfast_spikes.slipperinessReduction.title": {
+    "en": "Slipperiness Reduction",
+    "mod": "Redução de Escorregamento"
+  },
+  "artifacts.config.items.strider_shoes.cancelHotFloorDamage.description": {
+    "en": "Whether the Strider Shoes make the wearer immune to hot floor damage",
+    "mod": "Se os Sapatos de Lavagante tornam o usuário imune a dano de piso quente"
+  },
+  "artifacts.config.items.strider_shoes.cancelHotFloorDamage.title": {
+    "en": "Cancel Hot Floor Damage",
+    "mod": "Cancelar Dano de Piso Quente"
+  },
+  "artifacts.config.items.strider_shoes.enabled.description": {
+    "en": "Whether the Strider Shoes allow sneaking on lava",
+    "mod": "Se os Sapatos de Lavagante permitem agachar na lava"
+  },
+  "artifacts.config.items.superstitious_hat.lootingLevelBonus.description": {
+    "en": "The amount of extra levels of Looting that are granted by the Superstitious Hat",
+    "mod": "A quantidade de níveis extras de Pilhagem concedidos pelo Chapéu Supersticioso"
+  },
+  "artifacts.config.items.superstitious_hat.lootingLevelBonus.title": {
+    "en": "Looting Level Bonus",
+    "mod": "Bônus de Nível de Pilhagem"
+  },
+  "artifacts.config.items.thorn_pendant.cooldown.description": {
+    "en": "The duration in seconds the Thorn Pendant goes on cooldown for after activating",
+    "mod": "A duração em segundos que o Pingente de Espinhos entra em recarga após a ativação"
+  },
+  "artifacts.config.items.thorn_pendant.maxDamage.description": {
+    "en": "The maximum amount of damage that is dealt when the Thorn Pendant activates",
+    "mod": "A quantidade mínima de dano causada quando o Pingente de Espinhos ativa"
+  },
+  "artifacts.config.items.thorn_pendant.maxDamage.title": {
+    "en": "Max Damage",
+    "mod": "Dano Máximo"
+  },
+  "artifacts.config.items.thorn_pendant.minDamage.description": {
+    "en": "The minimum amount of damage that is dealt when the Thorn Pendant activates",
+    "mod": "A quantidade máxima de dano causada quando o Pingente de Espinhos ativa"
+  },
+  "artifacts.config.items.thorn_pendant.minDamage.title": {
+    "en": "Min Damage",
+    "mod": "Dano Mínimo"
+  },
+  "artifacts.config.items.thorn_pendant.strikeChance.description": {
+    "en": "The probability that the Thorn Pendant damages an attacking entity",
+    "mod": "A probabilidade de o Pingente de Espinhos causar dano a uma entidade atacante"
+  },
+  "artifacts.config.items.thorn_pendant.strikeChance.title": {
+    "en": "Strike Chance",
+    "mod": "Chance de Acerto"
+  },
+  "artifacts.config.items.title": {
+    "en": "Items",
+    "mod": "Itens"
+  },
+  "artifacts.config.items.umbrella.isGlider.description": {
+    "en": "Whether the Umbrella slows the player's falling speed when held",
+    "mod": "Se o Guarda-chuva diminui a velocidade de queda do jogador quando segurado"
+  },
+  "artifacts.config.items.umbrella.isGlider.title": {
+    "en": "Is Glider",
+    "mod": "É Planador"
+  },
+  "artifacts.config.items.umbrella.isShield.description": {
+    "en": "Whether the Umbrella can be used as a shield",
+    "mod": "Se o Guarda-chuva pode ser usado como escudo"
+  },
+  "artifacts.config.items.umbrella.isShield.title": {
+    "en": "Is Shield",
+    "mod": "É Escudo"
+  },
+  "artifacts.config.items.universal_attractor.magnetismLevel.description": {
+    "en": "The level of the magnetism effect that is applied by the Universal Attractor",
+    "mod": "O nível do efeito de magnetismo aplicado pelo Atraidor Universal"
+  },
+  "artifacts.config.items.universal_attractor.magnetismLevel.title": {
+    "en": "Magnetism Level",
+    "mod": "Nível de Magnetismo"
+  },
+  "artifacts.config.items.vampiric_glove.absorptionChance.description": {
+    "en": "The probability that damage is absorbed when attacking an entity with the Vampiric Gloves",
+    "mod": "A probabilidade de o dano ser absorvido ao atacar uma entidade com as Luvas Vampíricas"
+  },
+  "artifacts.config.items.vampiric_glove.absorptionChance.title": {
+    "en": "Absorption Chance",
+    "mod": "Chance de Absorção"
+  },
+  "artifacts.config.items.vampiric_glove.absorptionRatio.description": {
+    "en": "The proportion of melee damage dealt that is absorbed by the Vampiric Gloves",
+    "mod": "A proporção de dano corpo a corpo causado que é absorvido pelas Luvas Vampíricas"
+  },
+  "artifacts.config.items.vampiric_glove.absorptionRatio.title": {
+    "en": "Absorption Ratio",
+    "mod": "Taxa de Absorção"
+  },
+  "artifacts.config.items.vampiric_glove.maxHealingPerHit.description": {
+    "en": "The maximum amount of healing that can be absorbed in a single hit when attacking an entity while wearing the Vampiric Glove",
+    "mod": "A quantidade máxima de cura que pode ser absorvida em um único golpe ao atacar uma entidade usando a Luva Vampírica"
+  },
+  "artifacts.config.items.vampiric_glove.maxHealingPerHit.title": {
+    "en": "Max Healing per Hit",
+    "mod": "Cura Máxima por Golpe"
+  },
+  "artifacts.config.items.villager_hat.reputationBonus.description": {
+    "en": "The amount of extra reputation that is granted by the Villager Hat when trading with villagers",
+    "mod": "A quantidade de reputação extra concedida pelo Chapéu de Aldeão ao trocar com aldeões"
+  },
+  "artifacts.config.items.villager_hat.reputationBonus.title": {
+    "en": "Reputation Bonus",
+    "mod": "Bônus de Reputação"
+  },
+  "artifacts.config.items.warp_drive.cooldown.description": {
+    "en": "The duration Ender Pearls go on cooldown for after being thrown using the Warp Drive",
+    "mod": "A duração que as Pérolas do Ender entram em recarga após serem lançadas usando o Motor de Dobra"
+  },
+  "artifacts.config.items.warp_drive.enabled.description": {
+    "en": "Whether the Warp Drive causes ender pearls to not be consumed",
+    "mod": "Se o Motor de Dobra faz com que as pérolas do ender não sejam consumidas"
+  },
+  "artifacts.config.items.warp_drive.hungerCost.description": {
+    "en": "How many hunger points it costs to throw an Ender Pearl using the Warp Drive",
+    "mod": "Quantos pontos de fome custa para lançar uma Pérola do Ender usando o Motor de Dobra"
+  },
+  "artifacts.config.items.warp_drive.hungerCost.title": {
+    "en": "Hunger Cost",
+    "mod": "Custo de Fome"
+  },
+  "artifacts.config.items.warp_drive.nullifyEnderPearlDamage.description": {
+    "en": "Whether the Warp Drive causes Ender Pearls not to deal any damage",
+    "mod": "Se o Motor de Dobra faz com que as Pérolas do Ender não causem dano"
+  },
+  "artifacts.config.items.warp_drive.nullifyEnderPearlDamage.title": {
+    "en": "Nullify Ender Pearl Damage",
+    "mod": "Anular Dano da Pérola do Ender"
+  },
+  "artifacts.config.items.whoopee_cushion.fartChance.description": {
+    "en": "The probability that a fart sound plays when sneaking or double jumping while wearing the Whoopee Cushion",
+    "mod": "A probabilidade de um som de pum tocar ao agachar ou dar pulo duplo usando a Almofada de Pum"
+  },
+  "artifacts.config.items.whoopee_cushion.fartChance.title": {
+    "en": "Fart Chance",
+    "mod": "Chance de Pum"
+  },
+  "artifacts.config.items.withered_bracelet.cooldown.description": {
+    "en": "The duration the Withered Bracelet goes on cooldown for after inflicting wither on an entity",
+    "mod": "A duração que a Pulseira da Decomposição entra em recarga após infligir decomposição em uma entidade"
+  },
+  "artifacts.config.items.withered_bracelet.witherChance.description": {
+    "en": "The probability that the Withered Bracelet inflicts a wither effect",
+    "mod": "A probabilidade de a Pulseira da Decomposição infligir efeito de decomposição"
+  },
+  "artifacts.config.items.withered_bracelet.witherChance.title": {
+    "en": "Wither Chance",
+    "mod": "Chance de Decomposição"
+  },
+  "artifacts.config.items.withered_bracelet.witherDuration.description": {
+    "en": "The duration of the wither effect applied by the Withered Bracelet",
+    "mod": "A duração do efeito de decomposição aplicado pela Pulseira da Decomposição"
+  },
+  "artifacts.config.items.withered_bracelet.witherDuration.title": {
+    "en": "Wither Duration",
+    "mod": "Duração da Decomposição"
+  },
+  "artifacts.config.items.withered_bracelet.witherLevel.description": {
+    "en": "The level of the wither effect that is inflicted by the Withered Bracelet",
+    "mod": "O nível do efeito de decomposição infligido pela Pulseira da Decomposição"
+  },
+  "artifacts.config.items.withered_bracelet.witherLevel.title": {
+    "en": "Wither Level",
+    "mod": "Nível de Decomposição"
+  },
+  "artifacts.config.title": {
+    "en": "Artifacts Config",
+    "mod": "Configuração do Artifacts"
+  },
   "artifacts.creative_tab": {
     "en": "Artifacts"
   },
