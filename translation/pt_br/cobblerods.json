@@ -1,10 +1,10 @@
 {
-  "tooltip.cobblerods.shift_for_bonuses": "Mudar para ver os bónus",
+  "tooltip.cobblerods.shift_for_bonuses": "Shift para ver os bônus",
   "tooltip.cobblerods.bonuses_header": "Bônus de CobbleRods:",
-  "tooltip.cobblerods.pokemon_chance": "Pokémon chance: +%s%%",
+  "tooltip.cobblerods.pokemon_chance": "Chance de Pokémon: +%s%%",
   "tooltip.cobblerods.rarity_tier": "Nível de raridade: +%s",
-  "tooltip.cobblerods.bait_save": "Possibilidade de salvar a isca: %s%%",
-  "tooltip.cobblerods.bite_time": "Multiplicador de tempo de mordida: %s",
-  "tooltip.cobblerods.item_loot_luck": "Sorte do saque do item: %s",
-  "tooltip.cobblerods.item_loot_rolls": "Rolos de saque de item: +%s"
+  "tooltip.cobblerods.bait_save": "Chance de poupar a isca: %s%%",
+  "tooltip.cobblerods.bite_time": "Multiplicador do tempo até fisgar: %s",
+  "tooltip.cobblerods.item_loot_luck": "Sorte no saque de itens: %s",
+  "tooltip.cobblerods.item_loot_rolls": "Sorteios de saque de itens: +%s"
 }

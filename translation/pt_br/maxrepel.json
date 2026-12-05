@@ -10,7 +10,7 @@
   "effect.maxrepel.repel.description": "Impede que Pokémon selvagens apareçam por perto.",
   "effect.maxrepel.super_repel.description": "Impede que Pokémon selvagens apareçam por perto.",
   "effect.maxrepel.max_repel.description": "Impede que Pokémon selvagens apareçam por perto.",
-  "item.maxrepel.repel.tooltip": "Um item que afasta selvagem Pokémon para que você não vai encontrá-los por um curto período de tempo.",
-  "item.maxrepel.super_repel.tooltip": "Um item que afasta selvagem Pokémon para que você não vai encontrá-los. Dura mais do que um Repel.",
-  "item.maxrepel.max_repel.tooltip": "Um item que afasta selvagem Pokémon para que você não vai encontrá-los. Dura mais do que um Super Repelente."
+  "item.maxrepel.repel.tooltip": "Um item que afasta Pokémon selvagens para que você não os encontre por um curto período.",
+  "item.maxrepel.super_repel.tooltip": "Um item que afasta Pokémon selvagens para que você não os encontre. Dura mais do que um Repelente.",
+  "item.maxrepel.max_repel.tooltip": "Um item que afasta Pokémon selvagens para que você não os encontre. Dura mais do que um Super Repelente."
 }

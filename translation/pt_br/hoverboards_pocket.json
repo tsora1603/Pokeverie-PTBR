@@ -1,14 +1,14 @@
 {
-  "tooltip.hoverboards_pocket.move": "Controlos: [%s] para a frente / [%s para trás; libertação para abrandar gradualmente",
-  "tooltip.hoverboards_pocket.steer": "Direção: gire a sua visão horizontalmente (sem strafing lateral)",
-  "tooltip.hoverboards_pocket.rise": "Altura: mantenha [%s] para subir (o limite de altura original é aplicável); libertação para descer",
-  "tooltip.hoverboards_pocket.mount": "Montagem: apontar para um tabuleiro desocupado e usar [%s] sem esgueirar",
-  "tooltip.hoverboards_pocket.dismount": "Desmontar: use a sua chave furtiva [%s] enquanto monta",
-  "tooltip.hoverboards_pocket.deploy": "Bolso: segurar uma prancha, esgueirar [%s] + usar [%s] destinado ao ar para implantar e montar",
-  "tooltip.hoverboards_pocket.place": "Colocação: apontar para um bloco e usar [%s]; custa uma placa, incluindo Creative",
-  "tooltip.hoverboards_pocket.release": "Após a montagem: solte sneatch [%s], em seguida, sneatch novamente para desmontar",
-  "tooltip.hoverboards_pocket.store": "Auto-armazenar: o jogador de colocação recebe o tabuleiro de volta em sua posição original se vazio (barra quente ou offhand)",
-  "tooltip.hoverboards_pocket.full": "Origem ocupada ou outro jogador: use o inventário principal/barra quente; nenhuma sala deixa a entidade intacta",
-  "tooltip.hoverboards_pocket.recover": "Recuperação direta: ataque [%s] um conselho desocupado; mesma prioridade de origem vazia, caso contrário inventário ou permanência no mundo",
-  "tooltip.hoverboards_pocket.components": "Tabuleiros colocados por componentes do item Pocket keep; a morte não devolve um tabuleiro ao inventário moribundo"
+  "tooltip.hoverboards_pocket.move": "Controles: [%s] para frente / [%s] para trás; solte para desacelerar aos poucos",
+  "tooltip.hoverboards_pocket.steer": "Direção: vire a câmera na horizontal (sem movimento lateral)",
+  "tooltip.hoverboards_pocket.rise": "Altura: segure [%s] para subir (vale o limite de altura original); solte para descer",
+  "tooltip.hoverboards_pocket.mount": "Montar: mire num hoverboard desocupado e use [%s] sem agachar",
+  "tooltip.hoverboards_pocket.dismount": "Desmontar: use a tecla de agachar [%s] enquanto estiver montado",
+  "tooltip.hoverboards_pocket.deploy": "Bolso: segure um hoverboard, agache [%s] e use [%s] mirando no ar para colocá-lo e montar",
+  "tooltip.hoverboards_pocket.place": "Colocar: mire num bloco e use [%s]; gasta um hoverboard, inclusive no Criativo",
+  "tooltip.hoverboards_pocket.release": "Depois de montar: solte a tecla de agachar [%s] e agache de novo para desmontar",
+  "tooltip.hoverboards_pocket.store": "Guardar automaticamente: quem colocou o hoverboard o recebe de volta no espaço original, se estiver vazio (barra de atalhos ou mão secundária)",
+  "tooltip.hoverboards_pocket.full": "Espaço original ocupado ou outro jogador: vai para o inventário principal ou a barra de atalhos; sem espaço, a entidade continua no mundo",
+  "tooltip.hoverboards_pocket.recover": "Recuperar diretamente: ataque [%s] um hoverboard desocupado; mesma prioridade do espaço original vazio; senão, vai para o inventário ou fica no mundo",
+  "tooltip.hoverboards_pocket.components": "Hoverboards colocados pelo Bolso mantêm os componentes do item; a morte não devolve o hoverboard ao inventário de quem morreu"
 }

@@ -1,10 +1,10 @@
 {
-  "cobbleworkers.ui.interact.rest": "Repouso",
-  "cobbleworkers.ui.rest.started": "Seu Pokémon está agora descansando",
-  "cobbleworkers.ui.rest.stopped": "Seu Pokémon já não está descansando",
-  "item.cobbleworkers.worker_inventory_selector.tooltip.use": "Clique com o botão direito de um inventário para selecioná-lo ou deseleccioná- lo como um trabalhador",
-  "item.cobbleworkers.worker_inventory_selector.tooltip.fallback": "Pastas sem inventário selecionado no intervalo usar qualquer próximo",
-  "cobbleworkers.inventory_selector.added": "Inventário seleccionado como entrega do trabalhador",
-  "cobbleworkers.inventory_selector.removed": "Inventário deseleccionado como entrega de trabalhadores",
-  "cobbleworkers.inventory_selector.out_of_range": "Fora da gama de pastagens: os inventários devem situar-se dentro dos blocos %s horizontalmente e %s verticalmente de uma pastagem"
+  "cobbleworkers.ui.interact.rest": "Descansar",
+  "cobbleworkers.ui.rest.started": "Seu Pokémon começou a descansar",
+  "cobbleworkers.ui.rest.stopped": "Seu Pokémon parou de descansar",
+  "item.cobbleworkers.worker_inventory_selector.tooltip.use": "Clique com o botão direito num inventário para marcá-lo ou desmarcá-lo como ponto de entrega dos trabalhadores",
+  "item.cobbleworkers.worker_inventory_selector.tooltip.fallback": "Pastagens sem inventário marcado ao alcance usam qualquer um que esteja perto",
+  "cobbleworkers.inventory_selector.added": "Inventário marcado como ponto de entrega dos trabalhadores",
+  "cobbleworkers.inventory_selector.removed": "Inventário desmarcado como ponto de entrega dos trabalhadores",
+  "cobbleworkers.inventory_selector.out_of_range": "Fora do alcance da Pastagem: os inventários precisam estar a até %s blocos na horizontal e %s na vertical de uma Pastagem"
 }

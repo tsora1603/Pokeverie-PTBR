@@ -4,7 +4,7 @@
   "cobblemon_move_filter.type": "Tipo",
   "cobblemon_move_filter.type.short": "Tipo",
   "cobblemon_move_filter.category": "Categoria",
-  "cobblemon_move_filter.category.short": "Gato.",
+  "cobblemon_move_filter.category.short": "Cat.",
   "cobblemon_move_filter.all": "Todos",
   "cobblemon_move_filter.empty": "Nenhum golpe encontrado",
   "cobblemon_move_filter.selection": "%1$s: %2$s"
