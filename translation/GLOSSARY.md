@@ -2,18 +2,20 @@
 
 ## Princípios
 
+- **Idioma do jogo:** Português (Brasil). O pack gera `assets/<ns>/lang/pt_br.json`; o pt_br do próprio mod vale onde for bom e completo, e `translation/pt_br/<ns>.json` o substitui onde for melhor.
 - **Tom:** português brasileiro natural e leve, no estilo dos jogos de Pokémon. O jogador é tratado por **você**.
-- **Fica em inglês** (os jogadores conhecem esses termos assim, e o Minecraft fica em inglês):
-  - nomes de **Pokémon**, **moves**, **habilidades (abilities)**, **natures**, **tipos**, **status** e **stats**;
-  - nomes de **itens e blocos** (Poké Ball, Rare Candy, Old Sea Map, Red Chain, Tera Shard…);
-  - nomes canônicos de lugares, grupos e mecânicas de Pokémon (Kitakami, Sky Pillar, Spear Pillar, Sootopolis, Ultra Space, Loyal Three, Forces of Nature, Ultra Beasts, Mega Evolution, Dynamax, Terastallization, Z-Move, Shiny, IVs, EVs, Raid);
-  - termos do Minecraft (Overworld, Nether, End, Creeper…).
-- **É traduzido no RPG:** diálogos, narração, missões, guias, menus, dicas (tooltips), descrições da Pokédex, descrições de itens, moves e habilidades, conquistas e mensagens.
-- **Interface geral:** preserve o inglês do Minecraft e dos mods de construção, inventário, controles e ferramentas. Textos de requisitos, recompensas e Pokédex no JEI pertencem ao RPG.
-- Tipos em frases: "Pokémon do tipo **Fire**", "Ginásio do tipo **Dark**", "Líder do Ginásio **Ghost**".
-- Status em frases: "%s ficou com **Burn**!", "curou o **Paralysis**".
-- Gênero: use formas neutras quando o gênero do jogador ou NPC for desconhecido ("Boas-vindas", "pessoa treinadora" só se ficar natural; prefira reescrever a frase).
-- **Preserve exatamente:** `%s`, `%1$s`, `%d`, `§a` (cores), `{{key:...}}`, `{nome}`, `<tags>`, `\n`.
+- **Fica em inglês** (só isto):
+  - nomes de **Pokémon** (espécies);
+  - nomes de **golpes** (moves) — a descrição do golpe é traduzida;
+  - nomes de **natures** (a seta de atributos ao lado é traduzida: `Adamant §7(§c↑Atq§9↓At.Esp§7)`);
+  - nomes próprios de personagens, de equipes (Equipe **Shadow**) e de mods;
+  - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid.
+- **É traduzido:** todo o resto — tipos, habilidades, itens, blocos, status, atributos, interface, configurações, comandos que o jogador vê, diálogos, missões e guias.
+- **Minecraft:** use os nomes do pt_br oficial do jogo (Superfície, O Nether, O End, Ovo gerador de X, Disco musical, Supersalto, Exaustão…).
+- **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), itens (Pokébola, Bola Grande, Doce Raro) e atributos (PV, Ataque, Atq. Esp.).
+- Tipos em frases: "Pokémon do tipo **Fogo**", "Ginásio do tipo **Sombrio**".
+- Gênero: use formas neutras quando o gênero do jogador ou NPC for desconhecido (prefira reescrever a frase).
+- **Preserve exatamente:** `%s`, `%1$s`, `%d`, `§a` (cores), `{{key:...}}`, `{nome}`, `<tags>`, `\n`. O estilo dos placeholders (`%s` ou `%1$s`) deve ser o mesmo do inglês.
 
 ## Termos
 
@@ -64,7 +66,24 @@
 | New Game+ | Novo Jogo+ |
 | Free Mode | Modo Livre |
 | Difficulty: Baby / Easy / Normal / Hard / All-Hard | Bebê / Fácil / Normal / Difícil / Tudo Difícil |
-| Waystone | Waystone (item/bloco) |
+| Waystone | Obelisco (termo do próprio mod) |
+| Warp Stone / Warp Plate / Twinbound Feather | Pedra de Teletransporte / Placa de Teletransporte / Pena Gêmea |
+| Mega Evolution / Mega Evolve | Megaevolução / megaevoluir |
+| Ultra Beast / Ultra Space | Ultracriatura / Ultraespaço |
+| HP | PV |
+| Waypoint / deathpoint | waypoint / deathpoint |
+| sub-world / world map | submundo / mapa-múndi |
+| claim (Xaero) | território / reivindicar |
+| loot table | tabela de saque |
+| preset | predefinição |
+| stamina | vigor |
+| Overworld / The Nether / The End | Superfície / O Nether / O End |
+| Trial Chambers / Trial Spawner / Ominous | Câmaras do Desafio / Gerador de Desafios / sombrio |
+| bookmark (JEI) / cheat mode | favorito / modo trapaça |
+| Stock Keeper (Create) | Administrador de Estoque |
+| Apricorn (madeira) / Saccharine | Azinheira / Sacarina |
+| Berry | Baga |
+| Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
 | Smartphone / App | Smartphone / App |
 
 ## Personagens (nomes mantidos)

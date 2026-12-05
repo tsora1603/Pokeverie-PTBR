@@ -9,7 +9,7 @@ vêm configurados. Para conferir as opções no jogo:
   1. Em Idioma, selecione Português (Brasil).
   2. Em Pacotes de recursos, deixe "Pokeverie-PTBR" no topo da lista de ativos.
 
-O pack mantém em inglês os nomes de Pokémon e golpes marcados para preservação.
+O pack mantém em inglês só os nomes de Pokémon, de golpes (moves) e de natures.
 
 O complemento Pokéverie PT-BR que acompanha o modpack carrega os guias internos,
 os nomes dos treinadores e o rótulo da loja na inicialização.

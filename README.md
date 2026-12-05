@@ -2,7 +2,7 @@
 
 Tradução para PT-BR das partes de RPG do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge). Isso cobre diálogos, narração, missões, guias, menus e descrições.
 
-Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. O resource pack mantém em inglês os nomes de Pokémon e golpes marcados para preservação.
+Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. O resource pack mantém em inglês só os nomes de Pokémon, de golpes (moves) e de natures; o resto fica em português. As regras completas estão em [`translation/GLOSSARY.md`](translation/GLOSSARY.md).
 
 ## O que vem traduzido
 
@@ -12,7 +12,7 @@ Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. O reso
 | Guias de Oito Maluco, Diversão, Paciência, Blackjack e Texas Hold'em | `translation/resources/assets/` | Guias do Charta incluídos no resource pack |
 | 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.3.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
 | Idioma do jogo e ordem dos packs | `overrides/options.txt` | `lang:pt_br`, com o pack PT-BR por último (acima dos outros) |
-| Títulos das tarefas da Battle Tower e categorias da loja do minigame | `overrides/config/...` | Arquivos de configuração editados |
+| Títulos das tarefas da Torre de Batalha e categorias da loja do minigame | `overrides/config/...` | Arquivos de configuração editados |
 
 O catálogo em `translation/source/` está coberto. A tradução combina lotes manuais, adaptações de traduções distribuídas pelos mods e rascunhos gerados localmente e revisados em lotes. Use `python3 tools/ptbr.py status` para conferir a cobertura por mod. [Créditos e licenças](translation/resources/CREDITOS-TRADUCAO.txt)
 
