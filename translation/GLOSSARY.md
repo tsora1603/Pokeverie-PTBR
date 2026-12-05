@@ -82,7 +82,7 @@
 | bookmark (JEI) / cheat mode | favorito / modo trapaça |
 | Stock Keeper (Create) | Administrador de Estoque |
 | Apricorn (madeira) / Saccharine | Azinheira / Sacarina |
-| Berry | Baga |
+| Berry | Fruta (Fruta Oran, Frutas Vermelhas…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
 | Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
 | Smartphone / App | Smartphone / App |
 

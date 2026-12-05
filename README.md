@@ -10,7 +10,7 @@ Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. O reso
 |---|---|---|
 | Textos catalogados do RPG, incluindo as descrições da Pokédex e as interfaces do Arc Quest e do CobbleDex no JEI | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Resource pack carregado pelo próprio modpack |
 | Guias de Oito Maluco, Diversão, Paciência, Blackjack e Texas Hold'em | `translation/resources/assets/` | Guias do Charta incluídos no resource pack |
-| 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.3.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
+| 114 guias internos do Pokéverie, nomes dos treinadores e rótulo da loja do restaurante | `mods/pokeverie-ptbr-1.0.4.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
 | Idioma do jogo e ordem dos packs | `overrides/options.txt` | `lang:pt_br`, com o pack PT-BR por último (acima dos outros) |
 | Títulos das tarefas da Torre de Batalha e categorias da loja do minigame | `overrides/config/...` | Arquivos de configuração editados |
 
@@ -21,7 +21,7 @@ O catálogo em `translation/source/` está coberto. A tradução combina lotes m
 ### Prism Launcher
 
 1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.8-ptbr.zip`.
-2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.3.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
+2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.4.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
 4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.8-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
 

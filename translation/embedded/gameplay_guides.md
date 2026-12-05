@@ -170,7 +170,7 @@ Os stats base representam os pontos fortes naturais de uma espécie. Algumas sã
 #### 2. IVs
 Dois Pokémon da mesma espécie podem ter stats diferentes. Os IVs representam parte dessa variação individual.
 
-Cada IV vai de 0 a 31. Os Bottle Caps mudam os IVs efetivos, que são os usados nos cálculos de batalha. Neste modpack, também há itens que transformam os IVs efetivos em IVs reais. Cada cor e tipo de item só afeta os stats indicados na própria descrição, então confira o texto do item antes de usar.
+Cada IV vai de 0 a 31. As Tampinhas mudam os IVs efetivos, que são os usados nos cálculos de batalha. Neste modpack, também há itens que transformam os IVs efetivos em IVs reais. Cada cor e tipo de item só afeta os stats indicados na própria descrição, então confira o texto do item antes de usar.
 
 Os IVs não são a única forma de avaliar um parceiro. Golpes adequados, a nature e o treinamento importam tanto quanto eles.
 
@@ -179,7 +179,7 @@ Os Pokémon ganham EVs ao batalhar. O stat que recebe EVs depende do adversário
 
 Um Pokémon pode ter no máximo 510 EVs no total e 252 em um único stat. Para treinar um stat específico, faça o Pokémon segurar um Power Item e enfrente os adversários adequados.
 
-Vitaminas e Feathers aumentam os EVs do stat correspondente. Neste modpack, alguns itens reduzem ou zeram EVs, e outros definem o stat em um valor fixo indicado na descrição. Confira o stat afetado antes de usar, para não desfazer um treinamento já concluído.
+Vitaminas e Penas aumentam os EVs do stat correspondente. Neste modpack, alguns itens reduzem ou zeram EVs, e outros definem o stat em um valor fixo indicado na descrição. Confira o stat afetado antes de usar, para não desfazer um treinamento já concluído.
 
 #### 4. Natures
 A maioria das natures favorece o crescimento de um stat e prejudica outro. Algumas poucas são neutras e não mudam nenhum stat.
@@ -189,7 +189,7 @@ Um Pokémon que ataca com golpes físicos geralmente não depende de Ataque Espe
 #### 5. Modificadores de nature
 O stat favorecido pela nature geralmente é multiplicado por 1,1, e o prejudicado, por 0,9. O PV nunca é afetado pela nature.
 
-As Mints mudam o modificador de nature usado no cálculo dos stats, mas não alteram a nature exibida no Pokémon. Antes de usar uma Mint, confira na descrição qual stat ela aumenta e qual diminui.
+As Hortelãs mudam o modificador de nature usado no cálculo dos stats, mas não alteram a nature exibida no Pokémon. Antes de usar uma Hortelã, confira na descrição qual stat ela aumenta e qual diminui.
 
 #### 6. Habilidades e itens de habilidade
 As habilidades afetam a batalha quando o Pokémon entra em campo, sofre um ataque, usa um golpe ou cumpre outra condição. Pokémon da mesma espécie podem ter habilidades comuns diferentes, e alguns raros têm a Habilidade Oculta.
@@ -204,7 +204,7 @@ A Cápsula de Habilidade troca entre as habilidades comuns disponíveis, e o Ade
 > Aprenda a recuperar PV e PP, curar problemas de status e reanimar Pokémon.
 
 #### 1. Escolher o item certo
-Potions e itens parecidos recuperam o PV de Pokémon que ainda podem batalhar. Itens como Antídoto e Antiqueimadura curam o problema de status correspondente. Revive e Max Revive só funcionam em Pokémon nocauteados. Itens de PP restauram os usos dos golpes.
+Poções e itens parecidos recuperam o PV de Pokémon que ainda podem batalhar. Itens como Antídoto e Antiqueimadura curam o problema de status correspondente. Reanimador e Reanimador Máximo só funcionam em Pokémon nocauteados. Itens de PP restauram os usos dos golpes.
 
 Envie seu Pokémon e interaja com ele segurando o item. Em batalha, o uso de itens também depende da dificuldade e das regras dos locais oficiais de desafio. Se não for possível usar, confira o aviso na tela.
 
@@ -450,9 +450,9 @@ As chances, da menor para a maior, são: mínima, muito baixa, baixa, média, al
 #### 2. Itens garantidos e combinados
 Tampinha do Vazio: garantido, 10.000.
 
-Carats (seis tipos): dois tipos sorteados por rodada. Axiom Baga: garantido, 50.000. Phoenix Feathers (seis tipos): dois tipos sorteados por rodada. Mac and Cheese de sabor: um sabor sorteado por rodada, 20.000. Máquina Oculta de Tutor: garantido, 100.000.
+Quilates (seis tipos): dois tipos sorteados por rodada. Fruta Axioma: garantida, 50.000. Penas de Fênix (seis tipos): dois tipos sorteados por rodada. Macarrão com Queijo de sabor: um sabor sorteado por rodada, 20.000. Máquina Oculta de Tutor: garantido, 100.000.
 
-A versão 1.2 do Horizon Cobblemon Items registra só cinco sabores de Mac and Cheese (Spicy, Dry, Sweet, Bitter e Sour), então o sorteio usa esses cinco. Um sexto sabor só entra quando o mod o adicionar.
+A versão 1.2 do Horizon Cobblemon Items registra só cinco sabores de Macarrão com Queijo (Apimentado, Seco, Doce, Amargo e Azedo), então o sorteio usa esses cinco. Um sexto sabor só entra quando o mod o adicionar.
 
 #### 3. Itens raros
 Tampinha Dourada: garantido, 500.000. Tampinha Prateada de qualquer tipo: garantido, 100.000. Quilate Prismático: chance muito baixa, 250.000. Macarrão com Queijo Supremo: chance baixa, 100.000. Máquina Oculta Onipotente: chance muito baixa, 400.000.
@@ -499,11 +499,11 @@ Quando o Pokémon que está lutando ganha experiência, os companheiros de equip
 <!-- guide: evolution_stones | cobblemon:fire_stone -->
 > Use Pedras Evolutivas para fazer certos Pokémon evoluírem. Quais Pokémon evoluem depende dos dados de evolução.
 
-#### 1. Usar uma Evolution Stone
+#### 1. Usar uma Pedra Evolutiva
 Pedras Evolutivas como Pedra de Fogo, Water Stone, Pedra do Trovão, Leaf Stone, Pedra de Gelo, Moon Stone, Sun Stone, Shiny Stone, Dusk Stone e Dawn Stone devem ser usadas em um Pokémon que cumpra as condições. Cada Pokémon precisa de uma pedra diferente. Antes de usar, confira no resumo do Pokémon o aviso de evolução disponível.
 
 #### 2. Como liberar este guia
-Este guia é liberado quando você obtém um Pokémon que evolui com uma Evolution Stone, ou quando pega ou fabrica uma Evolution Stone. Condições como troca, item segurado, golpe, horário, clima e local não dependem da pedra. Para essas, consulte o guia “Evoluções especiais”.
+Este guia é liberado quando você obtém um Pokémon que evolui com uma Pedra Evolutiva, ou quando pega ou fabrica uma Pedra Evolutiva. Condições como troca, item segurado, golpe, horário, clima e local não dependem da pedra. Para essas, consulte o guia “Evoluções especiais”.
 
 <!-- category: pokemon_growth | #f29b4b -->
 <!-- group: pokemon_growth_items | Itens de crescimento -->
@@ -536,7 +536,7 @@ Depois de conseguir a segunda insígnia e avançar na história do Professor, vo
 Antes de dar o item ao Pokémon, decida como quer treiná-lo, para não espalhar EVs valiosos em stats de que ele não precisa.
 
 
-### Hidden Machines
+### Máquinas Ocultas
 <!-- guide: hidden_machines | horizoncobblemonitems:tm_hidden_machine -->
 > Libere de uma vez todos os golpes válidos de uma fonte para um Pokémon e adicione-os à lista de golpes disponíveis.
 
@@ -562,9 +562,9 @@ A Máquina Oculta Especial libera todos os golpes especiais listados nos dados a
 Ela só usa a lista de golpes especiais que a espécie realmente tem e não permite que o Pokémon ignore as próprias condições de aprendizado.
 
 #### 6. Máquina Oculta Onipotente
-A Máquina Oculta Onipotente libera todos os golpes que o Pokémon pode aprender no momento, incluindo as categorias cobertas pelas outras Hidden Machines.
+A Máquina Oculta Onipotente libera todos os golpes que o Pokémon pode aprender no momento, incluindo as categorias cobertas pelas outras Máquinas Ocultas.
 
-Antes de usar uma Hidden Machine, confira o Pokémon e a fonte dos golpes, para não gastar um item raro no parceiro errado. Depois de liberar os golpes, você ainda precisa escolher no resumo do Pokémon os quatro que ele vai usar em batalha.
+Antes de usar uma Máquina Oculta, confira o Pokémon e a fonte dos golpes, para não gastar um item raro no parceiro errado. Depois de liberar os golpes, você ainda precisa escolher no resumo do Pokémon os quatro que ele vai usar em batalha.
 
 
 <!-- category: gameplay | #f0c75e -->
@@ -620,7 +620,7 @@ A Pastagem virtual não mostra os Pokémon no mundo, mas continua reproduzindo e
 > Conheça as diferentes condições de evolução: nível, itens, troca, golpes e ambiente.
 
 #### 1. Ver e cumprir as condições de evolução
-Um Pokémon pode evoluir ao subir de nível, ao receber uma Evolution Stone ou outro item de evolução, ao ser trocado, ao ser trocado segurando um item específico, ao aprender um golpe ou ao cumprir condições em certos horários e locais. Quando aparecer o aviso de evolução, abra o resumo do Pokémon para ver e confirmar a evolução disponível.
+Um Pokémon pode evoluir ao subir de nível, ao receber uma Pedra Evolutiva ou outro item de evolução, ao ser trocado, ao ser trocado segurando um item específico, ao aprender um golpe ou ao cumprir condições em certos horários e locais. Quando aparecer o aviso de evolução, abra o resumo do Pokémon para ver e confirmar a evolução disponível.
 
 O Cabo de Ligação substitui algumas evoluções por troca. Outras ainda exigem que o Pokémon esteja segurando um item específico. A Everstone impede a evolução e esconde a opção correspondente. As condições exatas estão no resumo do Pokémon e nas descrições dos itens no JEI.
 
@@ -629,9 +629,9 @@ O Cabo de Ligação substitui algumas evoluções por troca. Outras ainda exigem
 > Alguns parceiros precisam de itens especiais ou de condições de batalha para evoluir ou mudar de forma.
 
 #### 1. Crystal Onix
-Quando o valor de “Cristal” do Crystal Onix chega a 600, ele está no nível 40 ou acima e sobe de nível ao amanhecer, ele evolui para Crystal Steelix. O valor de Cristal aumenta quando você usa nele Amethyst Buds, Amethyst Clusters ou Amethyst Shards: Small Amethyst Bud dá 2 pontos, Medium Amethyst Bud dá 4, Large Amethyst Bud dá 6, Amethyst Cluster dá 8 e Amethyst Shard dá 1.
+Quando o valor de “Cristal” do Crystal Onix chega a 600, ele está no nível 40 ou acima e sobe de nível ao amanhecer, ele evolui para Crystal Steelix. O valor de Cristal aumenta quando você usa nele Cristais de ametista, Agregados de ametista ou Fragmentos de ametista: Cristal de ametista pequeno dá 2 pontos, médio dá 4, grande dá 6, Agregado de ametista dá 8 e Fragmento de ametista dá 1.
 
-O Crystal Steelix também pode Mega Evoluir com a Steelixita Cristalina. Essa Mega Evolução e a evolução de Crystal Onix para Crystal Steelix têm condições separadas.
+O Crystal Steelix também pode megaevoluir com a Steelixita Cristalina. Essa Megaevolução e a evolução de Crystal Onix para Crystal Steelix têm condições separadas.
 
 #### 2. Greninja
 Um Greninja que cumpra as condições de Forte Vínculo vira Ash-Greninja durante a batalha ao nocautear um adversário. Depois de obter um Greninja, consulte as regras de batalha do Forte Vínculo no guia “Formas de batalha”.
@@ -994,7 +994,7 @@ Ursaring evolui para Ursaluna quando recebe um Peat Block em uma noite de lua ch
 Gimmighoul evolui para Gholdengo depois de coletar 999 Relic Coins. Um Gimmighoul com o valor de característica de Netherita também gera formas de Gholdengo com revestimentos diferentes, conforme a faixa desse valor.
 
 #### 2. Crystal Onix
-Quando o valor de Cristal do Crystal Onix chega a 600, ele está no nível 40 ou acima e sobe de nível ao amanhecer, ele evolui para Crystal Steelix. Small Amethyst Bud, Medium Amethyst Bud, Large Amethyst Bud, Amethyst Cluster e Amethyst Shard dão 2, 4, 6, 8 e 1 ponto de Cristal, respectivamente.
+Quando o valor de Cristal do Crystal Onix chega a 600, ele está no nível 40 ou acima e sobe de nível ao amanhecer, ele evolui para Crystal Steelix. Cristal de ametista pequeno, médio e grande, Agregado de ametista e Fragmento de ametista dão 2, 4, 6, 8 e 1 ponto de Cristal, respectivamente.
 
 ### Evoluções e formas de Lost Lore
 <!-- guide: lost_lore_evolution_items | lost_lore:binding_armor -->
@@ -1015,7 +1015,7 @@ Usar o Apanhador de Devaneios em Mismagius prepara a forma de fusão fantasma li
 #### 1. Aparência e decoração
 As Costume Boxes (Lucario e Incineroar) trocam a roupa do Pokémon correspondente. A Partitura Mágica muda a aparência de Meloetta, e o Shuriken de Água muda a de Greninja. A Bola de Luz Ancestral e o Fragmento do Juramento servem para a aparência ou para cenas da história dos Pokémon correspondentes.
 
-O Kit do Projeto Estrela serve para modificar Varoom. O Cachecol Vermelho, o Cachecol Verde e a Capa Rasgada são itens de aparência do time de resgate ou da história. Nenhum desses itens ativa Mega Evolução.
+O Kit do Projeto Estrela serve para modificar Varoom. O Cachecol Vermelho, o Cachecol Verde e a Capa Rasgada são itens de aparência do time de resgate ou da história. Nenhum desses itens ativa Megaevolução.
 
 #### 2. Z-Moves e reforço de tipo
 Shadowium-Z, Cristalium-Z e Tyranitarium-Z Sombrio são Cristais Z usados nos Z-Moves exclusivos do tipo Shadow, do tipo Crystal e do Tyranitar sombrio, respectivamente. A Gema Shadow e a Gema de Cristal aumentam a potência dos golpes do tipo correspondente e também não são Mega Pedras. Use-os seguindo as regras de Z-Moves ou de reforço de tipo.
@@ -1103,7 +1103,7 @@ O Jaspe Celeste é o terceiro material da pesquisa. Ao explorar cavernas, fique 
 #### 4. Pesquisa das Ancient Pokébolas
 Você pode participar da pesquisa depois de conseguir a primeira insígnia. Depois de entregar os materiais, espere um dia do jogo para o Professor concluir cada etapa.
 
-A recompensa da missão inclui Ancient Great Balls, 3 de cada uma das três Jaspes e Magma Blocks.
+A recompensa da missão inclui Grandes Bolas Ancestrais, 3 de cada uma das três Jaspes e Blocos de magma.
 
 
 
@@ -1322,7 +1322,7 @@ O progresso nos Ginásios também define quais mecânicas especiais você pode u
 
 #### 4. Elite dos Quatro
 Depois de vencer os oito Líderes de Ginásio e conseguir todas as insígnias, você pode desafiar a Elite dos Quatro. Não há ordem fixa: você escolhe a ordem dos desafios.
-A Elite dos Quatro usa duas mecânicas: Dynamax e Mega Evolução.
+A Elite dos Quatro usa duas mecânicas: Dynamax e Megaevolução.
 
 #### 5. Campeão
 Depois de derrotar todos os membros da Elite dos Quatro, você pode desafiar o Campeão, que usa as quatro mecânicas especiais.
@@ -1376,15 +1376,15 @@ No momento, podem acontecer até 5 batalhas ao mesmo tempo, e cada uma dura no m
 
 ### Megaevolução
 <!-- guide: mega_evolution | mega_showdown:mega_bracelet -->
-> Explicação completa de Pedras-Chave, Mega Pedras e Mega Evolução.
+> Explicação completa de Pedras-Chave, Mega Pedras e Megaevolução.
 
 #### 1. Mecânica, acessórios e recursos
 <!-- media: pokeverie:textures/gui/guide/mega_showdown/mega_evolution_battle.png | 440 | 171 -->
 [Visão geral]
-A Mega Evolução transforma o Pokémon em uma forma mais forte até o fim da batalha. Equipe qualquer acessório de Mega Evolução e faça o Pokémon segurar a Mega Pedra correspondente. Antes de escolher o golpe, pressione “Mega Evoluir” e então escolha o golpe. Só é possível usar uma mecânica especial por batalha, e o mesmo Pokémon não pode combinar outra mecânica especial na mesma batalha. Fora de batalha, com o acessório equipado, agache e clique com o botão direito no Pokémon que segura a Mega Pedra certa e escolha o ícone de Mega Evolução.
+A Megaevolução transforma o Pokémon em uma forma mais forte até o fim da batalha. Equipe qualquer acessório de Megaevolução e faça o Pokémon segurar a Mega Pedra correspondente. Antes de escolher o golpe, pressione “megaevoluir” e então escolha o golpe. Só é possível usar uma mecânica especial por batalha, e o mesmo Pokémon não pode combinar outra mecânica especial na mesma batalha. Fora de batalha, com o acessório equipado, agache e clique com o botão direito no Pokémon que segura a Mega Pedra certa e escolha o ícone de Megaevolução.
 
 [Pedra-Chave e acessórios]
-A Keystone é o material principal para fabricar o Mega Bracelete e outros acessórios. O Mega Bracelete, o Mega Ring e os acessórios com Keystone no estilo de outros treinadores funcionam do mesmo jeito. Eles só permitem Mega Evoluir quando estão no slot de acessório do MegaShowdown. O Omni Anel também é compatível com essa mecânica.
+A Keystone é o material principal para fabricar o Mega Bracelete e outros acessórios. O Mega Bracelete, o Mega Ring e os acessórios com Keystone no estilo de outros treinadores funcionam do mesmo jeito. Eles só permitem megaevoluir quando estão no slot de acessório do MegaShowdown. O Omni Anel também é compatível com essa mecânica.
 
 [Mega Pedras]
 Pegue Mega Pedras brutas dos Mega Crystals nos Mega Sites e transforme-as, pela receita, na Mega Pedra de cada espécie. O Pokémon precisa segurar a Mega Pedra que combina com ele e com a forma desejada. Por exemplo, Charizardita X e Charizardite Y levam a formas diferentes. Consulte as receitas no JEI/REI.
@@ -1398,7 +1398,7 @@ O Keystone Ore dá as Keystones usadas nos acessórios. O Mega Cristal guarda Me
 #### 2. Mega Site
 <!-- media: pokeverie:textures/gui/guide/mega_showdown/megasite.png | 1920 | 1009 -->
 [Estruturas relacionadas]
-O ID de estrutura do Mega Site é mega_showdown:mega_site. Ele costuma ser gerado no subsolo da Superfície, entre Y=5 e Y=-19, e tem no centro um Mega Cristal e vários minérios de Pedras Evolutivas. O Megaroid, de ID mega_showdown:megaroid, é outro ponto de referência fácil de ver na busca por recursos de Mega Evolução.
+O ID de estrutura do Mega Site é mega_showdown:mega_site. Ele costuma ser gerado no subsolo da Superfície, entre Y=5 e Y=-19, e tem no centro um Mega Cristal e vários minérios de Pedras Evolutivas. O Megaroid, de ID mega_showdown:megaroid, é outro ponto de referência fácil de ver na busca por recursos de Megaevolução.
 
 ### Z-Moves
 <!-- guide: z_moves | mega_showdown:z_ring -->
@@ -1634,8 +1634,8 @@ Depois de cada batalha, Burmy troca de capa conforme o ambiente da batalha mais 
 #### 1. Perfumes de raridade
 O Perfume Incomum, o Perfume Raro e o Perfume Ultrarraro multiplicam a chance por 16 no momento, com alcance de 80 blocos.
 
-#### 2. Repel
-O Repel impede por um tempo os spawns comuns ao redor. A duração atual é de 9.000 ticks, cerca de 7 minutos e 30 segundos, com alcance de 80 blocos.
+#### 2. Repelente
+O Repelente impede por um tempo os spawns comuns ao redor. A duração atual é de 9.000 ticks, cerca de 7 minutos e 30 segundos, com alcance de 80 blocos.
 
 
 ### Incenso Shiny
