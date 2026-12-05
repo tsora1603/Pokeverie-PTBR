@@ -298,6 +298,32 @@ def placeholders(s):
     return sorted(PH.findall(s or ''))
 
 
+KEEP_STYLE_NS = {'_rct_trainers', '_npc_names'}
+TYPES_EN = 'Fire|Water|Grass|Electric|Ice|Fighting|Poison|Ground|Flying|Psychic|Bug|Rock|Ghost|Dragon|Dark|Steel|Fairy|Stellar'
+# termos que o glossário não aceita: (regex no PT, regex no inglês que libera o caso, mensagem)
+STYLE_RULES = [
+    (r'(?<![.])[.][.](?![.])', None, 'ponto duplo'),
+    (r'\S  +\S', None, 'espaço duplo'),
+    (r'(?i)\b(?!para\b)([a-zà-ÿ]{3,}) \1\b', None, 'palavra repetida'),
+    (r'\bComerciante', None, 'use Mercador (Merchant)'),
+    (r'Hortel[ãa]', None, 'use Menta (Mint)'),
+    (r'\bBagas?\b(?! (?:[Dd]oces|[Bb]rilhantes|com [Cc]hocolate))', None, 'use Fruta (Berry); bagas só para Bagas doces/brilhantes'),
+    (r'Reanima', None, 'use Reviver (Revive)'),
+    (r'M[áa]quinas? (?:Oculta|Técnica)', None, 'TM/HM ficam em inglês'),
+    (r'\b(?:MT|DT)s?\b', r'\bMT\b', 'TM/TR ficam em inglês'),
+    (r'Mega[ -]Evolu', None, 'use Megaevolução / megaevoluir'),
+    (r'Z-Crystal', None, 'use Cristal Z'),
+    (r'Golpes? Z\b', None, 'use Z-Move'),
+    (r'(?<![<\w])stats?\b', None, 'use atributos (stats)'),
+    (r'\bLv\.', None, 'use Nv.'),
+    (r'Invas(?:ão|ões)', r'(?i)invasi|invade', 'use Raid'),
+    (r'Elite Quatro|Elite 4\b', None, 'use Elite dos Quatro'),
+    (r'Berçário', r'^(?![\s\S]*Day-?Care)', 'use Creche Pokémon (Day-Care)'),
+    (r'\b(?:Entraste|ecrã|utilizador\w*|ficheiro\w*|Repor|Guardar e Sair|registo\w*|[Dd]eletar)\b', None, 'forma de Portugal'),
+    (r'\((?:' + TYPES_EN + r')\)|\b[Tt]ipo (?:Tera )?(?:d[oe] |para )?(?:' + TYPES_EN + r')\b|\bpara (?:' + TYPES_EN + r')\.?$', None, 'tipo em inglês'),
+]
+
+
 def check_ns(ns, src, dst, only=None):
     probs = []
     for k, t in dst.items():
@@ -315,6 +341,16 @@ def check_ns(ns, src, dst, only=None):
             probs.append(f'{k}: placeholders {a} != {b}')
         if any(base.count(newline) != t.count(newline) for newline in ('\n', r'\n')):
             probs.append(f'{k}: quebras de linha alteradas')
+        if ns in KEEP_STYLE_NS:
+            continue
+        for rule, exempt, msg in STYLE_RULES:
+            m = re.search(rule, t)
+            if not m or (exempt and re.search(exempt, base)):
+                continue
+            if msg in ('ponto duplo', 'espaço duplo', 'palavra repetida') and re.search(rule, base):
+                continue
+            if True:
+                probs.append(f'{k}: {msg}: "{m.group(0)}"')
     return probs
 
 

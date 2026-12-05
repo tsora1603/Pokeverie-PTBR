@@ -1,11 +1,18 @@
 #!/usr/bin/env python3
-"""Aplica correções pontuais (translation/fixes/*.json) sobre translation/pt_br/<ns>.json.
+"""Aplica um arquivo de correções pontuais sobre translation/pt_br/<ns>.json.
+
+    python3 tools/apply_fixes.py correcoes.json [outro.json ...]
+
 Formato: {"<namespace>": {"<chave>": "<novo texto>"}}. Seguro para rodar de novo.
+Exige os arquivos como argumento: correções antigas reaplicadas desfariam revisões
+posteriores. Depois de aplicadas, as correções ficam só em translation/pt_br.
 Chaves novas são aceitas quando existem em translation/source/<ns>.json; o arquivo
 fica na ordem da fonte."""
 import json, sys, glob, os
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-files = sys.argv[1:] or sorted(glob.glob(os.path.join(root, 'translation/fixes/*.json')))
+files = sys.argv[1:]
+if not files:
+    sys.exit(__doc__)
 for f in files:
     for ns, fixes in json.load(open(f, encoding='utf-8')).items():
         p = os.path.join(root, 'translation/pt_br', ns + '.json')

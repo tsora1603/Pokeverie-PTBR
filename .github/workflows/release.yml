@@ -3,7 +3,8 @@ name: Publicar release
 # Publica uma versão que só altera textos: parte do ZIP de instalação da
 # release anterior e troca o manifest.json, o resource pack de tradução e,
 # quando ADDON_VERSION sobe, o complemento (com as mesmas classes compiladas).
-# tools/release_zip.py recusa a montagem se qualquer outro arquivo mudou.
+# tools/release_zip.py recusa a montagem se mudou qualquer arquivo além desses e das
+# configs de texto listadas em translation/configs.json.
 on:
   workflow_dispatch:
     inputs:

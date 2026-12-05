@@ -1,7 +1,8 @@
 """Monta o ZIP de instalação de uma versão que só altera textos.
 
 Parte do ZIP de instalação da release anterior e troca apenas o manifest.json,
-o resource pack de tradução e, se a versão do complemento subiu, o complemento.
+o resource pack de tradução, as configs com texto listadas em
+translation/configs.json e, se a versão do complemento subiu, o complemento.
 Antes, confere que todo o resto do ZIP anterior continua igual ao repositório;
 se algo mais mudou, use `ptbr.py export`.
 
@@ -32,6 +33,9 @@ import re  # noqa: E402
 
 ROOT = Path(ptbr.ROOT)
 RESOURCE_PACK = 'overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip'
+# configs cujo único conteúdo editado pelo projeto é texto traduzido
+TEXT_CONFIGS = {k for k in json.loads((ROOT / 'translation' / 'configs.json')
+                .read_text(encoding='utf-8')) if not k.startswith('_')}
 DATA_PACK = 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip'
 LFS_HEADER = b'version https://git-lfs.github.com/spec/v1'
 
@@ -156,8 +160,9 @@ def main(base_path, out_path, addon_out=None):
                     fail(f'{name}: o arquivo LFS mudou desde a release anterior')
             elif base.read(name) != local:
                 changed.append(name)
-        if changed != [RESOURCE_PACK] and changed:
-            fail(f'arquivos alterados além do resource pack: {[c for c in changed if c != RESOURCE_PACK]}')
+        other = [c for c in changed if c != RESOURCE_PACK and c not in TEXT_CONFIGS]
+        if other:
+            fail(f'arquivos alterados além do resource pack e das configs de texto: {other}')
 
         with zipfile.ZipFile(out_path, 'w', zipfile.ZIP_DEFLATED) as out:
             for info in entries:
@@ -166,6 +171,8 @@ def main(base_path, out_path, addon_out=None):
                     out.writestr(info, json.dumps(manifest, ensure_ascii=False, indent=2))
                 elif name == RESOURCE_PACK:
                     out.writestr(info, resource_pack)
+                elif name in changed:
+                    out.writestr(info, (ROOT / name).read_bytes())
                 elif name == old_entry:
                     info.filename = f'overrides/mods/{ADDON_NAME}'
                     out.writestr(info, addon)
@@ -181,7 +188,7 @@ def main(base_path, out_path, addon_out=None):
     if addon_out:
         Path(addon_out).write_bytes(addon)
     print(f'{out_path}: versão {manifest["version"]}, alterados: manifest.json'
-          + (f', {RESOURCE_PACK}' if changed else '')
+          + ''.join(f', {c}' for c in changed)
           + (f', {old_entry} → {ADDON_NAME}' if old_version != ADDON_VERSION else ''))
 
 
