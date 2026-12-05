@@ -1,0 +1,12 @@
+{
+  "text.trender.name": "Trender",
+  "text.trender.tab.general_options": "Opções",
+  "text.trender.style": "Estilo da interface",
+  "text.trender.style.tooltip": "Muda o estilo da interface de todos os mods do tr7zw.",
+  "text.trender.style.MODERN": "Moderno",
+  "text.trender.style.MODERN_DARK": "Moderno escuro",
+  "text.trender.style.VANILLA_OLD": "Vanilla antigo",
+  "text.trender.style.VANILLA_MODERN": "Vanilla moderno",
+  "text.trender.sendstacktraces": "Enviar stacktraces",
+  "text.trender.sendstacktraces.tooltip": "Quando ativado, stacktraces no log ou em travamentos do jogo que mencionem mods do tr7zw serão enviados ao autor via Sentry (Sentry.io) para ajudar a corrigir bugs mais rápido. Nenhuma informação pessoal é coletada ou enviada. (Reinicie o jogo depois de ativar)"
+}

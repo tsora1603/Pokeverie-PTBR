@@ -1,0 +1,7 @@
+{
+  "artifacts.creative_tab": "Artifacts",
+  "artifacts.key_category": "Artifacts",
+  "artifacts.tooltip.plus_mob_effect": "+%s",
+  "artifacts.tooltip.plus_mob_effect_chance": "+%s (%s%%)",
+  "item.artifacts.snorkel": "Snorkel"
+}

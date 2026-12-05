@@ -2,6 +2,7 @@
   "cobbleworkers.ui.interact.rest": "Descansar",
   "cobbleworkers.ui.rest.started": "Seu Pokémon começou a descansar",
   "cobbleworkers.ui.rest.stopped": "Seu Pokémon parou de descansar",
+  "item.cobbleworkers.worker_inventory_selector": "Seletor de inventário do trabalhador",
   "item.cobbleworkers.worker_inventory_selector.tooltip.use": "Clique com o botão direito num inventário para marcá-lo ou desmarcá-lo como ponto de entrega dos trabalhadores",
   "item.cobbleworkers.worker_inventory_selector.tooltip.fallback": "Pastagens sem inventário marcado ao alcance usam qualquer um que esteja perto",
   "cobbleworkers.inventory_selector.added": "Inventário marcado como ponto de entrega dos trabalhadores",

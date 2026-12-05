@@ -1,4 +1,5 @@
 {
+  "key.categories.autobattle": "Cobblemon Auto-Battle",
   "key.autobattle.toggle": "Ligar/Desligar Batalha Automática",
   "autobattle.enabled": "Batalha Automática ativada: seus Pokémon soltos vão caçar Pokémon selvagens por perto (nível ≤ o deles + %s).",
   "autobattle.disabled": "Batalha Automática desativada.",

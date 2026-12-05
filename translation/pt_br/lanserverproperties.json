@@ -1,0 +1,9 @@
+{
+  "lanserverproperties.options.online_mode": "Modo online",
+  "lanserverproperties.options.online_mode.on": "Modo online: LIGADO",
+  "lanserverproperties.options.online_mode.off.vanilla": "Modo online: DESLIGADO",
+  "lanserverproperties.options.online_mode.off.fixed": "Modo offline + correção de UUID",
+  "lanserverproperties.button.lan_server_options": "Opções do servidor LAN",
+  "lanserverproperties.gui.always_offline": "Jogadores sempre offline",
+  "lanserverproperties.gui.always_offline.message": "Uma lista de nomes de jogadores, separados por espaço, que são sempre considerados offline. Só vale no modo 'Modo offline + correção de UUID' e pode ajudar a resolver conflitos de nome entre um jogador offline e um jogador online registrado."
+}

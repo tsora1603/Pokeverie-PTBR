@@ -1,6 +1,7 @@
 {
   "advancement.legendarymonuments.lil_fighter.title": "Pequeno Lutador",
   "advancement.legendarymonuments.lil_fighter.description": "Tenha Kubfu na equipe ou no PC",
+  "item.legendarymonuments.hoopa_ring": "Anel do Hoopa",
   "screen.legendarymonuments.arc_phone": "Celular Arc",
   "screen.legendarymonuments.arc_phone.app.quests": "Missões",
   "screen.legendarymonuments.arc_phone.app.legendary_tracking": "Rastrear Lendários",
@@ -21,6 +22,7 @@
   "block.legendarymonuments.regi_statue": "Estátua dos Regis",
   "message.legendarymonuments.footprint_found": "%d/%d pegadas de %s encontradas",
   "message.legendarymonuments.collection_complete": "Você encontrou todas as pegadas de %s!",
+  "itemGroup.legendarymonuments.legendary_monuments_group": "Legendary Monuments",
   "item.legendarymonuments.urn.progress": "Progresso: %d/%d",
   "item.legendarymonuments.urn.update": "Sua urna absorveu energia de %s! Progresso: %d/%d",
   "item.legendarymonuments.urn.complete": "Sua urna está totalmente carregada! Clique com o botão direito de novo para invocar um Pokémon lendário!",

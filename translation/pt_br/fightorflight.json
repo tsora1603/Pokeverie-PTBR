@@ -19,6 +19,8 @@
   "item.fightorflight.pokestaff.move.failed.busy": "[ %s ] está usando um golpe. Você não pode trocar o golpe dele agora.",
   "item.fightorflight.pokestaff.command": "[ %s ] Comando selecionado: %s",
   "item.fightorflight.oran_lucky_egg.tooltip": "Aumenta a experiência que o portador ganha ao derrotar Pokémon fora de batalha. A quantidade é a mesma do Ovo da Sorte",
+  "key.fightorflight.should_display_notification_bar": "Alternar exibição da barra de notificações",
+  "key.fightorflight.categories.fightorflight": "Cobblemon Fight or Flight",
   "fightorflight.behaviour.fights_range.name": "Ataque à distância (FOF)",
   "fightorflight.behaviour.fights_range.desc": "Comportamento de ataque à distância do FOF. Não aplique este comportamento manualmente."
 }

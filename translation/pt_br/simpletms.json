@@ -37,6 +37,10 @@
   "simpletms.item.move_learn_item.end_of_list": "Fim da lista",
   "simpletms.item.move_learn_item.no_pokemon": "Nenhum Pokémon pode aprender este golpe",
   "simpletms.item.move_learn_item.activated": "A lista de golpes deste item foi atualizada",
+  "itemGroup.simpletms.tm_items": "TMs",
+  "itemGroup.simpletms.tr_items": "TRs",
+  "itemGroup.simpletms.custom_tm_items": "TMs - personalizados",
+  "itemGroup.simpletms.custom_tr_items": "TRs - personalizados",
   "simpletms.item.tr_move": "TR: %1$s",
   "simpletms.item.tm_move": "TM: %1$s",
   "container.simpletms.tm_case": "Estojo de TM",
@@ -101,5 +105,6 @@
   "simpletms.search.type.wind": "vento",
   "simpletms.search.category.physical": "físico",
   "simpletms.search.category.special": "especial",
-  "simpletms.search.category.status": "status"
+  "simpletms.search.category.status": "status",
+  "itemGroup.simpletms.tm_storage_items": "Armazenamento de TM/TR"
 }

@@ -1,0 +1,8 @@
+{
+  "category.beltborne_lanterns": "Beltborne Lanterns",
+  "key.beltborne_lanterns.open_config": "Abrir tela de configuração",
+  "key.beltborne_lanterns.open_debug": "Abrir editor de depuração de lanternas",
+  "key.beltborne_lanterns.toggle_debug": "Alternar gizmos de depuração",
+  "key.beltborne_lanterns.toggle_lantern": "Alternar lanterna no cinto",
+  "message.beltborne_lanterns.hold_lantern": "Segure uma lanterna compatível na mão para equipá-la no cinto"
+}

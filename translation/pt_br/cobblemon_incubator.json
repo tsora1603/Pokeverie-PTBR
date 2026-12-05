@@ -1,4 +1,5 @@
 {
+  "itemGroup.cobblemon_incubator.main": "Cobblemon Incubator",
   "container.cobblemon_incubator.egg_incubator": "Incubadora de Ovos",
   "item.cobblemon_incubator.speed_upgrade.description": "Multiplica a velocidade da incubadora por %sx.",
   "item.cobblemon_incubator.upgrade.disabled": "Esta melhoria está desativada na configuração do servidor.",
