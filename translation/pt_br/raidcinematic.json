@@ -1,5 +1,5 @@
 {
-  "screen.raidcinematic.team.title": "Preparar Invasão",
+  "screen.raidcinematic.team.title": "Preparar Raid",
   "screen.raidcinematic.team.boss_label": "CHEFE DA INVASÃO",
   "screen.raidcinematic.team.tiers": "NÍVEIS",
   "screen.raidcinematic.team.select": "Escolha sua equipe",
@@ -7,6 +7,6 @@
   "screen.raidcinematic.team.rules.lives": "%s desmaio permitido",
   "screen.raidcinematic.team.rules.lives_shared": "%s desmaios (compartilhados)",
   "screen.raidcinematic.team.players": "%s/%s jogadores",
-  "screen.raidcinematic.team.start": "Iniciar Invasão",
+  "screen.raidcinematic.team.start": "Iniciar Raid",
   "screen.raidcinematic.team.leave": "Sair"
 }

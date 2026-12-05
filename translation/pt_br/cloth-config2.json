@@ -1,4 +1,7 @@
 {
+  "text.cloth-config.save_and_done": "Salvar e sair",
+  "text.cloth-config.reset_value": "Redefinir",
+  "text.cloth.reset_value": "Redefinir",
   "text.cloth-config.disabled_tooltip": "Desativado (requisitos não atendidos)",
   "modifier.cloth-config.alt": "Alt + %s",
   "modifier.cloth-config.ctrl": "Ctrl + %s",

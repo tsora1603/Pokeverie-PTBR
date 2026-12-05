@@ -1,6 +1,7 @@
 {
   "jeed.tooltip.color_complete": "%1$s: %2$s",
   "jeed.tooltip.neutral": "Neutro",
+  "effect.minecraft.absorption.description": "Adiciona absorção de danos, níveis mais altos fornecem mais absorção",
   "effect.minecraft.trial_omen.description": "Transforma os geradores de desafios próximos em geradores de desafios sombrios. Dura 15 minutos vezes o nível do efeito Mau Presságio original",
   "effect.minecraft.raid_omen.description": "Começa uma invasão no local onde o efeito foi obtido, quando o efeito acaba. Dura 30 segundos.",
   "effect.minecraft.wind_charged.description": "Faz as entidades afetadas soltarem uma rajada de vento ao morrer.",

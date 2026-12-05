@@ -3,5 +3,8 @@
   "itemGroup.botanypots.tab": "Botany Pots",
   "tooltip.botanypots.loot.chance": "Chance: %s",
   "tooltip.botanypots.percent": "x%d%%",
-  "tooltip.botanypots.yield.source.base": "Base: %d%%"
+  "tooltip.botanypots.yield.source.base": "Base: %d%%",
+  "block.botanypots.deepslate_bricks_botany_pot": "Vaso de Botânica de Tijolos de Ardósia",
+  "block.botanypots.deepslate_bricks_hopper_botany_pot": "Vaso de Botânica com Funil de Tijolos de Ardósia",
+  "block.botanypots.deepslate_bricks_waxed_botany_pot": "Vaso de Botânica Encerado de Tijolos de Ardósia"
 }

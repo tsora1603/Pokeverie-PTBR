@@ -229,7 +229,7 @@
   "cobblebash.dialogue.generated.gym_leader.talia": "Líder de Ginásio Talia",
   "message.cobblebash.cobble_dollars_reward": "Recebido %s bônus Cobble Dólares.",
   "message.cobblebash.gym_entered": "Você entrou no ginásio %s.",
-  "message.cobblebash.elite_four_entered": "Entraste no Desafio da Elite Quatro.",
+  "message.cobblebash.elite_four_entered": "Você entrou no Desafio da Elite dos Quatro.",
   "message.cobblebash.leave_gym": "[Sair do ginásio]",
   "message.cobblebash.leave_gym.hover": "Volte para onde entrou.",
   "message.cobblebash.trainer_build_range_fallback": "Aviso: nenhuma carga de treino cobre o nível %s (disponível: %s). O carregamento mais próximo será usado.",

@@ -308,6 +308,7 @@
   "jei.key.modifier.command": "CMD",
   "jei.key.modifier.alt": "ALT",
   "jei.key.shift": "SHIFT",
+  "description.jei.wooden.door.1": "Portas de madeira permitem que você bloqueie a entrada de monstros em seu prédio.\\nFrases de teste.",
   "description.jei.debug.formatting.1": "Testando %s substituições de formatação.",
   "description.jei.debug.formatting.2": "Testando %s %s substituições de formatação.",
   "description.jei.debug.formatting.3": "%s aninhado",

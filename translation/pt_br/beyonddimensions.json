@@ -2,6 +2,8 @@
   "menu.title.beyonddimensions.restocker_menu": "Reabastecedor da rede",
   "menu.label.beyonddimensions.restock_slots": "Espaços de reabastecimento",
   "tooltip.beyonddimensions.network_open_key": "Pressione [%s] para abrir a rede dimensional",
+  "tooltip.button.beyonddimensions.popmode_mounted_unavailable": "O modo popup não está disponível em engenhocas em movimento",
   "item.beyonddimensions.net_restocker_item": "Reabastecedor da rede",
+  "msg.beyonddimensions.cant_delete_net": "Não é possível excluir a rede – apenas o dono pode fazer isso",
   "types.beyonddimensions.energytype.name": "FE"
 }

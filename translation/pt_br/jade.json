@@ -46,6 +46,7 @@
   "config.jade.plugin_minecraft.entity": "Minecraft - Entidade",
   "config.jade.plugin_jade.mod_name_extra_msg": "namespace,modid",
   "jade.potion": "%s (%s)",
+  "config.jade.plugin_minecraft.beehive": "Colmeia",
   "jade.fraction": "%d / %d",
   "jade.instrument.iron_xylophone": "Vibrafone",
   "jade.instrument.didgeridoo": "Didgeridoo",

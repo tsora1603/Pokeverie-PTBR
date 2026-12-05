@@ -7,6 +7,7 @@
   "ftblibrary.gui.listSize1": "1 item",
   "ftblibrary.gui.loading": "Carregando...",
   "ftblibrary.client_settings.tooltips.entity_modname": "Mostrar o nome do mod na seleção de rosto de entidade",
+  "dimension.minecraft.overworld": "Superfície",
   "dimension.hyperbox.hyperbox": "Hyperbox",
   "itemGroup.ftbsuite.creative_tab": "FTB Suite"
 }

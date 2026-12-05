@@ -73,7 +73,7 @@ Aponte para o Pokémon enviado, segure {{key:key.sneak|Left Shift}} e pressione 
 As opções do menu dependem do Pokémon, dos itens que ele segura, do estado atual e dos recursos que você já desbloqueou. Você pode ajustar os atalhos nos controles.
 
 #### 3. Ver detalhes de um Pokémon
-Selecione um Pokémon da equipe e pressione {{key:key.cobblemon.summary|M}} para ver nível, tipos, habilidade, nature, stats e golpes.
+Selecione um Pokémon da equipe e pressione {{key:key.cobblemon.summary|M}} para ver nível, tipos, habilidade, nature, atributos e golpes.
 
 Não olhe só para o nível. Cada Pokémon tem seus pontos fortes, e entender o seu parceiro costuma valer mais do que simplesmente subir de nível.
 
@@ -158,38 +158,38 @@ No Bebê, não há limite de nível. Porém, se você escolher Bebê em qualquer
 
 
 <!-- category: pokemon_growth | #f29b4b -->
-<!-- group: pokemon_growth_training | Stats e treinamento -->
+<!-- group: pokemon_growth_training | Atributos e treinamento -->
 
-### Stats dos Pokémon
+### Atributos dos Pokémon
 <!-- guide: pokemon_stats | cobblemon:ability_capsule -->
-> Conheça os stats base, IVs, EVs e natures para entender os pontos fortes da equipe.
+> Conheça os atributos base, IVs, EVs e natures para entender os pontos fortes da equipe.
 
-#### 1. Stats base
-Os stats base representam os pontos fortes naturais de uma espécie. Algumas são rápidas, outras se defendem bem e outras se destacam em Ataque ou Ataque Especial.
+#### 1. Atributos base
+Os atributos base representam os pontos fortes naturais de uma espécie. Algumas são rápidas, outras se defendem bem e outras se destacam em Ataque ou Ataque Especial.
 
 #### 2. IVs
-Dois Pokémon da mesma espécie podem ter stats diferentes. Os IVs representam parte dessa variação individual.
+Dois Pokémon da mesma espécie podem ter atributos diferentes. Os IVs representam parte dessa variação individual.
 
-Cada IV vai de 0 a 31. As Tampinhas mudam os IVs efetivos, que são os usados nos cálculos de batalha. Neste modpack, também há itens que transformam os IVs efetivos em IVs reais. Cada cor e tipo de item só afeta os stats indicados na própria descrição, então confira o texto do item antes de usar.
+Cada IV vai de 0 a 31. As Tampinhas mudam os IVs efetivos, que são os usados nos cálculos de batalha. Neste modpack, também há itens que transformam os IVs efetivos em IVs reais. Cada cor e tipo de item só afeta os atributos indicados na própria descrição, então confira o texto do item antes de usar.
 
 Os IVs não são a única forma de avaliar um parceiro. Golpes adequados, a nature e o treinamento importam tanto quanto eles.
 
 #### 3. EVs
-Os Pokémon ganham EVs ao batalhar. O stat que recebe EVs depende do adversário derrotado.
+Os Pokémon ganham EVs ao batalhar. O atributo que recebe EVs depende do adversário derrotado.
 
-Um Pokémon pode ter no máximo 510 EVs no total e 252 em um único stat. Para treinar um stat específico, faça o Pokémon segurar um Power Item e enfrente os adversários adequados.
+Um Pokémon pode ter no máximo 510 EVs no total e 252 em um único atributo. Para treinar um atributo específico, faça o Pokémon segurar um Power Item e enfrente os adversários adequados.
 
-Vitaminas e Penas aumentam os EVs do stat correspondente. Neste modpack, alguns itens reduzem ou zeram EVs, e outros definem o stat em um valor fixo indicado na descrição. Confira o stat afetado antes de usar, para não desfazer um treinamento já concluído.
+Vitaminas e Penas aumentam os EVs do atributo correspondente. Neste modpack, alguns itens reduzem ou zeram EVs, e outros definem o atributo em um valor fixo indicado na descrição. Confira o atributo afetado antes de usar, para não desfazer um treinamento já concluído.
 
 #### 4. Natures
-A maioria das natures favorece o crescimento de um stat e prejudica outro. Algumas poucas são neutras e não mudam nenhum stat.
+A maioria das natures favorece o crescimento de um atributo e prejudica outro. Algumas poucas são neutras e não mudam nenhum atributo.
 
 Um Pokémon que ataca com golpes físicos geralmente não depende de Ataque Especial, e um atacante especial pode não precisar de Ataque. Escolher uma nature que favoreça o ponto forte do parceiro facilita as coisas.
 
 #### 5. Modificadores de nature
-O stat favorecido pela nature geralmente é multiplicado por 1,1, e o prejudicado, por 0,9. O PV nunca é afetado pela nature.
+O atributo favorecido pela nature geralmente é multiplicado por 1,1, e o prejudicado, por 0,9. O PV nunca é afetado pela nature.
 
-As Mentas mudam o modificador de nature usado no cálculo dos stats, mas não alteram a nature exibida no Pokémon. Antes de usar uma Menta, confira na descrição qual stat ela aumenta e qual diminui.
+As Mentas mudam o modificador de nature usado no cálculo dos atributos, mas não alteram a nature exibida no Pokémon. Antes de usar uma Menta, confira na descrição qual atributo ela aumenta e qual diminui.
 
 #### 6. Habilidades e itens de habilidade
 As habilidades afetam a batalha quando o Pokémon entra em campo, sofre um ataque, usa um golpe ou cumpre outra condição. Pokémon da mesma espécie podem ter habilidades comuns diferentes, e alguns raros têm a Habilidade Oculta.
@@ -421,7 +421,7 @@ Cada troca gasta um dos usos do dia. Quando eles acabarem, um Bilhete de Troca S
 #### 3. Regras atuais
 Você pode trocar 3 vezes por dia. Os usos são renovados no horário definido pelo servidor. Os Pokémon disponíveis têm entre o nível 5 e o 55 e IVs entre 20 e 31. Cerca de 1% deles tem IVs perfeitos, e outro 1% vem segurando uma medalha especial da Troca Surpresa.
 
-Quando novos Pokémon entram na troca, 98% vêm do grupo comum e 2% do grupo de Lendários. Pokémon que ninguém recebe saem da troca depois de 7 dias. O Pokémon enviado precisa estar entre os níveis 1 e 100, com no máximo 252 EVs em cada stat e 510 no total. A lista de Pokémon proibidos depende da configuração do servidor.
+Quando novos Pokémon entram na troca, 98% vêm do grupo comum e 2% do grupo de Lendários. Pokémon que ninguém recebe saem da troca depois de 7 dias. O Pokémon enviado precisa estar entre os níveis 1 e 100, com no máximo 252 EVs em cada atributo e 510 no total. A lista de Pokémon proibidos depende da configuração do servidor.
 
 
 ### CobbleDollars
@@ -533,7 +533,7 @@ A Tornozeleira do Poder corresponde à Velocidade e dá 8 EVs extras de Velocida
 #### 7. Como obter
 Depois de conseguir a segunda insígnia e avançar na história do Professor, você recebe os seis Power Items de uma vez.
 
-Antes de dar o item ao Pokémon, decida como quer treiná-lo, para não espalhar EVs valiosos em stats de que ele não precisa.
+Antes de dar o item ao Pokémon, decida como quer treiná-lo, para não espalhar EVs valiosos em atributos de que ele não precisa.
 
 
 ### Hidden Machines
@@ -1023,7 +1023,7 @@ Shadowium-Z, Cristalium-Z e Tyranitarium-Z Sombrio são Cristais Z usados nos Z-
 #### 3. Formas com item segurado
 O Engrenagem do Tempo faz parte da mecânica de formas com item segurado. Quando equipado, muda a aparência do Pokémon compatível que cumprir as condições. Confira os Pokémon compatíveis na descrição do item e no resumo do Pokémon.
 
-<!-- group: pokemon_growth_training | Stats e treinamento -->
+<!-- group: pokemon_growth_training | Atributos e treinamento -->
 
 ### Tamanhos dos Pokémon
 <!-- guide: pokemon_sizes | cobblemonsizevariation:normal_essence -->
@@ -1483,7 +1483,7 @@ Quase todos os Pokémon têm um Tipo Tera e podem usá-lo. Ogerpon muda de tipo 
 
 #### 1. Formas com item segurado
 [Primal Reversion]
-Groudon segurando o Orbe Vermelho vira Primal Groudon, e Kyogre segurando o Orbe Azul vira Primal Kyogre. A Primal Reversion muda a aparência, os stats e o desempenho em batalha. Sem a orbe, a condição deixa de valer.
+Groudon segurando o Orbe Vermelho vira Primal Groudon, e Kyogre segurando o Orbe Azul vira Primal Kyogre. A Primal Reversion muda a aparência, os atributos e o desempenho em batalha. Sem a orbe, a condição deixa de valer.
 
 [Forma Origin]
 Dialga segurando o Cristal Adamante, Palkia segurando o Globo Lustroso e Giratina segurando o Núcleo Gríseo assumem a forma Origin. Não confunda esses itens com os antigos Adamant Orb, Lustrous Orb e Orbe Gríseo.
@@ -1501,7 +1501,7 @@ Quando Silvally segura uma Memory, o Sistema Alfa muda o tipo dele para o tipo c
 Zacian segurando a Espada Enferrujada vira Crowned Sword e passa a ser do tipo Fada/Aço. Zamazenta segurando o Escudo Enferrujado vira Crowned Shield e passa a ser do tipo Lutador/Aço. Esses dois Pokémon não podem usar o Dynamax comum.
 
 [Eternamax]
-Dê o Núcleo Estelar a Eternatus para transformá-lo na forma Eternamax, com tamanho e stats muito diferentes. Isso não é o Dynamax comum, e Eternatus também não pode usar o botão de Dynamax comum.
+Dê o Núcleo Estelar a Eternatus para transformá-lo na forma Eternamax, com tamanho e atributos muito diferentes. Isso não é o Dynamax comum, e Eternatus também não pode usar o botão de Dynamax comum.
 
 [Máscaras: Ogerpon]
 Ogerpon segurando a Máscara do Poço, a Máscara da Fornalha ou a Máscara do Alicerce muda para a forma ligada a Water, Fire ou Rock, respectivamente. Sem essas máscaras, fica na forma Teal Mask. Ao Terastalizar, ativa um Incorporar Aspecto diferente conforme a máscara.
@@ -1535,13 +1535,13 @@ Sob sol forte, Cherrim desabrocha da forma Overcast para a forma Sunshine e fort
 Arceus segurando a Placa da Lenda escolhe o tipo mais vantajoso contra o adversário ao usar Judgment. As mudanças fixas com as Plates comuns estão no guia “Formas com item segurado”.
 
 [Modo Zen: Darmanitan]
-Darmanitan com a habilidade Modo Zen muda de forma quando o PV cai abaixo da metade. O Modo Zen comum e o de Galar têm tipos e stats diferentes. Quando o PV volta a ficar acima dessa marca, ele retorna ao modo padrão.
+Darmanitan com a habilidade Modo Zen muda de forma quando o PV cai abaixo da metade. O Modo Zen comum e o de Galar têm tipos e atributos diferentes. Quando o PV volta a ficar acima dessa marca, ele retorna ao modo padrão.
 
 [Forma Resolute: Keldeo]
 Keldeo assume a forma Resolute depois de aprender Secret Sword. Se esquecer o golpe, volta à forma Ordinary.
 
 [Relic Song: Meloetta]
-Depois de usar Relic Song em batalha, Meloetta alterna entre as formas Aria e Pirouette, mudando de tipo e de stats.
+Depois de usar Relic Song em batalha, Meloetta alterna entre as formas Aria e Pirouette, mudando de tipo e de atributos.
 
 [Forte Vínculo: Greninja]
 Um Greninja que cumpra as condições de Forte Vínculo vira Ash-Greninja ao nocautear um adversário e fica mais forte na batalha. Volta ao normal quando a batalha termina.
@@ -1577,10 +1577,10 @@ Na primeira vez que o bloco de gelo da cabeça de Eiscue bloqueia um ataque fís
 Morpeko alterna entre o padrão Full Belly e o Hangry a cada turno, e o tipo de Aura Wheel muda entre Electric e Dark.
 
 [De Zero a Herói: Palafin]
-Quando sai de campo durante a batalha, Palafin passa da forma Zero para a forma Hero. Ao voltar, usa stats muito mais altos.
+Quando sai de campo durante a batalha, Palafin passa da forma Zero para a forma Hero. Ao voltar, usa atributos muito mais altos.
 
 [Incorporar Aspecto: Ogerpon]
-Ao Terastalizar, Ogerpon entra na forma Terastal da máscara atual e tem o stat correspondente aumentado por Incorporar Aspecto. As máscaras e as formas básicas estão no guia “Formas com item segurado”.
+Ao Terastalizar, Ogerpon entra na forma Terastal da máscara atual e tem o atributo correspondente aumentado por Incorporar Aspecto. As máscaras e as formas básicas estão no guia “Formas com item segurado”.
 
 [Terastal e Stellar: Terapagos]
 Terapagos passa da forma Normal para a forma Terastal ao entrar em batalha. Ao Terastalizar, vira a forma Stellar e fica mais forte. Volta ao normal quando a batalha termina.
@@ -1594,7 +1594,7 @@ Terapagos passa da forma Normal para a forma Terastal ao entrar em batalha. Ao T
 Use a PikaCase em Pikachu para escolher ou alternar entre as roupas disponíveis. As roupas mudam a aparência e o conteúdo exclusivo. Não são uma mecânica especial de batalha.
 
 [Deoxys]
-Clique com o botão direito em Deoxys com o Meteorito de Deoxys para alternar entre as formas Normal, Ataque, Defesa e Velocidade. Cada forma tem uma distribuição de stats diferente.
+Clique com o botão direito em Deoxys com o Meteorito de Deoxys para alternar entre as formas Normal, Ataque, Defesa e Velocidade. Cada forma tem uma distribuição de atributos diferente.
 
 [Rotom]
 O Oven Unit, o Wash Unit, o Fridge Unit, o Fan Unit e o Mow Unit transformam Rotom nas formas Heat, Wash, Frost, Fan e Mow, que aprendem Overheat, Hydro Pump, Blizzard, Air Slash e Leaf Storm, respectivamente. O Catálogo Rotom alterna entre todas as formas.
@@ -1609,7 +1609,7 @@ Use o Espelho Revelador em Tornadus, Thundurus, Landorus ou Enamorus para altern
 O Cubo Zygarde coleta Cells e Cores, e a Unidade de Remontagem gerencia as composições de Zygarde, como 10% e 50%. A forma Complete é temporária e só aparece em batalha com Agrupamento.
 
 [Hoopa Unbound]
-Clique com o botão direito em Hoopa Confined com a Garrafa do Cárcere para mudá-lo para a forma Unbound. Na forma Unbound, o tamanho, o tipo e os stats mudam bastante.
+Clique com o botão direito em Hoopa Confined com a Garrafa do Cárcere para mudá-lo para a forma Unbound. Na forma Unbound, o tamanho, o tipo e os atributos mudam bastante.
 
 [Néctares e Oricorio]
 Os néctares vermelho, amarelo, rosa e roxo mudam Oricorio para os estilos Baile, Pom-Pom, Pa'u e Sensu, respectivamente, mudando também o tipo.

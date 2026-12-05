@@ -1,6 +1,0 @@
-{
- "cobbleeffortvr": {
-  "cobbleeffortvr.cmd.evs": "%s — %s — EVs de %s: %s",
-  "cobbleeffortvr.cmd.evs.cleared": "Todos os EVs zerados (treinador %s, Pokémon %s)"
- }
-}

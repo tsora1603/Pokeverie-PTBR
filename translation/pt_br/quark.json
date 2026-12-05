@@ -4,6 +4,7 @@
   "quark.category.mobs": "Criaturas",
   "quark.category.oddities": "Curiosidades",
   "quark.category.experimental": "Experimental",
+  "_quark.config.tl_note7": "Veja abaixo exemplos (com a chave prefixada por _) para não carregar no jogo: ",
   "_quark.config.automation.feeding_trough.max_animals.name": "Testeroni",
   "quark.camera.filter.sobel": "Sobel",
   "quark.jei.hint.preamble": "[Quark]\n",
@@ -25,6 +26,13 @@
   "quark.misc.open_shulker.invert": "Clique esquerdo para abrir",
   "quark.misc.totem_darksouls": "Você sente um pavor quando um Totem de Retenção anterior se despedaça",
   "item.quark.music_disc_endermosh.desc": "Kain Vinosec - Endermosh",
+  "block.quark.cobbled_deepslate_vertical_slab": "Laje Vertical de Pedregulho de Ardósia",
+  "block.quark.polished_deepslate_vertical_slab": "Laje Vertical de Ardósia Polida",
+  "block.quark.deepslate_brick_vertical_slab": "Laje Vertical de Tijolos de Ardósia",
+  "block.quark.deepslate_tile_vertical_slab": "Laje Vertical de Ladrilhos de Ardósia",
+  "block.quark.deepslate_furnace": "Fornalha de Ardósia",
+  "block.quark.carved_mud_bricks": "Tijolos de Barro Esculpidos",
   "entity.quark.shiba": "Shiba",
+  "advancements.quark.instamine_deepslate.description": "Minere Ardósia instantaneamente usando Eficiência VI e Pressa II",
   "advancements.quark.tatami_gaeshi.title": "TATAMI GAESHI!"
 }

@@ -19,6 +19,7 @@
   "lambdynlights.option.chunk_rebuild_scheduler.tooltip": "Define como o mod reconstrói os chunks.\n• %s (recomendado): os chunks são reconstruídos só quando necessário. Pode causar falhas visuais extremamente raras.\n• %s: os chunks são reconstruídos assim que as luzes dinâmicas são atualizadas. Pode piorar o desempenho.\nAlterações nesta opção só têm efeito depois de salvar e sair.",
   "lambdynlights.option.chunk_rebuild_scheduler.mode.immediate": "Imediata",
   "lambdynlights.option.chunk_rebuild_scheduler.mode.culling": "Otimizada",
+  "lambdynlights.option.debug.light_level_radius": "Raio de Visualização do Nível de Luz Dinâmica",
   "lambdynlights.option.light_sources.glowing_effect": "Efeito Brilho",
   "lambdynlights.option.light_sources.glowing_effect.tooltip": "Ativa a iluminação dinâmica de entidades com o efeito Brilho.",
   "lambdynlights.option.light_sources.sonic_boom": "Estrondo sônico do Warden",

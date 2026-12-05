@@ -1,4 +1,8 @@
 {
+  "key.categories.ezactions": "EZ Actions",
+  "key.ezactions.open": "Abrir menu radial",
+  "key.ezactions.open_editor": "Abrir editor",
+  "key.categories.ezactions.bundles": "EZ Actions: pacotes",
   "ezactions.common.root": "Raiz",
   "ezactions.common.unnamed": "Sem nome",
   "ezactions.common.invalid": "Inválido",

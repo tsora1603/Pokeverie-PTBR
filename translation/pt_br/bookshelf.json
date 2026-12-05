@@ -20,5 +20,8 @@
   "__days": "Nomes dos dias",
   "__moon_phases": "Os nomes das diferentes fases da lua que aparecem no jogo.",
   "__fonts": "Entradas de idioma não oficiais para as fontes de texto vanilla.",
-  "__Tags": "Nomes de tags para visualizadores de receitas"
+  "__Tags": "Nomes de tags para visualizadores de receitas",
+  "table.minecraft.chests.ancient_city.name": "Cidade ancestral",
+  "table.minecraft.chests.ancient_city_ice_box.name": "Caixa de gelo da cidade ancestral",
+  "table.minecraft.chests.end_city_treasure.name": "Tesouro da cidade do End"
 }
