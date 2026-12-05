@@ -9,8 +9,8 @@
   - nomes de **golpes** (moves) — a descrição do golpe é traduzida;
   - nomes de **natures** (a seta de atributos ao lado é traduzida: `Adamant §7(§c↑Atq§9↓At.Esp§7)`);
   - nomes próprios de personagens, de equipes (Equipe **Shadow**) e de mods;
-  - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid;
-  - **Technical Machine (TM)** e **Hidden Machine (HM)**, com as abreviações em inglês (TM Vazia, Estojo de TM, Egg Hidden Machine).
+  - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move;
+  - **Technical Machine (TM)**, **Technical Record (TR)** e **Hidden Machine (HM)**, com as abreviações em inglês (TM Vazia, Estojo de TR, Egg Hidden Machine).
 - **É traduzido:** todo o resto — tipos, habilidades, itens, blocos, status, atributos, interface, configurações, comandos que o jogador vê, diálogos, missões e guias.
 - **Minecraft:** use os nomes do pt_br oficial do jogo (Superfície, O Nether, O End, Ovo gerador de X, Disco musical, Supersalto, Exaustão…).
 - **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), itens (Pokébola, Bola Grande, Doce Raro) e atributos (PV, Ataque, Atq. Esp.).
@@ -32,7 +32,7 @@
 | Hall of Trials | Salão das Provações |
 | Pokémon Center | Centro Pokémon |
 | Nurse Joy | Enfermeira Joy |
-| Day-Care | Creche Pokémon |
+| Day-Care / Hatchery | Creche Pokémon / Berçário (o berçário de ovos selvagens do Pokéverie) |
 | Move Tutor | Tutor de Golpes |
 | move (palavra comum) | golpe |
 | ability (palavra comum) | habilidade |
@@ -63,13 +63,13 @@
 | Team Rocket / Galactic / Aqua / Magma | Equipe Rocket / Galáctica / Aqua / Magma |
 | Boss | Chefe |
 | Rival | Rival |
-| Double Battle | Batalha Dupla |
+| Single / Double / Triple Battle | Batalha Individual / Batalha Dupla / Batalha Tripla |
 | New Game+ | Novo Jogo+ |
 | Free Mode | Modo Livre |
 | Difficulty: Baby / Easy / Normal / Hard / All-Hard | Bebê / Fácil / Normal / Difícil / Tudo Difícil |
 | Waystone | Obelisco (termo do próprio mod) |
 | Warp Stone / Warp Plate / Twinbound Feather | Pedra de Teletransporte / Placa de Teletransporte / Pena Gêmea |
-| Mega Evolution / Mega Evolve | Megaevolução / megaevoluir |
+| Mega Evolution / Mega Evolve | Megaevolução / megaevoluir ("Permite que Absol megaevolua em Mega Absol") |
 | Ultra Beast / Ultra Space | Ultracriatura / Ultraespaço |
 | HP | PV |
 | Waypoint / deathpoint | waypoint / deathpoint |
@@ -86,6 +86,20 @@
 | Mint | Menta (Menta Adamant, Mentas) |
 | Revive / Max Revive | Reviver / Reviver Máximo |
 | Technical Machine / Hidden Machine (TM / HM) | mantidos em inglês |
+| stats / stat | atributos / atributo (Atributos base, "os atributos não podem ser reduzidos") |
+| Sp. Atk / Sp. Def | Atq. Esp. / Def. Esp. (sem ponto duplo no fim da frase) |
+| Z-Move / Z-Crystal / Z-Ring / Z-Power Ring | Z-Move / Cristal Z / Pulseira Z / Super Pulseira Z |
+| Raid / Raid Den / Raid Shard | Raid / Toca de Raid / Fragmento de Raid |
+| Tera Type / Tera Shard / Stellar | Tipo Tera / Fragmento Tera / Estelar |
+| Shiny Stone | Pedra Brilhante |
+| Alolan / Galarian / Hisuian / Paldean | Aloliano / Galariano / Hisuiano / Paldeano |
+| Origin Forme | Forma de Origem |
+| Genesect Drives / Ogerpon Masks | Disco Incendiante, Congelante, Hídrico, Elétrico / Máscara da Lareira, da Nascente, do Alicerce |
+| Deepslate | Ardósia (Tijolos de ardósia, Minério de ferro de ardósia) |
+| End City / Ancient City | Cidade do End / Cidade ancestral |
+| Boat with Chest | Bote com baú |
+| Moon phases | Lua cheia, Gibosa minguante, Quarto minguante, Lua minguante, Lua nova, Lua crescente, Quarto crescente, Gibosa crescente |
+| Delete / Reset | Excluir / Redefinir (não "Deletar", "Repor") |
 | Berry | Fruta (Fruta Oran, Frutas Vermelhas…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
 | Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
 | Smartphone / App | Smartphone / App |
@@ -97,3 +111,7 @@ Yoyo (小瑶), Professor P1nero, Prof. Crystal (镜璃), Merlin, Sangbai, Arcadi
 ## Classes de treinadores (RCT)
 
 Definidas em `translation/pt_br/_rct_classes.json`. Classes exclusivamente femininas usam o feminino (Lass → Garota, Picnicker → Piquenique, Beauty → Beldade…). As demais usam o masculino genérico.
+
+## Checagem automática
+
+`python3 tools/ptbr.py validate --strict` aplica as regras de `STYLE_RULES` em `tools/ptbr.py` às nossas traduções: ponto duplo, espaço duplo, palavra repetida, tipos em inglês e termos recusados por este glossário (Comerciante, Hortelã, Baga, Reanimar, Máquina Técnica/Oculta, MT/DT, Mega Evolução, Z-Crystal, Golpe Z, stats, Lv., Invasão, Elite Quatro e formas de Portugal). Ao mudar um termo aqui, atualize também essas regras.

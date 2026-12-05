@@ -1,8 +1,8 @@
 # Pokéverie em Português Brasileiro
 
-Tradução para PT-BR das partes de RPG do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge). Isso cobre diálogos, narração, missões, guias, menus e descrições.
+Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge): diálogos, narração, missões, guias, menus, descrições, telas de configuração dos mods e nomes de itens e blocos.
 
-Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. O resource pack mantém em inglês só os nomes de Pokémon, de golpes (moves) e de natures; o resto fica em português. As regras completas estão em [`translation/GLOSSARY.md`](translation/GLOSSARY.md).
+Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. Ficam em inglês os nomes de Pokémon, de golpes (moves) e de natures, as siglas TM, TR e HM e mecânicas como Dynamax, Shiny, Raid e Z-Move. Também ficam em inglês as configurações de servidor e de geração de mundo e os comandos de administrador. O resto fica em português. As regras completas estão em [`translation/GLOSSARY.md`](translation/GLOSSARY.md).
 
 ## O que vem traduzido
 
@@ -25,7 +25,7 @@ O catálogo em `translation/source/` está coberto. A tradução combina lotes m
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
 4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.8-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
 
-Para atualizar uma instância existente, siga os passos para trocar o complemento, atualizar os packs e configurar o idioma. [Notas da versão 1.0.7](releases/1.0.7.md) e [da 1.0.8](releases/1.0.8.md)
+Para atualizar uma instância existente, siga os passos para trocar o complemento, atualizar os packs e configurar o idioma. [Notas da versão 1.0.7](releases/1.0.7.md) e [da 1.0.8](releases/1.0.8.md); as anteriores estão em [`releases/`](releases/).
 
 Para adicionar o Cobblemon Cafe a uma instância da versão 1.0.0 ou 1.0.1, copie `cobble-caf-forms.dc` da release para `minecraft/config/dlc_manager/required/` com o jogo fechado. O modpack baixa o ZIP oficial para `minecraft/global_packs/both/` na próxima inicialização. Essa pasta fornece os recursos visuais e os dados do pack para os mundos da instância.
 
@@ -79,7 +79,7 @@ O `build` completo e o `export` usam o catálogo e os JARs em `.cache/` para rec
 
 `python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.8-ptbr.zip`. O comando confere a estrutura dos guias com o manuscrito original no Pokéverie Core. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge e compilar o complemento incluído no ZIP.
 
-Uma versão que só altera textos pode ser publicada pelo GitHub Actions, sem baixar os mods. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva as notas em `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Depois abra **Actions → Publicar release → Run workflow** e informe a tag da release anterior. O workflow parte do ZIP de instalação dessa release e troca só o `manifest.json` e o resource pack de tradução. Se `ADDON_VERSION` em `tools/build_launcher_addon.py` subir (por exemplo, quando os guias mudam), também gera o novo complemento com as classes compiladas do anterior; para isso, o código Java não pode ter mudado. `tools/release_zip.py` recusa a montagem se qualquer outro arquivo do ZIP tiver mudado. Nesse caso, gere o ZIP com `export`.
+Uma versão que só altera textos pode ser publicada pelo GitHub Actions, sem baixar os mods. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva as notas em `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Depois abra **Actions → Publicar release → Run workflow** e informe a tag da release anterior. O workflow parte do ZIP de instalação dessa release e troca só o `manifest.json`, o resource pack de tradução e as configs de texto listadas em `translation/configs.json`. Se `ADDON_VERSION` em `tools/build_launcher_addon.py` subir (por exemplo, quando os guias mudam), também gera o novo complemento com as classes compiladas do anterior; para isso, o código Java não pode ter mudado. `tools/release_zip.py` recusa a montagem se qualquer outro arquivo do ZIP tiver mudado. Nesse caso, gere o ZIP com `export`.
 
 Use `validate --strict --complete` para verificar a cobertura antes de exportar. Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivos de tradução. O build grava uma única entrada para essa chave.
 
@@ -87,4 +87,27 @@ Use `validate --strict --complete` para verificar a cobertura antes de exportar.
 python3 tools/gen_rct.py          # regenera os nomes dos treinadores RCT (classes em tools/data/rct_classes.json)
 ```
 
-As traduções ficam em `translation/pt_br/<namespace>.json` (chave → texto em PT-BR). O `apply` e o `validate` conferem se os `%s`, códigos de cor `§`, `{...}` e `\n` foram preservados.
+### Onde fica cada parte
+
+| Arquivo | O que guarda |
+|---|---|
+| `translation/pt_br/<namespace>.json` | Nossas traduções (chave → texto). Prevalecem sobre o pt_br do próprio mod. |
+| `translation/source/<namespace>.json` | Fonte gerada pelo `sources`: `en`, `zh` (quando o texto original é chinês), `mod` (pt_br do mod) e `keep` (fica em inglês). Não edite à mão. |
+| `translation/scope.json` | Escopo: `skip_namespaces` (mods ignorados), `global_exclude` e `namespaces.<ns>.exclude` (chaves fora do escopo), `namespaces.<ns>.allow` (chaves que entram mesmo batendo numa exclusão) e `keep_english` (chaves que ficam em inglês, como nomes de golpes). |
+| `translation/GLOSSARY.md` | Termos e regras de estilo. |
+| `translation/embedded/gameplay_guides.md` | Os 114 guias do Diário de Missões, empacotados no complemento. A estrutura de títulos precisa seguir o manuscrito do Core; o `export` e o workflow de release conferem isso. Ao mudar os guias, suba `ADDON_VERSION` em `tools/build_launcher_addon.py` e `version` em `launcher-addon/resources/META-INF/neoforge.mods.toml`. |
+| `translation/configs.json` | Textos de arquivos de config (Torre de Batalha, lojas do minigame), aplicados por `python3 tools/apply_configs.py` em `overrides/config/`. |
+| `translation/resources/` | Arquivos copiados como estão para o resource pack (livros do Patchouli, guias do Charta, créditos). |
+| `translation/PACK_README.txt` | O `LEIA-ME.txt` que vai dentro do resource pack. |
+
+O `apply` e o `validate` conferem se os `%s`, códigos de cor `§`, `{...}` e `\n` foram preservados. O `validate` também aplica as regras de estilo do glossário (ponto duplo, palavra repetida, tipos em inglês, termos recusados); com `--strict`, qualquer alerta faz o comando falhar.
+
+Para corrigir textos pontuais, escreva um JSON `{"<namespace>": {"<chave>": "<texto>"}}` e aplique com `python3 tools/apply_fixes.py arquivo.json`. A chave pode ser de um texto que hoje vem do pt_br do mod; ela passa a ser nossa. O arquivo de correções não fica no repositório: depois de aplicado, o texto vive em `translation/pt_br/`.
+
+`python3 tools/zhlookup.py 小瑶` procura um termo chinês nos arquivos zh_cn do catálogo e mostra o equivalente em inglês.
+
+Para testar um ZIP de release sem o GitHub Actions, baixe o ZIP de instalação da release anterior e rode:
+
+```bash
+python3 tools/release_zip.py Pokeverie-PTBR-ANTERIOR-ptbr.zip /tmp/teste.zip /tmp/complemento.jar
+```
