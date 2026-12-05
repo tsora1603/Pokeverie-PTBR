@@ -10,7 +10,7 @@ on:
       base:
         description: Tag da release anterior (fonte do ZIP de instalação e do complemento)
         required: true
-        default: v1.0.5-ptbr
+        default: v1.0.6-ptbr
 
 permissions:
   contents: write

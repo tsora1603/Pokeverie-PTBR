@@ -1,0 +1,1418 @@
+{
+  "item.explorerscompass.explorerscompass": {
+    "en": "Explorer's Compass"
+  },
+  "string.explorerscompass.back": {
+    "en": "Back"
+  },
+  "string.explorerscompass.bookmarks": {
+    "en": "Located"
+  },
+  "string.explorerscompass.clearAll": {
+    "en": "Clear All"
+  },
+  "string.explorerscompass.pointAt": {
+    "en": "Point At"
+  },
+  "string.explorerscompass.remove": {
+    "en": "Remove"
+  },
+  "string.explorerscompass.share": {
+    "en": "Share"
+  },
+  "string.explorerscompass.clearCache": {
+    "en": "Clear Cache"
+  },
+  "string.explorerscompass.stopSearch": {
+    "en": "Stop"
+  },
+  "string.explorerscompass.clearTarget": {
+    "en": "Clear"
+  },
+  "string.explorerscompass.close": {
+    "en": "Close"
+  },
+  "string.explorerscompass.searchForGroup": {
+    "en": "Search for Group"
+  },
+  "string.explorerscompass.searchForNext": {
+    "en": "Search for Next"
+  },
+  "string.explorerscompass.selectStructure": {
+    "en": "Select Structure"
+  },
+  "string.explorerscompass.selectBiome": {
+    "en": "Select Biome"
+  },
+  "string.explorerscompass.teleport": {
+    "en": "Teleport"
+  },
+  "string.explorerscompass.structures": {
+    "en": "Structures"
+  },
+  "string.explorerscompass.biomes": {
+    "en": "Biomes"
+  },
+  "string.explorerscompass.coordinates": {
+    "en": "Coordinates"
+  },
+  "string.explorerscompass.dimension": {
+    "en": "Dimension"
+  },
+  "string.explorerscompass.temperature": {
+    "en": "Temperature"
+  },
+  "string.explorerscompass.precipitation": {
+    "en": "Precipitation"
+  },
+  "string.explorerscompass.precipitation.none": {
+    "en": "None"
+  },
+  "string.explorerscompass.precipitation.rain": {
+    "en": "Rain"
+  },
+  "string.explorerscompass.precipitation.snow": {
+    "en": "Snow"
+  },
+  "string.explorerscompass.distance": {
+    "en": "Distance"
+  },
+  "string.explorerscompass.found": {
+    "en": "Found"
+  },
+  "string.explorerscompass.group": {
+    "en": "Group"
+  },
+  "string.explorerscompass.name": {
+    "en": "Name"
+  },
+  "string.explorerscompass.notFound": {
+    "en": "Not Found"
+  },
+  "string.explorerscompass.previousLocations": {
+    "en": "Previously Found"
+  },
+  "string.explorerscompass.radius": {
+    "en": "Radius"
+  },
+  "string.explorerscompass.samples": {
+    "en": "Samples"
+  },
+  "string.explorerscompass.search": {
+    "en": "Search"
+  },
+  "string.explorerscompass.searching": {
+    "en": "Searching"
+  },
+  "string.explorerscompass.sortBy": {
+    "en": "Sort By"
+  },
+  "string.explorerscompass.source": {
+    "en": "Source"
+  },
+  "string.explorerscompass.targets": {
+    "en": "Targets"
+  },
+  "string.explorerscompass.allDimensions": {
+    "en": "All Dimensions"
+  },
+  "string.explorerscompass.currentDimension": {
+    "en": "Current Dimension"
+  },
+  "string.explorerscompass.inactive": {
+    "en": "Inactive"
+  },
+  "string.explorerscompass.labeledValue": {
+    "en": "%1$s: %2$s"
+  },
+  "string.explorerscompass.copyCoordinates": {
+    "en": "Click to copy the coordinates"
+  },
+  "string.explorerscompass.noBookmarks": {
+    "en": "Nothing located yet"
+  },
+  "string.explorerscompass.sharedLocation": {
+    "en": "%1$s located %2$s at %3$s (%4$s)"
+  },
+  "string.explorerscompass.searchHint": {
+    "en": "Search name or ID"
+  },
+  "string.explorerscompass.searchSyntax.fields": {
+    "en": "Fields: id:, name:, mod: or @, group: or #, dim:"
+  },
+  "string.explorerscompass.searchSyntax.combine": {
+    "en": "Use spaces for AND, - to exclude, and quotes for phrases."
+  },
+  "string.explorerscompass.searchSyntax.example": {
+    "en": "Example: @minecraft dim:overworld -id:ruined"
+  },
+  "string.explorerscompass.wrongDimension": {
+    "en": "The located structure is in a different dimension"
+  },
+  "string.explorerscompass.dimensionUnavailable": {
+    "en": "The dimension the structure was located in is not available"
+  },
+  "string.explorerscompass.teleportOutOfBounds": {
+    "en": "The located position lies outside the world border"
+  },
+  "string.explorerscompass.noSafeLanding": {
+    "en": "No safe place to land there"
+  },
+  "string.explorerscompass.modFilter": {
+    "en": "Mod"
+  },
+  "string.explorerscompass.allMods": {
+    "en": "All Mods"
+  },
+  "string.explorerscompass.filterByMod": {
+    "en": "Filter by Mod"
+  },
+  "string.explorerscompass.multiSelected": {
+    "en": "%s selected"
+  },
+  "string.explorerscompass.noStructuresMatch": {
+    "en": "No structures match the filters"
+  },
+  "string.explorerscompass.noBiomesMatch": {
+    "en": "No biomes match the filters"
+  },
+  "string.explorerscompass.clearFiltersHint": {
+    "en": "Clear a filter to see more"
+  },
+  "string.explorerscompass.listHint": {
+    "en": "↑↓ and Enter to search · right click to star · Ctrl+click for several"
+  },
+  "string.explorerscompass.resetView": {
+    "en": "Reset View"
+  },
+  "string.explorerscompass.autoSpin": {
+    "en": "Auto Spin"
+  },
+  "string.explorerscompass.previewLoading": {
+    "en": "Building the preview…"
+  },
+  "string.explorerscompass.previewUnavailable": {
+    "en": "Nothing to show for this structure"
+  },
+  "string.explorerscompass.previewUnavailableHint": {
+    "en": "It could not be assembled, or the server has previews switched off"
+  },
+  "string.explorerscompass.previewHint": {
+    "en": "Drag to turn · right drag to move · scroll to zoom · Shift+scroll or the slider to cut away · arrows, +/-, PgUp/PgDn · R to reset"
+  },
+  "string.explorerscompass.previewSize": {
+    "en": "Size"
+  },
+  "string.explorerscompass.previewBlocks": {
+    "en": "Blocks"
+  },
+  "string.explorerscompass.previewPieces": {
+    "en": "Pieces"
+  },
+  "string.explorerscompass.previewScale": {
+    "en": "Scale"
+  },
+  "string.explorerscompass.previewCell": {
+    "en": "%s blocks per cell"
+  },
+  "string.explorerscompass.previewComponents": {
+    "en": "Components"
+  },
+  "string.explorerscompass.previewSimplified": {
+    "en": "Simplified"
+  },
+  "string.explorerscompass.previewCutaway": {
+    "en": "Showing %1$s of %2$s layers"
+  },
+  "string.explorerscompass.previewBuilding": {
+    "en": "Building textures… %s%%"
+  },
+  "string.explorerscompass.previewOutlineOnly": {
+    "en": "None of it could be read, so only the shape of its pieces is shown"
+  },
+  "string.explorerscompass.previewPartialOutline": {
+    "en": "%s pieces could only be outlined"
+  },
+  "string.explorerscompass.previewTruncated": {
+    "en": "Too large to show in full"
+  },
+  "string.explorerscompass.layers": {
+    "en": "Layers"
+  },
+  "string.explorerscompass.viewPreset": {
+    "en": "View"
+  },
+  "string.explorerscompass.viewPreset.isometric": {
+    "en": "Corner"
+  },
+  "string.explorerscompass.viewPreset.top": {
+    "en": "Above"
+  },
+  "string.explorerscompass.viewPreset.south": {
+    "en": "South"
+  },
+  "string.explorerscompass.viewPreset.west": {
+    "en": "West"
+  },
+  "string.explorerscompass.viewPreset.north": {
+    "en": "North"
+  },
+  "string.explorerscompass.viewPreset.east": {
+    "en": "East"
+  },
+  "string.explorerscompass.renderMode": {
+    "en": "Draw"
+  },
+  "string.explorerscompass.renderMode.textured": {
+    "en": "Textures"
+  },
+  "string.explorerscompass.renderMode.coloured": {
+    "en": "Colours"
+  },
+  "string.explorerscompass.tooltip.preview": {
+    "en": "Shows what the selected structure looks like."
+  },
+  "string.explorerscompass.tooltip.previewStructuresOnly": {
+    "en": "Structures only, and only once one is selected."
+  },
+  "string.explorerscompass.tooltip.previewMiddleClick": {
+    "en": "Middle clicking a row does the same."
+  },
+  "string.explorerscompass.tooltip.resetView": {
+    "en": "Puts the view back where it opened."
+  },
+  "string.explorerscompass.tooltip.autoSpin": {
+    "en": "Turns the structure slowly on its own."
+  },
+  "string.explorerscompass.tooltip.viewPreset": {
+    "en": "Looks at the structure from the next of a few set angles."
+  },
+  "string.explorerscompass.tooltip.renderMode": {
+    "en": "Draws the structure as its blocks with their textures, or as flat colours."
+  },
+  "string.explorerscompass.tooltip.renderMode.cost": {
+    "en": "Textures take a moment to build on a large structure; colours are instant."
+  },
+  "string.explorerscompass.tooltip.layerSlider": {
+    "en": "Cuts the structure open from the top down, to look inside."
+  },
+  "string.explorerscompass.lootMarkers": {
+    "en": "Chests"
+  },
+  "string.explorerscompass.tooltip.lootMarkers": {
+    "en": "Marks every chest and loot container, even through walls. Point at one to see what it can hold."
+  },
+  "string.explorerscompass.previewLootMarkers": {
+    "en": "Chests"
+  },
+  "string.explorerscompass.noLootTable": {
+    "en": "No loot table"
+  },
+  "string.explorerscompass.lootFixedItems": {
+    "en": "Placed with these items"
+  },
+  "string.explorerscompass.lootUnresolved": {
+    "en": "Its items could not be read"
+  },
+  "string.explorerscompass.lootMoreContainers": {
+    "en": "…and %s more"
+  },
+  "string.explorerscompass.lootMoreItems": {
+    "en": "+%s"
+  },
+  "string.explorerscompass.lootTableCount": {
+    "en": "×%s"
+  },
+  "string.explorerscompass.lootCount": {
+    "en": "×%s"
+  },
+  "string.explorerscompass.lootCountRange": {
+    "en": "×%s–%s"
+  },
+  "string.explorerscompass.lootTooltipEnchanted": {
+    "en": "Comes enchanted"
+  },
+  "string.explorerscompass.lootOverview": {
+    "en": "Loot overview"
+  },
+  "string.explorerscompass.tooltip.lootOverview": {
+    "en": "Lists every loot table in this structure with everything it can hold. Clicking a chest marker on the model opens it too."
+  },
+  "string.explorerscompass.lootOverviewSummary": {
+    "en": "%s containers · %s loot tables"
+  },
+  "string.explorerscompass.lootOverviewSummaryShort": {
+    "en": "%s containers · %s tables"
+  },
+  "string.explorerscompass.lootTier.guaranteed": {
+    "en": "Guaranteed"
+  },
+  "string.explorerscompass.lootTier.common": {
+    "en": "Common"
+  },
+  "string.explorerscompass.lootTier.uncommon": {
+    "en": "Uncommon"
+  },
+  "string.explorerscompass.lootTier.rare": {
+    "en": "Rare"
+  },
+  "string.explorerscompass.lootTierHint.guaranteed": {
+    "en": "In every container"
+  },
+  "string.explorerscompass.lootTierHint.common": {
+    "en": "50%% or more"
+  },
+  "string.explorerscompass.lootTierHint.uncommon": {
+    "en": "10%% to 50%%"
+  },
+  "string.explorerscompass.lootTierHint.rare": {
+    "en": "Under 10%%"
+  },
+  "string.explorerscompass.lootTierScopeStructure": {
+    "en": "whole structure"
+  },
+  "string.explorerscompass.lootTierFilterHint": {
+    "en": "Click to show only this tier, again to show all"
+  },
+  "string.explorerscompass.lootChancePerContainer": {
+    "en": "Per container"
+  },
+  "string.explorerscompass.lootChanceBestContainer": {
+    "en": "Best container"
+  },
+  "string.explorerscompass.lootChanceStructure": {
+    "en": "Whole structure"
+  },
+  "string.explorerscompass.lootStructureContainers": {
+    "en": "%s containers"
+  },
+  "string.explorerscompass.lootPerStack": {
+    "en": "Per stack"
+  },
+  "string.explorerscompass.lootExpectedLabel": {
+    "en": "Expected"
+  },
+  "string.explorerscompass.lootExpectedOf": {
+    "en": "of %s containers"
+  },
+  "string.explorerscompass.lootFoundIn": {
+    "en": "Found in"
+  },
+  "string.explorerscompass.lootShowSources": {
+    "en": "Show sources (%s)"
+  },
+  "string.explorerscompass.lootUnresolvedWarning": {
+    "en": "Loot tables that could not be read: %s; the real chance may be higher"
+  },
+  "string.explorerscompass.lootUnknownItem": {
+    "en": "Unknown item"
+  },
+  "string.explorerscompass.lootViewContainers": {
+    "en": "Containers"
+  },
+  "string.explorerscompass.lootViewItems": {
+    "en": "All items"
+  },
+  "string.explorerscompass.lootViewContainers.tooltip": {
+    "en": "Every loot table in the structure; %% is the chance in one container"
+  },
+  "string.explorerscompass.lootViewItems.tooltip": {
+    "en": "Every item in the structure; %% is the chance to find at least one in the containers of this preview"
+  },
+  "string.explorerscompass.lootMoreFooter": {
+    "en": "%s more · click for all"
+  },
+  "string.explorerscompass.lootTierEmpty": {
+    "en": "Nothing in this tier"
+  },
+  "string.explorerscompass.lootHiddenByFilter": {
+    "en": "%s more in other tiers"
+  },
+  "string.explorerscompass.lootKeyShift": {
+    "en": "Shift"
+  },
+  "string.explorerscompass.lootKeyClick": {
+    "en": "Click"
+  },
+  "string.explorerscompass.lootJumpToSource": {
+    "en": "Jump to the best source"
+  },
+  "loot_table.minecraft.chests.abandoned_mineshaft": {
+    "en": "Abandoned Mineshaft"
+  },
+  "loot_table.minecraft.chests.ancient_city": {
+    "en": "Ancient City"
+  },
+  "loot_table.minecraft.chests.ancient_city_ice_box": {
+    "en": "Ancient City Ice Box"
+  },
+  "loot_table.minecraft.chests.bastion_bridge": {
+    "en": "Bastion Bridge"
+  },
+  "loot_table.minecraft.chests.bastion_hoglin_stable": {
+    "en": "Bastion Hoglin Stable"
+  },
+  "loot_table.minecraft.chests.bastion_other": {
+    "en": "Bastion Remnant"
+  },
+  "loot_table.minecraft.chests.bastion_treasure": {
+    "en": "Bastion Treasure"
+  },
+  "loot_table.minecraft.chests.buried_treasure": {
+    "en": "Buried Treasure"
+  },
+  "loot_table.minecraft.chests.desert_pyramid": {
+    "en": "Desert Pyramid"
+  },
+  "loot_table.minecraft.chests.end_city_treasure": {
+    "en": "End City Treasure"
+  },
+  "loot_table.minecraft.chests.igloo_chest": {
+    "en": "Igloo"
+  },
+  "loot_table.minecraft.chests.jungle_temple": {
+    "en": "Jungle Temple"
+  },
+  "loot_table.minecraft.chests.jungle_temple_dispenser": {
+    "en": "Jungle Temple Dispenser"
+  },
+  "loot_table.minecraft.chests.nether_bridge": {
+    "en": "Nether Fortress"
+  },
+  "loot_table.minecraft.chests.pillager_outpost": {
+    "en": "Pillager Outpost"
+  },
+  "loot_table.minecraft.chests.ruined_portal": {
+    "en": "Ruined Portal"
+  },
+  "loot_table.minecraft.chests.shipwreck_map": {
+    "en": "Shipwreck Map Chest"
+  },
+  "loot_table.minecraft.chests.shipwreck_supply": {
+    "en": "Shipwreck Supplies"
+  },
+  "loot_table.minecraft.chests.shipwreck_treasure": {
+    "en": "Shipwreck Treasure"
+  },
+  "loot_table.minecraft.chests.simple_dungeon": {
+    "en": "Dungeon"
+  },
+  "loot_table.minecraft.chests.stronghold_corridor": {
+    "en": "Stronghold Corridor"
+  },
+  "loot_table.minecraft.chests.stronghold_crossing": {
+    "en": "Stronghold Crossing"
+  },
+  "loot_table.minecraft.chests.stronghold_library": {
+    "en": "Stronghold Library"
+  },
+  "loot_table.minecraft.chests.underwater_ruin_big": {
+    "en": "Large Ocean Ruin"
+  },
+  "loot_table.minecraft.chests.underwater_ruin_small": {
+    "en": "Small Ocean Ruin"
+  },
+  "loot_table.minecraft.chests.woodland_mansion": {
+    "en": "Woodland Mansion"
+  },
+  "loot_table.minecraft.chests.village.village_armorer": {
+    "en": "Village Armorer"
+  },
+  "loot_table.minecraft.chests.village.village_butcher": {
+    "en": "Village Butcher"
+  },
+  "loot_table.minecraft.chests.village.village_cartographer": {
+    "en": "Village Cartographer"
+  },
+  "loot_table.minecraft.chests.village.village_desert_house": {
+    "en": "Desert Village House"
+  },
+  "loot_table.minecraft.chests.village.village_fisher": {
+    "en": "Village Fisherman"
+  },
+  "loot_table.minecraft.chests.village.village_fletcher": {
+    "en": "Village Fletcher"
+  },
+  "loot_table.minecraft.chests.village.village_mason": {
+    "en": "Village Mason"
+  },
+  "loot_table.minecraft.chests.village.village_plains_house": {
+    "en": "Plains Village House"
+  },
+  "loot_table.minecraft.chests.village.village_savanna_house": {
+    "en": "Savanna Village House"
+  },
+  "loot_table.minecraft.chests.village.village_shepherd": {
+    "en": "Village Shepherd"
+  },
+  "loot_table.minecraft.chests.village.village_snowy_house": {
+    "en": "Snowy Village House"
+  },
+  "loot_table.minecraft.chests.village.village_taiga_house": {
+    "en": "Taiga Village House"
+  },
+  "loot_table.minecraft.chests.village.village_tannery": {
+    "en": "Village Tannery"
+  },
+  "loot_table.minecraft.chests.village.village_temple": {
+    "en": "Village Temple"
+  },
+  "loot_table.minecraft.chests.village.village_toolsmith": {
+    "en": "Village Toolsmith"
+  },
+  "loot_table.minecraft.chests.village.village_weaponsmith": {
+    "en": "Village Weaponsmith"
+  },
+  "loot_table.minecraft.chests.trial_chambers.corridor": {
+    "en": "Trial Chambers Corridor"
+  },
+  "loot_table.minecraft.chests.trial_chambers.entrance": {
+    "en": "Trial Chambers Entrance"
+  },
+  "loot_table.minecraft.chests.trial_chambers.intersection": {
+    "en": "Trial Chambers Intersection"
+  },
+  "loot_table.minecraft.chests.trial_chambers.intersection_barrel": {
+    "en": "Trial Chambers Intersection Barrel"
+  },
+  "loot_table.minecraft.chests.trial_chambers.reward": {
+    "en": "Vault Reward"
+  },
+  "loot_table.minecraft.chests.trial_chambers.reward_ominous": {
+    "en": "Ominous Vault Reward"
+  },
+  "loot_table.minecraft.chests.trial_chambers.supply": {
+    "en": "Trial Chambers Supplies"
+  },
+  "loot_table.minecraft.dispensers.trial_chambers.chamber": {
+    "en": "Trial Chambers Chamber Dispenser"
+  },
+  "loot_table.minecraft.dispensers.trial_chambers.corridor": {
+    "en": "Trial Chambers Corridor Dispenser"
+  },
+  "loot_table.minecraft.dispensers.trial_chambers.water": {
+    "en": "Trial Chambers Water Dispenser"
+  },
+  "loot_table.minecraft.pots.trial_chambers.corridor": {
+    "en": "Trial Chambers Corridor Pot"
+  },
+  "string.explorerscompass.waypoints": {
+    "en": "Waypoints"
+  },
+  "string.explorerscompass.noWaypoints": {
+    "en": "No waypoints in this world yet"
+  },
+  "string.explorerscompass.noWaypointsHint": {
+    "en": "Every place the compass locates is recorded here"
+  },
+  "string.explorerscompass.showOnHud": {
+    "en": "Show on HUD"
+  },
+  "string.explorerscompass.hideFromHud": {
+    "en": "Hide from HUD"
+  },
+  "string.explorerscompass.waypointRecorded": {
+    "en": "Recorded"
+  },
+  "string.explorerscompass.waypointOnHud": {
+    "en": "Marked on the direction strip"
+  },
+  "string.explorerscompass.waypointOffHud": {
+    "en": "Not marked on the direction strip"
+  },
+  "string.explorerscompass.xaero": {
+    "en": "Xaero"
+  },
+  "string.explorerscompass.xaero.mirrored": {
+    "en": "in the minimap"
+  },
+  "string.explorerscompass.xaero.missing": {
+    "en": "deleted from the minimap"
+  },
+  "string.explorerscompass.xaero.notMirrored": {
+    "en": "not in the minimap"
+  },
+  "string.explorerscompass.xaero.otherWorld": {
+    "en": "in a minimap world that is not open"
+  },
+  "string.explorerscompass.xaero.imported": {
+    "en": "made in the minimap, and read from there"
+  },
+  "string.explorerscompass.xaero.importedOtherWorld": {
+    "en": "made in a minimap world that is not open"
+  },
+  "string.explorerscompass.xaero.sourceNote": {
+    "en": "· Xaero"
+  },
+  "string.explorerscompass.syncXaero": {
+    "en": "Sync with Xaero"
+  },
+  "string.explorerscompass.tooltip.waypoints": {
+    "en": "Lists the waypoints the compass has recorded in this world."
+  },
+  "string.explorerscompass.tooltip.waypoints.detail": {
+    "en": "Every located place becomes one, is marked on the direction strip, and is mirrored into Xaero's Minimap where that is installed."
+  },
+  "string.explorerscompass.tooltip.pointAtWaypoint": {
+    "en": "Points the held compass at this waypoint."
+  },
+  "string.explorerscompass.tooltip.showOnHud": {
+    "en": "Marks this waypoint on the direction strip, or takes it off."
+  },
+  "string.explorerscompass.tooltip.showOnHud.rightClick": {
+    "en": "Right clicking a row does the same."
+  },
+  "string.explorerscompass.tooltip.removeWaypoint": {
+    "en": "Forgets this waypoint, and takes it out of Xaero's Minimap."
+  },
+  "string.explorerscompass.tooltip.clearAllWaypoints": {
+    "en": "Forgets every waypoint the compass found in this world, in the minimap too. Waypoints made in the minimap stay."
+  },
+  "string.explorerscompass.tooltip.xaeroDisplay": {
+    "en": "Where Xaero's Minimap draws its copies of these waypoints. The direction strip marks them either way."
+  },
+  "string.explorerscompass.tooltip.xaeroDisplay.modes": {
+    "en": "World map only keeps them off the minimap and out of the world; Everywhere lets the minimap draw them like any waypoint; Hidden switches them off in the minimap."
+  },
+  "string.explorerscompass.tooltip.syncXaero": {
+    "en": "Puts every waypoint of this dimension the minimap has no copy of into it, and reads the minimap's own back: what was renamed, recoloured, moved or deleted there, and what was made there."
+  },
+  "string.explorerscompass.tooltip.settings": {
+    "en": "Settings for the compass, the HUD and the waypoints."
+  },
+  "string.explorerscompass.tooltip.settings.detail": {
+    "en": "Also reached from the configure button in the mod list."
+  },
+  "explorerscompass.configuration.title": {
+    "en": "Settings"
+  },
+  "explorerscompass.configuration.tab.client": {
+    "en": "This computer"
+  },
+  "explorerscompass.configuration.tab.client.tooltip": {
+    "en": "How the compass looks and behaves on this computer: the HUD, the direction strip, the waypoints, the screens and the preview."
+  },
+  "explorerscompass.configuration.tab.server": {
+    "en": "Server"
+  },
+  "explorerscompass.configuration.tab.server.tooltip": {
+    "en": "The rules a server goes by: how hard it searches, what players may do, and what is kept off the list."
+  },
+  "explorerscompass.configuration.hint": {
+    "en": "Click a value to change it · ↺ puts the default back · hover a row for what it does"
+  },
+  "explorerscompass.configuration.serverHint.local": {
+    "en": "Applies to the worlds this computer runs, and to everyone on them when one is opened to others."
+  },
+  "explorerscompass.configuration.serverHint.remote": {
+    "en": "This is this computer's copy. The server you are on goes by its own file, which only its owner can change."
+  },
+  "explorerscompass.configuration.resetTab": {
+    "en": "Restore defaults"
+  },
+  "explorerscompass.configuration.resetTab.tooltip": {
+    "en": "Puts every setting shown back to its default."
+  },
+  "explorerscompass.configuration.openFolder": {
+    "en": "Open config folder"
+  },
+  "explorerscompass.configuration.openFolder.tooltip": {
+    "en": "Opens the folder the files live in, for editing them by hand."
+  },
+  "explorerscompass.configuration.back.tooltip": {
+    "en": "Returns to where the settings were opened from. Every change has already been saved."
+  },
+  "explorerscompass.configuration.filterHint": {
+    "en": "Filter settings"
+  },
+  "explorerscompass.configuration.noMatches": {
+    "en": "No settings match"
+  },
+  "explorerscompass.configuration.notLoaded": {
+    "en": "These settings have not been loaded"
+  },
+  "explorerscompass.configuration.on": {
+    "en": "On"
+  },
+  "explorerscompass.configuration.off": {
+    "en": "Off"
+  },
+  "explorerscompass.configuration.edit": {
+    "en": "Edit… (%s)"
+  },
+  "explorerscompass.configuration.entries": {
+    "en": "%s entries"
+  },
+  "explorerscompass.configuration.reset": {
+    "en": "Put the default back: %s"
+  },
+  "explorerscompass.configuration.range": {
+    "en": "Allowed: %1$s to %2$s"
+  },
+  "explorerscompass.configuration.default": {
+    "en": "Default: %s"
+  },
+  "explorerscompass.configuration.restartWorld": {
+    "en": "Takes effect when the world is next opened"
+  },
+  "explorerscompass.configuration.restartGame": {
+    "en": "Takes effect when the game is next started"
+  },
+  "explorerscompass.configuration.invalid": {
+    "en": "Not a value this setting can take; it has not been applied"
+  },
+  "explorerscompass.configuration.list.hint": {
+    "en": "Type an entry and press return to add it. The cross on a row takes it out."
+  },
+  "explorerscompass.configuration.list.empty": {
+    "en": "Nothing listed"
+  },
+  "explorerscompass.configuration.list.add": {
+    "en": "Add"
+  },
+  "explorerscompass.configuration.list.add.tooltip": {
+    "en": "Adds what is typed in the field above the list."
+  },
+  "explorerscompass.configuration.list.remove.tooltip": {
+    "en": "Takes the selected entry out of the list."
+  },
+  "explorerscompass.configuration.list.clear.tooltip": {
+    "en": "Empties the list."
+  },
+  "explorerscompass.configuration.list.back.tooltip": {
+    "en": "Returns to the settings. Every change has already been saved."
+  },
+  "explorerscompass.configuration.list.newEntry": {
+    "en": "New entry, such as minecraft:*village*"
+  },
+  "explorerscompass.configuration.structureBlacklist.hint": {
+    "en": "Structure ids. * matches any run of characters and ? matches one: minecraft:*village* covers every village."
+  },
+  "explorerscompass.configuration.biomeBlacklist.hint": {
+    "en": "Biome ids. * matches any run of characters and ? matches one: minecraft:*ocean* covers every ocean."
+  },
+  "explorerscompass.configuration.group.search": {
+    "en": "Structure search"
+  },
+  "explorerscompass.configuration.group.biomeSearch": {
+    "en": "Biome search"
+  },
+  "explorerscompass.configuration.group.lists": {
+    "en": "What is offered"
+  },
+  "explorerscompass.configuration.group.players": {
+    "en": "What players may do"
+  },
+  "explorerscompass.configuration.group.preview": {
+    "en": "Structure preview"
+  },
+  "explorerscompass.configuration.group.hud": {
+    "en": "HUD panel"
+  },
+  "explorerscompass.configuration.group.directionBar": {
+    "en": "Direction strip"
+  },
+  "explorerscompass.configuration.group.waypoints": {
+    "en": "Waypoints"
+  },
+  "explorerscompass.configuration.group.xaero": {
+    "en": "Xaero's Minimap"
+  },
+  "explorerscompass.configuration.group.screens": {
+    "en": "Screens"
+  },
+  "explorerscompass.configuration.enum.OverlaySide.left": {
+    "en": "Left"
+  },
+  "explorerscompass.configuration.enum.OverlaySide.right": {
+    "en": "Right"
+  },
+  "explorerscompass.configuration.enum.TooltipDetail.none": {
+    "en": "Nothing"
+  },
+  "explorerscompass.configuration.enum.TooltipDetail.compact": {
+    "en": "Compact"
+  },
+  "explorerscompass.configuration.enum.TooltipDetail.full": {
+    "en": "Everything"
+  },
+  "explorerscompass.configuration.enum.XaeroWaypointDisplay.minimap_and_world": {
+    "en": "Everywhere"
+  },
+  "explorerscompass.configuration.enum.XaeroWaypointDisplay.world_map_only": {
+    "en": "World map only"
+  },
+  "explorerscompass.configuration.enum.XaeroWaypointDisplay.hidden": {
+    "en": "Hidden"
+  },
+  "explorerscompass.configuration.enum.WaypointMarkerStyle.bookmark": {
+    "en": "Bookmark"
+  },
+  "explorerscompass.configuration.enum.WaypointMarkerStyle.pin": {
+    "en": "Pin"
+  },
+  "explorerscompass.configuration.enum.WaypointMarkerStyle.flag": {
+    "en": "Flag"
+  },
+  "explorerscompass.configuration.enum.WaypointMarkerStyle.diamond": {
+    "en": "Diamond"
+  },
+  "explorerscompass.configuration.allowTeleport": {
+    "en": "Allow teleporting"
+  },
+  "explorerscompass.configuration.allowTeleport.tooltip": {
+    "en": "Lets players in creative mode, operators and players with cheats travel to the located place."
+  },
+  "explorerscompass.configuration.teleportCooldownMillis": {
+    "en": "Teleport cooldown (ms)"
+  },
+  "explorerscompass.configuration.teleportCooldownMillis.tooltip": {
+    "en": "The least time between two teleports by the same player. Teleporting loads, and usually generates, the destination, so this keeps a modified client from queueing that up. 0 turns the cooldown off."
+  },
+  "explorerscompass.configuration.maxNextSearches": {
+    "en": "Further instances remembered"
+  },
+  "explorerscompass.configuration.maxNextSearches.tooltip": {
+    "en": "How many times a player may search past the located place for the next one before the collected places are forgotten and the search starts over. 0 always locates the nearest one."
+  },
+  "explorerscompass.configuration.displayCoordinates": {
+    "en": "Show coordinates"
+  },
+  "explorerscompass.configuration.displayCoordinates.tooltip": {
+    "en": "Lets players read the exact coordinates and distance of the located place off the HUD, rather than only which way the compass points."
+  },
+  "explorerscompass.configuration.maxRadius": {
+    "en": "Search radius"
+  },
+  "explorerscompass.configuration.maxRadius.tooltip": {
+    "en": "How far out a search looks before giving up. Further finds more distant places at a higher cost."
+  },
+  "explorerscompass.configuration.structureBlacklist": {
+    "en": "Hidden structures"
+  },
+  "explorerscompass.configuration.structureBlacklist.tooltip": {
+    "en": "Structures the compass neither lists nor searches for. * and ? work as wildcards."
+  },
+  "explorerscompass.configuration.biomeBlacklist": {
+    "en": "Hidden biomes"
+  },
+  "explorerscompass.configuration.biomeBlacklist.tooltip": {
+    "en": "Biomes the compass neither lists nor searches for. * and ? work as wildcards."
+  },
+  "explorerscompass.configuration.hideStructuresThatCannotGenerate": {
+    "en": "Hide structures this world cannot generate"
+  },
+  "explorerscompass.configuration.hideStructuresThatCannotGenerate.tooltip": {
+    "en": "Leaves out the structures no dimension of this world could ever place, rather than offering them and having every search for one come back empty."
+  },
+  "explorerscompass.configuration.maxSamples": {
+    "en": "Structure samples"
+  },
+  "explorerscompass.configuration.maxSamples.tooltip": {
+    "en": "How many locations a structure search may look at before giving up."
+  },
+  "explorerscompass.configuration.maxBiomeSamples": {
+    "en": "Biome samples"
+  },
+  "explorerscompass.configuration.maxBiomeSamples.tooltip": {
+    "en": "How many locations a biome search may look at before giving up. A biome can lie anywhere, so this is far more than a structure search needs, and each sample is far cheaper."
+  },
+  "explorerscompass.configuration.biomeSampleSpacing": {
+    "en": "Biome sample spacing"
+  },
+  "explorerscompass.configuration.biomeSampleSpacing.tooltip": {
+    "en": "How many blocks apart the locations a biome search looks at are. Closer is less likely to step over a small biome; further covers the same ground in fewer samples."
+  },
+  "explorerscompass.configuration.biomeVerticalSampleSpacing": {
+    "en": "Biome height spacing"
+  },
+  "explorerscompass.configuration.biomeVerticalSampleSpacing.tooltip": {
+    "en": "How many blocks apart the heights a biome search looks at are, which is what finds the biomes that fill the caves from the surface. 0 looks only at the height the search started at."
+  },
+  "explorerscompass.configuration.biomeDepthSampleInterval": {
+    "en": "Biome depth interval"
+  },
+  "explorerscompass.configuration.biomeDepthSampleInterval.tooltip": {
+    "en": "Away from the starting height only every so many locations are looked at, since a cave biome covers far more ground than the spacing. 1 looks at every height everywhere."
+  },
+  "explorerscompass.configuration.asyncBiomeSearch": {
+    "en": "Biome searches off the main thread"
+  },
+  "explorerscompass.configuration.asyncBiomeSearch.tooltip": {
+    "en": "Runs biome searches on threads of their own, which finishes them several times sooner and costs the server nothing. Turn off if a biome mod turns out not to be safe to sample from another thread."
+  },
+  "explorerscompass.configuration.asyncStructureSearch": {
+    "en": "Structure searches off the main thread"
+  },
+  "explorerscompass.configuration.asyncStructureSearch.tooltip": {
+    "en": "Works out where a structure would generate the way world generation does, on threads of their own, instead of asking chunk storage about every location. Turn off if a structure mod turns out not to be safe to generate from another thread."
+  },
+  "explorerscompass.configuration.maxSearchTimePerTick": {
+    "en": "Search time per tick (ms)"
+  },
+  "explorerscompass.configuration.maxSearchTimePerTick.tooltip": {
+    "en": "How much of each server tick searching on the main thread may take, shared by every search running. Lower keeps the game responsive; higher finishes sooner."
+  },
+  "explorerscompass.configuration.searchRequestCooldownMillis": {
+    "en": "Search cooldown (ms)"
+  },
+  "explorerscompass.configuration.searchRequestCooldownMillis.tooltip": {
+    "en": "The least time between two searches by the same player. 0 turns the cooldown off."
+  },
+  "explorerscompass.configuration.maxBookmarks": {
+    "en": "Located places remembered"
+  },
+  "explorerscompass.configuration.maxBookmarks.tooltip": {
+    "en": "How many located places a compass remembers on itself, oldest forgotten first. 0 remembers none."
+  },
+  "explorerscompass.configuration.allowSharing": {
+    "en": "Allow sharing"
+  },
+  "explorerscompass.configuration.allowSharing.tooltip": {
+    "en": "Lets players announce a located place to everyone on the server."
+  },
+  "explorerscompass.configuration.shareCooldownMillis": {
+    "en": "Share cooldown (ms)"
+  },
+  "explorerscompass.configuration.shareCooldownMillis.tooltip": {
+    "en": "The least time between two announcements by the same player, so that sharing cannot flood the chat. 0 turns the cooldown off."
+  },
+  "explorerscompass.configuration.allowStructurePreview": {
+    "en": "Allow structure previews"
+  },
+  "explorerscompass.configuration.allowStructurePreview.tooltip": {
+    "en": "Lets players see what a structure looks like before searching for one. The server assembles it the way world generation would, off the main thread, and keeps the most recent ones."
+  },
+  "explorerscompass.configuration.structurePreviewResolution": {
+    "en": "Preview grid size"
+  },
+  "explorerscompass.configuration.structurePreviewResolution.tooltip": {
+    "en": "How many cells across a preview may be. The default is large enough that no structure has to be shrunk to fit it."
+  },
+  "explorerscompass.configuration.structurePreviewMaxBlocks": {
+    "en": "Preview cell budget"
+  },
+  "explorerscompass.configuration.structurePreviewMaxBlocks.tooltip": {
+    "en": "How many cells of a preview may be sent. A structure whose surface does not fit is shrunk until it does, and is then no longer one cell to one block."
+  },
+  "explorerscompass.configuration.displayWithChatOpen": {
+    "en": "Show the HUD over chat"
+  },
+  "explorerscompass.configuration.displayWithChatOpen.tooltip": {
+    "en": "Keeps the compass HUD on screen while the chat is open."
+  },
+  "explorerscompass.configuration.tooltipDetail": {
+    "en": "Compass tooltip"
+  },
+  "explorerscompass.configuration.tooltipDetail.tooltip": {
+    "en": "How much the compass says about itself in its own tooltip. Compact keeps it to what it is doing, with the rest a held shift key away."
+  },
+  "explorerscompass.configuration.translateStructureNames": {
+    "en": "Translate structure names"
+  },
+  "explorerscompass.configuration.translateStructureNames.tooltip": {
+    "en": "Uses the translated name of a structure where there is one, before tidying up its id."
+  },
+  "explorerscompass.configuration.translateBiomeNames": {
+    "en": "Translate biome names"
+  },
+  "explorerscompass.configuration.translateBiomeNames.tooltip": {
+    "en": "Uses the translated name of a biome where there is one, before tidying up its id."
+  },
+  "explorerscompass.configuration.createXaeroWaypoints": {
+    "en": "Mirror waypoints into Xaero's Minimap"
+  },
+  "explorerscompass.configuration.createXaeroWaypoints.tooltip": {
+    "en": "Puts a copy of every waypoint the compass records into Xaero's Minimap, and keeps the two in step: a copy renamed, recoloured, moved or deleted there does the same here. Does nothing when that mod is not installed."
+  },
+  "explorerscompass.configuration.importXaeroWaypoints": {
+    "en": "Take in waypoints made in Xaero"
+  },
+  "explorerscompass.configuration.importXaeroWaypoints.tooltip": {
+    "en": "Waypoints the player makes in Xaero's Minimap become waypoints of the compass too: marked on the strip, listed, and pointable at. Death markers and temporary waypoints are left alone."
+  },
+  "explorerscompass.configuration.xaeroWaypointColor": {
+    "en": "Waypoint colour"
+  },
+  "explorerscompass.configuration.xaeroWaypointColor.tooltip": {
+    "en": "The colour new waypoints take on the direction strip and in the minimap, as a number from 0 to 15 in the game's list of text colours. 6 is gold."
+  },
+  "explorerscompass.configuration.xaeroWaypointDisplay": {
+    "en": "Xaero draws waypoints"
+  },
+  "explorerscompass.configuration.xaeroWaypointDisplay.tooltip": {
+    "en": "Where Xaero's Minimap draws its copies. World map only keeps them off the minimap and out of the world, where the direction strip marks them already."
+  },
+  "explorerscompass.configuration.maxWaypointsPerWorld": {
+    "en": "Waypoints kept per world"
+  },
+  "explorerscompass.configuration.maxWaypointsPerWorld.tooltip": {
+    "en": "How many waypoints one world or server keeps before the oldest are forgotten. 0 keeps them all."
+  },
+  "explorerscompass.configuration.directionBarWaypoints": {
+    "en": "Mark waypoints on the strip"
+  },
+  "explorerscompass.configuration.directionBarWaypoints.tooltip": {
+    "en": "Marks the waypoints of this dimension on the direction strip, with the name and distance of the one straight ahead read out under it."
+  },
+  "explorerscompass.configuration.directionBarWaypointLimit": {
+    "en": "Waypoints marked at once"
+  },
+  "explorerscompass.configuration.directionBarWaypointLimit.tooltip": {
+    "en": "How many of the nearest waypoints the strip marks at once."
+  },
+  "explorerscompass.configuration.directionBarWaypointStyle": {
+    "en": "Waypoint mark"
+  },
+  "explorerscompass.configuration.directionBarWaypointStyle.tooltip": {
+    "en": "The shape a waypoint is marked with on the strip and beside its name: a bookmark hanging from the top, a pin or a flag standing on the bottom, or a small diamond."
+  },
+  "explorerscompass.configuration.showOverlayWhileCarried": {
+    "en": "Panel while carried"
+  },
+  "explorerscompass.configuration.showOverlayWhileCarried.tooltip": {
+    "en": "Keeps the HUD panel up while a compass is only carried rather than held."
+  },
+  "explorerscompass.configuration.overlaySide": {
+    "en": "Panel side"
+  },
+  "explorerscompass.configuration.overlaySide.tooltip": {
+    "en": "Which side of the screen the HUD panel is drawn on."
+  },
+  "explorerscompass.configuration.overlayLineOffset": {
+    "en": "Panel offset"
+  },
+  "explorerscompass.configuration.overlayLineOffset.tooltip": {
+    "en": "How many lines down from the top of the screen the HUD panel starts."
+  },
+  "explorerscompass.configuration.overlayBackground": {
+    "en": "Panel background"
+  },
+  "explorerscompass.configuration.overlayBackground.tooltip": {
+    "en": "Draws the HUD on a panel of its own, which keeps it legible against a bright sky. Off leaves plain text."
+  },
+  "explorerscompass.configuration.guiHeaderBackground": {
+    "en": "Fill the header"
+  },
+  "explorerscompass.configuration.guiHeaderBackground.tooltip": {
+    "en": "Fills in the strip along the top of the compass screens. Off leaves it outlined but see-through."
+  },
+  "explorerscompass.configuration.guiSidebarBackground": {
+    "en": "Fill the sidebar"
+  },
+  "explorerscompass.configuration.guiSidebarBackground.tooltip": {
+    "en": "Fills in the column of controls beside the list. Off leaves it outlined but see-through."
+  },
+  "explorerscompass.configuration.guiStatusBarBackground": {
+    "en": "Fill the status bar"
+  },
+  "explorerscompass.configuration.guiStatusBarBackground.tooltip": {
+    "en": "Fills in the bar along the bottom of the structure screen. Off leaves it outlined but see-through."
+  },
+  "explorerscompass.configuration.showDirectionBar": {
+    "en": "Direction strip"
+  },
+  "explorerscompass.configuration.showDirectionBar.tooltip": {
+    "en": "Draws a strip of the horizon across the top of the screen, marking where the located place and the waypoints lie."
+  },
+  "explorerscompass.configuration.showDirectionBarWhileCarried": {
+    "en": "Strip while carried"
+  },
+  "explorerscompass.configuration.showDirectionBarWhileCarried.tooltip": {
+    "en": "Keeps the direction strip up while a compass is only carried rather than held."
+  },
+  "explorerscompass.configuration.directionBarY": {
+    "en": "Strip position"
+  },
+  "explorerscompass.configuration.directionBarY.tooltip": {
+    "en": "How far down from the top of the screen the strip is drawn."
+  },
+  "explorerscompass.configuration.directionBarWidth": {
+    "en": "Strip width"
+  },
+  "explorerscompass.configuration.directionBarWidth.tooltip": {
+    "en": "How wide the strip is. Wider than the screen makes it span the whole screen."
+  },
+  "explorerscompass.configuration.directionBarSpan": {
+    "en": "Strip span (degrees)"
+  },
+  "explorerscompass.configuration.directionBarSpan.tooltip": {
+    "en": "How much of the horizon the strip covers. Less spreads the marks further apart; more keeps more in view at once."
+  },
+  "explorerscompass.configuration.directionBarBackground": {
+    "en": "Strip background"
+  },
+  "explorerscompass.configuration.directionBarBackground.tooltip": {
+    "en": "Draws the strip on a panel of its own. Off leaves only the marks, which carry their own shadows."
+  },
+  "explorerscompass.configuration.structurePreviewAutoSpin": {
+    "en": "Turn previews on their own"
+  },
+  "explorerscompass.configuration.structurePreviewAutoSpin.tooltip": {
+    "en": "Turns a structure preview slowly by itself. The button on the preview screen switches this too."
+  },
+  "explorerscompass.configuration.structurePreviewLootMarkers": {
+    "en": "Mark chests on previews"
+  },
+  "explorerscompass.configuration.structurePreviewLootMarkers.tooltip": {
+    "en": "Marks chests and other loot containers on a structure preview, even through walls. The button on the preview screen switches this too."
+  },
+  "explorerscompass.configuration.structurePreviewDetailLimit": {
+    "en": "Textured preview limit"
+  },
+  "explorerscompass.configuration.structurePreviewDetailLimit.tooltip": {
+    "en": "Previews with more cells than this open drawn in flat colours rather than textures, which then build in the background. The button on the preview screen switches either way."
+  },
+  "string.explorerscompass.direction.north": {
+    "en": "N"
+  },
+  "string.explorerscompass.direction.northeast": {
+    "en": "NE"
+  },
+  "string.explorerscompass.direction.east": {
+    "en": "E"
+  },
+  "string.explorerscompass.direction.southeast": {
+    "en": "SE"
+  },
+  "string.explorerscompass.direction.south": {
+    "en": "S"
+  },
+  "string.explorerscompass.direction.southwest": {
+    "en": "SW"
+  },
+  "string.explorerscompass.direction.west": {
+    "en": "W"
+  },
+  "string.explorerscompass.direction.northwest": {
+    "en": "NW"
+  },
+  "string.explorerscompass.tooltip.searchTarget": {
+    "en": "Switches between searching for structures and searching for biomes. Tab does the same."
+  },
+  "string.explorerscompass.tooltip.search": {
+    "en": "Searches for the nearest instance of the selected structure or biome."
+  },
+  "string.explorerscompass.tooltip.multiSelect": {
+    "en": "Ctrl+click several rows to search for the nearest of them all."
+  },
+  "string.explorerscompass.tooltip.searchForGroup": {
+    "en": "Searches for the nearest member of the same group, whichever of them it turns out to be."
+  },
+  "string.explorerscompass.tooltip.searchForNext": {
+    "en": "Searches past the located place for a further instance of it."
+  },
+  "string.explorerscompass.tooltip.clearCache": {
+    "en": "Forgets the locations already found, so that the search starts over from the closest one."
+  },
+  "string.explorerscompass.tooltip.stopSearch": {
+    "en": "Stops the search and takes whatever the compass is aimed at back off it. Sneaking and right clicking the compass does the same."
+  },
+  "string.explorerscompass.tooltip.sortBy": {
+    "en": "Left click to change the order, right click to reverse it."
+  },
+  "string.explorerscompass.tooltip.dimensionFilter": {
+    "en": "Hides whatever cannot generate in the dimension you are in."
+  },
+  "string.explorerscompass.tooltip.modFilter": {
+    "en": "Lists only what one mod adds. Clicking the badge on a row filters by that mod."
+  },
+  "string.explorerscompass.tooltip.bookmarks": {
+    "en": "The places this compass has located, to point at or travel to again."
+  },
+  "string.explorerscompass.tooltip.share": {
+    "en": "Announces the located place to everyone on the server."
+  },
+  "string.explorerscompass.tooltip.pointAt": {
+    "en": "Points the compass at this location again."
+  },
+  "string.explorerscompass.tooltip.teleport": {
+    "en": "Travels to the located place. Only available where the server allows it."
+  },
+  "string.explorerscompass.tooltip.close": {
+    "en": "Closes this screen. The compass carries on with whatever it is doing."
+  },
+  "string.explorerscompass.tooltip.remove": {
+    "en": "Forgets this location. Searching for it again will find it again."
+  },
+  "string.explorerscompass.tooltip.clearAll": {
+    "en": "Forgets every location this compass has remembered."
+  },
+  "string.explorerscompass.tooltip.clearAll.warning": {
+    "en": "This cannot be undone."
+  },
+  "string.explorerscompass.tooltip.back": {
+    "en": "Returns to the search screen."
+  },
+  "string.explorerscompass.tooltip.cannotGenerateHere": {
+    "en": "Cannot generate in the dimension you are in."
+  },
+  "string.explorerscompass.tooltip.usage.open": {
+    "en": "Right click to choose what to look for."
+  },
+  "string.explorerscompass.tooltip.usage.cancel": {
+    "en": "Sneak and right click to clear the target."
+  },
+  "string.explorerscompass.tooltip.notFoundHint": {
+    "en": "Nothing was within the search radius. Travel further out and search again."
+  },
+  "string.explorerscompass.tooltip.holdShift": {
+    "en": "Hold Shift for more"
+  },
+  "dimension.minecraft.overworld": {
+    "en": "Overworld"
+  },
+  "dimension.minecraft.the_nether": {
+    "en": "The Nether"
+  },
+  "dimension.minecraft.the_end": {
+    "en": "The End"
+  },
+  "biomegroup.minecraft.is_overworld": {
+    "en": "Overworld"
+  },
+  "biomegroup.minecraft.is_nether": {
+    "en": "The Nether"
+  },
+  "biomegroup.minecraft.is_end": {
+    "en": "The End"
+  },
+  "biomegroup.minecraft.is_badlands": {
+    "en": "Badlands"
+  },
+  "biomegroup.minecraft.is_beach": {
+    "en": "Beaches"
+  },
+  "biomegroup.minecraft.is_deep_ocean": {
+    "en": "Deep Oceans"
+  },
+  "biomegroup.minecraft.is_forest": {
+    "en": "Forests"
+  },
+  "biomegroup.minecraft.is_hill": {
+    "en": "Hills"
+  },
+  "biomegroup.minecraft.is_jungle": {
+    "en": "Jungles"
+  },
+  "biomegroup.minecraft.is_mountain": {
+    "en": "Mountains"
+  },
+  "biomegroup.minecraft.is_ocean": {
+    "en": "Oceans"
+  },
+  "biomegroup.minecraft.is_river": {
+    "en": "Rivers"
+  },
+  "biomegroup.minecraft.is_savanna": {
+    "en": "Savannas"
+  },
+  "biomegroup.minecraft.is_taiga": {
+    "en": "Taigas"
+  },
+  "structure.minecraft.ancient_city": {
+    "en": "Ancient City"
+  },
+  "structure.minecraft.bastion_remnant": {
+    "en": "Bastion Remnant"
+  },
+  "structure.minecraft.buried_treasure": {
+    "en": "Buried Treasure"
+  },
+  "structure.minecraft.desert_pyramid": {
+    "en": "Desert Pyramid"
+  },
+  "structure.minecraft.end_city": {
+    "en": "End City"
+  },
+  "structure.minecraft.endcity": {
+    "en": "End City"
+  },
+  "structure.minecraft.fortress": {
+    "en": "Fortress"
+  },
+  "structure.minecraft.igloo": {
+    "en": "Igloo"
+  },
+  "structure.minecraft.jungle_pyramid": {
+    "en": "Jungle Pyramid"
+  },
+  "structure.minecraft.mansion": {
+    "en": "Mansion"
+  },
+  "structure.minecraft.mineshaft": {
+    "en": "Mineshaft"
+  },
+  "structure.minecraft.mineshaft_mesa": {
+    "en": "Mineshaft Mesa"
+  },
+  "structure.minecraft.monument": {
+    "en": "Monument"
+  },
+  "structure.minecraft.nether_fossil": {
+    "en": "Nether Fossil"
+  },
+  "structure.minecraft.ocean_ruin": {
+    "en": "Ocean Ruin"
+  },
+  "structure.minecraft.ocean_ruin_cold": {
+    "en": "Ocean Ruin Cold"
+  },
+  "structure.minecraft.ocean_ruin_warm": {
+    "en": "Ocean Ruin Warm"
+  },
+  "structure.minecraft.pillager_outpost": {
+    "en": "Pillager Outpost"
+  },
+  "structure.minecraft.ruined_portal": {
+    "en": "Ruined Portal"
+  },
+  "structure.minecraft.ruined_portal_desert": {
+    "en": "Ruined Portal Desert"
+  },
+  "structure.minecraft.ruined_portal_jungle": {
+    "en": "Ruined Portal Jungle"
+  },
+  "structure.minecraft.ruined_portal_mountain": {
+    "en": "Ruined Portal Mountain"
+  },
+  "structure.minecraft.ruined_portal_nether": {
+    "en": "Ruined Portal Nether"
+  },
+  "structure.minecraft.ruined_portal_ocean": {
+    "en": "Ruined Portal Ocean"
+  },
+  "structure.minecraft.ruined_portal_swamp": {
+    "en": "Ruined Portal Swamp"
+  },
+  "structure.minecraft.shipwreck": {
+    "en": "Shipwreck"
+  },
+  "structure.minecraft.shipwreck_beached": {
+    "en": "Shipwreck Beached"
+  },
+  "structure.minecraft.stronghold": {
+    "en": "Stronghold"
+  },
+  "structure.minecraft.swamp_hut": {
+    "en": "Swamp Hut"
+  },
+  "structure.minecraft.village": {
+    "en": "Village"
+  },
+  "structure.minecraft.village_desert": {
+    "en": "Village Desert"
+  },
+  "structure.minecraft.village_plains": {
+    "en": "Village Plains"
+  },
+  "structure.minecraft.village_savanna": {
+    "en": "Village Savanna"
+  },
+  "structure.minecraft.village_snowy": {
+    "en": "Village Snowy"
+  },
+  "structure.minecraft.village_taiga": {
+    "en": "Village Taiga"
+  }
+}

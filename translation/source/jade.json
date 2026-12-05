@@ -1,0 +1,1458 @@
+{
+  "modmenu.nameTranslation.jade": {
+    "en": "Jade"
+  },
+  "modmenu.descriptionTranslation.jade": {
+    "en": "Shows information about what you are looking at.",
+    "mod": "Mostra informações sobre o que você está olhando."
+  },
+  "tooltip.jade.crop_growth": {
+    "en": "Growth: %s",
+    "mod": "Crescimento: %s"
+  },
+  "tooltip.jade.crop_mature": {
+    "en": "Mature",
+    "mod": "Madura"
+  },
+  "tooltip.jade.empty": {
+    "en": "Empty",
+    "mod": "Vazia"
+  },
+  "tooltip.jade.delay": {
+    "en": "Delay: %d",
+    "mod": "Atraso: %d"
+  },
+  "tooltip.jade.mode": {
+    "en": "Mode: %s",
+    "mod": "Modo: %s"
+  },
+  "tooltip.jade.mode_comparator": {
+    "en": "Comparator",
+    "mod": "Comparadora"
+  },
+  "tooltip.jade.mode_subtractor": {
+    "en": "Subtractor",
+    "mod": "Subtrutor"
+  },
+  "tooltip.jade.state": {
+    "en": "State: %s",
+    "mod": "Estado: %s"
+  },
+  "tooltip.jade.state_on": {
+    "en": "On"
+  },
+  "tooltip.jade.state_off": {
+    "en": "Off"
+  },
+  "tooltip.jade.power": {
+    "en": "Power: %d",
+    "mod": "Poder: %d"
+  },
+  "jade.input_signal": {
+    "en": "Input: %d",
+    "mod": "Entrada: %d"
+  },
+  "tooltip.jade.villager_profession": {
+    "en": "Profession: %s",
+    "mod": "Profissão: %s"
+  },
+  "gui.jade.by": {
+    "en": "Made with %s by Snownee",
+    "mod": "Feito com %s por Snownee"
+  },
+  "gui.jade.by.hovered": {
+    "en": "Check out all my works!"
+  },
+  "gui.jade.translated_by": {
+    "en": "English Localization by %s",
+    "mod": "placeholder %s"
+  },
+  "gui.jade.translators": {
+    "en": "Bob, Alice, Charlie",
+    "mod": "FITFC"
+  },
+  "gui.jade.configuration": {
+    "en": "Jade Configuration",
+    "mod": "Configuração do Jade"
+  },
+  "gui.jade.configuration.desc1": {
+    "en": "a §fUI enhancement§r mod that",
+    "mod": "Um mod que §fmelhora a interface§r"
+  },
+  "gui.jade.configuration.desc2": {
+    "en": "§fdisplays information§r about what §fyou are looking at§r.",
+    "mod": "§fExibe informações§r sobre o que §fvocê está olhando§r."
+  },
+  "gui.jade.jade_settings": {
+    "en": "Mod Settings",
+    "mod": "Config. do mod"
+  },
+  "gui.jade.plugin_settings": {
+    "en": "Plugin Settings",
+    "mod": "Config. do plug-in"
+  },
+  "gui.jade.save_and_quit": {
+    "en": "Save & Quit",
+    "mod": "Salvar & Sair"
+  },
+  "gui.jade.invalid_value_cant_save": {
+    "en": "Invalid value found. Please correct it before saving."
+  },
+  "gui.jade.forced_plugin_config": {
+    "en": "This option is controlled by the server",
+    "mod": "Esta opção é controlada pelo servidor"
+  },
+  "gui.jade.disabled_by_mods": {
+    "en": "This option is disabled by the following mods:",
+    "mod": "Esta opção é desativada pelos seguintes mods:"
+  },
+  "gui.jade.server_feature": {
+    "en": "This feature requires the server to have Jade installed",
+    "mod": "Este recurso requer que o servidor tenha o Jade instalado"
+  },
+  "gui.jade.search": {
+    "en": "Search",
+    "mod": "Procurar"
+  },
+  "gui.jade.search.hint": {
+    "en": "Search...",
+    "mod": "Procurar..."
+  },
+  "gui.jade.preview": {
+    "en": "Preview",
+    "mod": "Visualização"
+  },
+  "gui.jade.no_results": {
+    "en": "No results :(",
+    "mod": "Sem resultados :("
+  },
+  "key.jade.config": {
+    "en": "Open Config",
+    "mod": "Abrir Configuração"
+  },
+  "key.jade.show_overlay": {
+    "en": "Show Overlay",
+    "mod": "Mostre sobreposição"
+  },
+  "key.jade.toggle_liquid": {
+    "en": "Toggle Fluid",
+    "mod": "Alternar o líquido"
+  },
+  "key.jade.show_details": {
+    "en": "Show Details",
+    "mod": "Mostrar detalhes"
+  },
+  "key.jade.show_details_alternative": {
+    "en": "Show Details (Alternative)",
+    "mod": "Mostrar detalhes (Alternativa)"
+  },
+  "key.jade.show_recipes": {
+    "en": "Show Recipes",
+    "mod": "Mostrar Receitas"
+  },
+  "key.jade.show_uses": {
+    "en": "Show Uses",
+    "mod": "Mostrar usos"
+  },
+  "key.jade.narrate": {
+    "en": "Narrate",
+    "mod": "Narrar"
+  },
+  "narration.jade.health": {
+    "en": "Health: %s",
+    "mod": "Vida: %s"
+  },
+  "narration.jade.armor": {
+    "en": "Armor: %s",
+    "mod": "Armadura: %s"
+  },
+  "narration.jade.bookName": {
+    "en": "Book Name: %s",
+    "mod": "Nome do livro: %s"
+  },
+  "narration.jade.blockpos": {
+    "en": "X%s Y%s Z%s "
+  },
+  "narration.jade.negative": {
+    "en": "negative %s",
+    "mod": "negativa %s"
+  },
+  "narration.jade.distance": {
+    "en": "D%s"
+  },
+  "narration.jade.category": {
+    "en": "%s category",
+    "mod": "%s categoria"
+  },
+  "narration.jade.brewingStand.fuel": {
+    "en": "Fuel: %s"
+  },
+  "narration.jade.clear_content.usage": {
+    "en": "Left click to clear content",
+    "mod": "Clique com o botão esquerdo p/ limpar o conteúdo"
+  },
+  "narration.jade.by": {
+    "en": "Made with Love by Snownee. Press button to check out all my works!"
+  },
+  "narration.jade.adjusting_position": {
+    "en": "Drag to adjust position. Press ESC to exit"
+  },
+  "config.jade.key_name_n_bind_0": {
+    "en": "[%s](currently unbound)"
+  },
+  "config.jade.key_name_n_bind_1": {
+    "en": "[%s](currently %s)"
+  },
+  "config.jade.key_name_n_bind_2": {
+    "en": "[%s](currently %s, %s)"
+  },
+  "config.jade.general": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "config.jade.debug_mode": {
+    "en": "Debug Mode",
+    "mod": "Modo de Depuração"
+  },
+  "config.jade.edit_ignore_list": {
+    "en": "Edit ignore list in Files..."
+  },
+  "config.jade.display_tooltip": {
+    "en": "Enabled",
+    "mod": "Exibir dica de ferramenta"
+  },
+  "config.jade.display_tooltip_desc": {
+    "en": "The global switch to enable or disable the tooltip.",
+    "mod": "Colete dados e renderize a dica de ferramenta"
+  },
+  "config.jade.display_entities": {
+    "en": "Display Entities",
+    "mod": "Exibir Entidades"
+  },
+  "config.jade.display_entities_extra_msg": {
+    "en": "entity",
+    "mod": "entidade"
+  },
+  "config.jade.display_bosses": {
+    "en": "Display Bosses",
+    "mod": "Chefes de Exibição"
+  },
+  "config.jade.display_blocks": {
+    "en": "Display Blocks",
+    "mod": "Exibir Blocos"
+  },
+  "config.jade.display_fluids": {
+    "en": "Display Fluids",
+    "mod": "Exibir Fluidos"
+  },
+  "config.jade.display_fluids_extra_msg": {
+    "en": "liquid,source,only",
+    "mod": "líquido,origem,apenas"
+  },
+  "config.jade.display_fluids_source_only": {
+    "en": "Source Only",
+    "mod": "Somente Origem"
+  },
+  "config.jade.display_fluids_any": {
+    "en": "Any",
+    "mod": "Qualquer"
+  },
+  "config.jade.display_fluids_none": {
+    "en": "None",
+    "mod": "Nenhum"
+  },
+  "config.jade.display_fluids_fallback": {
+    "en": "Fallback"
+  },
+  "config.jade.display_fluids_fallback_desc": {
+    "en": "Only show fluid when there is no other target."
+  },
+  "config.jade.display_mode": {
+    "en": "Display Mode",
+    "mod": "Modo de exibição"
+  },
+  "config.jade.display_mode_desc": {
+    "en": "The behavior of the tooltip in the usual situation and how the ${SHOW_DETAILS} works.",
+    "mod": "O comportamento da dica de ferramenta na situação usual e como a tecla ${SHOW_DETAILS} funciona."
+  },
+  "config.jade.display_mode_extra_msg": {
+    "en": "toggle,hold,lite",
+    "mod": "alternar,segurar,leve"
+  },
+  "config.jade.display_mode_toggle": {
+    "en": "Toggle",
+    "mod": "Alternar"
+  },
+  "config.jade.display_mode_toggle_desc": {
+    "en": "Press ${SHOW_OVERLAY} will toggle it on and off."
+  },
+  "config.jade.display_mode_hold_key": {
+    "en": "Hold",
+    "mod": "Segurar"
+  },
+  "config.jade.display_mode_hold_key_desc": {
+    "en": "${SHOW_OVERLAY} must be held."
+  },
+  "config.jade.display_mode_lite": {
+    "en": "Lite",
+    "mod": "Leve"
+  },
+  "config.jade.display_mode_lite_desc": {
+    "en": "Hold ${SHOW_DETAILS} to show further information.",
+    "mod": "Segure a tecla ${SHOW_DETAILS} p/ mostrar mais informações."
+  },
+  "config.jade.hide_from_debug": {
+    "en": "Hide from Debug Screen",
+    "mod": "Ocultar da tela de depuração"
+  },
+  "config.jade.hide_from_debug_desc": {
+    "en": "Hide the tooltip when displaying the debug screen.",
+    "mod": "Oculte a dica de ferramenta enquanto a tela de depuração é exibida."
+  },
+  "config.jade.hide_from_tab_list": {
+    "en": "Hide from Player List",
+    "mod": "Ocultar da lista de jogadores"
+  },
+  "config.jade.hide_from_tab_list_desc": {
+    "en": "Hide the tooltip when displaying the player list.",
+    "mod": "Oculte a dica de ferramenta enquanto a lista de jogadores é exibida."
+  },
+  "config.jade.hide_from_tab_list_extra_msg": {
+    "en": "tab,playerlist",
+    "mod": "tab,lista de jogadores"
+  },
+  "config.jade.hide_from_guis": {
+    "en": "Hide from GUIs"
+  },
+  "config.jade.hide_from_guis_desc": {
+    "en": "Hide the tooltip on most GUI displays."
+  },
+  "config.jade.boss_bar_overlap": {
+    "en": "Boss Bar Overlap",
+    "mod": "Sobreposição da barra de chefão"
+  },
+  "config.jade.boss_bar_overlap_extra_msg": {
+    "en": "bossbars,hide,push,down"
+  },
+  "config.jade.boss_bar_overlap_no_operation": {
+    "en": "No Operation",
+    "mod": "Nenhuma Operação"
+  },
+  "config.jade.boss_bar_overlap_hide_boss_bar": {
+    "en": "Hide Boss Bar",
+    "mod": "Ocultar Barra do Chefão"
+  },
+  "config.jade.boss_bar_overlap_hide_tooltip": {
+    "en": "Hide Tooltip",
+    "mod": "Ocultar dica de ferramenta"
+  },
+  "config.jade.boss_bar_overlap_push_down": {
+    "en": "Push Down Tooltip",
+    "mod": "Dica de ferramenta de empurrar p/ baixo"
+  },
+  "config.jade.display_item": {
+    "en": "Icon Position",
+    "mod": "Posição do Ícone"
+  },
+  "config.jade.display_item_extra_msg": {
+    "en": "hide,top,centered",
+    "mod": "oculto,superior,centralizado"
+  },
+  "config.jade.display_item_hide": {
+    "en": "Hide",
+    "mod": "Oculto"
+  },
+  "config.jade.display_item_top": {
+    "en": "Top",
+    "mod": "Superior"
+  },
+  "config.jade.display_item_centered": {
+    "en": "Centered",
+    "mod": "Centralizado"
+  },
+  "config.jade.display_item_inline": {
+    "en": "In-line"
+  },
+  "config.jade.tts_mode": {
+    "en": "Text to Speech Mode",
+    "mod": "Texto p/ modo de fala"
+  },
+  "config.jade.tts_mode_extra_msg": {
+    "en": "tts,narration,narrate,press,toggle",
+    "mod": "tts,narração,narrar,pressionar,alternar"
+  },
+  "config.jade.tts_mode_press": {
+    "en": "Press",
+    "mod": "Pressionar"
+  },
+  "config.jade.tts_mode_toggle": {
+    "en": "Toggle",
+    "mod": "Alternar"
+  },
+  "config.jade.perspective_mode": {
+    "en": "Perspective Mode"
+  },
+  "config.jade.perspective_mode_extra_msg": {
+    "en": "view,origin,position"
+  },
+  "config.jade.perspective_mode_camera": {
+    "en": "From Camera"
+  },
+  "config.jade.perspective_mode_camera_desc": {
+    "en": "Better compatibility with other mods that modify the behavior of the camera."
+  },
+  "config.jade.perspective_mode_eye": {
+    "en": "From Eye"
+  },
+  "config.jade.perspective_mode_eye_desc": {
+    "en": "Better accuracy when the player is moving."
+  },
+  "config.jade.reach_distance": {
+    "en": "Extended Reach",
+    "mod": "Alcance Estendido"
+  },
+  "config.jade.reach_distance_desc": {
+    "en": "Increase the distance limit to the target.",
+    "mod": "Aumente o limite de distância p/ o alvo."
+  },
+  "config.jade.item_mod_name": {
+    "en": "Mod Name on Item Tooltip",
+    "mod": "Nome do Mod de Item"
+  },
+  "config.jade.item_mod_name_desc": {
+    "en": "Show which mod is an item from on its tooltip.",
+    "mod": "Mostre de qual mod é um item em sua dica de ferramenta."
+  },
+  "config.jade.item_mod_name_extra_msg": {
+    "en": "modid"
+  },
+  "config.jade.overlay": {
+    "en": "Appearance",
+    "mod": "Aparência"
+  },
+  "config.jade.overlay_pos": {
+    "en": "Overlay Position"
+  },
+  "config.jade.overlay_pos.adjust": {
+    "en": "Adjust..."
+  },
+  "config.jade.overlay_pos.exit": {
+    "en": "Click on the blank to exit"
+  },
+  "config.jade.overlay_pos_extra_msg": {
+    "en": "top,bottom,left,right,center"
+  },
+  "config.jade.overlay_scale": {
+    "en": "Display Scale",
+    "mod": "Escala de Exibição"
+  },
+  "config.jade.overlay_square": {
+    "en": "Square Border",
+    "mod": "Borda Quadrada"
+  },
+  "config.jade.flip_main_hand": {
+    "en": "Flip Position with Main Hand",
+    "mod": "Virar posição com a mão principal"
+  },
+  "config.jade.flip_main_hand_desc": {
+    "en": "Mirror tooltip position when main hand is left.",
+    "mod": "Inverte a posição da dica de ferramenta se a mão principal for deixada"
+  },
+  "config.jade.overlay_alpha": {
+    "en": "Background Opacity",
+    "mod": "Opacidade do Fundo"
+  },
+  "config.jade.overlay_alpha_extra_msg": {
+    "en": "transparent,alpha"
+  },
+  "config.jade.overlay_theme": {
+    "en": "Theme",
+    "mod": "Tema"
+  },
+  "config.jade.animation": {
+    "en": "Overlay Animation",
+    "mod": "Animação de sobreposição"
+  },
+  "config.jade.animation_desc": {
+    "en": "Animate the overlay when it appears and disappears. Morph the box when size changes.",
+    "mod": "Anime a sobreposição quando ela aparecer e desaparecer. Transforme a caixa quando o tamanho mudar."
+  },
+  "config.jade.animation_extra_msg": {
+    "en": "fade",
+    "mod": "Desvanecer"
+  },
+  "config.jade.key_binds": {
+    "en": "Key Binds",
+    "mod": "Teclas de Atalhos"
+  },
+  "config.jade.accessibility": {
+    "en": "Accessibility",
+    "mod": "Acessibilidade"
+  },
+  "config.jade.danger_zone": {
+    "en": "Danger Zone",
+    "mod": "Zona de Perigo"
+  },
+  "config.jade.reset_settings": {
+    "en": "Reset Settings",
+    "mod": "Redefinir configs."
+  },
+  "config.jade.reset_settings.confirm": {
+    "en": "Are you sure you wish to reset settings?",
+    "mod": "Tem certeza de que deseja redefinir as configurações?"
+  },
+  "config.jade.plugin_jade": {
+    "en": "Core Features",
+    "mod": "Funções Básicas"
+  },
+  "jade.customNameEntity": {
+    "en": "%s (%s)"
+  },
+  "jade.typeNameEntity": {
+    "en": "%s (%s)"
+  },
+  "config.jade.plugin_jade.debug": {
+    "en": "Debug"
+  },
+  "config.jade.plugin_jade.registry_name": {
+    "en": "Registry Name",
+    "mod": "Nome do Registro"
+  },
+  "config.jade.plugin_jade.registry_name_extra_msg": {
+    "en": "id,advanced,tooltips",
+    "mod": "id,avançado,dicas de ferramentas"
+  },
+  "config.jade.plugin_jade.registry_name_advanced_tooltips": {
+    "en": "Advanced Tooltips",
+    "mod": "Dicas de ferramentas avançadas"
+  },
+  "config.jade.plugin_jade.registry_name_advanced_tooltips_desc": {
+    "en": "Follow the advanced tooltips option.",
+    "mod": "Siga a opção de dicas de ferramentas avançadas."
+  },
+  "config.jade.plugin_jade.registry_name.special": {
+    "en": "Special IDs"
+  },
+  "config.jade.plugin_jade.registry_name.special_desc": {
+    "en": "Show special IDs like BlockEntity and Fluid."
+  },
+  "config.jade.plugin_jade.registry_name.special.block_entity_type": {
+    "en": "BlockEntity: %s"
+  },
+  "config.jade.plugin_jade.registry_name.special.fluid": {
+    "en": "Fluid: %s"
+  },
+  "config.jade.plugin_jade.registry_name.special.poi": {
+    "en": "POI: %s"
+  },
+  "config.jade.plugin_jade.registry_name.special.painting": {
+    "en": "Painting: %s"
+  },
+  "config.jade.plugin_jade.block_states": {
+    "en": "Block States",
+    "mod": "Estados do Bloco"
+  },
+  "config.jade.plugin_minecraft.block": {
+    "en": "Minecraft - Block"
+  },
+  "config.jade.plugin_minecraft.entity": {
+    "en": "Minecraft - Entity"
+  },
+  "config.jade.plugin_minecraft.entity_health": {
+    "en": "Entity Health",
+    "mod": "Saúde da Entidade"
+  },
+  "config.jade.plugin_minecraft.entity_health.max_for_render": {
+    "en": "Max Health for Render",
+    "mod": "Saúde máx. p/ Renderização"
+  },
+  "config.jade.plugin_minecraft.entity_health.icons_per_line": {
+    "en": "Icons per Line",
+    "mod": "Ícones por Linha"
+  },
+  "config.jade.plugin_minecraft.entity_health.show_fractions": {
+    "en": "Show Fractions",
+    "mod": "Mostrar Frações"
+  },
+  "config.jade.plugin_minecraft.entity_armor": {
+    "en": "Entity Armor",
+    "mod": "Armadura de Entidade"
+  },
+  "config.jade.plugin_minecraft.entity_armor.max_for_render": {
+    "en": "Max Armors for Render",
+    "mod": "Armaduras máx. p/ Renderização"
+  },
+  "config.jade.plugin_jade.item_mod_name": {
+    "en": "Mod Name in Item Tooltip",
+    "mod": "Nome do mod na dica de ferramenta do item"
+  },
+  "config.jade.plugin_jade.mod_name": {
+    "en": "Mod Name",
+    "mod": "Nome do Mod"
+  },
+  "config.jade.plugin_jade.mod_name_extra_msg": {
+    "en": "namespace,modid"
+  },
+  "config.jade.plugin_jade.distance": {
+    "en": "Distance",
+    "mod": "Distância"
+  },
+  "config.jade.plugin_jade.distance_desc": {
+    "en": "Show the distance between the player and the target.",
+    "mod": "Mostrar a distância entre o jogador e o alvo."
+  },
+  "config.jade.plugin_jade.coordinates": {
+    "en": "Coordinates",
+    "mod": "Coordenadas"
+  },
+  "config.jade.plugin_jade.coordinates_desc": {
+    "en": "Show the position of the target.",
+    "mod": "Mostrar a posição do alvo."
+  },
+  "config.jade.plugin_jade.coordinates_extra_msg": {
+    "en": "location",
+    "mod": "localização"
+  },
+  "config.jade.plugin_jade.coordinates.rel": {
+    "en": "Relative Coordinates",
+    "mod": "Coordenadas Relativas"
+  },
+  "config.jade.plugin_jade.coordinates.rel_desc": {
+    "en": "Requires holding Ctrl.",
+    "mod": "Requer segurar Ctrl"
+  },
+  "config.jade.plugin_jade.block_face": {
+    "en": "Block Face",
+    "mod": "Face do Bloco"
+  },
+  "config.jade.plugin_jade.block_face_desc": {
+    "en": "Show the face of the block the player touches.",
+    "mod": "Mostre a face do bloco que o jogador toca."
+  },
+  "config.jade.plugin_jade.block_face_extra_msg": {
+    "en": "direction,side",
+    "mod": "direção,lado"
+  },
+  "entity.minecraft.villager.none": {
+    "en": "Unemployed",
+    "mod": "Desempregado"
+  },
+  "entity.minecraft.villager.nitwit": {
+    "en": "Nitwit",
+    "mod": "Palerma"
+  },
+  "config.jade.plugin_minecraft.horse_stats": {
+    "en": "Horse Stats",
+    "mod": "Estatísticas do Cavalo"
+  },
+  "jade.horseStat.jump": {
+    "en": "Jump height: %s",
+    "mod": "Altura do salto: %s"
+  },
+  "jade.horseStat.speed": {
+    "en": "Speed: %s",
+    "mod": "Velocidade: %s"
+  },
+  "config.jade.plugin_minecraft.potion_effects": {
+    "en": "Entity Effects",
+    "mod": "Efeitos de Entidade"
+  },
+  "config.jade.plugin_minecraft.potion_effects_extra_msg": {
+    "en": "potion,status",
+    "mod": "poção,estado"
+  },
+  "jade.potion": {
+    "en": "%s (%s)"
+  },
+  "config.jade.plugin_minecraft.item_frame": {
+    "en": "Item Frame",
+    "mod": "Moldura"
+  },
+  "config.jade.plugin_minecraft.container_entity": {
+    "en": "Container Entity",
+    "mod": "Entidade de Contêiner"
+  },
+  "jade.llamaStrength": {
+    "en": "Strength: %s",
+    "mod": "Força: %s"
+  },
+  "config.jade.plugin_minecraft.mob_growth": {
+    "en": "Mob Growth",
+    "mod": "Crescimento do Mob"
+  },
+  "jade.mobgrowth.time": {
+    "en": "Growing time: %s",
+    "mod": "Tempo de crescimento: %s"
+  },
+  "config.jade.plugin_minecraft.mob_breeding": {
+    "en": "Mob Breeding",
+    "mod": "Procriação do Mob"
+  },
+  "config.jade.plugin_minecraft.mob_breeding_extra_msg": {
+    "en": "cooldown,cd,allay,duplication",
+    "mod": "tempo de espera,cd,allay,duplicação"
+  },
+  "jade.mobbreeding.time": {
+    "en": "Breeding CD: %s",
+    "mod": "CD de reprodução: %s"
+  },
+  "jade.mobduplication.time": {
+    "en": "Duplication CD: %s",
+    "mod": "CD de duplicação: %s"
+  },
+  "config.jade.plugin_minecraft.brewing_stand": {
+    "en": "Brewing Stand",
+    "mod": "Suporte de Poções"
+  },
+  "config.jade.plugin_minecraft.tnt_stability": {
+    "en": "TNT Stability",
+    "mod": "Estabilidade TNT"
+  },
+  "config.jade.plugin_minecraft.tnt_stability_desc": {
+    "en": "Warn player of special TNT that ignites when hit.",
+    "mod": "Avise o jogador sobre o TNT especial que se inflama quando atingido."
+  },
+  "jade.tnt.unstable": {
+    "en": "Unstable",
+    "mod": "Instável"
+  },
+  "config.jade.plugin_minecraft.beehive": {
+    "en": "Beehive",
+    "mod": "Colméia"
+  },
+  "config.jade.plugin_minecraft.beehive_extra_msg": {
+    "en": "bees,honey",
+    "mod": "abelhas,mel"
+  },
+  "jade.fraction": {
+    "en": "%d / %d"
+  },
+  "jade.beehive.bees": {
+    "en": "Bees: %s",
+    "mod": "Abelhas: %s"
+  },
+  "jade.beehive.honey": {
+    "en": "Honey: %s",
+    "mod": "Mel: %s"
+  },
+  "config.jade.plugin_minecraft.note_block": {
+    "en": "Note Block",
+    "mod": "Bloco Musical"
+  },
+  "config.jade.plugin_minecraft.note_block_desc": {
+    "en": "Show the note and instrument of the note block.",
+    "mod": "Mostre a nota e o instrumento do bloco de notas."
+  },
+  "jade.instrument.bass": {
+    "en": "Bass",
+    "mod": "Baixo"
+  },
+  "jade.instrument.snare": {
+    "en": "Snare Drum",
+    "mod": "Tambor de Caixa"
+  },
+  "jade.instrument.hat": {
+    "en": "Clicks and Sticks",
+    "mod": "Cliques e Varas"
+  },
+  "jade.instrument.basedrum": {
+    "en": "Bass Drum",
+    "mod": "Bumbo"
+  },
+  "jade.instrument.bell": {
+    "en": "Bells",
+    "mod": "Sinos"
+  },
+  "jade.instrument.flute": {
+    "en": "Flute",
+    "mod": "Flauta"
+  },
+  "jade.instrument.chime": {
+    "en": "Chimes",
+    "mod": "Sinos"
+  },
+  "jade.instrument.guitar": {
+    "en": "Guitar",
+    "mod": "Guitarra"
+  },
+  "jade.instrument.xylophone": {
+    "en": "Xylophone",
+    "mod": "Xilofone"
+  },
+  "jade.instrument.iron_xylophone": {
+    "en": "Vibraphone"
+  },
+  "jade.instrument.cow_bell": {
+    "en": "Cow Bell",
+    "mod": "Sino da Vaca"
+  },
+  "jade.instrument.didgeridoo": {
+    "en": "Didgeridoo"
+  },
+  "jade.instrument.bit": {
+    "en": "Square Wave"
+  },
+  "jade.instrument.banjo": {
+    "en": "Banjo"
+  },
+  "jade.instrument.pling": {
+    "en": "Electric Piano",
+    "mod": "Piano Elétrico"
+  },
+  "jade.instrument.harp": {
+    "en": "Harp",
+    "mod": "Harpa"
+  },
+  "jade.instrument.zombie": {
+    "en": "Zombie",
+    "mod": "Zumbi"
+  },
+  "jade.instrument.skeleton": {
+    "en": "Skeleton",
+    "mod": "Esqueleto"
+  },
+  "jade.instrument.creeper": {
+    "en": "Creeper"
+  },
+  "jade.instrument.dragon": {
+    "en": "Dragon",
+    "mod": "Dragão"
+  },
+  "jade.instrument.wither_skeleton": {
+    "en": "Wither Skeleton",
+    "mod": "Esqueleto Wither"
+  },
+  "jade.instrument.piglin": {
+    "en": "Piglin"
+  },
+  "jade.instrument.custom_head": {
+    "en": "Custom Head",
+    "mod": "Cabeça Personalizada"
+  },
+  "config.jade.plugin_minecraft.armor_stand": {
+    "en": "Armor Stand",
+    "mod": "Suporte de Armadura"
+  },
+  "config.jade.plugin_minecraft.painting": {
+    "en": "Painting",
+    "mod": "Quadro"
+  },
+  "config.jade.plugin_minecraft.next_entity_drop": {
+    "en": "Next Entity Drop"
+  },
+  "config.jade.plugin_minecraft.next_entity_drop_desc": {
+    "en": "Show the time until the next entity drop, such as egg or armadillo scute."
+  },
+  "config.jade.plugin_minecraft.next_entity_drop_extra_msg": {
+    "en": "egg,scute"
+  },
+  "jade.nextEgg": {
+    "en": "Next egg: %s",
+    "mod": "Próximo Ovo: %s"
+  },
+  "jade.nextScute": {
+    "en": "Next scute: %s"
+  },
+  "config.jade.plugin_minecraft.breaking_progress": {
+    "en": "Breaking Progress",
+    "mod": "Quebrando o Progresso"
+  },
+  "config.jade.plugin_minecraft.command_block": {
+    "en": "Command Block",
+    "mod": "Bloco de Comando"
+  },
+  "config.jade.plugin_minecraft.harvest_tool": {
+    "en": "Harvest Tool",
+    "mod": "Ferramenta de Colheita"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.new_line": {
+    "en": "Start in New Line",
+    "mod": "Iniciar em Nova Linha"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.effective_tool": {
+    "en": "Effective Tool",
+    "mod": "Ferramenta Efetiva"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.show_unbreakable": {
+    "en": "Show \"Unbreakable\"",
+    "mod": "Mostrar \"Inquebrável\""
+  },
+  "config.jade.plugin_minecraft.harvest_tool.creative": {
+    "en": "Show in Creative Mode"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.creative_desc": {
+    "en": "Show harvest information in creative or spectator mode as well"
+  },
+  "jade.harvest_tool.unbreakable": {
+    "en": "Unbreakable",
+    "mod": "Inquebrável"
+  },
+  "config.jade.plugin_minecraft.enchantment_power": {
+    "en": "Enchantment Power",
+    "mod": "Poder do Encantamento"
+  },
+  "config.jade.plugin_minecraft.enchantment_power_desc": {
+    "en": "Show the enchantment power of the block.",
+    "mod": "Mostre o poder de encantamento do bloco."
+  },
+  "config.jade.plugin_minecraft.total_enchantment_power": {
+    "en": "Total Enchantment Power",
+    "mod": "Poder do Encantamento Total"
+  },
+  "jade.ench_power": {
+    "en": "Ench Power: %s",
+    "mod": "Poder do Encantamento: %s"
+  },
+  "config.jade.plugin_minecraft.player_head": {
+    "en": "Player Head",
+    "mod": "Cabeça do Jogador"
+  },
+  "config.jade.plugin_minecraft.profession": {
+    "en": "Villager Profession",
+    "mod": "Profissão Aldeão"
+  },
+  "config.jade.plugin_minecraft.item_tooltip": {
+    "en": "Item Description",
+    "mod": "Dica de Item"
+  },
+  "config.jade.plugin_minecraft.item_storage": {
+    "en": "Item Storage",
+    "mod": "Armazenamento de Itens"
+  },
+  "config.jade.plugin_minecraft.item_storage_extra_msg": {
+    "en": "inventory,chest",
+    "mod": "inventário,baú"
+  },
+  "config.jade.plugin_minecraft.item_storage.detailed_amount": {
+    "en": "Detailed Amount",
+    "mod": "Valor Detalhado"
+  },
+  "config.jade.plugin_minecraft.item_storage.detailed_amount_desc": {
+    "en": "The amount of items to show when ${SHOW_DETAILS} is pressed.",
+    "mod": "A quantidade de itens a serem exibidos quando a tecla ${SHOW_DETAILS} é pressionada."
+  },
+  "config.jade.plugin_minecraft.item_storage.normal_amount": {
+    "en": "Normal Amount",
+    "mod": "Valor Normal"
+  },
+  "config.jade.plugin_minecraft.item_storage.normal_amount_desc": {
+    "en": "The amount of items to show when ${SHOW_DETAILS} is not pressed.",
+    "mod": "A quantidade de itens a serem exibidos quando a tecla ${SHOW_DETAILS} não é pressionada."
+  },
+  "config.jade.plugin_minecraft.item_storage.show_name_amount": {
+    "en": "Show Name Threshold",
+    "mod": "Mostrar Limite de Nome"
+  },
+  "config.jade.plugin_minecraft.item_storage.show_name_amount_desc": {
+    "en": "The maximum amount of items to show item names instead of just item icons.",
+    "mod": "A quantidade máxima de itens p/ mostrar nomes de itens em vez de apenas ícones de itens."
+  },
+  "config.jade.plugin_minecraft.item_storage.items_per_line": {
+    "en": "Items per Line",
+    "mod": "Itens por Linha"
+  },
+  "jade.locked": {
+    "en": "Inventory is locked",
+    "mod": "O inventário está bloqueado"
+  },
+  "jade.loot_not_generated": {
+    "en": "Loot not generated yet"
+  },
+  "config.jade.plugin_minecraft.energy_storage": {
+    "en": "Energy Storage",
+    "mod": "Armazenamento de Energia"
+  },
+  "config.jade.plugin_minecraft.energy_storage.detailed": {
+    "en": "Detailed-Only",
+    "mod": "Somente Detalhado"
+  },
+  "config.jade.plugin_minecraft.energy_storage.detailed_desc": {
+    "en": "Only show energy info when ${SHOW_DETAILS} is pressed.",
+    "mod": "Mostrar informações de energia apenas quando a tecla ${SHOW_DETAILS} for pressionada."
+  },
+  "config.jade.plugin_minecraft.energy_storage.style": {
+    "en": "Display Style"
+  },
+  "config.jade.plugin_minecraft.energy_storage.style_plain_text": {
+    "en": "Plain Text"
+  },
+  "config.jade.plugin_minecraft.energy_storage.style_icon": {
+    "en": "Icon"
+  },
+  "config.jade.plugin_minecraft.energy_storage.style_progress_bar": {
+    "en": "Progress Bar"
+  },
+  "jade.fe": {
+    "en": "%s / %s"
+  },
+  "jade.energy.text": {
+    "en": "Energy: %s"
+  },
+  "config.jade.plugin_minecraft.fluid_storage": {
+    "en": "Fluid Storage",
+    "mod": "Armazenamento de Fluidos"
+  },
+  "config.jade.plugin_minecraft.fluid_storage_extra_msg": {
+    "en": "tank,liquid",
+    "mod": "tanque,líquido"
+  },
+  "config.jade.plugin_minecraft.fluid_storage.detailed": {
+    "en": "Detailed-Only",
+    "mod": "Somente Detalhado"
+  },
+  "config.jade.plugin_minecraft.fluid_storage.detailed_desc": {
+    "en": "Only show fluid info when ${SHOW_DETAILS} is pressed.",
+    "mod": "Mostrar informações de fluido apenas quando a tecla ${SHOW_DETAILS} for pressionada."
+  },
+  "config.jade.plugin_minecraft.fluid_storage.style": {
+    "en": "Display Style"
+  },
+  "config.jade.plugin_minecraft.fluid_storage.style_plain_text": {
+    "en": "Plain Text"
+  },
+  "config.jade.plugin_minecraft.fluid_storage.style_icon": {
+    "en": "Icon"
+  },
+  "config.jade.plugin_minecraft.fluid_storage.style_progress_bar": {
+    "en": "Progress Bar"
+  },
+  "jade.fluid": {
+    "en": "%s %s"
+  },
+  "jade.fluid.with_capacity": {
+    "en": "%s / %s"
+  },
+  "jade.fluid.empty": {
+    "en": "Empty",
+    "mod": "Vazio"
+  },
+  "jade.fluid.text": {
+    "en": "%s: %s"
+  },
+  "jade.fluid.more_tanks": {
+    "en": "%s more tanks"
+  },
+  "config.jade.plugin_minecraft.lectern": {
+    "en": "Lectern",
+    "mod": "Atril"
+  },
+  "config.jade.plugin_minecraft.animal_owner": {
+    "en": "Animal Owner",
+    "mod": "Dono do Animal"
+  },
+  "config.jade.plugin_minecraft.animal_owner_extra_msg": {
+    "en": "horse,pet",
+    "mod": "cavalo,pet"
+  },
+  "jade.owner": {
+    "en": "Owner: %s",
+    "mod": "Dono: %s"
+  },
+  "jade.seconds": {
+    "en": "{0}s"
+  },
+  "jade.minutes": {
+    "en": "{0}m"
+  },
+  "jade.minutes_seconds": {
+    "en": "{0}m {1}s"
+  },
+  "jade.error": {
+    "en": "<Error occurred, plz report to %s>",
+    "mod": "<Erro do mod %s, informe por favor>"
+  },
+  "jade.blockpos": {
+    "en": "%s %s %s"
+  },
+  "jade.distance1": {
+    "en": " [%s]"
+  },
+  "jade.distance2": {
+    "en": "Distance: %s",
+    "mod": "Distância: %s"
+  },
+  "jade.blockFace": {
+    "en": " (%s)"
+  },
+  "jade.up": {
+    "en": "Up",
+    "mod": "Cima"
+  },
+  "jade.down": {
+    "en": "Down",
+    "mod": "Baixo"
+  },
+  "jade.north": {
+    "en": "North",
+    "mod": "Norte"
+  },
+  "jade.south": {
+    "en": "South",
+    "mod": "Sul"
+  },
+  "jade.east": {
+    "en": "East",
+    "mod": "Leste"
+  },
+  "jade.west": {
+    "en": "West",
+    "mod": "Oeste"
+  },
+  "config.jade.plugin_minecraft.furnace": {
+    "en": "Furnace Contents",
+    "mod": "Conteúdo da Fornalha"
+  },
+  "config.jade.plugin_minecraft.mob_spawner": {
+    "en": "Mob Spawner Type",
+    "mod": "Tipo de Mob Spawner"
+  },
+  "config.jade.plugin_minecraft.crop_progress": {
+    "en": "Crop Progress",
+    "mod": "Progresso da Colheita"
+  },
+  "config.jade.plugin_minecraft.redstone": {
+    "en": "Redstone Info",
+    "mod": "Informação Redstone"
+  },
+  "config.jade.plugin_minecraft.jukebox": {
+    "en": "Jukebox Record",
+    "mod": "Gravação Toca-discos"
+  },
+  "config.jade.plugin_minecraft.villager_profession": {
+    "en": "Villager Profession",
+    "mod": "Profissão Aldeão"
+  },
+  "jade.spawner": {
+    "en": "%s (%s)"
+  },
+  "jade.trial_spawner_cd": {
+    "en": "Cooldown: %s"
+  },
+  "config.jade.plugin_minecraft.chiseled_bookshelf": {
+    "en": "Chiseled Bookshelf",
+    "mod": "Porta-livros"
+  },
+  "config.jade.plugin_minecraft.zombie_villager": {
+    "en": "Zombie Villager Conversion",
+    "mod": "Conversão p/ Aldeão Zumbi"
+  },
+  "jade.zombieConversion.time": {
+    "en": "Conversion time: %s",
+    "mod": "Tempo p/ conversão: %s"
+  },
+  "config.jade.plugin_minecraft.waxed": {
+    "en": "Waxed State"
+  },
+  "config.jade.plugin_minecraft.waxed_desc": {
+    "en": "Show the waxed state of the block, such as waxed sign."
+  },
+  "jade.waxed": {
+    "en": "Waxed %s"
+  },
+  "config.jade.accessibility_plugin": {
+    "en": "Accessibility Plugin"
+  },
+  "config.jade.accessibility_plugin_desc": {
+    "en": "Enable accessibility features for displaying and narrating more details. You can then control more details in the Plugin Settings."
+  },
+  "config.jade.plugin_jade_access": {
+    "en": "Accessibility"
+  },
+  "config.jade.plugin_jade_access.sign": {
+    "en": "Sign Content"
+  },
+  "jade.access.sign.front": {
+    "en": "Front:"
+  },
+  "jade.access.sign.back": {
+    "en": "Back:"
+  },
+  "jade.access.sign.line1": {
+    "en": "First line: %s"
+  },
+  "jade.access.sign.line2": {
+    "en": "Second line: %s"
+  },
+  "jade.access.sign.line3": {
+    "en": "Third line: %s"
+  },
+  "jade.access.sign.line4": {
+    "en": "Fourth line: %s"
+  },
+  "config.jade.plugin_jade_access.block": {
+    "en": "Block Details"
+  },
+  "jade.access.block.door_open": {
+    "en": "%s"
+  },
+  "jade.access.block.door_closed": {
+    "en": "Closed %s"
+  },
+  "jade.access.block.waterlogged": {
+    "en": "Waterlogged %s"
+  },
+  "jade.access.block.lit": {
+    "en": "Lit %s"
+  },
+  "jade.access.block.inverted": {
+    "en": "Inverted %s"
+  },
+  "jade.access.block.eye": {
+    "en": "%s with Eye"
+  },
+  "jade.access.block.ominous": {
+    "en": "Ominous %s"
+  },
+  "jade.access.block.active": {
+    "en": "Active %s"
+  },
+  "jade.access.block.hydrated": {
+    "en": "Hydrated %s"
+  },
+  "jade.access.block.locked": {
+    "en": "Locked %s"
+  },
+  "jade.access.block.extended": {
+    "en": "Extended %s"
+  },
+  "jade.access.block.powered": {
+    "en": "Powered %s"
+  },
+  "jade.access.block.summonable": {
+    "en": "Summonable %s"
+  },
+  "jade.access.block.hatch.1": {
+    "en": "Slightly Cracked %s"
+  },
+  "jade.access.block.hatch.2": {
+    "en": "Cracked %s"
+  },
+  "jade.access.block.amount": {
+    "en": "Amount: %s"
+  },
+  "jade.access.block.level": {
+    "en": "Level: %s"
+  },
+  "jade.access.block.layers": {
+    "en": "Layers: %s"
+  },
+  "jade.access.block.bites": {
+    "en": "Bites: %s"
+  },
+  "jade.access.block.facing": {
+    "en": "Facing: %s"
+  },
+  "jade.access.block.redstone_wire": {
+    "en": "Shape: %s"
+  },
+  "jade.access.block.redstone_wire.dot": {
+    "en": "Shape: Dot"
+  },
+  "config.jade.plugin_jade_access.entity": {
+    "en": "Entity Details"
+  },
+  "jade.access.creeper.powered": {
+    "en": "Charged %s"
+  },
+  "jade.access.zombie_villager.curing": {
+    "en": "Curing %s"
+  },
+  "jade.access.goat.hornless": {
+    "en": "Hornless %s"
+  },
+  "jade.access.wither.powered": {
+    "en": "Powered %s"
+  },
+  "jade.access.entity.sheared": {
+    "en": "Sheared %s"
+  },
+  "jade.access.entity.saddled": {
+    "en": "Saddled %s"
+  },
+  "jade.access.entity.baby": {
+    "en": "Baby %s"
+  },
+  "jade.access.entity.angry": {
+    "en": "Angry %s"
+  },
+  "jade.access.bee.nectar": {
+    "en": "Nectarean %s"
+  },
+  "jade.access.slime.size": {
+    "en": "{1,choice,1#Small|2≤Medium|4≤Large|8≤Huge} {0}"
+  },
+  "jade.access.entity.white": {
+    "en": "White %s"
+  },
+  "jade.access.entity.light_gray": {
+    "en": "Light Gray %s"
+  },
+  "jade.access.entity.gray": {
+    "en": "Gray %s"
+  },
+  "jade.access.entity.black": {
+    "en": "Black %s"
+  },
+  "jade.access.entity.brown": {
+    "en": "Brown %s"
+  },
+  "jade.access.entity.red": {
+    "en": "Red %s"
+  },
+  "jade.access.entity.orange": {
+    "en": "Orange %s"
+  },
+  "jade.access.entity.yellow": {
+    "en": "Yellow %s"
+  },
+  "jade.access.entity.lime": {
+    "en": "Lime %s"
+  },
+  "jade.access.entity.green": {
+    "en": "Green %s"
+  },
+  "jade.access.entity.cyan": {
+    "en": "Cyan %s"
+  },
+  "jade.access.entity.light_blue": {
+    "en": "Light Blue %s"
+  },
+  "jade.access.entity.blue": {
+    "en": "Blue %s"
+  },
+  "jade.access.entity.purple": {
+    "en": "Purple %s"
+  },
+  "jade.access.entity.magenta": {
+    "en": "Magenta %s"
+  },
+  "jade.access.entity.pink": {
+    "en": "Pink %s"
+  },
+  "config.jade.plugin_jade_access.entity_variant": {
+    "en": "Entity Variant"
+  },
+  "jade.access.entity.variant": {
+    "en": "Variant: %s"
+  },
+  "config.jade.plugin_jade_access.held_item": {
+    "en": "Entity Held Item"
+  },
+  "jade.access.entity.pose": {
+    "en": "Pose: %s"
+  },
+  "jade.access.entity.pose.2": {
+    "en": "Sleeping"
+  },
+  "jade.access.entity.pose.3": {
+    "en": "Swimming"
+  },
+  "jade.access.entity.pose.5": {
+    "en": "Crouching"
+  },
+  "jade.access.entity.pose.7": {
+    "en": "Dying"
+  },
+  "jade.access.entity.pose.10": {
+    "en": "Sitting"
+  },
+  "jade.access.entity.pose.1000": {
+    "en": "Playing Dead"
+  },
+  "jade.access.entity.pose.1001": {
+    "en": "Rolling Up"
+  },
+  "jade.access.entity.leashed_to": {
+    "en": "Leashed to: %s"
+  },
+  "jade.access.held_item.main": {
+    "en": "Main Hand: %s"
+  },
+  "jade.access.held_item.off": {
+    "en": "Off Hand: %s"
+  },
+  "toast.jade.toggle_hint.1": {
+    "en": "Jade is now closed",
+    "mod": "Jade agora está fechado"
+  },
+  "toast.jade.toggle_hint.2": {
+    "en": "Press %s again to reopen",
+    "mod": "Pressione %s novamente p/ reabrir"
+  },
+  "toast.jade.tts_hint.1": {
+    "en": "Jade's narrator is now open",
+    "mod": "O narrador do Jade agora está aberto"
+  },
+  "toast.jade.tts_hint.2": {
+    "en": "Press %s again to disable",
+    "mod": "Pressione %s novamente p/ desativar"
+  },
+  "toast.jade.please_wait.1": {
+    "en": "Please wait..."
+  },
+  "toast.jade.please_wait.2": {
+    "en": "This may take a few seconds."
+  },
+  "jade.theme.jade.waila": {
+    "en": "Classic",
+    "mod": "Clássico"
+  },
+  "jade.theme.jade.dark": {
+    "en": "Dark",
+    "mod": "Escuro"
+  },
+  "jade.theme.jade.top": {
+    "en": "One Probe"
+  },
+  "jade.theme.jade.create": {
+    "en": "Create"
+  },
+  "jade.collectingItems": {
+    "en": "Collecting items..."
+  },
+  "config.jade.plugin_jade.block_properties": {
+    "en": "Block Properties"
+  },
+  "jade.block_explosion_resistance": {
+    "en": "Explosion resistance: %s"
+  },
+  "jade.block_destroy_time": {
+    "en": "Destroy time: %s"
+  },
+  "jade.block_jump_factor": {
+    "en": "Jump factor: %s"
+  },
+  "jade.block_speed_factor": {
+    "en": "Speed factor: %s"
+  },
+  "jade.block_ignite_odds": {
+    "en": "Ignite odds: %s"
+  },
+  "jade.block_burn_odds": {
+    "en": "Burn odds: %s"
+  },
+  "jade.ignore_list.comment": {
+    "en": "This is an ignore list for the target of Jade. You can add registry ids to the \"values\" list."
+  },
+  "__comment": {
+    "en": "Only for testing:"
+  },
+  "jade.modName.cpp": {
+    "en": "Crafting++"
+  },
+  "mymod.fuel": {
+    "en": "Fuel: %d ticks",
+    "mod": "Combustível: %d ticks"
+  },
+  "config.jade.plugin_debug.furnace_fuel": {
+    "en": "Test Fuel",
+    "mod": "Combustível de teste"
+  },
+  "config.jade.plugin_debug.furnace_fuel.str_cfg": {
+    "en": "Test Str"
+  },
+  "config.jade.plugin_debug.furnace_fuel.float_cfg": {
+    "en": "Test Float",
+    "mod": "Teste de Flutuação"
+  }
+}

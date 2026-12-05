@@ -5,10 +5,10 @@ requires-mods:
 categories:
   - id: pokeballs
     enabled: true
-    name: "Poké Balls"
+    name: "Pokébolas"
     icon: "cobblemon:poke_ball"
     subcategories:
-      - name: "Balls Comuns"
+      - name: "Bolas Comuns"
         items:
           - type: item
             id: "cobblemon:poke_ball"
@@ -35,7 +35,7 @@ categories:
             price: 25
             rarity: uncommon
 
-      - name: "Balls Especiais"
+      - name: "Bolas Especiais"
         items:
           - type: item
             id: "cobblemon:safari_ball"
@@ -78,7 +78,7 @@ categories:
             price: 40
             rarity: rare
 
-      - name: "Apricorn Balls"
+      - name: "Bolas de Bolota"
         items:
           - type: item
             id: "cobblemon:friend_ball"
@@ -124,7 +124,7 @@ categories:
             price: 40
             rarity: uncommon
 
-      - name: "Balls Lendárias"
+      - name: "Bolas Lendárias"
         items:
           - type: item
             id: "cobblemon:master_ball"
@@ -144,7 +144,7 @@ categories:
     name: "Remédios"
     icon: "cobblemon:potion"
     subcategories:
-      - name: "Potions"
+      - name: "Poções"
         items:
           - type: item
             id: "cobblemon:potion"
@@ -379,7 +379,7 @@ categories:
             price: 300
             rarity: rare
 
-      - name: "Sweets"
+      - name: "Confeitos"
         items:
           - type: item
             id: "cobblemon:berry_sweet"
@@ -541,7 +541,7 @@ categories:
             price: 80
             rarity: uncommon  
 
-      - name: "Exp. Candies"
+      - name: "Doces de Exp."
         items:
           - type: item
             id: "cobblemon:exp_candy_xs"
@@ -621,7 +621,7 @@ categories:
             price: 800
             rarity: ultra-rare
 
-      - name: "Mints"
+      - name: "Hortelãs"
         items:
           - type: item
             id: "cobblemon:adamant_mint"

@@ -1,0 +1,356 @@
+{
+  "xaeroclaims.batch.running": {
+    "en": "Processed %s/%s. Esc stops subsequent batches."
+  },
+  "xaeroclaims.batch.stopped": {
+    "en": "Processed %s/%s. Stopped (an in-flight request may still complete)."
+  },
+  "xaeroclaims.batch.waiting": {
+    "en": "Processed %s/%s. Waiting for acknowledgement."
+  },
+  "xaeroclaims.boolean.false": {
+    "en": "No"
+  },
+  "xaeroclaims.boolean.true": {
+    "en": "Yes"
+  },
+  "xaeroclaims.config.forceLoadOnlyWhileOwnerOnline": {
+    "en": "Force-load only while owner is online"
+  },
+  "xaeroclaims.config.forceLoadOnlyWhileOwnerOnline.tooltip": {
+    "en": "Activate tickets only while the original owner is online. Teammates do not count. Quotas still apply when disabled."
+  },
+  "xaeroclaims.config.maxClaimChunks": {
+    "en": "Claim chunk quota"
+  },
+  "xaeroclaims.config.maxClaimChunks.tooltip": {
+    "en": "Cross-dimension claim quota per original owner UUID. Lowering it retains existing claims."
+  },
+  "xaeroclaims.config.maxForceLoadedChunks": {
+    "en": "Force-load chunk quota"
+  },
+  "xaeroclaims.config.maxForceLoadedChunks.tooltip": {
+    "en": "Cross-dimension force-load quota per original owner UUID. Zero disables addon tickets and retains marks."
+  },
+  "xaeroclaims.configuration.title": {
+    "en": "XaeroClaims server configuration"
+  },
+  "xaeroclaims.error.claimed_by_other": {
+    "en": "This chunk belongs to another player."
+  },
+  "xaeroclaims.error.cross_dimension": {
+    "en": "Cross-dimension requests are disabled."
+  },
+  "xaeroclaims.error.data_unavailable": {
+    "en": "Claim data could not be read. Read-only protection is active; repair the file and restart the server."
+  },
+  "xaeroclaims.error.disconnected": {
+    "en": "Not connected to a world."
+  },
+  "xaeroclaims.error.inflight": {
+    "en": "A modification is already in flight."
+  },
+  "xaeroclaims.error.invalid_viewport": {
+    "en": "Invalid viewport coordinates."
+  },
+  "xaeroclaims.error.map_coordinates": {
+    "en": "Map coordinates are not ready."
+  },
+  "xaeroclaims.error.mouse_coordinates": {
+    "en": "Mouse coordinates are not ready."
+  },
+  "xaeroclaims.error.no_channel": {
+    "en": "The server does not provide the independent chunk channel."
+  },
+  "xaeroclaims.error.panel_hidden": {
+    "en": "The panel is hidden due to insufficient space. Enlarge the window."
+  },
+  "xaeroclaims.error.permission": {
+    "en": "You cannot modify another player's chunk."
+  },
+  "xaeroclaims.error.quota_exceeded": {
+    "en": "The original owner's cross-dimension quota was exceeded: %s claims / %s force-load marks. Creative players with permission level 2 have unlimited claims only."
+  },
+  "xaeroclaims.error.quota_unavailable": {
+    "en": "The cross-dimension quota index is unavailable. Modifications are disabled."
+  },
+  "xaeroclaims.error.rectangle_limit": {
+    "en": "A rectangle can contain at most %s chunks. Select again."
+  },
+  "xaeroclaims.error.reordered": {
+    "en": "Duplicate or out-of-order modifications were rejected."
+  },
+  "xaeroclaims.error.selection_expired": {
+    "en": "The selection is no longer valid. Select again."
+  },
+  "xaeroclaims.error.send_failed": {
+    "en": "Sending failed. See the log."
+  },
+  "xaeroclaims.error.send_unknown": {
+    "en": "Sending failed; the outcome is unknown. Subsequent batches stopped. Query before trying again."
+  },
+  "xaeroclaims.error.spectator": {
+    "en": "Spectators cannot modify claims."
+  },
+  "xaeroclaims.error.timeout": {
+    "en": "Modification timed out; the outcome is unknown. Subsequent batches stopped. Query before trying again."
+  },
+  "xaeroclaims.error.too_fast": {
+    "en": "Please wait before trying again."
+  },
+  "xaeroclaims.error.unclaimed": {
+    "en": "This chunk has not been claimed."
+  },
+  "xaeroclaims.error.unexpected": {
+    "en": "An unexpected error occurred (%s). See the log."
+  },
+  "xaeroclaims.error.view_dimension": {
+    "en": "View your current dimension to use chunk operations."
+  },
+  "xaeroclaims.error.viewport_not_ready": {
+    "en": "The map viewport is not ready."
+  },
+  "xaeroclaims.error.waiting": {
+    "en": "Waiting for the server reply."
+  },
+  "xaeroclaims.error.world_border": {
+    "en": "The entire chunk must be inside the world border."
+  },
+  "xaeroclaims.error.world_chunks": {
+    "en": "The chunk is outside the world limits."
+  },
+  "xaeroclaims.error.world_coordinates": {
+    "en": "Coordinates are outside the world limits."
+  },
+  "xaeroclaims.error.xaero_incompatible": {
+    "en": "The Xaero interface is incompatible. Operations are disabled."
+  },
+  "xaeroclaims.error.zoom_not_ready": {
+    "en": "Map zoom is not ready."
+  },
+  "xaeroclaims.loading.cleared": {
+    "en": "Cleared %s force-load marks and retained claims and owners. Changes are marked for saving; disk persistence has not been verified. Ticket reconciliation complete."
+  },
+  "xaeroclaims.loading.expired": {
+    "en": "The preview expired or its data, configuration or indexes changed. Create another preview."
+  },
+  "xaeroclaims.loading.failed": {
+    "en": "Operation failed: %s. Saving has not been confirmed."
+  },
+  "xaeroclaims.loading.invalid_snapshot": {
+    "en": "Data, configuration or index validation failed. Cleanup is disabled."
+  },
+  "xaeroclaims.loading.invalid_token": {
+    "en": "The token is invalid or belongs to another executor session."
+  },
+  "xaeroclaims.loading.not_ready": {
+    "en": "The server is not ready or configuration changes are pending. Try again later."
+  },
+  "xaeroclaims.loading.partial_failure": {
+    "en": "Cleared %s force-load marks and retained claims and owners; disk persistence has not been verified. Ticket reconciliation failed for %s owners; active tickets may remain. Preview again and retry."
+  },
+  "xaeroclaims.loading.preview": {
+    "en": "Will clear %s force-load marks and reconcile %s addon active tickets. Claims and owners will be retained. Within 60 seconds, run /xc loading clear confirm %s"
+  },
+  "xaeroclaims.loading.status": {
+    "en": "Dimensions=%s, claims=%s, force-load marks=%s, addon active tickets=%s, health/index consistent=%s, claim quota=%s, loading quota=%s, owner-online only=%s. Read-only snapshot; disk persistence has not been verified."
+  },
+  "xaeroclaims.state.claimed_cached": {
+    "en": "Claimed (cached)"
+  },
+  "xaeroclaims.state.loaded_cached": {
+    "en": "Claimed / force-load marked (cached)"
+  },
+  "xaeroclaims.state.not_queried": {
+    "en": "Unknown (not queried yet)"
+  },
+  "xaeroclaims.state.unclaimed_cached": {
+    "en": "Unclaimed (cached)"
+  },
+  "xaeroclaims.status.cancel_summary": {
+    "en": "Processed %s in this batch; unclaimed %s; skipped %s empty chunks."
+  },
+  "xaeroclaims.status.processed": {
+    "en": "Processed %s chunk operations."
+  },
+  "xaeroclaims.status.query_complete": {
+    "en": "Query complete."
+  },
+  "xaeroclaims.team.captain_leave": {
+    "en": "Captains must use /xc team disband instead of leaving."
+  },
+  "xaeroclaims.team.captain_record": {
+    "en": "A captain record still exists. Ask an administrator to check it before creating another team."
+  },
+  "xaeroclaims.team.completed": {
+    "en": "Team operation completed. Vanilla teammates can unclaim, mark or unmark loading; ownership and quotas remain with the original owner."
+  },
+  "xaeroclaims.team.disband_captain_only": {
+    "en": "Only this addon's recorded team captain can disband the team."
+  },
+  "xaeroclaims.team.invalid_name": {
+    "en": "Team names must contain 1–16 Chinese characters, letters, digits or underscores."
+  },
+  "xaeroclaims.team.invalid_target": {
+    "en": "The target must be online, be another player and have no team."
+  },
+  "xaeroclaims.team.invitation": {
+    "en": "%s invited you to %s. Use /xc team accept within 5 minutes. Vanilla teammates can unclaim, mark or unmark loading; ownership and quotas remain with the original owner."
+  },
+  "xaeroclaims.team.invite_captain_only": {
+    "en": "Only this addon's recorded team captain can invite players."
+  },
+  "xaeroclaims.team.invite_invalid": {
+    "en": "The invitation has expired or you already have a team."
+  },
+  "xaeroclaims.team.invite_pending": {
+    "en": "That player already has a pending invitation."
+  },
+  "xaeroclaims.team.leave_first": {
+    "en": "Leave your current team first."
+  },
+  "xaeroclaims.team.name_reserved": {
+    "en": "This team name already exists or is reserved by a safety record."
+  },
+  "xaeroclaims.team.no_team": {
+    "en": "You have not joined a team."
+  },
+  "xaeroclaims.team.players_only": {
+    "en": "Only players can use this command."
+  },
+  "xaeroclaims.team.unknown_operation": {
+    "en": "Unknown team operation."
+  },
+  "xaeroclaims.ui.back": {
+    "en": "Back without changes"
+  },
+  "xaeroclaims.ui.back_description": {
+    "en": "Retain claims without sending a request."
+  },
+  "xaeroclaims.ui.batch_feedback": {
+    "en": "%s / %s"
+  },
+  "xaeroclaims.ui.cancel_title": {
+    "en": "Unclaim %s chunks in %s batches?"
+  },
+  "xaeroclaims.ui.chunk": {
+    "en": "Chunk %s, %s: %s"
+  },
+  "xaeroclaims.ui.claim": {
+    "en": "Claim chunks"
+  },
+  "xaeroclaims.ui.claim_description": {
+    "en": "The server configures each owner's cross-dimension quota. Creative players with permission level 2 have unlimited claims."
+  },
+  "xaeroclaims.ui.clear": {
+    "en": "Clear selection / close"
+  },
+  "xaeroclaims.ui.clear_description": {
+    "en": "Clear the current selection and close the menu."
+  },
+  "xaeroclaims.ui.collapse": {
+    "en": "collapse"
+  },
+  "xaeroclaims.ui.confirm_description": {
+    "en": "Process in batches; skip empty chunks and stop on failure."
+  },
+  "xaeroclaims.ui.confirm_unclaim": {
+    "en": "Confirm unclaim"
+  },
+  "xaeroclaims.ui.drag_help": {
+    "en": "Drag the title / green icon; double-click the icon to collapse"
+  },
+  "xaeroclaims.ui.expand": {
+    "en": "expand"
+  },
+  "xaeroclaims.ui.help": {
+    "en": "Shift + right-click: chunk menu; rectangles can contain up to 16384 chunks"
+  },
+  "xaeroclaims.ui.icon_help": {
+    "en": "Selected %s chunks. Drag the green icon with the left button; double-click to %s and retain the selection."
+  },
+  "xaeroclaims.ui.load": {
+    "en": "Set force-load marks"
+  },
+  "xaeroclaims.ui.load_description": {
+    "en": "Mark chunks for the original owner. Activation depends on the server quota and owner-online policy."
+  },
+  "xaeroclaims.ui.loaded_owner": {
+    "en": "Force-load marked (not live activation status) by %s [%s]"
+  },
+  "xaeroclaims.ui.menu_title": {
+    "en": "Chunk operations | scroll to change pages"
+  },
+  "xaeroclaims.ui.mouse_outside": {
+    "en": "The mouse is outside the coordinate range."
+  },
+  "xaeroclaims.ui.no_team": {
+    "en": "No team"
+  },
+  "xaeroclaims.ui.owner": {
+    "en": "Claimed by %s [%s]"
+  },
+  "xaeroclaims.ui.rectangle": {
+    "en": "Rectangle selection (click two corners)"
+  },
+  "xaeroclaims.ui.rectangle_cancelled": {
+    "en": "Rectangle selection cancelled."
+  },
+  "xaeroclaims.ui.rectangle_description": {
+    "en": "Live boundary preview; up to 16384 chunks."
+  },
+  "xaeroclaims.ui.rectangle_excess": {
+    "en": "%s / rectangle: %s exceeds 16384 and cannot be submitted"
+  },
+  "xaeroclaims.ui.rectangle_size": {
+    "en": "%s / rectangle: %s chunks"
+  },
+  "xaeroclaims.ui.select_corners": {
+    "en": "Left-click two rectangle corners; Esc cancels"
+  },
+  "xaeroclaims.ui.selected": {
+    "en": "Selected %s chunks | Esc clears selection"
+  },
+  "xaeroclaims.ui.selection_cancelled": {
+    "en": "Selection cancelled."
+  },
+  "xaeroclaims.ui.stale": {
+    "en": "%s [stale cache, refreshing]"
+  },
+  "xaeroclaims.ui.stale_legend": {
+    "en": "Gray = stale cache | %s"
+  },
+  "xaeroclaims.ui.title": {
+    "en": "XaeroClaims | Shift + right-click"
+  },
+  "xaeroclaims.ui.too_fast": {
+    "en": "Please wait before trying again."
+  },
+  "xaeroclaims.ui.unavailable": {
+    "en": "Temporarily unavailable: %s"
+  },
+  "xaeroclaims.ui.unclaim": {
+    "en": "Unclaim…"
+  },
+  "xaeroclaims.ui.unclaim_description": {
+    "en": "Vanilla teammates can unclaim. Each batch contains up to 256 chunks."
+  },
+  "xaeroclaims.ui.unclaimed": {
+    "en": "Unclaimed"
+  },
+  "xaeroclaims.ui.unknown": {
+    "en": "Unknown (waiting for query)"
+  },
+  "xaeroclaims.ui.unload": {
+    "en": "Remove force-load marks"
+  },
+  "xaeroclaims.ui.unload_description": {
+    "en": "Retain claims and remove force-load marks and their tickets."
+  },
+  "xaeroclaims.config.panelCollapsed": {
+    "en": "Collapse claims panel by default"
+  },
+  "xaeroclaims.config.panelCollapsed.tooltip": {
+    "en": "Show the green square when enabled. Double-clicking the icon saves the new state for the next launch."
+  }
+}

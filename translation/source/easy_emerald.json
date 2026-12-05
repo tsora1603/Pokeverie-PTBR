@@ -1,0 +1,341 @@
+{
+  "item.easy_emerald.excavator.tip1": {
+    "en": "A 3x3 Shovel"
+  },
+  "item.easy_emerald.hammer.tip1": {
+    "en": "A 3x3 Pickaxe"
+  },
+  "item.easy_emerald.paxel.tip1": {
+    "en": "A Pickaxe, Axe, & Shovel"
+  },
+  "item.easy_emerald.treeaxe.tip1": {
+    "en": "Will attempt to bring down an entire tree"
+  },
+  "item.easy_emerald.bow_template": {
+    "en": "Bow Smithing Template"
+  },
+  "item.easy_emerald.sword_template": {
+    "en": "Sword Smithing Template"
+  },
+  "item.easy_emerald.tool_template": {
+    "en": "Tool Smithing Template"
+  },
+  "item.easy_emerald.emerald_sword": {
+    "en": "Emerald Sword"
+  },
+  "item.easy_emerald.emerald_bow": {
+    "en": "Emerald Bow"
+  },
+  "item.easy_emerald.emerald_pickaxe": {
+    "en": "Emerald Pickaxe"
+  },
+  "item.easy_emerald.emerald_shovel": {
+    "en": "Emerald Shovel"
+  },
+  "item.easy_emerald.emerald_hoe": {
+    "en": "Emerald Hoe"
+  },
+  "item.easy_emerald.emerald_axe": {
+    "en": "Emerald Axe"
+  },
+  "item.easy_emerald.emerald_excavator": {
+    "en": "Emerald Excavator"
+  },
+  "item.easy_emerald.emerald_hammer": {
+    "en": "Emerald Hammer"
+  },
+  "item.easy_emerald.emerald_paxel": {
+    "en": "Emerald Paxel"
+  },
+  "item.easy_emerald.emerald_treeaxe": {
+    "en": "Emerald Tree Axe"
+  },
+  "item.easy_emerald.emerald_head": {
+    "en": "Emerald Helmet"
+  },
+  "item.easy_emerald.emerald_body": {
+    "en": "Emerald Chestplate"
+  },
+  "item.easy_emerald.emerald_leggings": {
+    "en": "Emerald Leggings"
+  },
+  "item.easy_emerald.emerald_boots": {
+    "en": "Emerald Boots"
+  },
+  "item.easy_emerald.ruby": {
+    "en": "Ruby"
+  },
+  "item.easy_emerald.ruby_sword": {
+    "en": "Ruby Sword"
+  },
+  "item.easy_emerald.ruby_bow": {
+    "en": "Ruby Bow"
+  },
+  "item.easy_emerald.ruby_pickaxe": {
+    "en": "Ruby Pickaxe"
+  },
+  "item.easy_emerald.ruby_axe": {
+    "en": "Ruby Axe"
+  },
+  "item.easy_emerald.ruby_shovel": {
+    "en": "Ruby Shovel"
+  },
+  "item.easy_emerald.ruby_hoe": {
+    "en": "Ruby Hoe"
+  },
+  "item.easy_emerald.ruby_excavator": {
+    "en": "Ruby Excavator"
+  },
+  "item.easy_emerald.ruby_hammer": {
+    "en": "Ruby Hammer"
+  },
+  "item.easy_emerald.ruby_paxel": {
+    "en": "Ruby Paxel"
+  },
+  "item.easy_emerald.ruby_treeaxe": {
+    "en": "Ruby Tree Axe"
+  },
+  "item.easy_emerald.ruby_head": {
+    "en": "Ruby Helmet"
+  },
+  "item.easy_emerald.ruby_body": {
+    "en": "Ruby Chestplate"
+  },
+  "item.easy_emerald.ruby_leggings": {
+    "en": "Ruby Leggings"
+  },
+  "item.easy_emerald.ruby_boots": {
+    "en": "Ruby Boots"
+  },
+  "item.easy_emerald.ruby_block": {
+    "en": "Ruby Block"
+  },
+  "block.easy_emerald.ruby_block": {
+    "en": "Ruby Block"
+  },
+  "item.easy_emerald.obsidian_sword": {
+    "en": "Obsidian Sword"
+  },
+  "item.easy_emerald.obsidian_bow": {
+    "en": "Obsidian Bow"
+  },
+  "item.easy_emerald.obsidian_pickaxe": {
+    "en": "Obsidian Pickaxe"
+  },
+  "item.easy_emerald.obsidian_axe": {
+    "en": "Obsidian Axe"
+  },
+  "item.easy_emerald.obsidian_shovel": {
+    "en": "Obsidian Shovel"
+  },
+  "item.easy_emerald.obsidian_hoe": {
+    "en": "Obsidian Hoe"
+  },
+  "item.easy_emerald.obsidian_excavator": {
+    "en": "Obsidian Excavator"
+  },
+  "item.easy_emerald.obsidian_hammer": {
+    "en": "Obsidian Hammer"
+  },
+  "item.easy_emerald.obsidian_paxel": {
+    "en": "Obsidian Paxel"
+  },
+  "item.easy_emerald.obsidian_treeaxe": {
+    "en": "Obsidian Tree Axe"
+  },
+  "item.easy_emerald.obsidian_head": {
+    "en": "Obsidian Helmet"
+  },
+  "item.easy_emerald.obsidian_body": {
+    "en": "Obsidian Chestplate"
+  },
+  "item.easy_emerald.obsidian_leggings": {
+    "en": "Obsidian Leggings"
+  },
+  "item.easy_emerald.obsidian_boots": {
+    "en": "Obsidian Boots"
+  },
+  "item.easy_emerald.copper_sword": {
+    "en": "Copper Sword"
+  },
+  "item.easy_emerald.copper_bow": {
+    "en": "Copper Bow"
+  },
+  "item.easy_emerald.copper_pickaxe": {
+    "en": "Copper Pickaxe"
+  },
+  "item.easy_emerald.copper_axe": {
+    "en": "Copper Axe"
+  },
+  "item.easy_emerald.copper_shovel": {
+    "en": "Copper Shovel"
+  },
+  "item.easy_emerald.copper_hoe": {
+    "en": "Copper Hoe"
+  },
+  "item.easy_emerald.copper_shears": {
+    "en": "Copper Shears"
+  },
+  "item.easy_emerald.copper_excavator": {
+    "en": "Copper Excavator"
+  },
+  "item.easy_emerald.copper_hammer": {
+    "en": "Copper Hammer"
+  },
+  "item.easy_emerald.copper_paxel": {
+    "en": "Copper Paxel"
+  },
+  "item.easy_emerald.copper_treeaxe": {
+    "en": "Copper TreeAxe"
+  },
+  "item.easy_emerald.copper_head": {
+    "en": "Copper Helmet"
+  },
+  "item.easy_emerald.copper_body": {
+    "en": "Copper Chestplate"
+  },
+  "item.easy_emerald.copper_leggings": {
+    "en": "Copper Leggings"
+  },
+  "item.easy_emerald.copper_boots": {
+    "en": "Copper Boots"
+  },
+  "item.easy_emerald.amethyst_sword": {
+    "en": "Amethyst Sword"
+  },
+  "item.easy_emerald.amethyst_bow": {
+    "en": "Amethyst Bow"
+  },
+  "item.easy_emerald.amethyst_pickaxe": {
+    "en": "Amethyst Pickaxe"
+  },
+  "item.easy_emerald.amethyst_axe": {
+    "en": "Amethyst Axe"
+  },
+  "item.easy_emerald.amethyst_shovel": {
+    "en": "Amethyst Shovel"
+  },
+  "item.easy_emerald.amethyst_hoe": {
+    "en": "Amethyst Hoe"
+  },
+  "item.easy_emerald.amethyst_excavator": {
+    "en": "Amethyst Excavator"
+  },
+  "item.easy_emerald.amethyst_hammer": {
+    "en": "Amethyst Hammer"
+  },
+  "item.easy_emerald.amethyst_paxel": {
+    "en": "Amethyst Paxel"
+  },
+  "item.easy_emerald.amethyst_treeaxe": {
+    "en": "Amethyst TreeAxe"
+  },
+  "item.easy_emerald.amethyst_head": {
+    "en": "Amethyst Helmet"
+  },
+  "item.easy_emerald.amethyst_body": {
+    "en": "Amethyst Chestplate"
+  },
+  "item.easy_emerald.amethyst_leggings": {
+    "en": "Amethyst Leggings"
+  },
+  "item.easy_emerald.amethyst_boots": {
+    "en": "Amethyst Boots"
+  },
+  "item.easy_emerald.wooden_excavator": {
+    "en": "Wooden Excavator"
+  },
+  "item.easy_emerald.wooden_hammer": {
+    "en": "Wooden Hammer"
+  },
+  "item.easy_emerald.wooden_paxel": {
+    "en": "Wooden Paxel"
+  },
+  "item.easy_emerald.wooden_treeaxe": {
+    "en": "Wooden Tree Axe"
+  },
+  "item.easy_emerald.iron_excavator": {
+    "en": "Iron Excavator"
+  },
+  "item.easy_emerald.iron_hammer": {
+    "en": "Iron Hammer"
+  },
+  "item.easy_emerald.iron_paxel": {
+    "en": "Iron Paxel"
+  },
+  "item.easy_emerald.iron_treeaxe": {
+    "en": "Iron Tree Axe"
+  },
+  "item.easy_emerald.gold_excavator": {
+    "en": "Golden Excavator"
+  },
+  "item.easy_emerald.gold_hammer": {
+    "en": "Golden Hammer"
+  },
+  "item.easy_emerald.gold_paxel": {
+    "en": "Golden Paxel"
+  },
+  "item.easy_emerald.gold_treeaxe": {
+    "en": "Golden Tree Axe"
+  },
+  "item.easy_emerald.diamond_excavator": {
+    "en": "Diamond Excavator"
+  },
+  "item.easy_emerald.diamond_hammer": {
+    "en": "Diamond Hammer"
+  },
+  "item.easy_emerald.diamond_paxel": {
+    "en": "Diamond Paxel"
+  },
+  "item.easy_emerald.diamond_treeaxe": {
+    "en": "Diamond Tree Axe"
+  },
+  "item.easy_emerald.netherite_excavator": {
+    "en": "Netherite Excavator"
+  },
+  "item.easy_emerald.netherite_hammer": {
+    "en": "Netherite Hammer"
+  },
+  "item.easy_emerald.netherite_paxel": {
+    "en": "Netherite Paxel"
+  },
+  "item.easy_emerald.netherite_treeaxe": {
+    "en": "Netherite Tree Axe"
+  },
+  "item.easy_emerald.emerald_potato": {
+    "en": "Emerald Potato of Health"
+  },
+  "item.easy_emerald.ruby_potato": {
+    "en": "Ruby Potato of Battle"
+  },
+  "item.easy_emerald.amethyst_potato": {
+    "en": "Amethyst Potato of Luck"
+  },
+  "item.easy_emerald.change_status": {
+    "en": "Status Changed!"
+  },
+  "item.easy_emerald.current_status": {
+    "en": "Enabled: %s"
+  },
+  "item.easy_emerald.emerald_juju": {
+    "en": "Emerald Juju"
+  },
+  "item.easy_emerald.emerald_juju.line1": {
+    "en": "Provides Water Breathing"
+  },
+  "item.easy_emerald.ruby_juju": {
+    "en": "Ruby Juju"
+  },
+  "item.easy_emerald.ruby_juju.line1": {
+    "en": "Provides Fire Protection"
+  },
+  "item.easy_emerald.amethyst_juju": {
+    "en": "Amethyst Juju"
+  },
+  "item.easy_emerald.amethyst_juju.line1": {
+    "en": "Provides Night Vision"
+  },
+  "itemGroup.easy_emerald": {
+    "en": "Easy Emerald"
+  }
+}

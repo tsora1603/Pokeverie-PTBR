@@ -1,0 +1,35 @@
+{
+  "fabric-data-attachment-api-v1.unknown-target.attachment-identifier": {
+    "en": "Attachment identifier: %s"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.block-entity-position": {
+    "en": "Block entity position: %s"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.chunk-position": {
+    "en": "Chunk position: %s"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.entity-network-id": {
+    "en": "Entity network ID: %s"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.target-type": {
+    "en": "Target type: %s"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.target-type.block-entity": {
+    "en": "Block entity"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.target-type.chunk": {
+    "en": "Chunk"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.target-type.entity": {
+    "en": "Entity"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.target-type.world": {
+    "en": "World"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.title": {
+    "en": "Received attachment change for unknown target!"
+  },
+  "fabric-data-attachment-api-v1.unknown-target.world": {
+    "en": "World: %s"
+  }
+}

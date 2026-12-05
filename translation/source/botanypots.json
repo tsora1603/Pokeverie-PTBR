@@ -1,0 +1,825 @@
+{
+  "container.botanypots.botany_pot": {
+    "en": "Botany Pot"
+  },
+  "itemGroup.botanypots.tab": {
+    "en": "Botany Pots"
+  },
+  "gui.jei.category.botanypots.crop": {
+    "en": "Crops",
+    "mod": "Cultivos"
+  },
+  "gui.jei.category.botanypots.interaction": {
+    "en": "Pot Interaction",
+    "mod": "Interação com o Vaso"
+  },
+  "tooltip.botanypots.growth_time": {
+    "en": "Growth Time: %s",
+    "mod": "Tempo de Crescimento: %s"
+  },
+  "tooltip.botanypots.wrong_soil": {
+    "en": "Can not be planted in %s",
+    "mod": "Não pode ser plantado em %s"
+  },
+  "tooltip.botanypots.growth_modifier": {
+    "en": "%s Growth Speed",
+    "mod": "%s de Velocidade de Crescimento"
+  },
+  "tooltip.botanypots.yield_modifier": {
+    "en": "%s Yield",
+    "mod": "%s de Rendimento"
+  },
+  "tooltip.botanypots.loot.chance": {
+    "en": "Chance: %s"
+  },
+  "tooltip.botanypots.base_rate": {
+    "en": "Grow Time: %s",
+    "mod": "Tempo de Cultivo: %s"
+  },
+  "tooltip.botanypots.crop_id": {
+    "en": "Crop ID: %s",
+    "mod": "ID do Cultivo: %s"
+  },
+  "tooltip.botanypots.soil_id": {
+    "en": "Soil ID: %s",
+    "mod": "ID do Solo: %s"
+  },
+  "tooltip.botanypots.wrong_pot": {
+    "en": "Can not grow in %d.",
+    "mod": "Não pode crescer em %d."
+  },
+  "tooltip.botanypots.percent": {
+    "en": "x%d%%"
+  },
+  "tooltip.botanypots.yield.scale": {
+    "en": "Yield Scale: %d%%",
+    "mod": "Escala de Rendimento: %d%%"
+  },
+  "tooltip.botanypots.yield.total": {
+    "en": "Yield: %d%%",
+    "mod": "Rendimento: %d%%"
+  },
+  "tooltip.botanypots.yield.source.base": {
+    "en": "Base: %d%%"
+  },
+  "tooltip.botanypots.yield.source.pot": {
+    "en": "Pot: %d%%",
+    "mod": "Vaso: %d%%"
+  },
+  "tooltip.botanypots.yield.source.soil": {
+    "en": "Soil: %d%%",
+    "mod": "Solo: %d%%"
+  },
+  "tooltip.botanypots.yield.source.tool": {
+    "en": "Tool: %d%%",
+    "mod": "Ferramenta: %d%%"
+  },
+  "attribute.botanypots.growth": {
+    "en": "Botany Pot Growth",
+    "mod": "Crescimento do Vaso de Botânica"
+  },
+  "attribute.botanypots.yield": {
+    "en": "Botany Pot Yield",
+    "mod": "Rendimento do Vaso de Botânica"
+  },
+  "enchantment.botanypots.idle_hands": {
+    "en": "Curse of Idle Hands",
+    "mod": "Maldição das Mãos Ociosas"
+  },
+  "enchantment.botanypots.idle_hands.desc": {
+    "en": "The item becomes effectively useless when used by players. Negates durability damage when used in a Botany Pot.",
+    "mod": "O item se torna efetivamente inútil quando usado por jogadores. Nega o dano de durabilidade quando usado em um Vaso de Botânica."
+  },
+  "block.botanypots.terracotta_botany_pot": {
+    "en": "Botany Pot",
+    "mod": "Vaso de Botânica"
+  },
+  "block.botanypots.terracotta_hopper_botany_pot": {
+    "en": "Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil"
+  },
+  "block.botanypots.terracotta_waxed_botany_pot": {
+    "en": "Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado"
+  },
+  "block.botanypots.white_terracotta_botany_pot": {
+    "en": "White Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Branca"
+  },
+  "block.botanypots.white_terracotta_hopper_botany_pot": {
+    "en": "White Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Branca"
+  },
+  "block.botanypots.white_terracotta_waxed_botany_pot": {
+    "en": "White Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Branca"
+  },
+  "block.botanypots.white_glazed_terracotta_botany_pot": {
+    "en": "White Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Branca"
+  },
+  "block.botanypots.white_glazed_terracotta_hopper_botany_pot": {
+    "en": "White Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Branca"
+  },
+  "block.botanypots.white_glazed_terracotta_waxed_botany_pot": {
+    "en": "White Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Branca"
+  },
+  "block.botanypots.white_concrete_botany_pot": {
+    "en": "White Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Branco"
+  },
+  "block.botanypots.white_concrete_hopper_botany_pot": {
+    "en": "White Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Branco"
+  },
+  "block.botanypots.white_concrete_waxed_botany_pot": {
+    "en": "White Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Branco"
+  },
+  "block.botanypots.orange_terracotta_botany_pot": {
+    "en": "Orange Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Laranja"
+  },
+  "block.botanypots.orange_terracotta_hopper_botany_pot": {
+    "en": "Orange Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Laranja"
+  },
+  "block.botanypots.orange_terracotta_waxed_botany_pot": {
+    "en": "Orange Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Laranja"
+  },
+  "block.botanypots.orange_glazed_terracotta_botany_pot": {
+    "en": "Orange Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Laranja"
+  },
+  "block.botanypots.orange_glazed_terracotta_hopper_botany_pot": {
+    "en": "Orange Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Laranja"
+  },
+  "block.botanypots.orange_glazed_terracotta_waxed_botany_pot": {
+    "en": "Orange Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Laranja"
+  },
+  "block.botanypots.orange_concrete_botany_pot": {
+    "en": "Orange Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Laranja"
+  },
+  "block.botanypots.orange_concrete_hopper_botany_pot": {
+    "en": "Orange Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Laranja"
+  },
+  "block.botanypots.orange_concrete_waxed_botany_pot": {
+    "en": "Orange Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Laranja"
+  },
+  "block.botanypots.magenta_terracotta_botany_pot": {
+    "en": "Magenta Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Magenta"
+  },
+  "block.botanypots.magenta_terracotta_hopper_botany_pot": {
+    "en": "Magenta Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Magenta"
+  },
+  "block.botanypots.magenta_terracotta_waxed_botany_pot": {
+    "en": "Magenta Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Magenta"
+  },
+  "block.botanypots.magenta_glazed_terracotta_botany_pot": {
+    "en": "Magenta Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Magenta"
+  },
+  "block.botanypots.magenta_glazed_terracotta_hopper_botany_pot": {
+    "en": "Magenta Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Magenta"
+  },
+  "block.botanypots.magenta_glazed_terracotta_waxed_botany_pot": {
+    "en": "Magenta Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Magenta"
+  },
+  "block.botanypots.magenta_concrete_botany_pot": {
+    "en": "Magenta Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Magenta"
+  },
+  "block.botanypots.magenta_concrete_hopper_botany_pot": {
+    "en": "Magenta Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Magenta"
+  },
+  "block.botanypots.magenta_concrete_waxed_botany_pot": {
+    "en": "Magenta Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Magenta"
+  },
+  "block.botanypots.light_blue_terracotta_botany_pot": {
+    "en": "Light Blue Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Azul-clara"
+  },
+  "block.botanypots.light_blue_terracotta_hopper_botany_pot": {
+    "en": "Light Blue Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Azul-clara"
+  },
+  "block.botanypots.light_blue_terracotta_waxed_botany_pot": {
+    "en": "Light Blue Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Azul-clara"
+  },
+  "block.botanypots.light_blue_glazed_terracotta_botany_pot": {
+    "en": "Light Blue Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Azul-clara"
+  },
+  "block.botanypots.light_blue_glazed_terracotta_hopper_botany_pot": {
+    "en": "Light Blue Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Azul-clara"
+  },
+  "block.botanypots.light_blue_glazed_terracotta_waxed_botany_pot": {
+    "en": "Light Blue Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Azul-clara"
+  },
+  "block.botanypots.light_blue_concrete_botany_pot": {
+    "en": "Light Blue Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Azul-claro"
+  },
+  "block.botanypots.light_blue_concrete_hopper_botany_pot": {
+    "en": "Light Blue Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Azul-claro"
+  },
+  "block.botanypots.light_blue_concrete_waxed_botany_pot": {
+    "en": "Light Blue Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Azul-claro"
+  },
+  "block.botanypots.yellow_terracotta_botany_pot": {
+    "en": "Yellow Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Amarela"
+  },
+  "block.botanypots.yellow_terracotta_hopper_botany_pot": {
+    "en": "Yellow Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Amarela"
+  },
+  "block.botanypots.yellow_terracotta_waxed_botany_pot": {
+    "en": "Yellow Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Amarela"
+  },
+  "block.botanypots.yellow_glazed_terracotta_botany_pot": {
+    "en": "Yellow Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Amarela"
+  },
+  "block.botanypots.yellow_glazed_terracotta_hopper_botany_pot": {
+    "en": "Yellow Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Amarela"
+  },
+  "block.botanypots.yellow_glazed_terracotta_waxed_botany_pot": {
+    "en": "Yellow Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Amarela"
+  },
+  "block.botanypots.yellow_concrete_botany_pot": {
+    "en": "Yellow Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Amarelo"
+  },
+  "block.botanypots.yellow_concrete_hopper_botany_pot": {
+    "en": "Yellow Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Amarelo"
+  },
+  "block.botanypots.yellow_concrete_waxed_botany_pot": {
+    "en": "Yellow Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Amarelo"
+  },
+  "block.botanypots.lime_terracotta_botany_pot": {
+    "en": "Lime Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Lima"
+  },
+  "block.botanypots.lime_terracotta_hopper_botany_pot": {
+    "en": "Lime Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Lima"
+  },
+  "block.botanypots.lime_terracotta_waxed_botany_pot": {
+    "en": "Lime Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Lima"
+  },
+  "block.botanypots.lime_glazed_terracotta_botany_pot": {
+    "en": "Lime Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Lima"
+  },
+  "block.botanypots.lime_glazed_terracotta_hopper_botany_pot": {
+    "en": "Lime Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Lima"
+  },
+  "block.botanypots.lime_glazed_terracotta_waxed_botany_pot": {
+    "en": "Lime Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Lima"
+  },
+  "block.botanypots.lime_concrete_botany_pot": {
+    "en": "Lime Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Lima"
+  },
+  "block.botanypots.lime_concrete_hopper_botany_pot": {
+    "en": "Lime Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Lima"
+  },
+  "block.botanypots.lime_concrete_waxed_botany_pot": {
+    "en": "Lime Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Lima"
+  },
+  "block.botanypots.pink_terracotta_botany_pot": {
+    "en": "Pink Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Rosa"
+  },
+  "block.botanypots.pink_terracotta_hopper_botany_pot": {
+    "en": "Pink Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Rosa"
+  },
+  "block.botanypots.pink_terracotta_waxed_botany_pot": {
+    "en": "Pink Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Rosa"
+  },
+  "block.botanypots.pink_glazed_terracotta_botany_pot": {
+    "en": "Pink Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Rosa"
+  },
+  "block.botanypots.pink_glazed_terracotta_hopper_botany_pot": {
+    "en": "Pink Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Rosa"
+  },
+  "block.botanypots.pink_glazed_terracotta_waxed_botany_pot": {
+    "en": "Pink Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Rosa"
+  },
+  "block.botanypots.pink_concrete_botany_pot": {
+    "en": "Pink Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Rosa"
+  },
+  "block.botanypots.pink_concrete_hopper_botany_pot": {
+    "en": "Pink Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Rosa"
+  },
+  "block.botanypots.pink_concrete_waxed_botany_pot": {
+    "en": "Pink Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Rosa"
+  },
+  "block.botanypots.gray_terracotta_botany_pot": {
+    "en": "Gray Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Cinza"
+  },
+  "block.botanypots.gray_terracotta_hopper_botany_pot": {
+    "en": "Gray Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Cinza"
+  },
+  "block.botanypots.gray_terracotta_waxed_botany_pot": {
+    "en": "Gray Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Cinza"
+  },
+  "block.botanypots.gray_glazed_terracotta_botany_pot": {
+    "en": "Gray Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Cinza"
+  },
+  "block.botanypots.gray_glazed_terracotta_hopper_botany_pot": {
+    "en": "Gray Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Cinza"
+  },
+  "block.botanypots.gray_glazed_terracotta_waxed_botany_pot": {
+    "en": "Gray Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Cinza"
+  },
+  "block.botanypots.gray_concrete_botany_pot": {
+    "en": "Gray Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Cinza"
+  },
+  "block.botanypots.gray_concrete_hopper_botany_pot": {
+    "en": "Gray Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Cinza"
+  },
+  "block.botanypots.gray_concrete_waxed_botany_pot": {
+    "en": "Gray Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Cinza"
+  },
+  "block.botanypots.light_gray_terracotta_botany_pot": {
+    "en": "Light Gray Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Cinza-clara"
+  },
+  "block.botanypots.light_gray_terracotta_hopper_botany_pot": {
+    "en": "Light Gray Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Cinza-clara"
+  },
+  "block.botanypots.light_gray_terracotta_waxed_botany_pot": {
+    "en": "Light Gray Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Cinza-clara"
+  },
+  "block.botanypots.light_gray_glazed_terracotta_botany_pot": {
+    "en": "Light Gray Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Cinza-clara"
+  },
+  "block.botanypots.light_gray_glazed_terracotta_hopper_botany_pot": {
+    "en": "Light Gray Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Cinza-clara"
+  },
+  "block.botanypots.light_gray_glazed_terracotta_waxed_botany_pot": {
+    "en": "Light Gray Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Cinza-clara"
+  },
+  "block.botanypots.light_gray_concrete_botany_pot": {
+    "en": "Light Gray Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Cinza-claro"
+  },
+  "block.botanypots.light_gray_concrete_hopper_botany_pot": {
+    "en": "Light Gray Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Cinza-claro"
+  },
+  "block.botanypots.light_gray_concrete_waxed_botany_pot": {
+    "en": "Light Gray Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Cinza-claro"
+  },
+  "block.botanypots.cyan_terracotta_botany_pot": {
+    "en": "Cyan Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Ciano"
+  },
+  "block.botanypots.cyan_terracotta_hopper_botany_pot": {
+    "en": "Cyan Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Ciano"
+  },
+  "block.botanypots.cyan_terracotta_waxed_botany_pot": {
+    "en": "Cyan Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Ciano"
+  },
+  "block.botanypots.cyan_glazed_terracotta_botany_pot": {
+    "en": "Cyan Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Ciano"
+  },
+  "block.botanypots.cyan_glazed_terracotta_hopper_botany_pot": {
+    "en": "Cyan Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Ciano"
+  },
+  "block.botanypots.cyan_glazed_terracotta_waxed_botany_pot": {
+    "en": "Cyan Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Ciano"
+  },
+  "block.botanypots.cyan_concrete_botany_pot": {
+    "en": "Cyan Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Ciano"
+  },
+  "block.botanypots.cyan_concrete_hopper_botany_pot": {
+    "en": "Cyan Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Ciano"
+  },
+  "block.botanypots.cyan_concrete_waxed_botany_pot": {
+    "en": "Cyan Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Ciano"
+  },
+  "block.botanypots.purple_terracotta_botany_pot": {
+    "en": "Purple Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Roxa"
+  },
+  "block.botanypots.purple_terracotta_hopper_botany_pot": {
+    "en": "Purple Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Roxa"
+  },
+  "block.botanypots.purple_terracotta_waxed_botany_pot": {
+    "en": "Purple Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Roxa"
+  },
+  "block.botanypots.purple_glazed_terracotta_botany_pot": {
+    "en": "Purple Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Roxa"
+  },
+  "block.botanypots.purple_glazed_terracotta_hopper_botany_pot": {
+    "en": "Purple Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Roxa"
+  },
+  "block.botanypots.purple_glazed_terracotta_waxed_botany_pot": {
+    "en": "Purple Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Roxa"
+  },
+  "block.botanypots.purple_concrete_botany_pot": {
+    "en": "Purple Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Roxo"
+  },
+  "block.botanypots.purple_concrete_hopper_botany_pot": {
+    "en": "Purple Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Roxo"
+  },
+  "block.botanypots.purple_concrete_waxed_botany_pot": {
+    "en": "Purple Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Roxo"
+  },
+  "block.botanypots.blue_terracotta_botany_pot": {
+    "en": "Blue Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Azul"
+  },
+  "block.botanypots.blue_terracotta_hopper_botany_pot": {
+    "en": "Blue Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Azul"
+  },
+  "block.botanypots.blue_terracotta_waxed_botany_pot": {
+    "en": "Blue Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Azul"
+  },
+  "block.botanypots.blue_glazed_terracotta_botany_pot": {
+    "en": "Blue Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Azul"
+  },
+  "block.botanypots.blue_glazed_terracotta_hopper_botany_pot": {
+    "en": "Blue Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Azul"
+  },
+  "block.botanypots.blue_glazed_terracotta_waxed_botany_pot": {
+    "en": "Blue Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Azul"
+  },
+  "block.botanypots.blue_concrete_botany_pot": {
+    "en": "Blue Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Azul"
+  },
+  "block.botanypots.blue_concrete_hopper_botany_pot": {
+    "en": "Blue Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Azul"
+  },
+  "block.botanypots.blue_concrete_waxed_botany_pot": {
+    "en": "Blue Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Azul"
+  },
+  "block.botanypots.brown_terracotta_botany_pot": {
+    "en": "Brown Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Marrom"
+  },
+  "block.botanypots.brown_terracotta_hopper_botany_pot": {
+    "en": "Brown Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Marrom"
+  },
+  "block.botanypots.brown_terracotta_waxed_botany_pot": {
+    "en": "Brown Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Marrom"
+  },
+  "block.botanypots.brown_glazed_terracotta_botany_pot": {
+    "en": "Brown Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Marrom"
+  },
+  "block.botanypots.brown_glazed_terracotta_hopper_botany_pot": {
+    "en": "Brown Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Marrom"
+  },
+  "block.botanypots.brown_glazed_terracotta_waxed_botany_pot": {
+    "en": "Brown Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Marrom"
+  },
+  "block.botanypots.brown_concrete_botany_pot": {
+    "en": "Brown Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Marrom"
+  },
+  "block.botanypots.brown_concrete_hopper_botany_pot": {
+    "en": "Brown Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Marrom"
+  },
+  "block.botanypots.brown_concrete_waxed_botany_pot": {
+    "en": "Brown Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Marrom"
+  },
+  "block.botanypots.green_terracotta_botany_pot": {
+    "en": "Green Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Verde"
+  },
+  "block.botanypots.green_terracotta_hopper_botany_pot": {
+    "en": "Green Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Verde"
+  },
+  "block.botanypots.green_terracotta_waxed_botany_pot": {
+    "en": "Green Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Verde"
+  },
+  "block.botanypots.green_glazed_terracotta_botany_pot": {
+    "en": "Green Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Verde"
+  },
+  "block.botanypots.green_glazed_terracotta_hopper_botany_pot": {
+    "en": "Green Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Verde"
+  },
+  "block.botanypots.green_glazed_terracotta_waxed_botany_pot": {
+    "en": "Green Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Verde"
+  },
+  "block.botanypots.green_concrete_botany_pot": {
+    "en": "Green Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Verde"
+  },
+  "block.botanypots.green_concrete_hopper_botany_pot": {
+    "en": "Green Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Verde"
+  },
+  "block.botanypots.green_concrete_waxed_botany_pot": {
+    "en": "Green Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Verde"
+  },
+  "block.botanypots.red_terracotta_botany_pot": {
+    "en": "Red Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vermelha"
+  },
+  "block.botanypots.red_terracotta_hopper_botany_pot": {
+    "en": "Red Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vermelha"
+  },
+  "block.botanypots.red_terracotta_waxed_botany_pot": {
+    "en": "Red Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vermelha"
+  },
+  "block.botanypots.red_glazed_terracotta_botany_pot": {
+    "en": "Red Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Vermelha"
+  },
+  "block.botanypots.red_glazed_terracotta_hopper_botany_pot": {
+    "en": "Red Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Vermelha"
+  },
+  "block.botanypots.red_glazed_terracotta_waxed_botany_pot": {
+    "en": "Red Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Vermelha"
+  },
+  "block.botanypots.red_concrete_botany_pot": {
+    "en": "Red Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Vermelho"
+  },
+  "block.botanypots.red_concrete_hopper_botany_pot": {
+    "en": "Red Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Vermelho"
+  },
+  "block.botanypots.red_concrete_waxed_botany_pot": {
+    "en": "Red Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Vermelho"
+  },
+  "block.botanypots.black_terracotta_botany_pot": {
+    "en": "Black Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Preta"
+  },
+  "block.botanypots.black_terracotta_hopper_botany_pot": {
+    "en": "Black Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Preta"
+  },
+  "block.botanypots.black_terracotta_waxed_botany_pot": {
+    "en": "Black Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Preta"
+  },
+  "block.botanypots.black_glazed_terracotta_botany_pot": {
+    "en": "Black Glazed Botany Pot",
+    "mod": "Vaso de Botânica de Terracota Vitrificada Preta"
+  },
+  "block.botanypots.black_glazed_terracotta_hopper_botany_pot": {
+    "en": "Black Glazed Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Terracota Vitrificada Preta"
+  },
+  "block.botanypots.black_glazed_terracotta_waxed_botany_pot": {
+    "en": "Black Glazed Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Terracota Vitrificada Preta"
+  },
+  "block.botanypots.black_concrete_botany_pot": {
+    "en": "Black Concrete Botany Pot",
+    "mod": "Vaso de Botânica de Concreto Preto"
+  },
+  "block.botanypots.black_concrete_hopper_botany_pot": {
+    "en": "Black Concrete Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Concreto Preto"
+  },
+  "block.botanypots.black_concrete_waxed_botany_pot": {
+    "en": "Black Concrete Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Concreto Preto"
+  },
+  "block.botanypots.bricks_botany_pot": {
+    "en": "Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos"
+  },
+  "block.botanypots.bricks_hopper_botany_pot": {
+    "en": "Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos"
+  },
+  "block.botanypots.bricks_waxed_botany_pot": {
+    "en": "Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos"
+  },
+  "block.botanypots.stone_bricks_botany_pot": {
+    "en": "Stone Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Pedra"
+  },
+  "block.botanypots.stone_bricks_hopper_botany_pot": {
+    "en": "Stone Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Pedra"
+  },
+  "block.botanypots.stone_bricks_waxed_botany_pot": {
+    "en": "Stone Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Pedra"
+  },
+  "block.botanypots.mossy_stone_bricks_botany_pot": {
+    "en": "Mossy Stone Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Pedra Musgosos"
+  },
+  "block.botanypots.mossy_stone_bricks_hopper_botany_pot": {
+    "en": "Mossy Stone Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Pedra Musgosos"
+  },
+  "block.botanypots.mossy_stone_bricks_waxed_botany_pot": {
+    "en": "Mossy Stone Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Pedra Musgosos"
+  },
+  "block.botanypots.deepslate_bricks_botany_pot": {
+    "en": "Deepslate Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Ardosiabissal"
+  },
+  "block.botanypots.deepslate_bricks_hopper_botany_pot": {
+    "en": "Deepslate Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Ardosiabissal"
+  },
+  "block.botanypots.deepslate_bricks_waxed_botany_pot": {
+    "en": "Deepslate Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Ardosiabissal"
+  },
+  "block.botanypots.tuff_bricks_botany_pot": {
+    "en": "Tuff Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Tufo"
+  },
+  "block.botanypots.tuff_bricks_hopper_botany_pot": {
+    "en": "Tuff Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Tufo"
+  },
+  "block.botanypots.tuff_bricks_waxed_botany_pot": {
+    "en": "Tuff Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Tufo"
+  },
+  "block.botanypots.mud_bricks_botany_pot": {
+    "en": "Mud Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Barro"
+  },
+  "block.botanypots.mud_bricks_hopper_botany_pot": {
+    "en": "Mud Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Barro"
+  },
+  "block.botanypots.mud_bricks_waxed_botany_pot": {
+    "en": "Mud Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Barro"
+  },
+  "block.botanypots.prismarine_bricks_botany_pot": {
+    "en": "Prismarine Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Prismarinho"
+  },
+  "block.botanypots.prismarine_bricks_hopper_botany_pot": {
+    "en": "Prismarine Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Prismarinho"
+  },
+  "block.botanypots.prismarine_bricks_waxed_botany_pot": {
+    "en": "Prismarine Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Prismarinho"
+  },
+  "block.botanypots.nether_bricks_botany_pot": {
+    "en": "Nether Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos do Nether"
+  },
+  "block.botanypots.nether_bricks_hopper_botany_pot": {
+    "en": "Nether Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos do Nether"
+  },
+  "block.botanypots.nether_bricks_waxed_botany_pot": {
+    "en": "Nether Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos do Nether"
+  },
+  "block.botanypots.red_nether_bricks_botany_pot": {
+    "en": "Red Nether Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos Vermelhos do Nether"
+  },
+  "block.botanypots.red_nether_bricks_hopper_botany_pot": {
+    "en": "Red Nether Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos Vermelhos do Nether"
+  },
+  "block.botanypots.red_nether_bricks_waxed_botany_pot": {
+    "en": "Red Nether Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos Vermelhos do Nether"
+  },
+  "block.botanypots.polished_blackstone_bricks_botany_pot": {
+    "en": "Polished Blackstone Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Pedra-negra Polida"
+  },
+  "block.botanypots.polished_blackstone_bricks_hopper_botany_pot": {
+    "en": "Polished Blackstone Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Pedra-negra Polida"
+  },
+  "block.botanypots.polished_blackstone_bricks_waxed_botany_pot": {
+    "en": "Polished Blackstone Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Pedra-negra Polida"
+  },
+  "block.botanypots.end_stone_bricks_botany_pot": {
+    "en": "End Stone Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Pedra do End"
+  },
+  "block.botanypots.end_stone_bricks_hopper_botany_pot": {
+    "en": "End Stone Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Pedra do End"
+  },
+  "block.botanypots.end_stone_bricks_waxed_botany_pot": {
+    "en": "End Stone Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Pedra do End"
+  },
+  "block.botanypots.quartz_bricks_botany_pot": {
+    "en": "Quartz Brick Botany Pot",
+    "mod": "Vaso de Botânica de Tijolos de Quartzo"
+  },
+  "block.botanypots.quartz_bricks_hopper_botany_pot": {
+    "en": "Quartz Brick Hopper Botany Pot",
+    "mod": "Vaso de Botânica com Funil de Tijolos de Quartzo"
+  },
+  "block.botanypots.quartz_bricks_waxed_botany_pot": {
+    "en": "Quartz Brick Waxed Botany Pot",
+    "mod": "Vaso de Botânica Encerado de Tijolos de Quartzo"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "cobbleeffortvr.ui.pool": "Reserva de EVs: %s",
   "cobbleeffortvr.ui.total": "Total: %s/510",
-  "cobbleeffortvr.cmd.pool": "%s é EV pool: %s",
-  "cobbleeffortvr.cmd.evs": "%s é %s %s EVs: %s",
-  "cobbleeffortvr.cmd.evs.cleared": "Total compensado EVs de %s %s",
-  "cobbleeffortvr.cmd.noslot": "N.o Pokémon no espaço para festas %s",
-  "cobbleeffortvr.cmd.badstat": "Stat desconhecido \"%s\", disponível: %s"
+  "cobbleeffortvr.cmd.pool": "Total de EVs de %s: %s",
+  "cobbleeffortvr.cmd.evs": "%s — %s — EVs de %s: %s",
+  "cobbleeffortvr.cmd.evs.cleared": "Todos os EVs zerados (treinador %s, Pokémon %s)",
+  "cobbleeffortvr.cmd.noslot": "Nenhum Pokémon no espaço %s da equipe",
+  "cobbleeffortvr.cmd.badstat": "Atributo desconhecido \"%s\"; disponíveis: %s"
 }

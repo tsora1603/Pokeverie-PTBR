@@ -1,0 +1,16 @@
+{
+  "block.enchantinginfuser.advanced_enchanting_infuser": "Infusor de Encantamentos Avançado",
+  "block.enchantinginfuser.description.choose": "Escolha encantamentos para o seu equipamento.",
+  "block.enchantinginfuser.description.chooseAndModify": "Escolha, modifique e remova encantamentos do seu equipamento.",
+  "block.enchantinginfuser.description.repair": "Repare o seu equipamento com níveis.",
+  "block.enchantinginfuser.enchanting_infuser": "Infusor de Encantamentos",
+  "gui.enchantinginfuser.tooltip.change": "%s -> %s",
+  "gui.enchantinginfuser.tooltip.current_enchanting_power": "Poder de encantamento atual: %s / %s",
+  "gui.enchantinginfuser.tooltip.durability": "Durabilidade: %s",
+  "gui.enchantinginfuser.tooltip.enchanting_power.hint": "Coloque mais estantes num quadrado ao redor do infusor, em até duas camadas.",
+  "gui.enchantinginfuser.tooltip.incompatible": "Este encantamento é incompatível com: %s",
+  "gui.enchantinginfuser.tooltip.lowPower1": "Aumentar mais o nível deste encantamento requer um infusor com mais poder de encantamento.",
+  "gui.enchantinginfuser.tooltip.lowPower2": "Modificar o nível deste encantamento requer um infusor com mais poder de encantamento.",
+  "gui.enchantinginfuser.tooltip.points": "Ganhar pontos de experiência",
+  "gui.enchantinginfuser.tooltip.unknown_enchantment": "Este encantamento é poderoso demais para um infusor com tão pouco poder de encantamento."
+}

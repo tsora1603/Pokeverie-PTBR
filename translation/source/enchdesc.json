@@ -1,0 +1,715 @@
+{
+  "enchantment.minecraft.protection.desc": {
+    "en": "Reduces damage from most sources.",
+    "mod": "Reduz o dano da maioria das fontes."
+  },
+  "enchantment.minecraft.fire_protection.desc": {
+    "en": "Reduces the effects of fire damage. Also reduces the burn time when set on fire.",
+    "mod": "Reduz os efeitos de dano por fogo. Também diminui o tempo de queima ao ser incendiado."
+  },
+  "enchantment.minecraft.feather_falling.desc": {
+    "en": "Reduces fall damage and ender pearl teleportation damage.",
+    "mod": "Reduz o dano de queda e de teletransporte com pérola do Ender."
+  },
+  "enchantment.minecraft.blast_protection.desc": {
+    "en": "Reduces damage from explosions and explosion knockback.",
+    "mod": "Reduz o dano e repulsão causadas por explosões."
+  },
+  "enchantment.minecraft.projectile_protection.desc": {
+    "en": "Reduces damage from projectiles such as arrows and fire balls.",
+    "mod": "Reduz o dano de projéteis, como flechas e bolas de fogo."
+  },
+  "enchantment.minecraft.respiration.desc": {
+    "en": "Allows the user to breathe longer underwater.",
+    "mod": "Permite respirar por mais tempo debaixo d'água."
+  },
+  "enchantment.minecraft.aqua_affinity.desc": {
+    "en": "Increases mining speed while underwater.",
+    "mod": "Aumenta a velocidade de mineração debaixo d'água."
+  },
+  "enchantment.minecraft.thorns.desc": {
+    "en": "Causes damage to enemies when they attack you.",
+    "mod": "Causa dano aos inimigos quando eles te atacam."
+  },
+  "enchantment.minecraft.sharpness.desc": {
+    "en": "Increases the damage of the item.",
+    "mod": "Aumenta o dano do item."
+  },
+  "enchantment.minecraft.smite.desc": {
+    "en": "Increases damage against undead mobs such as Zombies and Skeletons.",
+    "mod": "Aumenta o dano contra mobs mortos-vivos, como zumbis e esqueletos."
+  },
+  "enchantment.minecraft.bane_of_arthropods.desc": {
+    "en": "Increases damage against arthropods such as Spiders and Silverfish.",
+    "mod": "Aumenta o dano contra artrópodes, como aranhas e traças."
+  },
+  "enchantment.minecraft.knockback.desc": {
+    "en": "Increases the knockback strength of the weapon.",
+    "mod": "Aumenta a força de repulsão da arma."
+  },
+  "enchantment.minecraft.fire_aspect.desc": {
+    "en": "Causes additional fire damage when used to attack a mob.",
+    "mod": "Causa dano de fogo adicional ao atacar um mob/jogador."
+  },
+  "enchantment.minecraft.looting.desc": {
+    "en": "Mobs will drop more loot when killed.",
+    "mod": "Mobs irão dropar mais itens ao serem mortos."
+  },
+  "enchantment.minecraft.efficiency.desc": {
+    "en": "Increases mining speed of the tool.",
+    "mod": "Aumenta a velocidade de mineração da ferramenta."
+  },
+  "enchantment.minecraft.silk_touch.desc": {
+    "en": "Allows fragile blocks such as glass to be collected.",
+    "mod": "Permite coletar blocos frágeis, como vidro."
+  },
+  "enchantment.minecraft.unbreaking.desc": {
+    "en": "Causes the tool to lose durability at a slower rate.",
+    "mod": "Faz com que a ferramenta perca sua durabilidade mais lentamente."
+  },
+  "enchantment.minecraft.fortune.desc": {
+    "en": "Some blocks like coal and diamond ore may drop additional items.",
+    "mod": "Alguns blocos, como minério de carvão e diamante, podem dropar itens extras."
+  },
+  "enchantment.minecraft.power.desc": {
+    "en": "Increases the damage of arrows fired from the bow.",
+    "mod": "Aumenta o dano de flechas disparadas pelo arco."
+  },
+  "enchantment.minecraft.punch.desc": {
+    "en": "Increases the knockback strength of arrows fired by the bow.",
+    "mod": "Aumenta a força de repulsão das flechas disparadas pelo arco."
+  },
+  "enchantment.minecraft.flame.desc": {
+    "en": "Arrows fired from the bow will deal additional fire damage.",
+    "mod": "Flechas disparadas pelo arco causarão dano de fogo adicional."
+  },
+  "enchantment.minecraft.infinity.desc": {
+    "en": "Allows the bow to fire normal arrows for free. You must have at least one arrow for this to work.",
+    "mod": "Permite disparar flechas normais sem custo. É necessário ter pelo menos uma flecha para que isso funcione."
+  },
+  "enchantment.minecraft.luck_of_the_sea.desc": {
+    "en": "Increases the chance of getting good loot while fishing.",
+    "mod": "Aumenta a chance de obter itens valiosos ao pescar."
+  },
+  "enchantment.minecraft.lure.desc": {
+    "en": "Decreases the amount of time it takes for a fish to bite the hook.",
+    "mod": "Reduz o tempo necessário para um peixe morda o anzol."
+  },
+  "enchantment.minecraft.depth_strider.desc": {
+    "en": "Increases movement speed while underwater.",
+    "mod": "Aumenta a velocidade de movimento debaixo d'água."
+  },
+  "enchantment.minecraft.frost_walker.desc": {
+    "en": "Water under the user will freeze into frosted ice.",
+    "mod": "Congela a água sob o jogador em gelo fosco."
+  },
+  "enchantment.minecraft.mending.desc": {
+    "en": "Repairs the durability of armor and tools with XP.",
+    "mod": "Repara a durabilidade de armaduras e ferramentas com XP."
+  },
+  "enchantment.minecraft.binding_curse.desc": {
+    "en": "Prevents the cursed item from being removed from an armor slot.",
+    "mod": "Impede que o item amaldiçoado seja removido de um slot de armadura."
+  },
+  "enchantment.minecraft.vanishing_curse.desc": {
+    "en": "Destroys the cursed item if you die with it in your inventory.",
+    "mod": "Destrói o item amaldiçoado se você morrer com ele no seu inventário."
+  },
+  "enchantment.minecraft.sweeping_edge.desc": {
+    "en": "Increases the damage of sweeping attacks.",
+    "mod": "Aumenta o dano de ataques de varredura."
+  },
+  "enchantment.minecraft.loyalty.desc": {
+    "en": "Allows the trident to automatically return after being thrown.",
+    "mod": "Faz com que o tridente retorne automaticamente após ser lançado."
+  },
+  "enchantment.minecraft.impaling.desc": {
+    "en": "Increases damage to aquatic mobs.",
+    "mod": "Aumenta o dano contra mobs aquáticos."
+  },
+  "enchantment.minecraft.riptide.desc": {
+    "en": "Using the trident while in rain or water will launch the user forward.",
+    "mod": "Faz com que o tridente lance o jogador para frente. Só funciona na chuva ou na água."
+  },
+  "enchantment.minecraft.channeling.desc": {
+    "en": "Allows the trident to summon lightning bolts during thunderstorms.",
+    "mod": "Permite que o tridente invoque relâmpagos durante tempestades."
+  },
+  "enchantment.minecraft.multishot.desc": {
+    "en": "Fires additional arrows in similar directions.",
+    "mod": "Dispara flechas adicionais em direções semelhantes."
+  },
+  "enchantment.minecraft.quick_charge.desc": {
+    "en": "Increases the reload speed of crossbows.",
+    "mod": "Aumenta a velocidade de recarga das bestas."
+  },
+  "enchantment.minecraft.piercing.desc": {
+    "en": "Allows projectiles to pierce through mobs.",
+    "mod": "Permite que projéteis atravessem mobs."
+  },
+  "enchantment.minecraft.soul_speed.desc": {
+    "en": "Increases movement speed on soul blocks.",
+    "mod": "Aumenta a velocidade de movimento em blocos de alma."
+  },
+  "enchantment.minecraft.swift_sneak.desc": {
+    "en": "Increases movement speed while sneaking.",
+    "mod": "Aumenta a velocidade de movimento enquanto se esgueira."
+  },
+  "enchantment.minecraft.breach.desc": {
+    "en": "Increases the effectiveness of attacks against armored targets.",
+    "mod": "Aumenta a eficácia de ataques contra alvos com armadura."
+  },
+  "enchantment.minecraft.density.desc": {
+    "en": "Increases attack damage based on your fall distance.",
+    "mod": "Aumenta o dano de ataque com base na distância de queda."
+  },
+  "enchantment.minecraft.wind_burst.desc": {
+    "en": "Smash attacks will launch the user back into the air.",
+    "mod": "Ataques de impacto lançam o jogador de volta ao ar."
+  },
+  "enchdesc.activate.message": {
+    "en": "Hold shift to view enchantment descriptions.",
+    "mod": "Segure Shift para ver as descrições dos encantamentos."
+  },
+  "__comment_jei": {
+    "en": "JEI Compat",
+    "mod": "Compatibilidade com JEI"
+  },
+  "enchdesc.jei.compatible_items.title": {
+    "en": "Compatible Items",
+    "mod": "Itens Compatíveis"
+  },
+  "__support_gofish": {
+    "en": "Go Fish support https://www.curseforge.com/minecraft/mc-mods/go-fish"
+  },
+  "enchantment.gofish.deepfry.desc": {
+    "en": "Reeling in certain fish will cook them.",
+    "mod": "Pescar certos peixes os cozinha automaticamente."
+  },
+  "__support_shield+": {
+    "en": "Shields+ https://www.curseforge.com/minecraft/mc-mods/shieldsplus"
+  },
+  "enchantment.shieldsplus.recoil.desc": {
+    "en": "Knocks back attackers and projectiles.",
+    "mod": "Repele atacantes e projéteis."
+  },
+  "enchantment.shieldsplus.reflection.desc": {
+    "en": "Reflects damage back at attackers.",
+    "mod": "Reflete dano de volta aos atacantes."
+  },
+  "enchantment.shieldsplus.reinforced.desc": {
+    "en": "Increases amount of damage blocked by shields.",
+    "mod": "Aumenta a quantidade de dano bloqueado por escudos."
+  },
+  "enchantment.shieldsplus.aegis.desc": {
+    "en": "Reduces damage taken while blocking.",
+    "mod": "Reduz o dano recebido enquanto bloqueia com escudo."
+  },
+  "enchantment.shieldsplus.ablaze.desc": {
+    "en": "Sets attackers and projectiles on fire.",
+    "mod": "Incendeia atacantes e projéteis."
+  },
+  "enchantment.shieldsplus.lightweight.desc": {
+    "en": "Allows the user to move faster when blocking.",
+    "mod": "Permite que o jogador se mova mais rápido ao bloquear com escudo."
+  },
+  "enchantment.shieldsplus.fast_recovery.desc": {
+    "en": "Reduces shield cooldown times.",
+    "mod": "Reduz o tempo de recarga do escudo."
+  },
+  "enchantment.shieldsplus.shield_bash.desc": {
+    "en": "Gives the shield a bash attack.",
+    "mod": "Adiciona um ataque de impacto ao escudo."
+  },
+  "__support_grapplemod": {
+    "en": "Grapple Mod https://www.curseforge.com/minecraft/mc-mods/grappling-hook-mod"
+  },
+  "enchantment.grapplemod.wallrunenchantment.desc": {
+    "en": "Allows the user to run on walls.",
+    "mod": "Permite que o jogador corra em paredes."
+  },
+  "enchantment.grapplemod.doublejumpenchantment.desc": {
+    "en": "Allows the user to jump twice.",
+    "mod": "Permite que o jogador dê salto duplo."
+  },
+  "enchantment.grapplemod.slidingenchantment.desc": {
+    "en": "Allows the user to slide using built up momentum.",
+    "mod": "Permite que o jogador deslize usando o impulso acumulado."
+  },
+  "__support_hunterillager": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/huntersreturn"
+  },
+  "enchantment.hunterillager.bounce.desc": {
+    "en": "Increases how much boomerangs will bounce off walls.",
+    "mod": "Aumenta o número de vezes que os bumerangues ricocheteiam nas paredes."
+  },
+  "__support_betterarcheology": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/better-archeology"
+  },
+  "enchantment.betterarcheology.penetrating_strike.desc": {
+    "en": "Some damage will bypass protection enchantments.",
+    "mod": "Parte do dano ignora encantamentos de proteção."
+  },
+  "enchantment.betterarcheology.seas_bounty.desc": {
+    "en": "Allows you to catch more types of treasure.",
+    "mod": "Permite pescar mais tipos de tesouros."
+  },
+  "enchantment.betterarcheology.soaring_winds.desc": {
+    "en": "Gives the elytra a boost when taking off.",
+    "mod": "Dá um impulso à élitra ao decolar."
+  },
+  "enchantment.betterarcheology.tunneling.desc": {
+    "en": "Mines the block below the target block as well.",
+    "mod": "Minera também o bloco abaixo do bloco alvo."
+  },
+  "__support_deeperdarker": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/deeperdarker"
+  },
+  "enchantment.deeperdarker.catalysis.desc": {
+    "en": "Killing mobs will spread sculk nearby.",
+    "mod": "Matar criaturas espalha sculk nas proximidades."
+  },
+  "enchantment.deeperdarker.sculk_smite.desc": {
+    "en": "Increases damage to sculk based mobs.",
+    "mod": "Aumenta o dano contra criaturas baseadas em sculk."
+  },
+  "__support_endlessbiomes": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/endless-biomes"
+  },
+  "enchantment.endlessbiomes.vwooping.desc": {
+    "en": "Enemies that attack you may be teleported away.",
+    "mod": "Inimigos que te atacarem podem ser teletransportados para longe."
+  },
+  "enchantment.endlessbiomes.shared_pain": {
+    "en": "When a mob is killed any excess damage will be dealt to nearby mobs.",
+    "mod": "Ao matar uma criatura, o dano excedente é aplicado a criaturas próximas."
+  },
+  "__support_stalwart_dungeons": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons"
+  },
+  "enchantment.stalwart_dungeons.thunder_strike.desc": {
+    "en": "Gives hammers the ability to summon lightning.",
+    "mod": "Permite que martelos invoquem raios."
+  },
+  "__support_dungeonsenchantments": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/dungeons-enchantments"
+  },
+  "enchantment.dungeonsenchantments.thundering.desc": {
+    "en": "Attacks strike the target with lightning.",
+    "mod": "Ataques acertam o alvo com raios."
+  },
+  "enchantment.dungeonsenchantments.freezing.desc": {
+    "en": "Attacks slow the target down.",
+    "mod": "Ataques desaceleram o alvo."
+  },
+  "enchantment.dungeonsenchantments.fuse_shot.desc": {
+    "en": "Bows may shoot explosive arrows.",
+    "mod": "Arcos podem disparar flechas explosivas."
+  },
+  "enchantment.dungeonsenchantments.deflect.desc": {
+    "en": "Arrows may deflect back at the shooter.",
+    "mod": "Flechas podem ser desviadas de volta ao atirador."
+  },
+  "enchantment.dungeonsenchantments.guarding_strike.desc": {
+    "en": "Defeating enemies boosts your defence temporarily.",
+    "mod": "Derrotar inimigos aumenta temporariamente sua defesa."
+  },
+  "enchantment.dungeonsenchantments.leeching.desc": {
+    "en": "Defeating enemies will heal the user.",
+    "mod": "Derrotar inimigos cura o jogador."
+  },
+  "enchantment.dungeonsenchantments.rush.desc": {
+    "en": "Temporarily increases speed after the user is hurt.",
+    "mod": "Aumenta temporariamente a velocidade após o jogador ser ferido."
+  },
+  "enchantment.dungeonsenchantments.weakening.desc": {
+    "en": "Attacks temporarily weaken the enemy.",
+    "mod": "Ataques enfraquecem temporariamente o inimigo."
+  },
+  "enchantment.dungeonsenchantments.cowardice.desc": {
+    "en": "Attacks do more damage when the users health is full.",
+    "mod": "Ataques causam mais dano quando a saúde do jogador está cheia."
+  },
+  "enchantment.dungeonsenchantments.illagers_bane.desc": {
+    "en": "Attacks do more damage against illagers.",
+    "mod": "Ataques causam mais dano contra illagers."
+  },
+  "enchantment.dungeonsenchantments.radiance.desc": {
+    "en": "Heals nearby players.",
+    "mod": "Cura jogadores próximos."
+  },
+  "enchantment.dungeonsenchantments.radiance_shot.desc": {
+    "en": "Arrows heal nearby players.",
+    "mod": "Flechas curam jogadores próximos."
+  },
+  "enchantment.dungeonsenchantments.void_strike.desc": {
+    "en": "Consecutive attacks do more damage.",
+    "mod": "Ataques consecutivos causam mais dano."
+  },
+  "enchantment.dungeonsenchantments.pain_cycle.desc": {
+    "en": "Attacks hurt the user. Every fifth attack deals massive damage.",
+    "mod": "Ataques ferem o jogador. Cada quinto ataque causa dano massivo."
+  },
+  "enchantment.dungeonsenchantments.ambush.desc": {
+    "en": "Attacks deal extra damage to enemies that are not looking at you.",
+    "mod": "Ataques causam dano extra a inimigos que não estão olhando para você."
+  },
+  "enchantment.dungeonsenchantments.exploding.desc": {
+    "en": "Attacks also create an explosion.",
+    "mod": "Ataques também criam uma explosão."
+  },
+  "enchantment.dungeonsenchantments.recycler.desc": {
+    "en": "Being hit by projectiles sometimes produces arrows.",
+    "mod": "Ser atingido por projéteis às vezes gera flechas."
+  },
+  "__support_create_stuff": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions"
+  },
+  "enchantment.create_sa.gravity_gun.desc": {
+    "en": "Allows the Block Picker to move and throw entities.",
+    "mod": "Permite que o Seletor de Blocos mova e arremesse entidades."
+  },
+  "enchantment.create_sa.impact.desc": {
+    "en": "Allows the Grapplin Whisk to do a small burst of AOE damage.",
+    "mod": "Permite que o Batedor de Gancho cause uma pequena explosão de dano em área."
+  },
+  "enchantment.create_sa.digging.desc": {
+    "en": "Allows the drill to dig a bigger hole.",
+    "mod": "Permite que a furadeira cave um buraco maior."
+  },
+  "enchantment.create_sa.hellfire.desc": {
+    "en": "Increases the damage of the flamethrower and place fire.",
+    "mod": "Aumenta o dano do lança-chamas e coloca fogo."
+  },
+  "__support_improved_exp": {
+    "en": "https://www.curseforge.com/minecraft/mc-mods/improved-exp"
+  },
+  "enchantment.improved_exp.detection.desc": {
+    "en": "Attacks will make the target glow.",
+    "mod": "Ataques fazem o alvo brilhar."
+  },
+  "enchantment.improved_exp.autosmelt.desc": {
+    "en": "Breaking a block will smelt it instead.",
+    "mod": "Quebrar um bloco o funde automaticamente."
+  },
+  "enchantment.improved_exp.pain_relief.desc": {
+    "en": "Holding shift will use EXP to regenerate health.",
+    "mod": "Segurar Shift usa XP para regenerar saúde."
+  },
+  "enchantment.improved_exp.heavyweight.desc": {
+    "en": "The wearer falls faster.",
+    "mod": "O jogador cai mais rápido."
+  },
+  "enchantment.improved_exp.saturation.desc": {
+    "en": "Restores hunger and saturation.",
+    "mod": "Restaura fome e saturação."
+  },
+  "enchantment.improved_exp.boer_1.desc": {
+    "en": "Breaks multiple blocks at once.",
+    "mod": "Quebra vários blocos de uma vez."
+  },
+  "enchantment.improved_exp.weight.desc": {
+    "en": "Slows the user down.",
+    "mod": "Desacelera o jogador."
+  },
+  "enchantment.improved_exp.woodcutter.desc": {
+    "en": "Breaks wood faster.",
+    "mod": "Quebra madeira mais rápido."
+  },
+  "enchantment.improved_exp.coldblooded.desc": {
+    "en": "The user takes damage in warm biomes.",
+    "mod": "O jogador recebe dano em biomas quentes."
+  },
+  "enchantment.improved_exp.flammable.desc": {
+    "en": "Damages the wearer in direct sunlight.",
+    "mod": "Fere o jogador sob luz solar direta."
+  },
+  "enchantment.improved_exp.the_hatred_of_others.desc": {
+    "en": "Hostile enemies ignore the wearer.",
+    "mod": "Inimigos hostis ignoram o jogador."
+  },
+  "enchantment.improved_exp.drill.desc": {
+    "en": "Breaks blocks significantly faster.",
+    "mod": "Quebra blocos significativamente mais rápido."
+  },
+  "enchantment.improved_exp.habitual_place.desc": {
+    "en": "Grants the wearer buffs in different dimensions.",
+    "mod": "Concede bônus ao jogador em diferentes dimensões."
+  },
+  "enchantment.improved_exp.medication.desc": {
+    "en": "Gives the user more hearts.",
+    "mod": "Dá ao jogador mais corações."
+  },
+  "enchantment.improved_exp.in_all_seriousness.desc": {
+    "en": "Increases the wearers speed when their health is low.",
+    "mod": "Aumenta a velocidade do jogador quando a saúde está baixa."
+  },
+  "enchantment.improved_exp.random_teleport.desc": {
+    "en": "Teleports the user in a random direction.",
+    "mod": "Teleporta o jogador em uma direção aleatória."
+  },
+  "enchantment.improved_exp.suspicious_look.desc": {
+    "en": "Mobs will stare at the wearer.",
+    "mod": "Criaturas ficam encarando o jogador."
+  },
+  "enchantment.improved_exp.resistance.desc": {
+    "en": "Gives the wearer the resistance buff.",
+    "mod": "Concede ao jogador o efeito de resistência."
+  },
+  "enchantment.improved_exp.fear_of_depth.desc": {
+    "en": "Damages the wearer while deep below water.",
+    "mod": "Fere o jogador quando está muito fundo na água."
+  },
+  "enchantment.improved_exp.jump_boost.desc": {
+    "en": "Increases the wearers jump strength.",
+    "mod": "Aumenta a força de pulo do jogador."
+  },
+  "enchantment.improved_exp.water_breathing.desc": {
+    "en": "Allows the wearer to breath under water.",
+    "mod": "Permite que o jogador respire debaixo d'água."
+  },
+  "enchantment.improved_exp.bakingpowder.desc": {
+    "en": "Allows the hoe to till multiple blocks at once.",
+    "mod": "Permite que a enxada prepare vários blocos de uma vez."
+  },
+  "enchantment.improved_exp.damage_suppression.desc": {
+    "en": "Reduces the damage received.",
+    "mod": "Reduz o dano recebido."
+  },
+  "enchantment.improved_exp.auto_explosion.desc": {
+    "en": "Automatically ignites placed TNT.",
+    "mod": "Acende automaticamente o TNT colocado."
+  },
+  "enchantment.improved_exp.machine_gun.desc": {
+    "en": "Reduces charge time of the bow.",
+    "mod": "Reduz o tempo de carregamento do arco."
+  },
+  "enchantment.improved_exp.passage.desc": {
+    "en": "The user will fly towards what they look at.",
+    "mod": "O jogador voa na direção em que está olhando."
+  },
+  "enchantment.improved_exp.preview.desc": {
+    "en": "The users camera rotates to the right.",
+    "mod": "A câmera do jogador gira para a direita."
+  },
+  "enchantment.improved_exp.evasion.desc": {
+    "en": "Allows the wearer to avoid damage.",
+    "mod": "Permite que o jogador evite dano."
+  },
+  "enchantment.improved_exp.explosive.desc": {
+    "en": "When the user is low on health they will explode.",
+    "mod": "Quando a saúde do jogador está baixa, ele explode."
+  },
+  "enchantment.improved_exp.night_vision.desc": {
+    "en": "Allows the wearer to see in the dark.",
+    "mod": "Permite que o jogador veja no escuro."
+  },
+  "enchantment.improved_exp.auto_repair.desc": {
+    "en": "Repairs the tool over time.",
+    "mod": "Repara a ferramenta ao longo do tempo."
+  },
+  "enchantment.improved_exp.poisonous_water.desc": {
+    "en": "The wearer is poisoned while in water.",
+    "mod": "O jogador é envenenado enquanto está na água."
+  },
+  "enchantment.improved_exp.harm.desc": {
+    "en": "Removes all buffs from the wearer.",
+    "mod": "Remove todos os bônus do jogador."
+  },
+  "enchantment.improved_exp.pinger.desc": {
+    "en": "Warns the user when durability is low.",
+    "mod": "Avisa o jogador quando a durabilidade está baixa."
+  },
+  "enchantment.improved_exp.warmblooded.desc": {
+    "en": "Damages the wearer in cold biomes.",
+    "mod": "Fere o jogador em biomas frios."
+  },
+  "enchantment.improved_exp.slow_falling.desc": {
+    "en": "The wearer will fall slower.",
+    "mod": "O jogador cai mais lentamente."
+  },
+  "enchantment.improved_exp.night.desc": {
+    "en": "The wearer takes damage if they can not see the sky.",
+    "mod": "O jogador recebe dano se não puder ver o céu."
+  },
+  "enchantment.improved_exp.unstable.desc": {
+    "en": "Damages the user.",
+    "mod": "Causa dano ao jogador."
+  },
+  "enchantment.improved_exp.return_from_void.desc": {
+    "en": "Teleports the wearer back to the surface if they fall into the void.",
+    "mod": "Teleporta o jogador de volta à superfície se cair no vazio."
+  },
+  "enchantment.improved_exp.healing_waters.desc": {
+    "en": "The wearer is healed while in water.",
+    "mod": "O jogador é curado enquanto está na água."
+  },
+  "enchantment.improved_exp.strength.desc": {
+    "en": "Increases the attack damage of the wearer.",
+    "mod": "Aumenta o dano de ataque do jogador."
+  },
+  "enchantment.improved_exp.invulnerability.desc": {
+    "en": "The wearer does not take damage.",
+    "mod": "O jogador não recebe dano."
+  },
+  "enchantment.improved_exp.true_shot.desc": {
+    "en": "Arrows are fired with more power.",
+    "mod": "Flechas são disparadas com mais força."
+  },
+  "enchantment.improved_exp.quick_kill.desc": {
+    "en": "Attacks have a chance to immediately kill the target",
+    "mod": "Ataques têm chance de matar o alvo instantaneamente."
+  },
+  "enchantment.improved_exp.weakness.desc": {
+    "en": "The wearer will take more damage than normal.",
+    "mod": "O jogador recebe mais dano que o normal."
+  },
+  "enchantment.improved_exp.fear_of_dark.desc": {
+    "en": "The wearer takes damage in the dark.",
+    "mod": "O jogador recebe dano no escuro."
+  },
+  "enchantment.improved_exp.indestructible.desc": {
+    "en": "The tool becomes unbreakable.",
+    "mod": "A ferramenta se torna inquebrável."
+  },
+  "enchantment.improved_exp.naturalfertilizer.desc": {
+    "en": "Using the hoe has a chance to create bonemeal.",
+    "mod": "Usar a enxada tem chance de criar farinha de osso."
+  },
+  "enchantment.improved_exp.professional_rider.desc": {
+    "en": "The wearer can ride any mob.",
+    "mod": "O jogador pode montar qualquer criatura."
+  },
+  "enchantment.improved_exp.collector.desc": {
+    "en": "Killing a mob may drop a spawn egg of that mob.",
+    "mod": "Matar uma criatura pode dropar um ovo de invocação dela."
+  },
+  "enchantment.improved_exp.rock_crusher.desc": {
+    "en": "Breaks veins of ores.",
+    "mod": "Quebra veias de minérios."
+  },
+  "enchantment.improved_exp.planeswalker.desc": {
+    "en": "Allows the wearer to change dimensions using keybinds.",
+    "mod": "Permite que o jogador mude de dimensão usando teclas de atalho."
+  },
+  "enchantment.improved_exp.golden_fever.desc": {
+    "en": "Blocks have a chance to drop gold nuggets.",
+    "mod": "Blocos têm chance de dropar pepitas de ouro."
+  },
+  "enchantment.improved_exp.digger.desc": {
+    "en": "Breaks earthy blocks faster.",
+    "mod": "Quebra blocos terrosos mais rápido."
+  },
+  "enchantment.improved_exp.speed.desc": {
+    "en": "Increases the wearers movement speed.",
+    "mod": "Aumenta a velocidade de movimento do jogador."
+  },
+  "enchantment.improved_exp.toxic_1.desc": {
+    "en": "Attacks poison the target.",
+    "mod": "Ataques envenenam o alvo."
+  },
+  "enchantment.improved_exp.gravity.desc": {
+    "en": "Right clicking a block will pull nearby entities in.",
+    "mod": "Clicar com o botão direito em um bloco atrai entidades próximas."
+  },
+  "enchantment.improved_exp.blindness.desc": {
+    "en": "Reduces the vision of the wearer.",
+    "mod": "Reduz a visão do jogador."
+  },
+  "enchantment.improved_exp.telekinesis.desc": {
+    "en": "Looking at an entity will pull them towards you.",
+    "mod": "Olhar para uma entidade a atrai até você."
+  },
+  "enchantment.improved_exp.rebound.desc": {
+    "en": "Pressing the R key will make the user bounce backwards.",
+    "mod": "Pressionar a tecla R faz o jogador saltar para trás."
+  },
+  "enchantment.improved_exp.constant_surveillance.desc": {
+    "en": "The wearer is forced to look at the nearest mob.",
+    "mod": "O jogador é forçado a olhar para a criatura mais próxima."
+  },
+  "enchantment.improved_exp.far_swing.desc": {
+    "en": "Attacks hit all nearby entities.",
+    "mod": "Ataques atingem todas as entidades próximas."
+  },
+  "enchantment.improved_exp.fire_resistance.desc": {
+    "en": "The wearer is immune to fire damage.",
+    "mod": "O jogador é imune a dano por fogo."
+  },
+  "enchantment.improved_exp.spurt.desc": {
+    "en": "Pressing the R key will thrust the player in the direction they are looking.",
+    "mod": "Pressionar a tecla R impulsiona o jogador na direção em que está olhando."
+  },
+  "enchantment.improved_exp.magnet.desc": {
+    "en": "Block drops are pulled towards the user.",
+    "mod": "Itens dropados são atraídos para o jogador."
+  },
+  "enchantment.improved_exp.easy_movement.desc": {
+    "en": "Increases movement speed on certain blocks.",
+    "mod": "Aumenta a velocidade de movimento em certos blocos."
+  },
+  "enchantment.improved_exp.treatment.desc": {
+    "en": "Removes negative effects from the wearer.",
+    "mod": "Remove efeitos negativos do jogador."
+  },
+  "enchantment.improved_exp.hungry.desc": {
+    "en": "The wearer constantly loses hunger and saturation points.",
+    "mod": "O jogador perde fome e saturação constantemente."
+  },
+  "enchantment.improved_exp.jumper.desc": {
+    "en": "Allows the wearer to jump while in the air.",
+    "mod": "Permite que o jogador pule enquanto está no ar."
+  },
+  "enchantment.improved_exp.oxidation.desc": {
+    "en": "Attacks deal more damage to the targets armor.",
+    "mod": "Ataques causam mais dano à armadura do alvo."
+  },
+  "enchantment.improved_exp.levitation.desc": {
+    "en": "The wearer will levitate.",
+    "mod": "O jogador levita."
+  },
+  "enchantment.improved_exp.bury.desc": {
+    "en": "Attacking an entity will push them into the ground.",
+    "mod": "Atacar uma entidade a empurra para o chão."
+  },
+  "enchantment.improved_exp.recovery.desc": {
+    "en": "The user is healed when they attack others.",
+    "mod": "O jogador é curado ao atacar outros."
+  },
+  "enchantment.improved_exp.haste.desc": {
+    "en": "The user destroys blocks faster.",
+    "mod": "O jogador destrói blocos mais rápido."
+  },
+  "enchantment.improved_exp.fertilizing.desc": {
+    "en": "Pressing the Z key will bonemeal nearby blocks.",
+    "mod": "Pressionar a tecla Z aplica farinha de osso em blocos próximos."
+  },
+  "enchantment.improved_exp.dolphins_grace.desc": {
+    "en": "The wearer moves faster in water.",
+    "mod": "O jogador se move mais rápido na água."
+  },
+  "enchantment.improved_exp.lavawalker.desc": {
+    "en": "Lava blocks nearby will freeze into obsidian.",
+    "mod": "Blocos de lava próximos congelam em obsidiana."
+  },
+  "enchantment.improved_exp.absorption.desc": {
+    "en": "Gives the wearer the absorption effect.",
+    "mod": "Concede ao jogador o efeito de absorção."
+  },
+  "enchantment.improved_exp.ore_detector.desc": {
+    "en": "Using the right mouse button will tell the user about nearby ores.",
+    "mod": "Usar o botão direito do mouse informa sobre minérios próximos."
+  },
+  "enchantment.improved_exp.flight.desc": {
+    "en": "Allows the wearer to fly.",
+    "mod": "Permite que o jogador voe."
+  },
+  "enchantment.improved_exp.werewolf.desc": {
+    "en": "Grants the wearer buffs based on the current moon phase.",
+    "mod": "Concede bônus ao jogador com base na fase da lua."
+  },
+  "enchantment.improved_exp.fear_of_height.desc": {
+    "en": "The wearer will take damage if they are too high.",
+    "mod": "O jogador recebe dano se estiver muito alto."
+  }
+}

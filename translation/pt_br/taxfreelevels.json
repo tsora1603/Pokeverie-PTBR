@@ -1,0 +1,7 @@
+{
+  "text.autoconfig.taxfreelevels.title": "Tax Free Levels",
+  "text.autoconfig.taxfreelevels.option.levelBase": "Nível base",
+  "text.autoconfig.taxfreelevels.option.levelBase.@Tooltip": "O nível do jogador a partir do qual o custo começa a ser achatado.\nQuanto menor a base, maior a redução da taxa.\n\n0 remove toda a taxa.\n30 é uma base razoável se os custos do início do jogo não devem mudar.\n\nNote que, na mesa de encantamento, a base nunca\nfica abaixo do requisito de nível da mesa.",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit": "Remover o limite da bigorna",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit.@Tooltip": "Remove o limite de custo 40 da bigorna e a\nmensagem \"Caro demais!\" correspondente."
+}

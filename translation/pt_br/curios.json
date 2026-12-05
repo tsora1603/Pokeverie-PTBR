@@ -1,0 +1,9 @@
+{
+  "curios.slot": "Espaço",
+  "curios.tooltip.slot": "Espaço:",
+  "curios.modifiers.slots.plus": "+%s espaço de %s",
+  "curios.modifiers.slots.plus.multiple": "+%s espaços de %s",
+  "curios.modifiers.slots.take": "%s espaço de %s",
+  "curios.modifiers.slots.take.multiple": "%s espaços de %s",
+  "key.curios.category": "Curios"
+}

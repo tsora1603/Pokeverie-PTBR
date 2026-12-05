@@ -1,0 +1,146 @@
+{
+  "Small Nether Dungeons are currently disabled by default. You can enable them in the mod's config.": {
+    "en": "Small Nether Dungeons are currently disabled by default. You can enable them in the mod's config.",
+    "mod": "Pequenos Calabouços do Nether estão desativados por padrão. Você pode ativá-los nas configurações do mod."
+  },
+  "betterdungeons.small_dungeon.banner.zombie": {
+    "en": "Foul Banner",
+    "mod": "Estandarte Fétido"
+  },
+  "Foul Banner": {
+    "en": "Foul Banner",
+    "mod": "Estandarte Fétido"
+  },
+  "betterdungeons.small_dungeon.banner.skeleton": {
+    "en": "Vengeful Banner",
+    "mod": "Estandarte Vingativo"
+  },
+  "Vengeful Banner": {
+    "en": "Vengeful Banner",
+    "mod": "Estandarte Vingativo"
+  },
+  "betterdungeons.small_dungeon.banner.spider": {
+    "en": "Haunted Banner",
+    "mod": "Estandarte Assombrado"
+  },
+  "Haunted Banner": {
+    "en": "Haunted Banner",
+    "mod": "Estandarte Assombrado"
+  },
+  "Banner of Decay": {
+    "en": "Banner of Decay",
+    "mod": "Estandarte da Decadência"
+  },
+  "Banner of Pork": {
+    "en": "Banner of Pork",
+    "mod": "Estandarte do Porco"
+  },
+  "Banner of Rage": {
+    "en": "Banner of Rage",
+    "mod": "Estandarte da Fúria"
+  },
+  "betterdungeons.advancements.root.title": {
+    "en": "YUNG's Better Dungeons",
+    "mod": "YUNG's Melhores Calabouços"
+  },
+  "YUNG's Better Dungeons": {
+    "en": "YUNG's Better Dungeons",
+    "mod": "YUNG's Melhores Calabouços"
+  },
+  "betterdungeons.advancements.root.description": {
+    "en": "Adventure awaits...",
+    "mod": "A aventura te espera..."
+  },
+  "Adventure awaits...": {
+    "en": "Adventure awaits...",
+    "mod": "A aventura te espera..."
+  },
+  "betterdungeons.advancements.all_dungeons.title": {
+    "en": "Professional Dungeoneer",
+    "mod": "Explorador de Calabouços Profissional"
+  },
+  "Professional Dungeoneer": {
+    "en": "Professional Dungeoneer",
+    "mod": "Explorador de Calabouços Profissional"
+  },
+  "betterdungeons.advancements.all_dungeons.description": {
+    "en": "Explore all of the Better Dungeons!",
+    "mod": "Explore todos os Melhores Calabouços!"
+  },
+  "Explore all of the Better Dungeons!": {
+    "en": "Explore all of the Better Dungeons!",
+    "mod": "Explore todos os Melhores Calabouços!"
+  },
+  "betterdungeons.advancements.small_dungeon.title": {
+    "en": "Quite the Renovation",
+    "mod": "Grande Reforma"
+  },
+  "Quite the Renovation": {
+    "en": "Quite the Renovation",
+    "mod": "Grande Reforma"
+  },
+  "betterdungeons.advancements.small_dungeon.description": {
+    "en": "Find an upgraded Monster Room",
+    "mod": "Encontre uma Sala de Monstros melhorada"
+  },
+  "Find an upgraded Monster Room": {
+    "en": "Find an upgraded Monster Room",
+    "mod": "Encontre uma Sala de Monstros melhorada"
+  },
+  "betterdungeons.advancements.skeleton_dungeon.title": {
+    "en": "A Bone to Pick",
+    "mod": "Pendência Óssea"
+  },
+  "A Bone to Pick": {
+    "en": "A Bone to Pick",
+    "mod": "Pendência Óssea"
+  },
+  "betterdungeons.advancements.skeleton_dungeon.description": {
+    "en": "Enter a Fortress of the Undead",
+    "mod": "Entre em uma Fortaleza dos Mortos-Vivos"
+  },
+  "Enter a Fortress of the Undead": {
+    "en": "Enter a Fortress of the Undead",
+    "mod": "Entre em uma Fortaleza dos Mortos-Vivos"
+  },
+  "betterdungeons.advancements.spider_dungeon.title": {
+    "en": "Cobweb Entanglement",
+    "mod": "Enredado em Teias"
+  },
+  "Cobweb Entanglement": {
+    "en": "Cobweb Entanglement",
+    "mod": "Enredado em Teias"
+  },
+  "betterdungeons.advancements.spider_dungeon.description": {
+    "en": "Discover a Spider Cave",
+    "mod": "Descubra uma Caverna de Aranhas"
+  },
+  "Discover a Spider Cave": {
+    "en": "Discover a Spider Cave",
+    "mod": "Descubra uma Caverna de Aranhas"
+  },
+  "betterdungeons.advancements.zombie_dungeon.title": {
+    "en": "When in Rome",
+    "mod": "Quando em Roma"
+  },
+  "When in Rome": {
+    "en": "When in Rome",
+    "mod": "Quando em Roma"
+  },
+  "betterdungeons.advancements.zombie_dungeon.description": {
+    "en": "Set foot in a Catacomb",
+    "mod": "Ponha os pés em uma Catacumba"
+  },
+  "Set foot in a Catacomb": {
+    "en": "Set foot in a Catacomb",
+    "mod": "Ponha os pés em uma Catacumba"
+  },
+  "A Special Addition": {
+    "en": "A Special Addition",
+    "mod": "Uma Adição Especial"
+  },
+  "Find a Small Nether Dungeon": {
+    "en": "Find a Small Nether Dungeon",
+    "mod": "Encontre um Pequeno Calabouço do Nether"
+  }
+}

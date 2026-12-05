@@ -1,0 +1,12 @@
+{
+  "artifacts.config.client.showArtifactsOnPlayers.description.0": "Se os artefatos equipados devem aparecer nos jogadores",
+  "artifacts.config.client.showArtifactsOnPlayers.description.1": "Esta opção é só do cliente: não muda o que os outros jogadores veem",
+  "artifacts.config.client.showArtifactsOnPlayers.title": "Mostrar artefatos nos jogadores",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.description": "Se o Cachecol da Invisibilidade deve impedir que todos os efeitos de status gerem partículas",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.title": "Oculta partículas de efeitos",
+  "artifacts.creative_tab": "Artifacts",
+  "artifacts.key_category": "Artifacts",
+  "artifacts.tooltip.plus_mob_effect": "+%s",
+  "artifacts.tooltip.plus_mob_effect_chance": "+%s (%s%%)",
+  "item.artifacts.snorkel": "Snorkel"
+}

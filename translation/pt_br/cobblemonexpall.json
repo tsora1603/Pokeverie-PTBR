@@ -1,9 +1,14 @@
 {
-  "accessories.slot.exp_all": "Exp. Tudo",
+  "accessories.slot.exp_all": "Exp. Compartilhada",
+  "item.cobblemonexpall.exp_all": "Exp. All",
   "item.cobblemonexpall.exp_all.desc": "Quando equipedo pelo treinador, compartilha a experiência de batalha e os valores de esforço com membros do partido elegíveis.",
-  "curios.identifier.exp_all": "Exp. Tudo",
-  "message.cobblemonexpall.exp_sharing.enabled": "Compartilhamento da EXP habilitado",
-  "message.cobblemonexpall.exp_sharing.disabled": "Compartilhamento de EXP desabilitado",
-  "message.cobblemonexpall.ev_sharing.enabled": "EV compartilhamento habilitado",
+  "curios.identifier.exp_all": "Exp. Compartilhada",
+  "itemGroup.cobblemonexpall": "Cobblemon Exp All",
+  "key.categories.cobblemonexpall": "Cobblemon Exp All",
+  "key.cobblemonexpall.toggle_exp_share": "Alternar compartilhamento de EXP",
+  "key.cobblemonexpall.toggle_ev_share": "Alternar compartilhamento de EV",
+  "message.cobblemonexpall.exp_sharing.enabled": "Compartilhamento de EXP ativado",
+  "message.cobblemonexpall.exp_sharing.disabled": "Compartilhamento de EXP desativado",
+  "message.cobblemonexpall.ev_sharing.enabled": "Compartilhamento de EVs ativado",
   "message.cobblemonexpall.ev_sharing.disabled": "Compartilhamento de EVs desativado"
 }

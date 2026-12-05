@@ -1,0 +1,92 @@
+{
+  "itemGroup.bettercampfirepot.pot": {
+    "en": "Better Campfire Pot: Pots"
+  },
+  "itemGroup.bettercampfirepot.upgrade": {
+    "en": "Better Campfire Pot: Upgrades"
+  },
+  "tier.bettercampfirepot.vanilla": {
+    "en": "Vanilla"
+  },
+  "tier.bettercampfirepot.copper": {
+    "en": "Copper"
+  },
+  "tier.bettercampfirepot.iron": {
+    "en": "Iron"
+  },
+  "tier.bettercampfirepot.gold": {
+    "en": "Gold"
+  },
+  "tier.bettercampfirepot.diamond": {
+    "en": "Diamond"
+  },
+  "tier.bettercampfirepot.emerald": {
+    "en": "Emerald"
+  },
+  "tier.bettercampfirepot.obsidian": {
+    "en": "Obsidian"
+  },
+  "tier.bettercampfirepot.netherite": {
+    "en": "Netherite"
+  },
+  "item.bettercampfirepot.tier_upgrade_item": {
+    "en": "%s to %s Tier Upgrade"
+  },
+  "item.bettercampfirepot.pot": {
+    "en": "%s %s"
+  },
+  "tooltip.bettercampfirepot.speed": {
+    "en": "Speed: %sx"
+  },
+  "tooltip.bettercampfirepot.toggle_config": {
+    "en": "Toggle Config"
+  },
+  "tooltip.bettercampfirepot.lock_slot": {
+    "en": "Click to Lock Slot"
+  },
+  "tooltip.bettercampfirepot.unlock_slot": {
+    "en": "Click to Unlock Slot"
+  },
+  "tooltip.bettercampfirepot.save": {
+    "en": "Save Item Placement"
+  },
+  "screen.bettercampfirepot.side_top": {
+    "en": "Top"
+  },
+  "screen.bettercampfirepot.side_bottom": {
+    "en": "Bottom"
+  },
+  "screen.bettercampfirepot.side_front": {
+    "en": "Front"
+  },
+  "screen.bettercampfirepot.side_back": {
+    "en": "Back"
+  },
+  "screen.bettercampfirepot.side_left": {
+    "en": "Left"
+  },
+  "screen.bettercampfirepot.side_right": {
+    "en": "Right"
+  },
+  "screen.bettercampfirepot.change_slot": {
+    "en": "Click to Change Slot"
+  },
+  "jade.bettercampfirepot.tier": {
+    "en": "Tier: %s"
+  },
+  "jade.bettercampfirepot.cooking": {
+    "en": "Cooking: %s"
+  },
+  "jade.bettercampfirepot.progress": {
+    "en": "Progress: %s%%"
+  },
+  "jei.bettercampfirepot.tier_upgrade.info": {
+    "en": "Sneak and use on a %s tier campfire pot to upgrade it to %s tier. Works on a placed pot or on a pot sitting on a campfire."
+  },
+  "gui.bettercampfirepot.stove_needs_heat": {
+    "en": "Stove needs heat"
+  },
+  "gui.bettercampfirepot.stove_needs_heat_help": {
+    "en": "Light the stove with flint and steel. Waterlogged stoves provide no heat."
+  }
+}

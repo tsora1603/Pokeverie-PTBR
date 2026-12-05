@@ -1,0 +1,2002 @@
+{
+  "advancements.biomesoplenty.root.title": {
+    "en": "Biomes O' Plenty"
+  },
+  "advancements.biomesoplenty.root.description": {
+    "en": "Explore the world around you",
+    "mod": "O sonho de quem explora..."
+  },
+  "advancements.biomesoplenty.all_biomes.title": {
+    "en": "Wanderer",
+    "mod": "Viajante"
+  },
+  "advancements.biomesoplenty.all_biomes.description": {
+    "en": "Discover every biome in Biomes O' Plenty",
+    "mod": "Descubra todos os biomas do Biomes O' Plenty"
+  },
+  "generator.minecraft.biomesoplenty": {
+    "en": "Biomes O' Plenty",
+    "mod": "BOP"
+  },
+  "itemGroup.biomesoplenty": {
+    "en": "Biomes O' Plenty"
+  },
+  "biome.biomesoplenty.aspen_glade": {
+    "en": "Aspen Glade"
+  },
+  "biome.biomesoplenty.auroral_garden": {
+    "en": "Auroral Garden"
+  },
+  "biome.biomesoplenty.bayou": {
+    "en": "Bayou"
+  },
+  "biome.biomesoplenty.bog": {
+    "en": "Bog",
+    "mod": "Brejo"
+  },
+  "biome.biomesoplenty.cold_desert": {
+    "en": "Cold Desert",
+    "mod": "Deserto frio"
+  },
+  "biome.biomesoplenty.coniferous_forest": {
+    "en": "Coniferous Forest",
+    "mod": "Floresta de coníferas"
+  },
+  "biome.biomesoplenty.crag": {
+    "en": "Crag",
+    "mod": "Penhasco"
+  },
+  "biome.biomesoplenty.crystalline_chasm": {
+    "en": "Crystalline Chasm",
+    "mod": "Abismo cristalino"
+  },
+  "biome.biomesoplenty.dead_forest": {
+    "en": "Dead Forest",
+    "mod": "Floresta morta"
+  },
+  "biome.biomesoplenty.dryland": {
+    "en": "Dryland",
+    "mod": "Terra seca"
+  },
+  "biome.biomesoplenty.dune_beach": {
+    "en": "Dune Beach",
+    "mod": "Praia de duna"
+  },
+  "biome.biomesoplenty.end_corruption": {
+    "en": "End Corruption"
+  },
+  "biome.biomesoplenty.end_reef": {
+    "en": "End Reef"
+  },
+  "biome.biomesoplenty.end_wilds": {
+    "en": "End Wilds"
+  },
+  "biome.biomesoplenty.erupting_inferno": {
+    "en": "Erupting Inferno",
+    "mod": "Erupção"
+  },
+  "biome.biomesoplenty.field": {
+    "en": "Field",
+    "mod": "Campo"
+  },
+  "biome.biomesoplenty.fir_clearing": {
+    "en": "Fir Clearing",
+    "mod": "Clareira de abetos"
+  },
+  "biome.biomesoplenty.floodplain": {
+    "en": "Floodplain",
+    "mod": "Várzea"
+  },
+  "biome.biomesoplenty.forested_field": {
+    "en": "Forested Field",
+    "mod": "Campo florestado"
+  },
+  "biome.biomesoplenty.fungal_jungle": {
+    "en": "Fungal Jungle",
+    "mod": "Selva fúngica"
+  },
+  "biome.biomesoplenty.glowing_grotto": {
+    "en": "Glowing Grotto",
+    "mod": "Gruta brilhante"
+  },
+  "biome.biomesoplenty.grassland": {
+    "en": "Grassland",
+    "mod": "Campina"
+  },
+  "biome.biomesoplenty.gravel_beach": {
+    "en": "Gravel Beach"
+  },
+  "biome.biomesoplenty.highland": {
+    "en": "Highland",
+    "mod": "Planalto"
+  },
+  "biome.biomesoplenty.hot_springs": {
+    "en": "Hot Springs"
+  },
+  "biome.biomesoplenty.jacaranda_glade": {
+    "en": "Jacaranda Glade"
+  },
+  "biome.biomesoplenty.jade_cliffs": {
+    "en": "Jade Cliffs",
+    "mod": "Penhascos de jade"
+  },
+  "biome.biomesoplenty.lavender_field": {
+    "en": "Lavender Field",
+    "mod": "Campo de lavandas"
+  },
+  "biome.biomesoplenty.lush_desert": {
+    "en": "Lush Desert",
+    "mod": "Deserto exuberante"
+  },
+  "biome.biomesoplenty.lush_savanna": {
+    "en": "Lush Savanna",
+    "mod": "Savana exuberante"
+  },
+  "biome.biomesoplenty.maple_woods": {
+    "en": "Maple Woods",
+    "mod": "Floresta de bordos"
+  },
+  "biome.biomesoplenty.marsh": {
+    "en": "Marsh",
+    "mod": "Pantanal"
+  },
+  "biome.biomesoplenty.mediterranean_forest": {
+    "en": "Mediterranean Forest",
+    "mod": "Floresta mediterrânea"
+  },
+  "biome.biomesoplenty.moor": {
+    "en": "Moor"
+  },
+  "biome.biomesoplenty.muskeg": {
+    "en": "Muskeg",
+    "mod": "Lodaçal"
+  },
+  "biome.biomesoplenty.mystic_grove": {
+    "en": "Mystic Grove",
+    "mod": "Bosque místico"
+  },
+  "biome.biomesoplenty.old_growth_dead_forest": {
+    "en": "Old Growth Dead Forest",
+    "mod": "Floresta morta gigante"
+  },
+  "biome.biomesoplenty.old_growth_woodland": {
+    "en": "Old Growth Woodland",
+    "mod": "Floresta antiga gigante"
+  },
+  "biome.biomesoplenty.ominous_woods": {
+    "en": "Ominous Woods",
+    "mod": "Mata sinistra"
+  },
+  "biome.biomesoplenty.orchard": {
+    "en": "Orchard",
+    "mod": "Pomar"
+  },
+  "biome.biomesoplenty.origin_valley": {
+    "en": "Origin Valley",
+    "mod": "Vales originários"
+  },
+  "biome.biomesoplenty.overgrown_greens": {
+    "en": "Overgrown Greens"
+  },
+  "biome.biomesoplenty.pasture": {
+    "en": "Pasture",
+    "mod": "Pasto"
+  },
+  "biome.biomesoplenty.prairie": {
+    "en": "Prairie",
+    "mod": "Pradaria"
+  },
+  "biome.biomesoplenty.pumpkin_patch": {
+    "en": "Pumpkin Patch",
+    "mod": "Canteiro de abóboras"
+  },
+  "biome.biomesoplenty.rainforest": {
+    "en": "Rainforest",
+    "mod": "Floresta tropical"
+  },
+  "biome.biomesoplenty.redwood_forest": {
+    "en": "Redwood Forest",
+    "mod": "Floresta vermelha"
+  },
+  "biome.biomesoplenty.rocky_rainforest": {
+    "en": "Rocky Rainforest"
+  },
+  "biome.biomesoplenty.rocky_shrubland": {
+    "en": "Rocky Shrubland",
+    "mod": "Arbustivo rochoso"
+  },
+  "biome.biomesoplenty.scrubland": {
+    "en": "Scrubland",
+    "mod": "Cerrado"
+  },
+  "biome.biomesoplenty.seasonal_forest": {
+    "en": "Seasonal Forest",
+    "mod": "Floresta sazonal"
+  },
+  "biome.biomesoplenty.shrubland": {
+    "en": "Shrubland",
+    "mod": "Arbustivo"
+  },
+  "biome.biomesoplenty.snowblossom_grove": {
+    "en": "Snowblossom Grove"
+  },
+  "biome.biomesoplenty.snowy_coniferous_forest": {
+    "en": "Snowy Coniferous Forest",
+    "mod": "Floresta de coníferas nevada"
+  },
+  "biome.biomesoplenty.snowy_fir_clearing": {
+    "en": "Snowy Fir Clearing",
+    "mod": "Clareira de abeto nevada"
+  },
+  "biome.biomesoplenty.snowy_maple_woods": {
+    "en": "Snowy Maple Woods",
+    "mod": "Floresta de bordos nevada"
+  },
+  "biome.biomesoplenty.spider_nest": {
+    "en": "Spider Nest",
+    "mod": "Ninho de aranhas"
+  },
+  "biome.biomesoplenty.tropics": {
+    "en": "Tropics",
+    "mod": "Trópicos"
+  },
+  "biome.biomesoplenty.tundra": {
+    "en": "Tundra"
+  },
+  "biome.biomesoplenty.undergrowth": {
+    "en": "Undergrowth",
+    "mod": "Subfloresta"
+  },
+  "biome.biomesoplenty.visceral_heap": {
+    "en": "Visceral Heap",
+    "mod": "Vale visceral"
+  },
+  "biome.biomesoplenty.volcanic_plains": {
+    "en": "Volcanic Plains",
+    "mod": "Planícies vulcânicas"
+  },
+  "biome.biomesoplenty.volcano": {
+    "en": "Volcano",
+    "mod": "Vulcão"
+  },
+  "biome.biomesoplenty.wasteland": {
+    "en": "Wasteland"
+  },
+  "biome.biomesoplenty.wasteland_steppe": {
+    "en": "Wasteland Steppe"
+  },
+  "biome.biomesoplenty.wetland": {
+    "en": "Wetland",
+    "mod": "Terra inculta"
+  },
+  "biome.biomesoplenty.wintry_origin_valley": {
+    "en": "Wintry Origin Valley"
+  },
+  "biome.biomesoplenty.withered_abyss": {
+    "en": "Withered Abyss",
+    "mod": "Abismo decomposto"
+  },
+  "biome.biomesoplenty.woodland": {
+    "en": "Woodland",
+    "mod": "Floresta antiga"
+  },
+  "item.biomesoplenty.blood_bucket": {
+    "en": "Blood Bucket",
+    "mod": "Balde de sangue"
+  },
+  "item.biomesoplenty.bop_icon": {
+    "en": "BOP Icon",
+    "mod": "Ícone do BOP"
+  },
+  "item.biomesoplenty.dead_boat": {
+    "en": "Dead Boat",
+    "mod": "Bote de madeira morta"
+  },
+  "item.biomesoplenty.dead_chest_boat": {
+    "en": "Dead Boat with Chest"
+  },
+  "item.biomesoplenty.empyreal_boat": {
+    "en": "Empyreal Boat"
+  },
+  "item.biomesoplenty.empyreal_chest_boat": {
+    "en": "Empyreal Boat with Chest"
+  },
+  "item.biomesoplenty.fir_boat": {
+    "en": "Fir Boat",
+    "mod": "Bote de abeto"
+  },
+  "item.biomesoplenty.fir_chest_boat": {
+    "en": "Fir Boat with Chest"
+  },
+  "item.biomesoplenty.hellbark_boat": {
+    "en": "Hellbark Boat",
+    "mod": "Bote de árvore do submundo"
+  },
+  "item.biomesoplenty.hellbark_chest_boat": {
+    "en": "Hellbark Boat with Chest"
+  },
+  "item.biomesoplenty.jacaranda_boat": {
+    "en": "Jacaranda Boat",
+    "mod": "Bote de jacarandá"
+  },
+  "item.biomesoplenty.jacaranda_chest_boat": {
+    "en": "Jacaranda Boat with Chest"
+  },
+  "item.biomesoplenty.liquid_null_bucket": {
+    "en": "���� Bucket"
+  },
+  "item.biomesoplenty.magic_boat": {
+    "en": "Magic Boat",
+    "mod": "Bote de madeira mágica"
+  },
+  "item.biomesoplenty.magic_chest_boat": {
+    "en": "Magic Boat with Chest"
+  },
+  "item.biomesoplenty.mahogany_boat": {
+    "en": "Mahogany Boat",
+    "mod": "Bote de mogno"
+  },
+  "item.biomesoplenty.mahogany_chest_boat": {
+    "en": "Mahogany Boat with Chest"
+  },
+  "item.biomesoplenty.maple_boat": {
+    "en": "Maple Boat"
+  },
+  "item.biomesoplenty.maple_chest_boat": {
+    "en": "Maple Boat with Chest"
+  },
+  "item.biomesoplenty.music_disc_wanderer": {
+    "en": "Music Disc",
+    "mod": "Disco de música"
+  },
+  "item.biomesoplenty.music_disc_wanderer.desc": {
+    "en": "Tim Rurkowski - Wanderer",
+    "mod": "Tim Rurkowski - Andarilho"
+  },
+  "item.biomesoplenty.palm_boat": {
+    "en": "Palm Boat",
+    "mod": "Bote de palmeira"
+  },
+  "item.biomesoplenty.palm_chest_boat": {
+    "en": "Palm Boat with Chest"
+  },
+  "item.biomesoplenty.pine_boat": {
+    "en": "Pine Boat"
+  },
+  "item.biomesoplenty.pine_chest_boat": {
+    "en": "Pine Boat with Chest"
+  },
+  "item.biomesoplenty.redwood_boat": {
+    "en": "Redwood Boat",
+    "mod": "Bote de pau-brasil"
+  },
+  "item.biomesoplenty.redwood_chest_boat": {
+    "en": "Redwood Boat with Chest"
+  },
+  "item.biomesoplenty.rose_quartz_chunk": {
+    "en": "Rose Quartz Chunk"
+  },
+  "item.biomesoplenty.umbran_boat": {
+    "en": "Umbran Boat",
+    "mod": "Bote de árvore sinistra"
+  },
+  "item.biomesoplenty.umbran_chest_boat": {
+    "en": "Umbran Boat with Chest"
+  },
+  "item.biomesoplenty.willow_boat": {
+    "en": "Willow Boat",
+    "mod": "Bote de salgueiro"
+  },
+  "item.biomesoplenty.willow_chest_boat": {
+    "en": "Willow Boat with Chest"
+  },
+  "block.biomesoplenty.algal_end_stone": {
+    "en": "Algal End Stone"
+  },
+  "block.biomesoplenty.anomaly": {
+    "en": "§kANOMALY"
+  },
+  "block.biomesoplenty.barley": {
+    "en": "Barley",
+    "mod": "Cevada"
+  },
+  "block.biomesoplenty.barnacles": {
+    "en": "Barnacles"
+  },
+  "block.biomesoplenty.black_sand": {
+    "en": "Black Sand",
+    "mod": "Areia preta"
+  },
+  "block.biomesoplenty.black_sandstone": {
+    "en": "Black Sandstone",
+    "mod": "Arenito preto"
+  },
+  "block.biomesoplenty.black_sandstone_slab": {
+    "en": "Black Sandstone Slab",
+    "mod": "Arenito preto"
+  },
+  "block.biomesoplenty.black_sandstone_stairs": {
+    "en": "Black Sandstone Stairs",
+    "mod": "Laje de arenito preto"
+  },
+  "block.biomesoplenty.black_sandstone_wall": {
+    "en": "Black Sandstone Wall",
+    "mod": "Muro de arenito preto"
+  },
+  "block.biomesoplenty.blackstone_bulb": {
+    "en": "Blackstone Bulb",
+    "mod": "Lâmpada de pedra-negra"
+  },
+  "block.biomesoplenty.blackstone_spines": {
+    "en": "Blackstone Spines",
+    "mod": "Espinhos de pedra-negra"
+  },
+  "block.biomesoplenty.blood": {
+    "en": "Blood",
+    "mod": "Sangue"
+  },
+  "block.biomesoplenty.blue_hydrangea": {
+    "en": "Blue Hydrangea",
+    "mod": "Hortênsia-azul"
+  },
+  "block.biomesoplenty.bramble": {
+    "en": "Bramble",
+    "mod": "Espinheiro"
+  },
+  "block.biomesoplenty.bramble_leaves": {
+    "en": "Bramble Leaves"
+  },
+  "block.biomesoplenty.brimstone": {
+    "en": "Brimstone",
+    "mod": "Enxofre"
+  },
+  "block.biomesoplenty.brimstone_bricks": {
+    "en": "Brimstone Bricks"
+  },
+  "block.biomesoplenty.brimstone_brick_slab": {
+    "en": "Brimstone Brick Slab"
+  },
+  "block.biomesoplenty.brimstone_brick_stairs": {
+    "en": "Brimstone Brick Stairs"
+  },
+  "block.biomesoplenty.brimstone_brick_wall": {
+    "en": "Brimstone Brick Wall"
+  },
+  "block.biomesoplenty.brimstone_bud": {
+    "en": "Brimstone Bud",
+    "mod": "Cristal de enxofre"
+  },
+  "block.biomesoplenty.brimstone_cluster": {
+    "en": "Brimstone Cluster",
+    "mod": "Drusa de enxofre"
+  },
+  "block.biomesoplenty.brimstone_fumarole": {
+    "en": "Brimstone Fumarole",
+    "mod": "Fumarola de enxofre"
+  },
+  "block.biomesoplenty.burning_blossom": {
+    "en": "Burning Blossom",
+    "mod": "Flor-ardente"
+  },
+  "block.biomesoplenty.bush": {
+    "en": "Bush",
+    "mod": "Arbusto"
+  },
+  "block.biomesoplenty.cattail": {
+    "en": "Cattail",
+    "mod": "Amento"
+  },
+  "block.biomesoplenty.chiseled_brimstone_bricks": {
+    "en": "Chiseled Brimstone Bricks"
+  },
+  "block.biomesoplenty.chiseled_black_sandstone": {
+    "en": "Chiseled Black Sandstone",
+    "mod": "Arenito preto talhado"
+  },
+  "block.biomesoplenty.chiseled_orange_sandstone": {
+    "en": "Chiseled Orange Sandstone",
+    "mod": "Arenito laranja talhado"
+  },
+  "block.biomesoplenty.chiseled_white_sandstone": {
+    "en": "Chiseled White Sandstone",
+    "mod": "Arenito branco talhado"
+  },
+  "block.biomesoplenty.clover": {
+    "en": "Clover",
+    "mod": "Trevo"
+  },
+  "block.biomesoplenty.cut_black_sandstone": {
+    "en": "Cut Black Sandstone",
+    "mod": "Arenito preto lapidado"
+  },
+  "block.biomesoplenty.cut_black_sandstone_slab": {
+    "en": "Cut Black Sandstone Slab",
+    "mod": "Laje de arenito preto lapidado"
+  },
+  "block.biomesoplenty.cut_orange_sandstone": {
+    "en": "Cut Orange Sandstone",
+    "mod": "Arenito laranja lapidado"
+  },
+  "block.biomesoplenty.cut_orange_sandstone_slab": {
+    "en": "Cut Orange Sandstone Slab",
+    "mod": "Laje de arenito laranja lapidado"
+  },
+  "block.biomesoplenty.cut_white_sandstone": {
+    "en": "Cut White Sandstone",
+    "mod": "Arenito branco lapidado"
+  },
+  "block.biomesoplenty.cut_white_sandstone_slab": {
+    "en": "Cut White Sandstone Slab",
+    "mod": "Laje de arenito branco lapidado"
+  },
+  "block.biomesoplenty.cypress_leaves": {
+    "en": "Cypress Leaves"
+  },
+  "block.biomesoplenty.cypress_sapling": {
+    "en": "Cypress Sapling"
+  },
+  "block.biomesoplenty.dead_branch": {
+    "en": "Dead Branch",
+    "mod": "Galho seco"
+  },
+  "block.biomesoplenty.dead_button": {
+    "en": "Dead Button",
+    "mod": "Botão de madeira morta"
+  },
+  "block.biomesoplenty.dead_door": {
+    "en": "Dead Door",
+    "mod": "Porta de madeira morta"
+  },
+  "block.biomesoplenty.dead_fence": {
+    "en": "Dead Fence",
+    "mod": "Cerca de madeira morta"
+  },
+  "block.biomesoplenty.dead_fence_gate": {
+    "en": "Dead Fence Gate",
+    "mod": "Portão de madeira morta"
+  },
+  "block.biomesoplenty.dead_grass": {
+    "en": "Dead Grass",
+    "mod": "Grama seca"
+  },
+  "block.biomesoplenty.dead_hanging_sign": {
+    "en": "Dead Hanging Sign"
+  },
+  "block.biomesoplenty.dead_leaves": {
+    "en": "Dead Leaves",
+    "mod": "Folhas mortas"
+  },
+  "block.biomesoplenty.dead_log": {
+    "en": "Dead Log",
+    "mod": "Tronco de árvore morta"
+  },
+  "block.biomesoplenty.dead_planks": {
+    "en": "Dead Planks",
+    "mod": "Tábuas de madeira morta"
+  },
+  "block.biomesoplenty.dead_pressure_plate": {
+    "en": "Dead Pressure Plate",
+    "mod": "Placa de pressão de madeira morta"
+  },
+  "block.biomesoplenty.dead_sapling": {
+    "en": "Dead Sapling",
+    "mod": "Muda de árvore morta"
+  },
+  "block.biomesoplenty.dead_sign": {
+    "en": "Dead Sign",
+    "mod": "Placa de madeira morta"
+  },
+  "block.biomesoplenty.dead_slab": {
+    "en": "Dead Slab",
+    "mod": "Laje de madeira morta"
+  },
+  "block.biomesoplenty.dead_stairs": {
+    "en": "Dead Stairs",
+    "mod": "Escadas de madeira morta"
+  },
+  "block.biomesoplenty.dead_trapdoor": {
+    "en": "Dead Trapdoor",
+    "mod": "Alçapão de madeira morta"
+  },
+  "block.biomesoplenty.dead_wall_sign": {
+    "en": "Dead Wall Sign",
+    "mod": "Placa de parede de madeira morta"
+  },
+  "block.biomesoplenty.dead_wall_hanging_sign": {
+    "en": "Dead Wall Hanging Sign"
+  },
+  "block.biomesoplenty.dead_wood": {
+    "en": "Dead Wood",
+    "mod": "Madeira morta"
+  },
+  "block.biomesoplenty.desert_grass": {
+    "en": "Desert Grass",
+    "mod": "Grama do deserto"
+  },
+  "block.biomesoplenty.dried_salt": {
+    "en": "Dried Salt",
+    "mod": "Sal seco"
+  },
+  "block.biomesoplenty.dune_grass": {
+    "en": "Dune Grass",
+    "mod": "Grama de duna"
+  },
+  "block.biomesoplenty.empyreal_button": {
+    "en": "Empyreal Button"
+  },
+  "block.biomesoplenty.empyreal_door": {
+    "en": "Empyreal Door"
+  },
+  "block.biomesoplenty.empyreal_fence": {
+    "en": "Empyreal Fence"
+  },
+  "block.biomesoplenty.empyreal_fence_gate": {
+    "en": "Empyreal Fence Gate"
+  },
+  "block.biomesoplenty.empyreal_hanging_sign": {
+    "en": "Empyreal Hanging Sign"
+  },
+  "block.biomesoplenty.empyreal_leaves": {
+    "en": "Empyreal Leaves"
+  },
+  "block.biomesoplenty.empyreal_log": {
+    "en": "Empyreal Log"
+  },
+  "block.biomesoplenty.empyreal_planks": {
+    "en": "Empyreal Planks"
+  },
+  "block.biomesoplenty.empyreal_pressure_plate": {
+    "en": "Empyreal Pressure Plate"
+  },
+  "block.biomesoplenty.empyreal_sapling": {
+    "en": "Empyreal Sapling"
+  },
+  "block.biomesoplenty.empyreal_sign": {
+    "en": "Empyreal Sign"
+  },
+  "block.biomesoplenty.empyreal_slab": {
+    "en": "Empyreal Slab"
+  },
+  "block.biomesoplenty.empyreal_stairs": {
+    "en": "Empyreal Stairs"
+  },
+  "block.biomesoplenty.empyreal_trapdoor": {
+    "en": "Empyreal Trapdoor"
+  },
+  "block.biomesoplenty.empyreal_wall_sign": {
+    "en": "Empyreal Wall Sign"
+  },
+  "block.biomesoplenty.empyreal_wall_hanging_sign": {
+    "en": "Empyreal Wall Hanging Sign"
+  },
+  "block.biomesoplenty.empyreal_wood": {
+    "en": "Empyreal Wood"
+  },
+  "block.biomesoplenty.endbloom": {
+    "en": "Endbloom"
+  },
+  "block.biomesoplenty.enderphyte": {
+    "en": "Enderphyte"
+  },
+  "block.biomesoplenty.eyebulb": {
+    "en": "Eyebulb"
+  },
+  "block.biomesoplenty.fir_button": {
+    "en": "Fir Button",
+    "mod": "Botão de abeto"
+  },
+  "block.biomesoplenty.fir_door": {
+    "en": "Fir Door",
+    "mod": "Porta de abeto"
+  },
+  "block.biomesoplenty.fir_fence": {
+    "en": "Fir Fence",
+    "mod": "Cerca de abeto"
+  },
+  "block.biomesoplenty.fir_fence_gate": {
+    "en": "Fir Fence Gate",
+    "mod": "Portão de abeto"
+  },
+  "block.biomesoplenty.fir_hanging_sign": {
+    "en": "Fir Hanging Sign"
+  },
+  "block.biomesoplenty.fir_leaves": {
+    "en": "Fir Leaves",
+    "mod": "Folhas de abeto"
+  },
+  "block.biomesoplenty.fir_log": {
+    "en": "Fir Log",
+    "mod": "Tronco de abeto"
+  },
+  "block.biomesoplenty.fir_planks": {
+    "en": "Fir Planks",
+    "mod": "Tábuas de abeto"
+  },
+  "block.biomesoplenty.fir_pressure_plate": {
+    "en": "Fir Pressure Plate",
+    "mod": "Placa de pressão de abeto"
+  },
+  "block.biomesoplenty.fir_sapling": {
+    "en": "Fir Sapling",
+    "mod": "Muda de abeto"
+  },
+  "block.biomesoplenty.fir_sign": {
+    "en": "Fir Sign",
+    "mod": "Placa de abeto"
+  },
+  "block.biomesoplenty.fir_slab": {
+    "en": "Fir Slab",
+    "mod": "Laje de abeto"
+  },
+  "block.biomesoplenty.fir_stairs": {
+    "en": "Fir Stairs",
+    "mod": "Escadas de abeto"
+  },
+  "block.biomesoplenty.fir_trapdoor": {
+    "en": "Fir Trapdoor",
+    "mod": "Alçapão de abeto"
+  },
+  "block.biomesoplenty.fir_wall_sign": {
+    "en": "Fir Wall Sign",
+    "mod": "Placa de parede de "
+  },
+  "block.biomesoplenty.fir_wall_hanging_sign": {
+    "en": "Fir Wall Hanging Sign"
+  },
+  "block.biomesoplenty.fir_wood": {
+    "en": "Fir Wood",
+    "mod": "Madeira de abeto"
+  },
+  "block.biomesoplenty.flesh": {
+    "en": "Flesh",
+    "mod": "Víceras"
+  },
+  "block.biomesoplenty.flesh_tendons": {
+    "en": "Flesh Tendons",
+    "mod": "Tendões"
+  },
+  "block.biomesoplenty.flesh_tendons_strand": {
+    "en": "Flesh Tendons Strand",
+    "mod": "Fios de tendões"
+  },
+  "block.biomesoplenty.flowering_oak_leaves": {
+    "en": "Flowering Oak Leaves",
+    "mod": "Folhas de carvalho florescente"
+  },
+  "block.biomesoplenty.flowering_oak_sapling": {
+    "en": "Flowering Oak Sapling",
+    "mod": "Muda de carvalho florescente"
+  },
+  "block.biomesoplenty.glowflower": {
+    "en": "Glowflower",
+    "mod": "Lumiflor"
+  },
+  "block.biomesoplenty.glowing_moss_block": {
+    "en": "Glowing Moss Block",
+    "mod": "Bloco de musgo brilhante"
+  },
+  "block.biomesoplenty.glowing_moss_carpet": {
+    "en": "Glowing Moss Carpet",
+    "mod": "Tapete de musgo brilhante"
+  },
+  "block.biomesoplenty.glowshroom": {
+    "en": "Glowshroom",
+    "mod": "Lumimelo"
+  },
+  "block.biomesoplenty.glowshroom_block": {
+    "en": "Glowshroom Block",
+    "mod": "Bloco de lumimelo"
+  },
+  "block.biomesoplenty.glowworm_silk": {
+    "en": "Glowworm Silk",
+    "mod": "Seda vaga-lume"
+  },
+  "block.biomesoplenty.glowworm_silk_strand": {
+    "en": "Glowworm Silk Strand",
+    "mod": "Fio de seda vaga-lume"
+  },
+  "block.biomesoplenty.goldenrod": {
+    "en": "Goldenrod",
+    "mod": "Vara dourada"
+  },
+  "block.biomesoplenty.hair": {
+    "en": "Hair",
+    "mod": "Cabelo"
+  },
+  "block.biomesoplenty.hanging_cobweb": {
+    "en": "Hanging Cobweb",
+    "mod": "Teia pendurada"
+  },
+  "block.biomesoplenty.hanging_cobweb_strand": {
+    "en": "Hanging Cobweb Strand",
+    "mod": "Fio de teia pendurada"
+  },
+  "block.biomesoplenty.hellbark_button": {
+    "en": "Hellbark Button",
+    "mod": "Botão de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_door": {
+    "en": "Hellbark Door",
+    "mod": "Porta de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_fence": {
+    "en": "Hellbark Fence",
+    "mod": "Cerca de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_fence_gate": {
+    "en": "Hellbark Fence Gate",
+    "mod": "Portinhola de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_hanging_sign": {
+    "en": "Hellbark Hanging Sign"
+  },
+  "block.biomesoplenty.hellbark_leaves": {
+    "en": "Hellbark Leaves",
+    "mod": "Folhas de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_log": {
+    "en": "Hellbark Log",
+    "mod": "Tronco de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_planks": {
+    "en": "Hellbark Planks",
+    "mod": "Tábuas de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_pressure_plate": {
+    "en": "Hellbark Pressure Plate",
+    "mod": "Placa de pressão de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_sapling": {
+    "en": "Hellbark Sapling",
+    "mod": "Muda de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_sign": {
+    "en": "Hellbark Sign",
+    "mod": "Placa de madeira do submundo"
+  },
+  "block.biomesoplenty.hellbark_slab": {
+    "en": "Hellbark Slab",
+    "mod": "Laje de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_stairs": {
+    "en": "Hellbark Stairs",
+    "mod": "Escadas de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_trapdoor": {
+    "en": "Hellbark Trapdoor",
+    "mod": "Alçapão de árvore do submundo"
+  },
+  "block.biomesoplenty.hellbark_wall_sign": {
+    "en": "Hellbark Wall Sign",
+    "mod": "Placa de parede de madeira do submundo"
+  },
+  "block.biomesoplenty.hellbark_wall_hanging_sign": {
+    "en": "Hellbark Wall Hanging Sign"
+  },
+  "block.biomesoplenty.hellbark_wood": {
+    "en": "Hellbark Wood",
+    "mod": "Madeira do submundo"
+  },
+  "block.biomesoplenty.high_grass": {
+    "en": "High Grass"
+  },
+  "block.biomesoplenty.high_grass_plant": {
+    "en": "High Grass Plant"
+  },
+  "block.biomesoplenty.huge_clover_petal": {
+    "en": "Huge Clover Petal",
+    "mod": "Pétala de trevo gigante"
+  },
+  "block.biomesoplenty.huge_lily_pad": {
+    "en": "Huge Lily Pad"
+  },
+  "block.biomesoplenty.icy_iris": {
+    "en": "Icy Iris"
+  },
+  "block.biomesoplenty.jacaranda_button": {
+    "en": "Jacaranda Button",
+    "mod": "Botão de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_door": {
+    "en": "Jacaranda Door",
+    "mod": "Porta de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_fence": {
+    "en": "Jacaranda Fence",
+    "mod": "Cerca de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_fence_gate": {
+    "en": "Jacaranda Fence Gate",
+    "mod": "Portão de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_hanging_sign": {
+    "en": "Jacaranda Hanging Sign"
+  },
+  "block.biomesoplenty.jacaranda_leaves": {
+    "en": "Jacaranda Leaves",
+    "mod": "Folhas de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_log": {
+    "en": "Jacaranda Log",
+    "mod": "Tronco de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_planks": {
+    "en": "Jacaranda Planks",
+    "mod": "Tábuas de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_pressure_plate": {
+    "en": "Jacaranda Pressure Plate",
+    "mod": "Placa de pressão de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_sapling": {
+    "en": "Jacaranda Sapling",
+    "mod": "Muda de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_sign": {
+    "en": "Jacaranda Sign",
+    "mod": "Placa de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_slab": {
+    "en": "Jacaranda Slab",
+    "mod": "Laje de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_stairs": {
+    "en": "Jacaranda Stairs",
+    "mod": "Escadas de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_trapdoor": {
+    "en": "Jacaranda Trapdoor",
+    "mod": "Alçapão de jacarandá"
+  },
+  "block.biomesoplenty.jacaranda_wall_sign": {
+    "en": "Jacaranda Wall Sign"
+  },
+  "block.biomesoplenty.jacaranda_wall_hanging_sign": {
+    "en": "Jacaranda Wall Hanging Sign"
+  },
+  "block.biomesoplenty.jacaranda_wood": {
+    "en": "Jacaranda Wood",
+    "mod": "Madeira de jacarandá"
+  },
+  "block.biomesoplenty.large_rose_quartz_bud": {
+    "en": "Large Rose Quartz Bud",
+    "mod": "Cristal de quartzo rosa grande"
+  },
+  "block.biomesoplenty.lavender": {
+    "en": "Lavender",
+    "mod": "Lavanda"
+  },
+  "block.biomesoplenty.lumaloop": {
+    "en": "Lumaloop"
+  },
+  "block.biomesoplenty.lumaloop_plant": {
+    "en": "Lumaloop Plant"
+  },
+  "block.biomesoplenty.magic_button": {
+    "en": "Magic Button",
+    "mod": "Botão de madeira mágica"
+  },
+  "block.biomesoplenty.magic_door": {
+    "en": "Magic Door",
+    "mod": "Porta de madeira mágica"
+  },
+  "block.biomesoplenty.magic_fence": {
+    "en": "Magic Fence",
+    "mod": "Cerca de madeira mágica"
+  },
+  "block.biomesoplenty.magic_fence_gate": {
+    "en": "Magic Fence Gate",
+    "mod": "Portão de madeira mágica"
+  },
+  "block.biomesoplenty.magic_hanging_sign": {
+    "en": "Magic Hanging Sign"
+  },
+  "block.biomesoplenty.magic_leaves": {
+    "en": "Magic Leaves",
+    "mod": "Folhas de árvore mágica"
+  },
+  "block.biomesoplenty.magic_log": {
+    "en": "Magic Log",
+    "mod": "Tronco de árvore mágica"
+  },
+  "block.biomesoplenty.magic_planks": {
+    "en": "Magic Planks",
+    "mod": "Tábuas de madeira mágica"
+  },
+  "block.biomesoplenty.magic_pressure_plate": {
+    "en": "Magic Pressure Plate",
+    "mod": "Placa de pressão de madeira mágica"
+  },
+  "block.biomesoplenty.magic_sapling": {
+    "en": "Magic Sapling",
+    "mod": "Muda de árvore mágica"
+  },
+  "block.biomesoplenty.magic_sign": {
+    "en": "Magic Sign",
+    "mod": "Placa de madeira mágica"
+  },
+  "block.biomesoplenty.magic_slab": {
+    "en": "Magic Slab",
+    "mod": "Laje de madeira mágica"
+  },
+  "block.biomesoplenty.magic_stairs": {
+    "en": "Magic Stairs",
+    "mod": "Escadas de madeira mágica"
+  },
+  "block.biomesoplenty.magic_trapdoor": {
+    "en": "Magic Trapdoor",
+    "mod": "Alçapão de madeira mágica"
+  },
+  "block.biomesoplenty.magic_wall_sign": {
+    "en": "Magic Wall Sign",
+    "mod": "Placa de parede de madeira mágica"
+  },
+  "block.biomesoplenty.magic_wall_hanging_sign": {
+    "en": "Magic Wall Hanging Sign"
+  },
+  "block.biomesoplenty.magic_wood": {
+    "en": "Magic Wood",
+    "mod": "Madeira mágica"
+  },
+  "block.biomesoplenty.mahogany_button": {
+    "en": "Mahogany Button",
+    "mod": "Botão de mogno"
+  },
+  "block.biomesoplenty.mahogany_door": {
+    "en": "Mahogany Door",
+    "mod": "Porta de mogno"
+  },
+  "block.biomesoplenty.mahogany_fence": {
+    "en": "Mahogany Fence",
+    "mod": "Cerca de mogno"
+  },
+  "block.biomesoplenty.mahogany_fence_gate": {
+    "en": "Mahogany Fence Gate",
+    "mod": "Portão de mogno"
+  },
+  "block.biomesoplenty.mahogany_hanging_sign": {
+    "en": "Mahogany Hanging Sign"
+  },
+  "block.biomesoplenty.mahogany_leaves": {
+    "en": "Mahogany Leaves",
+    "mod": "Folhas de mogno"
+  },
+  "block.biomesoplenty.mahogany_log": {
+    "en": "Mahogany Log",
+    "mod": "Tronco de mogno"
+  },
+  "block.biomesoplenty.mahogany_planks": {
+    "en": "Mahogany Planks",
+    "mod": "Tábuas de mogno"
+  },
+  "block.biomesoplenty.mahogany_pressure_plate": {
+    "en": "Mahogany Pressure Plate",
+    "mod": "Placa de pressão de mogno"
+  },
+  "block.biomesoplenty.mahogany_sapling": {
+    "en": "Mahogany Sapling",
+    "mod": "Muda de mogno"
+  },
+  "block.biomesoplenty.mahogany_sign": {
+    "en": "Mahogany Sign",
+    "mod": "Placa de mogno"
+  },
+  "block.biomesoplenty.mahogany_slab": {
+    "en": "Mahogany Slab",
+    "mod": "Laje de mogno"
+  },
+  "block.biomesoplenty.mahogany_stairs": {
+    "en": "Mahogany Stairs",
+    "mod": "Escadas de mogno"
+  },
+  "block.biomesoplenty.mahogany_trapdoor": {
+    "en": "Mahogany Trapdoor",
+    "mod": "Alçapão de mogno"
+  },
+  "block.biomesoplenty.mahogany_wall_sign": {
+    "en": "Mahogany Wall Sign",
+    "mod": "Placa de parede de mogno"
+  },
+  "block.biomesoplenty.mahogany_wall_hanging_sign": {
+    "en": "Mahogany Wall Hanging Sign"
+  },
+  "block.biomesoplenty.mahogany_wood": {
+    "en": "Mahogany Wood",
+    "mod": "Madeira de mogno"
+  },
+  "block.biomesoplenty.maple_button": {
+    "en": "Maple Button"
+  },
+  "block.biomesoplenty.maple_door": {
+    "en": "Maple Door"
+  },
+  "block.biomesoplenty.maple_fence": {
+    "en": "Maple Fence"
+  },
+  "block.biomesoplenty.maple_fence_gate": {
+    "en": "Maple Fence Gate"
+  },
+  "block.biomesoplenty.maple_hanging_sign": {
+    "en": "Maple Hanging Sign"
+  },
+  "block.biomesoplenty.maple_log": {
+    "en": "Maple Log"
+  },
+  "block.biomesoplenty.maple_planks": {
+    "en": "Maple Planks"
+  },
+  "block.biomesoplenty.maple_pressure_plate": {
+    "en": "Maple Pressure Plate"
+  },
+  "block.biomesoplenty.maple_sign": {
+    "en": "Maple Sign"
+  },
+  "block.biomesoplenty.maple_slab": {
+    "en": "Maple Slab"
+  },
+  "block.biomesoplenty.maple_stairs": {
+    "en": "Maple Stairs"
+  },
+  "block.biomesoplenty.maple_trapdoor": {
+    "en": "Maple Trapdoor"
+  },
+  "block.biomesoplenty.maple_wall_sign": {
+    "en": "Maple Wall Sign"
+  },
+  "block.biomesoplenty.maple_wall_hanging_sign": {
+    "en": "Maple Wall Hanging Sign"
+  },
+  "block.biomesoplenty.maple_wood": {
+    "en": "Maple Wood"
+  },
+  "block.biomesoplenty.medium_rose_quartz_bud": {
+    "en": "Medium Rose Quartz Bud",
+    "mod": "Cristal de quartzo rosa médio"
+  },
+  "block.biomesoplenty.mossy_black_sand": {
+    "en": "Mossy Black Sand"
+  },
+  "block.biomesoplenty.null_end_stone": {
+    "en": "En�d��St�o�ne"
+  },
+  "block.biomesoplenty.orange_cosmos": {
+    "en": "Orange Cosmos",
+    "mod": "Cosmo-alaranjado"
+  },
+  "block.biomesoplenty.orange_maple_leaf_pile": {
+    "en": "Orange Maple Leaf Pile"
+  },
+  "block.biomesoplenty.orange_maple_leaves": {
+    "en": "Orange Maple Leaves"
+  },
+  "block.biomesoplenty.orange_maple_sapling": {
+    "en": "Orange Maple Sapling"
+  },
+  "block.biomesoplenty.orange_sand": {
+    "en": "Orange Sand",
+    "mod": "Areia laranja"
+  },
+  "block.biomesoplenty.orange_sandstone": {
+    "en": "Orange Sandstone",
+    "mod": "Arenito laranja"
+  },
+  "block.biomesoplenty.orange_sandstone_slab": {
+    "en": "Orange Sandstone Slab",
+    "mod": "Laje de arenito laranja"
+  },
+  "block.biomesoplenty.orange_sandstone_stairs": {
+    "en": "Orange Sandstone Stairs",
+    "mod": "Escadas de arenito laranja"
+  },
+  "block.biomesoplenty.orange_sandstone_wall": {
+    "en": "Orange Sandstone Wall",
+    "mod": "Muro de arenito laranja"
+  },
+  "block.biomesoplenty.origin_grass_block": {
+    "en": "Origin Grass Block",
+    "mod": "Bloco de grama primordial"
+  },
+  "block.biomesoplenty.origin_leaves": {
+    "en": "Origin Leaves",
+    "mod": "Folhas primordiais"
+  },
+  "block.biomesoplenty.origin_sapling": {
+    "en": "Origin Sapling",
+    "mod": "Muda primordial"
+  },
+  "block.biomesoplenty.palm_button": {
+    "en": "Palm Button",
+    "mod": "Botão de palmeira"
+  },
+  "block.biomesoplenty.palm_door": {
+    "en": "Palm Door",
+    "mod": "Porta de palmeira"
+  },
+  "block.biomesoplenty.palm_fence": {
+    "en": "Palm Fence",
+    "mod": "Cerca de palmeira"
+  },
+  "block.biomesoplenty.palm_fence_gate": {
+    "en": "Palm Fence Gate",
+    "mod": "Portão de palmeira"
+  },
+  "block.biomesoplenty.palm_hanging_sign": {
+    "en": "Palm Hanging Sign"
+  },
+  "block.biomesoplenty.palm_leaves": {
+    "en": "Palm Leaves",
+    "mod": "Folhas de palmeira"
+  },
+  "block.biomesoplenty.palm_log": {
+    "en": "Palm Log",
+    "mod": "Tronco de palmeira"
+  },
+  "block.biomesoplenty.palm_planks": {
+    "en": "Palm Planks",
+    "mod": "Tábuas de palmeira"
+  },
+  "block.biomesoplenty.palm_pressure_plate": {
+    "en": "Palm Pressure Plate",
+    "mod": "Placa de pressão de palmeira"
+  },
+  "block.biomesoplenty.palm_sapling": {
+    "en": "Palm Sapling",
+    "mod": "Muda de palmeira"
+  },
+  "block.biomesoplenty.palm_sign": {
+    "en": "Palm Sign",
+    "mod": "Placa de palmeira"
+  },
+  "block.biomesoplenty.palm_slab": {
+    "en": "Palm Slab",
+    "mod": "Laje de palmeira"
+  },
+  "block.biomesoplenty.palm_stairs": {
+    "en": "Palm Stairs",
+    "mod": "Escadas de palmeira"
+  },
+  "block.biomesoplenty.palm_trapdoor": {
+    "en": "Palm Trapdoor",
+    "mod": "Alçapão de palmeira"
+  },
+  "block.biomesoplenty.palm_wall_sign": {
+    "en": "Palm Wall Sign",
+    "mod": "Placa de parede de palmeira"
+  },
+  "block.biomesoplenty.palm_wall_hanging_sign": {
+    "en": "Palm Wall Hanging Sign"
+  },
+  "block.biomesoplenty.palm_wood": {
+    "en": "Palm Wood",
+    "mod": "Madeira de palmeira"
+  },
+  "block.biomesoplenty.pine_button": {
+    "en": "Pine Button"
+  },
+  "block.biomesoplenty.pine_door": {
+    "en": "Pine Door"
+  },
+  "block.biomesoplenty.pine_fence": {
+    "en": "Pine Fence"
+  },
+  "block.biomesoplenty.pine_fence_gate": {
+    "en": "Pine Fence Gate"
+  },
+  "block.biomesoplenty.pine_hanging_sign": {
+    "en": "Pine Hanging Sign"
+  },
+  "block.biomesoplenty.pine_leaves": {
+    "en": "Pine Leaves"
+  },
+  "block.biomesoplenty.pine_log": {
+    "en": "Pine Log"
+  },
+  "block.biomesoplenty.pine_planks": {
+    "en": "Pine Planks"
+  },
+  "block.biomesoplenty.pine_pressure_plate": {
+    "en": "Pine Pressure Plate"
+  },
+  "block.biomesoplenty.pine_sapling": {
+    "en": "Pine Sapling"
+  },
+  "block.biomesoplenty.pine_sign": {
+    "en": "Pine Sign"
+  },
+  "block.biomesoplenty.pine_slab": {
+    "en": "Pine Slab"
+  },
+  "block.biomesoplenty.pine_stairs": {
+    "en": "Pine Stairs"
+  },
+  "block.biomesoplenty.pine_trapdoor": {
+    "en": "Pine Trapdoor"
+  },
+  "block.biomesoplenty.pine_wall_sign": {
+    "en": "Pine Wall Sign"
+  },
+  "block.biomesoplenty.pine_wall_hanging_sign": {
+    "en": "Pine Wall Hanging Sign"
+  },
+  "block.biomesoplenty.pine_wood": {
+    "en": "Pine Wood"
+  },
+  "block.biomesoplenty.pink_daffodil": {
+    "en": "Pink Daffodil",
+    "mod": "Narciso-rosa"
+  },
+  "block.biomesoplenty.pink_hibiscus": {
+    "en": "Pink Hibiscus",
+    "mod": "Hibisco-rosa"
+  },
+  "block.biomesoplenty.porous_flesh": {
+    "en": "Porous Flesh",
+    "mod": "Carne porosa"
+  },
+  "block.biomesoplenty.potted_burning_blossom": {
+    "en": "Potted Burning Blossom",
+    "mod": "Flor-ardente envasada"
+  },
+  "block.biomesoplenty.potted_cypress_sapling": {
+    "en": "Potted Cypress Sapling"
+  },
+  "block.biomesoplenty.potted_dead_sapling": {
+    "en": "Potted Dead Sapling",
+    "mod": "Muda de árvore morta envasada"
+  },
+  "block.biomesoplenty.potted_empyreal_sapling": {
+    "en": "Potted Empyreal Sapling"
+  },
+  "block.biomesoplenty.potted_endbloom": {
+    "en": "Potted Endbloom"
+  },
+  "block.biomesoplenty.potted_fir_sapling": {
+    "en": "Potted Fir Sapling",
+    "mod": "Muda de abeto envasada"
+  },
+  "block.biomesoplenty.potted_flowering_oak_sapling": {
+    "en": "Potted Flowering Oak Sapling",
+    "mod": "Muda de carvalho florido envasada"
+  },
+  "block.biomesoplenty.potted_glowflower": {
+    "en": "Potted Glowflower",
+    "mod": "Flor-brilhante envasada"
+  },
+  "block.biomesoplenty.potted_glowshroom": {
+    "en": "Potted Glowshroom",
+    "mod": "Cogumelos brilhantes envasado"
+  },
+  "block.biomesoplenty.potted_hellbark_sapling": {
+    "en": "Potted Hellbark Sapling",
+    "mod": "Muda de árvore do submundo envasada"
+  },
+  "block.biomesoplenty.potted_jacaranda_sapling": {
+    "en": "Potted Jacaranda Sapling",
+    "mod": "Muda de jacarandá envasada"
+  },
+  "block.biomesoplenty.potted_lavender": {
+    "en": "Potted Lavender",
+    "mod": "Lavanda envasada"
+  },
+  "block.biomesoplenty.potted_magic_sapling": {
+    "en": "Potted Magic Sapling",
+    "mod": "Muda mágica envasada"
+  },
+  "block.biomesoplenty.potted_mahogany_sapling": {
+    "en": "Potted Mahogany Sapling",
+    "mod": "Muda de mogno envasada"
+  },
+  "block.biomesoplenty.potted_orange_maple_sapling": {
+    "en": "Potted Orange Maple Sapling"
+  },
+  "block.biomesoplenty.potted_orange_cosmos": {
+    "en": "Potted Orange Cosmos",
+    "mod": "Cosmo-alaranjado envasado"
+  },
+  "block.biomesoplenty.potted_origin_sapling": {
+    "en": "Potted Origin Sapling",
+    "mod": "Muda originária envasada"
+  },
+  "block.biomesoplenty.potted_palm_sapling": {
+    "en": "Potted Palm Sapling",
+    "mod": "Muda de palmeira envasada"
+  },
+  "block.biomesoplenty.potted_pine_sapling": {
+    "en": "Potted Pine Sapling"
+  },
+  "block.biomesoplenty.potted_pink_daffodil": {
+    "en": "Potted Pink Daffodil",
+    "mod": "Narciso-rosa envasado"
+  },
+  "block.biomesoplenty.potted_pink_hibiscus": {
+    "en": "Potted Pink Hibiscus",
+    "mod": "Hibisco-rosa envasado"
+  },
+  "block.biomesoplenty.potted_rainbow_birch_sapling": {
+    "en": "Potted Rainbow Birch Sapling",
+    "mod": "Muda de bétula arco-íris envasada"
+  },
+  "block.biomesoplenty.potted_redwood_sapling": {
+    "en": "Potted Redwood Sapling",
+    "mod": "Muda de pau-brasil envasada"
+  },
+  "block.biomesoplenty.potted_red_maple_sapling": {
+    "en": "Potted Red Maple Sapling"
+  },
+  "block.biomesoplenty.potted_rose": {
+    "en": "Potted Rose",
+    "mod": "Rosa envasada"
+  },
+  "block.biomesoplenty.potted_sprout": {
+    "en": "Potted Sprout",
+    "mod": "Broto envasado"
+  },
+  "block.biomesoplenty.potted_tiny_cactus": {
+    "en": "Potted Tiny Cactus"
+  },
+  "block.biomesoplenty.potted_toadstool": {
+    "en": "Potted Toadstool",
+    "mod": "Cogumelo magro envasado"
+  },
+  "block.biomesoplenty.potted_umbran_sapling": {
+    "en": "Potted Umbran Sapling",
+    "mod": "Muda de árvore sinistra envasada"
+  },
+  "block.biomesoplenty.potted_violet": {
+    "en": "Potted Violet",
+    "mod": "Violeta envasada"
+  },
+  "block.biomesoplenty.potted_snowblossom_sapling": {
+    "en": "Potted Snowblossom Sapling"
+  },
+  "block.biomesoplenty.potted_white_lavender": {
+    "en": "Potted White Lavender"
+  },
+  "block.biomesoplenty.potted_willow_sapling": {
+    "en": "Potted Willow Sapling",
+    "mod": "Muda de salgueiro envasada"
+  },
+  "block.biomesoplenty.potted_wilted_lily": {
+    "en": "Potted Wilted Lily",
+    "mod": "Lírio envasado"
+  },
+  "block.biomesoplenty.potted_yellow_maple_sapling": {
+    "en": "Potted Yellow Maple Sapling"
+  },
+  "block.biomesoplenty.pus_bubble": {
+    "en": "Pus Bubble",
+    "mod": "Bolha de pus"
+  },
+  "block.biomesoplenty.rainbow_birch_leaves": {
+    "en": "Rainbow Birch Leaves",
+    "mod": "Folhas de bétula arco-íris"
+  },
+  "block.biomesoplenty.rainbow_birch_sapling": {
+    "en": "Rainbow Birch Sapling",
+    "mod": "Muda de bétula arco-íris"
+  },
+  "block.biomesoplenty.red_maple_leaf_pile": {
+    "en": "Red Maple Leaf Pile"
+  },
+  "block.biomesoplenty.red_maple_leaves": {
+    "en": "Red Maple Leaves"
+  },
+  "block.biomesoplenty.red_maple_sapling": {
+    "en": "Red Maple Sapling"
+  },
+  "block.biomesoplenty.redwood_button": {
+    "en": "Redwood Button",
+    "mod": "Botão de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_door": {
+    "en": "Redwood Door",
+    "mod": "Porta de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_fence": {
+    "en": "Redwood Fence",
+    "mod": "Cerca de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_fence_gate": {
+    "en": "Redwood Fence Gate",
+    "mod": "Portão de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_hanging_sign": {
+    "en": "Redwood Hanging Sign"
+  },
+  "block.biomesoplenty.redwood_leaves": {
+    "en": "Redwood Leaves",
+    "mod": "Folhas de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_log": {
+    "en": "Redwood Log",
+    "mod": "Tronco de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_planks": {
+    "en": "Redwood Planks",
+    "mod": "Tábuas de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_pressure_plate": {
+    "en": "Redwood Pressure Plate",
+    "mod": "Placa de pressão de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_sapling": {
+    "en": "Redwood Sapling",
+    "mod": "Muda de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_sign": {
+    "en": "Redwood Sign",
+    "mod": "Placa de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_slab": {
+    "en": "Redwood Slab",
+    "mod": "Laje de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_stairs": {
+    "en": "Redwood Stairs",
+    "mod": "Escadas de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_trapdoor": {
+    "en": "Redwood Trapdoor",
+    "mod": "Alçapão de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_wall_sign": {
+    "en": "Redwood Wall Sign",
+    "mod": "Placa de parede de pau-brasil"
+  },
+  "block.biomesoplenty.redwood_wall_hanging_sign": {
+    "en": "Redwood Wall Hanging Sign"
+  },
+  "block.biomesoplenty.redwood_wood": {
+    "en": "Redwood Wood",
+    "mod": "Madeira de pau-brasil"
+  },
+  "block.biomesoplenty.reed": {
+    "en": "Reed",
+    "mod": "Junco"
+  },
+  "block.biomesoplenty.rose": {
+    "en": "Rose",
+    "mod": "Rosa"
+  },
+  "block.biomesoplenty.rose_quartz_block": {
+    "en": "Block of Rose Quartz",
+    "mod": "Bloco de quartzo rosa"
+  },
+  "block.biomesoplenty.rose_quartz_cluster": {
+    "en": "Rose Quartz Cluster",
+    "mod": "Drusa de quartzo rosa"
+  },
+  "block.biomesoplenty.sea_oats": {
+    "en": "Sea Oats",
+    "mod": "Aveia do mar"
+  },
+  "block.biomesoplenty.small_rose_quartz_bud": {
+    "en": "Small Rose Quartz Bud",
+    "mod": "Cristal de quartzo rosa pequeno"
+  },
+  "block.biomesoplenty.smooth_black_sandstone": {
+    "en": "Smooth Black Sandstone",
+    "mod": "Arenito preto liso"
+  },
+  "block.biomesoplenty.smooth_black_sandstone_slab": {
+    "en": "Smooth Black Sandstone Slab",
+    "mod": "Laje de arenito preto liso"
+  },
+  "block.biomesoplenty.smooth_black_sandstone_stairs": {
+    "en": "Smooth Black Sandstone Stairs",
+    "mod": "Escadas de arenito preto liso"
+  },
+  "block.biomesoplenty.smooth_orange_sandstone": {
+    "en": "Smooth Orange Sandstone",
+    "mod": "Arenito laranja liso"
+  },
+  "block.biomesoplenty.smooth_orange_sandstone_slab": {
+    "en": "Smooth Orange Sandstone Slab",
+    "mod": " Laje de arenito laranja liso"
+  },
+  "block.biomesoplenty.smooth_orange_sandstone_stairs": {
+    "en": "Smooth Orange Sandstone Stairs",
+    "mod": "Escadas de arenito laranja liso"
+  },
+  "block.biomesoplenty.smooth_white_sandstone": {
+    "en": "Smooth White Sandstone",
+    "mod": "Arenito branco liso"
+  },
+  "block.biomesoplenty.smooth_white_sandstone_slab": {
+    "en": "Smooth White Sandstone Slab",
+    "mod": "Laje de arenito branco liso"
+  },
+  "block.biomesoplenty.smooth_white_sandstone_stairs": {
+    "en": "Smooth White Sandstone Stairs",
+    "mod": "Escadas de arenito branco liso"
+  },
+  "block.biomesoplenty.snowblossom_leaves": {
+    "en": "Snowblossom Leaves"
+  },
+  "block.biomesoplenty.snowblossom_sapling": {
+    "en": "Snowblossom Sapling"
+  },
+  "block.biomesoplenty.spanish_moss": {
+    "en": "Spanish Moss",
+    "mod": "Barba-de-velho"
+  },
+  "block.biomesoplenty.spanish_moss_plant": {
+    "en": "Spanish Moss Plant",
+    "mod": "Planta de musgo espanhol"
+  },
+  "block.biomesoplenty.spider_egg": {
+    "en": "Spider Egg",
+    "mod": "Ovo de aranha"
+  },
+  "block.biomesoplenty.sprout": {
+    "en": "Sprout",
+    "mod": "Broto"
+  },
+  "block.biomesoplenty.stringy_cobweb": {
+    "en": "Stringy Cobweb",
+    "mod": "Teia pegajosa"
+  },
+  "block.biomesoplenty.stripped_dead_log": {
+    "en": "Stripped Dead Log",
+    "mod": "Tronco de árvore morta descascado"
+  },
+  "block.biomesoplenty.stripped_dead_wood": {
+    "en": "Stripped Dead Wood",
+    "mod": "Madeira de árvore morta descascada"
+  },
+  "block.biomesoplenty.stripped_empyreal_log": {
+    "en": "Stripped Empyreal Log"
+  },
+  "block.biomesoplenty.stripped_empyreal_wood": {
+    "en": "Stripped Empyreal Wood"
+  },
+  "block.biomesoplenty.stripped_fir_log": {
+    "en": "Stripped Fir Log",
+    "mod": "Tronco de abeto descascado"
+  },
+  "block.biomesoplenty.stripped_fir_wood": {
+    "en": "Stripped Fir Wood",
+    "mod": "Madeira de abeto descascada"
+  },
+  "block.biomesoplenty.stripped_hellbark_log": {
+    "en": "Stripped Hellbark Log",
+    "mod": "Tronco de árvore do submundo"
+  },
+  "block.biomesoplenty.stripped_hellbark_wood": {
+    "en": "Stripped Hellbark Wood",
+    "mod": "Madeira de árvore do submundo"
+  },
+  "block.biomesoplenty.stripped_jacaranda_log": {
+    "en": "Stripped Jacaranda Log",
+    "mod": "Tronco de jacarandá descascado"
+  },
+  "block.biomesoplenty.stripped_jacaranda_wood": {
+    "en": "Stripped Jacaranda Wood",
+    "mod": "Madeira de jacarandá descascada"
+  },
+  "block.biomesoplenty.stripped_magic_log": {
+    "en": "Stripped Magic Log",
+    "mod": "Tronco de árvore mágica descascado"
+  },
+  "block.biomesoplenty.stripped_magic_wood": {
+    "en": "Stripped Magic Wood",
+    "mod": "Madeira mágica descascada"
+  },
+  "block.biomesoplenty.stripped_mahogany_log": {
+    "en": "Stripped Mahogany Log",
+    "mod": "Tronco de mogno descascado"
+  },
+  "block.biomesoplenty.stripped_mahogany_wood": {
+    "en": "Stripped Mahogany Wood",
+    "mod": "Madeira de mogno descascado"
+  },
+  "block.biomesoplenty.stripped_maple_log": {
+    "en": "Stripped Maple Log"
+  },
+  "block.biomesoplenty.stripped_maple_wood": {
+    "en": "Stripped Maple Wood"
+  },
+  "block.biomesoplenty.stripped_palm_log": {
+    "en": "Stripped Palm Log",
+    "mod": "Tronco de palmeira descascado"
+  },
+  "block.biomesoplenty.stripped_palm_wood": {
+    "en": "Stripped Palm Wood",
+    "mod": "Madeira de palmeira descascada"
+  },
+  "block.biomesoplenty.stripped_pine_log": {
+    "en": "Stripped Pine Log"
+  },
+  "block.biomesoplenty.stripped_pine_wood": {
+    "en": "Stripped Pine Wood"
+  },
+  "block.biomesoplenty.stripped_redwood_log": {
+    "en": "Stripped Redwood Log",
+    "mod": "Tronco de pau-brasil descascado"
+  },
+  "block.biomesoplenty.stripped_redwood_wood": {
+    "en": "Stripped Redwood Wood",
+    "mod": "Madeira de pau-brasil descascada"
+  },
+  "block.biomesoplenty.stripped_umbran_log": {
+    "en": "Stripped Umbran Log",
+    "mod": "Tronco de árvore sinistra descascado"
+  },
+  "block.biomesoplenty.stripped_umbran_wood": {
+    "en": "Stripped Umbran Wood",
+    "mod": "Madeira sinistra descascada"
+  },
+  "block.biomesoplenty.stripped_willow_log": {
+    "en": "Stripped Willow Log",
+    "mod": "Tronco de salgueiro descascado"
+  },
+  "block.biomesoplenty.stripped_willow_wood": {
+    "en": "Stripped Willow Wood",
+    "mod": "Madeira de salgueiro descascada"
+  },
+  "block.biomesoplenty.tall_lavender": {
+    "en": "Tall Lavender"
+  },
+  "block.biomesoplenty.tall_white_lavender": {
+    "en": "Tall White Lavender"
+  },
+  "block.biomesoplenty.thermal_calcite": {
+    "en": "Thermal Calcite"
+  },
+  "block.biomesoplenty.thermal_calcite_vent": {
+    "en": "Thermal Calcite Vent"
+  },
+  "block.biomesoplenty.tiny_cactus": {
+    "en": "Tiny Cactus"
+  },
+  "block.biomesoplenty.toadstool": {
+    "en": "Toadstool",
+    "mod": "Cogumelo magro"
+  },
+  "block.biomesoplenty.toadstool_block": {
+    "en": "Toadstool Block",
+    "mod": "Bloco de cogumelo magro"
+  },
+  "block.biomesoplenty.tundra_shrub": {
+    "en": "Tundra Shrub"
+  },
+  "block.biomesoplenty.umbran_button": {
+    "en": "Umbran Button",
+    "mod": "Botão de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_door": {
+    "en": "Umbran Door",
+    "mod": "Porta de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_fence": {
+    "en": "Umbran Fence",
+    "mod": "Cerca de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_fence_gate": {
+    "en": "Umbran Fence Gate",
+    "mod": "Portão de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_hanging_sign": {
+    "en": "Umbran Hanging Sign"
+  },
+  "block.biomesoplenty.umbran_leaves": {
+    "en": "Umbran Leaves",
+    "mod": "Folhas de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_log": {
+    "en": "Umbran Log",
+    "mod": "Tronco de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_planks": {
+    "en": "Umbran Planks",
+    "mod": "Tábuas de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_pressure_plate": {
+    "en": "Umbran Pressure Plate",
+    "mod": "Placa de pressão de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_sapling": {
+    "en": "Umbran Sapling",
+    "mod": "Muda de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_sign": {
+    "en": "Umbran Sign",
+    "mod": "Placa de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_slab": {
+    "en": "Umbran Slab",
+    "mod": "Laje de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_stairs": {
+    "en": "Umbran Stairs",
+    "mod": "Escadas de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_trapdoor": {
+    "en": "Umbran Trapdoor",
+    "mod": "Alçapão de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_wall_sign": {
+    "en": "Umbran Wall Sign",
+    "mod": "Placa de parede de árvore sinistra"
+  },
+  "block.biomesoplenty.umbran_wall_hanging_sign": {
+    "en": "Umbran Wall Hanging Sign"
+  },
+  "block.biomesoplenty.umbran_wood": {
+    "en": "Umbran Wood",
+    "mod": "Madeira sinistra"
+  },
+  "block.biomesoplenty.unmapped_end_stone": {
+    "en": "§mEnd Stone"
+  },
+  "block.biomesoplenty.violet": {
+    "en": "Violet",
+    "mod": "Violeta"
+  },
+  "block.biomesoplenty.watergrass": {
+    "en": "Watergrass",
+    "mod": "Capim-d'água"
+  },
+  "block.biomesoplenty.waterlily": {
+    "en": "Waterlily"
+  },
+  "block.biomesoplenty.webbing": {
+    "en": "Webbing",
+    "mod": "Emaranhado de teias"
+  },
+  "block.biomesoplenty.white_lavender": {
+    "en": "White Lavender"
+  },
+  "block.biomesoplenty.white_petals": {
+    "en": "White Petals"
+  },
+  "block.biomesoplenty.white_sand": {
+    "en": "White Sand",
+    "mod": "Areia branca"
+  },
+  "block.biomesoplenty.white_sandstone": {
+    "en": "White Sandstone",
+    "mod": "Arenito branco"
+  },
+  "block.biomesoplenty.white_sandstone_slab": {
+    "en": "White Sandstone Slab",
+    "mod": "Laje de arenito branco"
+  },
+  "block.biomesoplenty.white_sandstone_stairs": {
+    "en": "White Sandstone Stairs",
+    "mod": "Escadas de arenito branco"
+  },
+  "block.biomesoplenty.white_sandstone_wall": {
+    "en": "White Sandstone Wall",
+    "mod": "Muro de arenito branco"
+  },
+  "block.biomesoplenty.wildflower": {
+    "en": "Wildflower",
+    "mod": "Flor-silvestre"
+  },
+  "block.biomesoplenty.willow_button": {
+    "en": "Willow Button",
+    "mod": "Botão de salgueiro"
+  },
+  "block.biomesoplenty.willow_door": {
+    "en": "Willow Door",
+    "mod": "Porta de salgueiro"
+  },
+  "block.biomesoplenty.willow_fence": {
+    "en": "Willow Fence",
+    "mod": "Cerca de salgueiro"
+  },
+  "block.biomesoplenty.willow_fence_gate": {
+    "en": "Willow Fence Gate",
+    "mod": "Portão de salgueiro"
+  },
+  "block.biomesoplenty.willow_hanging_sign": {
+    "en": "Willow Hanging Sign"
+  },
+  "block.biomesoplenty.willow_leaves": {
+    "en": "Willow Leaves",
+    "mod": "Folhas de salgueiro"
+  },
+  "block.biomesoplenty.willow_log": {
+    "en": "Willow Log",
+    "mod": "Tronco de salgueiro"
+  },
+  "block.biomesoplenty.willow_planks": {
+    "en": "Willow Planks",
+    "mod": "Tábuas de salgueiro"
+  },
+  "block.biomesoplenty.willow_pressure_plate": {
+    "en": "Willow Pressure Plate",
+    "mod": "Placa de pressão de salgueiro"
+  },
+  "block.biomesoplenty.willow_sapling": {
+    "en": "Willow Sapling",
+    "mod": "Muda de salgueiro"
+  },
+  "block.biomesoplenty.willow_sign": {
+    "en": "Willow Sign",
+    "mod": "Placa de salgueiro"
+  },
+  "block.biomesoplenty.willow_slab": {
+    "en": "Willow Slab",
+    "mod": "Laje de salgueiro"
+  },
+  "block.biomesoplenty.willow_stairs": {
+    "en": "Willow Stairs",
+    "mod": "Escadas de salgueiro"
+  },
+  "block.biomesoplenty.willow_trapdoor": {
+    "en": "Willow Trapdoor",
+    "mod": "Alçapão de salgueiro"
+  },
+  "block.biomesoplenty.willow_vine": {
+    "en": "Willow Vine",
+    "mod": "Trepadeira de salgueiro"
+  },
+  "block.biomesoplenty.willow_wall_sign": {
+    "en": "Willow Wall Sign",
+    "mod": "Placa de parede de salgueiro"
+  },
+  "block.biomesoplenty.willow_wall_hanging_sign": {
+    "en": "Willow Wall Hanging Sign"
+  },
+  "block.biomesoplenty.willow_wood": {
+    "en": "Willow Wood",
+    "mod": "Madeira de salgueiro"
+  },
+  "block.biomesoplenty.wilted_lily": {
+    "en": "Wilted Lily",
+    "mod": "Lírio-murcho"
+  },
+  "block.biomesoplenty.wispjelly": {
+    "en": "Wispjelly"
+  },
+  "block.biomesoplenty.yellow_maple_leaf_pile": {
+    "en": "Yellow Maple Leaf Pile"
+  },
+  "block.biomesoplenty.yellow_maple_leaves": {
+    "en": "Yellow Maple Leaves"
+  },
+  "block.biomesoplenty.yellow_maple_sapling": {
+    "en": "Yellow Maple Sapling"
+  },
+  "entity.biomesoplenty.boat": {
+    "en": "Boat"
+  },
+  "entity.biomesoplenty.chest_boat": {
+    "en": "Boat with Chest"
+  },
+  "jukebox_song.biomesoplenty.wanderer": {
+    "en": "Tim Rurkowski - Wanderer"
+  },
+  "trim_material.biomesoplenty.glowworm_silk": {
+    "en": "Glowworm Silk Material"
+  },
+  "trim_material.biomesoplenty.rose_quartz": {
+    "en": "Rose Quartz Material"
+  },
+  "death.attack.biomesoplenty.bramble": {
+    "en": "%1$s was punctured to death"
+  },
+  "death.attack.biomesoplenty.bramble.player": {
+    "en": "%1$s got caught in bramble while trying to escape %2$s"
+  },
+  "death.attack.biomesoplenty.fumarole": {
+    "en": "%1$s was steamed alive"
+  },
+  "death.attack.biomesoplenty.fumarole.player": {
+    "en": "%1$s took a fatal steam bath due to %2$s"
+  },
+  "subtitles.block.biomesoplenty.blood.ambient": {
+    "en": "Blood gurgles"
+  },
+  "subtitles.block.biomesoplenty.flesh_tendon.drip": {
+    "en": "Blood drips"
+  },
+  "subtitles.block.biomesoplenty.pus_bubble.pop": {
+    "en": "Pus Bubble pops"
+  },
+  "subtitles.block.biomesoplenty.spider_egg.break": {
+    "en": "Spider Egg breaks"
+  }
+}

@@ -1,53 +1,81 @@
 {
+  "key.categories.autobattle": {
+    "en": "Cobblemon Auto-Battle"
+  },
+  "key.autobattle.toggle": {
+    "en": "Toggle Auto-Battle",
+    "mod": "Ligar/Desligar Auto-Battle"
+  },
+  "key.autobattle.hunt_target": {
+    "en": "Hunt Targeted Pokémon",
+    "mod": "Caçar Pokémon Apontado"
+  },
   "autobattle.enabled": {
-    "en": "Auto-Battle enabled: your sent-out Pokémon will hunt nearby wild Pokémon (level ≤ theirs + %s)."
+    "en": "Auto-Battle enabled: your sent-out Pokémon will hunt nearby wild Pokémon (level ≤ theirs + %s).",
+    "mod": "Auto-Battle ligado: seus Pokémon fora vão caçar selvagens por perto (level ≤ o deles + %s)."
   },
   "autobattle.disabled": {
-    "en": "Auto-Battle disabled."
+    "en": "Auto-Battle disabled.",
+    "mod": "Auto-Battle desligado."
   },
   "autobattle.disabled_in_config": {
-    "en": "Auto-Battle is disabled in the config."
+    "en": "Auto-Battle is disabled in the config.",
+    "mod": "O Auto-Battle está desativado na config."
   },
   "autobattle.no_usable_pokemon": {
-    "en": "You don't have any usable Pokémon in your party."
+    "en": "You don't have any usable Pokémon in your party.",
+    "mod": "Você não tem nenhum Pokémon utilizável na party."
   },
   "autobattle.retreat": {
-    "en": "Auto-Battle: low HP, %s retreated."
+    "en": "Auto-Battle: low HP, %s retreated.",
+    "mod": "Auto-Battle: HP baixo, %s recuou."
   },
   "autobattle.rare_found": {
-    "en": "✦ Auto-Battle: found %s nearby — it will not be attacked!"
+    "en": "✦ Auto-Battle: found %s nearby — it will not be attacked!",
+    "mod": "✦ Auto-Battle: encontrou %s por perto — ele não será atacado!"
   },
   "autobattle.rare_found_shiny": {
-    "en": "✦ Auto-Battle: found a SHINY %s nearby — it will not be attacked!"
+    "en": "✦ Auto-Battle: found a SHINY %s nearby — it will not be attacked!",
+    "mod": "✦ Auto-Battle: encontrou um %s SHINY por perto — ele não será atacado!"
   },
   "autobattle.hunt_no_target": {
-    "en": "No wild Pokémon in your sights."
+    "en": "No wild Pokémon in your sights.",
+    "mod": "Nenhum Pokémon selvagem na sua mira."
   },
   "autobattle.hunt_protected": {
-    "en": "%s is protected — it will not be attacked."
+    "en": "%s is protected — it will not be attacked.",
+    "mod": "%s é protegido — ele não será atacado."
   },
   "autobattle.hunt_too_strong": {
-    "en": "%s (level %s) is too strong for your Pokémon."
+    "en": "%s (level %s) is too strong for your Pokémon.",
+    "mod": "%s (level %s) é forte demais para o seu Pokémon."
   },
   "autobattle.hunt_started": {
-    "en": "%s is going after %s!"
+    "en": "%s is going after %s!",
+    "mod": "%s foi atrás de %s!"
   },
   "autobattle.battle_lost": {
-    "en": "%s lost the battle against %s and retreated!"
+    "en": "%s lost the battle against %s and retreated!",
+    "mod": "%s perdeu a batalha contra %s e recuou!"
   },
   "autobattle.hunter_too_weak": {
-    "en": "%s is too hurt to keep battling — heal it first!"
+    "en": "%s is too hurt to keep battling — heal it first!",
+    "mod": "%s está muito machucado para batalhar — cure-o primeiro!"
   },
   "autobattle.victory": {
-    "en": "Auto-Battle: %s defeated %s"
+    "en": "Auto-Battle: %s defeated %s",
+    "mod": "Auto-Battle: %s derrotou %s"
   },
   "autobattle.victory_xp": {
-    "en": "Auto-Battle: %s defeated %s (+%s XP)"
+    "en": "Auto-Battle: %s defeated %s (+%s XP)",
+    "mod": "Auto-Battle: %s derrotou %s (+%s XP)"
   },
   "autobattle.command.reload": {
-    "en": "Auto-Battle reloaded: enabled=%s, search radius=%s, level margin=%s"
+    "en": "Auto-Battle reloaded: enabled=%s, search radius=%s, level margin=%s",
+    "mod": "Auto-Battle recarregado: ativo=%s, raio de busca=%s, margem de level=%s"
   },
   "autobattle.command.info": {
-    "en": "Auto-Battle: enabled=%s, search radius=%s, attack range=%s, level margin=%s, retreat at HP ≤ %s%%, XP=%s, EVs=%s, drops=%s"
+    "en": "Auto-Battle: enabled=%s, search radius=%s, attack range=%s, level margin=%s, retreat at HP ≤ %s%%, XP=%s, EVs=%s, drops=%s",
+    "mod": "Auto-Battle: ativo=%s, raio de busca=%s, alcance de ataque=%s, margem de level=%s, recuo em HP ≤ %s%%, XP=%s, EVs=%s, drops=%s"
   }
 }

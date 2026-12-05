@@ -9,7 +9,7 @@ categories:
     icon: "mega_showdown:mega_bracelet"
     subcategories:
 
-      - name: "Tera Shards"
+      - name: "Fragmentos Tera"
         items:
           - type: item
             id: "mega_showdown:normal_tera_shard"
@@ -134,7 +134,7 @@ categories:
             price: 375
             rarity: rare
 
-      - name: "Memories"
+      - name: "Memórias"
         items:
           - type: item
             id: "mega_showdown:bug_memory"
@@ -239,7 +239,7 @@ categories:
             price: 150
             rarity: rare
 
-      - name: "Tera Pouches"
+      - name: "Bolsas Tera"
         items:
           - type: item
             id: "mega_showdown:tera_pouch_white"

@@ -1,0 +1,5845 @@
+{
+  "____comment": {
+    "en": "Colors are in #RRGGBB format"
+  },
+  "quark.gui.button.sort": {
+    "en": "Sort",
+    "mod": "Organizar"
+  },
+  "quark.gui.button.sort_inventory": {
+    "en": "Sort Inventory",
+    "mod": "Organizar inventário"
+  },
+  "quark.gui.button.sort_container": {
+    "en": "Sort Container",
+    "mod": "Organizar contêiner"
+  },
+  "quark.gui.button.insert": {
+    "en": "Insert",
+    "mod": "Inserir"
+  },
+  "quark.gui.button.extract": {
+    "en": "Extract",
+    "mod": "Extrair"
+  },
+  "quark.gui.button.insert_filtered": {
+    "en": "Insert (Filtered)",
+    "mod": "Inserir (filtrado)"
+  },
+  "quark.gui.button.extract_filtered": {
+    "en": "Extract (Filtered)",
+    "mod": "Extrair (filtrado)"
+  },
+  "quark.gui.button.filter": {
+    "en": "Filter",
+    "mod": "Filtrar"
+  },
+  "quark.gui.button.emotes": {
+    "en": "Emotes",
+    "mod": "Emojis"
+  },
+  "quark.gui.button.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "quark.gui.button.shift_lock": {
+    "en": "Shift Lock",
+    "mod": "Shift travado"
+  },
+  "quark.gui.enchanting.min": {
+    "en": "%d+",
+    "mod": "Mínimo: %d"
+  },
+  "quark.gui.enchanting.influence": {
+    "en": "Candle Influence: +%d%%",
+    "mod": "Influência de vela: +%d%%"
+  },
+  "quark.gui.enchanting.dampen": {
+    "en": "Candle Influence: %d%%",
+    "mod": "Influência de vela: %d%%"
+  },
+  "quark.gui.enchanting.upgrade": {
+    "en": "Upgrade: %d/%d",
+    "mod": "Melhorar: %d/%d"
+  },
+  "quark.gui.enchanting.left_click": {
+    "en": "Left Click to Select",
+    "mod": "Botão esq. para selecionar"
+  },
+  "quark.gui.enchanting.right_click": {
+    "en": "Right Click to Rotate",
+    "mod": "Botão dir. para girar"
+  },
+  "quark.gui.enchanting.merge": {
+    "en": "Click to Upgrade",
+    "mod": "Clique para melhorar"
+  },
+  "quark.gui.enchanting.pending": {
+    "en": "Has Pending Enchantments",
+    "mod": "Há encantamentos pendentes"
+  },
+  "quark.gui.keygroup.misc": {
+    "en": "Quark Misc",
+    "mod": "Misc. do Quark"
+  },
+  "quark.gui.keygroup.inv": {
+    "en": "Quark Inventory",
+    "mod": "Inventário do Quark"
+  },
+  "quark.gui.keygroup.emote": {
+    "en": "Quark Emotes",
+    "mod": "Emojis do Quark"
+  },
+  "quark.gui.config.social.website": {
+    "en": "Quark Website",
+    "mod": "Site do Quark"
+  },
+  "quark.gui.config.social.discord": {
+    "en": "Quark/Violet Moon Discord",
+    "mod": "Discord do Quark/Violet Moon"
+  },
+  "quark.gui.config.social.patreon": {
+    "en": "Vazkii's Patreon",
+    "mod": "Patreon do Vazkii"
+  },
+  "quark.gui.config.social.forum": {
+    "en": "Violet Moon Forums",
+    "mod": "Fóruns da Violet Moon"
+  },
+  "quark.gui.config.social.bluesky": {
+    "en": "@violetmoon.org on Bluesky",
+    "mod": "@violetmoon.org no Bluesky"
+  },
+  "quark.gui.config.social.github": {
+    "en": "Quark's GitHub"
+  },
+  "quark.gui.config.subheader1": {
+    "en": "Quark is possible thanks to the support of %s%s%s and others.",
+    "mod": "O Quark é possível graças ao apoio de %s%s%s e outros."
+  },
+  "quark.gui.config.subheader2": {
+    "en": "Consider supporting us on Patreon for cool ingame rewards like this!",
+    "mod": "Considere nos apoiar no Patreon para recompensas legais no jogo como esta!"
+  },
+  "quark.gui.celebration.quark": {
+    "en": "Happy Birthday to Quark!",
+    "mod": "Feliz aniversário, Quark!"
+  },
+  "quark.gui.celebration.vm": {
+    "en": "Happy Birthday to Violet Moon and Siuol!",
+    "mod": "Feliz aniversário, Violet Moon!"
+  },
+  "quark.gui.celebration.minecraft": {
+    "en": "Happy Birthday to Minecraft!",
+    "mod": "Feliz aniversário, Minecraft!"
+  },
+  "quark.gui.celebration.vns": {
+    "en": "Happy Birthday to MCVinnyq and Sully!",
+    "mod": "Feliz aniversário para MCVinnyq e Sully!"
+  },
+  "quark.gui.celebration.vazkii": {
+    "en": "Happy Birthday to Vazkii!",
+    "mod": "Feliz aniversário para Vazkii!"
+  },
+  "quark.gui.celebration.wire": {
+    "en": "Happy Birthday to Wire Segal!",
+    "mod": "Feliz aniversário para Wire Segal!"
+  },
+  "quark.gui.celebration.anb": {
+    "en": "Happy Birthday to AmyMialee and DJBaphomet!",
+    "mod": "Feliz aniversário para AmyMialee e DJBaphomet!"
+  },
+  "quark.gui.celebration.kame": {
+    "en": "Happy Birthday to Kamefrede!",
+    "mod": "Feliz aniversário para Kamefrede!"
+  },
+  "quark.gui.celebration.adrian": {
+    "en": "Happy Birthday to Adrian!",
+    "mod": "Feliz aniversário para Adrian!"
+  },
+  "quark.gui.celebration.train": {
+    "en": "Happy Birthday to Train!",
+    "mod": "Feliz aniversário para Train!"
+  },
+  "quark.gui.celebration.zemmy": {
+    "en": "Happy Birthday to Zemmy!",
+    "mod": "Feliz aniversário para Zemmy!"
+  },
+  "quark.gui.celebration.mat": {
+    "en": "Happy Birthday to MehVahdJukaar!",
+    "mod": "Feliz aniversário para MehVahdJukaar!"
+  },
+  "quark.gui.celebration.iad": {
+    "en": "Happy International Asexuality Day!",
+    "mod": "Feliz Dia Internacional da Assexualidade!"
+  },
+  "quark.gui.celebration.iad2": {
+    "en": "Happy Intersex Awareness Day!",
+    "mod": "Feliz Dia de Conscientização Intersexo!"
+  },
+  "quark.gui.celebration.idr": {
+    "en": "Happy Intersex Day of Remembrance!",
+    "mod": "Feliz Dia de Solidariedade entre Intersex!"
+  },
+  "quark.gui.celebration.ld": {
+    "en": "Happy Lesbian Day!",
+    "mod": "Feliz Dia das Lésbicas!"
+  },
+  "quark.gui.celebration.lvd": {
+    "en": "Happy Lesbian Visibility Day!",
+    "mod": "Feliz Dia da Visibilidade Lésbica!"
+  },
+  "quark.gui.celebration.ncod": {
+    "en": "Happy National Coming Out Day!",
+    "mod": "Feliz Dia de Sair do Armário!"
+  },
+  "quark.gui.celebration.nbpd": {
+    "en": "Happy Non-Binary People's Day!",
+    "mod": "Feliz Dia de Não-binários!"
+  },
+  "quark.gui.celebration.ppad": {
+    "en": "Happy Pan Awareness Day!",
+    "mod": "Feliz Dia de Conscientização Panssexual!"
+  },
+  "quark.gui.celebration.tdr": {
+    "en": "Happy Transgender Day of Remembrance!",
+    "mod": "Feliz Dia de Solidariedade entre Transgêneros!"
+  },
+  "quark.gui.celebration.tdv": {
+    "en": "Happy Trans Day of Visibility!",
+    "mod": "Feliz Dia da Visibilidade Trans!"
+  },
+  "quark.gui.celebration.zdd": {
+    "en": "Happy Zero Discrimination Day!",
+    "mod": "Feliz Dia da Discriminação Zero!"
+  },
+  "quark.gui.celebration.pm": {
+    "en": "Happy Pride Month!",
+    "mod": "Feliz Mês de Orgulho LGBTQIA+!"
+  },
+  "quark.gui.celebration.baw": {
+    "en": "Happy Bisexual Awareness Week!",
+    "mod": "Feliz Semana de Conscientização Bissexual!"
+  },
+  "quark.gui.celebration.taw": {
+    "en": "Happy Trans Awareness Week!",
+    "mod": "Feliz Semana de Conscientização Trans!"
+  },
+  "quark.gui.celebration.afd": {
+    "en": "Made you look LOL! Happy April Fools!",
+    "mod": "Te peguei! Primeiro de abril!"
+  },
+  "quark.gui.celebration.hw": {
+    "en": "Happy Halloween!",
+    "mod": "Feliz Dia das Bruxas!"
+  },
+  "quark.gui.celebration.xmas": {
+    "en": "Merry Christmas!",
+    "mod": "Feliz Natal!"
+  },
+  "quark.gui.celebration.iwd": {
+    "en": "Happy International Women's Day!",
+    "mod": "Feliz Dia Internacional das Mulheres!"
+  },
+  "quark.gui.celebration.wpld": {
+    "en": "Happy World Portuguese Language Day!",
+    "mod": "Feliz Dia da Língua Portuguesa!"
+  },
+  "quark.gui.celebration.iyd": {
+    "en": "Happy International Youth Day!",
+    "mod": "Feliz Dia Internacional da Juventude!"
+  },
+  "quark.gui.celebration.wwd": {
+    "en": "Happy World Wildlife Day!",
+    "mod": "Feliz Dia Mundial da Vida Selvagem!"
+  },
+  "quark.gui.celebration.hrd": {
+    "en": "Happy Human Rights Day!",
+    "mod": "Feliz Dia dos Direitos Humanos!"
+  },
+  "quark.gui.celebration.ny": {
+    "en": "Happy New Year!",
+    "mod": "Feliz Ano Novo!"
+  },
+  "quark.gui.celebration.edballs": {
+    "en": "Ed Balls"
+  },
+  "quark.gui.celebration.doyouremember": {
+    "en": "Do you remember?",
+    "mod": "Você se lembra?"
+  },
+  "quark.category.general": {
+    "en": "General Settings",
+    "mod": "Configurações gerais"
+  },
+  "quark.category.friends": {
+    "en": "Friend Configs",
+    "mod": "Configurações de amigos"
+  },
+  "quark.category.automation": {
+    "en": "Automation",
+    "mod": "Automação"
+  },
+  "quark.category.building": {
+    "en": "Building",
+    "mod": "Construção"
+  },
+  "quark.category.management": {
+    "en": "Management",
+    "mod": "Gerenciamento"
+  },
+  "quark.category.tools": {
+    "en": "Tools",
+    "mod": "Ferramentas"
+  },
+  "quark.category.tweaks": {
+    "en": "Tweaks",
+    "mod": "Ajustes"
+  },
+  "quark.category.world": {
+    "en": "World",
+    "mod": "Mundo"
+  },
+  "quark.category.mobs": {
+    "en": "Mobs"
+  },
+  "quark.category.client": {
+    "en": "Client",
+    "mod": "Cliente"
+  },
+  "quark.category.oddities": {
+    "en": "Oddities"
+  },
+  "quark.category.experimental": {
+    "en": "Experimental"
+  },
+  "_quark.config.tl_note1": {
+    "en": "Additional translation keys for config elements can be added here",
+    "mod": "Chaves de tradução adicionais para elementos de configuração podem ser adicionadas aqui"
+  },
+  "_quark.config.tl_note2": {
+    "en": "The format is quark.config.[(category).]+.(name).<name|desc>",
+    "mod": "O formato é quark.config.[(categoria).]+.(nome).<nome|desc>"
+  },
+  "_quark.config.tl_note3": {
+    "en": "where (name) is lower case, with spaces replaced with underscores, and all non alphanumerical characters stripped",
+    "mod": "onde (nome) é em letras minúsculas, com espaços substituídos por sublinhados, e todos os caracteres não alfanuméricos removidos"
+  },
+  "_quark.config.tl_note4": {
+    "en": "Any non localized entries will revert to the default english values in the config",
+    "mod": "Entradas não localizadas reverterão para os valores padrão em inglês na configuração"
+  },
+  "_quark.config.tl_note5": {
+    "en": "This localization is only for the ingame viewer, and will not affect the config file. Additional .descs can be added at will",
+    "mod": "Esta localização é apenas para o visualizador no jogo e não afetará o arquivo de configuração. Descrições adicionais .desc podem ser adicionadas à vontade"
+  },
+  "_quark.config.tl_note6": {
+    "en": "Descriptions can be removed by translating them to an empty key, if desired. Use \n to split lines",
+    "mod": "Descrições podem ser removidas traduzindo-as para uma chave vazia, se desejado. Use \n para dividir linhas"
+  },
+  "_quark.config.tl_note7": {
+    "en": "See below for examples (with the key prefixed by _) so it doesnt load ingame: ",
+    "mod": "Veja abaixo exemplos (com a chave prefixada por _) para não carregar no jogo:"
+  },
+  "_quark.config.automation.feeding_trough.name": {
+    "en": "Test 100",
+    "mod": "Teste 100"
+  },
+  "_quark.config.automation.feeding_trough.desc": {
+    "en": "Yeah I'm testing\nWith multiple lines too!",
+    "mod": "Sim, estou testando\nCom várias linhas também!"
+  },
+  "_quark.config.automation.feeding_trough.max_animals.name": {
+    "en": "Testeroni"
+  },
+  "_quark.config.automation.feeding_trough.max_animals.desc": {
+    "en": "Testerino with one line",
+    "mod": "Testerino com uma linha"
+  },
+  "_quark.config.automation.feeding_trough.love_chance.name": {
+    "en": "This do be a test doe",
+    "mod": "Isto é um teste mesmo"
+  },
+  "quark.camera.filter": {
+    "en": "Filter: ",
+    "mod": "Filtro: "
+  },
+  "quark.camera.filter.none": {
+    "en": "None",
+    "mod": "Nenhum"
+  },
+  "quark.camera.filter.grayscale": {
+    "en": "Grayscale",
+    "mod": "Escala cinza"
+  },
+  "quark.camera.filter.monochrome": {
+    "en": "Monochrome",
+    "mod": "Monocromático"
+  },
+  "quark.camera.filter.sepia": {
+    "en": "Sepia",
+    "mod": "Sépia"
+  },
+  "quark.camera.filter.desaturate": {
+    "en": "Desaturate",
+    "mod": "Dessaturado"
+  },
+  "quark.camera.filter.oversaturate": {
+    "en": "Oversaturate",
+    "mod": "Sobressaturado"
+  },
+  "quark.camera.filter.cool": {
+    "en": "Cool",
+    "mod": "Frio"
+  },
+  "quark.camera.filter.warm": {
+    "en": "Warm",
+    "mod": "Quente"
+  },
+  "quark.camera.filter.conjugate": {
+    "en": "Conjugate",
+    "mod": "Conjugado"
+  },
+  "quark.camera.filter.redfocus": {
+    "en": "Red Focus",
+    "mod": "Foco vermelho"
+  },
+  "quark.camera.filter.bluefocus": {
+    "en": "Blue Focus",
+    "mod": "Foco azul"
+  },
+  "quark.camera.filter.greenfocus": {
+    "en": "Green Focus",
+    "mod": "Foco verde"
+  },
+  "quark.camera.filter.yellowfocus": {
+    "en": "Yellow Focus",
+    "mod": "Foco amarelo"
+  },
+  "quark.camera.filter.bumpy": {
+    "en": "Bumped",
+    "mod": "Rugoso"
+  },
+  "quark.camera.filter.notch": {
+    "en": "Retro",
+    "mod": "Retrô"
+  },
+  "quark.camera.filter.creeper": {
+    "en": "Creeper-Vision",
+    "mod": "Visão de Creeper"
+  },
+  "quark.camera.filter.enderman": {
+    "en": "Enderman-Vision",
+    "mod": "Visão de Enderman"
+  },
+  "quark.camera.filter.bits": {
+    "en": "Pixelize",
+    "mod": "Pixelizado"
+  },
+  "quark.camera.filter.blobs": {
+    "en": "Blobs",
+    "mod": "Manchado"
+  },
+  "quark.camera.filter.pencil": {
+    "en": "Pencil",
+    "mod": "Lápis"
+  },
+  "quark.camera.filter.watercolor": {
+    "en": "Outline",
+    "mod": "Contornado"
+  },
+  "quark.camera.filter.sobel": {
+    "en": "Sobel"
+  },
+  "quark.camera.filter.deuteranopia": {
+    "en": "Simulated Deuteranopia",
+    "mod": "Deuteranopia simulada"
+  },
+  "quark.camera.filter.protanopia": {
+    "en": "Simulated Protanopia",
+    "mod": "Protanopia simulada"
+  },
+  "quark.camera.filter.tritanopia": {
+    "en": "Simulated Tritanopia",
+    "mod": "Tritanopia simulada"
+  },
+  "quark.camera.filter.achromatopsia": {
+    "en": "Simulated Achromatopsia",
+    "mod": "Acromatopsia simulada"
+  },
+  "quark.camera.rulers": {
+    "en": "Rulers: ",
+    "mod": "Réguas: "
+  },
+  "quark.camera.rulers0": {
+    "en": "None",
+    "mod": "Nenhuma"
+  },
+  "quark.camera.rulers1": {
+    "en": "Rule of Thirds",
+    "mod": "Regra dos terços"
+  },
+  "quark.camera.rulers2": {
+    "en": "Golden Ratio",
+    "mod": "Proporção áurea"
+  },
+  "quark.camera.rulers3": {
+    "en": "Crosshair",
+    "mod": "Mira"
+  },
+  "quark.camera.borders": {
+    "en": "Borders: ",
+    "mod": "Bordas: "
+  },
+  "quark.camera.borders0": {
+    "en": "None",
+    "mod": "Nenhuma"
+  },
+  "quark.camera.borders1": {
+    "en": "Square",
+    "mod": "Quadrada"
+  },
+  "quark.camera.borders5": {
+    "en": "Polaroid",
+    "mod": "Polaróide"
+  },
+  "quark.camera.overlay": {
+    "en": "Overlay: ",
+    "mod": "Sobreposição: "
+  },
+  "quark.camera.overlay0": {
+    "en": "None",
+    "mod": "Nenhuma"
+  },
+  "quark.camera.overlay1": {
+    "en": "Date",
+    "mod": "Data"
+  },
+  "quark.camera.overlay2": {
+    "en": "Postcard",
+    "mod": "Cartão postal"
+  },
+  "quark.camera.overlay3": {
+    "en": "Watermark",
+    "mod": "Marca d'água"
+  },
+  "quark.camera.overlay4": {
+    "en": "Held Item",
+    "mod": "Item segurado"
+  },
+  "quark.camera.header": {
+    "en": "Camera Mode",
+    "mod": "Modo de câmera"
+  },
+  "quark.camera.info": {
+    "en": "[%s to exit, ENTER to shoot]",
+    "mod": "[%s para sair, ENTER para tirar foto]"
+  },
+  "quark.camera.reset": {
+    "en": "Reset Settings (Must Sneak)",
+    "mod": "Redefinir configurações (precisa agachar)"
+  },
+  "quark.camera.greetings": {
+    "en": "Greetings from %s!",
+    "mod": "Saudações de %s!"
+  },
+  "death.attack.quark.pickarang": {
+    "en": "%1$s was surprised by %2$s's pickarang coming back around",
+    "mod": "%1$s foi surpreendido pelo pickarang de %2$s voltando"
+  },
+  "death.attack.quark.pickarang.item": {
+    "en": "%1$s was surprised by %2$s's %3$s coming back around",
+    "mod": "%1$s foi surpreendido pelo %3$s de %2$s voltando"
+  },
+  "quark.jei.makes_copy": {
+    "en": "Makes Copy",
+    "mod": "Faz cópia"
+  },
+  "quark.jei.any_enchanted": {
+    "en": "Any Enchanted Item",
+    "mod": "Qualquer item encantado"
+  },
+  "quark.jei.influence": {
+    "en": "Matrix Influencing",
+    "mod": "Influência matriz"
+  },
+  "quark.jei.boost_influence": {
+    "en": "Boosts odds of: ",
+    "mod": "Aumenta a chance de: "
+  },
+  "quark.jei.dampen_influence": {
+    "en": "Dampens odds of: ",
+    "mod": "Reduz a chance de: "
+  },
+  "quark.jei.hint.preamble": {
+    "en": "[Quark]\n"
+  },
+  "quark.jei.hint.pickarang": {
+    "en": "It's a Pickaxe Boomerang! Can be thrown and will mine anything it hits and bring you the drops back. It can also be enchanted for better performance.",
+    "mod": "É um bumerangue de picareta! Pode ser arremessado e minerará qualquer coisa que atingir, trazendo os itens de volta para você. Também pode ser encantado para melhor desempenho."
+  },
+  "quark.jei.hint.flamerang": {
+    "en": "Works like a Pickarang, but any items it picks up become immune to fire and lava damage while they travel.",
+    "mod": "Funciona como um picarangue, mas os itens coletados ficam imunes a dano de fogo e lava enquanto viajam."
+  },
+  "quark.jei.hint.abacus": {
+    "en": "Use this on a block and it'll count the distance between the block you're looking at and the one you clicked, up to 48 blocks.",
+    "mod": "Use isso em um bloco e ele contará a distância entre o bloco que você está olhando e o que você clicou, até 48 blocos."
+  },
+  "quark.jei.hint.ancient_fruit": {
+    "en": "Falls from Ashen Trees when they're chopped down. Gives you a small amount of XP when eaten.",
+    "mod": "Cai de árvores de grisácea quando cortadas. Dá uma pequena quantidade de XP quando consumido."
+  },
+  "quark.jei.hint.ancient_sapling": {
+    "en": "Can be sometimes sniffed by a Sniffer.",
+    "mod": "Pode ser encontrado às vezes por um Farejador."
+  },
+  "quark.jei.hint.backpack": {
+    "en": "Wear this to gain an additional three rows of inventory space.",
+    "mod": "Use isso para ganhar mais três linhas de espaço no inventário."
+  },
+  "quark.jei.hint.blackstone_furnace": {
+    "en": "If the block under this furnace produces Soul Fire when lit, the furnace will too.",
+    "mod": "Se o bloco abaixo desta fornalha produzir fogo das almas quando aceso, a fornalha também o fará."
+  },
+  "quark.jei.hint.blaze_lantern": {
+    "en": "Burns forever just like Netherrack.",
+    "mod": "Queima para sempre, assim como o netherrack."
+  },
+  "quark.jei.hint.blue_blossom_sapling": {
+    "en": "Can be found in cold biomes.",
+    "mod": "Pode ser encontrada em biomas frios."
+  },
+  "quark.jei.hint.bottled_cloud": {
+    "en": "Get this by using a Glass Bottle when at Cloud level. Can be right clicked onto the air to create a temporary block that other blocks can be placed on.",
+    "mod": "Obtenha isso usando uma garrafa de vidro no nível das nuvens. Pode ser clicada com o botão direito no ar para criar um bloco temporário onde outros blocos podem ser colocados."
+  },
+  "quark.jei.hint.charcoal_block": {
+    "en": "Burns forever just like Netherrack.",
+    "mod": "Queima para sempre, assim como o netherrack."
+  },
+  "quark.jei.hint.chute": {
+    "en": "Drops any items fed into it by a Hopper/Dropper into the world directly below.",
+    "mod": "Larga quaisquer itens inseridos por um funil ou ejetor diretamente no mundo abaixo."
+  },
+  "quark.jei.hint.dragon_scale": {
+    "en": "Drops from the Ender Dragon from any kills beyond the first.",
+    "mod": "Dropa do Dragão do Ender a partir de qualquer morte além da primeira."
+  },
+  "quark.jei.hint.ender_watcher": {
+    "en": "Emits a redstone signal based on how close to the center of the eye a player is looking.",
+    "mod": "Emite um sinal de redstone baseado em quão perto do centro do olho um jogador está olhando."
+  },
+  "quark.jei.hint.music_disc_endermosh": {
+    "en": "Can be found in End City chests.",
+    "mod": "Pode ser encontrado em baús de cidades do End."
+  },
+  "quark.jei.hint.forgotten_hat": {
+    "en": "Drops from Forgotten, which can be found deep underground. Be wary of their powerful equipment and multiple combat styles.",
+    "mod": "Dropa dos Esquecidos, que podem ser encontrados nas profundezas subterrâneas. Cuidado com seus equipamentos poderosos e múltiplos estilos de combate."
+  },
+  "quark.jei.hint.feeding_trough": {
+    "en": "Animals can eat any items put in this and breed from it. Sometimes they may eat in excess, will not breed if there's too many nearby, and will not produce XP.",
+    "mod": "Animais podem comer itens colocados nisso e se reproduzir a partir dele. Às vezes, podem comer em excesso, não se reproduzirão se houver muitos por perto e não produzirão XP."
+  },
+  "quark.jei.hint.glass_item_frame": {
+    "en": "Hides the frame when an item is put inside to show only the item. Has custom behavior for Banners and Shields, and can sit flush with a Sign that's on the floor. Can also be right clicked through to open any inventory behind it.",
+    "mod": "Esconde a moldura quando um item é colocado dentro, mostrando apenas o item. Tem comportamento especial para estandartes e escudos, e pode ficar rente a uma placa no chão. Também pode ser clicado com o botão direito para abrir inventários atrás dele."
+  },
+  "quark.jei.hint.glowing_glass_item_frame": {
+    "en": "Glowing version of a Glass Item Frame - has all the same properties.",
+    "mod": "Versão brilhante de uma moldura de vidro – tem todas as mesmas propriedades."
+  },
+  "quark.jei.hint.glow_lichen_growth": {
+    "en": "Found in the rare Glimmering Weald biome deep underground.",
+    "mod": "Encontrado no raro bioma Floresta Brilhante nas profundezas subterrâneas."
+  },
+  "quark.jei.hint.glow_shroom": {
+    "en": "Found in the rare Glimmering Weald biome deep underground. Bone Meal can be used to create a large variant.",
+    "mod": "Encontrado no raro bioma Floresta Brilhante nas profundezas subterrâneas. Farinha de osso pode ser usada para criar uma variante grande."
+  },
+  "quark.jei.hint.gold_button": {
+    "en": "Emits a very short, 2 redstone tick, pulse.",
+    "mod": "Emite um pulso muito curto, de 2 ticks de redstone."
+  },
+  "quark.jei.hint.golden_apple_crate": {
+    "en": "Can be used as a Beacon base.",
+    "mod": "Pode ser usado como base para um sinalizador."
+  },
+  "quark.jei.hint.gravisand": {
+    "en": "Only falls when given a redstone signal, taking adjacent ones along with it. If it can't fall, it'll float upwards. Emits a comparator signal of 15.",
+    "mod": "Só cai quando recebe um sinal de redstone, levando os adjacentes junto. Se não puder cair, flutuará para cima. Emite um sinal de comparador de 15."
+  },
+  "quark.jei.hint.diamond_heart": {
+    "en": "Can be gotten by breaking a Stoneling's shell underground. Don't worry - the Stoneling is just fine. The body is just a shell around the heart! If you see a small creature holding an item, that's one! Sneak up to it so it doesn't notice you, or use a Glow Shroom to bait it. If you use the Heart on raw stone, the Stoneling will construct a new body out of it, and will be more comfortable with players after its ride in your inventory.",
+    "mod": "Pode ser obtido ao quebrar a casca de um Pedrita no subsolo. Não se preocupe – o Pedrita está bem. O corpo é apenas uma casca ao redor do coração! Se você vir uma pequena criatura segurando um item, é um deles! Aproxime-se agachado para que ele não te perceba ou use um cogumelo brilhante como isca. Se você usar o coração em pedra bruta, o Pedrita construirá um novo corpo com ela e ficará mais à vontade com jogadores após a viagem no seu inventário."
+  },
+  "quark.jei.hint.iron_button": {
+    "en": "Emits a very long, 5 second, pulse.",
+    "mod": "Emite um pulso muito longo, de 5 segundos."
+  },
+  "quark.jei.hint.grate": {
+    "en": "Animals that aren't leashed will not walk on this, and items will fall through.",
+    "mod": "Animais que não estão na coleira não andarão sobre isso, e itens cairão através dele."
+  },
+  "quark.jei.hint.iron_rod": {
+    "en": "Will break any blocks in front of it when pushed with a piston.",
+    "mod": "Quebrará quaisquer blocos à sua frente quando empurrado por um pistão."
+  },
+  "quark.jei.hint.jasper": {
+    "en": "Can be found in big clusters in mesas and deserts.",
+    "mod": "Pode ser encontrado em grandes aglomerados em mesas e desertos."
+  },
+  "quark.jei.hint.lavender_blossom_sapling": {
+    "en": "Can be found in swamps.",
+    "mod": "Pode ser encontrada em pântanos."
+  },
+  "quark.jei.hint.limestone": {
+    "en": "Can be found in big clusters in swamps and oceans.",
+    "mod": "Pode ser encontrado em grandes agregados em pântanos e oceanos."
+  },
+  "quark.jei.hint.myalite": {
+    "en": "Can be found in big clusters in the outer end highlands. It reacts to an invisible field in the world, changing color depending on where it's placed with the field's intensity.",
+    "mod": "Pode ser encontrado em grandes agregados nas terras altas externas do End. Reage a um campo invisível no mundo, mudando de cor dependendo de onde é colocado com a intensidade do campo."
+  },
+  "quark.jei.hint.orange_blossom_sapling": {
+    "en": "Can be found in savannas.",
+    "mod": "Pode ser encontrada em savanas."
+  },
+  "quark.jei.hint.pathfinders_quill": {
+    "en": "Can be used to find the biome inscribed in it. Trade for it from Cartographers or Wandering Traders.",
+    "mod": "Pode ser usado para encontrar o bioma inscrito nele. Negocie com cartógrafos ou comerciantes ambulantes para obtê-lo."
+  },
+  "quark.jei.hint.permafrost": {
+    "en": "Can be found towards the top of Frozen Peaks.",
+    "mod": "Pode ser encontrado perto do topo dos Picos Congelados."
+  },
+  "quark.jei.hint.ravager_hide": {
+    "en": "Will drop from Ravagers in Raids.",
+    "mod": "Dropa de Devatadores em invasões."
+  },
+  "quark.jei.hint.red_blossom_sapling": {
+    "en": "Can be found in badlands.",
+    "mod": "Pode ser encontrada em terras áridas."
+  },
+  "quark.jei.hint.redstone_randomizer": {
+    "en": "Randomly repeats the given signal either left or right.",
+    "mod": "Repete aleatoriamente o sinal dado para a esquerda ou direita."
+  },
+  "quark.jei.hint.rope": {
+    "en": "Must be placed on a ceiling and can be climbed. Can be right clicked onto other Rope to drop down, or pull up while sneaking. Can move the block that's on the edge.",
+    "mod": "Deve ser colocada no teto e pode ser escalada. Pode ser clicada com o botão direito em outra corda para descer ou puxada para cima enquanto agachado. Pode mover o bloco que está na extremidade."
+  },
+  "quark.jei.hint.seed_pouch": {
+    "en": "Can hold a bunch of any one seed or sapling, simply right click them in and out. The pouch can also automatically pick up seeds if you're holding it, or place 3x3 areas by using it on a block.",
+    "mod": "Pode segurar várias sementes ou mudas de um único tipo, basta clicar com o botão direito para adicionar ou remover. A bolsa também pode coletar sementes automaticamente se você a estiver segurando ou plantar áreas 3x3 ao usá-la em um bloco."
+  },
+  "quark.jei.hint.shale": {
+    "en": "Can be found in big clusters in cold biomes.",
+    "mod": "Pode ser encontrado em grandes aglomerados em biomas frios."
+  },
+  "quark.jei.hint.slime_in_a_bucket": {
+    "en": "Use a Bucket on a tiny slime to pick it up. It'll start jumping in the bucket when you're inside a slime chunk.",
+    "mod": "Use um balde em um slime pequeno para pegá-lo. Ele começará a pular no balde quando você estiver em um chunk de slime."
+  },
+  "quark.jei.hint.soul_bead": {
+    "en": "Drops from Wraiths in Soul Sand Valleys. Will fly towards the nearest Nether Fortress when used.",
+    "mod": "Dropa de Wraiths nos Vales de Areia das Almas. Voará em direção à fortaleza do Nether mais próxima quando usado."
+  },
+  "quark.jei.hint.sturdy_stone": {
+    "en": "Can not be moved by pistons.",
+    "mod": "Não pode ser movido por pistões."
+  },
+  "quark.jei.hint.tiny_potato": {
+    "en": "It believes in you!",
+    "mod": "Ela acredita em você!"
+  },
+  "quark.jei.hint.torch_arrow": {
+    "en": "Will try to place a torch wherever it lands.",
+    "mod": "Tentará colocar uma tocha onde quer que aterrisse."
+  },
+  "quark.jei.hint.trowel": {
+    "en": "Randomly places a block from your hotbar when used. You can have the same block in multiple slots to increase its odds.",
+    "mod": "Coloca aleatoriamente um bloco da sua barra de atalhos quando usado. Você pode ter o mesmo bloco em vários slots para aumentar suas chances."
+  },
+  "quark.jei.hint.yellow_blossom_sapling": {
+    "en": "Can be found in plains.",
+    "mod": "Pode ser encontrada em planícies."
+  },
+  "quark.jei.hint.ancient_tome": {
+    "en": "Can upgrade an item or book's enchantment by one level, up to one above the normal cap. Rarely found in dungeons or strongholds.",
+    "mod": "Pode melhorar o encantamento de um item ou livro em um nível, até um acima do limite normal. Raramente encontrado em masmorras ou fortalezas."
+  },
+  "quark.jei.hint.hollow_logs": {
+    "en": "Can be crawled into by sneaking while walking towards the hollow side, can also be climbed when you're inside.",
+    "mod": "Pode ser rastejado ao agachar enquanto caminha em direção ao lado oco, também pode ser escalado quando você está dentro."
+  },
+  "quark.jei.hint.skull_pikes": {
+    "en": "When placed over a fence, simple monsters that wander close by will be scared and run away.",
+    "mod": "Quando colocado sobre uma cerca, monstros simples que se aproximarem ficarão assustados e fugirão."
+  },
+  "quark.jei.hint.pottable_stuff": {
+    "en": "Can now be added to a Flower Pot.",
+    "mod": "Agora pode ser adicionado a um vaso de flores."
+  },
+  "quark.jei.hint.stools": {
+    "en": "Can be sat on, and stay sat on when moved by a piston. Placing a block on top will change the stool to a table.",
+    "mod": "Pode ser sentado, e permanece assim quando movido por um pistão. Colocar um bloco em cima transformará o banco em uma mesa."
+  },
+  "quark.jei.hint.posts": {
+    "en": "Can be placed in any axis. Chains and Lanterns can connect to this block.",
+    "mod": "Pode ser colocado em qualquer eixo. Correntes e lanternas podem se conectar a este bloco."
+  },
+  "quark.jei.hint.soul_fire_candles": {
+    "en": "When placed on any block that can produce Soul Fire when lit, it'll do so as well.",
+    "mod": "Quando colocadas em qualquer bloco que possa produzir fogo das almas quando aceso, elas também o farão."
+  },
+  "quark.jei.hint.wool_muffling": {
+    "en": "Can be used to silence minecarts if placed under the rail.",
+    "mod": "Pode ser usado para silenciar carrinhos se colocado sob o trilho."
+  },
+  "quark.jei.hint.shulker_box_right_click": {
+    "en": "Items can be right clicked onto the Shulker Box much like you would for a Bundle.",
+    "mod": "Itens podem ser clicados com o botão direito na caixa de shulker, assim como em um pacote."
+  },
+  "quark.jei.hint.rotating_bundles": {
+    "en": "Scrolling while hovering over a bundle will rotate the items inside.",
+    "mod": "Rolar a roda do mouse enquanto passa sobre um pacote girará os itens dentro."
+  },
+  "quark.jei.hint.crab_info": {
+    "en": "Crabs can be found in Beaches, and bred with Wheat, Chicken, or any type of Fish.",
+    "mod": "Caranguejos podem ser encontrados em praias e criados com trigo, galinha ou qualquer tipo de peixe."
+  },
+  "quark.jei.hint.ambience_discs": {
+    "en": "Ambience Discs can be gotten when a Skeleton kills a Spider. Unlike Music Discs, these loop infinitely.",
+    "mod": "Discos de ambiente podem ser obtidos quando um esqueleto mata uma aranha. Diferente dos discos de música, esses tocam infinitamente."
+  },
+  "quark.jei.hint.smithing_template_rune": {
+    "en": "Combine in a Smithing Table with an enchanted item to change its shine color. This is purely visual.",
+    "mod": "Combine em uma mesa de ferraria com um item encantado para mudar a cor do brilho. Isso é puramente visual."
+  },
+  "quark.jei.hint.parrot_eggs": {
+    "en": "Throw to create a baby parrot. Feed a parrot many Beetroot Seeds until it loves you, and then it'll lay one after 10 minutes.",
+    "mod": "Arremesse para criar um papagaio bebê. Alimente um papagaio com muitas sementes de beterraba até que ele te ame, e ele colocará um ovo após 10 minutos."
+  },
+  "quark.jei.hint.doors_open_together": {
+    "en": "When creating a double door, they'll open/close together.",
+    "mod": "Ao criar uma porta dupla, elas abrirão/fecharão juntas."
+  },
+  "quark.jei.hint.fence_gates_open_together": {
+    "en": "When another fence gate is placed above or below it, they'll open/close together.",
+    "mod": "Quando outro portão é colocado acima ou abaixo, eles abrirão/fecharão juntos."
+  },
+  "quark.jei.hint.item_frame_dyeing": {
+    "en": "Can be dyed the same way you'd dye leather armor.",
+    "mod": "Pode ser tingido da mesma forma que você tingiria uma armadura de couro."
+  },
+  "quark.jei.hint.gold_tool_fortune": {
+    "en": "Gold Tools come with a baked in Fortune %s or Looting effect. This does not stack with the Enchantment version of it, only the highest will apply.",
+    "mod": "Ferramentas de ouro vêm com um efeito de Fortuna %s ou Saque embutido. Isso não acumula com a versão encantada, apenas o maior se aplica."
+  },
+  "quark.jei.hint.gold_tool_harvest_level": {
+    "en": "Gold Tools now have a harvest level of %s.",
+    "mod": "Ferramentas de ouro agora têm um nível de colheita de %s."
+  },
+  "quark.jei.hint.hoe_harvesting": {
+    "en": "Hoes can now break a 3 wide area of vegetation at once. Higher tier hoes such as Diamond or Netherite can break 5.",
+    "mod": "Enxadas agora podem quebrar uma área de vegetação de 3 de largura de uma vez. Enxadas de tiers superiores, como diamante ou netherita, podem quebrar 5."
+  },
+  "quark.jei.hint.sign_editing": {
+    "en": "Signs can be edited by right clicking on them.",
+    "mod": "Placas podem ser editadas ao clicar com o botão direito nelas."
+  },
+  "quark.jei.hint.chorus_weeds": {
+    "en": "Uncommon spawns in the barrens of the outer end. Will randomly teleport and reproduce over time or if forced via trampling, bone meal, or adjacent water. May also spawn Endermites when trampled.",
+    "mod": "Aparecimentos incomuns nas terras áridas do End externo. Teletransportam-se aleatoriamente e se reproduzem com o tempo ou se forçados por pisoteamento, farinha de osso ou água adjacente. Podem gerar Endermites quando pisoteados."
+  },
+  "quark.jei.hint.corundum": {
+    "en": "Can be found underground in large clusters of two colors each. Will slowly grow upwards if placed deep underground. Can be waxed to prevent growth and particle emission.",
+    "mod": "Pode ser encontrado no subsolo em grandes agregados de duas cores cada. Cresce lentamente para cima se colocado nas profundezas subterrâneas. Pode ser encerado para impedir o crescimento e a emissão de partículas."
+  },
+  "quark.jei.hint.crystal_lamp": {
+    "en": "These lamps will only change the color of a beacon beam when turned on.",
+    "mod": "Essas lâmpadas só mudarão a cor de um feixe de farol quando ligadas."
+  },
+  "quark.jei.hint.snow_golem_player_heads": {
+    "en": "Having a Witch kill a named Snow Golem will drop the Player Head matching the golem's name.",
+    "mod": "Fazer uma bruxa matar um golem de neve nomeado dropará a cabeça de jogador correspondente ao nome do golem."
+  },
+  "quark.jei.hint.use_for_vanishing": {
+    "en": "If a Pumpkin is enchanted with Curse of Vanishing, it won't show the dark overlay when worn.",
+    "mod": "Se uma abóbora for encantada com Maldição do Desaparecimento, ela não mostrará a sobreposição escura quando usada."
+  },
+  "quark.jei.hint.use_for_binding": {
+    "en": "A Player Head with Curse of Binding on it can be put on an Armor Stand to display that player's full body.",
+    "mod": "Uma cabeça de jogador com Maldição da Ligação pode ser colocada em um suporte de armadura para exibir o corpo completo daquele jogador."
+  },
+  "quark.jei.hint.pipe": {
+    "en": "Will move items put in with a Hopper/Dropper or equivalent, or via dropped item form on an edge. Items will prefer to fall down, then forwards, then randomly sideways, and only then upwards. Items going into a full container will turn back. Any pipe can be disabled with a Redstone signal, and the amount of items in a Pipe can be read with a Comparator. Pipes with over 16 items will break.",
+    "mod": "Move itens inseridos com um funil/ejetor ou equivalente, ou na forma de item largado em uma extremidade. Itens preferem cair para baixo, depois seguir em frente, depois aleatoriamente para os lados, e só então para cima. Itens indo para um contêiner cheio voltarão. Qualquer tubo pode ser desativado com um sinal de redstone, e a quantidade de itens em um tubo pode ser lida com um comparador. Tubos com mais de 16 itens quebrarão."
+  },
+  "quark.jei.hint.magnet": {
+    "en": "Can push and pull any blocks made of Copper or Iron when powered, depending on the side. If multiple magnets are moving the same block, the biggest force will win. A magnet's force on a block is the redstone signal it's given minus the distance to the block. Hoppers moved with a Magnet will drop one item in front for each block moved. If the item is a seed, it'll try to plant it instead. Stonecutters moved with a Magnet will try to break the block above them.",
+    "mod": "Pode empurrar e puxar quaisquer blocos feitos de cobre ou ferro quando energizado, dependendo do lado. Se vários ímãs moverem o mesmo bloco, a maior força vencerá. A força de um ímã em um bloco é o sinal de redstone dado menos a distância até o bloco. Funis movidos com um ímã droparão um item à frente para cada bloco movido. Se o item for uma semente, tentará plantá-la. Cortadores de pedra movidos com um ímã tentarão quebrar o bloco acima deles."
+  },
+  "quark.jei.hint.dusky_myalite": {
+    "en": "Can be found embedded in Spiral Spires around the outer end.",
+    "mod": "Pode ser encontrado incrustado em Espirais no End externo."
+  },
+  "quark.jei.hint.banner_layer_buff": {
+    "en": "Banners have been upgraded to have up to %d layers now.",
+    "mod": "Estandartes foram atualizados para ter até %d camadas agora."
+  },
+  "quark.jei.hint.crate": {
+    "en": "Can hold up to %d items, regardless of their stack size. Not that great for bulk storage, but fantastic for unstackables or a large variety of random items.",
+    "mod": "Pode segurar até %d itens, independentemente do tamanho da pilha. Não é ótimo para armazenamento em massa, mas fantástico para itens não empilháveis ou uma grande variedade de itens aleatórios."
+  },
+  "quark.jei.hint.piston_te": {
+    "en": "Can now push complex blocks (aka Tile Entities), except Monster Spawners.",
+    "mod": "Agora pode empurrar blocos complexos (ou seja, Tile Entities), exceto geradores de monstros."
+  },
+  "quark.jei.hint.piston_sturdy": {
+    "en": "Try Sturdy Stone if you need an immovable block for a machine.",
+    "mod": "Tente a Pedra Resistente se precisar de um bloco imóvel para uma máquina."
+  },
+  "quark.jei.hint.piston_max_blocks": {
+    "en": "The max amount of blocks that can be moved has also been changed to %d.",
+    "mod": "A quantidade máxima de blocos que podem ser movidos também foi alterada para %d."
+  },
+  "quark.jei.hint.beacon_redirection": {
+    "en": "The beacon beam can be redirected with %s by placing it in the beam's path. Note that the final one must always face towards the sky, and that the beam has a limited horizontal distance it can cover.",
+    "mod": "O feixe do sinalizador pode ser redirecionado com %s ao colocá-lo no caminho do feixe. Note que o último deve sempre estar voltado para o céu, e que o feixe tem uma distância horizontal limitada que pode cobrir."
+  },
+  "quark.jei.hint.beacon_amethyst": {
+    "en": "Amethyst",
+    "mod": "Ametista"
+  },
+  "quark.jei.hint.beacon_corundum": {
+    "en": "Corundum"
+  },
+  "quark.jei.hint.beacon_redirect_item": {
+    "en": "Can redirect Beacon beams. Check the Beacon item for info.",
+    "mod": "Pode redirecionar feixes de sinalizador. Veja o item Sinalizador para mais informações."
+  },
+  "quark.jei.hint.compass_nether": {
+    "en": "Can work in the Nether, pointing towards the portal you came in from.",
+    "mod": "Pode funcionar no Nether, apontando para o portal de onde você veio."
+  },
+  "quark.jei.hint.compass_end": {
+    "en": "Can work in the End, pointing towards the exit portal.",
+    "mod": "Pode funcionar no End, apontando para o portal de saída."
+  },
+  "quark.jei.hint.compass_nerf": {
+    "en": "Must be crafted before it does anything to prevent funny recipe book cheese.",
+    "mod": "Deve ser fabricada antes de fazer qualquer coisa para evitar truques engraçados com o livro de receitas."
+  },
+  "quark.jei.hint.ladder_dropping": {
+    "en": "Can be right clicked onto another ladder to drop it down.",
+    "mod": "Pode ser clicada com o botão direito em outra escada para descê-la."
+  },
+  "quark.jei.hint.ladder_freestanding": {
+    "en": "As long as there's a structurally sound one behind it, can stand without any blocks behind.",
+    "mod": "Desde que haja uma estruturalmente sólida atrás, pode ficar sem blocos atrás."
+  },
+  "quark.jei.hint.ladder_sliding": {
+    "en": "Looking down while on a ladder will make you descend faster.",
+    "mod": "Olhar para baixo enquanto estiver em uma escada fará você descer mais rápido."
+  },
+  "quark.jei.hint.ladder_sneak": {
+    "en": "Opening your inventory while on a ladder will automatically make you sneak.",
+    "mod": "Abrir seu inventário enquanto estiver em uma escada fará você agachar automaticamente."
+  },
+  "quark.jei.hint.corundum_cluster_grow": {
+    "en": "Grows alongside the respective Corundum, either naturally spawned or when left to grow.",
+    "mod": "Cresce junto com o respectivo Corundum, seja naturalmente gerado ou quando deixado para crescer."
+  },
+  "quark.jei.hint.corundum_cluster_redirect": {
+    "en": "Can redirect Beacon beams, check the Beacon item for info.",
+    "mod": "Pode redirecionar feixes de sinalizadores, veja o item Sinalizador para mais informações."
+  },
+  "quark.jei.hint.myalite_crystal_get": {
+    "en": "Can be found atop Spiral Spires around the outer end.",
+    "mod": "Pode ser encontrado no topo de Espirais no End externo."
+  },
+  "quark.jei.hint.myalite_crystal_viaduct": {
+    "en": "When an Enderman or player using an Ender Pearl teleports adjacent to multiple of these in a line, they'll end up at the other end of the line instead. Forks work, but loops will not.",
+    "mod": "Quando um Enderman ou jogador usando uma pérola do Ender se teletransportar adjacente a vários destes em linha, eles acabarão no outro extremo da linha. Bifurcações funcionam, mas loops não."
+  },
+  "quark.jei.hint.myalite_crystal_grow": {
+    "en": "Can be grown by placing it under growing Corundum blocks.",
+    "mod": "Pode ser cultivado colocando-o sob blocos de Corundum em crescimento."
+  },
+  "quark.jei.hint.matrix_enchanting": {
+    "en": "Enchanting now uses a new \"Matrix Enchanting\" system. Pieces can be generated with Lapis and XP and placed onto a grid. Two pieces of the same type can be merged to upgrade the piece's level. Additionally, the Enchanting Table can now hold onto your item and the Lapis in it, hurray!",
+    "mod": "Encantamento agora usa um novo sistema de 'Encantamento Matriz'. Peças podem ser geradas com lápis-lazúli e XP e colocadas em uma grade. Duas peças do mesmo tipo podem ser fundidas para melhorar o nível da peça. Além disso, a Mesa de Encantamento agora pode segurar seu item e o lápis-lazúli dentro dela, viva!"
+  },
+  "quark.jei.hint.matrix_influencing": {
+    "en": "Candles may also be used to increase the odds of specific enchantments. If the candle has soul sand below it or below the bookshelf it's on, it will decrease those odds instead.",
+    "mod": "Velas também podem ser usadas para aumentar as chances de encantamentos específicos. Se a vela tiver areia das almas abaixo dela ou da estante em que está, ela diminuirá essas chances."
+  },
+  "quark.jei.hint.repair_item_removed": {
+    "en": "This item has been changed to not be repairable in an Anvil using repair materials.",
+    "mod": "Este item foi alterado para não ser reparável em uma bigorna usando materiais de reparo."
+  },
+  "quark.jei.hint.repair_item_changed": {
+    "en": "This item's repair material in an Anvil has been changed to %s.",
+    "mod": "O material de reparo deste item em uma bigorna foi alterado para %s."
+  },
+  "quark.jei.hint.repair_item_changed_multiple": {
+    "en": "This item's repair material in an Anvil has been changed to one of %s.",
+    "mod": "O material de reparo deste item em uma bigorna foi alterado para um de %s."
+  },
+  "quark.jei.hint.shiba_find_low_light": {
+    "en": "If you're holding a torch, Shibas will point out dark spots for you to light up.",
+    "mod": "Se você estiver segurando uma tocha, Shibas apontarão pontos escuros para você iluminar."
+  },
+  "quark.jei.hint.minecraft.clock": {
+    "en": "Must be crafted before it does anything to prevent funny recipe book cheese.",
+    "mod": "Deve ser fabricado antes de fazer qualquer coisa para evitar truques engraçados com o livro de receitas."
+  },
+  "quark.jei.hint.minecraft.amethyst_block": {
+    "en": "Can be placed under a Note Block to make it emit the iconic Amethyst sound.",
+    "mod": "Pode ser colocado sob um bloco de notas para fazê-lo emitir o som icônico de ametista."
+  },
+  "quark.jei.hint.minecraft.shulker_shell": {
+    "en": "Chests can be converted to Shulker Boxes without breaking them by using two Shulker Shells on one at once - one in each hand.",
+    "mod": "Baús podem ser convertidos em caixas de shulker sem quebrá-los usando duas cascas de shulker de uma vez – uma em cada mão."
+  },
+  "quark.jei.hint.minecraft.calcite": {
+    "en": "Additional large calcite clusters are added to mountains.",
+    "mod": "Agregados grandes adicionais de calcita são adicionados às montanhas."
+  },
+  "quark.jei.hint.minecraft.chain": {
+    "en": "When connected to a block, if that block is moved by a piston, so will the Chain and anything else on the other end.",
+    "mod": "Quando conectada a um bloco, se esse bloco for movido por um pistão, a corrente e qualquer coisa no outro extremo também serão."
+  },
+  "quark.jei.hint.minecraft.emerald_block": {
+    "en": "Can be used to make Villagers follow you much like how animals follow food items.",
+    "mod": "Pode ser usado para fazer aldeões te seguirem, assim como animais seguem comida."
+  },
+  "quark.jei.hint.minecraft.magma_cream": {
+    "en": "A Slime that dies to Magma will split into Magma Cubes instead. Note that tiny Magma Cubes do not drop Magma Cream.",
+    "mod": "Um slime que morre para magma se dividirá em cubos de magma. Note que cubos de magma minúsculos não dropam creme de magma."
+  },
+  "quark.jei.hint.minecraft.poisonous_potato": {
+    "en": "When fed to a baby animal, it has a chance of poisoning them. If the animal is poisoned, it'll never grow into an adult.",
+    "mod": "Quando dada a um animal bebê, há uma chance de envenená-lo. Se o animal for envenenado, ele nunca crescerá para adulto."
+  },
+  "quark.jei.hint.minecraft.scaffolding": {
+    "en": "Right clicking the Scaffolding with any block will replace the furthermost piece of Scaffolding with the block. Sneak to use the normal placing.",
+    "mod": "Clicar com o botão direito no andaime com qualquer bloco substituirá a peça mais distante do andaime pelo bloco. Agache para usar a colocação normal."
+  },
+  "quark.jei.hint.minecraft.sponge": {
+    "en": "Can now be placed directly on Water.",
+    "mod": "Agora pode ser colocada diretamente na água."
+  },
+  "quark.jei.hint.minecraft.spore_blossom": {
+    "en": "Can now be renewed with Bone Meal.",
+    "mod": "Agora pode ser renovada com farinha de osso."
+  },
+  "quark.jei.hint.minecraft.vine": {
+    "en": "Shears can now be used to cut the tip of the Vine to prevent it from growing further.",
+    "mod": "Tesouras agora podem ser usadas para cortar as pontad das trepadeiras para impedir que ela cresça mais."
+  },
+  "quark.jei.hint.minecraft.campfire": {
+    "en": "Will boost players flying with an Elytra above it further upwards.",
+    "mod": "Impulsionará jogadores voando com um elytra acima dele ainda mais para cima."
+  },
+  "quark.jei.hint.minecraft.soul_campfire": {
+    "en": "Will pull players flying with an Elytra above it down towards the ground.",
+    "mod": "Puxará jogadores voando com um elytra acima dele para o chão."
+  },
+  "quark.jei.hint.minecraft.tinted_glass": {
+    "en": "Can be used to make Beacon beams dimmer by placing the block in the way. Multiple will stack.",
+    "mod": "Pode ser usado para fazer feixes de farol ficarem mais fracos ao colocar o bloco no caminho. Vários se acumulam."
+  },
+  "quark.jei.hint.minecraft.lava_bucket": {
+    "en": "Click an item in your inventory onto the Lava Bucket to destroy it forever! Shulker Boxes and items that are immune to fire such as Netherite can not be destroyed this way.",
+    "mod": "Clique com o botão direito em um item no seu inventário no balde de lava para destruí-lo para sempre! Caixas de shulker e itens imunes ao fogo, como netherita, não podem ser destruídos assim."
+  },
+  "quark.jei.hint.minecraft.armor_stand": {
+    "en": "Now has arms, allowing for an item plus a shield to be held.",
+    "mod": "Agora tem braços, permitindo segurar um item mais um escudo."
+  },
+  "quark.jade.eating_cooldown": {
+    "en": "Eating Cooldown: %ds"
+  },
+  "config.jade.plugin_quark.oretoise_eating_cooldown": {
+    "en": "Oretoise Eating Cooldown"
+  },
+  "quark.keybind.change_hotbar": {
+    "en": "Hotbar Swapper",
+    "mod": "Trocador de barra de atalhos"
+  },
+  "quark.keybind.lock_rotation": {
+    "en": "Rotation Lock",
+    "mod": "Trava de rotação"
+  },
+  "quark.keybind.sort_container": {
+    "en": "Sort Target Inventory",
+    "mod": "Organizar inventário alvo"
+  },
+  "quark.keybind.sort_player": {
+    "en": "Sort Player Inventory",
+    "mod": "Organizar inventário do jogador"
+  },
+  "quark.keybind.transfer_extract": {
+    "en": "Extract Items",
+    "mod": "Extrair itens"
+  },
+  "quark.keybind.transfer_insert": {
+    "en": "Insert Items",
+    "mod": "Inserir itens"
+  },
+  "quark.keybind.patreon_emote.dance": {
+    "en": "Dance (Patreon)",
+    "mod": "Dançar (Patreon)"
+  },
+  "quark.keybind.patreon_emote.tpose": {
+    "en": "T-Pose (Patreon)"
+  },
+  "quark.keybind.patreon_emote.dab": {
+    "en": "Dab (Patreon)"
+  },
+  "quark.keybind.patreon_emote.jet": {
+    "en": "Jet (Patreon)"
+  },
+  "quark.keybind.patreon_emote.exorcist": {
+    "en": "Exorcist (Patreon)",
+    "mod": "Exorcista (Patreon)"
+  },
+  "quark.keybind.patreon_emote.zombie": {
+    "en": "Zombie (Patreon)",
+    "mod": "Zumbi (Patreon)"
+  },
+  "quark.keybind.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "quark.keybind.camera_mode": {
+    "en": "Camera Mode",
+    "mod": "Modo câmera"
+  },
+  "quark.keybind.narrator_readout": {
+    "en": "Narrator Readout",
+    "mod": "Leitura do narrador"
+  },
+  "quark.keybind.narrator_full_readout": {
+    "en": "Narrator Full Readout",
+    "mod": "Leitura completa do narrador"
+  },
+  "quark.keybind.shift_lock": {
+    "en": "Shift Lock",
+    "mod": "Shift travado"
+  },
+  "quark.keybind.autorun": {
+    "en": "Walk Automatically",
+    "mod": "Andar automaticamente"
+  },
+  "quark.keybind.variant_selector": {
+    "en": "Variant Selector",
+    "mod": "Seletor de variantes"
+  },
+  "quark.readout.not_ingame": {
+    "en": "Not ingame",
+    "mod": "Não está no jogo"
+  },
+  "quark.readout.looking": {
+    "en": "Looking at %s",
+    "mod": "Olhando para %s"
+  },
+  "quark.readout.holding": {
+    "en": "Holding %dx %s",
+    "mod": "Segurando %dx %s"
+  },
+  "quark.readout.holding_with_off": {
+    "en": "Holding %d %s and %d %s",
+    "mod": "Segurando %d %s e %d %s"
+  },
+  "quark.readout.health": {
+    "en": "Health %d",
+    "mod": "Saúde %d"
+  },
+  "quark.readout.food": {
+    "en": "Food %d",
+    "mod": "Comida %d"
+  },
+  "quark.readout.sign_says": {
+    "en": ". Sign Says ",
+    "mod": ". A placa diz "
+  },
+  "quark.readout.no_item": {
+    "en": "No item",
+    "mod": "Sem item"
+  },
+  "quark.subtitles.shiba_eat_arrow": {
+    "en": "Shiba... eats arrow?",
+    "mod": "Shiba... come flecha?"
+  },
+  "quark.subtitles.shiba_ambient": {
+    "en": "Shiba pants",
+    "mod": "Shiba ofega"
+  },
+  "quark.subtitles.shiba_hurt": {
+    "en": "Shiba hurts",
+    "mod": "Shiba se machuca"
+  },
+  "quark.subtitles.shiba_dead": {
+    "en": "Shiba dies",
+    "mod": "Shiba morre"
+  },
+  "quark.subtitles.meep": {
+    "en": "Stoneling runs away",
+    "mod": "Pedrita foge"
+  },
+  "quark.subtitles.give_stoneling": {
+    "en": "Stoneling gives item",
+    "mod": "Pedrita dá item"
+  },
+  "quark.subtitles.take_stoneling": {
+    "en": "Stoneling takes item",
+    "mod": "Pedrita pega item"
+  },
+  "quark.subtitles.feed_stoneling": {
+    "en": "Stoneling is fed",
+    "mod": "Pedrita é alimentado"
+  },
+  "quark.subtitles.hurt_stoneling": {
+    "en": "Stoneling cries",
+    "mod": "Pedrita chora"
+  },
+  "quark.subtitles.kill_stoneling": {
+    "en": "Stoneling breaks",
+    "mod": "Pedrita quebra"
+  },
+  "quark.subtitles.purr": {
+    "en": "Stoneling \"purrs\"",
+    "mod": "Pedrita \"ronrona\""
+  },
+  "quark.subtitles.throw_pickarang": {
+    "en": "Pickarang is flung",
+    "mod": "Picarangue é lançado"
+  },
+  "quark.subtitles.clank_pickarang": {
+    "en": "Pickarang clanks",
+    "mod": "Picarangue ressoa"
+  },
+  "quark.subtitles.spark_pickarang": {
+    "en": "Pickarang is reflected",
+    "mod": "Picarangue é refletido"
+  },
+  "quark.subtitles.pickup_pickarang": {
+    "en": "Pickarang is taken",
+    "mod": "Picarangue é pego"
+  },
+  "quark.subtitles.michael_here": {
+    "en": "Michael is here",
+    "mod": "Michael está aqui"
+  },
+  "quark.subtitles.foxhound_ambient": {
+    "en": "Foxhound embers",
+    "mod": "Chamuscão emite brasas"
+  },
+  "quark.subtitles.foxhound_death": {
+    "en": "Foxhound disintegrates",
+    "mod": "Chamuscão se desintegra"
+  },
+  "quark.subtitles.foxhound_growl": {
+    "en": "Foxhound grumbles",
+    "mod": "Chamuscão rosna"
+  },
+  "quark.subtitles.foxhound_hurt": {
+    "en": "Foxhound hurts",
+    "mod": "Chamuscão geme"
+  },
+  "quark.subtitles.foxhound_shake": {
+    "en": "Foxhound shudders",
+    "mod": "Chamuscão treme"
+  },
+  "quark.subtitles.foxhound_eat": {
+    "en": "Foxhound eats",
+    "mod": "Chamuscão come"
+  },
+  "quark.subtitles.foxhound_crackle": {
+    "en": "Foxhound crackles",
+    "mod": "Chamuscão estala"
+  },
+  "quark.subtitles.crab_die": {
+    "en": "Shell crunches",
+    "mod": "Caranquejo estala"
+  },
+  "quark.subtitles.crab_hurt": {
+    "en": "Shell chips",
+    "mod": "Caranquejo lasca"
+  },
+  "quark.subtitles.crab_scuttle": {
+    "en": "Crab scuttles",
+    "mod": "Caranguejo rasteja"
+  },
+  "quark.subtitles.toretoise_idle": {
+    "en": "Oretoise chirps",
+    "mod": "Pedraruga gorjeia"
+  },
+  "quark.subtitles.toretoise_hurt": {
+    "en": "Oretoise hurts",
+    "mod": "Pedraruga geme"
+  },
+  "quark.subtitles.toretoise_die": {
+    "en": "Oretoise crumbles",
+    "mod": "Pedraruga desmorona"
+  },
+  "quark.subtitles.toretoise_angry": {
+    "en": "Oretoise cracks",
+    "mod": "Pedraruga rosna"
+  },
+  "quark.subtitles.toretoise_eat_satiated": {
+    "en": "Oretoise snacks",
+    "mod": "Pedraruga belisca"
+  },
+  "quark.subtitles.toretoise_eat": {
+    "en": "Oretoise eats",
+    "mod": "Pedraruga come"
+  },
+  "quark.subtitles.toretoise_harvest": {
+    "en": "Oretoise harvested",
+    "mod": "Pedraruga é minerada"
+  },
+  "quark.subtitles.toretoise_regrow": {
+    "en": "Oretoise regrows",
+    "mod": "Pedraruga produz minério"
+  },
+  "quark.subtitles.parrot_egg": {
+    "en": "Parrot plops",
+    "mod": "Papagaio botou"
+  },
+  "quark.subtitles.soul_bead.idle": {
+    "en": "Soul bead emanates",
+    "mod": "Gota das almas emana"
+  },
+  "quark.subtitles.growl": {
+    "en": "Monsters arise",
+    "mod": "Monstros surgem"
+  },
+  "quark.subtitles.pipe_shoot": {
+    "en": "Pipe ejects",
+    "mod": "Tubo ejeta"
+  },
+  "quark.subtitles.pipe_pickup": {
+    "en": "Pipe absorbs",
+    "mod": "Tubo absorve"
+  },
+  "quark.subtitles.pipe_shoot_lenny": {
+    "en": "Pipe nuts",
+    "mod": "Tubo dispara"
+  },
+  "quark.subtitles.pipe_pickup_lenny": {
+    "en": "Pipe succ",
+    "mod": "Tubo suga"
+  },
+  "quark.subtitles.bucket.fill_crab": {
+    "en": "Crab grabbed",
+    "mod": "Caranguejo capturado"
+  },
+  "quark.subtitles.do_it": {
+    "en": "DO IT",
+    "mod": "FAÇA ISSO"
+  },
+  "quark.subtitles.soda": {
+    "en": "SODA !!",
+    "mod": "REFRIGERANTE !!"
+  },
+  "quark.subtitles.kingbdogz": {
+    "en": "Kingbdogz"
+  },
+  "quark.subtitles.yung": {
+    "en": "YUNG's Better Tater",
+    "mod": "Batata Melhor do YUNG"
+  },
+  "quark.subtitles.potato_hurt": {
+    "en": "Potato hurts",
+    "mod": "Batata se machuca"
+  },
+  "quark.subtitles.camera_shutter": {
+    "en": "Camera shoots",
+    "mod": "Câmera tira foto"
+  },
+  "quark.subtitles.soulpowder_scream": {
+    "en": "Soul escapes",
+    "mod": "Alma escapa"
+  },
+  "quark.subtitles.pet.device": {
+    "en": "Player beeps",
+    "mod": "Jogador bipa"
+  },
+  "quark.subtitles.pet.neko": {
+    "en": "Player purrs",
+    "mod": "Jogador ronrona"
+  },
+  "quark.subtitles.pet.slime": {
+    "en": "Player squishes",
+    "mod": "Jogador espreme"
+  },
+  "quark.subtitles.pet.wire": {
+    "en": "Player sighs",
+    "mod": "Jogador suspira"
+  },
+  "quark.subtitles.ambient.drips": {
+    "en": "Water dripping",
+    "mod": "Goteira pinga"
+  },
+  "quark.subtitles.ambient.ocean": {
+    "en": "Light ocean waves",
+    "mod": "Ondas oceânicas leves"
+  },
+  "quark.subtitles.ambient.rain": {
+    "en": "Heavy rain",
+    "mod": "Chuva forte"
+  },
+  "quark.subtitles.ambient.wind": {
+    "en": "Gusty winds",
+    "mod": "Ventos fortes"
+  },
+  "quark.subtitles.ambient.fire": {
+    "en": "Toasty flames",
+    "mod": "Chamas aconchegam"
+  },
+  "quark.subtitles.ambient.clock": {
+    "en": "Ticking clock",
+    "mod": "Relógio tique-taquea"
+  },
+  "quark.subtitles.ambient.crickets": {
+    "en": "Crickets chirping",
+    "mod": "Grilos cantam"
+  },
+  "quark.subtitles.ambient.chatter": {
+    "en": "Bustling chatter",
+    "mod": "Conversa agitada"
+  },
+  "quark.emote.wave": {
+    "en": "Wave",
+    "mod": "Acenar"
+  },
+  "quark.emote.yes": {
+    "en": "Yes",
+    "mod": "Sim"
+  },
+  "quark.emote.no": {
+    "en": "No",
+    "mod": "Não"
+  },
+  "quark.emote.clap": {
+    "en": "Clap",
+    "mod": "Palmas"
+  },
+  "quark.emote.cheer": {
+    "en": "Cheer",
+    "mod": "Comemorar"
+  },
+  "quark.emote.salute": {
+    "en": "Salute",
+    "mod": "Saudar"
+  },
+  "quark.emote.shrug": {
+    "en": "Shrug",
+    "mod": "Dar de ombros"
+  },
+  "quark.emote.point": {
+    "en": "Point",
+    "mod": "Apontar"
+  },
+  "quark.emote.think": {
+    "en": "Think",
+    "mod": "Pensar"
+  },
+  "quark.emote.facepalm": {
+    "en": "Facepalm"
+  },
+  "quark.emote.weep": {
+    "en": "Weep",
+    "mod": "Chorar"
+  },
+  "quark.emote.headbang": {
+    "en": "Headbang",
+    "mod": "Bater cabeça"
+  },
+  "quark.emote.dab": {
+    "en": "Dab"
+  },
+  "quark.emote.tpose": {
+    "en": "T-Pose"
+  },
+  "quark.emote.dance": {
+    "en": "Dance",
+    "mod": "Dançar"
+  },
+  "quark.emote.zombie": {
+    "en": "Zombie",
+    "mod": "Zumbi"
+  },
+  "quark.emote.exorcist": {
+    "en": "Exorcist",
+    "mod": "Exorcista"
+  },
+  "quark.emote.jet": {
+    "en": "Jet",
+    "mod": "Jat"
+  },
+  "quark.misc.shulker_box_shift": {
+    "en": "Hold Shift to see contents",
+    "mod": "Segure Shift para ver o conteúdo"
+  },
+  "quark.misc.map_shift": {
+    "en": "Hold Shift to see the map",
+    "mod": "Segure Shift para ver o mapa"
+  },
+  "quark.misc.rotation_lock": {
+    "en": "You have enabled Rotation Lock. Any blocks you place will be oriented in the direction you were looking. Press [%s] to change or reset it. This message won't appear again.",
+    "mod": "Você ativou a trava de rotação. Quaisquer blocos que você colocar serão orientados na direção que estiver olhando. Pressione [%s] para alterar ou redefinir isso. Esta mensagem não aparecerá novamente."
+  },
+  "quark.misc.saturation0": {
+    "en": "Fulfilling Meal",
+    "mod": "Refeição satisfatória"
+  },
+  "quark.misc.saturation1": {
+    "en": "Hearty Meal",
+    "mod": "Refeição farta"
+  },
+  "quark.misc.saturation2": {
+    "en": "Meal",
+    "mod": "Refeição"
+  },
+  "quark.misc.saturation3": {
+    "en": "Light Meal",
+    "mod": "Refeição leve"
+  },
+  "quark.misc.saturation4": {
+    "en": "Light Snack",
+    "mod": "Lanchinho leve"
+  },
+  "quark.misc.saturation5": {
+    "en": "Full-Course Meal",
+    "mod": "Refeição completa"
+  },
+  "quark.misc.bad_saturation0": {
+    "en": "Worryingly Fulfilling",
+    "mod": "Satisfação preocupante"
+  },
+  "quark.misc.bad_saturation1": {
+    "en": "Disturbingly Hearty",
+    "mod": "Fartura perturbadora"
+  },
+  "quark.misc.bad_saturation2": {
+    "en": "Ill-Advised Meal",
+    "mod": "Refeição desaconselhável"
+  },
+  "quark.misc.bad_saturation3": {
+    "en": "Questionable Rations",
+    "mod": "Rações questionáveis"
+  },
+  "quark.misc.bad_saturation4": {
+    "en": "Disgusting Snack",
+    "mod": "Lanche repugnante"
+  },
+  "quark.misc.bad_saturation5": {
+    "en": "Dangerously Tantalizing",
+    "mod": "Perigosamente tentador"
+  },
+  "quark.misc.repaired": {
+    "en": "(Was Repaired)",
+    "mod": "(Foi reparado)"
+  },
+  "quark.misc.celebration": {
+    "en": "Celebrating 10 Years of Vazkii's Mods (2021)",
+    "mod": "Celebrando 10 anos dos mods do Vazkii (2021)"
+  },
+  "quark.misc.enchantment_with_actual_level": {
+    "en": "%s (%s)"
+  },
+  "quark.misc.ancient_tome_tooltip": {
+    "en": "+I %s (Max. %s)",
+    "mod": "+I %s (Máx. %s)"
+  },
+  "quark.misc.ancient_tome_tooltip_curse": {
+    "en": "Applies a random curse",
+    "mod": "Aplica uma maldição aleatória"
+  },
+  "quark.misc.ancient_tome_tooltip_any": {
+    "en": "(Any Enchantment)",
+    "mod": "(Qualquer encantamento)"
+  },
+  "quark.misc.autowalking": {
+    "en": "Auto-Walking",
+    "mod": "Auto-andar"
+  },
+  "quark.misc.rightclick_to_craft": {
+    "en": "Right Click to Craft",
+    "mod": "Clique-direito para fabricar"
+  },
+  "quark.misc.opened_screen": {
+    "en": "Opened Screen %s",
+    "mod": "Tela aberta %s"
+  },
+  "quark.misc.trash_item": {
+    "en": "Right-Click to Trash Item",
+    "mod": "Clique-direito para descartar o item"
+  },
+  "quark.misc.trash_item.invert": {
+    "en": "Left-Click to Trash Item"
+  },
+  "quark.misc.insert_shulker_box": {
+    "en": "Right-Click to Insert Item",
+    "mod": "Clique-direito para inserir o item"
+  },
+  "quark.misc.insert_shulker_box.invert": {
+    "en": "Left-Click to Insert Item"
+  },
+  "quark.misc.merge_shulker_box": {
+    "en": "Right-Click to Dump Contents",
+    "mod": "Clique-direito para despejar o conteúdo"
+  },
+  "quark.misc.merge_shulker_box.invert": {
+    "en": "Left-Click to Dump Contents"
+  },
+  "quark.misc.equip_armor": {
+    "en": "Right-Click to Equip",
+    "mod": "Clique-direito para equipar"
+  },
+  "quark.misc.equip_armor.invert": {
+    "en": "Left-Click to Equip"
+  },
+  "quark.misc.open_shulker": {
+    "en": "Right-Click to Open",
+    "mod": "Clique-direito para abrir"
+  },
+  "quark.misc.open_shulker.invert": {
+    "en": "Left-Click to Open"
+  },
+  "quark.misc.my_son": {
+    "en": "Don't talk to me or my son ever again.",
+    "mod": "Não fale comigo ou com meu filho nunca mais."
+  },
+  "quark.misc.my_daughter": {
+    "en": "Don't talk to me or my daughter ever again.",
+    "mod": "Não fale comigo ou com minha filha nunca mais."
+  },
+  "quark.misc.my_child": {
+    "en": "Don't talk to me or my child ever again.",
+    "mod": "Não fale comigo ou com meu filho nunca mais."
+  },
+  "quark.misc.my_tomato": {
+    "en": "Don't talk to me or my tomato ever again.",
+    "mod": "Não fale comigo ou com meu tomate nunca mais."
+  },
+  "quark.misc.my_children": {
+    "en": "Don't talk to me or my children ever again.",
+    "mod": "Não fale comigo ou com meus filhos nunca mais."
+  },
+  "quark.misc.shared_item": {
+    "en": "%s shared an item: ",
+    "mod": "%s compartilhou um item: "
+  },
+  "quark.misc.configure_quark_here": {
+    "en": "Configure Quark Here!",
+    "mod": "Configure o Quark aqui!"
+  },
+  "quark.misc.only_one_quill": {
+    "en": "A Pathfinder's Quill is already searching...",
+    "mod": "Uma pena de explorador já está procurando..."
+  },
+  "quark.misc.quill_finished": {
+    "en": "A Pathfinder Map has been completed.",
+    "mod": "Um mapa de explorador foi concluído."
+  },
+  "quark.misc.quill_failed": {
+    "en": "A Pathfinder's Quill could not find any biome nearby.",
+    "mod": "Uma pena de explorador não conseguiu encontrar nenhum bioma por perto."
+  },
+  "quark.misc.quill_retry": {
+    "en": "A Pathfinder's Quill could not find any biome nearby. Try somewhere else.",
+    "mod": "Uma pena de explorador não conseguiu encontrar nenhum bioma por perto. Tente em outro lugar."
+  },
+  "quark.misc.quill_blank": {
+    "en": "Blank",
+    "mod": "Em branco"
+  },
+  "quark.misc.quill_searching": {
+    "en": "Searching",
+    "mod": "Procurando"
+  },
+  "quark.misc.variant_tooltip_hold_shift": {
+    "en": "(SHIFT for Variants)",
+    "mod": "(SHIFT para variantes)"
+  },
+  "quark.misc.variant_tooltip_header": {
+    "en": "Variants:",
+    "mod": "Variantes:"
+  },
+  "quark.misc.disable_slot": {
+    "en": "Click to Disable Slot",
+    "mod": "Clique para desativar o slot"
+  },
+  "quark.misc.totem_darksouls": {
+    "en": "You feel a sense of dread as a previous Totem of Holding shatters"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.0": {
+    "en": "Six letter word just to get me along",
+    "mod": "Palavra de seis letras só pra me ajudar"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.1": {
+    "en": "It's a intricacy and I'm coding on my mod and I,",
+    "mod": "É uma complexidade e eu tô codificando no meu mod e eu,"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.2": {
+    "en": "I keep fixin', and keepin' it together",
+    "mod": "Eu continuo consertando, e mantendo tudo junto"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.3": {
+    "en": "People around gotta find something to play now",
+    "mod": "As pessoas por aí têm que encontrar algo pra jogar agora"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.4": {
+    "en": "Holding back, every mod's the same",
+    "mod": "Se segurando, todo mod é igual"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.5": {
+    "en": "Don't wanna be a loser",
+    "mod": "Não quero ser um perdedor"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.6": {
+    "en": "Listen to me, oh no, I don't break anything at all",
+    "mod": "Me escute, oh não, eu não quebro nada mesmo"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.7": {
+    "en": "But with nothing to consider they forget my name",
+    "mod": "Mas sem nada pra considerar, eles esquecem meu nome"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.8": {
+    "en": "'ame, 'ame, 'ame",
+    "mod": "'ome, 'ome, 'ome"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.9": {
+    "en": "They call me Vaskii",
+    "mod": "Me chamam de Vaskii"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.10": {
+    "en": "They call me Vazki",
+    "mod": "Me chamam de Vazki"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.11": {
+    "en": "They call me Voskii",
+    "mod": "Me chamam de Voskii"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.12": {
+    "en": "They call me Vazkki",
+    "mod": "Me chamam de Vazkki"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.13": {
+    "en": "That's not my name",
+    "mod": "Esse não é meu nome"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.14": {
+    "en": "That's not my name",
+    "mod": "Esse não é meu nome"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.15": {
+    "en": "That's not my name",
+    "mod": "Esse não é meu nome"
+  },
+  "quark.misc.you_came_to_the_wrong_neighborhood.16": {
+    "en": "That's not my name",
+    "mod": "Esse não é meu nome"
+  },
+  "quark.misc.reloaded0": {
+    "en": "Your quark config has been reloaded.",
+    "mod": "Suas configurações do Quark foram recarregada."
+  },
+  "quark.misc.reloaded1": {
+    "en": "- If you changed anything that would change recipes, please run /reload.",
+    "mod": "- Se você mudou algo relacionado as receitas, por favor, execute /reload."
+  },
+  "quark.misc.reloaded2": {
+    "en": "- If your changes aren't applied, try restarting the game.",
+    "mod": "- Se suas mudanças não forem aplicadas, tente reiniciar o jogo."
+  },
+  "quark.container.feeding_trough": {
+    "en": "Feeding Trough",
+    "mod": "Comedouro"
+  },
+  "item.quark.trowel": {
+    "en": "Trowel",
+    "mod": "Espátula de Construção"
+  },
+  "item.quark.slime_in_a_bucket": {
+    "en": "Bucket of Slime",
+    "mod": "Balde com Slime"
+  },
+  "item.quark.slime_in_a_bucket.named": {
+    "en": "Bucket of %s",
+    "mod": "Balde com %s"
+  },
+  "item.quark.black_shard": {
+    "en": "Black Glass Shard",
+    "mod": "Caco de Vidro Preto"
+  },
+  "item.quark.blue_shard": {
+    "en": "Blue Glass Shard",
+    "mod": "Caco de Vidro Azul"
+  },
+  "item.quark.brown_shard": {
+    "en": "Brown Glass Shard",
+    "mod": "Caco de Vidro Marrom"
+  },
+  "item.quark.cyan_shard": {
+    "en": "Cyan Glass Shard",
+    "mod": "Caco de Vidro Ciano"
+  },
+  "item.quark.gray_shard": {
+    "en": "Gray Glass Shard",
+    "mod": "Caco de Vidro Cinza"
+  },
+  "item.quark.green_shard": {
+    "en": "Green Glass Shard",
+    "mod": "Caco de Vidro Verde"
+  },
+  "item.quark.light_blue_shard": {
+    "en": "Light Blue Glass Shard",
+    "mod": "Caco de Vidro Azul-Claro"
+  },
+  "item.quark.lime_shard": {
+    "en": "Lime Glass Shard",
+    "mod": "Caco de Vidro Verde-Limão"
+  },
+  "item.quark.magenta_shard": {
+    "en": "Magenta Glass Shard",
+    "mod": "Caco de Vidro Magenta"
+  },
+  "item.quark.orange_shard": {
+    "en": "Orange Glass Shard",
+    "mod": "Caco de Vidro Laranja"
+  },
+  "item.quark.pink_shard": {
+    "en": "Pink Glass Shard",
+    "mod": "Caco de Vidro Rosa"
+  },
+  "item.quark.purple_shard": {
+    "en": "Purple Glass Shard",
+    "mod": "Caco de Vidro Roxo"
+  },
+  "item.quark.red_shard": {
+    "en": "Red Glass Shard",
+    "mod": "Caco de Vidro Vermelho"
+  },
+  "item.quark.light_gray_shard": {
+    "en": "Light Gray Glass Shard",
+    "mod": "Caco de Vidro Cinza-Claro"
+  },
+  "item.quark.white_shard": {
+    "en": "White Glass Shard",
+    "mod": "Caco de Vidro Branco"
+  },
+  "item.quark.yellow_shard": {
+    "en": "Yellow Glass Shard",
+    "mod": "Caco de Vidro Amarelo"
+  },
+  "item.quark.clear_shard": {
+    "en": "Glass Shard",
+    "mod": "Caco de Vidro"
+  },
+  "item.quark.dirty_shard": {
+    "en": "Dirty Glass Shard",
+    "mod": "Caco de Vidro Sujo"
+  },
+  "item.quark.glass_item_frame": {
+    "en": "Glass Item Frame",
+    "mod": "Moldura de Vidro"
+  },
+  "item.quark.glowing_glass_item_frame": {
+    "en": "Glow Glass Item Frame",
+    "mod": "Moldura de Vidro Brilhante"
+  },
+  "item.quark.pickarang": {
+    "en": "Pickarang",
+    "mod": "Picarangue"
+  },
+  "item.quark.diamond_heart": {
+    "en": "Heart of Diamond",
+    "mod": "Coração de Diamante"
+  },
+  "item.quark.ancient_tome": {
+    "en": "Ancient Tome",
+    "mod": "Tomo Ancestral"
+  },
+  "item.quark.crab_bucket": {
+    "en": "Bucket of Crab",
+    "mod": "Balde com Caranguejo"
+  },
+  "item.quark.crab_leg": {
+    "en": "Raw Crab Leg",
+    "mod": "Perna de Caranguejo Crua"
+  },
+  "item.quark.cooked_crab_leg": {
+    "en": "Cooked Crab Leg",
+    "mod": "Perna de Caranguejo Assada"
+  },
+  "item.quark.crab_shell": {
+    "en": "Crab Shell",
+    "mod": "Casco de Caranguejo"
+  },
+  "item.quark.dragon_scale": {
+    "en": "Dragon Scale",
+    "mod": "Escama de Dragão"
+  },
+  "item.quark.moss_paste": {
+    "en": "Moss Paste",
+    "mod": "Pasta de Musgo"
+  },
+  "item.quark.backpack": {
+    "en": "Backpack",
+    "mod": "Mochila"
+  },
+  "item.quark.backpack.warning.line_1": {
+    "en": "WARNING",
+    "mod": "AVISO"
+  },
+  "item.quark.backpack.warning.line_2": {
+    "en": "This backpack has items in it, it will be wiped if its not equipped whilst in survival.",
+    "mod": "Essa mochila tem itens dentro, ela será esvaziada se não estiver equipada no modo Sobrevivência."
+  },
+  "item.quark.ravager_hide": {
+    "en": "Ravager Hide",
+    "mod": "Pele de Devastador"
+  },
+  "item.quark.bottled_cloud": {
+    "en": "Cloud in a Bottle",
+    "mod": "Nuvem Engarrafada"
+  },
+  "item.quark.flamerang": {
+    "en": "Flamarang",
+    "mod": "Chamarangue"
+  },
+  "item.quark.seed_pouch": {
+    "en": "Seed Pouch",
+    "mod": "Bolsa de Sementes"
+  },
+  "item.quark.forgotten_hat": {
+    "en": "Forgotten Hat",
+    "mod": "Chapéu Esquecido"
+  },
+  "item.quark.soul_bead": {
+    "en": "Soul Bead",
+    "mod": "Gota das Almas"
+  },
+  "item.quark.abacus": {
+    "en": "Abacus",
+    "mod": "Ábaco"
+  },
+  "item.quark.azalea_boat": {
+    "en": "Azalea Boat",
+    "mod": "Bote de Azaleia"
+  },
+  "item.quark.blossom_boat": {
+    "en": "Trumpet Boat",
+    "mod": "Bote de Ipê"
+  },
+  "item.quark.azalea_chest_boat": {
+    "en": "Azalea Boat with Chest",
+    "mod": "Bote de Azaleia com Baú"
+  },
+  "item.quark.blossom_chest_boat": {
+    "en": "Trumpet Boat with Chest",
+    "mod": "Bote de Ipê com Baú"
+  },
+  "item.quark.egg_parrot_red_blue": {
+    "en": "Red Parrot Egg",
+    "mod": "Ovo de Papagaio Vermelho e Azul"
+  },
+  "item.quark.egg_parrot_blue": {
+    "en": "Blue Parrot Egg",
+    "mod": "Ovo de Papagaio Azul"
+  },
+  "item.quark.egg_parrot_green": {
+    "en": "Green Parrot Egg",
+    "mod": "Ovo de Papagaio Verde"
+  },
+  "item.quark.egg_parrot_yellow_blue": {
+    "en": "Cyan Parrot Egg",
+    "mod": "Ovo de Papagaio Ciano"
+  },
+  "item.quark.egg_parrot_gray": {
+    "en": "Gray Parrot Egg",
+    "mod": "Ovo de Papagaio Cinza"
+  },
+  "item.quark.music_disc_endermosh": {
+    "en": "Music Disc",
+    "mod": "Disco Musical"
+  },
+  "item.quark.music_disc_endermosh.desc": {
+    "en": "Kain Vinosec - Endermosh"
+  },
+  "item.quark.music_disc_drips": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_drips.desc": {
+    "en": "Water Droplets",
+    "mod": "Gotas d'água"
+  },
+  "item.quark.music_disc_ocean": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_ocean.desc": {
+    "en": "Ocean Waves",
+    "mod": "Ondas do oceano"
+  },
+  "item.quark.music_disc_rain": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_rain.desc": {
+    "en": "Rainy Mood",
+    "mod": "Clima chuvoso"
+  },
+  "item.quark.music_disc_wind": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_wind.desc": {
+    "en": "Heavy Wind",
+    "mod": "Vento forte"
+  },
+  "item.quark.music_disc_fire": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_fire.desc": {
+    "en": "Soothing Cinders",
+    "mod": "Brasas reconfortantes"
+  },
+  "item.quark.music_disc_clock": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_clock.desc": {
+    "en": "Tick-Tock",
+    "mod": "Tic-tac"
+  },
+  "item.quark.music_disc_crickets": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_crickets.desc": {
+    "en": "Cricket Song",
+    "mod": "Canto dos grilos"
+  },
+  "item.quark.music_disc_chatter": {
+    "en": "Ambience Disc",
+    "mod": "Disco de Ambientação"
+  },
+  "item.quark.music_disc_chatter.desc": {
+    "en": "Packed Venue",
+    "mod": "Local lotado"
+  },
+  "item.quark.torch_arrow": {
+    "en": "Torch Arrow",
+    "mod": "Flecha de Tocha"
+  },
+  "item.quark.ancient_boat": {
+    "en": "Ashen Boat",
+    "mod": "Bote de Grisácea"
+  },
+  "item.quark.ancient_chest_boat": {
+    "en": "Ashen Boat with Chest",
+    "mod": "Bote de Grisácea com Baú"
+  },
+  "item.quark.ancient_fruit": {
+    "en": "Enchanted Fruit",
+    "mod": "Fruta Encantada"
+  },
+  "item.quark.pathfinders_quill": {
+    "en": "Pathfinder's Quill",
+    "mod": "Pena de Explorador"
+  },
+  "item.quark.hammer": {
+    "en": "Hammer",
+    "mod": "Martelo"
+  },
+  "upgrade.quark.rune_upgrade": {
+    "en": "Runic Etching",
+    "mod": "Gravura Rúnica"
+  },
+  "item.quark.smithing_template_rune": {
+    "en": "Smithing Template",
+    "mod": "Molde de Ferraria"
+  },
+  "item.quark.smithing_template.rune.applies_to": {
+    "en": "Enchanted Items",
+    "mod": "Itens encantados"
+  },
+  "item.quark.smithing_template.rune.base_slot_description": {
+    "en": "Add an enchanted item",
+    "mod": "Adicione um item encantado"
+  },
+  "item.quark.smithing_template.rune.ingredients": {
+    "en": "Blaze Powder, Dye, or Nothing",
+    "mod": "Pó de Blaze, Corante ou nada"
+  },
+  "item.quark.smithing_template.rune.additions_slot_description": {
+    "en": "Add blaze powder, dye, or leave empty",
+    "mod": "Adicione Pó de Blaze, Corante ou deixe vazio"
+  },
+  "rune.quark.black": {
+    "en": "Black Runic Etching",
+    "mod": "Gravura Rúnica Preta"
+  },
+  "rune.quark.blue": {
+    "en": "Blue Runic Etching",
+    "mod": "Gravura Rúnica Azul"
+  },
+  "rune.quark.brown": {
+    "en": "Brown Runic Etching",
+    "mod": "Gravura Rúnica Marrom"
+  },
+  "rune.quark.cyan": {
+    "en": "Cyan Runic Etching",
+    "mod": "Gravura Rúnica Ciano"
+  },
+  "rune.quark.gray": {
+    "en": "Gray Runic Etching",
+    "mod": "Gravura Rúnica Cinza"
+  },
+  "rune.quark.green": {
+    "en": "Green Runic Etching",
+    "mod": "Gravura Rúnica Verde"
+  },
+  "rune.quark.light_blue": {
+    "en": "Light Blue Runic Etching",
+    "mod": "Gravura Rúnica Azul-Clara"
+  },
+  "rune.quark.light_gray": {
+    "en": "Light Gray Runic Etching",
+    "mod": "Gravura Rúnica Cinza-Clara"
+  },
+  "rune.quark.lime": {
+    "en": "Lime Runic Etching",
+    "mod": "Gravura Rúnica Verde-Limão"
+  },
+  "rune.quark.magenta": {
+    "en": "Magenta Runic Etching",
+    "mod": "Gravura Rúnica Magenta"
+  },
+  "rune.quark.orange": {
+    "en": "Orange Runic Etching",
+    "mod": "Gravura Rúnica Laranja"
+  },
+  "rune.quark.pink": {
+    "en": "Pink Runic Etching",
+    "mod": "Gravura Rúnica Rosa"
+  },
+  "rune.quark.purple": {
+    "en": "Purple Runic Etching",
+    "mod": "Gravura Rúnica Roxa"
+  },
+  "rune.quark.red": {
+    "en": "Red Runic Etching",
+    "mod": "Gravura Rúnica Vermelha"
+  },
+  "rune.quark.white": {
+    "en": "White Runic Etching",
+    "mod": "Gravura Rúnica Branca"
+  },
+  "rune.quark.yellow": {
+    "en": "Yellow Runic Etching",
+    "mod": "Gravura Rúnica Amarela"
+  },
+  "rune.quark.rainbow": {
+    "en": "Rainbow Runic Etching",
+    "mod": "Gravura Rúnica Arco-íris"
+  },
+  "rune.quark.blank": {
+    "en": "Blank Runic Etching",
+    "mod": "Gravura Rúnica em Branco"
+  },
+  "item.minecraft.potion.effect.quark.resilience": {
+    "en": "Potion of Stability",
+    "mod": "Poção de Estabilidade"
+  },
+  "item.minecraft.splash_potion.effect.quark.resilience": {
+    "en": "Splash Potion of Stability",
+    "mod": "Poção Arremessável de Estabilidade"
+  },
+  "item.minecraft.lingering_potion.effect.quark.resilience": {
+    "en": "Lingering Potion of Stability",
+    "mod": "Poção Prolongada de Estabilidade"
+  },
+  "item.minecraft.tipped_arrow.effect.quark.resilience": {
+    "en": "Arrow of Stability",
+    "mod": "Flecha de Estabilidade"
+  },
+  "item.quark.biome_map": {
+    "en": "%s Pathfinder Map",
+    "mod": "Mapa de Exploração de \"%s\""
+  },
+  "item.quark.biome_map.unknown": {
+    "en": "Unknown Biome",
+    "mod": "Bioma Desconhecido"
+  },
+  "_biome_map_comment": {
+    "en": "The following translation keys are only relevant to maps generated before Quark 354.",
+    "mod": "As seguintes chaves de tradução são relevantes apenas para mapas gerados antes do Quark 354."
+  },
+  "item.quark.biome_map.snowy_plains": {
+    "en": "Snowy Plains Pathfinder Map",
+    "mod": "Mapa de Exploração para as Planícies Nevadas"
+  },
+  "item.quark.biome_map.windswept_hills": {
+    "en": "Windswept Hills Pathfinder Map",
+    "mod": "Mapa de Exploração para as Colinas de Ventania"
+  },
+  "item.quark.biome_map.dark_forest": {
+    "en": "Dark Forest Pathfinder Map",
+    "mod": "Mapa de Exploração para a Floresta Escura"
+  },
+  "item.quark.biome_map.desert": {
+    "en": "Desert Pathfinder Map",
+    "mod": "Mapa de Exploração para o Deserto"
+  },
+  "item.quark.biome_map.savanna": {
+    "en": "Savanna Pathfinder Map",
+    "mod": "Mapa de Exploração para a Savana"
+  },
+  "item.quark.biome_map.swamp": {
+    "en": "Swamp Pathfinder Map",
+    "mod": "Mapa de Exploração para o Pântano"
+  },
+  "item.quark.biome_map.old_growth_pine_taiga": {
+    "en": "Old Growth Pine Taiga Pathfinder Map",
+    "mod": "Mapa de Exploração para a Taiga de Pinheiros Antigos"
+  },
+  "item.quark.biome_map.flower_forest": {
+    "en": "Flower Forest Pathfinder Map",
+    "mod": "Mapa de Exploração para a Floresta de Flores"
+  },
+  "item.quark.biome_map.jungle": {
+    "en": "Jungle Pathfinder Map",
+    "mod": "Mapa de Exploração para a Selva"
+  },
+  "item.quark.biome_map.bamboo_jungle": {
+    "en": "Bamboo Jungle Pathfinder Map",
+    "mod": "Mapa de Exploração para a Selva de Bambu"
+  },
+  "item.quark.biome_map.badlands": {
+    "en": "Badlands Pathfinder Map",
+    "mod": "Mapa de Exploração para as Terras Áridas"
+  },
+  "item.quark.biome_map.mushroom_fields": {
+    "en": "Mushroom Fields Pathfinder Map",
+    "mod": "Mapa de Exploração para os Campos de Cogumelos"
+  },
+  "item.quark.biome_map.ice_spikes": {
+    "en": "Ice Spikes Pathfinder Map",
+    "mod": "Mapa de Exploração para os Picos de Gelo"
+  },
+  "block.quark.charcoal_block": {
+    "en": "Block of Charcoal",
+    "mod": "Bloco de Carvão"
+  },
+  "block.quark.thatch": {
+    "en": "Thatch",
+    "mod": "Colmo de Feno"
+  },
+  "block.quark.thatch_slab": {
+    "en": "Thatch Slab",
+    "mod": "Laje de Colmo de Feno"
+  },
+  "block.quark.thatch_stairs": {
+    "en": "Thatch Stairs",
+    "mod": "Escadas de Colmo de Feno"
+  },
+  "block.quark.soul_sandstone": {
+    "en": "Soul Sandstone",
+    "mod": "Arenito das Almas"
+  },
+  "block.quark.chiseled_soul_sandstone": {
+    "en": "Chiseled Soul Sandstone",
+    "mod": "Arenito das Almas Talhado"
+  },
+  "block.quark.cut_soul_sandstone": {
+    "en": "Cut Soul Sandstone",
+    "mod": "Arenito das Almas Lapidado"
+  },
+  "block.quark.smooth_soul_sandstone": {
+    "en": "Smooth Soul Sandstone",
+    "mod": "Arenito das Almas Liso"
+  },
+  "block.quark.soul_sandstone_slab": {
+    "en": "Soul Sandstone Slab",
+    "mod": "Laje de Arenito das Almas"
+  },
+  "block.quark.soul_sandstone_stairs": {
+    "en": "Soul Sandstone Stairs",
+    "mod": "Escadas de Arenito das Almas"
+  },
+  "block.quark.cut_soul_sandstone_slab": {
+    "en": "Cut Soul Sandstone Slab",
+    "mod": "Laje de Arenito das Almas Lapidado"
+  },
+  "block.quark.smooth_soul_sandstone_stairs": {
+    "en": "Smooth Soul Sandstone Stairs",
+    "mod": "Escadas de Arenito das Almas Liso"
+  },
+  "block.quark.smooth_soul_sandstone_slab": {
+    "en": "Smooth Soul Sandstone Slab",
+    "mod": "Laje de Arenito das Almas Liso"
+  },
+  "block.quark.soul_sandstone_wall": {
+    "en": "Soul Sandstone Wall",
+    "mod": "Muro de Arenito das Almas"
+  },
+  "block.quark.oak_chest": {
+    "en": "Oak Chest",
+    "mod": "Baú de Carvalho"
+  },
+  "block.quark.spruce_chest": {
+    "en": "Spruce Chest",
+    "mod": "Baú de Abeto"
+  },
+  "block.quark.birch_chest": {
+    "en": "Birch Chest",
+    "mod": "Baú de Bétula"
+  },
+  "block.quark.jungle_chest": {
+    "en": "Jungle Chest",
+    "mod": "Baú da Selva"
+  },
+  "block.quark.acacia_chest": {
+    "en": "Acacia Chest",
+    "mod": "Baú de Acácia"
+  },
+  "block.quark.dark_oak_chest": {
+    "en": "Dark Oak Chest",
+    "mod": "Baú de Carvalho Escuro"
+  },
+  "block.quark.warped_chest": {
+    "en": "Warped Chest",
+    "mod": "Baú Distorcido"
+  },
+  "block.quark.crimson_chest": {
+    "en": "Crimson Chest",
+    "mod": "Baú Carmesim"
+  },
+  "block.quark.nether_brick_chest": {
+    "en": "Nether Brick Chest",
+    "mod": "Baú de Tijolos do Nether"
+  },
+  "block.quark.purpur_chest": {
+    "en": "Purpur Chest",
+    "mod": "Baú de Púrpura"
+  },
+  "block.quark.prismarine_chest": {
+    "en": "Prismarine Chest",
+    "mod": "Baú de Prismarinho"
+  },
+  "block.quark.trapped_oak_chest": {
+    "en": "Oak Trapped Chest",
+    "mod": "Baú de Carvalho com Armadilha"
+  },
+  "block.quark.trapped_spruce_chest": {
+    "en": "Spruce Trapped Chest",
+    "mod": "Baú de Abeto com Armadilha"
+  },
+  "block.quark.trapped_birch_chest": {
+    "en": "Birch Trapped Chest",
+    "mod": "Baú de Bétula com Armadilha"
+  },
+  "block.quark.trapped_jungle_chest": {
+    "en": "Jungle Trapped Chest",
+    "mod": "Baú da Selva com Armadilha"
+  },
+  "block.quark.trapped_acacia_chest": {
+    "en": "Acacia Trapped Chest",
+    "mod": "Baú de Acácia com Armadilha"
+  },
+  "block.quark.trapped_dark_oak_chest": {
+    "en": "Dark Oak Trapped Chest",
+    "mod": "Baú de Carvalho Escuro com Armadilha"
+  },
+  "block.quark.trapped_warped_chest": {
+    "en": "Warped Trapped Chest",
+    "mod": "Baú Distorcido com Armadilha"
+  },
+  "block.quark.trapped_crimson_chest": {
+    "en": "Crimson Trapped Chest",
+    "mod": "Baú Carmesim com Armadilha"
+  },
+  "block.quark.trapped_nether_brick_chest": {
+    "en": "Nether Brick Trapped Chest",
+    "mod": "Baú de Tijolos do Nether com Armadilha"
+  },
+  "block.quark.trapped_purpur_chest": {
+    "en": "Purpur Trapped Chest",
+    "mod": "Baú de Púrpura com Armadilha"
+  },
+  "block.quark.trapped_prismarine_chest": {
+    "en": "Prismarine Trapped Chest",
+    "mod": "Baú de Prismarinho com Armadilha"
+  },
+  "block.quark.lootr_oak_chest": {
+    "en": "Oak Loot Chest",
+    "mod": "Baú de Carvalho de Saque"
+  },
+  "block.quark.lootr_spruce_chest": {
+    "en": "Spruce Loot Chest",
+    "mod": "Baú de Abeto de Saque"
+  },
+  "block.quark.lootr_birch_chest": {
+    "en": "Birch Loot Chest",
+    "mod": "Baú de Bétula de Saque"
+  },
+  "block.quark.lootr_jungle_chest": {
+    "en": "Jungle Loot Chest",
+    "mod": "Baú da Selva de Saque"
+  },
+  "block.quark.lootr_acacia_chest": {
+    "en": "Acacia Loot Chest",
+    "mod": "Baú de Acácia de Saque"
+  },
+  "block.quark.lootr_dark_oak_chest": {
+    "en": "Dark Oak Loot Chest",
+    "mod": "Baú de Carvalho Escuro de Saque"
+  },
+  "block.quark.lootr_warped_chest": {
+    "en": "Warped Loot Chest",
+    "mod": "Baú Distorcido de Saque"
+  },
+  "block.quark.lootr_crimson_chest": {
+    "en": "Crimson Loot Chest",
+    "mod": "Baú Carmesim de Saque"
+  },
+  "block.quark.lootr_nether_brick_chest": {
+    "en": "Nether Brick Loot Chest",
+    "mod": "Baú de Tijolos do Nether de Saque"
+  },
+  "block.quark.lootr_purpur_chest": {
+    "en": "Purpur Loot Chest",
+    "mod": "Baú de Púrpura de Saque"
+  },
+  "block.quark.lootr_prismarine_chest": {
+    "en": "Prismarine Loot Chest",
+    "mod": "Baú de Prismarinho de Saque"
+  },
+  "block.quark.trapped_lootr_oak_chest": {
+    "en": "Oak Trapped Loot Chest",
+    "mod": "Baú de Carvalho com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_spruce_chest": {
+    "en": "Spruce Trapped Loot Chest",
+    "mod": "Baú de Abeto com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_birch_chest": {
+    "en": "Birch Trapped Loot Chest",
+    "mod": "Baú de Bétula com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_jungle_chest": {
+    "en": "Jungle Trapped Loot Chest",
+    "mod": "Baú da Selva com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_acacia_chest": {
+    "en": "Acacia Trapped Loot Chest",
+    "mod": "Baú de Acácia com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_dark_oak_chest": {
+    "en": "Dark Oak Trapped Loot Chest",
+    "mod": "Baú de Carvalho Escuro com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_warped_chest": {
+    "en": "Warped Trapped Loot Chest",
+    "mod": "Baú Distorcido com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_crimson_chest": {
+    "en": "Crimson Trapped Loot Chest",
+    "mod": "Baú Carmesim com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_nether_brick_chest": {
+    "en": "Nether Brick Trapped Loot Chest",
+    "mod": "Baú de Tijolos do Nether com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_purpur_chest": {
+    "en": "Purpur Trapped Loot Chest",
+    "mod": "Baú de Púrpura com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_prismarine_chest": {
+    "en": "Prismarine Trapped Loot Chest",
+    "mod": "Baú de Prismarinho com Armadilha de Saque"
+  },
+  "block.quark.blaze_lantern": {
+    "en": "Blaze Lantern",
+    "mod": "Lanterna de Blaze"
+  },
+  "block.quark.sugar_cane_block": {
+    "en": "Sugar Cane Bundle",
+    "mod": "Fardo de Cana-de-Açúcar"
+  },
+  "block.quark.permafrost": {
+    "en": "Permafrost",
+    "mod": "Pergelissolo"
+  },
+  "block.quark.permafrost_bricks": {
+    "en": "Permafrost Bricks",
+    "mod": "Tijolos de Pergelissolo"
+  },
+  "block.quark.permafrost_bricks_stairs": {
+    "en": "Permafrost Brick Stairs",
+    "mod": "Escadas de Tijolos de Pergelissolo"
+  },
+  "block.quark.permafrost_bricks_slab": {
+    "en": "Permafrost Brick Slab",
+    "mod": "Laje de Tijolos de Pergelissolo"
+  },
+  "block.quark.permafrost_bricks_wall": {
+    "en": "Permafrost Brick Wall",
+    "mod": "Muro de Tijolos de Pergelissolo"
+  },
+  "block.quark.permafrost_stairs": {
+    "en": "Permafrost Stairs",
+    "mod": "Escadas de Pergelissolo"
+  },
+  "block.quark.permafrost_slab": {
+    "en": "Permafrost Slab",
+    "mod": "Laje de Pergelissolo"
+  },
+  "block.quark.permafrost_wall": {
+    "en": "Permafrost Wall",
+    "mod": "Muro de Pergelissolo"
+  },
+  "block.quark.shingles": {
+    "en": "Terracotta Shingles",
+    "mod": "Telhas de Terracota"
+  },
+  "block.quark.black_shingles": {
+    "en": "Black Terracotta Shingles",
+    "mod": "Telhas de Terracota Preta"
+  },
+  "block.quark.blue_shingles": {
+    "en": "Blue Terracotta Shingles",
+    "mod": "Telhas de Terracota Azul"
+  },
+  "block.quark.brown_shingles": {
+    "en": "Brown Terracotta Shingles",
+    "mod": "Telhas de Terracota Marrom"
+  },
+  "block.quark.cyan_shingles": {
+    "en": "Cyan Terracotta Shingles",
+    "mod": "Telhas de Terracota Ciano"
+  },
+  "block.quark.gray_shingles": {
+    "en": "Gray Terracotta Shingles",
+    "mod": "Telhas de Terracota Cinza"
+  },
+  "block.quark.green_shingles": {
+    "en": "Green Terracotta Shingles",
+    "mod": "Telhas de Terracota Verde"
+  },
+  "block.quark.light_blue_shingles": {
+    "en": "Light Blue Terracotta Shingles",
+    "mod": "Telhas de Terracota Azul-Clara"
+  },
+  "block.quark.light_gray_shingles": {
+    "en": "Light Gray Terracotta Shingles",
+    "mod": "Telhas de Terracota Cinza-Clara"
+  },
+  "block.quark.lime_shingles": {
+    "en": "Lime Terracotta Shingles",
+    "mod": "Telhas de Terracota Verde-Limão"
+  },
+  "block.quark.magenta_shingles": {
+    "en": "Magenta Terracotta Shingles",
+    "mod": "Telhas de Terracota Magenta"
+  },
+  "block.quark.orange_shingles": {
+    "en": "Orange Terracotta Shingles",
+    "mod": "Telhas de Terracota Laranja"
+  },
+  "block.quark.pink_shingles": {
+    "en": "Pink Terracotta Shingles",
+    "mod": "Telhas de Terracota Rosa"
+  },
+  "block.quark.purple_shingles": {
+    "en": "Purple Terracotta Shingles",
+    "mod": "Telhas de Terracota Roxa"
+  },
+  "block.quark.red_shingles": {
+    "en": "Red Terracotta Shingles",
+    "mod": "Telhas de Terracota Vermelha"
+  },
+  "block.quark.white_shingles": {
+    "en": "White Terracotta Shingles",
+    "mod": "Telhas de Terracota Branca"
+  },
+  "block.quark.yellow_shingles": {
+    "en": "Yellow Terracotta Shingles",
+    "mod": "Telhas de Terracota Amarela"
+  },
+  "block.quark.shingles_stairs": {
+    "en": "Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota"
+  },
+  "block.quark.black_shingles_stairs": {
+    "en": "Black Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Preta"
+  },
+  "block.quark.blue_shingles_stairs": {
+    "en": "Blue Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Azul"
+  },
+  "block.quark.brown_shingles_stairs": {
+    "en": "Brown Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Marrom"
+  },
+  "block.quark.cyan_shingles_stairs": {
+    "en": "Cyan Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Ciano"
+  },
+  "block.quark.gray_shingles_stairs": {
+    "en": "Gray Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Cinza"
+  },
+  "block.quark.green_shingles_stairs": {
+    "en": "Green Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Verde"
+  },
+  "block.quark.light_blue_shingles_stairs": {
+    "en": "Light Blue Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Azul-Clara"
+  },
+  "block.quark.light_gray_shingles_stairs": {
+    "en": "Light Gray Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Cinza-Clara"
+  },
+  "block.quark.lime_shingles_stairs": {
+    "en": "Lime Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Verde-Limão"
+  },
+  "block.quark.magenta_shingles_stairs": {
+    "en": "Magenta Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Magenta"
+  },
+  "block.quark.orange_shingles_stairs": {
+    "en": "Orange Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Laranja"
+  },
+  "block.quark.pink_shingles_stairs": {
+    "en": "Pink Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Rosa"
+  },
+  "block.quark.purple_shingles_stairs": {
+    "en": "Purple Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Roxa"
+  },
+  "block.quark.red_shingles_stairs": {
+    "en": "Red Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Vermelha"
+  },
+  "block.quark.white_shingles_stairs": {
+    "en": "White Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Branca"
+  },
+  "block.quark.yellow_shingles_stairs": {
+    "en": "Yellow Terracotta Shingle Stairs",
+    "mod": "Escadas de Telhas de Terracota Amarela"
+  },
+  "block.quark.shingles_slab": {
+    "en": "Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota"
+  },
+  "block.quark.black_shingles_slab": {
+    "en": "Black Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Preta"
+  },
+  "block.quark.blue_shingles_slab": {
+    "en": "Blue Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Azul"
+  },
+  "block.quark.brown_shingles_slab": {
+    "en": "Brown Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Marrom"
+  },
+  "block.quark.cyan_shingles_slab": {
+    "en": "Cyan Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Ciano"
+  },
+  "block.quark.gray_shingles_slab": {
+    "en": "Gray Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Cinza"
+  },
+  "block.quark.green_shingles_slab": {
+    "en": "Green Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Verde"
+  },
+  "block.quark.light_blue_shingles_slab": {
+    "en": "Light Blue Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Azul-Clara"
+  },
+  "block.quark.light_gray_shingles_slab": {
+    "en": "Light Gray Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Cinza-Clara"
+  },
+  "block.quark.lime_shingles_slab": {
+    "en": "Lime Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Verde-Limão"
+  },
+  "block.quark.magenta_shingles_slab": {
+    "en": "Magenta Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Magenta"
+  },
+  "block.quark.orange_shingles_slab": {
+    "en": "Orange Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Laranja"
+  },
+  "block.quark.pink_shingles_slab": {
+    "en": "Pink Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Rosa"
+  },
+  "block.quark.purple_shingles_slab": {
+    "en": "Purple Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Roxa"
+  },
+  "block.quark.red_shingles_slab": {
+    "en": "Red Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Vermelha"
+  },
+  "block.quark.white_shingles_slab": {
+    "en": "White Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Branca"
+  },
+  "block.quark.yellow_shingles_slab": {
+    "en": "Yellow Terracotta Shingle Slab",
+    "mod": "Laje de Telhas de Terracota Amarela"
+  },
+  "block.quark.iron_rod": {
+    "en": "Iron Rod",
+    "mod": "Vara de Ferro"
+  },
+  "block.quark.sturdy_stone": {
+    "en": "Sturdy Stone",
+    "mod": "Pedra Resistente"
+  },
+  "block.quark.oak_bookshelf": {
+    "en": "Oak Bookshelf",
+    "mod": "Estante de Livros de Carvalho"
+  },
+  "block.quark.spruce_bookshelf": {
+    "en": "Spruce Bookshelf",
+    "mod": "Estante de Livros de Abeto"
+  },
+  "block.quark.birch_bookshelf": {
+    "en": "Birch Bookshelf",
+    "mod": "Estante de Livros de Bétula"
+  },
+  "block.quark.jungle_bookshelf": {
+    "en": "Jungle Bookshelf",
+    "mod": "Estante de Livros da Selva"
+  },
+  "block.quark.acacia_bookshelf": {
+    "en": "Acacia Bookshelf",
+    "mod": "Estante de Livros de Acácia"
+  },
+  "block.quark.dark_oak_bookshelf": {
+    "en": "Dark Oak Bookshelf",
+    "mod": "Estante de Livros de Carvalho Escuro"
+  },
+  "block.quark.warped_bookshelf": {
+    "en": "Warped Bookshelf",
+    "mod": "Estante de Livros Distorcida"
+  },
+  "block.quark.crimson_bookshelf": {
+    "en": "Crimson Bookshelf",
+    "mod": "Estante de Livros Carmesim"
+  },
+  "block.quark.acacia_vertical_slab": {
+    "en": "Acacia Vertical Slab",
+    "mod": "Laje Vertical de Acácia"
+  },
+  "block.quark.andesite_vertical_slab": {
+    "en": "Andesite Vertical Slab",
+    "mod": "Laje Vertical de Andesito"
+  },
+  "block.quark.birch_vertical_slab": {
+    "en": "Birch Vertical Slab",
+    "mod": "Laje Vertical de Bétula"
+  },
+  "block.quark.brick_vertical_slab": {
+    "en": "Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos"
+  },
+  "block.quark.cobblestone_vertical_slab": {
+    "en": "Cobblestone Vertical Slab",
+    "mod": "Laje Vertical de Pedregulho"
+  },
+  "block.quark.cut_red_sandstone_vertical_slab": {
+    "en": "Cut Red Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito Vermelho Lapidado"
+  },
+  "block.quark.cut_sandstone_vertical_slab": {
+    "en": "Cut Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito Lapidado"
+  },
+  "block.quark.dark_oak_vertical_slab": {
+    "en": "Dark Oak Vertical Slab",
+    "mod": "Laje Vertical de Carvalho Escuro"
+  },
+  "block.quark.dark_prismarine_vertical_slab": {
+    "en": "Dark Prismarine Vertical Slab",
+    "mod": "Laje Vertical de Prismarinho Escuro"
+  },
+  "block.quark.diorite_vertical_slab": {
+    "en": "Diorite Vertical Slab",
+    "mod": "Laje Vertical de Diorito"
+  },
+  "block.quark.end_stone_brick_vertical_slab": {
+    "en": "End Stone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pedra do End"
+  },
+  "block.quark.granite_vertical_slab": {
+    "en": "Granite Vertical Slab",
+    "mod": "Laje Vertical de Granito"
+  },
+  "block.quark.jungle_vertical_slab": {
+    "en": "Jungle Vertical Slab",
+    "mod": "Laje Vertical da Selva"
+  },
+  "block.quark.mossy_cobblestone_vertical_slab": {
+    "en": "Mossy Cobblestone Vertical Slab",
+    "mod": "Laje Vertical de Pedregulho Musgoso"
+  },
+  "block.quark.mossy_stone_brick_vertical_slab": {
+    "en": "Mossy Stone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pedra Musgosos"
+  },
+  "block.quark.nether_brick_vertical_slab": {
+    "en": "Nether Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos do Nether"
+  },
+  "block.quark.polished_andesite_vertical_slab": {
+    "en": "Polished Andesite Vertical Slab",
+    "mod": "Laje Vertical de Andesito Polido"
+  },
+  "block.quark.polished_diorite_vertical_slab": {
+    "en": "Polished Diorite Vertical Slab",
+    "mod": "Laje Vertical de Diorito Polido"
+  },
+  "block.quark.polished_granite_vertical_slab": {
+    "en": "Polished Granite Vertical Slab",
+    "mod": "Laje Vertical de Granito Polido"
+  },
+  "block.quark.prismarine_brick_vertical_slab": {
+    "en": "Prismarine Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Prismarinho"
+  },
+  "block.quark.prismarine_vertical_slab": {
+    "en": "Prismarine Vertical Slab",
+    "mod": "Laje Vertical de Prismarinho"
+  },
+  "block.quark.purpur_vertical_slab": {
+    "en": "Purpur Vertical Slab",
+    "mod": "Laje Vertical de Púrpura"
+  },
+  "block.quark.quartz_vertical_slab": {
+    "en": "Quartz Vertical Slab",
+    "mod": "Laje Vertical de Quartzo"
+  },
+  "block.quark.red_nether_brick_vertical_slab": {
+    "en": "Red Nether Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos Vermelhos do Nether"
+  },
+  "block.quark.red_sandstone_vertical_slab": {
+    "en": "Red Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito Vermelho"
+  },
+  "block.quark.sandstone_vertical_slab": {
+    "en": "Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito"
+  },
+  "block.quark.smooth_quartz_vertical_slab": {
+    "en": "Smooth Quartz Vertical Slab",
+    "mod": "Laje Vertical de Quartzo Liso"
+  },
+  "block.quark.smooth_red_sandstone_vertical_slab": {
+    "en": "Smooth Red Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito Vermelho Liso"
+  },
+  "block.quark.smooth_sandstone_vertical_slab": {
+    "en": "Smooth Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito Liso"
+  },
+  "block.quark.smooth_stone_vertical_slab": {
+    "en": "Smooth Stone Vertical Slab",
+    "mod": "Laje Vertical de Pedra Lisa"
+  },
+  "block.quark.spruce_vertical_slab": {
+    "en": "Spruce Vertical Slab",
+    "mod": "Laje Vertical de Abeto"
+  },
+  "block.quark.stone_brick_vertical_slab": {
+    "en": "Stone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pedra"
+  },
+  "block.quark.stone_vertical_slab": {
+    "en": "Stone Vertical Slab",
+    "mod": "Laje Vertical de Pedra"
+  },
+  "block.quark.oak_vertical_slab": {
+    "en": "Oak Vertical Slab",
+    "mod": "Laje Vertical de Carvalho"
+  },
+  "block.quark.shingles_vertical_slab": {
+    "en": "Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota"
+  },
+  "block.quark.black_shingles_vertical_slab": {
+    "en": "Black Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Preta"
+  },
+  "block.quark.blue_shingles_vertical_slab": {
+    "en": "Blue Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Azul"
+  },
+  "block.quark.brown_shingles_vertical_slab": {
+    "en": "Brown Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Marrom"
+  },
+  "block.quark.cut_soul_sandstone_vertical_slab": {
+    "en": "Cut Soul Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito das Almas Lapidado"
+  },
+  "block.quark.cyan_shingles_vertical_slab": {
+    "en": "Cyan Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Ciano"
+  },
+  "block.quark.gray_shingles_vertical_slab": {
+    "en": "Gray Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Cinza"
+  },
+  "block.quark.green_shingles_vertical_slab": {
+    "en": "Green Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Verde"
+  },
+  "block.quark.light_blue_shingles_vertical_slab": {
+    "en": "Light Blue Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Azul-Clara"
+  },
+  "block.quark.light_gray_shingles_vertical_slab": {
+    "en": "Light Gray Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Cinza-Clara"
+  },
+  "block.quark.lime_shingles_vertical_slab": {
+    "en": "Lime Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Verde-Limão"
+  },
+  "block.quark.magenta_shingles_vertical_slab": {
+    "en": "Magenta Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Magenta"
+  },
+  "block.quark.orange_shingles_vertical_slab": {
+    "en": "Orange Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Laranja"
+  },
+  "block.quark.permafrost_bricks_vertical_slab": {
+    "en": "Permafrost Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pergelissolo"
+  },
+  "block.quark.permafrost_vertical_slab": {
+    "en": "Permafrost Vertical Slab",
+    "mod": "Laje Vertical de Pergelissolo"
+  },
+  "block.quark.pink_shingles_vertical_slab": {
+    "en": "Pink Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Rosa"
+  },
+  "block.quark.purple_shingles_vertical_slab": {
+    "en": "Purple Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Roxa"
+  },
+  "block.quark.red_shingles_vertical_slab": {
+    "en": "Red Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Vermelha"
+  },
+  "block.quark.smooth_soul_sandstone_vertical_slab": {
+    "en": "Smooth Soul Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito das Almas Liso"
+  },
+  "block.quark.soul_sandstone_vertical_slab": {
+    "en": "Soul Sandstone Vertical Slab",
+    "mod": "Laje Vertical de Arenito das Almas"
+  },
+  "block.quark.thatch_vertical_slab": {
+    "en": "Thatch Vertical Slab",
+    "mod": "Laje Vertical de Colmo de Feno"
+  },
+  "block.quark.white_shingles_vertical_slab": {
+    "en": "White Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Branca"
+  },
+  "block.quark.yellow_shingles_vertical_slab": {
+    "en": "Yellow Terracotta Shingle Vertical Slab",
+    "mod": "Laje Vertical de Telhas de Terracota Amarela"
+  },
+  "block.quark.oak_ladder": {
+    "en": "Oak Ladder",
+    "mod": "Escada de Mão de Carvalho"
+  },
+  "block.quark.spruce_ladder": {
+    "en": "Spruce Ladder",
+    "mod": "Escada de Mão de Abeto"
+  },
+  "block.quark.birch_ladder": {
+    "en": "Birch Ladder",
+    "mod": "Escada de Mão de Bétula"
+  },
+  "block.quark.jungle_ladder": {
+    "en": "Jungle Ladder",
+    "mod": "Escada de Mão da Selva"
+  },
+  "block.quark.acacia_ladder": {
+    "en": "Acacia Ladder",
+    "mod": "Escada de Mão de Acácia"
+  },
+  "block.quark.dark_oak_ladder": {
+    "en": "Dark Oak Ladder",
+    "mod": "Escada de Mão de Carvalho Escuro"
+  },
+  "block.quark.warped_ladder": {
+    "en": "Warped Ladder",
+    "mod": "Escada de Mão Distorcida"
+  },
+  "block.quark.crimson_ladder": {
+    "en": "Crimson Ladder",
+    "mod": "Escada de Mão Carmesim"
+  },
+  "block.quark.iron_ladder": {
+    "en": "Iron Ladder",
+    "mod": "Escada de Mão de Ferro"
+  },
+  "block.quark.cactus_block": {
+    "en": "Cactus Batch",
+    "mod": "Fardo de Cacto"
+  },
+  "block.quark.chorus_fruit_block": {
+    "en": "Chorus Fruit Batch",
+    "mod": "Fardo de Frutas do Coro"
+  },
+  "block.quark.cocoa_beans_sack": {
+    "en": "Cocoa Bean Sack",
+    "mod": "Saco de Sementes de Cacau"
+  },
+  "block.quark.berry_sack": {
+    "en": "Sweet Berry Sack",
+    "mod": "Saco de Bagas Doces"
+  },
+  "block.quark.glowberry_sack": {
+    "en": "Glow Berry Sack",
+    "mod": "Saco de Bagas Brilhantes"
+  },
+  "block.quark.golden_apple_crate": {
+    "en": "Golden Apple Crate",
+    "mod": "Caixote de Maçãs Douradas"
+  },
+  "block.quark.gunpowder_sack": {
+    "en": "Gunpowder Sack",
+    "mod": "Saco de Pólvora"
+  },
+  "block.quark.nether_wart_sack": {
+    "en": "Nether Wart Sack",
+    "mod": "Saco de Fungos do Nether"
+  },
+  "block.quark.potato_crate": {
+    "en": "Potato Crate",
+    "mod": "Caixote de Batatas"
+  },
+  "block.quark.apple_crate": {
+    "en": "Apple Crate",
+    "mod": "Caixote de Maçãs"
+  },
+  "block.quark.beetroot_crate": {
+    "en": "Beetroot Crate",
+    "mod": "Caixote de Beterrabas"
+  },
+  "block.quark.carrot_crate": {
+    "en": "Carrot Crate",
+    "mod": "Caixote de Cenouras"
+  },
+  "block.quark.stick_block": {
+    "en": "Stick Stack",
+    "mod": "Pilha de Gravetos"
+  },
+  "block.quark.dirty_glass": {
+    "en": "Dirty Glass",
+    "mod": "Vidro Sujo"
+  },
+  "block.quark.dirty_glass_pane": {
+    "en": "Dirty Glass Pane",
+    "mod": "Vidraça Suja"
+  },
+  "block.quark.ender_watcher": {
+    "en": "Ender Watcher",
+    "mod": "Observador de Ender"
+  },
+  "block.quark.jasper": {
+    "en": "Jasper",
+    "mod": "Jaspe"
+  },
+  "block.quark.polished_jasper": {
+    "en": "Polished Jasper",
+    "mod": "Jaspe Polido"
+  },
+  "block.quark.limestone": {
+    "en": "Limestone",
+    "mod": "Calcário"
+  },
+  "block.quark.polished_limestone": {
+    "en": "Polished Limestone",
+    "mod": "Calcário Polido"
+  },
+  "block.quark.polished_calcite": {
+    "en": "Polished Calcite",
+    "mod": "Calcita Polida"
+  },
+  "block.quark.shale": {
+    "en": "Shale",
+    "mod": "Folhelho"
+  },
+  "block.quark.polished_shale": {
+    "en": "Polished Shale",
+    "mod": "Folhelho Polido"
+  },
+  "block.quark.jasper_stairs": {
+    "en": "Jasper Stairs",
+    "mod": "Escadas de Jaspe"
+  },
+  "block.quark.polished_jasper_stairs": {
+    "en": "Polished Jasper Stairs",
+    "mod": "Escadas de Jaspe Polido"
+  },
+  "block.quark.limestone_stairs": {
+    "en": "Limestone Stairs",
+    "mod": "Escadas de Calcário"
+  },
+  "block.quark.polished_limestone_stairs": {
+    "en": "Polished Limestone Stairs",
+    "mod": "Escadas de Calcário Polido"
+  },
+  "block.quark.calcite_stairs": {
+    "en": "Calcite Stairs",
+    "mod": "Escadas de Calcita"
+  },
+  "block.quark.polished_calcite_stairs": {
+    "en": "Polished Calcite Stairs",
+    "mod": "Escadas de Calcita Polida"
+  },
+  "block.quark.shale_stairs": {
+    "en": "Shale Stairs",
+    "mod": "Escadas de Folhelho"
+  },
+  "block.quark.polished_shale_stairs": {
+    "en": "Polished Shale Stairs",
+    "mod": "Escadas de Folhelho Polido"
+  },
+  "block.quark.jasper_slab": {
+    "en": "Jasper Slab",
+    "mod": "Laje de Jaspe"
+  },
+  "block.quark.polished_jasper_slab": {
+    "en": "Polished Jasper Slab",
+    "mod": "Laje de Jaspe Polido"
+  },
+  "block.quark.limestone_slab": {
+    "en": "Limestone Slab",
+    "mod": "Laje de Calcário"
+  },
+  "block.quark.polished_limestone_slab": {
+    "en": "Polished Limestone Slab",
+    "mod": "Laje de Calcário Polido"
+  },
+  "block.quark.calcite_slab": {
+    "en": "Calcite Slab",
+    "mod": "Laje de Calcita"
+  },
+  "block.quark.polished_calcite_slab": {
+    "en": "Polished Calcite Slab",
+    "mod": "Laje de Calcita Polida"
+  },
+  "block.quark.shale_slab": {
+    "en": "Shale Slab",
+    "mod": "Laje de Folhelho"
+  },
+  "block.quark.polished_shale_slab": {
+    "en": "Polished Shale Slab",
+    "mod": "Laje de Folhelho Polido"
+  },
+  "block.quark.jasper_vertical_slab": {
+    "en": "Jasper Vertical Slab",
+    "mod": "Laje Vertical de Jaspe"
+  },
+  "block.quark.polished_jasper_vertical_slab": {
+    "en": "Polished Jasper Vertical Slab",
+    "mod": "Laje Vertical de Jaspe Polido"
+  },
+  "block.quark.limestone_vertical_slab": {
+    "en": "Limestone Vertical Slab",
+    "mod": "Laje Vertical de Calcário"
+  },
+  "block.quark.polished_limestone_vertical_slab": {
+    "en": "Polished Limestone Vertical Slab",
+    "mod": "Laje Vertical de Calcário Polido"
+  },
+  "block.quark.calcite_vertical_slab": {
+    "en": "Calcite Vertical Slab",
+    "mod": "Laje Vertical de Calcita"
+  },
+  "block.quark.polished_calcite_vertical_slab": {
+    "en": "Polished Calcite Vertical Slab",
+    "mod": "Laje Vertical de Calcita Polida"
+  },
+  "block.quark.shale_vertical_slab": {
+    "en": "Shale Vertical Slab",
+    "mod": "Laje Vertical de Folhelho"
+  },
+  "block.quark.polished_shale_vertical_slab": {
+    "en": "Polished Shale Vertical Slab",
+    "mod": "Laje Vertical de Folhelho Polido"
+  },
+  "block.quark.jasper_wall": {
+    "en": "Jasper Wall",
+    "mod": "Muro de Jaspe"
+  },
+  "block.quark.limestone_wall": {
+    "en": "Limestone Wall",
+    "mod": "Muro de Calcário"
+  },
+  "block.quark.calcite_wall": {
+    "en": "Calcite Wall",
+    "mod": "Muro de Calcita"
+  },
+  "block.quark.shale_wall": {
+    "en": "Shale Wall",
+    "mod": "Muro de Folhelho"
+  },
+  "block.quark.weather_sensor": {
+    "en": "Weather Detector",
+    "mod": "Sensor de Clima"
+  },
+  "block.quark.redstone_randomizer": {
+    "en": "Redstone Randomizer",
+    "mod": "Randomizador de Redstone"
+  },
+  "block.quark.grate": {
+    "en": "Iron Grate",
+    "mod": "Gradeado de Ferro"
+  },
+  "block.quark.gravisand": {
+    "en": "Gravisand",
+    "mod": "Gravidareia"
+  },
+  "block.quark.red_corundum": {
+    "en": "Red Corundum",
+    "mod": "Corindo Vermelho"
+  },
+  "block.quark.orange_corundum": {
+    "en": "Orange Corundum",
+    "mod": "Corindo Laranja"
+  },
+  "block.quark.yellow_corundum": {
+    "en": "Yellow Corundum",
+    "mod": "Corindo Amarelo"
+  },
+  "block.quark.green_corundum": {
+    "en": "Green Corundum",
+    "mod": "Corindo Verde"
+  },
+  "block.quark.blue_corundum": {
+    "en": "Blue Corundum",
+    "mod": "Corindo Azul"
+  },
+  "block.quark.indigo_corundum": {
+    "en": "Indigo Corundum",
+    "mod": "Corindo Índigo"
+  },
+  "block.quark.violet_corundum": {
+    "en": "Violet Corundum",
+    "mod": "Corindo Violeta"
+  },
+  "block.quark.white_corundum": {
+    "en": "White Corundum",
+    "mod": "Corindo Branco"
+  },
+  "block.quark.black_corundum": {
+    "en": "Black Corundum",
+    "mod": "Corindo Preto"
+  },
+  "block.quark.waxed_red_corundum": {
+    "en": "Waxed Red Corundum",
+    "mod": "Corindo Vermelho Encerado"
+  },
+  "block.quark.waxed_orange_corundum": {
+    "en": "Waxed Orange Corundum",
+    "mod": "Corindo Laranja Encerado"
+  },
+  "block.quark.waxed_yellow_corundum": {
+    "en": "Waxed Yellow Corundum",
+    "mod": "Corindo Amarelo Encerado"
+  },
+  "block.quark.waxed_green_corundum": {
+    "en": "Waxed Green Corundum",
+    "mod": "Corindo Verde Encerado"
+  },
+  "block.quark.waxed_blue_corundum": {
+    "en": "Waxed Blue Corundum",
+    "mod": "Corindo Azul Encerado"
+  },
+  "block.quark.waxed_indigo_corundum": {
+    "en": "Waxed Indigo Corundum",
+    "mod": "Corindo Índigo Encerado"
+  },
+  "block.quark.waxed_violet_corundum": {
+    "en": "Waxed Violet Corundum",
+    "mod": "Corindo Violeta Encerado"
+  },
+  "block.quark.waxed_white_corundum": {
+    "en": "Waxed White Corundum",
+    "mod": "Corindo Branco Encerado"
+  },
+  "block.quark.waxed_black_corundum": {
+    "en": "Waxed Black Corundum",
+    "mod": "Corindo Preto Encerado"
+  },
+  "block.quark.red_corundum_pane": {
+    "en": "Red Corundum Sheet",
+    "mod": "Chapa de Corindo Vermelho"
+  },
+  "block.quark.orange_corundum_pane": {
+    "en": "Orange Corundum Sheet",
+    "mod": "Chapa de Corindo Laranja"
+  },
+  "block.quark.yellow_corundum_pane": {
+    "en": "Yellow Corundum Sheet",
+    "mod": "Chapa de Corindo Amarelo"
+  },
+  "block.quark.green_corundum_pane": {
+    "en": "Green Corundum Sheet",
+    "mod": "Chapa de Corindo Verde"
+  },
+  "block.quark.blue_corundum_pane": {
+    "en": "Blue Corundum Sheet",
+    "mod": "Chapa de Corindo Azul"
+  },
+  "block.quark.indigo_corundum_pane": {
+    "en": "Indigo Corundum Sheet",
+    "mod": "Chapa de Corindo Índigo"
+  },
+  "block.quark.violet_corundum_pane": {
+    "en": "Violet Corundum Sheet",
+    "mod": "Chapa de Corindo Violeta"
+  },
+  "block.quark.white_corundum_pane": {
+    "en": "White Corundum Sheet",
+    "mod": "Chapa de Corindo Branco"
+  },
+  "block.quark.black_corundum_pane": {
+    "en": "Black Corundum Sheet",
+    "mod": "Chapa de Corindo Preto"
+  },
+  "block.quark.red_corundum_cluster": {
+    "en": "Red Corundum Cluster",
+    "mod": "Agregado de Corindo Vermelho"
+  },
+  "block.quark.orange_corundum_cluster": {
+    "en": "Orange Corundum Cluster",
+    "mod": "Agregado de Corindo Laranja"
+  },
+  "block.quark.yellow_corundum_cluster": {
+    "en": "Yellow Corundum Cluster",
+    "mod": "Agregado de Corindo Amarelo"
+  },
+  "block.quark.green_corundum_cluster": {
+    "en": "Green Corundum Cluster",
+    "mod": "Agregado de Corindo Verde"
+  },
+  "block.quark.blue_corundum_cluster": {
+    "en": "Blue Corundum Cluster",
+    "mod": "Agregado de Corindo Azul"
+  },
+  "block.quark.indigo_corundum_cluster": {
+    "en": "Indigo Corundum Cluster",
+    "mod": "Agregado de Corindo Índigo"
+  },
+  "block.quark.violet_corundum_cluster": {
+    "en": "Violet Corundum Cluster",
+    "mod": "Agregado de Corindo Violeta"
+  },
+  "block.quark.white_corundum_cluster": {
+    "en": "White Corundum Cluster",
+    "mod": "Agregado de Corindo Branco"
+  },
+  "block.quark.black_corundum_cluster": {
+    "en": "Black Corundum Cluster",
+    "mod": "Agregado de Corindo Preto"
+  },
+  "block.quark.red_corundum_lamp": {
+    "en": "Red Corundum Lamp",
+    "mod": "Lâmpada de Corindo Vermelho"
+  },
+  "block.quark.orange_corundum_lamp": {
+    "en": "Orange Corundum Lamp",
+    "mod": "Lâmpada de Corindo Laranja"
+  },
+  "block.quark.yellow_corundum_lamp": {
+    "en": "Yellow Corundum Lamp",
+    "mod": "Lâmpada de Corindo Amarelo"
+  },
+  "block.quark.green_corundum_lamp": {
+    "en": "Green Corundum Lamp",
+    "mod": "Lâmpada de Corindo Verde"
+  },
+  "block.quark.blue_corundum_lamp": {
+    "en": "Blue Corundum Lamp",
+    "mod": "Lâmpada de Corindo Azul"
+  },
+  "block.quark.indigo_corundum_lamp": {
+    "en": "Indigo Corundum Lamp",
+    "mod": "Lâmpada de Corindo Índigo"
+  },
+  "block.quark.violet_corundum_lamp": {
+    "en": "Violet Corundum Lamp",
+    "mod": "Lâmpada de Corindo Violeta"
+  },
+  "block.quark.white_corundum_lamp": {
+    "en": "White Corundum Lamp",
+    "mod": "Lâmpada de Corindo Branco"
+  },
+  "block.quark.black_corundum_lamp": {
+    "en": "Black Corundum Lamp",
+    "mod": "Lâmpada de Corindo Preto"
+  },
+  "block.quark.red_crystal_lamp": {
+    "en": "Red Crystal Lamp",
+    "mod": "Lâmpada de Cristal Vermelho"
+  },
+  "block.quark.orange_crystal_lamp": {
+    "en": "Orange Crystal Lamp",
+    "mod": "Lâmpada de Cristal Laranja"
+  },
+  "block.quark.yellow_crystal_lamp": {
+    "en": "Yellow Crystal Lamp",
+    "mod": "Lâmpada de Cristal Amarelo"
+  },
+  "block.quark.green_crystal_lamp": {
+    "en": "Green Crystal Lamp",
+    "mod": "Lâmpada de Cristal Verde"
+  },
+  "block.quark.blue_crystal_lamp": {
+    "en": "Blue Crystal Lamp",
+    "mod": "Lâmpada de Cristal Azul"
+  },
+  "block.quark.indigo_crystal_lamp": {
+    "en": "Indigo Crystal Lamp",
+    "mod": "Lâmpada de Cristal Índigo"
+  },
+  "block.quark.violet_crystal_lamp": {
+    "en": "Violet Crystal Lamp",
+    "mod": "Lâmpada de Cristal Violeta"
+  },
+  "block.quark.white_crystal_lamp": {
+    "en": "White Crystal Lamp",
+    "mod": "Lâmpada de Cristal Branco"
+  },
+  "block.quark.black_crystal_lamp": {
+    "en": "Black Crystal Lamp",
+    "mod": "Lâmpada de Cristal Preto"
+  },
+  "block.quark.feeding_trough": {
+    "en": "Feeding Trough",
+    "mod": "Comedouro"
+  },
+  "block.quark.chute": {
+    "en": "Chute",
+    "mod": "Calha"
+  },
+  "block.quark.paper_wall": {
+    "en": "Paper Wall",
+    "mod": "Parede de Papel"
+  },
+  "block.quark.paper_wall_big": {
+    "en": "Big Paper Wall",
+    "mod": "Parede de Papel Grande"
+  },
+  "block.quark.paper_wall_sakura": {
+    "en": "Decorated Paper Wall",
+    "mod": "Parede de Papel Decorada"
+  },
+  "block.quark.paper_lantern": {
+    "en": "Paper Lantern",
+    "mod": "Lanterna de Papel"
+  },
+  "block.quark.paper_lantern_sakura": {
+    "en": "Decorated Paper Lantern",
+    "mod": "Lanterna de Papel Decorada"
+  },
+  "block.quark.duskbound_lantern": {
+    "en": "Duskbound Lantern",
+    "mod": "Lanterna Crepúscular"
+  },
+  "block.quark.duskbound_block": {
+    "en": "Duskbound Block",
+    "mod": "Bloco Crepúscular"
+  },
+  "block.quark.duskbound_block_stairs": {
+    "en": "Duskbound Stairs",
+    "mod": "Escadas Crepúsculares"
+  },
+  "block.quark.duskbound_block_slab": {
+    "en": "Duskbound Slab",
+    "mod": "Laje Crepúscular"
+  },
+  "block.quark.duskbound_block_vertical_slab": {
+    "en": "Duskbound Vertical Slab",
+    "mod": "Laje Vertical Crepúscular"
+  },
+  "block.quark.oak_leaf_carpet": {
+    "en": "Oak Leaf Carpet",
+    "mod": "Tapete de Folhas de Carvalho"
+  },
+  "block.quark.spruce_leaf_carpet": {
+    "en": "Spruce Leaf Carpet",
+    "mod": "Tapete de Folhas de Abeto"
+  },
+  "block.quark.birch_leaf_carpet": {
+    "en": "Birch Leaf Carpet",
+    "mod": "Tapete de Folhas de Bétula"
+  },
+  "block.quark.jungle_leaf_carpet": {
+    "en": "Jungle Leaf Carpet",
+    "mod": "Tapete de Folhas da Selva"
+  },
+  "block.quark.acacia_leaf_carpet": {
+    "en": "Acacia Leaf Carpet",
+    "mod": "Tapete de Folhas de Acácia"
+  },
+  "block.quark.dark_oak_leaf_carpet": {
+    "en": "Dark Oak Leaf Carpet",
+    "mod": "Tapete de Folhas de Carvalho Escuro"
+  },
+  "block.quark.azalea_leaf_carpet": {
+    "en": "Azalea Leaf Carpet",
+    "mod": "Tapete de Folhas de Azaleia"
+  },
+  "block.quark.flowering_azalea_leaf_carpet": {
+    "en": "Flowering Azalea Leaf Carpet",
+    "mod": "Tapete de Folhas de Azaleia Florescentes"
+  },
+  "block.quark.rope": {
+    "en": "Rope Coil",
+    "mod": "Rolo de Corda"
+  },
+  "block.quark.framed_glass": {
+    "en": "Framed Glass",
+    "mod": "Vidro Emoldurado"
+  },
+  "block.quark.framed_glass_pane": {
+    "en": "Framed Glass Pane",
+    "mod": "Vidraça Emoldurada"
+  },
+  "block.quark.iron_button": {
+    "en": "Iron Button",
+    "mod": "Botão de Ferro"
+  },
+  "block.quark.gold_button": {
+    "en": "Gold Button",
+    "mod": "Botão de Ouro"
+  },
+  "block.quark.obsidian_pressure_plate": {
+    "en": "Obsidian Pressure Plate",
+    "mod": "Placa de Pressão de Obsidiana"
+  },
+  "block.quark.nether_brick_fence_gate": {
+    "en": "Nether Brick Fence Gate",
+    "mod": "Portão de Tijolos do Nether"
+  },
+  "block.quark.midori_block": {
+    "en": "Midori Block",
+    "mod": "Bloco de Midori"
+  },
+  "block.quark.midori_pillar": {
+    "en": "Midori Pillar",
+    "mod": "Pilar de Midori"
+  },
+  "block.quark.midori_block_stairs": {
+    "en": "Midori Stairs",
+    "mod": "Escadas de Midori"
+  },
+  "block.quark.midori_block_slab": {
+    "en": "Midori Slab",
+    "mod": "Laje de Midori"
+  },
+  "block.quark.midori_block_vertical_slab": {
+    "en": "Midori Vertical Slab",
+    "mod": "Laje Vertical de Midori"
+  },
+  "block.quark.soul_sandstone_bricks": {
+    "en": "Soul Sandstone Bricks",
+    "mod": "Tijolos de Arenito das Almas"
+  },
+  "block.quark.red_sandstone_bricks": {
+    "en": "Red Sandstone Bricks",
+    "mod": "Tijolos de Arenito Vermelho"
+  },
+  "block.quark.sandstone_bricks": {
+    "en": "Sandstone Bricks",
+    "mod": "Tijolos de Arenito"
+  },
+  "block.quark.soul_sandstone_bricks_stairs": {
+    "en": "Soul Sandstone Brick Stairs",
+    "mod": "Escadas de Tijolos de Arenito das Almas"
+  },
+  "block.quark.red_sandstone_bricks_stairs": {
+    "en": "Red Sandstone Brick Stairs",
+    "mod": "Escadas de Tijolos de Arenito Vermelho"
+  },
+  "block.quark.sandstone_bricks_stairs": {
+    "en": "Sandstone Brick Stairs",
+    "mod": "Escadas de Tijolos de Arenito"
+  },
+  "block.quark.soul_sandstone_bricks_slab": {
+    "en": "Soul Sandstone Brick Slab",
+    "mod": "Laje de Tijolos de Arenito das Almas"
+  },
+  "block.quark.red_sandstone_bricks_slab": {
+    "en": "Red Sandstone Brick Slab",
+    "mod": "Laje de Tijolos de Arenito Vermelho"
+  },
+  "block.quark.sandstone_bricks_slab": {
+    "en": "Sandstone Brick Slab",
+    "mod": "Laje de Tijolos de Arenito"
+  },
+  "block.quark.soul_sandstone_bricks_vertical_slab": {
+    "en": "Soul Sandstone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Arenito das Almas"
+  },
+  "block.quark.red_sandstone_bricks_vertical_slab": {
+    "en": "Red Sandstone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Arenito Vermelho"
+  },
+  "block.quark.sandstone_bricks_vertical_slab": {
+    "en": "Sandstone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Arenito"
+  },
+  "block.quark.soul_sandstone_bricks_wall": {
+    "en": "Soul Sandstone Brick Wall",
+    "mod": "Muro de Tijolos de Arenito das Almas"
+  },
+  "block.quark.red_sandstone_bricks_wall": {
+    "en": "Red Sandstone Brick Wall",
+    "mod": "Muro de Tijolos de Arenito Vermelho"
+  },
+  "block.quark.sandstone_bricks_wall": {
+    "en": "Sandstone Brick Wall",
+    "mod": "Muro de Tijolos de Arenito"
+  },
+  "block.quark.andesite_bricks": {
+    "en": "Andesite Bricks",
+    "mod": "Tijolos de Andesito"
+  },
+  "block.quark.granite_bricks": {
+    "en": "Granite Bricks",
+    "mod": "Tijolos de Granito"
+  },
+  "block.quark.diorite_bricks": {
+    "en": "Diorite Bricks",
+    "mod": "Tijolos de Diorito"
+  },
+  "block.quark.calcite_bricks": {
+    "en": "Calcite Bricks",
+    "mod": "Tijolos de Calcita"
+  },
+  "block.quark.limestone_bricks": {
+    "en": "Limestone Bricks",
+    "mod": "Tijolos de Calcário"
+  },
+  "block.quark.jasper_bricks": {
+    "en": "Jasper Bricks",
+    "mod": "Tijolos de Jaspe"
+  },
+  "block.quark.shale_bricks": {
+    "en": "Shale Bricks",
+    "mod": "Tijolos de Folhelho"
+  },
+  "block.quark.chiseled_andesite_bricks": {
+    "en": "Chiseled Andesite Bricks",
+    "mod": "Tijolos de Andesito Talhados"
+  },
+  "block.quark.chiseled_granite_bricks": {
+    "en": "Chiseled Granite Bricks",
+    "mod": "Tijolos de Granito Talhados"
+  },
+  "block.quark.chiseled_diorite_bricks": {
+    "en": "Chiseled Diorite Bricks",
+    "mod": "Tijolos de Diorito Talhados"
+  },
+  "block.quark.chiseled_calcite_bricks": {
+    "en": "Chiseled Calcite Bricks",
+    "mod": "Tijolos de Calcita Talhados"
+  },
+  "block.quark.chiseled_limestone_bricks": {
+    "en": "Chiseled Limestone Bricks",
+    "mod": "Tijolos de Calcário Talhados"
+  },
+  "block.quark.chiseled_jasper_bricks": {
+    "en": "Chiseled Jasper Bricks",
+    "mod": "Tijolos de Jaspe Talhados"
+  },
+  "block.quark.chiseled_shale_bricks": {
+    "en": "Chiseled Shale Bricks",
+    "mod": "Tijolos de Folhelho Talhados"
+  },
+  "block.quark.andesite_bricks_stairs": {
+    "en": "Andesite Brick Stairs",
+    "mod": "Escadas de Tijolos de Andesito"
+  },
+  "block.quark.granite_bricks_stairs": {
+    "en": "Granite Brick Stairs",
+    "mod": "Escadas de Tijolos de Granito"
+  },
+  "block.quark.diorite_bricks_stairs": {
+    "en": "Diorite Brick Stairs",
+    "mod": "Escadas de Tijolos de Diorito"
+  },
+  "block.quark.calcite_bricks_stairs": {
+    "en": "Calcite Brick Stairs",
+    "mod": "Escadas de Tijolos de Calcita"
+  },
+  "block.quark.limestone_bricks_stairs": {
+    "en": "Limestone Brick Stairs",
+    "mod": "Escadas de Tijolos de Calcário"
+  },
+  "block.quark.jasper_bricks_stairs": {
+    "en": "Jasper Brick Stairs",
+    "mod": "Escadas de Tijolos de Jaspe"
+  },
+  "block.quark.shale_bricks_stairs": {
+    "en": "Shale Brick Stairs",
+    "mod": "Escadas de Tijolos de Folhelho"
+  },
+  "block.quark.andesite_bricks_slab": {
+    "en": "Andesite Brick Slab",
+    "mod": "Laje de Tijolos de Andesito"
+  },
+  "block.quark.granite_bricks_slab": {
+    "en": "Granite Brick Slab",
+    "mod": "Laje de Tijolos de Granito"
+  },
+  "block.quark.diorite_bricks_slab": {
+    "en": "Diorite Brick Slab",
+    "mod": "Laje de Tijolos de Diorito"
+  },
+  "block.quark.calcite_bricks_slab": {
+    "en": "Calcite Brick Slab",
+    "mod": "Laje de Tijolos de Calcita"
+  },
+  "block.quark.limestone_bricks_slab": {
+    "en": "Limestone Brick Slab",
+    "mod": "Laje de Tijolos de Calcário"
+  },
+  "block.quark.jasper_bricks_slab": {
+    "en": "Jasper Brick Slab",
+    "mod": "Laje de Tijolos de Jaspe"
+  },
+  "block.quark.shale_bricks_slab": {
+    "en": "Shale Brick Slab",
+    "mod": "Laje de Tijolos de Folhelho"
+  },
+  "block.quark.andesite_bricks_vertical_slab": {
+    "en": "Andesite Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Andesito"
+  },
+  "block.quark.granite_bricks_vertical_slab": {
+    "en": "Granite Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Granito"
+  },
+  "block.quark.diorite_bricks_vertical_slab": {
+    "en": "Diorite Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Diorito"
+  },
+  "block.quark.calcite_bricks_vertical_slab": {
+    "en": "Calcite Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Calcita"
+  },
+  "block.quark.limestone_bricks_vertical_slab": {
+    "en": "Limestone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Calcário"
+  },
+  "block.quark.jasper_bricks_vertical_slab": {
+    "en": "Jasper Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Jaspe"
+  },
+  "block.quark.shale_bricks_vertical_slab": {
+    "en": "Shale Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Folhelho"
+  },
+  "block.quark.andesite_bricks_wall": {
+    "en": "Andesite Brick Wall",
+    "mod": "Muro de Tijolos de Andesito"
+  },
+  "block.quark.granite_bricks_wall": {
+    "en": "Granite Brick Wall",
+    "mod": "Muro de Tijolos de Granito"
+  },
+  "block.quark.diorite_bricks_wall": {
+    "en": "Diorite Brick Wall",
+    "mod": "Muro de Tijolos de Diorito"
+  },
+  "block.quark.calcite_bricks_wall": {
+    "en": "Calcite Brick Wall",
+    "mod": "Muro de Tijolos de Calcita"
+  },
+  "block.quark.limestone_bricks_wall": {
+    "en": "Limestone Brick Wall",
+    "mod": "Muro de Tijolos de Calcário"
+  },
+  "block.quark.jasper_bricks_wall": {
+    "en": "Jasper Brick Wall",
+    "mod": "Muro de Tijolos de Jaspe Polida"
+  },
+  "block.quark.shale_bricks_wall": {
+    "en": "Shale Brick Wall",
+    "mod": "Muro de Tijolos de Folhelho Polido"
+  },
+  "block.quark.andesite_pillar": {
+    "en": "Andesite Pillar",
+    "mod": "Pilar de Andesito"
+  },
+  "block.quark.granite_pillar": {
+    "en": "Granite Pillar",
+    "mod": "Pilar de Granito"
+  },
+  "block.quark.diorite_pillar": {
+    "en": "Diorite Pillar",
+    "mod": "Pilar de Diorito"
+  },
+  "block.quark.calcite_pillar": {
+    "en": "Calcite Pillar",
+    "mod": "Pilar de Calcita"
+  },
+  "block.quark.limestone_pillar": {
+    "en": "Limestone Pillar",
+    "mod": "Pilar de Calcário"
+  },
+  "block.quark.jasper_pillar": {
+    "en": "Jasper Pillar",
+    "mod": "Pilar de Jaspe"
+  },
+  "block.quark.shale_pillar": {
+    "en": "Shale Pillar",
+    "mod": "Pilar de Folhelho"
+  },
+  "block.quark.monster_box": {
+    "en": "Monster Box",
+    "mod": "Caixa de Monstros"
+  },
+  "block.quark.iron_chain": {
+    "en": "Iron Chain",
+    "mod": "Corrente de Ferro"
+  },
+  "block.quark.blue_blossom_leaves": {
+    "en": "Frosty Trumpet Leaves",
+    "mod": "Folhas de Ipê Gélido"
+  },
+  "block.quark.blue_blossom_sapling": {
+    "en": "Frosty Trumpet Sapling",
+    "mod": "Muda de Ipê Gélido"
+  },
+  "block.quark.lavender_blossom_leaves": {
+    "en": "Serene Trumpet Leaves",
+    "mod": "Folhas de Ipê Sereno"
+  },
+  "block.quark.lavender_blossom_sapling": {
+    "en": "Serene Trumpet Sapling",
+    "mod": "Muda de Ipê Sereno"
+  },
+  "block.quark.orange_blossom_leaves": {
+    "en": "Warm Trumpet Leaves",
+    "mod": "Folhas de Ipê Ardente"
+  },
+  "block.quark.orange_blossom_sapling": {
+    "en": "Warm Trumpet Sapling",
+    "mod": "Muda de Ipê Ardente"
+  },
+  "block.quark.yellow_blossom_leaves": {
+    "en": "Sunny Trumpet Leaves",
+    "mod": "Folhas de Ipê Ensolarado"
+  },
+  "block.quark.yellow_blossom_sapling": {
+    "en": "Sunny Trumpet Sapling",
+    "mod": "Muda de Ipê Ensolarado"
+  },
+  "block.quark.red_blossom_leaves": {
+    "en": "Fiery Trumpet Leaves",
+    "mod": "Folhas de Ipê Flamejante"
+  },
+  "block.quark.red_blossom_sapling": {
+    "en": "Fiery Trumpet Sapling",
+    "mod": "Muda de Ipê Flamejante"
+  },
+  "block.quark.yellow_blossom_leaf_carpet": {
+    "en": "Sunny Trumpet Leaf Carpet",
+    "mod": "Tapete de Folhas de Ipê Ensolarado"
+  },
+  "block.quark.orange_blossom_leaf_carpet": {
+    "en": "Warm Trumpet Leaf Carpet",
+    "mod": "Tapete de Folhas de Ipê Ardente"
+  },
+  "block.quark.lavender_blossom_leaf_carpet": {
+    "en": "Serene Trumpet Leaf Carpet",
+    "mod": "Tapete de Folhas de Ipê Sereno"
+  },
+  "block.quark.blue_blossom_leaf_carpet": {
+    "en": "Frosty Trumpet Leaf Carpet",
+    "mod": "Tapete de Folhas de Ipê Gélido"
+  },
+  "block.quark.red_blossom_leaf_carpet": {
+    "en": "Fiery Trumpet Leaf Carpet",
+    "mod": "Tapete de Folhas de Ipê Flamejante"
+  },
+  "block.quark.bonded_leather": {
+    "en": "Bonded Leather",
+    "mod": "Fardo de Couro"
+  },
+  "block.quark.iron_plate": {
+    "en": "Iron Plate",
+    "mod": "Chapa de Ferro"
+  },
+  "block.quark.rusty_iron_plate": {
+    "en": "Rusty Iron Plate",
+    "mod": "Chapa de Ferro Enferrujada"
+  },
+  "block.quark.iron_plate_stairs": {
+    "en": "Iron Plate Stairs",
+    "mod": "Escadas de Chapa de Ferro"
+  },
+  "block.quark.rusty_iron_plate_stairs": {
+    "en": "Rusty Iron Plate Stairs",
+    "mod": "Escadas de Chapa de Ferro Enferrujada"
+  },
+  "block.quark.iron_plate_slab": {
+    "en": "Iron Plate Slab",
+    "mod": "Laje de Chapa de Ferro"
+  },
+  "block.quark.rusty_iron_plate_slab": {
+    "en": "Rusty Iron Plate Slab",
+    "mod": "Laje de Chapa de Ferro Enferrujada"
+  },
+  "block.quark.iron_plate_vertical_slab": {
+    "en": "Iron Plate Vertical Slab",
+    "mod": "Laje Vertical de Chapa de Ferro"
+  },
+  "block.quark.rusty_iron_plate_vertical_slab": {
+    "en": "Rusty Iron Plate Vertical Slab",
+    "mod": "Laje Vertical de Chapa de Ferro Enferrujada"
+  },
+  "block.quark.pipe": {
+    "en": "Copper Pipe",
+    "mod": "Tubo de Cobre"
+  },
+  "block.quark.encased_pipe": {
+    "en": "Encased Copper Pipe",
+    "mod": "Tubo de Cobre Encapsulado"
+  },
+  "block.quark.magnet": {
+    "en": "Magnet",
+    "mod": "Ímã"
+  },
+  "block.quark.bonded_rabbit_hide": {
+    "en": "Bonded Rabbit Hide",
+    "mod": "Fardo de Peles de Coelho"
+  },
+  "block.quark.bonded_ravager_hide": {
+    "en": "Bonded Ravager Hide",
+    "mod": "Fardo de Peles de Devastador"
+  },
+  "block.quark.cobblestone_bricks": {
+    "en": "Cobblestone Bricks",
+    "mod": "Tijolos de Pedregulho"
+  },
+  "block.quark.mossy_cobblestone_bricks": {
+    "en": "Mossy Cobblestone Bricks",
+    "mod": "Tijolos de Pedregulho Musgosos"
+  },
+  "block.quark.cobblestone_bricks_stairs": {
+    "en": "Cobblestone Brick Stairs",
+    "mod": "Escadas de Tijolos de Pedregulho"
+  },
+  "block.quark.mossy_cobblestone_bricks_stairs": {
+    "en": "Mossy Cobblestone Brick Stairs",
+    "mod": "Escadas de Tijolos de Pedregulho Musgosos"
+  },
+  "block.quark.cobblestone_bricks_slab": {
+    "en": "Cobblestone Brick Slab",
+    "mod": "Laje de Tijolos de Pedregulho"
+  },
+  "block.quark.mossy_cobblestone_bricks_slab": {
+    "en": "Mossy Cobblestone Brick Slab",
+    "mod": "Laje de Tijolos de Pedregulho Musgosos"
+  },
+  "block.quark.cobblestone_bricks_vertical_slab": {
+    "en": "Cobblestone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pedregulho"
+  },
+  "block.quark.mossy_cobblestone_bricks_vertical_slab": {
+    "en": "Mossy Cobblestone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pedregulho Musgosos"
+  },
+  "block.quark.cobblestone_bricks_wall": {
+    "en": "Cobblestone Brick Wall",
+    "mod": "Muro de Tijolos de Pedregulho"
+  },
+  "block.quark.mossy_cobblestone_bricks_wall": {
+    "en": "Mossy Cobblestone Brick Wall",
+    "mod": "Muro de Tijolos de Pedregulho Musgosos"
+  },
+  "block.quark.gold_bars": {
+    "en": "Gold Bars",
+    "mod": "Barras de Ouro"
+  },
+  "block.quark.cloud": {
+    "en": "Cloud",
+    "mod": "Nuvem"
+  },
+  "block.quark.blackstone_vertical_slab": {
+    "en": "Blackstone Vertical Slab",
+    "mod": "Laje Vertical de Pedra-Negra"
+  },
+  "block.quark.polished_blackstone_vertical_slab": {
+    "en": "Polished Blackstone Vertical Slab",
+    "mod": "Laje Vertical de Pedra-Negra Polida"
+  },
+  "block.quark.polished_blackstone_brick_vertical_slab": {
+    "en": "Polished Blackstone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pedra-Negra Polida"
+  },
+  "block.quark.crimson_vertical_slab": {
+    "en": "Crimson Vertical Slab",
+    "mod": "Laje Vertical Carmesim"
+  },
+  "block.quark.warped_vertical_slab": {
+    "en": "Warped Vertical Slab",
+    "mod": "Laje Vertical Distorcida"
+  },
+  "block.quark.blue_nether_bricks": {
+    "en": "Blue Nether Bricks",
+    "mod": "Tijolos Azuis do Nether"
+  },
+  "block.quark.blue_nether_bricks_stairs": {
+    "en": "Blue Nether Brick Stairs",
+    "mod": "Escadas de Tijolos Azuis do Nether"
+  },
+  "block.quark.blue_nether_bricks_slab": {
+    "en": "Blue Nether Brick Slab",
+    "mod": "Laje de Tijolos Azuis do Nether"
+  },
+  "block.quark.blue_nether_bricks_vertical_slab": {
+    "en": "Blue Nether Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos Azuis do Nether"
+  },
+  "block.quark.blue_nether_bricks_wall": {
+    "en": "Blue Nether Brick Wall",
+    "mod": "Muro de Tijolos Azuis do Nether"
+  },
+  "block.quark.bamboo_mat": {
+    "en": "Bamboo Mat Block",
+    "mod": "Bloco de Esteira de Bambu"
+  },
+  "block.quark.bamboo_mat_carpet": {
+    "en": "Bamboo Mat",
+    "mod": "Esteira de Bambu"
+  },
+  "block.quark.cut_vine": {
+    "en": "Cut Vines",
+    "mod": "Trepadeiras Cortadas"
+  },
+  "block.quark.oak_post": {
+    "en": "Oak Post",
+    "mod": "Poste de Carvalho"
+  },
+  "block.quark.spruce_post": {
+    "en": "Spruce Post",
+    "mod": "Poste de Abeto"
+  },
+  "block.quark.birch_post": {
+    "en": "Birch Post",
+    "mod": "Poste de Bétula"
+  },
+  "block.quark.jungle_post": {
+    "en": "Jungle Post",
+    "mod": "Poste da Selva"
+  },
+  "block.quark.acacia_post": {
+    "en": "Acacia Post",
+    "mod": "Poste de Acácia"
+  },
+  "block.quark.dark_oak_post": {
+    "en": "Dark Oak Post",
+    "mod": "Poste de Carvalho Escuro"
+  },
+  "block.quark.warped_post": {
+    "en": "Warped Post",
+    "mod": "Poste Distorcido"
+  },
+  "block.quark.crimson_post": {
+    "en": "Crimson Post",
+    "mod": "Poste Carmesim"
+  },
+  "block.quark.stripped_oak_post": {
+    "en": "Stripped Oak Post",
+    "mod": "Poste de Carvalho Descascado"
+  },
+  "block.quark.stripped_spruce_post": {
+    "en": "Stripped Spruce Post",
+    "mod": "Poste de Abeto Descascado"
+  },
+  "block.quark.stripped_birch_post": {
+    "en": "Stripped Birch Post",
+    "mod": "Poste de Bétula Descascado"
+  },
+  "block.quark.stripped_jungle_post": {
+    "en": "Stripped Jungle Post",
+    "mod": "Poste da Selva Descascado"
+  },
+  "block.quark.stripped_acacia_post": {
+    "en": "Stripped Acacia Post",
+    "mod": "Poste de Acácia Descascado"
+  },
+  "block.quark.stripped_dark_oak_post": {
+    "en": "Stripped Dark Oak Post",
+    "mod": "Poste de Carvalho Escuro Descascado"
+  },
+  "block.quark.stripped_warped_post": {
+    "en": "Stripped Warped Post",
+    "mod": "Poste Distorcido Descascado"
+  },
+  "block.quark.stripped_crimson_post": {
+    "en": "Stripped Crimson Post",
+    "mod": "Poste Carmesim Descascado"
+  },
+  "block.quark.myalite_crystal": {
+    "en": "Myalite Crystal",
+    "mod": "Cristal de Mialita"
+  },
+  "block.quark.myalite": {
+    "en": "Myalite",
+    "mod": "Mialita"
+  },
+  "block.quark.polished_myalite": {
+    "en": "Polished Myalite",
+    "mod": "Mialita Polida"
+  },
+  "block.quark.myalite_stairs": {
+    "en": "Myalite Stairs",
+    "mod": "Escadas de Mialita"
+  },
+  "block.quark.myalite_slab": {
+    "en": "Myalite Slab",
+    "mod": "Laje de Mialita"
+  },
+  "block.quark.myalite_vertical_slab": {
+    "en": "Myalite Vertical Slab",
+    "mod": "Laje Vertical de Mialita"
+  },
+  "block.quark.myalite_wall": {
+    "en": "Myalite Wall",
+    "mod": "Muro de Mialita"
+  },
+  "block.quark.polished_myalite_stairs": {
+    "en": "Polished Myalite Stairs",
+    "mod": "Escadas de Mialita Polida"
+  },
+  "block.quark.polished_myalite_slab": {
+    "en": "Polished Myalite Slab",
+    "mod": "Laje de Mialita Polida"
+  },
+  "block.quark.polished_myalite_vertical_slab": {
+    "en": "Polished Myalite Vertical Slab",
+    "mod": "Laje Vertical de Mialita Polida"
+  },
+  "block.quark.myalite_bricks_wall": {
+    "en": "Myalite Brick Wall",
+    "mod": "Muro de Tijolos de Mialita"
+  },
+  "block.quark.myalite_bricks_stairs": {
+    "en": "Myalite Brick Stairs",
+    "mod": "Escadas de Tijolos de Mialita"
+  },
+  "block.quark.myalite_bricks_slab": {
+    "en": "Myalite Brick Slab",
+    "mod": "Laje de Tijolos de Mialita"
+  },
+  "block.quark.myalite_bricks_vertical_slab": {
+    "en": "Myalite Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Mialita"
+  },
+  "block.quark.myalite_bricks": {
+    "en": "Myalite Bricks",
+    "mod": "Tijolos de Mialita"
+  },
+  "block.quark.chiseled_myalite_bricks": {
+    "en": "Chiseled Myalite Bricks",
+    "mod": "Tijolos de Mialita Talhados"
+  },
+  "block.quark.myalite_pillar": {
+    "en": "Myalite Pillar",
+    "mod": "Pilar de Mialita"
+  },
+  "block.quark.chorus_weeds": {
+    "en": "Chorus Weeds",
+    "mod": "Ervas do Coro"
+  },
+  "block.quark.chorus_twist": {
+    "en": "Chorus Twist",
+    "mod": "Espiral do Coro"
+  },
+  "block.quark.black_framed_glass": {
+    "en": "Black Framed Glass",
+    "mod": "Vidro Emoldurado Preto"
+  },
+  "block.quark.blue_framed_glass": {
+    "en": "Blue Framed Glass",
+    "mod": "Vidro Emoldurado Azul"
+  },
+  "block.quark.brown_framed_glass": {
+    "en": "Brown Framed Glass",
+    "mod": "Vidro Emoldurado Marrom"
+  },
+  "block.quark.cyan_framed_glass": {
+    "en": "Cyan Framed Glass",
+    "mod": "Vidro Emoldurado Ciano"
+  },
+  "block.quark.gray_framed_glass": {
+    "en": "Gray Framed Glass",
+    "mod": "Vidro Emoldurado Cinza"
+  },
+  "block.quark.green_framed_glass": {
+    "en": "Green Framed Glass",
+    "mod": "Vidro Emoldurado Verde"
+  },
+  "block.quark.light_blue_framed_glass": {
+    "en": "Light Blue Framed Glass",
+    "mod": "Vidro Emoldurado Azul-Claro"
+  },
+  "block.quark.light_gray_framed_glass": {
+    "en": "Light Gray Framed Glass",
+    "mod": "Vidro Emoldurado Cinza-Claro"
+  },
+  "block.quark.lime_framed_glass": {
+    "en": "Lime Framed Glass",
+    "mod": "Vidro Emoldurado Verde-Limão"
+  },
+  "block.quark.magenta_framed_glass": {
+    "en": "Magenta Framed Glass",
+    "mod": "Vidro Emoldurado Magenta"
+  },
+  "block.quark.orange_framed_glass": {
+    "en": "Orange Framed Glass",
+    "mod": "Vidro Emoldurado Laranja"
+  },
+  "block.quark.pink_framed_glass": {
+    "en": "Pink Framed Glass",
+    "mod": "Vidro Emoldurado Rosa"
+  },
+  "block.quark.purple_framed_glass": {
+    "en": "Purple Framed Glass",
+    "mod": "Vidro Emoldurado Roxo"
+  },
+  "block.quark.red_framed_glass": {
+    "en": "Red Framed Glass",
+    "mod": "Vidro Emoldurado Vermelho"
+  },
+  "block.quark.white_framed_glass": {
+    "en": "White Framed Glass",
+    "mod": "Vidro Emoldurado Branco"
+  },
+  "block.quark.yellow_framed_glass": {
+    "en": "Yellow Framed Glass",
+    "mod": "Vidro Emoldurado Amarelo"
+  },
+  "block.quark.black_framed_glass_pane": {
+    "en": "Black Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Preta"
+  },
+  "block.quark.blue_framed_glass_pane": {
+    "en": "Blue Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Azul"
+  },
+  "block.quark.brown_framed_glass_pane": {
+    "en": "Brown Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Marrom"
+  },
+  "block.quark.cyan_framed_glass_pane": {
+    "en": "Cyan Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Ciano"
+  },
+  "block.quark.gray_framed_glass_pane": {
+    "en": "Gray Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Cinza"
+  },
+  "block.quark.green_framed_glass_pane": {
+    "en": "Green Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Verde"
+  },
+  "block.quark.light_blue_framed_glass_pane": {
+    "en": "Light Blue Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Azul-Clara"
+  },
+  "block.quark.light_gray_framed_glass_pane": {
+    "en": "Light Gray Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Cinza-Clara"
+  },
+  "block.quark.lime_framed_glass_pane": {
+    "en": "Lime Framed Glass Pane",
+    "mod": "Vidraça Emoldurado Verde-Limão"
+  },
+  "block.quark.magenta_framed_glass_pane": {
+    "en": "Magenta Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Magenta"
+  },
+  "block.quark.orange_framed_glass_pane": {
+    "en": "Orange Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Laranja"
+  },
+  "block.quark.pink_framed_glass_pane": {
+    "en": "Pink Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Rosa"
+  },
+  "block.quark.purple_framed_glass_pane": {
+    "en": "Purple Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Roxa"
+  },
+  "block.quark.red_framed_glass_pane": {
+    "en": "Red Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Vermelha"
+  },
+  "block.quark.white_framed_glass_pane": {
+    "en": "White Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Branco"
+  },
+  "block.quark.yellow_framed_glass_pane": {
+    "en": "Yellow Framed Glass Pane",
+    "mod": "Vidraça Emoldurada Amarela"
+  },
+  "block.quark.black_stool": {
+    "en": "Black Stool",
+    "mod": "Banquinho Preto"
+  },
+  "block.quark.blue_stool": {
+    "en": "Blue Stool",
+    "mod": "Banquinho Azul"
+  },
+  "block.quark.brown_stool": {
+    "en": "Brown Stool",
+    "mod": "Banquinho Marrom"
+  },
+  "block.quark.cyan_stool": {
+    "en": "Cyan Stool",
+    "mod": "Banquinho Ciano"
+  },
+  "block.quark.gray_stool": {
+    "en": "Gray Stool",
+    "mod": "Banquinho Cinza"
+  },
+  "block.quark.green_stool": {
+    "en": "Green Stool",
+    "mod": "Banquinho Verde"
+  },
+  "block.quark.light_blue_stool": {
+    "en": "Light Blue Stool",
+    "mod": "Banquinho Azul-Claro"
+  },
+  "block.quark.light_gray_stool": {
+    "en": "Light Gray Stool",
+    "mod": "Banquinho Cinza-Claro"
+  },
+  "block.quark.lime_stool": {
+    "en": "Lime Stool",
+    "mod": "Banquinho Verde-Limão"
+  },
+  "block.quark.magenta_stool": {
+    "en": "Magenta Stool",
+    "mod": "Banquinho Magenta"
+  },
+  "block.quark.orange_stool": {
+    "en": "Orange Stool",
+    "mod": "Banquinho Laranja"
+  },
+  "block.quark.pink_stool": {
+    "en": "Pink Stool",
+    "mod": "Banquinho Rosa"
+  },
+  "block.quark.purple_stool": {
+    "en": "Purple Stool",
+    "mod": "Banquinho Roxo"
+  },
+  "block.quark.red_stool": {
+    "en": "Red Stool",
+    "mod": "Banquinho Vermelho"
+  },
+  "block.quark.white_stool": {
+    "en": "White Stool",
+    "mod": "Banquinho Branco"
+  },
+  "block.quark.yellow_stool": {
+    "en": "Yellow Stool",
+    "mod": "Banquinho Amarelo"
+  },
+  "block.quark.oak_hedge": {
+    "en": "Oak Leaf Hedge",
+    "mod": "Cerca-Viva de Carvalho"
+  },
+  "block.quark.spruce_hedge": {
+    "en": "Spruce Leaf Hedge",
+    "mod": "Cerca-Viva de Abeto"
+  },
+  "block.quark.birch_hedge": {
+    "en": "Birch Leaf Hedge",
+    "mod": "Cerca-Viva de Bétula"
+  },
+  "block.quark.jungle_hedge": {
+    "en": "Jungle Leaf Hedge",
+    "mod": "Cerca-Viva da Selva"
+  },
+  "block.quark.acacia_hedge": {
+    "en": "Acacia Leaf Hedge",
+    "mod": "Cerca-Viva de Acácia"
+  },
+  "block.quark.dark_oak_hedge": {
+    "en": "Dark Oak Leaf Hedge",
+    "mod": "Cerca-Viva de Carvalho Escuro"
+  },
+  "block.quark.azalea_hedge": {
+    "en": "Azalea Leaf Hedge",
+    "mod": "Cerca-Viva de Azaleia"
+  },
+  "block.quark.flowering_azalea_hedge": {
+    "en": "Flowering Azalea Leaf Hedge",
+    "mod": "Cerca-Viva de Azaleia Florescente"
+  },
+  "block.quark.blue_blossom_hedge": {
+    "en": "Frosty Trumpet Leaf Hedge",
+    "mod": "Cerca-Viva de Ipê Gélido"
+  },
+  "block.quark.lavender_blossom_hedge": {
+    "en": "Serene Trumpet Leaf Hedge",
+    "mod": "Cerca-Viva de Ipê Sereno"
+  },
+  "block.quark.orange_blossom_hedge": {
+    "en": "Warm Trumpet Leaf Hedge",
+    "mod": "Cerca-Viva de Ipê Ardente"
+  },
+  "block.quark.yellow_blossom_hedge": {
+    "en": "Sunny Trumpet Leaf Hedge",
+    "mod": "Cerca-Viva de Ipê Ensolarado"
+  },
+  "block.quark.red_blossom_hedge": {
+    "en": "Fiery Trumpet Leaf Hedge",
+    "mod": "Cerca Viva de Ipê Flamejante"
+  },
+  "block.quark.matrix_enchanter": {
+    "en": "Matrix Enchanting Table",
+    "mod": "Mesa de Encantamento de Matriz"
+  },
+  "block.quark.crate": {
+    "en": "Storage Crate",
+    "mod": "Caixote"
+  },
+  "block.quark.blackstone_bricks": {
+    "en": "Blackstone Bricks",
+    "mod": "Tijolos de Pedra-Negra"
+  },
+  "block.quark.blackstone_bricks_stairs": {
+    "en": "Blackstone Brick Stairs",
+    "mod": "Escadas de Tijolos de Pedra-Negra"
+  },
+  "block.quark.blackstone_bricks_slab": {
+    "en": "Blackstone Brick Slab",
+    "mod": "Laje de Tijolos de Pedra-Negra"
+  },
+  "block.quark.blackstone_bricks_vertical_slab": {
+    "en": "Blackstone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Pedra-Negra"
+  },
+  "block.quark.blackstone_bricks_wall": {
+    "en": "Blackstone Brick Wall",
+    "mod": "Muro de Tijolos de Pedra-Negra"
+  },
+  "block.quark.dirt_bricks": {
+    "en": "Dirt Bricks",
+    "mod": "Tijolos de Terra"
+  },
+  "block.quark.dirt_bricks_stairs": {
+    "en": "Dirt Brick Stairs",
+    "mod": "Escadas de Tijolos de Terra"
+  },
+  "block.quark.dirt_bricks_slab": {
+    "en": "Dirt Brick Slab",
+    "mod": "Laje de Tijolos de Terra"
+  },
+  "block.quark.dirt_bricks_vertical_slab": {
+    "en": "Dirt Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Terra"
+  },
+  "block.quark.dirt_bricks_wall": {
+    "en": "Dirt Brick Wall",
+    "mod": "Muro de Tijolos de Terra"
+  },
+  "block.quark.netherrack_bricks_stairs": {
+    "en": "Netherrack Brick Stairs",
+    "mod": "Escadas de Tijolos de Netherrack"
+  },
+  "block.quark.netherrack_bricks_slab": {
+    "en": "Netherrack Brick Slab",
+    "mod": "Laje de Tijolos de Netherrack"
+  },
+  "block.quark.netherrack_bricks_vertical_slab": {
+    "en": "Netherrack Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Netherrack"
+  },
+  "block.quark.netherrack_bricks_wall": {
+    "en": "Netherrack Brick Wall",
+    "mod": "Muro de Tijolos de Netherrack"
+  },
+  "block.quark.netherrack_bricks": {
+    "en": "Netherrack Bricks",
+    "mod": "Tijolos de Netherrack"
+  },
+  "block.quark.stone_lamp": {
+    "en": "Stone Lamp",
+    "mod": "Lâmpada de Pedra"
+  },
+  "block.quark.stone_brick_lamp": {
+    "en": "Stone Brick Lamp",
+    "mod": "Lâmpada de Tijolos de Pedra"
+  },
+  "block.quark.dusky_myalite": {
+    "en": "Dusky Myalite",
+    "mod": "Mialita Crepúscular"
+  },
+  "block.quark.cobbled_deepslate_vertical_slab": {
+    "en": "Cobbled Deepslate Vertical Slab",
+    "mod": "Laje Vertical de Pedregulho de Ardosiabissal"
+  },
+  "block.quark.polished_deepslate_vertical_slab": {
+    "en": "Polished Deepslate Vertical Slab",
+    "mod": "Laje Vertical de Ardosiabissal Polida"
+  },
+  "block.quark.deepslate_brick_vertical_slab": {
+    "en": "Deepslate Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Ardosiabissal"
+  },
+  "block.quark.deepslate_tile_vertical_slab": {
+    "en": "Deepslate Tile Vertical Slab",
+    "mod": "Laje Vertical de Ladrilhos de Ardosiabissal"
+  },
+  "block.quark.waxed_cut_copper_vertical_slab": {
+    "en": "Waxed Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado Encerado"
+  },
+  "block.quark.waxed_exposed_cut_copper_vertical_slab": {
+    "en": "Waxed Exposed Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado Exposto Encerado"
+  },
+  "block.quark.waxed_weathered_cut_copper_vertical_slab": {
+    "en": "Waxed Weathered Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado Desgastado Encerado"
+  },
+  "block.quark.waxed_oxidized_cut_copper_vertical_slab": {
+    "en": "Waxed Oxidized Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado Oxidado Encerado"
+  },
+  "block.quark.cut_copper_vertical_slab": {
+    "en": "Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado"
+  },
+  "block.quark.exposed_cut_copper_vertical_slab": {
+    "en": "Exposed Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado Exposto"
+  },
+  "block.quark.weathered_cut_copper_vertical_slab": {
+    "en": "Weathered Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado Desgastado"
+  },
+  "block.quark.oxidized_cut_copper_vertical_slab": {
+    "en": "Oxidized Cut Copper Vertical Slab",
+    "mod": "Laje Vertical de Cobre Lapidado Oxidado"
+  },
+  "block.quark.dripstone_pillar": {
+    "en": "Dripstone Pillar",
+    "mod": "Pilar de Espeleotema"
+  },
+  "block.quark.dripstone_bricks": {
+    "en": "Dripstone Bricks",
+    "mod": "Tijolos de Espeleotema"
+  },
+  "block.quark.chiseled_dripstone_bricks": {
+    "en": "Chiseled Dripstone Bricks",
+    "mod": "Tijolos de Espeleotema Talhados"
+  },
+  "block.quark.polished_dripstone": {
+    "en": "Polished Dripstone",
+    "mod": "Espeleotema Polido"
+  },
+  "block.quark.tuff_pillar": {
+    "en": "Tuff Pillar",
+    "mod": "Pilar de Tufo"
+  },
+  "block.quark.tuff_bricks": {
+    "en": "Tuff Bricks",
+    "mod": "Tijolos de Tufo"
+  },
+  "block.quark.chiseled_tuff_bricks": {
+    "en": "Chiseled Tuff Bricks",
+    "mod": "Tijolos de Tufo Talhados"
+  },
+  "block.quark.polished_tuff": {
+    "en": "Polished Tuff",
+    "mod": "Tufo Polido"
+  },
+  "block.quark.dripstone_block_stairs": {
+    "en": "Dripstone Stairs",
+    "mod": "Escadas de Espeleotema"
+  },
+  "block.quark.polished_dripstone_stairs": {
+    "en": "Polished Dripstone Stairs",
+    "mod": "Escadas de Espeleotema Polido"
+  },
+  "block.quark.dripstone_bricks_stairs": {
+    "en": "Dripstone Brick Stairs",
+    "mod": "Escadas de Tijolos de Espeleotema"
+  },
+  "block.quark.tuff_stairs": {
+    "en": "Tuff Stairs",
+    "mod": "Escadas de Tufo"
+  },
+  "block.quark.polished_tuff_stairs": {
+    "en": "Polished Tuff Stairs",
+    "mod": "Escadas de Tufo Polido"
+  },
+  "block.quark.tuff_bricks_stairs": {
+    "en": "Tuff Brick Stairs",
+    "mod": "Escadas de Tijolos de Tufo"
+  },
+  "block.quark.dripstone_block_slab": {
+    "en": "Dripstone Slab",
+    "mod": "Laje de Espeleotema"
+  },
+  "block.quark.polished_dripstone_slab": {
+    "en": "Polished Dripstone Slab",
+    "mod": "Laje de Espeleotema Polido"
+  },
+  "block.quark.dripstone_bricks_slab": {
+    "en": "Dripstone Brick Slab",
+    "mod": "Laje de Tijolos de Espeleotema"
+  },
+  "block.quark.tuff_slab": {
+    "en": "Tuff Slab",
+    "mod": "Laje de Tufo"
+  },
+  "block.quark.polished_tuff_slab": {
+    "en": "Polished Tuff Slab",
+    "mod": "Laje de Tufo Polido"
+  },
+  "block.quark.tuff_bricks_slab": {
+    "en": "Tuff Brick Slab",
+    "mod": "Laje de Tijolos de Tufo"
+  },
+  "block.quark.dripstone_block_vertical_slab": {
+    "en": "Dripstone Vertical Slab",
+    "mod": "Laje Vertical de Espeleotema"
+  },
+  "block.quark.polished_dripstone_vertical_slab": {
+    "en": "Polished Dripstone Vertical Slab",
+    "mod": "Laje Vertical de Espeleotema Polido"
+  },
+  "block.quark.dripstone_bricks_vertical_slab": {
+    "en": "Dripstone Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Espeleotema"
+  },
+  "block.quark.tuff_vertical_slab": {
+    "en": "Tuff Vertical Slab",
+    "mod": "Laje Vertical de Tufo"
+  },
+  "block.quark.polished_tuff_vertical_slab": {
+    "en": "Polished Tuff Vertical Slab",
+    "mod": "Laje Vertical de Tufo Polido"
+  },
+  "block.quark.tuff_brick_vertical_slab": {
+    "en": "Tuff Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Tufo"
+  },
+  "block.quark.dripstone_block_wall": {
+    "en": "Dripstone Wall",
+    "mod": "Muro de Espeleotema"
+  },
+  "block.quark.dripstone_bricks_wall": {
+    "en": "Dripstone Brick Wall",
+    "mod": "Muro de Tijolos de Espeleotema"
+  },
+  "block.quark.tuff_wall": {
+    "en": "Tuff Wall",
+    "mod": "Muro de Tufo"
+  },
+  "block.quark.tuff_bricks_wall": {
+    "en": "Tuff Brick Wall",
+    "mod": "Muro de Tijolos de Tufo"
+  },
+  "block.quark.iron_pillar": {
+    "en": "Iron Pillar",
+    "mod": "Pilar de Ferro"
+  },
+  "block.quark.deepslate_furnace": {
+    "en": "Deepslate Furnace",
+    "mod": "Fornalha de Ardosiabissal"
+  },
+  "block.quark.blackstone_furnace": {
+    "en": "Blackstone Furnace",
+    "mod": "Fornalha de Pedra-Negra"
+  },
+  "block.quark.glow_lichen_growth": {
+    "en": "Glow Lichen Growth",
+    "mod": "Crescimento de Líquen Brilhante"
+  },
+  "block.quark.glow_shroom": {
+    "en": "Glow Shroom",
+    "mod": "Cogumelo Brilhante"
+  },
+  "block.quark.glow_shroom_stem": {
+    "en": "Glow Shroom Stem",
+    "mod": "Caule de Cogumelo Brilhante"
+  },
+  "block.quark.glow_shroom_block": {
+    "en": "Glow Shroom Block",
+    "mod": "Bloco de Cogumelo Brilhante"
+  },
+  "block.quark.glow_shroom_ring": {
+    "en": "Glow Shroom Ring",
+    "mod": "Anel de Cogumelo Brilhante"
+  },
+  "block.quark.azalea_planks": {
+    "en": "Azalea Planks",
+    "mod": "Tábuas de Azaleia"
+  },
+  "block.quark.azalea_log": {
+    "en": "Azalea Log",
+    "mod": "Tronco de Azaleia"
+  },
+  "block.quark.stripped_azalea_log": {
+    "en": "Stripped Azalea Log",
+    "mod": "Tronco de Azaleia Descascado"
+  },
+  "block.quark.azalea_wood": {
+    "en": "Azalea Wood",
+    "mod": "Madeira de Azaleia"
+  },
+  "block.quark.stripped_azalea_wood": {
+    "en": "Stripped Azalea Wood",
+    "mod": "Madeira de Azaleia Descascada"
+  },
+  "block.quark.azalea_planks_stairs": {
+    "en": "Azalea Stairs",
+    "mod": "Escadas de Azaleia"
+  },
+  "block.quark.azalea_planks_slab": {
+    "en": "Azalea Slab",
+    "mod": "Laje de Azaleia"
+  },
+  "block.quark.azalea_planks_vertical_slab": {
+    "en": "Azalea Vertical Slab",
+    "mod": "Laje Vertical de Azaleia"
+  },
+  "block.quark.azalea_post": {
+    "en": "Azalea Post",
+    "mod": "Poste de Azaleia"
+  },
+  "block.quark.stripped_azalea_post": {
+    "en": "Stripped Azalea Post",
+    "mod": "Poste de Azaleia Descascado"
+  },
+  "block.quark.azalea_bookshelf": {
+    "en": "Azalea Bookshelf",
+    "mod": "Estante de Livros de Azaleia"
+  },
+  "block.quark.azalea_chest": {
+    "en": "Azalea Chest",
+    "mod": "Baú de Azaleia"
+  },
+  "block.quark.trapped_azalea_chest": {
+    "en": "Azalea Trapped Chest",
+    "mod": "Baú de Azaleia com Armadilha"
+  },
+  "block.quark.lootr_azalea_chest": {
+    "en": "Azalea Loot Chest",
+    "mod": "Baú de Azaleia de Saque"
+  },
+  "block.quark.trapped_lootr_azalea_chest": {
+    "en": "Azalea Trapped Loot Chest",
+    "mod": "Baú de Azaleia com Armadilha de Saque"
+  },
+  "block.quark.azalea_ladder": {
+    "en": "Azalea Ladder",
+    "mod": "Escada de Mão de Azaleia"
+  },
+  "block.quark.azalea_door": {
+    "en": "Azalea Door",
+    "mod": "Porta de Azaleia"
+  },
+  "block.quark.azalea_trapdoor": {
+    "en": "Azalea Trapdoor",
+    "mod": "Alçapão de Azaleia"
+  },
+  "block.quark.azalea_fence_gate": {
+    "en": "Azalea Fence Gate",
+    "mod": "Portão de Azaleia"
+  },
+  "block.quark.azalea_fence": {
+    "en": "Azalea Fence",
+    "mod": "Cerca de Azaleia"
+  },
+  "block.quark.blossom_planks": {
+    "en": "Trumpet Planks",
+    "mod": "Tábuas de Ipê"
+  },
+  "block.quark.blossom_log": {
+    "en": "Trumpet Log",
+    "mod": "Tronco de Ipê"
+  },
+  "block.quark.stripped_blossom_log": {
+    "en": "Stripped Trumpet Log",
+    "mod": "Tronco de Ipê Descascado"
+  },
+  "block.quark.blossom_wood": {
+    "en": "Trumpet Wood",
+    "mod": "Madeira de Ipê"
+  },
+  "block.quark.stripped_blossom_wood": {
+    "en": "Stripped Trumpet Wood",
+    "mod": "Madeira de Ipê Descascada"
+  },
+  "block.quark.blossom_planks_stairs": {
+    "en": "Trumpet Stairs",
+    "mod": "Escadas de Ipê"
+  },
+  "block.quark.blossom_planks_slab": {
+    "en": "Trumpet Slab",
+    "mod": "Laje de Ipê"
+  },
+  "block.quark.blossom_planks_vertical_slab": {
+    "en": "Trumpet Vertical Slab",
+    "mod": "Laje Vertical de Ipê"
+  },
+  "block.quark.blossom_post": {
+    "en": "Trumpet Post",
+    "mod": "Poste de Ipê"
+  },
+  "block.quark.stripped_blossom_post": {
+    "en": "Stripped Trumpet Post",
+    "mod": "Poste de Ipê Descascado"
+  },
+  "block.quark.blossom_bookshelf": {
+    "en": "Trumpet Bookshelf",
+    "mod": "Estante de Livros de Ipê"
+  },
+  "block.quark.blossom_chest": {
+    "en": "Trumpet Chest",
+    "mod": "Baú de Ipê"
+  },
+  "block.quark.trapped_blossom_chest": {
+    "en": "Trumpet Trapped Chest",
+    "mod": "Baú de Ipê com Armadilha"
+  },
+  "block.quark.lootr_blossom_chest": {
+    "en": "Trumpet Loot Chest",
+    "mod": "Baú de Ipê de Saque"
+  },
+  "block.quark.trapped_lootr_blossom_chest": {
+    "en": "Trumpet Trapped Loot Chest",
+    "mod": "Baú de Ipê com Armadilha de Saque"
+  },
+  "block.quark.blossom_ladder": {
+    "en": "Trumpet Ladder",
+    "mod": "Escada de Mão de Ipê"
+  },
+  "block.quark.blossom_door": {
+    "en": "Trumpet Door",
+    "mod": "Porta de Ipê"
+  },
+  "block.quark.blossom_trapdoor": {
+    "en": "Trumpet Trapdoor",
+    "mod": "Alçapão de Ipê"
+  },
+  "block.quark.blossom_fence_gate": {
+    "en": "Trumpet Fence Gate",
+    "mod": "Portão de Ipê"
+  },
+  "block.quark.blossom_fence": {
+    "en": "Trumpet Fence",
+    "mod": "Cerca de Ipê"
+  },
+  "block.quark.blossom_sign": {
+    "en": "Trumpet Sign",
+    "mod": "Placa de Ipê"
+  },
+  "block.quark.azalea_sign": {
+    "en": "Azalea Sign",
+    "mod": "Placa de Azaleia"
+  },
+  "block.quark.blossom_button": {
+    "en": "Trumpet Button",
+    "mod": "Botão de Ipê"
+  },
+  "block.quark.blossom_pressure_plate": {
+    "en": "Trumpet Pressure Plate",
+    "mod": "Placa de Pressão de Ipê"
+  },
+  "block.quark.azalea_button": {
+    "en": "Azalea Button",
+    "mod": "Botão de Azaleia"
+  },
+  "block.quark.azalea_pressure_plate": {
+    "en": "Azalea Pressure Plate",
+    "mod": "Placa de Pressão de Azaleia"
+  },
+  "block.quark.vertical_oak_planks": {
+    "en": "Vertical Oak Planks",
+    "mod": "Tábuas Verticais de Carvalho"
+  },
+  "block.quark.vertical_spruce_planks": {
+    "en": "Vertical Spruce Planks",
+    "mod": "Tábuas Verticais de Abeto"
+  },
+  "block.quark.vertical_birch_planks": {
+    "en": "Vertical Birch Planks",
+    "mod": "Tábuas Verticais de Bétula"
+  },
+  "block.quark.vertical_jungle_planks": {
+    "en": "Vertical Jungle Planks",
+    "mod": "Tábuas Verticais da Selva"
+  },
+  "block.quark.vertical_acacia_planks": {
+    "en": "Vertical Acacia Planks",
+    "mod": "Tábuas Verticais de Acácia"
+  },
+  "block.quark.vertical_dark_oak_planks": {
+    "en": "Vertical Dark Oak Planks",
+    "mod": "Tábuas Verticais de Carvalho Escuro"
+  },
+  "block.quark.vertical_warped_planks": {
+    "en": "Vertical Warped Planks",
+    "mod": "Tábuas Verticais Distorcidas"
+  },
+  "block.quark.vertical_crimson_planks": {
+    "en": "Vertical Crimson Planks",
+    "mod": "Tábuas Verticais Carmesins"
+  },
+  "block.quark.vertical_azalea_planks": {
+    "en": "Vertical Azalea Planks",
+    "mod": "Tábuas Verticais de Azaleia"
+  },
+  "block.quark.vertical_blossom_planks": {
+    "en": "Vertical Trumpet Planks",
+    "mod": "Tábuas Verticais de Ipê"
+  },
+  "block.quark.mangrove_vertical_slab": {
+    "en": "Mangrove Vertical Slab",
+    "mod": "Laje Vertical de Mangue"
+  },
+  "block.quark.cherry_vertical_slab": {
+    "en": "Cherry Vertical Slab",
+    "mod": "Laje Vertical de Cerejeira"
+  },
+  "block.quark.mud_brick_vertical_slab": {
+    "en": "Mud Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Barro"
+  },
+  "block.quark.mangrove_bookshelf": {
+    "en": "Mangrove Bookshelf",
+    "mod": "Estante de Livros de Mangue"
+  },
+  "block.quark.cherry_bookshelf": {
+    "en": "Cherry Bookshelf",
+    "mod": "Estante de Livros de Cerejeira"
+  },
+  "block.quark.mangrove_chest": {
+    "en": "Mangrove Chest",
+    "mod": "Baú de Mangue"
+  },
+  "block.quark.cherry_chest": {
+    "en": "Cherry Chest",
+    "mod": "Baú de Cerejeira"
+  },
+  "block.quark.trapped_mangrove_chest": {
+    "en": "Mangrove Trapped Chest",
+    "mod": "Baú de Mangue com Armadilha"
+  },
+  "block.quark.trapped_cherry_chest": {
+    "en": "Cherry Trapped Chest",
+    "mod": "Baú de Cerejeira com Armadilha"
+  },
+  "block.quark.lootr_mangrove_chest": {
+    "en": "Mangrove Loot Chest",
+    "mod": "Baú de Mangue de Saque"
+  },
+  "block.quark.lootr_cherry_chest": {
+    "en": "Cherry Loot Chest",
+    "mod": "Baú de Cerejeira de Saque"
+  },
+  "block.quark.trapped_lootr_mangrove_chest": {
+    "en": "Mangrove Trapped Loot Chest",
+    "mod": "Baú de Mangue com Armadilha de Saque"
+  },
+  "block.quark.trapped_lootr_cherry_chest": {
+    "en": "Cherry Trapped Loot Chest",
+    "mod": "Baú de Cerejeira com Armadilha de Saque"
+  },
+  "block.quark.mangrove_hedge": {
+    "en": "Mangrove Leaf Hedge",
+    "mod": "Cerca-Viva de Mangue"
+  },
+  "block.quark.cherry_hedge": {
+    "en": "Cherry Leaf Hedge",
+    "mod": "Cerca-Viva de Cerejeira"
+  },
+  "block.quark.mangrove_ladder": {
+    "en": "Mangrove Ladder",
+    "mod": "Escada de Mão de Mangue"
+  },
+  "block.quark.cherry_ladder": {
+    "en": "Cherry Ladder",
+    "mod": "Escada de Mão de Cerejeira"
+  },
+  "block.quark.mangrove_leaf_carpet": {
+    "en": "Mangrove Leaf Carpet",
+    "mod": "Tapete de Folhas de Mangue"
+  },
+  "block.quark.cherry_leaf_carpet": {
+    "en": "Cherry Leaf Carpet",
+    "mod": "Tapete de Folhas de Cerejeira"
+  },
+  "block.quark.mangrove_post": {
+    "en": "Mangrove Post",
+    "mod": "Poste de Mangue"
+  },
+  "block.quark.cherry_post": {
+    "en": "Cherry Post",
+    "mod": "Poste de Cerejeira"
+  },
+  "block.quark.stripped_mangrove_post": {
+    "en": "Stripped Mangrove Post",
+    "mod": "Poste de Mangue Descascado"
+  },
+  "block.quark.stripped_cherry_post": {
+    "en": "Stripped Cherry Post",
+    "mod": "Poste de Cerejeira Descascado"
+  },
+  "block.quark.vertical_mangrove_planks": {
+    "en": "Vertical Mangrove Planks",
+    "mod": "Tábuas Verticais de Mangue"
+  },
+  "block.quark.vertical_cherry_planks": {
+    "en": "Vertical Cherry Planks",
+    "mod": "Tábuas Verticais de Cerejeira"
+  },
+  "block.quark.raw_iron_bricks": {
+    "en": "Raw Iron Bricks",
+    "mod": "Tijolos de Ferro Bruto"
+  },
+  "block.quark.raw_gold_bricks": {
+    "en": "Raw Gold Bricks",
+    "mod": "Tijolos de Ouro Bruto"
+  },
+  "block.quark.raw_copper_bricks": {
+    "en": "Raw Copper Bricks",
+    "mod": "Tijolos de Cobre Bruto"
+  },
+  "block.quark.raw_iron_bricks_stairs": {
+    "en": "Raw Iron Brick Stairs",
+    "mod": "Escadas de Tijolos de Ferro Bruto"
+  },
+  "block.quark.raw_gold_bricks_stairs": {
+    "en": "Raw Gold Brick Stairs",
+    "mod": "Escadas de Tijolos de Ouro Bruto"
+  },
+  "block.quark.raw_copper_bricks_stairs": {
+    "en": "Raw Copper Brick Stairs",
+    "mod": "Escadas de Tijolos de Cobre Bruto"
+  },
+  "block.quark.raw_iron_bricks_slab": {
+    "en": "Raw Iron Brick Slab",
+    "mod": "Laje de Tijolos de Ferro Bruto"
+  },
+  "block.quark.raw_gold_bricks_slab": {
+    "en": "Raw Gold Brick Slab",
+    "mod": "Laje de Tijolos de Ouro Bruto"
+  },
+  "block.quark.raw_copper_bricks_slab": {
+    "en": "Raw Copper Brick Slab",
+    "mod": "Laje de Tijolos de Cobre Bruto"
+  },
+  "block.quark.raw_iron_bricks_vertical_slab": {
+    "en": "Raw Iron Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Ferro Bruto"
+  },
+  "block.quark.raw_gold_bricks_vertical_slab": {
+    "en": "Raw Gold Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Ouro Bruto"
+  },
+  "block.quark.raw_copper_bricks_vertical_slab": {
+    "en": "Raw Copper Brick Vertical Slab",
+    "mod": "Laje Vertical de Tijolos de Cobre Bruto"
+  },
+  "block.quark.carved_mud_bricks": {
+    "en": "Carved Mud Bricks",
+    "mod": "Tijolos de Baro Esculpidos"
+  },
+  "block.quark.mud_brick_lattice": {
+    "en": "Mud Brick Lattice",
+    "mod": "Treliça de Tijolos de Barro"
+  },
+  "block.quark.mud_pillar": {
+    "en": "Mud Pillar",
+    "mod": "Pilar de Barro"
+  },
+  "block.quark.bamboo_vertical_slab": {
+    "en": "Bamboo Vertical Slab",
+    "mod": "Laje Vertical de Bambu"
+  },
+  "block.quark.bamboo_mosaic_vertical_slab": {
+    "en": "Bamboo Mosaic Vertical Slab",
+    "mod": "Laje Vertical de Mosaico de Bambu"
+  },
+  "block.quark.bamboo_post": {
+    "en": "Bamboo Post",
+    "mod": "Poste de Bambu"
+  },
+  "block.quark.stripped_bamboo_post": {
+    "en": "Stripped Bamboo Post",
+    "mod": "Poste de Bambu Descascado"
+  },
+  "block.quark.bamboo_bookshelf": {
+    "en": "Bamboo Bookshelf",
+    "mod": "Estante de Livros de Bambu"
+  },
+  "block.quark.bamboo_chest": {
+    "en": "Bamboo Chest",
+    "mod": "Baú de Bambu"
+  },
+  "block.quark.trapped_bamboo_chest": {
+    "en": "Bamboo Trapped Chest",
+    "mod": "Baú de Bambu com Armadilha"
+  },
+  "block.quark.lootr_bamboo_chest": {
+    "en": "Bamboo Loot Chest",
+    "mod": "Baú de Bambu de Saque"
+  },
+  "block.quark.trapped_lootr_bamboo_chest": {
+    "en": "Bamboo Trapped Loot Chest",
+    "mod": "Baú de Bambu com Armadilha de Saque"
+  },
+  "block.quark.bamboo_ladder": {
+    "en": "Bamboo Ladder",
+    "mod": "Escada de Mão de Bambu"
+  },
+  "block.quark.vertical_bamboo_planks": {
+    "en": "Vertical Bamboo Planks",
+    "mod": "Tábuas Verticais de Bambu"
+  },
+  "block.quark.hollow_oak_log": {
+    "en": "Hollow Oak Log",
+    "mod": "Tronco Oco de Carvalho"
+  },
+  "block.quark.hollow_spruce_log": {
+    "en": "Hollow Spruce Log",
+    "mod": "Tronco Oco de Abeto"
+  },
+  "block.quark.hollow_birch_log": {
+    "en": "Hollow Birch Log",
+    "mod": "Tronco Oco de Bétula"
+  },
+  "block.quark.hollow_jungle_log": {
+    "en": "Hollow Jungle Log",
+    "mod": "Tronco Oco da Selva"
+  },
+  "block.quark.hollow_acacia_log": {
+    "en": "Hollow Acacia Log",
+    "mod": "Tronco Oco de Acácia"
+  },
+  "block.quark.hollow_dark_oak_log": {
+    "en": "Hollow Dark Oak Log",
+    "mod": "Tronco Oco de Carvalho Escuro"
+  },
+  "block.quark.hollow_mangrove_log": {
+    "en": "Hollow Mangrove Log",
+    "mod": "Tronco Oco de Mangue"
+  },
+  "block.quark.hollow_cherry_log": {
+    "en": "Hollow Cherry Log",
+    "mod": "Tronco Oco de Cerejeira"
+  },
+  "block.quark.hollow_crimson_stem": {
+    "en": "Hollow Crimson Stem",
+    "mod": "Caule Oco Carmesim"
+  },
+  "block.quark.hollow_warped_stem": {
+    "en": "Hollow Warped Stem",
+    "mod": "Caule Oco Distorcido"
+  },
+  "block.quark.hollow_blossom_log": {
+    "en": "Hollow Trumpet Log",
+    "mod": "Tronco Oco de Ipê"
+  },
+  "block.quark.hollow_azalea_log": {
+    "en": "Hollow Azalea Log",
+    "mod": "Tronco Oco de Azaleia"
+  },
+  "block.quark.ancient_planks": {
+    "en": "Ashen Planks",
+    "mod": "Tábuas de Grisácea"
+  },
+  "block.quark.ancient_log": {
+    "en": "Ashen Log",
+    "mod": "Tronco de Grisácea"
+  },
+  "block.quark.stripped_ancient_log": {
+    "en": "Stripped Ashen Log",
+    "mod": "Tronco de Grisácea Descascado"
+  },
+  "block.quark.ancient_wood": {
+    "en": "Ashen Wood",
+    "mod": "Madeira de Grisácea"
+  },
+  "block.quark.stripped_ancient_wood": {
+    "en": "Stripped Ashen Wood",
+    "mod": "Madeira de Grisácea Descascada"
+  },
+  "block.quark.hollow_ancient_log": {
+    "en": "Hollow Ashen Log",
+    "mod": "Tronco Oco de Grisácea"
+  },
+  "block.quark.ancient_planks_stairs": {
+    "en": "Ashen Stairs",
+    "mod": "Escadas de Grisácea"
+  },
+  "block.quark.ancient_planks_slab": {
+    "en": "Ashen Slab",
+    "mod": "Laje de Grisácea"
+  },
+  "block.quark.ancient_planks_vertical_slab": {
+    "en": "Ashen Vertical Slab",
+    "mod": "Laje Vertical de Grisácea"
+  },
+  "block.quark.ancient_post": {
+    "en": "Ashen Post",
+    "mod": "Poste de Grisácea"
+  },
+  "block.quark.stripped_ancient_post": {
+    "en": "Stripped Ashen Post",
+    "mod": "Poste de Grisácea Descascado"
+  },
+  "block.quark.ancient_bookshelf": {
+    "en": "Ashen Bookshelf",
+    "mod": "Estante de Livros de Grisácea"
+  },
+  "block.quark.ancient_chest": {
+    "en": "Ashen Chest",
+    "mod": "Baú de Grisácea"
+  },
+  "block.quark.trapped_ancient_chest": {
+    "en": "Ashen Trapped Chest",
+    "mod": "Baú de Grisácea com Armadilha"
+  },
+  "block.quark.lootr_ancient_chest": {
+    "en": "Ashen Loot Chest",
+    "mod": "Baú de Grisácea com Armadilha"
+  },
+  "block.quark.trapped_lootr_ancient_chest": {
+    "en": "Ashen Trapped Loot Chest",
+    "mod": "Baú de Grisácea com Armadilha de Saque"
+  },
+  "block.quark.ancient_ladder": {
+    "en": "Ashen Ladder",
+    "mod": "Escada de Mão de Grisácea"
+  },
+  "block.quark.ancient_door": {
+    "en": "Ashen Door",
+    "mod": "Porta de Grisácea"
+  },
+  "block.quark.ancient_trapdoor": {
+    "en": "Ashen Trapdoor",
+    "mod": "Alçapão de Grisácea"
+  },
+  "block.quark.ancient_fence_gate": {
+    "en": "Ashen Fence Gate",
+    "mod": "Portão de Grisácea"
+  },
+  "block.quark.ancient_fence": {
+    "en": "Ashen Fence",
+    "mod": "Cerca de Grisácea"
+  },
+  "block.quark.ancient_sign": {
+    "en": "Ashen Sign",
+    "mod": "Placa de Grisácea"
+  },
+  "block.quark.ancient_button": {
+    "en": "Ashen Button",
+    "mod": "Botão de Grisácea"
+  },
+  "block.quark.ancient_pressure_plate": {
+    "en": "Ashen Pressure Plate",
+    "mod": "Placa de Pressão de Grisácea"
+  },
+  "block.quark.vertical_ancient_planks": {
+    "en": "Vertical Ashen Planks",
+    "mod": "Tábuas Verticais de Grisácea"
+  },
+  "block.quark.ancient_leaves": {
+    "en": "Ashen Leaves",
+    "mod": "Folhas de Grisácea"
+  },
+  "block.quark.ancient_sapling": {
+    "en": "Ashen Sapling",
+    "mod": "Muda de Grisácea"
+  },
+  "block.quark.ancient_leaf_carpet": {
+    "en": "Ashen Leaf Carpet",
+    "mod": "Tapete de Folhas de Grisácea"
+  },
+  "block.quark.ancient_hedge": {
+    "en": "Ashen Leaf Hedge",
+    "mod": "Cerca-Viva de Grisácea"
+  },
+  "block.quark.golden_carrot_crate": {
+    "en": "Golden Carrot Crate",
+    "mod": "Caixote de Cenouras Douradas"
+  },
+  "block.quark.blossom_hanging_sign": {
+    "en": "Trumpet Hanging Sign",
+    "mod": "Placa Suspensa de Ipê"
+  },
+  "block.quark.azalea_hanging_sign": {
+    "en": "Azalea Hanging Sign",
+    "mod": "Placa Suspensa de Azaleia"
+  },
+  "block.quark.ancient_hanging_sign": {
+    "en": "Ashen Hanging Sign",
+    "mod": "Placa Suspensa de Grisácea"
+  },
+  "block.quark.crafter": {
+    "en": "Crafter",
+    "mod": "Fabricador"
+  },
+  "block.quark.raw_iron_bricks_wall": {
+    "en": "Raw Iron Brick Wall",
+    "mod": "Muro de Tijolos de Ferro Bruto"
+  },
+  "block.quark.raw_gold_bricks_wall": {
+    "en": "Raw Gold Brick Wall",
+    "mod": "Muro de Tijolos de Ouro Bruto"
+  },
+  "block.quark.raw_copper_bricks_wall": {
+    "en": "Raw Copper Brick Wall",
+    "mod": "Muro de Tijolos de Cobre Bruto"
+  },
+  "item.quark.stoneling_spawn_egg": {
+    "en": "Stoneling Spawn Egg",
+    "mod": "Ovo Gerador de Pedrita"
+  },
+  "item.quark.crab_spawn_egg": {
+    "en": "Crab Spawn Egg",
+    "mod": "Ovo Gerador de Caranguejo"
+  },
+  "item.quark.foxhound_spawn_egg": {
+    "en": "Foxhound Spawn Egg",
+    "mod": "Ovo Gerador de Chamuscão"
+  },
+  "item.quark.toretoise_spawn_egg": {
+    "en": "Oretoise Spawn Egg",
+    "mod": "Ovo Gerador de Pedraruga"
+  },
+  "item.quark.forgotten_spawn_egg": {
+    "en": "Forgotten Spawn Egg",
+    "mod": "Ovo Gerador de Esquecido"
+  },
+  "item.quark.wraith_spawn_egg": {
+    "en": "Wraith Spawn Egg",
+    "mod": "Ovo Gerador de Espectro"
+  },
+  "item.quark.shiba_spawn_egg": {
+    "en": "Shiba Spawn Egg",
+    "mod": "Ovo Gerador de Shiba"
+  },
+  "effect.quark.resilience": {
+    "en": "Resilience",
+    "mod": "Resiliência"
+  },
+  "entity.quark.pickarang": {
+    "en": "Pickarang",
+    "mod": "Picarangue"
+  },
+  "entity.quark.torch_arrow": {
+    "en": "Torch Arrow",
+    "mod": "Flecha de Tocha"
+  },
+  "entity.quark.glass_frame": {
+    "en": "Glass Item Frame",
+    "mod": "Moldura de Vidro"
+  },
+  "entity.quark.dyed_item_frame": {
+    "en": "Dyed Item Frame",
+    "mod": "Moldura Tingida"
+  },
+  "entity.quark.totem": {
+    "en": "Totem of Holding",
+    "mod": "Totem de Retenção"
+  },
+  "entity.quark.stoneling": {
+    "en": "Stoneling",
+    "mod": "Pedrita"
+  },
+  "entity.quark.gravisand": {
+    "en": "Floating Gravisand",
+    "mod": "Gravidareia Flutuante"
+  },
+  "entity.quark.crab": {
+    "en": "Crab",
+    "mod": "Caranguejo"
+  },
+  "entity.quark.foxhound": {
+    "en": "Foxhound",
+    "mod": "Chamuscão"
+  },
+  "entity.quark.toretoise": {
+    "en": "Oretoise",
+    "mod": "Pedraruga"
+  },
+  "entity.quark.forgotten": {
+    "en": "Forgotten",
+    "mod": "Esquecido"
+  },
+  "entity.quark.wraith": {
+    "en": "Wraith",
+    "mod": "Espectro"
+  },
+  "entity.quark.soul_bead": {
+    "en": "Soul Bead",
+    "mod": "Gota das Almas"
+  },
+  "entity.quark.shiba": {
+    "en": "Shiba"
+  },
+  "entity.quark.quark_boat": {
+    "en": "Boat",
+    "mod": "Bote"
+  },
+  "entity.quark.quark_chest_boat": {
+    "en": "Boat with Chest",
+    "mod": "Bote com Baú"
+  },
+  "block.quark.magnetized_block": {
+    "en": "Magnetized Block",
+    "mod": "Bloco Magnetizado"
+  },
+  "block.quark.potted_beetroot": {
+    "en": "Potted Beetroots",
+    "mod": "Beterrabas Envasadas"
+  },
+  "block.quark.potted_berries": {
+    "en": "Potted Sweet Berry Bush",
+    "mod": "Arbusto de Bagas Doces Envasado"
+  },
+  "block.quark.potted_blue_blossom_sapling": {
+    "en": "Potted Frosty Trumpet Sapling",
+    "mod": "Muda de Ipê Gélida Envasada"
+  },
+  "block.quark.potted_carrot": {
+    "en": "Potted Carrots",
+    "mod": "Cenouras Envasadas"
+  },
+  "block.quark.potted_chorus": {
+    "en": "Potted Chorus Tree",
+    "mod": "Árvore do Coro Envasada"
+  },
+  "block.quark.potted_cocoa_bean": {
+    "en": "Potted Cocoa",
+    "mod": "Cacau Envasado"
+  },
+  "block.quark.potted_short_grass": {
+    "en": "Potted Grass",
+    "mod": "Grama Envasado"
+  },
+  "block.quark.potted_large_fern": {
+    "en": "Potted Large Fern",
+    "mod": "Samambaia Grande Envasada"
+  },
+  "block.quark.potted_lavender_blossom_sapling": {
+    "en": "Potted Serene Trumpet Sapling",
+    "mod": "Muda de Ipê Sereno Envasada"
+  },
+  "block.quark.potted_lilac": {
+    "en": "Potted Lilac",
+    "mod": "Lilás Envasado"
+  },
+  "block.quark.potted_melon": {
+    "en": "Potted Melon",
+    "mod": "Melancia Envasada"
+  },
+  "block.quark.potted_nether_sprouts": {
+    "en": "Potted Nether Sprouts",
+    "mod": "Brotos do Nether Envasados"
+  },
+  "block.quark.potted_nether_wart": {
+    "en": "Potted Nether Wart",
+    "mod": "Fungo do Nether Envasado"
+  },
+  "block.quark.potted_orange_blossom_sapling": {
+    "en": "Potted Warm Trumpet Sapling",
+    "mod": "Muda de Ipê Ardente Envasada"
+  },
+  "block.quark.potted_peony": {
+    "en": "Potted Peony",
+    "mod": "Peônia Envasada"
+  },
+  "block.quark.potted_potato": {
+    "en": "Potted Potatoes",
+    "mod": "Batatas Envasadas"
+  },
+  "block.quark.potted_pumpkin": {
+    "en": "Potted Pumpkin",
+    "mod": "Abóbora Envasada"
+  },
+  "block.quark.potted_red_blossom_sapling": {
+    "en": "Potted Fiery Trumpet Sapling",
+    "mod": "Muda de Ipê Flamejante Envasada"
+  },
+  "block.quark.potted_rose": {
+    "en": "Potted Rose",
+    "mod": "Rosa Envasada"
+  },
+  "block.quark.potted_sea_pickle": {
+    "en": "Potted Sea Pickle",
+    "mod": "Pepino-do-Mar Envasado"
+  },
+  "block.quark.potted_sugar_cane": {
+    "en": "Potted Sugar Cane",
+    "mod": "Cana-de-Açúcar Envasada"
+  },
+  "block.quark.potted_sunflower": {
+    "en": "Potted Sunflower",
+    "mod": "Girassol Envasado"
+  },
+  "block.quark.potted_tall_grass": {
+    "en": "Potted Tall Grass",
+    "mod": "Grama Alta Envasada"
+  },
+  "block.quark.potted_twisting_vines": {
+    "en": "Potted Twisting Vines",
+    "mod": "Trepadeiras Retorcidas Envasadas"
+  },
+  "block.quark.potted_vine": {
+    "en": "Potted Vines",
+    "mod": "Trepadeiras Envasadas"
+  },
+  "block.quark.potted_weeping_vines": {
+    "en": "Potted Weeping Vines",
+    "mod": "Trepadeiras Choronas Envasadas"
+  },
+  "block.quark.potted_wheat": {
+    "en": "Potted Wheat",
+    "mod": "Trigo Envasado"
+  },
+  "block.quark.potted_yellow_blossom_sapling": {
+    "en": "Potted Sunny Trumpet Sapling",
+    "mod": "Muda de Ipê Ensolarado Envasada"
+  },
+  "block.quark.potted_glow_lichen_growth": {
+    "en": "Potted Glow Lichen",
+    "mod": "Líquen Brilhante Envasado"
+  },
+  "block.quark.potted_glow_shroom": {
+    "en": "Potted Glow Shroom",
+    "mod": "Cogumelo Brilhante Envasado"
+  },
+  "block.quark.potted_chorus_weeds": {
+    "en": "Potted Chorus Weeds",
+    "mod": "Ervas do Coro Envasadas"
+  },
+  "block.quark.potted_chorus_twist": {
+    "en": "Potted Chorus Twist",
+    "mod": "Espiral do Coro Envasada"
+  },
+  "block.quark.potted_ancient_sapling": {
+    "en": "Potted Ashen Sapling",
+    "mod": "Muda de Grisácea Envasada"
+  },
+  "block.quark.potted_cave_vines": {
+    "en": "Potted Cave Vines",
+    "mod": "Trepadeiras das Cavernas Envasadas"
+  },
+  "block.quark.tiny_potato": {
+    "en": "Tiny Potato",
+    "mod": "Batatinha"
+  },
+  "block.quark.tiny_potato.angry": {
+    "en": "Angry Potato",
+    "mod": "Batatinha Brava"
+  },
+  "biome.quark.glimmering_weald": {
+    "en": "Glimmering Weald",
+    "mod": "Bosque Brilhante"
+  },
+  "advancements.quark.influence.title": {
+    "en": "Influencer",
+    "mod": "Influenciador"
+  },
+  "advancements.quark.influence.description": {
+    "en": "Use Candles in Matrix Enchanting to influence a specific enchantment",
+    "mod": "Use Velas no Encantamento Matriz para influenciar um encantamento específico"
+  },
+  "advancements.quark.pat_potato.title": {
+    "en": "Potato, Potato",
+    "mod": "Batata, batata"
+  },
+  "advancements.quark.pat_potato.description": {
+    "en": "Pet a Tiny Potato",
+    "mod": "Acaricie uma Batatinha"
+  },
+  "advancements.quark.watcher_center.title": {
+    "en": "Who Watches the Watcher?",
+    "mod": "Quem observa o observador?"
+  },
+  "advancements.quark.watcher_center.description": {
+    "en": "Look at the center of an Ender Watcher",
+    "mod": "Olhe para o centro de um Observador do Ender"
+  },
+  "advancements.quark.crawl_in_hollow_log.title": {
+    "en": "Crawling in my Bark",
+    "mod": "Rastejando na minha casca"
+  },
+  "advancements.quark.crawl_in_hollow_log.description": {
+    "en": "Crawl inside a Hollow Log",
+    "mod": "Rasteje dentro de um Tronco Oco"
+  },
+  "advancements.quark.get_forgotten_hat.title": {
+    "en": "This Belongs in a Museum",
+    "mod": "Isso pertence a um museu"
+  },
+  "advancements.quark.get_forgotten_hat.description": {
+    "en": "Kill a Forgotten underground and loot its hat",
+    "mod": "Mate um Esquecido no subsolo e saqueie seu chapéu"
+  },
+  "advancements.quark.get_diamond_heart.title": {
+    "en": "Shape of My Heart",
+    "mod": "Forma do meu coração"
+  },
+  "advancements.quark.get_diamond_heart.description": {
+    "en": "Sneak up to a Stoneling underground and break its shell to get its Heart",
+    "mod": "Aproxime-se furtivamente de uma Pedrita no subsolo e quebre sua casca para pegar seu coração"
+  },
+  "advancements.quark.make_stoneling.title": {
+    "en": "Young Dreamer",
+    "mod": "Jovem sonhador"
+  },
+  "advancements.quark.make_stoneling.description": {
+    "en": "Give a Stoneling a new body by using its Heart of Diamond on any stone",
+    "mod": "Dê um novo corpo a uma Pedrita usando seu Coração de Diamante em qualquer pedra"
+  },
+  "advancements.quark.mine_toretoise.title": {
+    "en": "Mine Turtle!",
+    "mod": "Tartaruga mineradora!"
+  },
+  "advancements.quark.mine_toretoise.description": {
+    "en": "Mine a wild Oretoise with a Pickaxe",
+    "mod": "Minere um Pedraruga selvagem com uma Picareta"
+  },
+  "advancements.quark.mine_fed_toretoise.title": {
+    "en": "We're Rich!",
+    "mod": "Estamos ricos!"
+  },
+  "advancements.quark.mine_fed_toretoise.description": {
+    "en": "Mine an Oretoise after it regrows its ore from eating Glow Berries",
+    "mod": "Minere um Pedraruga depois dela regenerar seu Minério ao comer Bagas Brilhantes"
+  },
+  "advancements.quark.throw_pickarang.title": {
+    "en": "Somehow, Pickarang Returned",
+    "mod": "De alguma forma, o Picarangue voltou"
+  },
+  "advancements.quark.throw_pickarang.description": {
+    "en": "Throw a Pickarang",
+    "mod": "Arremesse um Picarangue"
+  },
+  "advancements.quark.retreive_flamerang.title": {
+    "en": "Fly to the Sky, Fire Bird",
+    "mod": "Voe ao céu, pássaro de fogo"
+  },
+  "advancements.quark.retreive_flamerang.description": {
+    "en": "Throw a Flamerang and get it back while it's carrying an item on fire",
+    "mod": "Arremesse um Chamarangue e recupere-o enquanto ele carrega um item em chamas"
+  },
+  "advancements.quark.overlevel_enchant.title": {
+    "en": "Limit Breaker",
+    "mod": "Quebrador de limites"
+  },
+  "advancements.quark.overlevel_enchant.description": {
+    "en": "Overlevel an enchantment with Ancient Tomes",
+    "mod": "Aumente o nível de um encantamento com Tomos Ancestrais"
+  },
+  "advancements.quark.instamine_deepslate.title": {
+    "en": "Instant Limit Breaker",
+    "mod": "Quebrador de limites instantâneo"
+  },
+  "advancements.quark.instamine_deepslate.description": {
+    "en": "Mine Deepslate instantly using Efficiency VI and Haste II",
+    "mod": "Minere Ardosiabissal instantaneamente usando Eficiência VI e Pressa II"
+  },
+  "advancements.quark.redirect_beacon.title": {
+    "en": "See The Lights",
+    "mod": "Veja as luzes"
+  },
+  "advancements.quark.redirect_beacon.description": {
+    "en": "Redirect a Beacon beam's direction using Clusters",
+    "mod": "Redirecione o feixe de um Sinalizador usando Agregados"
+  },
+  "advancements.quark.get_bottled_cloud.title": {
+    "en": "Cloud Storage",
+    "mod": "Armazenamento na nuvem"
+  },
+  "advancements.quark.get_bottled_cloud.description": {
+    "en": "Put a Cloud in a Bottle",
+    "mod": "Coloque uma Nuvem em um Frasco"
+  },
+  "advancements.quark.apply_color_rune.title": {
+    "en": "Glorious Eminence",
+    "mod": "Eminência gloriosa"
+  },
+  "advancements.quark.apply_color_rune.description": {
+    "en": "Apply a Rune to an enchanted item in an Anvil",
+    "mod": "Aplique uma Runa a um item encantado em uma Bigorna"
+  },
+  "advancements.quark.wear_full_rainbow.title": {
+    "en": "Taste the Rainbow",
+    "mod": "Provando o arco-íris"
+  },
+  "advancements.quark.wear_full_rainbow.description": {
+    "en": "Wear a full set of armor with Rainbow Runic Etching applied",
+    "mod": "Use um conjunto completo de armadura com Runas Arco-Íris aplicadas"
+  },
+  "advancements.quark.throw_parrot_egg.title": {
+    "en": "Just the Parrots",
+    "mod": "Só os papagaios"
+  },
+  "advancements.quark.throw_parrot_egg.description": {
+    "en": "Feed Beetroot Seeds to a Parrot and toss the egg it lays",
+    "mod": "Alimente um papagaio com Sementes de Beterraba e arremesse o ovo que ele botar"
+  },
+  "advancements.quark.pathfinder_map_center.title": {
+    "en": "Road to Tomorrow",
+    "mod": "Exploração para o amanhã"
+  },
+  "advancements.quark.pathfinder_map_center.description": {
+    "en": "Get to the X in a Pathfinder Map",
+    "mod": "Chegue ao X em um Mapa do Explorador"
+  },
+  "advancements.quark.get_own_head.title": {
+    "en": "Getting Ahead",
+    "mod": "Indo em frente"
+  },
+  "advancements.quark.get_own_head.description": {
+    "en": "Get your own player head from a named Snow Golem killed by a Witch",
+    "mod": "Obtenha sua própria cabeça de jogador de um Golem de Neve nomeado que foi morto por uma Bruxa"
+  },
+  "advancements.quark.ancient_apple_overlevel.title": {
+    "en": "Bit Fruity",
+    "mod": "Um pouco frutado"
+  },
+  "advancements.quark.ancient_apple_overlevel.description": {
+    "en": "Eat an Enchanted Fruit with over 100 levels on you",
+    "mod": "Coma uma Fruta Encantada enquanto estiver com mais de 100 níveis"
+  },
+  "advancements.quark.get_all_blossom_saplings.title": {
+    "en": "Blossoming",
+    "mod": "Florescente"
+  },
+  "advancements.quark.get_all_blossom_saplings.description": {
+    "en": "Get every Trumpet Sapling",
+    "mod": "Obtenha todas as Mudas de Ipê"
+  },
+  "advancements.quark.get_all_corundum.title": {
+    "en": "Corundum Conundrum",
+    "mod": "Enigma do Corindo"
+  },
+  "advancements.quark.get_all_corundum.description": {
+    "en": "Get every color of Corundum Cluster",
+    "mod": "Obtenha todas as cores de Agregados de Corindo"
+  },
+  "advancements.quark.use_viaduct.title": {
+    "en": "Chase Me",
+    "mod": "Me persiga"
+  },
+  "advancements.quark.use_viaduct.description": {
+    "en": "Toss an Ender Pearl to the tip of a line of Myalite Crystals to travel through them",
+    "mod": "Arremesse uma Pérola de Ender até a ponta de uma linha de Cristais de Mialita para viajar através deles"
+  },
+  "advancements.quark.tame_foxhound.title": {
+    "en": "Playing With Fire",
+    "mod": "Brincando com fogo"
+  },
+  "advancements.quark.tame_foxhound.description": {
+    "en": "Tame a Foxhound by feeding it Coal while under Fire Resistance",
+    "mod": "Domestique um Chamuscão alimentando-o com Carvão enquanto estiver sob Resistência ao Fogo"
+  },
+  "advancements.quark.foxhound_speed_up_furnace.title": {
+    "en": "Let Flaming Dogs Lie",
+    "mod": "Deixe os cães flamejantes descansarem"
+  },
+  "advancements.quark.foxhound_speed_up_furnace.description": {
+    "en": "Have a Foxhound speed up a Furnace by letting it sleep on it",
+    "mod": "Faça um Chamuscão acelerar uma Fornalha deixando-o dormir sobre ela"
+  },
+  "advancements.quark.shiba_help.title": {
+    "en": "Paint The Town",
+    "mod": "Pintando a cidade"
+  },
+  "advancements.quark.shiba_help.description": {
+    "en": "Clean up a dark spot with the help of a Shiba while holding a Torch",
+    "mod": "Limpe um ponto escuro com a ajuda de um Shiba enquanto segura uma Tocha"
+  },
+  "advancements.quark.poison_baby.title": {
+    "en": "Forever Young",
+    "mod": "Jovem para sempre"
+  },
+  "advancements.quark.poison_baby.description": {
+    "en": "Successfully poison a baby animal with a Poisoned Potato",
+    "mod": "Envenene com sucesso um animal bebê com uma Batata Venenosa"
+  },
+  "advancements.quark.crab_in_a_bucket.title": {
+    "en": "Crabtured",
+    "mod": "Capturado como caranguejo"
+  },
+  "advancements.quark.crab_in_a_bucket.description": {
+    "en": "Capture a Crab in a Bucket",
+    "mod": "Capture um Caranguejo em um Balde"
+  },
+  "advancements.quark.tatami_gaeshi.title": {
+    "en": "TATAMI GAESHI!"
+  },
+  "advancements.quark.tatami_gaeshi.description": {
+    "en": "Hit something with a Bamboo Mat",
+    "mod": "Bata em alguma coisa com uma Esteira de Bambu"
+  },
+  "quark.pack.emote_icon_pack": {
+    "en": "Quark Emote Icon Pack",
+    "mod": "Pacote de Emojis do Quark"
+  }
+}

@@ -1,282 +1,1167 @@
 {
   "move.battleinfo.power": {
-    "en": "⚔ Power: %d"
+    "en": "⚔ Power: %d",
+    "mod": "⚔ Poder: %d"
   },
   "move.battleinfo.power.none": {
-    "en": "⚔ Power: —"
+    "en": "⚔ Power: —",
+    "mod": "⚔ Poder: —"
   },
   "move.battleinfo.accuracy": {
-    "en": "◎ Accuracy: %d%%"
+    "en": "◎ Accuracy: %d%%",
+    "mod": "◎ Precisão: %d%%"
   },
   "move.battleinfo.accuracy.none": {
-    "en": "◎ Accuracy: —"
+    "en": "◎ Accuracy: —",
+    "mod": "◎ Precisão: —"
   },
   "move.battleinfo.priority": {
-    "en": "⚡ Priority: %s"
+    "en": "⚡ Priority: %s",
+    "mod": "⚡ Prioridade: %s"
   },
   "move.battleinfo.speed": {
-    "en": "⚡ Speed: %s"
+    "en": "⚡ Speed: %s",
+    "mod": "⚡ Velocidade: %s"
   },
   "move.battleinfo.pp": {
     "en": "✦ PP: %d/%d"
   },
   "move.battleinfo.effect": {
-    "en": "★ Effect: %d%%"
+    "en": "★ Effect: %d%%",
+    "mod": "★ Efeito: %d%%"
   },
   "move.battleinfo.power.stab": {
-    "en": "⚔ Power: %d → %d (STAB)"
+    "en": "⚔ Power: %d → %d (STAB)",
+    "mod": "⚔ Poder: %d → %d (STAB)"
   },
   "move.battleinfo.accuracy.boost": {
-    "en": "◎ Accuracy: %d%% → %d%%"
+    "en": "◎ Accuracy: %d%% → %d%%",
+    "mod": "◎ Precisão: %d%% → %d%%"
   },
   "move.battleinfo.crit": {
-    "en": "★ Crit Chance: %s"
+    "en": "★ Crit Chance: %s",
+    "mod": "★ Chance de Crítico: %s"
   },
   "move.battleinfo.ability": {
-    "en": "Ability: %s"
+    "en": "Ability: %s",
+    "mod": "Habilidade: %s"
   },
   "move.battleinfo.immune": {
-    "en": "Immune (%s)"
+    "en": "Immune (%s)",
+    "mod": "Sem Efeito (%s)"
   },
   "move.battleinfo.mostly_ineffective": {
-    "en": "Mostly ineffective (%s)"
+    "en": "Mostly ineffective (%s)",
+    "mod": "Quase Ineficaz (%s)"
   },
   "move.battleinfo.not_effective": {
-    "en": "Not very effective (%s)"
+    "en": "Not very effective (%s)",
+    "mod": "Não Muito Efetivo (%s)"
   },
   "move.battleinfo.normal_effective": {
-    "en": "Effective (%s)"
+    "en": "Effective (%s)",
+    "mod": "Efetivo (%s)"
   },
   "move.battleinfo.super_effective": {
-    "en": "Super effective! (%s)"
+    "en": "Super effective! (%s)",
+    "mod": "Super Efetivo! (%s)"
   },
   "move.battleinfo.extremely_effective": {
-    "en": "Extremely effective! (%s)"
+    "en": "Extremely effective! (%s)",
+    "mod": "Extremamente Efetivo! (%s)"
   },
   "move.battleinfo.ko.one_hit": {
-    "en": "1-Hit KO"
+    "en": "1-Hit KO",
+    "mod": "Nocaute em 1 golpe"
   },
   "move.battleinfo.ko.possible": {
-    "en": "Possible KO"
+    "en": "Possible KO",
+    "mod": "Nocaute possível"
   },
   "move.battleinfo.ko.two_hit_range": {
-    "en": "2HKO range"
+    "en": "2HKO range",
+    "mod": "Faixa de 2HKO"
   },
   "move.battleinfo.ko.unlikely": {
-    "en": "Unlikely KO"
+    "en": "Unlikely KO",
+    "mod": "Nocaute improvável"
   },
   "move.battleinfo.preview.vs": {
-    "en": "vs"
+    "en": "vs",
+    "mod": "contra"
   },
   "battle.panel.weakness": {
-    "en": "Weakness:"
+    "en": "Weakness:",
+    "mod": "Fraquezas:"
   },
   "battle.panel.ability": {
-    "en": "Ability:"
+    "en": "Ability:",
+    "mod": "Habilidade:"
   },
   "battle.panel.moves": {
-    "en": "Moves:"
+    "en": "Moves:",
+    "mod": "Movimentos:"
   },
   "battle.panel.held_item": {
-    "en": "Held Item:"
+    "en": "Held Item:",
+    "mod": "Item segurado:"
   },
   "switch.tooltip.matchup.vs": {
-    "en": "vs"
+    "en": "vs",
+    "mod": "contra"
   },
   "switch.tooltip.matchup.mixed": {
-    "en": "Mixed"
+    "en": "Mixed",
+    "mod": "Misto"
   },
   "switch.tooltip.matchup.very_weak": {
-    "en": "Very Weak"
+    "en": "Very Weak",
+    "mod": "Muito fraco"
   },
   "switch.tooltip.matchup.weak": {
-    "en": "Weak"
+    "en": "Weak",
+    "mod": "Fraco"
   },
   "switch.tooltip.matchup.immune": {
-    "en": "Immune"
+    "en": "Immune",
+    "mod": "Imune"
   },
   "switch.tooltip.matchup.resists": {
-    "en": "Resists"
+    "en": "Resists",
+    "mod": "Resiste"
   },
   "switch.tooltip.matchup.neutral": {
-    "en": "Neutral"
+    "en": "Neutral",
+    "mod": "Neutro"
+  },
+  "key.cobblemon-battle-extras.battle_logs": {
+    "en": "Open Battle Logs",
+    "mod": "Abrir Registros de Batalha"
+  },
+  "key.cobblemon-battle-extras.controller_config": {
+    "en": "Controller Config",
+    "mod": "Configuração de Controle"
   },
   "category.cobblemon-battle-extras": {
     "en": "Cobblemon Battle Extras"
   },
   "category.cobblemon-battle-extras.controller": {
-    "en": "Controller Settings"
+    "en": "Controller Settings",
+    "mod": "Configurações de Controle"
+  },
+  "config.cobblemon-battle-extras.title": {
+    "en": "Cobblemon Battle Extras Config",
+    "mod": "Configuração do Cobblemon Battle Extras"
+  },
+  "config.cobblemon-battle-extras.subtitle": {
+    "en": "Customize your battle experience",
+    "mod": "Personalize sua experiência de batalha"
+  },
+  "config.cobblemon-battle-extras.done": {
+    "en": "Done",
+    "mod": "Concluído"
+  },
+  "config.cobblemon-battle-extras.press_key": {
+    "en": "Press any key...",
+    "mod": "Pressione qualquer tecla..."
+  },
+  "config.cobblemon-battle-extras.keybind.press": {
+    "en": "> Press Key <",
+    "mod": "> Pressione uma tecla <"
+  },
+  "config.cobblemon-battle-extras.key_name.backspace": {
+    "en": "Backspace",
+    "mod": "Retrocesso"
+  },
+  "config.cobblemon-battle-extras.key_name.escape": {
+    "en": "Escape",
+    "mod": "Esc"
+  },
+  "config.cobblemon-battle-extras.key_name.enter": {
+    "en": "Enter",
+    "mod": "Digitar"
+  },
+  "config.cobblemon-battle-extras.key_name.tab": {
+    "en": "Tab",
+    "mod": "Guia"
+  },
+  "config.cobblemon-battle-extras.key_name.space": {
+    "en": "Space",
+    "mod": "Espaço"
+  },
+  "config.cobblemon-battle-extras.key_name.left_shift": {
+    "en": "L-Shift",
+    "mod": "Shift Esq."
+  },
+  "config.cobblemon-battle-extras.key_name.right_shift": {
+    "en": "R-Shift",
+    "mod": "Shift Dir."
+  },
+  "config.cobblemon-battle-extras.key_name.left_ctrl": {
+    "en": "L-Ctrl",
+    "mod": "Ctrl Esq."
+  },
+  "config.cobblemon-battle-extras.key_name.right_ctrl": {
+    "en": "R-Ctrl",
+    "mod": "Ctrl Dir."
+  },
+  "config.cobblemon-battle-extras.key_name.key_code": {
+    "en": "Key %s",
+    "mod": "Tecla %s"
+  },
+  "config.cobblemon-battle-extras.server_suffix": {
+    "en": " (Server)",
+    "mod": " (Servidor)"
+  },
+  "config.cobblemon-battle-extras.section.display": {
+    "en": "Display",
+    "mod": "Exibição"
+  },
+  "config.cobblemon-battle-extras.section.nameplates": {
+    "en": "Nameplates",
+    "mod": "Placas de Nome"
+  },
+  "config.cobblemon-battle-extras.section.tooltips": {
+    "en": "Tooltips",
+    "mod": "Dicas"
+  },
+  "config.cobblemon-battle-extras.section.controls": {
+    "en": "Controls",
+    "mod": "Controles"
+  },
+  "config.cobblemon-battle-extras.section.battle_log": {
+    "en": "Battle Log",
+    "mod": "Registro de Batalha"
+  },
+  "config.cobblemon-battle-extras.section.visual": {
+    "en": "Visual"
+  },
+  "config.cobblemon-battle-extras.section.server": {
+    "en": "Server Settings",
+    "mod": "Configurações do Servidor"
+  },
+  "config.cobblemon-battle-extras.value.on": {
+    "en": "ON",
+    "mod": "LIGADO"
+  },
+  "config.cobblemon-battle-extras.value.off": {
+    "en": "OFF",
+    "mod": "DESLIGADO"
+  },
+  "config.cobblemon-battle-extras.value.classic": {
+    "en": "Classic",
+    "mod": "Clássico"
+  },
+  "config.cobblemon-battle-extras.value.custom": {
+    "en": "Custom",
+    "mod": "Personalizado"
+  },
+  "config.cobblemon-battle-extras.value.enhanced": {
+    "en": "Enhanced",
+    "mod": "Aprimorado"
+  },
+  "config.cobblemon-battle-extras.value.unknown": {
+    "en": "Unknown",
+    "mod": "Desconhecido"
+  },
+  "config.cobblemon-battle-extras.display_top_tiles": {
+    "en": "Top Tiles",
+    "mod": "Blocos superiores"
+  },
+  "config.cobblemon-battle-extras.display_top_tiles.tooltip": {
+    "en": "Choose whether top battle tiles render in classic or custom style",
+    "mod": "Escolha se as principais peças de batalha serão renderizadas em estilo clássico ou personalizado"
+  },
+  "config.cobblemon-battle-extras.classic_attachments": {
+    "en": "Classic Attachments",
+    "mod": "Anexos Clássicos"
+  },
+  "config.cobblemon-battle-extras.classic_attachments.tooltip": {
+    "en": "Show Battle Extras top tile attachments while using classic top tiles",
+    "mod": "Mostrar anexos de peças superiores de Battle Extras ao usar peças superiores clássicas"
+  },
+  "config.cobblemon-battle-extras.team_ball_count": {
+    "en": "Team Ball Count",
+    "mod": "Contagem de bolas da equipe"
+  },
+  "config.cobblemon-battle-extras.team_ball_count.tooltip": {
+    "en": "Choose classic count, custom team balls, or disable the count row",
+    "mod": "Escolha contagem clássica, bolas de equipe personalizadas ou desative a linha de contagem"
+  },
+  "config.cobblemon-battle-extras.type_icons": {
+    "en": "Type Icons",
+    "mod": "Ícones de Tipo"
+  },
+  "config.cobblemon-battle-extras.type_icons.tooltip": {
+    "en": "Display type icons on Pokemon",
+    "mod": "Exibir ícones de tipo nos Pokémon"
+  },
+  "config.cobblemon-battle-extras.stat_stages": {
+    "en": "Stat Stage Display",
+    "mod": "Exibição de Status"
+  },
+  "config.cobblemon-battle-extras.stat_stages.tooltip": {
+    "en": "Display stat boosts/drops",
+    "mod": "Exibir aumentos/reduções de status"
+  },
+  "config.cobblemon-battle-extras.ability_popups": {
+    "en": "Ability Popup Style",
+    "mod": "Popups de Habilidade"
+  },
+  "config.cobblemon-battle-extras.ability_popups.tooltip": {
+    "en": "Choose the ability popup style",
+    "mod": "Mostrar quando habilidades ativam"
+  },
+  "config.cobblemon-battle-extras.popup_duration": {
+    "en": "Popup Duration",
+    "mod": "Duração do Popup"
+  },
+  "config.cobblemon-battle-extras.popup_duration.tooltip": {
+    "en": "How long popups stay on screen",
+    "mod": "Quanto tempo popups ficam na tela"
+  },
+  "config.cobblemon-battle-extras.popup_centered": {
+    "en": "Popup Centered",
+    "mod": "Popup Centralizado"
+  },
+  "config.cobblemon-battle-extras.popup_centered.tooltip": {
+    "en": "Center popups on screen",
+    "mod": "Centralizar popups na tela"
+  },
+  "config.cobblemon-battle-extras.standby_hud_transparency": {
+    "en": "HUD Visibility",
+    "mod": "Visibilidade da HUD"
+  },
+  "config.cobblemon-battle-extras.standby_hud_transparency.tooltip": {
+    "en": "Choose the HUD transparency when walking around in battle",
+    "mod": "Escolha a transparência da HUD ao andar durante a batalha"
+  },
+  "config.cobblemon-battle-extras.standby_hud_transparency.default": {
+    "en": "Default",
+    "mod": "Padrão"
+  },
+  "config.cobblemon-battle-extras.standby_hud_transparency.invisible": {
+    "en": "Invisible",
+    "mod": "Invisível"
+  },
+  "config.cobblemon-battle-extras.standby_hud_transparency.opaque": {
+    "en": "Opaque",
+    "mod": "Opaco"
+  },
+  "config.cobblemon-battle-extras.field_effects": {
+    "en": "Field Effects",
+    "mod": "Efeitos de Campo"
+  },
+  "config.cobblemon-battle-extras.field_effects.tooltip": {
+    "en": "Display weather and terrain",
+    "mod": "Exibir clima e terreno"
+  },
+  "config.cobblemon-battle-extras.entry_hazards": {
+    "en": "Entry Hazards",
+    "mod": "Armadilhas de Entrada"
+  },
+  "config.cobblemon-battle-extras.entry_hazards.tooltip": {
+    "en": "Display hazard icons like Stealth Rock",
+    "mod": "Exibir ícones de armadilhas como Pedra Invisível"
+  },
+  "config.cobblemon-battle-extras.screens_display": {
+    "en": "Screens Display",
+    "mod": "Exibição de Telas"
+  },
+  "config.cobblemon-battle-extras.screens_display.tooltip": {
+    "en": "Display Light Screen, Reflect, etc.",
+    "mod": "Exibir Tela de Luz, Refletir, etc."
+  },
+  "config.cobblemon-battle-extras.buff_debuff_icons": {
+    "en": "Buff/Debuff Icons",
+    "mod": "Ícones de Buff/Debuff"
+  },
+  "config.cobblemon-battle-extras.buff_debuff_icons.tooltip": {
+    "en": "Display volatile battle status effects",
+    "mod": "Exibir efeitos de status voláteis de batalha"
+  },
+  "config.cobblemon-battle-extras.turn_counter": {
+    "en": "Turn Counter",
+    "mod": "Contador de Turnos"
+  },
+  "config.cobblemon-battle-extras.turn_counter.tooltip": {
+    "en": "Display current turn number",
+    "mod": "Exibir número do turno atual"
+  },
+  "config.cobblemon-battle-extras.pokemon_count": {
+    "en": "Pokemon Count",
+    "mod": "Contagem de Pokémon"
+  },
+  "config.cobblemon-battle-extras.pokemon_count.tooltip": {
+    "en": "Display remaining Pokemon",
+    "mod": "Exibir Pokémon restantes"
+  },
+  "config.cobblemon-battle-extras.xp_gained": {
+    "en": "XP Gained Display",
+    "mod": "Exibição de EXP Ganho"
+  },
+  "config.cobblemon-battle-extras.xp_gained.tooltip": {
+    "en": "Display XP earned after battle",
+    "mod": "Exibir EXP ganho após a batalha"
+  },
+  "config.cobblemon-battle-extras.battle_nameplates": {
+    "en": "Battle Nameplates",
+    "mod": "Placas de Nome de Batalha"
+  },
+  "config.cobblemon-battle-extras.battle_nameplates.tooltip": {
+    "en": "Choose whether battle nameplates are off, simplified, full, or alternative",
+    "mod": "Exibir placas de nome sobrepostas acima dos Pokémon"
+  },
+  "config.cobblemon-battle-extras.nameplate_style": {
+    "en": "Nameplate Style",
+    "mod": "Estilo da Placa"
+  },
+  "config.cobblemon-battle-extras.nameplate_style.tooltip": {
+    "en": "Choose nameplate appearance",
+    "mod": "Escolher aparência da placa"
+  },
+  "config.cobblemon-battle-extras.nameplate_style.off": {
+    "en": "Off",
+    "mod": "Desligado"
+  },
+  "config.cobblemon-battle-extras.nameplate_style.full": {
+    "en": "Full",
+    "mod": "Completo"
+  },
+  "config.cobblemon-battle-extras.nameplate_style.alternative": {
+    "en": "Alternative",
+    "mod": "Alternativo"
+  },
+  "config.cobblemon-battle-extras.nameplate_style.simplified": {
+    "en": "Simplified",
+    "mod": "Simplificado"
+  },
+  "config.cobblemon-battle-extras.nameplate_brightness": {
+    "en": "Nameplate Brightness",
+    "mod": "Brilho da Placa"
+  },
+  "config.cobblemon-battle-extras.nameplate_brightness.tooltip": {
+    "en": "Adjust nameplate brightness with shaders",
+    "mod": "Ajustar brilho da placa com shaders"
+  },
+  "config.cobblemon-battle-extras.move_tooltips": {
+    "en": "Move Tooltips",
+    "mod": "Dicas de Movimentos"
+  },
+  "config.cobblemon-battle-extras.move_tooltips.tooltip": {
+    "en": "Show move details when hovering",
+    "mod": "Mostrar detalhes do movimento ao passar o mouse"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_scale": {
+    "en": "Move Tooltip Scale",
+    "mod": "Escala das Dicas de Movimentos"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_scale.tooltip": {
+    "en": "Adjust move tooltip size in battle",
+    "mod": "Ajustar tamanho das dicas de movimentos na batalha"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_anchor": {
+    "en": "Move Tooltip Anchor",
+    "mod": "Âncora das Dicas de Movimentos"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_anchor.tooltip": {
+    "en": "Choose where move tooltips anchor relative to your cursor",
+    "mod": "Escolher onde ancorar as dicas de movimentos em relação ao cursor"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_anchor.right": {
+    "en": "Right of Cursor",
+    "mod": "À direita do cursor"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_anchor.above": {
+    "en": "Above Cursor",
+    "mod": "Acima do cursor"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_offset_x": {
+    "en": "Move Tooltip X Offset"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_offset_x.tooltip": {
+    "en": "Fine tune move tooltip horizontal position"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_offset_y": {
+    "en": "Move Tooltip Y Offset"
+  },
+  "config.cobblemon-battle-extras.move_tooltip_offset_y.tooltip": {
+    "en": "Fine tune move tooltip vertical position"
+  },
+  "config.cobblemon-battle-extras.switch_tooltips": {
+    "en": "Switch Tooltips",
+    "mod": "Dicas de Troca"
+  },
+  "config.cobblemon-battle-extras.switch_tooltips.tooltip": {
+    "en": "Choose the switch tooltip style",
+    "mod": "Mostrar informações do Pokémon ao trocar"
+  },
+  "config.cobblemon-battle-extras.switch_damage_range": {
+    "en": "Switch Damage Range",
+    "mod": "Faixa de dano na troca"
+  },
+  "config.cobblemon-battle-extras.switch_damage_range.tooltip": {
+    "en": "Show switch damage range and KO indicator on switch-screen tooltips",
+    "mod": "Mostra faixa de dano e indicador de nocaute nas dicas da tela de troca"
+  },
+  "config.cobblemon-battle-extras.switch_matchup_border": {
+    "en": "Switch Matchup Indicator",
+    "mod": "Bordas de matchup na troca"
+  },
+  "config.cobblemon-battle-extras.switch_matchup_border.tooltip": {
+    "en": "Show matchup feedback on party slots against the active opponent",
+    "mod": "Colore as bordas dos slots da equipe de acordo com a vantagem de tipos contra o oponente ativo"
+  },
+  "config.cobblemon-battle-extras.move_damage_range": {
+    "en": "Move Damage Range",
+    "mod": "Faixa de dano dos movimentos"
+  },
+  "config.cobblemon-battle-extras.move_damage_range.tooltip": {
+    "en": "Show estimated damage range and KO chance on move tooltips",
+    "mod": "Mostra a faixa de dano estimada e a chance de nocaute nas dicas dos movimentos"
+  },
+  "config.cobblemon-battle-extras.button_tooltips": {
+    "en": "Button Tooltips",
+    "mod": "Dicas de ferramentas de botão"
+  },
+  "config.cobblemon-battle-extras.button_tooltips.tooltip": {
+    "en": "Choose the style for back button and gimmick button tooltips",
+    "mod": "Escolha o estilo das dicas do botão Voltar e do botão de truque"
+  },
+  "config.cobblemon-battle-extras.weakness_tooltip": {
+    "en": "Battle Info Panel",
+    "mod": "Dica de Fraquezas"
+  },
+  "config.cobblemon-battle-extras.weakness_tooltip.tooltip": {
+    "en": "Choose the battle info panel style",
+    "mod": "Mostrar correspondências de tipo"
+  },
+  "config.cobblemon-battle-extras.speed_range": {
+    "en": "Speed Range",
+    "mod": "Faixa de Velocidade"
+  },
+  "config.cobblemon-battle-extras.speed_range.tooltip": {
+    "en": "Show speed comparison",
+    "mod": "Mostrar comparação de velocidade"
+  },
+  "config.cobblemon-battle-extras.controller_nav": {
+    "en": "Controller/Keyboard Input",
+    "mod": "Navegação Teclado/Controle"
+  },
+  "config.cobblemon-battle-extras.controller_nav.tooltip": {
+    "en": "Control battle UI with controller or keyboard input",
+    "mod": "Navegar interface de batalha com teclado/controle"
+  },
+  "config.cobblemon-battle-extras.b_button_reenter": {
+    "en": "B Button Re-enter",
+    "mod": "Botão B Reentrar"
+  },
+  "config.cobblemon-battle-extras.b_button_reenter.tooltip": {
+    "en": "Press B to return to battle menu",
+    "mod": "Pressionar B para retornar ao menu de batalha"
+  },
+  "config.cobblemon-battle-extras.battle_back_key": {
+    "en": "Battle Back Key",
+    "mod": "Tecla de Voltar"
+  },
+  "config.cobblemon-battle-extras.battle_back_key.tooltip": {
+    "en": "Keybind to go back in menus",
+    "mod": "Tecla para voltar nos menus"
+  },
+  "config.cobblemon-battle-extras.instant_npc_forfeit": {
+    "en": "Instant NPC Forfeit",
+    "mod": "Desistência Instantânea de NPC"
+  },
+  "config.cobblemon-battle-extras.instant_npc_forfeit.tooltip": {
+    "en": "Skip confirmation when forfeiting vs NPCs",
+    "mod": "Pular confirmação ao desistir contra NPCs"
+  },
+  "config.cobblemon-battle-extras.instant_wild_run": {
+    "en": "Instant Wild Run",
+    "mod": "Fuga Instantânea Selvagem"
+  },
+  "config.cobblemon-battle-extras.instant_wild_run.tooltip": {
+    "en": "Skip confirmation when running from wild Pokemon",
+    "mod": "Pular confirmação ao fugir de Pokémon selvagens"
+  },
+  "config.cobblemon-battle-extras.auto_expand_log": {
+    "en": "Auto Expand Log",
+    "mod": "Expandir Registro Automaticamente"
+  },
+  "config.cobblemon-battle-extras.auto_expand_log.tooltip": {
+    "en": "Automatically expand battle log",
+    "mod": "Expandir automaticamente o registro de batalha"
+  },
+  "config.cobblemon-battle-extras.log_to_chat": {
+    "en": "Log to Chat",
+    "mod": "Registro no Chat"
+  },
+  "config.cobblemon-battle-extras.log_to_chat.tooltip": {
+    "en": "Send battle log to chat window",
+    "mod": "Enviar registro de batalha para janela de chat"
+  },
+  "config.cobblemon-battle-extras.log_coloring": {
+    "en": "Log Coloring",
+    "mod": "Coloração do Registro"
+  },
+  "config.cobblemon-battle-extras.log_coloring.tooltip": {
+    "en": "Add colors to battle log",
+    "mod": "Adicionar cores ao registro de batalha"
+  },
+  "config.cobblemon-battle-extras.log_recording": {
+    "en": "Log Recording",
+    "mod": "Gravação do Registro"
+  },
+  "config.cobblemon-battle-extras.log_recording.tooltip": {
+    "en": "Save battle logs to file",
+    "mod": "Salvar registros de batalha em arquivo"
+  },
+  "config.cobblemon-battle-extras.log_style": {
+    "en": "Log Style",
+    "mod": "Estilo do log"
+  },
+  "config.cobblemon-battle-extras.log_style.tooltip": {
+    "en": "Choose between the classic and enhanced battle log styles",
+    "mod": "Escolha entre os estilos de registro de batalha clássico e aprimorado"
+  },
+  "config.cobblemon-battle-extras.log_style.classic": {
+    "en": "Classic",
+    "mod": "Clássico"
+  },
+  "config.cobblemon-battle-extras.log_style.enhanced": {
+    "en": "Enhanced",
+    "mod": "Aprimorado"
+  },
+  "config.cobblemon-battle-extras.enhanced_battle_log": {
+    "en": "Enhanced Battle Log",
+    "mod": "Registro de Batalha Aprimorado"
+  },
+  "config.cobblemon-battle-extras.enhanced_battle_log.tooltip": {
+    "en": "Custom battle log style",
+    "mod": "Estilo de registro de batalha personalizado"
+  },
+  "config.cobblemon-battle-extras.custom_top_tiles": {
+    "en": "Custom Top Tiles",
+    "mod": "Painéis superiores personalizados"
+  },
+  "config.cobblemon-battle-extras.custom_top_tiles.tooltip": {
+    "en": "Use the Battle Extras styled top battle tiles",
+    "mod": "Usa o estilo Battle Extras nos painéis superiores de batalha"
+  },
+  "config.cobblemon-battle-extras.custom_edge_tabs": {
+    "en": "Custom Edge Tabs",
+    "mod": "Abas laterais personalizadas"
+  },
+  "config.cobblemon-battle-extras.custom_edge_tabs.tooltip": {
+    "en": "Use the expandable side stat tabs and their custom replacements",
+    "mod": "Usa as abas laterais expansíveis de status e seus substitutos personalizados"
+  },
+  "config.cobblemon-battle-extras.custom_action_buttons": {
+    "en": "Custom Action Buttons",
+    "mod": "Botões de ação personalizados"
+  },
+  "config.cobblemon-battle-extras.custom_action_buttons.tooltip": {
+    "en": "Replace Fight, Switch, Catch, Run, and Forfeit buttons",
+    "mod": "Substitui os botões Lutar, Trocar, Capturar, Fugir e Desistir"
+  },
+  "config.cobblemon-battle-extras.action_buttons": {
+    "en": "Action Buttons",
+    "mod": "Botões de ação"
+  },
+  "config.cobblemon-battle-extras.action_buttons.tooltip": {
+    "en": "Choose classic or custom action button skins",
+    "mod": "Escolha skins de botões de ação clássicos ou personalizados"
+  },
+  "config.cobblemon-battle-extras.custom_move_tiles": {
+    "en": "Custom Move Tiles",
+    "mod": "Painéis de movimentos personalizados"
+  },
+  "config.cobblemon-battle-extras.custom_move_tiles.tooltip": {
+    "en": "Replace the move choice tiles with the custom move UI",
+    "mod": "Substitui a escolha de movimentos pela interface personalizada de movimentos"
+  },
+  "config.cobblemon-battle-extras.move_tiles": {
+    "en": "Move Tiles",
+    "mod": "Mover peças"
+  },
+  "config.cobblemon-battle-extras.move_tiles.tooltip": {
+    "en": "Choose classic or custom move tile skins",
+    "mod": "Escolha skins de peças de movimento clássicas ou personalizadas"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_offset_x": {
+    "en": "Party Tooltip 1 PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_offset_x.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip1.png (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_slots_layout": {
+    "en": "Party Info Slots Layout"
+  },
+  "config.cobblemon-battle-extras.party_info_slots_layout_player": {
+    "en": "Player Party Info Slots",
+    "mod": "Slots de informações da festa do jogador"
+  },
+  "config.cobblemon-battle-extras.party_info_slots_layout_player.tooltip": {
+    "en": "Choose player party info slots layout style or hide them",
+    "mod": "Escolha o estilo de layout dos slots de informações do grupo do jogador ou oculte-os"
+  },
+  "config.cobblemon-battle-extras.party_info_slots_layout_opponent": {
+    "en": "Opponent Party Info Slots",
+    "mod": "Slots de informações do oponente"
+  },
+  "config.cobblemon-battle-extras.party_info_slots_layout_opponent.tooltip": {
+    "en": "Choose opponent party info slots layout style or hide them",
+    "mod": "Escolha o estilo de layout dos slots de informações do oponente ou oculte-os"
+  },
+  "config.cobblemon-battle-extras.gimmick_usage_display": {
+    "en": "Gimmick Usage Tracker",
+    "mod": "Rastreador de uso de truques"
+  },
+  "config.cobblemon-battle-extras.gimmick_usage_display.tooltip": {
+    "en": "Show the Mega/Gmax/Tera usage panel under party side panels",
+    "mod": "Mostrar o painel de uso Mega/Gmax/Tera nos painéis laterais do grupo"
+  },
+  "config.cobblemon-battle-extras.party_info_slots_layout.vertical": {
+    "en": "Vertical",
+    "mod": "Em vertical"
+  },
+  "config.cobblemon-battle-extras.party_info_slots_layout.horizontal": {
+    "en": "Horizontal",
+    "mod": "Em horizontal"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_offset_y": {
+    "en": "Party Tooltip 1 PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_offset_y.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip1.png (Y axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_text_offset_x": {
+    "en": "Player Tooltip Text X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_text_offset_x.tooltip": {
+    "en": "Temporary pixel offset for the player tooltip text or content block (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_text_offset_y": {
+    "en": "Player Tooltip Text Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player_text_offset_y.tooltip": {
+    "en": "Temporary pixel offset for the player tooltip text or content block (Y axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip8_offset_x": {
+    "en": "Party Tooltip 8 PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip8_offset_x.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip8.png (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip8_offset_y": {
+    "en": "Party Tooltip 8 PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip8_offset_y.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip8.png (Y axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip2_offset_x": {
+    "en": "Party Tooltip 2 PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip2_offset_x.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip2.png (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip2_offset_y": {
+    "en": "Party Tooltip 2 PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip2_offset_y.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip2.png (Y axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_horizontal_text_offset_x": {
+    "en": "Horizontal Tooltip Text X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_horizontal_text_offset_y": {
+    "en": "Horizontal Tooltip Text Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player6_offset_x": {
+    "en": "Party Tooltip 6 PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player6_offset_y": {
+    "en": "Party Tooltip 6 PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player7_offset_x": {
+    "en": "Party Tooltip 7 PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player7_offset_y": {
+    "en": "Party Tooltip 7 PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player5_offset_x": {
+    "en": "Party Tooltip 5 (Player) PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player5_offset_x.tooltip": {
+    "en": "Temporary pixel offset for player-side party_info_tooltip5.png (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player5_offset_y": {
+    "en": "Party Tooltip 5 (Player) PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player5_offset_y.tooltip": {
+    "en": "Temporary pixel offset for player-side party_info_tooltip5.png (Y axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player4_text_offset_x": {
+    "en": "Player Tooltip 4 Text X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player4_text_offset_y": {
+    "en": "Player Tooltip 4 Text Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player5_text_offset_x": {
+    "en": "Player Tooltip 5 Text X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_player5_text_offset_y": {
+    "en": "Player Tooltip 5 Text Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_offset_x": {
+    "en": "Party Tooltip 4 PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_offset_x.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip4.png (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_offset_y": {
+    "en": "Party Tooltip 4 PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_offset_y.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip4.png (Y axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip5_offset_x": {
+    "en": "Party Tooltip 5 PNG X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip5_offset_x.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip5.png (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip5_offset_y": {
+    "en": "Party Tooltip 5 PNG Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip5_offset_y.tooltip": {
+    "en": "Temporary pixel offset for party_info_tooltip5.png (Y axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_text_offset_x": {
+    "en": "Opponent Tooltip Text X Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_text_offset_x.tooltip": {
+    "en": "Temporary pixel offset for the opponent tooltip text or content block (X axis)"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_text_offset_y": {
+    "en": "Opponent Tooltip Text Y Offset"
+  },
+  "config.cobblemon-battle-extras.party_info_tooltip_opponent_text_offset_y.tooltip": {
+    "en": "Temporary pixel offset for the opponent tooltip text or content block (Y axis)"
+  },
+  "config.cobblemon-battle-extras.custom_turn_counter": {
+    "en": "Custom Turn Counter",
+    "mod": "Contador de turnos personalizado"
+  },
+  "config.cobblemon-battle-extras.custom_turn_counter.tooltip": {
+    "en": "Replace the vanilla turn banner with the themed custom version",
+    "mod": "Substitui o banner de turnos padrão pela versão temática personalizada"
+  },
+  "config.cobblemon-battle-extras.custom_team_balls": {
+    "en": "Custom Team Balls",
+    "mod": "Poké Bolas da equipe personalizadas"
+  },
+  "config.cobblemon-battle-extras.custom_team_balls.tooltip": {
+    "en": "Render the Battle Extras custom team ball row on top battle tiles",
+    "mod": "Exibe a fileira personalizada de Poké Bolas da equipe nos painéis superiores"
+  },
+  "config.cobblemon-battle-extras.suppress_mega_showdown_hud": {
+    "en": "Suppress Mega Showdown HUD",
+    "mod": "Suprimir HUD do Mega Showdown"
+  },
+  "config.cobblemon-battle-extras.suppress_mega_showdown_hud.tooltip": {
+    "en": "Hide Mega Showdown's extra battle HUD elements",
+    "mod": "Oculte os elementos extras do HUD de batalha do Mega Showdown"
+  },
+  "config.cobblemon-battle-extras.custom_tile_stat_stages": {
+    "en": "Custom Tile Stat Stages",
+    "mod": "Estágios de status nos painéis personalizados"
+  },
+  "config.cobblemon-battle-extras.custom_tile_stat_stages.tooltip": {
+    "en": "Choose whether custom battle tiles use the old stage HUD or the new edge tabs",
+    "mod": "Escolhe se os painéis personalizados usam o HUD clássico de status ou as novas abas laterais"
+  },
+  "config.cobblemon-battle-extras.custom_tile_stat_stages.classic": {
+    "en": "Classic Squares",
+    "mod": "Quadrados clássicos"
+  },
+  "config.cobblemon-battle-extras.custom_tile_stat_stages.tabs": {
+    "en": "Edge Tabs",
+    "mod": "Abas laterais"
+  },
+  "config.cobblemon-battle-extras.hide_battle_tiles": {
+    "en": "Hide Battle Tiles",
+    "mod": "Ocultar Blocos de Batalha"
+  },
+  "config.cobblemon-battle-extras.hide_battle_tiles.tooltip": {
+    "en": "Hide the original Cobblemon battle tiles without rendering replacements",
+    "mod": "Oculta as placas de nome da interface de batalha"
+  },
+  "config.cobblemon-battle-extras.hide_opponent_balls": {
+    "en": "Hide Opponent Balls",
+    "mod": "Ocultar Bolas do Oponente"
+  },
+  "config.cobblemon-battle-extras.hide_opponent_balls.tooltip": {
+    "en": "Hide opponent's Pokeball types",
+    "mod": "Ocultar tipos de Poké Bola do oponente"
+  },
+  "config.cobblemon-battle-extras.battle_speed": {
+    "en": "Battle Speed",
+    "mod": "Velocidade de Batalha"
+  },
+  "config.cobblemon-battle-extras.battle_speed.tooltip": {
+    "en": "Increase turn speed",
+    "mod": "Acelerar animações de batalha"
+  },
+  "config.cobblemon-battle-extras.battle_speed_button_style": {
+    "en": "Animation Speed Button",
+    "mod": "Botão de velocidade de animação"
+  },
+  "config.cobblemon-battle-extras.battle_speed_button_style.tooltip": {
+    "en": "Choose the in-battle client speed button style",
+    "mod": "Escolha o estilo do botão de velocidade do cliente em batalha"
+  },
+  "config.cobblemon-battle-extras.battle_speed_popup_style": {
+    "en": "Animation Speed Popup",
+    "mod": "Pop-up de velocidade de animação"
+  },
+  "config.cobblemon-battle-extras.battle_speed_popup_style.tooltip": {
+    "en": "Choose the hovered battle speed control popup style",
+    "mod": "Escolha o estilo pop-up de controle de velocidade de batalha pairado"
+  },
+  "config.cobblemon-battle-extras.option.on": {
+    "en": "§aON",
+    "mod": "§aLIGADO"
+  },
+  "config.cobblemon-battle-extras.option.off": {
+    "en": "§cOFF",
+    "mod": "§cDESLIGADO"
   },
   "gui.cobblemon-battle-extras.battle_logs.title": {
-    "en": "Battle Logs"
+    "en": "Battle Logs",
+    "mod": "Registros de Batalha"
   },
   "gui.cobblemon-battle-extras.battle_logs.open_folder": {
-    "en": "Open Folder"
+    "en": "Open Folder",
+    "mod": "Abrir Pasta"
   },
   "gui.cobblemon-battle-extras.battle_logs.delete": {
-    "en": "Delete"
+    "en": "Delete",
+    "mod": "Excluir"
   },
   "gui.cobblemon-battle-extras.battle_logs.close": {
-    "en": "Close"
+    "en": "Close",
+    "mod": "Fechar"
   },
   "gui.cobblemon-battle-extras.battle_logs.path_copied": {
-    "en": "§ePath copied to clipboard: %s"
+    "en": "§ePath copied to clipboard: %s",
+    "mod": "§eCaminho copiado para a área de transferência: %s"
   },
   "message.cobblemon-battle-extras.battle_log.saved": {
-    "en": "§a[Battle Log] §7Saved: §f%s"
+    "en": "§a[Battle Log] §7Saved: §f%s",
+    "mod": "§a[Registro de Batalha] §7Salvo: §f%s"
   },
   "confirm.cobblemon-battle-extras.forfeit.title": {
-    "en": "Forfeit Battle?"
+    "en": "Forfeit Battle?",
+    "mod": "Desistir da Batalha?"
   },
   "confirm.cobblemon-battle-extras.forfeit.message": {
-    "en": "Forfeiting makes you lose the battle. Are you sure?"
+    "en": "Forfeiting makes you lose the battle. Are you sure?",
+    "mod": "Desistir faz você perder a batalha. Tem certeza?"
   },
   "weather.sandstorm": {
-    "en": "Sandstorm"
+    "en": "Sandstorm",
+    "mod": "Tempestade de Areia"
   },
   "weather.harsh_sunlight": {
-    "en": "Harsh Sunlight"
+    "en": "Harsh Sunlight",
+    "mod": "Sol Forte"
   },
   "weather.rain": {
-    "en": "Rain"
+    "en": "Rain",
+    "mod": "Chuva"
   },
   "weather.snow": {
-    "en": "Snow"
+    "en": "Snow",
+    "mod": "Neve"
   },
   "weather.hail": {
-    "en": "Hail"
+    "en": "Hail",
+    "mod": "Granizo"
   },
   "terrain.electric_terrain": {
-    "en": "Electric Terrain"
+    "en": "Electric Terrain",
+    "mod": "Campo Elétrico"
   },
   "terrain.grassy_terrain": {
-    "en": "Grassy Terrain"
+    "en": "Grassy Terrain",
+    "mod": "Campo de Grama"
   },
   "terrain.psychic_terrain": {
-    "en": "Psychic Terrain"
+    "en": "Psychic Terrain",
+    "mod": "Campo Psíquico"
   },
   "terrain.misty_terrain": {
-    "en": "Misty Terrain"
+    "en": "Misty Terrain",
+    "mod": "Campo de Névoa"
   },
   "field.trick_room": {
-    "en": "Trick Room"
+    "en": "Trick Room",
+    "mod": "Espaço Bizarro"
   },
   "field.gravity": {
-    "en": "Gravity"
+    "en": "Gravity",
+    "mod": "Gravidade"
   },
   "field.wonder_room": {
-    "en": "Wonder Room"
+    "en": "Wonder Room",
+    "mod": "Sala Mágica"
   },
   "field.magic_room": {
-    "en": "Magic Room"
+    "en": "Magic Room",
+    "mod": "Sala Mística"
   },
   "field.water_sport": {
-    "en": "Water Sport"
+    "en": "Water Sport",
+    "mod": "Esporte Aquático"
   },
   "field.mud_sport": {
-    "en": "Mud Sport"
+    "en": "Mud Sport",
+    "mod": "Esporte de Lama"
   },
   "ability.popup.header": {
-    "en": "⚡ ABILITY ⚡"
+    "en": "⚡ ABILITY ⚡",
+    "mod": "⚡ HABILIDADE ⚡"
   },
   "ability.popup.activated": {
-    "en": "%s's %s!"
+    "en": "%s's %s!",
+    "mod": "%s de %s!"
   },
   "ability.popup.message": {
-    "en": "%s's %s!"
+    "en": "%s's %s!",
+    "mod": "%2$s do %1$s!"
   },
   "battle.turn_counter": {
-    "en": "Turn %d"
+    "en": "Turn %d",
+    "mod": "Turno %d"
   },
   "move.status.leech_seed": {
-    "en": "Leech Seed"
+    "en": "Leech Seed",
+    "mod": "Semente Sanguessuga"
   },
   "move.status.leech_seed.description": {
-    "en": "Drains HP each turn"
+    "en": "Drains HP each turn",
+    "mod": "Drena HP a cada turno"
   },
   "move.status.ingrain": {
-    "en": "Ingrain"
+    "en": "Ingrain",
+    "mod": "Enraizar"
   },
   "move.status.ingrain.description": {
-    "en": "Restores HP each turn, prevents switching"
+    "en": "Restores HP each turn, prevents switching",
+    "mod": "Restaura HP a cada turno, impede troca"
   },
   "move.status.aqua_ring": {
-    "en": "Aqua Ring"
+    "en": "Aqua Ring",
+    "mod": "Anel Aquático"
   },
   "move.status.aqua_ring.description": {
-    "en": "Restores HP each turn"
+    "en": "Restores HP each turn",
+    "mod": "Restaura HP a cada turno"
   },
   "move.status.substitute": {
-    "en": "Substitute"
+    "en": "Substitute",
+    "mod": "Substituto"
   },
   "move.status.substitute.description": {
-    "en": "Takes damage in place of the user"
+    "en": "Takes damage in place of the user",
+    "mod": "Recebe dano no lugar do usuário"
   },
   "move.status.soak": {
-    "en": "Soaked"
+    "en": "Soaked",
+    "mod": "Encharcado"
   },
   "move.status.soak.description": {
-    "en": "Changed to Water type"
+    "en": "Changed to Water type",
+    "mod": "Mudou para tipo Água"
   },
   "move.status.heal_block": {
-    "en": "Heal Block"
+    "en": "Heal Block",
+    "mod": "Bloqueio de Cura"
   },
   "move.status.heal_block.description": {
-    "en": "Cannot recover HP"
+    "en": "Cannot recover HP",
+    "mod": "Não pode recuperar HP"
   },
   "move.status.embargo": {
     "en": "Embargo"
   },
   "move.status.embargo.description": {
-    "en": "Cannot use held items"
+    "en": "Cannot use held items",
+    "mod": "Não pode usar itens equipados"
   },
   "move.status.safeguard": {
-    "en": "Safeguard"
+    "en": "Safeguard",
+    "mod": "Salvaguarda"
   },
   "move.status.safeguard.description": {
-    "en": "Protected from status conditions"
+    "en": "Protected from status conditions",
+    "mod": "Protegido de condições de status"
   },
   "move.status.mist": {
-    "en": "Mist"
+    "en": "Mist",
+    "mod": "Névoa"
   },
   "move.status.mist.description": {
-    "en": "Stats cannot be lowered"
+    "en": "Stats cannot be lowered",
+    "mod": "Status não podem ser reduzidos"
   },
   "move.status.lucky_chant": {
-    "en": "Lucky Chant"
+    "en": "Lucky Chant",
+    "mod": "Canto da Sorte"
   },
   "move.status.lucky_chant.description": {
-    "en": "Protected from critical hits"
+    "en": "Protected from critical hits",
+    "mod": "Protegido de golpes críticos"
   },
   "tooltip.cobblemon-battle-extras.gimmick.mega": {
-    "en": "Mega Evolve!"
+    "en": "Mega Evolve!",
+    "mod": "Mega Evolução!"
   },
   "tooltip.cobblemon-battle-extras.gimmick.tera": {
-    "en": "Terastallize!"
+    "en": "Terastallize!",
+    "mod": "Teracristalização!"
   },
   "tooltip.cobblemon-battle-extras.gimmick.dynamax": {
     "en": "Dynamax!"
   },
   "tooltip.cobblemon-battle-extras.gimmick.zmove": {
-    "en": "Z-Move!"
+    "en": "Z-Move!",
+    "mod": "Golpe Z!"
   },
   "tooltip.cobblemon-battle-extras.gimmick.ultra": {
-    "en": "Ultra Burst!"
+    "en": "Ultra Burst!",
+    "mod": "Ultrarruptura!"
   },
   "tooltip.cobblemon-battle-extras.gimmick.generic": {
-    "en": "Gimmick!"
+    "en": "Gimmick!",
+    "mod": "Mecânica!"
   },
   "tooltip.cobblemon-battle-extras.back": {
-    "en": "Go Back"
+    "en": "Go Back",
+    "mod": "Voltar"
   },
   "tooltip.cobblemon-battle-extras.battle_speed.title": {
-    "en": "Battle Speed Control"
+    "en": "Battle Speed Control",
+    "mod": "Controle de Velocidade da Batalha"
   },
   "tooltip.cobblemon-battle-extras.battle_speed.client_animation": {
-    "en": "Client Animation"
+    "en": "Client Animation",
+    "mod": "Animacao do Cliente"
   },
   "tooltip.cobblemon-battle-extras.battle_speed.server_turn_speed": {
-    "en": "Server Turn Speed"
+    "en": "Server Turn Speed",
+    "mod": "Velocidade de Turno do Servidor"
   },
   "tooltip.cobblemon-battle-extras.weakness.multiplier.x4": {
     "en": "x4:"
@@ -294,88 +1179,115 @@
     "en": "x0:"
   },
   "tooltip.cobblemon-battle-extras.classic_stat.power": {
-    "en": "Power"
+    "en": "Power",
+    "mod": "Poder"
   },
   "tooltip.cobblemon-battle-extras.classic_stat.accuracy": {
-    "en": "Accuracy"
+    "en": "Accuracy",
+    "mod": "Precisão"
   },
   "tooltip.cobblemon-battle-extras.classic_stat.priority": {
-    "en": "Priority"
+    "en": "Priority",
+    "mod": "Prioridade"
   },
   "tooltip.cobblemon-battle-extras.classic_stat.effect": {
-    "en": "Effect"
+    "en": "Effect",
+    "mod": "Efeito"
   },
   "tooltip.cobblemon-battle-extras.classic_stat.crit_chance": {
-    "en": "Crit Chance"
+    "en": "Crit Chance",
+    "mod": "Chance crítica"
   },
   "battlelog.cobblemon-battle-extras.side.player": {
-    "en": "PLAYER:"
+    "en": "PLAYER:",
+    "mod": "JOGADOR:"
   },
   "battlelog.cobblemon-battle-extras.side.opponent": {
-    "en": "OPPONENT:"
+    "en": "OPPONENT:",
+    "mod": "OPONENTE:"
   },
   "battle.stat.attack": {
-    "en": "Attack"
+    "en": "Attack",
+    "mod": "Ataque"
   },
   "battle.stat.defense": {
-    "en": "Defense"
+    "en": "Defense",
+    "mod": "Defesa"
   },
   "battle.stat.special_attack": {
-    "en": "Sp. Atk"
+    "en": "Sp. Atk",
+    "mod": "Atq. Esp."
   },
   "battle.stat.special_defense": {
-    "en": "Sp. Def"
+    "en": "Sp. Def",
+    "mod": "Def. Esp."
   },
   "battle.stat.speed": {
-    "en": "Speed"
+    "en": "Speed",
+    "mod": "Velocidade"
   },
   "battle.stat.accuracy": {
-    "en": "Accuracy"
+    "en": "Accuracy",
+    "mod": "Precisão"
   },
   "battle.stat.evasion": {
-    "en": "Evasion"
+    "en": "Evasion",
+    "mod": "Evasão"
   },
   "battle.stat.crit": {
-    "en": "Crit"
+    "en": "Crit",
+    "mod": "Crítico"
   },
   "battle.edge_tab.section.stats": {
-    "en": "Stats"
+    "en": "Stats",
+    "mod": "Estatísticas"
   },
   "battle.edge_tab.section.moves": {
-    "en": "Moves"
+    "en": "Moves",
+    "mod": "Movimentos"
   },
   "battle.edge_tab.section.abilities": {
-    "en": "Abilities"
+    "en": "Abilities",
+    "mod": "Habilidades"
   },
   "battle.edge_tab.section.held_item": {
-    "en": "Held Item"
+    "en": "Held Item",
+    "mod": "Item segurado"
   },
   "battle.edge_tab.section.weaknesses": {
-    "en": "Weaknesses"
+    "en": "Weaknesses",
+    "mod": "Fraquezas"
   },
   "battle.edge_tab.section.resistances": {
-    "en": "Resistances"
+    "en": "Resistances",
+    "mod": "Resistências"
   },
   "battle.common.unknown": {
-    "en": "Unknown"
+    "en": "Unknown",
+    "mod": "Desconhecido"
   },
   "battle.common.none": {
-    "en": "None"
+    "en": "None",
+    "mod": "Nenhum"
   },
   "battle.stat.abbr.attack": {
-    "en": "ATK"
+    "en": "ATK",
+    "mod": "ATQ"
   },
   "battle.stat.abbr.defense": {
     "en": "DEF"
   },
   "battle.stat.abbr.special_attack": {
-    "en": "SPA"
+    "en": "SPA",
+    "mod": "ATQ.ESP"
   },
   "battle.stat.abbr.special_defense": {
-    "en": "SPD"
+    "en": "SPD",
+    "mod": "DEF.ESP"
   },
   "battle.stat.abbr.speed": {
-    "en": "SPE"
+    "en": "SPE",
+    "mod": "VEL"
   },
   "battle.stat.abbr.accuracy": {
     "en": "ACC"

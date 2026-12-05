@@ -1,0 +1,26 @@
+{
+ "cobblemon_incubator": {
+  "item.cobblemon_incubator.upgrade.disabled": "Esta melhoria está desativado na configuração do servidor.",
+  "item.cobblemon_incubator.analyse_upgrade.description": "Desativa a incubação. Com o Melhoria de Filtro, envia os ovos filtrados para uma Máquina de Fusão Genética adjacente.",
+  "item.cobblemon_incubator.pc_upgrade.bound": "Melhoria de PC vinculado a %s",
+  "item.cobblemon_incubator.pc_upgrade.unbound": "Clique com o botão direito para vincular esta melhoria",
+  "message.cobblemon_incubator.pc_full": "Seu PC está cheio. O ovo pronto foi para o espaço de saída.",
+  "message.cobblemon_incubator.breeding_scanner.use_on_pasture": "Use o Scanner de Reprodução em um Bloco de Pastagem.",
+  "message.cobblemon_incubator.breeding_scanner.error": "Ocorreu um erro ao escanear essa Pastagem.",
+  "message.cobblemon_incubator.breeding_scanner.not_enough_pokemon": "Esta Pastagem precisa de pelo menos dois Pokémon.",
+  "message.cobblemon_incubator.breeding_scanner.none": "Nenhum ovo possível do Cobbreeding nesta Pastagem.",
+  "tooltip.cobblemon_incubator.breeding_scanner.ivs": "Valores Individuais (IVs): os \"genes\" de atributos herdados no Cobblemon.",
+  "tooltip.cobblemon_incubator.breeding_scanner.f_m": "Valores Pai/Mãe de cada atributo. Exemplo: PV 11/3 significa IV de PV 11 no pai e 3 na mãe.",
+  "tooltip.cobblemon_incubator.breeding_scanner.nature": "A Natureza altera o crescimento dos atributos. Sem Pedra Eterna, a Natureza do ovo é aleatória.",
+  "tooltip.cobblemon_incubator.breeding_scanner.ball": "O ovo costuma herdar a Pokébola da mãe. Pais da mesma espécie podem passar qualquer uma das duas; em pares com Ditto, vale o pai que não é Ditto.",
+  "tooltip.cobblemon_incubator.ivs": "IVs: PV %s | Atq %s | Def %s | AtE %s | DfE %s | Vel %s",
+  "gui.cobblemon_incubator.gene_fusion.fuse.tooltip": "Combina ovos em um único ovo com os melhores atributos",
+  "item.cobblemon_incubator.gene_fusion.disabled": "A Fusão Genética está desativada na configuração do servidor.",
+  "gui.cobblemon_incubator.filter.reject.tooltip": "Ação para ovos rejeitados:\nSaída = colocar no espaço de saída\nExcluir = destruir o ovo",
+  "gui.cobblemon_incubator.filter.species.tooltip": "Filtrar ovos por espécie de Pokémon.\n'Usar ovo' lê o ovo do espaço de entrada.",
+  "gui.cobblemon_incubator.filter.nature.tooltip": "Filtrar ovos por Natureza.\nAfeta o crescimento dos atributos.",
+  "gui.cobblemon_incubator.filter.iv_prev.tooltip": "Atributo de IV anterior",
+  "gui.cobblemon_incubator.filter.iv_next.tooltip": "Próximo atributo de IV",
+  "gui.cobblemon_incubator.no_upgrade": "Sem melhoria"
+ }
+}

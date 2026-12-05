@@ -1,0 +1,10 @@
+{
+  "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": "§bModMenu",
+  "midnightlib.modrinth": "Modrinth",
+  "midnightlib.curseforge": "CurseForge",
+  "midnightlib.wiki": "Wiki",
+  "midnightconfig.colorChooser.title": "Escolha uma cor",
+  "midnightconfig.action.list_index": "Editando a lista no índice %s",
+  "midnightconfig.action.color_chooser": "Abrir seletor de cores",
+  "midnightconfig.action.file_chooser": "Abrir seletor de arquivos"
+}

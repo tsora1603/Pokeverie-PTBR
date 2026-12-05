@@ -1,0 +1,183 @@
+{
+  "text.cloth-config.save_and_done": {
+    "en": "Save & Quit",
+    "mod": "Guardar e Sair"
+  },
+  "text.cloth-config.apply": {
+    "en": "Apply Changes",
+    "mod": "Aplicar alterações"
+  },
+  "text.cloth-config.quit_config": {
+    "en": "Changes Not Saved",
+    "mod": "As alterações não foram guardadas"
+  },
+  "text.cloth-config.quit_config_sure": {
+    "en": "Are you sure you want to quit editing the config? Changes will not be saved!",
+    "mod": "Tem certeza que deseja sair da edição? As alterações não serão guardadas!"
+  },
+  "text.cloth-config.cancel_discard": {
+    "en": "Discard Changes",
+    "mod": "Descartar alterações"
+  },
+  "text.cloth-config.quit_discard": {
+    "en": "Quit & Discard Changes",
+    "mod": "Sair e descartar alterações"
+  },
+  "text.cloth-config.multi_error": {
+    "en": "Multiple Issues!",
+    "mod": "Múltiplos problemas!"
+  },
+  "text.cloth-config.not_editable": {
+    "en": "Not Editable!",
+    "mod": "Não editável!"
+  },
+  "text.cloth-config.error.not_valid_number_int": {
+    "en": "Not a valid number! (Integer)",
+    "mod": "Não é um número válido! (Inteiro)"
+  },
+  "text.cloth-config.error.not_valid_number_long": {
+    "en": "Not a valid number! (Long)",
+    "mod": "Não é um número válido! (Longo)"
+  },
+  "text.cloth-config.error.not_valid_number_float": {
+    "en": "Not a valid number! (Float)",
+    "mod": "Não é um número válido! (Flutuante)"
+  },
+  "text.cloth-config.error.not_valid_number_double": {
+    "en": "Not a valid number! (Double)",
+    "mod": "Não é um número válido! (Double)"
+  },
+  "text.cloth-config.error.too_large": {
+    "en": "Too Large! (Maximum: %d)",
+    "mod": "Muito Grande! (Máximo: %d)"
+  },
+  "text.cloth-config.error.too_small": {
+    "en": "Too Small! (Minimum: %d)",
+    "mod": "Muito pequeno! (Mínimo: %d)"
+  },
+  "text.cloth-config.error.color.no_alpha_allowed": {
+    "en": "No Alpha Allowed!",
+    "mod": "Transparência não permitida!"
+  },
+  "text.cloth-config.error.color.invalid_alpha": {
+    "en": "Not a valid value! (Alpha)",
+    "mod": "Não é um valor válido! (Alfa)"
+  },
+  "text.cloth-config.error.color.invalid_red": {
+    "en": "Not a valid value! (Red)",
+    "mod": "Não é um valor válido! (Vermelho)"
+  },
+  "text.cloth-config.error.color.invalid_green": {
+    "en": "Not a valid value! (Green)",
+    "mod": "Não é um valor válido! (Verde)"
+  },
+  "text.cloth-config.error.color.invalid_blue": {
+    "en": "Not a valid value! (Blue)",
+    "mod": "Não é um valor válido! (Azul)"
+  },
+  "text.cloth-config.error.color.invalid_color": {
+    "en": "Not a valid color!",
+    "mod": "Não é uma cor válida!"
+  },
+  "text.cloth-config.error.color.no_hash": {
+    "en": "Not a valid color! (Missing #)",
+    "mod": "Não é uma cor válida! (Falta #)"
+  },
+  "text.cloth-config.list.add": {
+    "en": "Insert New",
+    "mod": "Inserir novo"
+  },
+  "text.cloth-config.list.remove": {
+    "en": "Delete Selected",
+    "mod": "Apagar seleção"
+  },
+  "text.cloth-config.error_cannot_save": {
+    "en": "Error!",
+    "mod": "Erro!"
+  },
+  "text.cloth-config.reset_value": {
+    "en": "Reset",
+    "mod": "Repor"
+  },
+  "text.cloth.reset_value": {
+    "en": "Reset",
+    "mod": "Repor"
+  },
+  "text.cloth-config.restart_required": {
+    "en": "Restart Required",
+    "mod": "É necessário reiniciar"
+  },
+  "text.cloth-config.restart_required_sub": {
+    "en": "One of your modified settings requires Minecraft to be restarted. Do you want to proceed?",
+    "mod": "Uma das configurações modificadas requer que o Minecraft seja reiniciado. Deseja continuar?"
+  },
+  "text.cloth-config.exit_minecraft": {
+    "en": "Exit Minecraft",
+    "mod": "Sair do Minecraft"
+  },
+  "text.cloth-config.ignore_restart": {
+    "en": "Ignore Restart",
+    "mod": "Ignorar Reinício"
+  },
+  "text.cloth-config.boolean.value.true": {
+    "en": "§aYes",
+    "mod": "§aSim"
+  },
+  "text.cloth-config.boolean.value.false": {
+    "en": "§cNo",
+    "mod": "§cNão"
+  },
+  "text.cloth-config.dropdown.value.unknown": {
+    "en": "§cNo suggestions",
+    "mod": "§cSem sugestões"
+  },
+  "text.cloth-config.disabled_tooltip": {
+    "en": "Disabled (requirements not met)"
+  },
+  "modifier.cloth-config.alt": {
+    "en": "Alt + %s"
+  },
+  "modifier.cloth-config.ctrl": {
+    "en": "Ctrl + %s"
+  },
+  "modifier.cloth-config.shift": {
+    "en": "Shift + %s"
+  },
+  "category.cloth-config.scrolling": {
+    "en": "Scrolling",
+    "mod": "Deslocamento"
+  },
+  "category.cloth-config.testing": {
+    "en": "Config Demo",
+    "mod": "Configuração de demonstração"
+  },
+  "option.cloth-config.scrollDuration": {
+    "en": "Scroll Duration",
+    "mod": "Duração do deslocamento"
+  },
+  "option.cloth-config.scrollStep": {
+    "en": "Scroll Step",
+    "mod": "Passos do deslocamento"
+  },
+  "option.cloth-config.bounceBackMultiplier": {
+    "en": "Bounce Multiplier",
+    "mod": "Multiplicador de Ressalto"
+  },
+  "option.cloth-config.setDefaultSmoothScroll": {
+    "en": "Set Default Smooth Scroll",
+    "mod": "Definir Deslocação Suave Padrão"
+  },
+  "option.cloth-config.disableSmoothScroll": {
+    "en": "Disable Smooth Scroll",
+    "mod": "Desativar Deslocação Suave"
+  },
+  "text.cloth-config.testing.1": {
+    "en": "You are a mod developer and you want to use %1$s? Go on the %2$s to get started. You can also %3$s."
+  },
+  "text.cloth-config.testing.2": {
+    "en": "Cloth Config Wiki"
+  },
+  "text.cloth-config.testing.3": {
+    "en": "click here to open the Minecraft options file for no specific reason"
+  }
+}

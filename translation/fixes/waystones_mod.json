@@ -1,0 +1,11 @@
+{
+ "waystones": {
+  "block.waystones.deepslate_waystone": "Obelisco de Ardósia",
+  "item.waystones.deepslate_shard": "Fragmento de Ardósia",
+  "block.waystones.lime_sharestone": "Pedra de Compartilhamento Verde-Limão",
+  "block.waystones.lime_portstone": "Pedra de Portal Verde-Limão",
+  "container.waystones.lime_portstone": "Pedra de Portal Verde-Limão",
+  "gui.waystones.waystone_settings.visibility.lime_sharestone": "Visível para Pedras de Compartilhamento Verde-Limão",
+  "tooltip.waystones.lime_sharestone": "Teletransportar para qualquer outra Pedra de Compartilhamento Verde-Limão"
+ }
+}

@@ -1,0 +1,299 @@
+{
+  "gui.xaero_armour_status_settings": {
+    "en": "Armor Status Settings",
+    "mod": "Configurações do HUD da armadura"
+  },
+  "gui.xaero_armour_status": {
+    "en": "Armor Status",
+    "mod": "HUD da armadura"
+  },
+  "gui.xaero_notifications": {
+    "en": "Notifications",
+    "mod": "Notificações"
+  },
+  "gui.xaero_miscellaneous": {
+    "en": "Miscellaneous",
+    "mod": "Diversas"
+  },
+  "gui.xaero_miscellaneous_settings": {
+    "en": "Miscellaneous Settings",
+    "mod": "Diversas"
+  },
+  "gui.xaero_notification_settings": {
+    "en": "Notification Settings",
+    "mod": "Configurações de notificações"
+  },
+  "gui.xaero_better_pvp_settings": {
+    "en": "Better PvP Settings",
+    "mod": "Configurações do Better PvP Mod"
+  },
+  "gui.xaero_box_potion_effects": {
+    "en": "An interface displaying currently active potion effects.",
+    "mod": "O módulo exibe os efeitos de poções."
+  },
+  "gui.xaero_box_armour_status": {
+    "en": "An interface displaying info about your currently worn armor and item held at the time.",
+    "mod": "O módulo exibe informações sobre a armadura e o item segurado."
+  },
+  "gui.xaero_box_sprint": {
+    "en": "Sprint by holding one single (configurable) key binding.",
+    "mod": "Corra - Better Sprint - ao pressionar uma tecla predefinida, configurável."
+  },
+  "gui.xaero_box_sneak": {
+    "en": "Allows you to toggle your sneak ON/OFF and stay sneaking without having to hold anything.",
+    "mod": "Permite que o/a jogador(a) agache-se - ToggleSneak - e permaneça agachado(a) ao pressionar uma tecla predefinida."
+  },
+  "gui.xaero_box_notifications": {
+    "en": "On-screen notifications for various things, such as low health value, low hunger value, low oxygen value, danger of explosion, and being shot by (an) arrow(s).",
+    "mod": "Receber notificações ao atingir níveis críticos de fome, saúde etc."
+  },
+  "gui.xaero_box_xp": {
+    "en": "Gained or lost experience indicator flying across your screen.",
+    "mod": "Saiba a quantidade de XP obtida ou perdida ao longo do jogo em sua tela."
+  },
+  "gui.xaero_box_quick_use": {
+    "en": "Action-bar-like system of key bindings that lets you automatically use a specified item from your hotbar without having to switch away from your currently held item. Holding the key binding lets you keep using the item like if you were holding the right mouse button. For example: placing torches, TNT, throwing potions, eating food, drinking.",
+    "mod": "Um sistema de teclas de atalho que permite o uso automático de itens na sua barra rápida sem alternar o item segurado no momento. Por exemplo: pôr tochas, dinamites, arremessar poções, comer."
+  },
+  "gui.xaero_box_minimap": {
+    "en": "A minimap displaying your nearest surroundings and entities.",
+    "mod": "O minimapa exibe uma imagem topográfica em tempo real de sua posição, arredores e entidades próximas."
+  },
+  "gui.xaero_preset_fancy": {
+    "en": "Fancy",
+    "mod": "Elegante"
+  },
+  "gui.xaero_preset_classic": {
+    "en": "Classic",
+    "mod": "Clássica"
+  },
+  "gui.xaero_preset_social": {
+    "en": "Social"
+  },
+  "gui.xaero_potion_status": {
+    "en": "Potion Status",
+    "mod": "Efeitos de poções"
+  },
+  "gui.xaero_archery_status": {
+    "en": "Display Left Arrows",
+    "mod": "Exibir flechas rest."
+  },
+  "gui.xaero_sprint": {
+    "en": "Better Sprint"
+  },
+  "gui.xaero_sneak": {
+    "en": "Toggle Sneak",
+    "mod": "ToggleSneak"
+  },
+  "gui.xaero_enchants_color": {
+    "en": "Enchant Color",
+    "mod": "Cores de encant."
+  },
+  "gui.xaero_durability": {
+    "en": "Durability In",
+    "mod": "Duração"
+  },
+  "gui.xaero_hunger_setting": {
+    "en": "Hunger Notifications",
+    "mod": "Notifi. de fome"
+  },
+  "gui.xaero_hp_setting": {
+    "en": "Health Notifications",
+    "mod": "Notifi. de saúde"
+  },
+  "gui.xaero_explosion_setting": {
+    "en": "Explosion Notifications",
+    "mod": "Notifi. de explosões"
+  },
+  "gui.xaero_being_shot_setting": {
+    "en": "\"Being Shot\" Notifications",
+    "mod": "Notifi. ao ser ferido"
+  },
+  "gui.xaero_xp_setting": {
+    "en": "XP Drops",
+    "mod": "Quantidade de XP"
+  },
+  "gui.xaero_custom_settings": {
+    "en": "Custom Settings",
+    "mod": "Personalizar config."
+  },
+  "gui.xaero_quick_use": {
+    "en": "Quick Item Use",
+    "mod": "Acesso rápido de item"
+  },
+  "gui.xaero_show_enchants": {
+    "en": "Display Enchants",
+    "mod": "Exibir encant."
+  },
+  "gui.xaero_percent": {
+    "en": "Percents",
+    "mod": "Porcentagem"
+  },
+  "gui.xaero_numeral": {
+    "en": "Numbers",
+    "mod": "Números"
+  },
+  "gui.xaero_both": {
+    "en": "Both",
+    "mod": "Ambos"
+  },
+  "gui.xaero_quick_eat": {
+    "en": "Quick Eat"
+  },
+  "gui.xaero_toggle_sneak": {
+    "en": "Toggle Sneak",
+    "mod": "ToggleSneak"
+  },
+  "gui.xaero_quick_use_1": {
+    "en": "Quick Use 1",
+    "mod": "Acesso rápido 1"
+  },
+  "gui.xaero_quick_use_2": {
+    "en": "Quick Use 2",
+    "mod": "Acesso rápido 2"
+  },
+  "gui.xaero_quick_use_3": {
+    "en": "Quick Use 3",
+    "mod": "Acesso rápido 3"
+  },
+  "gui.xaero_quick_use_4": {
+    "en": "Quick Use 4",
+    "mod": "Acesso rápido 4"
+  },
+  "gui.xaero_quick_use_5": {
+    "en": "Quick Use 5",
+    "mod": "Acesso rápido 5"
+  },
+  "gui.xaero_quick_use_6": {
+    "en": "Quick Use 6",
+    "mod": "Acesso rápido 6"
+  },
+  "gui.xaero_quick_use_7": {
+    "en": "Quick Use 7",
+    "mod": "Acesso rápido 7"
+  },
+  "gui.xaero_quick_use_8": {
+    "en": "Quick Use 8",
+    "mod": "Acesso rápido 8"
+  },
+  "gui.xaero_quick_use_9": {
+    "en": "Quick Use 9",
+    "mod": "Acesso rápido 9"
+  },
+  "gui.xaero_restores": {
+    "en": "Restores",
+    "mod": "Restaura"
+  },
+  "gui.xaero_hunger_low": {
+    "en": "Low Hunger Value",
+    "mod": "Nível de fome"
+  },
+  "gui.xaero_hp_low": {
+    "en": "Low Health Value",
+    "mod": "Nível de saúde"
+  },
+  "gui.xaero_potion_status_settings": {
+    "en": "Potion Status Settings",
+    "mod": "Configurações de efeitos de poções"
+  },
+  "gui.xaero_potion_names": {
+    "en": "Potion Effect Names",
+    "mod": "Tít. de efe. de poções"
+  },
+  "gui.xaero_air_setting": {
+    "en": "Oxygen Notifications",
+    "mod": "Notifi. de respiração"
+  },
+  "gui.xaero_air_low": {
+    "en": "Low Oxygen Value",
+    "mod": "Lim. de respiração"
+  },
+  "gui.xaero_entity_info": {
+    "en": "Entity Info",
+    "mod": "Info. de entidades"
+  },
+  "gui.xaero_box_entity_info": {
+    "en": "An interface displaying information about the living entity that you are pointing at, including players.",
+    "mod": "O módulo exibe informações sobre a entidade, incluindo jogadores, na sua mira."
+  },
+  "gui.xaero_entity_info_settings": {
+    "en": "Entity Info Settings",
+    "mod": "Configurações de informações de entidades"
+  },
+  "gui.xaero_entity_info_stay": {
+    "en": "Continue Displaying For",
+    "mod": "Info. de entidades"
+  },
+  "gui.xaero_entity_info_distance": {
+    "en": "Reach Distance",
+    "mod": "Distância de alcance"
+  },
+  "gui.xaero_entity_info_max_hearts": {
+    "en": "Max Heart Number",
+    "mod": "Máx. de corações"
+  },
+  "gui.xaero_entity_info_numbers": {
+    "en": "Health in Numbers",
+    "mod": "Saúde em números"
+  },
+  "gui.xaero_show_full_amount": {
+    "en": "Full Held Item Quantity",
+    "mod": "Item segurado"
+  },
+  "gui.xaero_show_entity_model": {
+    "en": "Display Entity Model",
+    "mod": "Modelo de entidades"
+  },
+  "gui.xaero_entity_info_armour_numbers": {
+    "en": "Armor in Numbers",
+    "mod": "Armadura em números"
+  },
+  "gui.xaero_entity_info_armour": {
+    "en": "Display Armor Info",
+    "mod": "Valores da armadura"
+  },
+  "gui.xaero_entity_info_potion_effects": {
+    "en": "Potion Effects (SP Only)",
+    "mod": "Efeitos de poções (SP)"
+  },
+  "gui.xaero_entity_info_potion_effects_scale": {
+    "en": "Potion Effect Scale",
+    "mod": "Esc. de efeitos de poções"
+  },
+  "gui.xaero_item_tooltip": {
+    "en": "Item Tooltip"
+  },
+  "gui.xaero_entity_tooltip_settings": {
+    "en": "Item Tooltip Settings"
+  },
+  "gui.xaero_item_tooltip_min_lines": {
+    "en": "Minimum Lines"
+  },
+  "gui.xaero_item_tooltip_time": {
+    "en": "Display For"
+  },
+  "gui.xaero_potion_effects_blink": {
+    "en": "Blink When Runs Out"
+  },
+  "gui.xaero_armour_main_hand": {
+    "en": "Main Hand Item"
+  },
+  "gui.xaero_armour_off_hand": {
+    "en": "Off-Hand Item"
+  },
+  "gui.xaero_no_durability": {
+    "en": "None"
+  },
+  "gui.xaero_held_centered_position": {
+    "en": "Held Items When Centered"
+  },
+  "gui.xaero_held_centered_position_screen_edges": {
+    "en": "Edges"
+  },
+  "gui.xaero_held_centered_position_hotbar": {
+    "en": "Hotbar"
+  },
+  "gui.xaero_better_pvp_server_profiles": {
+    "en": "Better PVP Server Settings"
+  }
+}

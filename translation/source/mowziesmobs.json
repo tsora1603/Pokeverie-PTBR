@@ -1,0 +1,1037 @@
+{
+  "itemGroup.mowziesmobs.creativeTab": {
+    "en": "Mowzie's Mobs"
+  },
+  "entity.mowziesmobs.foliaath": {
+    "en": "Foliaath"
+  },
+  "entity.mowziesmobs.ferrous_wroughtnaut": {
+    "en": "Ferrous Wroughtnaut"
+  },
+  "entity.mowziesmobs.baby_foliaath": {
+    "en": "Baby Foliaath"
+  },
+  "entity.mowziesmobs.umvuthana_follower_raptor": {
+    "en": "Umvuthana"
+  },
+  "entity.mowziesmobs.umvuthana_follower_player": {
+    "en": "Umvuthana"
+  },
+  "entity.mowziesmobs.umvuthana_raptor": {
+    "en": "Umvuthana Raptor"
+  },
+  "entity.mowziesmobs.umvuthana": {
+    "en": "Umvuthana"
+  },
+  "entity.mowziesmobs.umvuthana_crane": {
+    "en": "Umvuthana Crane"
+  },
+  "entity.mowziesmobs.umvuthana_crane_player": {
+    "en": "Umvuthana Crane"
+  },
+  "entity.mowziesmobs.umvuthi": {
+    "en": "Umvuthi, the Sunbird"
+  },
+  "entity.mowziesmobs.frostmaw": {
+    "en": "Frostmaw"
+  },
+  "entity.mowziesmobs.grottol": {
+    "en": "Grottol"
+  },
+  "entity.mowziesmobs.lantern": {
+    "en": "Lantern"
+  },
+  "entity.mowziesmobs.naga": {
+    "en": "Naga"
+  },
+  "entity.mowziesmobs.sculptor": {
+    "en": "Tongbi, the Sculptor"
+  },
+  "entity.mowziesmobs.boulder": {
+    "en": "Boulder"
+  },
+  "entity.mowziesmobs.bluff": {
+    "en": "Bluff"
+  },
+  "entity.mowziesmobs.elokosa_follower_howler": {
+    "en": "Elokosa"
+  },
+  "entity.mowziesmobs.elokosa_howler": {
+    "en": "Elokosa Howler"
+  },
+  "item.mowziesmobs.foliaath_seed": {
+    "en": "Foliaath Seed"
+  },
+  "item.mowziesmobs.mob_remover": {
+    "en": "Mob Remover"
+  },
+  "item.mowziesmobs.wrought_axe": {
+    "en": "Axe of a Thousand Metals"
+  },
+  "item.mowziesmobs.wrought_helmet": {
+    "en": "Wrought Helm"
+  },
+  "item.mowziesmobs.umvuthana_mask_fury": {
+    "en": "Mask of Fury"
+  },
+  "item.mowziesmobs.umvuthana_mask_fear": {
+    "en": "Mask of Fear"
+  },
+  "item.mowziesmobs.umvuthana_mask_rage": {
+    "en": "Mask of Rage"
+  },
+  "item.mowziesmobs.umvuthana_mask_bliss": {
+    "en": "Mask of Bliss"
+  },
+  "item.mowziesmobs.umvuthana_mask_misery": {
+    "en": "Mask of Misery"
+  },
+  "item.mowziesmobs.umvuthana_mask_faith": {
+    "en": "Mask of Faith"
+  },
+  "item.mowziesmobs.sol_visage": {
+    "en": "Sol Visage"
+  },
+  "item.mowziesmobs.dart": {
+    "en": "Dart"
+  },
+  "item.mowziesmobs.spear": {
+    "en": "Spear"
+  },
+  "item.mowziesmobs.blowgun": {
+    "en": "Blowgun"
+  },
+  "item.mowziesmobs.grant_suns_blessing": {
+    "en": "Receive Sun's Blessing"
+  },
+  "item.mowziesmobs.test_structure": {
+    "en": "Test Structures"
+  },
+  "item.mowziesmobs.ice_crystal": {
+    "en": "Ice Crystal"
+  },
+  "item.mowziesmobs.earthrend_gauntlet": {
+    "en": "Earthrend Gauntlet"
+  },
+  "item.mowziesmobs.blowgun.text.0": {
+    "en": "Charges quickly"
+  },
+  "item.mowziesmobs.blowgun.text.1": {
+    "en": "Short range"
+  },
+  "item.mowziesmobs.blowgun.text.2": {
+    "en": "Only shoot darts"
+  },
+  "item.mowziesmobs.wrought_axe.text.0": {
+    "en": "Never breaks"
+  },
+  "item.mowziesmobs.wrought_axe.text.1": {
+    "en": "Right-click to attack in an large arc"
+  },
+  "item.mowziesmobs.wrought_axe.text.2": {
+    "en": "Shift-right-click to slam the ground and create a shockwave"
+  },
+  "item.mowziesmobs.sol_visage.text.0": {
+    "en": "Never breaks"
+  },
+  "item.mowziesmobs.sol_visage.text.1": {
+    "en": "Equip, then right-click while holding another mask to summon minions"
+  },
+  "item.mowziesmobs.sol_visage.text.2": {
+    "en": "Right-click a minion to return it to its mask"
+  },
+  "item.mowziesmobs.umvuthana_mask_fear.text.0": {
+    "en": "Grants swiftness"
+  },
+  "item.mowziesmobs.umvuthana_mask_fear.text.1": {
+    "en": "I wonder if...?"
+  },
+  "item.mowziesmobs.umvuthana_mask_rage.text.0": {
+    "en": "Grants haste"
+  },
+  "item.mowziesmobs.umvuthana_mask_rage.text.1": {
+    "en": "I wonder if...?"
+  },
+  "item.mowziesmobs.umvuthana_mask_misery.text.0": {
+    "en": "Grants resistance"
+  },
+  "item.mowziesmobs.umvuthana_mask_misery.text.1": {
+    "en": "I wonder if...?"
+  },
+  "item.mowziesmobs.umvuthana_mask_bliss.text.0": {
+    "en": "Grants jump boost"
+  },
+  "item.mowziesmobs.umvuthana_mask_bliss.text.1": {
+    "en": "I wonder if...?"
+  },
+  "item.mowziesmobs.umvuthana_mask_fury.text.0": {
+    "en": "Grants strength"
+  },
+  "item.mowziesmobs.umvuthana_mask_fury.text.1": {
+    "en": "I wonder if...?"
+  },
+  "item.mowziesmobs.umvuthana_mask_faith.text.0": {
+    "en": "Grants health boost"
+  },
+  "item.mowziesmobs.umvuthana_mask_faith.text.1": {
+    "en": "I wonder if...?"
+  },
+  "item.mowziesmobs.dart.text.0": {
+    "en": "Can only be used with blowgun"
+  },
+  "item.mowziesmobs.dart.text.1": {
+    "en": "Poisons targets"
+  },
+  "item.mowziesmobs.foliaath_seed.text.0": {
+    "en": "Plant in grass"
+  },
+  "item.mowziesmobs.foliaath_seed.text.1": {
+    "en": "Every half-day, the baby foliaath will get hungry"
+  },
+  "item.mowziesmobs.foliaath_seed.text.2": {
+    "en": "Toss it any meat to feed it"
+  },
+  "item.mowziesmobs.foliaath_seed.text.3": {
+    "en": "After 2 days, the foliaath will be fully grown"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.0": {
+    "en": "Grants Sun's Blessing for"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.1": {
+    "en": "minutes"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.2": {
+    "en": "Countdown only begins once you use an ability\n"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.3": {
+    "en": "§lSunstrike§r§7\nWith empty hand, right-click the ground to call a strike from the sky\n"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.4": {
+    "en": "§lSolar Flare§r§7\nWith empty hand, sneak-left-click to knock opponents away\n"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.5": {
+    "en": "§lSolar Beam§r§7\nWith empty hand, sneak-right-click to fire a beam in the direction you are looking (costs"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.6": {
+    "en": "minutes)\n"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.7": {
+    "en": "§lSupernova§r§7\nWith empty hand, sneak, then left and right click at the same time to create a massive explosion around you (costs"
+  },
+  "item.mowziesmobs.grant_suns_blessing.text.8": {
+    "en": " entire blessing"
+  },
+  "item.mowziesmobs.earthrend_gauntlet.text.0": {
+    "en": "§lBoulder Lift§r§7\nRight-click earthen ground to lift a boulder\nPunch boulder to fire it as projectile\nCharge right-click to lift bigger boulders\n"
+  },
+  "item.mowziesmobs.earthrend_gauntlet.text.1": {
+    "en": "§lTunnel§r§7\nRight-click the air to start tunneling through the ground\nHold right-click and look in the direction you'd like to dig\nRelease right-click to surface and stop tunneling\n"
+  },
+  "item.mowziesmobs.earthrend_gauntlet.text.2": {
+    "en": "§lPillar Rise§r§7\nHold both Sneak and Jump to rise upward on a pillar of earth\nThe pillar's width increases if it grows through geomancy boulders"
+  },
+  "item.mowziesmobs.earthrend_gauntlet.text.3": {
+    "en": "Recharges while in inventory"
+  },
+  "item.mowziesmobs.mob_remover.text.0": {
+    "en": "Left-click to remove a Mowzie's Mobs mob"
+  },
+  "item.mowziesmobs.wrought_helmet.text.0": {
+    "en": "Never breaks"
+  },
+  "item.mowziesmobs.spear.text.0": {
+    "en": "Extends attack range by 1.5 blocks"
+  },
+  "item.mowziesmobs.spear.text.1": {
+    "en": "1/3 chance to instantly kill animals with less than 30 health"
+  },
+  "item.mowziesmobs.ice_crystal.text.0": {
+    "en": "Hold right-click to channel an icy whirlwind"
+  },
+  "item.mowziesmobs.ice_crystal.text.1": {
+    "en": "Recharges while in inventory"
+  },
+  "item.mowziesmobs.captured_grottol": {
+    "en": "Captured Grottol"
+  },
+  "item.mowziesmobs.glowing_jelly": {
+    "en": "Luminous Jelly"
+  },
+  "item.mowziesmobs.glowing_jelly.text.0": {
+    "en": "Eat to briefly gain night vision"
+  },
+  "item.mowziesmobs.naga_fang": {
+    "en": "Naga Fang"
+  },
+  "item.mowziesmobs.naga_fang.text.0": {
+    "en": "Used to brew Potion of Poison Resistance, craft a Naga Fang Dagger, or craft darts"
+  },
+  "item.mowziesmobs.naga_fang_dagger": {
+    "en": "Naga Fang Dagger"
+  },
+  "item.mowziesmobs.naga_fang_dagger.text.0": {
+    "en": "Poisons targets"
+  },
+  "item.mowziesmobs.naga_fang_dagger.text.1": {
+    "en": "Deals double damage from behind"
+  },
+  "item.mowziesmobs.sculptor_staff": {
+    "en": "Geomancer Staff"
+  },
+  "item.mowziesmobs.sculptor_staff.text.0": {
+    "en": "Spawns three small rocks that fire as projectiles after a delay"
+  },
+  "item.mowziesmobs.sculptor_staff.text.1": {
+    "en": "Look in the direction you want the rocks to fire, then right-click"
+  },
+  "item.mowziesmobs.sand_rake": {
+    "en": "Sand Rake"
+  },
+  "item.mowziesmobs.sand_rake.text.0": {
+    "en": "Use on sand to create raked patterns\nRepair with wood planks"
+  },
+  "item.mowziesmobs.geomancer_beads": {
+    "en": "Geomancer Beads"
+  },
+  "item.mowziesmobs.geomancer_beads.text.0": {
+    "en": "+3 attack when punching (including attacks with the Earthrend Gauntlet)"
+  },
+  "item.mowziesmobs.geomancer_robe": {
+    "en": "Geomancer Robe"
+  },
+  "item.mowziesmobs.geomancer_robe.text.0": {
+    "en": "Chance to spawn a geomancy boulder nearby when you deal or take damage"
+  },
+  "item.mowziesmobs.geomancer_belt": {
+    "en": "Geomancer Belt"
+  },
+  "item.mowziesmobs.geomancer_belt.text.0": {
+    "en": "+4 armor and +1 knockback resist while you are inflicted with Slowness"
+  },
+  "item.mowziesmobs.geomancer_sandals": {
+    "en": "Geomancer Sandals"
+  },
+  "item.mowziesmobs.geomancer_sandals.text.0": {
+    "en": "Gain increased movement speed for 3 seconds after falling more than 4 blocks"
+  },
+  "item.mowziesmobs.bluff_rod": {
+    "en": "Bluff Rod"
+  },
+  "item.mowziesmobs.bluff_rod.text.0": {
+    "en": "Use to repair Geomancy items, or give to the Sculptor to begin his challenge"
+  },
+  "item.mowziesmobs.elokosa_paw_full": {
+    "en": "Paw of the Full Moon"
+  },
+  "item.mowziesmobs.elokosa_paw_full.text.0": {
+    "en": "Use to inflict Weakness on nearby mobs"
+  },
+  "item.mowziesmobs.elokosa_paw_gibbous": {
+    "en": "Paw of the Gibbous Moon"
+  },
+  "item.mowziesmobs.elokosa_paw_gibbous.text.0": {
+    "en": "Use to inflict Slowness on nearby mobs"
+  },
+  "item.mowziesmobs.elokosa_paw_half": {
+    "en": "Paw of the Half Moon"
+  },
+  "item.mowziesmobs.elokosa_paw_half.text.0": {
+    "en": "Use to inflict Mining Fatigue on nearby mobs"
+  },
+  "item.mowziesmobs.elokosa_paw_crescent": {
+    "en": "Paw of the Crescent Moon"
+  },
+  "item.mowziesmobs.elokosa_paw_crescent.text.0": {
+    "en": "Use to inflict Fragility on nearby mobs"
+  },
+  "item.mowziesmobs.elokosa_paw_crescent.text.1": {
+    "en": "Fragility increases damage received from attacks"
+  },
+  "item.mowziesmobs.elokosa_paw_new": {
+    "en": "Paw of the New Moon"
+  },
+  "item.mowziesmobs.elokosa_paw_new.text.0": {
+    "en": "Use to inflict Eclipse on nearby mobs"
+  },
+  "item.mowziesmobs.elokosa_paw_new.text.1": {
+    "en": "Eclipse clears and prevents all status effects"
+  },
+  "item.mowziesmobs.elokosa_paw_new.text.2": {
+    "en": "Eclipsed status effects are restored when Eclipse ends"
+  },
+  "item.mowziesmobs.music_disc_petiole": {
+    "en": "Music Disc"
+  },
+  "jukebox_song.mowziesmobs.14": {
+    "en": "LudoCrypt - Petiole"
+  },
+  "item.mowziesmobs.foliaath_spawn_egg": {
+    "en": "Foliaath Spawn Egg"
+  },
+  "item.mowziesmobs.wroughtnaut_spawn_egg": {
+    "en": "Ferrous Wroughtnaut Spawn Egg"
+  },
+  "item.mowziesmobs.umvuthana_spawn_egg": {
+    "en": "Umvuthana Spawn Egg"
+  },
+  "item.mowziesmobs.umvuthana_raptor_spawn_egg": {
+    "en": "Umvuthana Raptor Spawn Egg"
+  },
+  "item.mowziesmobs.umvuthana_crane_spawn_egg": {
+    "en": "Umvuthana Crane Spawn Egg"
+  },
+  "item.mowziesmobs.umvuthi_spawn_egg": {
+    "en": "Umvuthi, the Sunbird Spawn Egg"
+  },
+  "item.mowziesmobs.frostmaw_spawn_egg": {
+    "en": "Frostmaw Spawn Egg"
+  },
+  "item.mowziesmobs.grottol_spawn_egg": {
+    "en": "Grottol Spawn Egg"
+  },
+  "item.mowziesmobs.lantern_spawn_egg": {
+    "en": "Lantern Spawn Egg"
+  },
+  "item.mowziesmobs.naga_spawn_egg": {
+    "en": "Naga Spawn Egg"
+  },
+  "item.mowziesmobs.sculptor_spawn_egg": {
+    "en": "Tongbi, the Sculptor Spawn Egg"
+  },
+  "item.mowziesmobs.bluff_spawn_egg": {
+    "en": "Bluff Spawn Egg"
+  },
+  "item.mowziesmobs.elokosa_spawn_egg": {
+    "en": "Elokosa Spawn Egg"
+  },
+  "item.mowziesmobs.elokosa_howler_spawn_egg": {
+    "en": "Elokosa Howler Spawn Egg"
+  },
+  "block.mowziesmobs.painted_acacia": {
+    "en": "Painted Acacia Wood"
+  },
+  "block.mowziesmobs.painted_acacia_slab": {
+    "en": "Painted Acacia Wood Slab"
+  },
+  "block.mowziesmobs.thatch_block": {
+    "en": "Thatch"
+  },
+  "block.mowziesmobs.grottol": {
+    "en": "Grottol"
+  },
+  "block.mowziesmobs.clawed_log": {
+    "en": "Clawed Log"
+  },
+  "block.mowziesmobs.gong": {
+    "en": "Gong"
+  },
+  "block.mowziesmobs.raked_sand": {
+    "en": "Raked Sand"
+  },
+  "block.mowziesmobs.red_raked_sand": {
+    "en": "Red Raked Sand"
+  },
+  "effect.mowziesmobs.suns_blessing": {
+    "en": "Sun's Blessing"
+  },
+  "effect.mowziesmobs.suns_blessing.description": {
+    "en": "Allows you to command the power of the sun."
+  },
+  "effect.mowziesmobs.geomancy": {
+    "en": "Geomancy"
+  },
+  "effect.mowziesmobs.geomancy.description": {
+    "en": "Allows you to command the power of the earth."
+  },
+  "effect.mowziesmobs.frozen": {
+    "en": "Frozen"
+  },
+  "effect.mowziesmobs.frozen.description": {
+    "en": "Prevents all actions for a short duration. Fire damage will remove the effect early."
+  },
+  "effect.mowziesmobs.sunblock": {
+    "en": "Sunblock"
+  },
+  "effect.mowziesmobs.sunblock.description": {
+    "en": "A small boost to regeneration and damage resistance."
+  },
+  "effect.mowziesmobs.poison_resist": {
+    "en": "Poison Resistance"
+  },
+  "effect.mowziesmobs.poison_resist.description": {
+    "en": "Prevents the Poison status effect."
+  },
+  "effect.mowziesmobs.eclipsed": {
+    "en": "Eclipse"
+  },
+  "effect.mowziesmobs.eclipsed.description": {
+    "en": "Prevents all other status effects while active."
+  },
+  "effect.mowziesmobs.fragility": {
+    "en": "Fragility"
+  },
+  "effect.mowziesmobs.fragility.description": {
+    "en": "Increases damage taken."
+  },
+  "item.minecraft.potion.effect.poison_resist": {
+    "en": "Potion of Poison Resistance"
+  },
+  "item.minecraft.splash_potion.effect.poison_resist": {
+    "en": "Splash Potion of Poison Resistance"
+  },
+  "item.minecraft.lingering_potion.effect.poison_resist": {
+    "en": "Lingering Potion of Poison Resistance"
+  },
+  "item.minecraft.tipped_arrow.effect.poison_resist": {
+    "en": "Arrow of Poison Resistance"
+  },
+  "item.minecraft.potion.effect.long_poison_resist": {
+    "en": "Potion of Poison Resistance"
+  },
+  "item.minecraft.splash_potion.effect.long_poison_resist": {
+    "en": "Splash Potion of Poison Resistance"
+  },
+  "item.minecraft.lingering_potion.effect.long_poison_resist": {
+    "en": "Lingering Potion of Poison Resistance"
+  },
+  "item.minecraft.tipped_arrow.effect.long_poison_resist": {
+    "en": "Arrow of Poison Resistance"
+  },
+  "entity.mowziesmobs.umvuthana.trade": {
+    "en": "Umvuthana"
+  },
+  "entity.mowziesmobs.umvuthi.trade": {
+    "en": "Umvuthi, the Sunbird"
+  },
+  "entity.mowziesmobs.umvuthi.trade.button.text": {
+    "en": "Trade"
+  },
+  "entity.mowziesmobs.umvuthi.trade.button.hover": {
+    "en": "Return later to replenish for free"
+  },
+  "entity.mowziesmobs.umvuthi.replenish.button.text": {
+    "en": "Replenish"
+  },
+  "entity.mowziesmobs.umvuthi.replenish.button.hover": {
+    "en": "Replenish your blessing for free"
+  },
+  "entity.mowziesmobs.sculptor.trade": {
+    "en": "Tongbi, the Sculptor"
+  },
+  "entity.mowziesmobs.sculptor.trade.button.text": {
+    "en": "Begin Test"
+  },
+  "entity.mowziesmobs.sculptor.boss_info.timer.text": {
+    "en": "Time Remaining"
+  },
+  "entity.mowziesmobs.sculptor.trade.button.hover": {
+    "en": "Reach the top of the course and right-click the Sculptor to pass!\nPlacing blocks, breaking blocks, teleporting, and flying are not allowed."
+  },
+  "entity.mowziesmobs.sculptor.trade.blocked": {
+    "en": "Test is blocked!"
+  },
+  "death.attack.dart": {
+    "en": "%1$s was shot by %2$s"
+  },
+  "advancements.mowziesmobs.root.title": {
+    "en": "Mowzie's Mobs"
+  },
+  "advancements.mowziesmobs.root.description": {
+    "en": "Welcome to Mowzie's Mobs!"
+  },
+  "advancements.mowziesmobs.kill_umvuthi.title": {
+    "en": "Praise the Sun"
+  },
+  "advancements.mowziesmobs.kill_umvuthi.description": {
+    "en": "Kill Umvuthi, the Sunbird"
+  },
+  "advancements.mowziesmobs.kill_ferrous_wroughtnaut.title": {
+    "en": "Just a Flesh Wound"
+  },
+  "advancements.mowziesmobs.kill_ferrous_wroughtnaut.description": {
+    "en": "Kill a Ferrous Wroughtnaut"
+  },
+  "advancements.mowziesmobs.kill_foliaath.title": {
+    "en": "Jennifer Dumped Me"
+  },
+  "advancements.mowziesmobs.kill_foliaath.description": {
+    "en": "Kill a Foliaath"
+  },
+  "advancements.mowziesmobs.kill_umvuthana_raptor.title": {
+    "en": "Masquerade"
+  },
+  "advancements.mowziesmobs.kill_umvuthana_raptor.description": {
+    "en": "Kill an Umvuthana Raptor"
+  },
+  "advancements.mowziesmobs.kill_frostmaw.title": {
+    "en": "Rude Awakening"
+  },
+  "advancements.mowziesmobs.kill_frostmaw.description": {
+    "en": "Kill a Frostmaw"
+  },
+  "advancements.mowziesmobs.kill_naga.title": {
+    "en": "Wingin' It"
+  },
+  "advancements.mowziesmobs.kill_naga.description": {
+    "en": "Kill a Naga"
+  },
+  "advancements.mowziesmobs.kill_grottol.title": {
+    "en": "You Monster..."
+  },
+  "advancements.mowziesmobs.kill_grottol.description": {
+    "en": "Kill a Grottol"
+  },
+  "advancements.mowziesmobs.kill_bluff.title": {
+    "en": "Called Your Bluff"
+  },
+  "advancements.mowziesmobs.kill_bluff.description": {
+    "en": "Kill a Bluff"
+  },
+  "advancements.mowziesmobs.sneak_grove.title": {
+    "en": "Birds of a Feather"
+  },
+  "advancements.mowziesmobs.sneak_grove.description": {
+    "en": "Sneak into an Umvuthana grove in disguise"
+  },
+  "advancements.mowziesmobs.suns_blessing.title": {
+    "en": "Heliomancer"
+  },
+  "advancements.mowziesmobs.suns_blessing.description": {
+    "en": "Receive the Sun's Blessing"
+  },
+  "advancements.mowziesmobs.steal_ice_crystal.title": {
+    "en": "Big Brain™ Time"
+  },
+  "advancements.mowziesmobs.steal_ice_crystal.description": {
+    "en": "Steal an ice crystal from a Frostmaw"
+  },
+  "advancements.mowziesmobs.kill_grottol_fortune.title": {
+    "en": "Double Or Nothing!"
+  },
+  "advancements.mowziesmobs.kill_grottol_fortune.description": {
+    "en": "Kill a Grottol with a fortune pickaxe"
+  },
+  "advancements.mowziesmobs.kill_grottol_silk_touch.title": {
+    "en": "You're Coming With Me"
+  },
+  "advancements.mowziesmobs.kill_grottol_silk_touch.description": {
+    "en": "Kill a Grottol with a silk touch pickaxe"
+  },
+  "advancements.mowziesmobs.sculptor_challenge.title": {
+    "en": "You Must Believe"
+  },
+  "advancements.mowziesmobs.sculptor_challenge.description": {
+    "en": "Complete the Sculptor's challenge"
+  },
+  "advancements.mowziesmobs.sculptor_failure.title": {
+    "en": "No One Jumps for the Beef"
+  },
+  "advancements.mowziesmobs.sculptor_failure.description": {
+    "en": "Fall to your death during the Sculptor's challenge"
+  },
+  "advancements.mowziesmobs.kill_elokosa_howler.title": {
+    "en": "Gibbous Gibbons"
+  },
+  "advancements.mowziesmobs.kill_elokosa_howler.description": {
+    "en": "Kill an Elokosa Howler"
+  },
+  "subtitles.mowziesmobs.foliaath.bite": {
+    "en": "Foliaath bites"
+  },
+  "subtitles.mowziesmobs.foliaath.pant": {
+    "en": "Foliaath pants"
+  },
+  "subtitles.mowziesmobs.foliaath.grunt": {
+    "en": "Foliaath grunts"
+  },
+  "subtitles.mowziesmobs.foliaath.emerge": {
+    "en": "Foliaath emerges"
+  },
+  "subtitles.mowziesmobs.foliaath.retreat": {
+    "en": "Foliaath retreats"
+  },
+  "subtitles.mowziesmobs.foliaath.die": {
+    "en": "Foliaath dies"
+  },
+  "subtitles.mowziesmobs.foliaath.hurt": {
+    "en": "Foliaath grunts"
+  },
+  "subtitles.mowziesmobs.foliaath.rustle": {
+    "en": "Foliaath rustles"
+  },
+  "subtitles.mowziesmobs.foliaath.baby_eat": {
+    "en": "Baby foliaath eats"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.whoosh": {
+    "en": "Axe of a Thousand Metals whooshes"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.creak": {
+    "en": "Ferrous Wroughtnaut creaks"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.grunt": {
+    "en": "Ferrous Wroughtnaut grunts"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.hurt": {
+    "en": "Ferrous Wroughtnaut grunts"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.pre_swing": {
+    "en": "Ferrous Wroughtnaut grunts"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.pull": {
+    "en": "Ferrous Wroughtnaut pulls his axe"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.release": {
+    "en": "Ferrous Wroughtnaut frees his axe"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.shout": {
+    "en": "Ferrous Wroughtnaut shouts"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.scream": {
+    "en": "Ferrous Wroughtnaut dies"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.swing": {
+    "en": "Ferrous Wroughtnaut attacks"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.footstep": {
+    "en": "Ferrous Wroughtnaut steps"
+  },
+  "subtitles.mowziesmobs.wroughtnaut.axe_clang": {
+    "en": "Axe of a Thousand Metals clangs"
+  },
+  "subtitles.mowziesmobs.umvuthana.shout": {
+    "en": "Umvuthana shouts"
+  },
+  "subtitles.mowziesmobs.umvuthana.battlecry": {
+    "en": "Umvuthana battlecries"
+  },
+  "subtitles.mowziesmobs.umvuthana.die": {
+    "en": "Umvuthana dies"
+  },
+  "subtitles.mowziesmobs.umvuthana.hurt": {
+    "en": "Umvuthana grunts"
+  },
+  "subtitles.mowziesmobs.umvuthana.idle": {
+    "en": "Umvuthana caws"
+  },
+  "subtitles.mowziesmobs.umvuthana.alert": {
+    "en": "Umvuthana caws"
+  },
+  "subtitles.mowziesmobs.umvuthana.roar": {
+    "en": "Umvuthana screeches"
+  },
+  "subtitles.mowziesmobs.umvuthana.rattle": {
+    "en": "Umvuthana rattles"
+  },
+  "subtitles.mowziesmobs.umvuthana.attack": {
+    "en": "Umvuthana attacks"
+  },
+  "subtitles.mowziesmobs.umvuthana.attack_big": {
+    "en": "Umvuthana attacks"
+  },
+  "subtitles.mowziesmobs.umvuthana.emerge": {
+    "en": "Umvuthana emerges"
+  },
+  "subtitles.mowziesmobs.umvuthana.retract": {
+    "en": "Umvuthana retracts"
+  },
+  "subtitles.mowziesmobs.umvuthana.heal": {
+    "en": "Umvuthana Crane heals"
+  },
+  "subtitles.mowziesmobs.umvuthana.teleport": {
+    "en": "Umvuthana Crane teleports"
+  },
+  "subtitles.mowziesmobs.umvuthana.blowdart": {
+    "en": "Blowgun shoots"
+  },
+  "subtitles.mowziesmobs.umvuthi.belly": {
+    "en": "Umvuthi beats his belly"
+  },
+  "subtitles.mowziesmobs.umvuthi.idle": {
+    "en": "Umvuthi caws"
+  },
+  "subtitles.mowziesmobs.umvuthi.die": {
+    "en": "Umvuthi dies"
+  },
+  "subtitles.mowziesmobs.umvuthi.hurt": {
+    "en": "Umvuthi grunts"
+  },
+  "subtitles.mowziesmobs.umvuthi.attack": {
+    "en": "Umvuthi attacks"
+  },
+  "subtitles.mowziesmobs.umvuthi.burst": {
+    "en": "Solar flare bursts"
+  },
+  "subtitles.mowziesmobs.umvuthi.bless": {
+    "en": "Umvuthi bellows"
+  },
+  "subtitles.mowziesmobs.sunstrike": {
+    "en": "Sunstrike smites"
+  },
+  "subtitles.mowziesmobs.laser": {
+    "en": "Solar beam fires"
+  },
+  "subtitles.mowziesmobs.umvuthi.roar": {
+    "en": "Umvuthi roars"
+  },
+  "subtitles.mowziesmobs.umvuthi.supernova_start": {
+    "en": "Supernova absorbs energy"
+  },
+  "subtitles.mowziesmobs.umvuthi.black_hole": {
+    "en": "Black hole hums"
+  },
+  "subtitles.mowziesmobs.umvuthi.supernova_end": {
+    "en": "Supernova explodes"
+  },
+  "subtitles.mowziesmobs.geomancy.small_rock": {
+    "en": "Small rock crashes"
+  },
+  "subtitles.mowziesmobs.geomancy.small_hit": {
+    "en": "Small rock hits"
+  },
+  "subtitles.mowziesmobs.geomancy.big_hit": {
+    "en": "Big rock hits"
+  },
+  "subtitles.mowziesmobs.geomancy.big_break": {
+    "en": "Big rock smashes"
+  },
+  "subtitles.mowziesmobs.geomancy.medium_break": {
+    "en": "Medium rock smashes"
+  },
+  "subtitles.mowziesmobs.geomancy.hit": {
+    "en": "Geomancy hits"
+  },
+  "subtitles.mowziesmobs.geomancy.medium_hit": {
+    "en": "Medium rock hits"
+  },
+  "subtitles.mowziesmobs.geomancy.break": {
+    "en": "Rock breaks"
+  },
+  "subtitles.mowziesmobs.geomancy.crash": {
+    "en": "Rock crashes"
+  },
+  "subtitles.mowziesmobs.geomancy.crumble": {
+    "en": "Rock crumbles"
+  },
+  "subtitles.mowziesmobs.geomancy.rumble": {
+    "en": "Earth rumbles"
+  },
+  "subtitles.mowziesmobs.geomancy.boulder_charge": {
+    "en": "Earth rumbles"
+  },
+  "subtitles.mowziesmobs.frostmaw.roar": {
+    "en": "Frostmaw roars"
+  },
+  "subtitles.mowziesmobs.frostmaw.whoosh": {
+    "en": "Frostmaw swipes"
+  },
+  "subtitles.mowziesmobs.frostmaw.icebreath": {
+    "en": "Icy whirlwind flurries"
+  },
+  "subtitles.mowziesmobs.frostmaw.icebreath.start": {
+    "en": "Icy whirlwind starts"
+  },
+  "subtitles.mowziesmobs.frostmaw.iceball.charge": {
+    "en": "Ice ball charges"
+  },
+  "subtitles.mowziesmobs.frostmaw.iceball.shoot": {
+    "en": "Ice ball shoots"
+  },
+  "subtitles.mowziesmobs.frostmaw.footstep": {
+    "en": "Frostmaw steps"
+  },
+  "subtitles.mowziesmobs.frostmaw.land": {
+    "en": "Frostmaw crashes to the ground"
+  },
+  "subtitles.mowziesmobs.frostmaw.attack": {
+    "en": "Frostmaw attacks"
+  },
+  "subtitles.mowziesmobs.frostmaw.die": {
+    "en": "Frostmaw dies"
+  },
+  "subtitles.mowziesmobs.frostmaw.breath": {
+    "en": "Frostmaw breathes"
+  },
+  "subtitles.mowziesmobs.frostmaw.groan": {
+    "en": "Frostmaw groans"
+  },
+  "subtitles.mowziesmobs.frostmaw.growl": {
+    "en": "Frostmaw growls"
+  },
+  "subtitles.mowziesmobs.frostmaw.wakeup": {
+    "en": "Frostmaw awakens"
+  },
+  "subtitles.mowziesmobs.ice.crash": {
+    "en": "Ice crashes"
+  },
+  "subtitles.mowziesmobs.grottol.step": {
+    "en": "Grottol crawls"
+  },
+  "subtitles.mowziesmobs.grottol.dig": {
+    "en": "Grottol digs"
+  },
+  "subtitles.mowziesmobs.grottol.die": {
+    "en": "Grottol dies"
+  },
+  "subtitles.mowziesmobs.black_pink": {
+    "en": "Black Pink in your area!"
+  },
+  "subtitles.mowziesmobs.lantern.pop": {
+    "en": "Lantern pops"
+  },
+  "subtitles.mowziesmobs.lantern.puff": {
+    "en": "Lantern puffs"
+  },
+  "subtitles.mowziesmobs.naga.acid.charge": {
+    "en": "Naga concentrates acid"
+  },
+  "subtitles.mowziesmobs.naga.acid.hit": {
+    "en": "Acid splatters"
+  },
+  "subtitles.mowziesmobs.naga.acid.spit": {
+    "en": "Naga spits"
+  },
+  "subtitles.mowziesmobs.naga.acid.hiss": {
+    "en": "Acid hisses"
+  },
+  "subtitles.mowziesmobs.naga.flap": {
+    "en": "Naga flaps"
+  },
+  "subtitles.mowziesmobs.naga.growl": {
+    "en": "Naga growls"
+  },
+  "subtitles.mowziesmobs.naga.grunt": {
+    "en": "Naga grunts"
+  },
+  "subtitles.mowziesmobs.naga.roar": {
+    "en": "Naga roars"
+  },
+  "subtitles.mowziesmobs.naga.swoop": {
+    "en": "Naga swoops"
+  },
+  "subtitles.mowziesmobs.sculptor.ah": {
+    "en": "Sculptor talks"
+  },
+  "subtitles.mowziesmobs.sculptor.greeting": {
+    "en": "Sculptor talks"
+  },
+  "subtitles.mowziesmobs.sculptor.hm": {
+    "en": "Sculptor ponders"
+  },
+  "subtitles.mowziesmobs.sculptor.laugh": {
+    "en": "Sculptor laughs"
+  },
+  "subtitles.mowziesmobs.sculptor.disappoint": {
+    "en": "Sculptor disapproves"
+  },
+  "subtitles.mowziesmobs.sculptor.congrats": {
+    "en": "Sculptor cheers"
+  },
+  "subtitles.mowziesmobs.sculptor.death": {
+    "en": "Sculptor dies"
+  },
+  "subtitles.mowziesmobs.sculptor.hurt": {
+    "en": "Sculptor grunts"
+  },
+  "subtitles.mowziesmobs.sculptor.attack": {
+    "en": "Sculptor shouts"
+  },
+  "subtitles.mowziesmobs.sculptor.make_gauntlet": {
+    "en": "Sculptor concentrates"
+  },
+  "subtitles.mowziesmobs.sculptor.make_gauntlet_effects": {
+    "en": "Gauntlet assembles"
+  },
+  "subtitles.mowziesmobs.sculptor.make_gauntlet_piece": {
+    "en": "Gauntlet piece attaches"
+  },
+  "subtitles.mowziesmobs.sculptor.disappear": {
+    "en": "Sculptor disappears"
+  },
+  "subtitles.mowziesmobs.sculptor.disappear_effects": {
+    "en": "Sculptor disappears"
+  },
+  "subtitles.mowziesmobs.sculptor.clap": {
+    "en": "Sculptor claps"
+  },
+  "subtitles.mowziesmobs.sculptor.platform_crumble": {
+    "en": "Platform crumbles"
+  },
+  "subtitles.mowziesmobs.bluff.attack": {
+    "en": "Bluff attacks"
+  },
+  "subtitles.mowziesmobs.bluff.death": {
+    "en": "Bluff dies"
+  },
+  "subtitles.mowziesmobs.bluff.hurt": {
+    "en": "Bluff takes damage"
+  },
+  "subtitles.mowziesmobs.bluff.idle": {
+    "en": "Bluff grunts"
+  },
+  "subtitles.mowziesmobs.bluff.spike_emerge": {
+    "en": "Earth spike emerges"
+  },
+  "subtitles.mowziesmobs.bluff.spike_explode": {
+    "en": "Earth spike crumbles"
+  },
+  "subtitles.mowziesmobs.elokosa.day.death": {
+    "en": "Elokosa dies"
+  },
+  "subtitles.mowziesmobs.elokosa.day.hurt": {
+    "en": "Elokosa yelps"
+  },
+  "subtitles.mowziesmobs.elokosa.day.idle": {
+    "en": "Elokosa chatters"
+  },
+  "subtitles.mowziesmobs.elokosa.day.transform": {
+    "en": "Elokosa transforms"
+  },
+  "subtitles.mowziesmobs.elokosa.night.attack": {
+    "en": "Elokosa attacks"
+  },
+  "subtitles.mowziesmobs.elokosa.night.attack_big": {
+    "en": "Elokosa attacks"
+  },
+  "subtitles.mowziesmobs.elokosa.night.death": {
+    "en": "Elokosa dies"
+  },
+  "subtitles.mowziesmobs.elokosa.night.hurt": {
+    "en": "Elokosa grunts"
+  },
+  "subtitles.mowziesmobs.elokosa.night.idle": {
+    "en": "Elokosa grunts"
+  },
+  "subtitles.mowziesmobs.elokosa.night.scream": {
+    "en": "Elokosa screams"
+  },
+  "subtitles.mowziesmobs.elokosa.night.transform": {
+    "en": "Elokosa transforms"
+  },
+  "subtitles.mowziesmobs.elokosa.paw": {
+    "en": "Elokosa Paw activates"
+  },
+  "subtitles.mowziesmobs.ground_hit": {
+    "en": "Something hits the ground"
+  },
+  "subtitles.mowziesmobs.clink": {
+    "en": "Attack deflects"
+  },
+  "subtitles.mowziesmobs.metal_impact": {
+    "en": "Metal clangs"
+  },
+  "subtitles.mowziesmobs.petiole": {
+    "en": "Petiole"
+  },
+  "subtitles.mowziesmobs.umvuthi_theme": {
+    "en": "Umvuthi Battle Theme"
+  },
+  "subtitles.mowziesmobs.ferrous_wroughtnaut_theme": {
+    "en": "Ferrous Wroughtnaut Battle Theme"
+  },
+  "subtitles.mowziesmobs.frostmaw_theme": {
+    "en": "Frostmaw Battle Theme"
+  },
+  "subtitles.mowziesmobs.sculptor_theme": {
+    "en": "Sculptor Theme"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "key.fast_tpa.send": "enviar SOS",
+  "key.fast_tpa.category": "Fast TPA",
+  "info.fast_tpa.accept": " §a[Ir ajudar]",
+  "info.fast_tpa.cooldown": "Em recarga! Aguarde %ds",
+  "info.fast_tpa.already": "§cJá teleportado!"
+}

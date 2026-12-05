@@ -1,0 +1,545 @@
+{
+  "accessories.slot.tooltip.singular": {
+    "en": "Slot: ",
+    "mod": "Espaço: "
+  },
+  "accessories.slot.tooltip.plural": {
+    "en": "Slots: ",
+    "mod": "Espaços: "
+  },
+  "accessories.cosmetic_slot.tooltip.singular": {
+    "en": "Cosmetic Slot: ",
+    "mod": "Espaço Cosmético: "
+  },
+  "accessories.cosmetic_slot.tooltip.plural": {
+    "en": "Cosmetic Slots: ",
+    "mod": "Espaços Cosméticos: "
+  },
+  "accessories.slot.any": {
+    "en": "Any",
+    "mod": "Qualquer"
+  },
+  "accessories.slot.except": {
+    "en": " except ",
+    "mod": " exceto "
+  },
+  "accessories.tooltip.attributes.any": {
+    "en": "When Equipped:",
+    "mod": "Quando Equipado:"
+  },
+  "accessories.tooltip.attributes.slot": {
+    "en": "When Equipped in %s:",
+    "mod": "Quando Equipado em %s:"
+  },
+  "accessories.tooltip.currently_equipped_in": {
+    "en": "Equipped in: ",
+    "mod": "Equipado em: "
+  },
+  "accessories.slot.hat": {
+    "en": "Hat",
+    "mod": "Chapéu"
+  },
+  "accessories.slot.face": {
+    "en": "Face",
+    "mod": "Rosto"
+  },
+  "accessories.slot.cape": {
+    "en": "Cape",
+    "mod": "Capa"
+  },
+  "accessories.slot.necklace": {
+    "en": "Necklace",
+    "mod": "Colar"
+  },
+  "accessories.slot.back": {
+    "en": "Back",
+    "mod": "Costas"
+  },
+  "accessories.slot.hand": {
+    "en": "Hand",
+    "mod": "Mão"
+  },
+  "accessories.slot.ring": {
+    "en": "Ring",
+    "mod": "Anel"
+  },
+  "accessories.slot.wrist": {
+    "en": "Wrist",
+    "mod": "Pulso"
+  },
+  "accessories.slot.belt": {
+    "en": "Belt",
+    "mod": "Cinto"
+  },
+  "accessories.slot.anklet": {
+    "en": "Anklet",
+    "mod": "Tornozeleira"
+  },
+  "accessories.slot.shoes": {
+    "en": "Shoes",
+    "mod": "Sapatos"
+  },
+  "accessories.slot.charm": {
+    "en": "Charm",
+    "mod": "Amuleto"
+  },
+  "accessories.slot.accessories.head": {
+    "en": "Head",
+    "mod": "Cabeça"
+  },
+  "accessories.slot.accessories.chest": {
+    "en": "Chest",
+    "mod": "Peito"
+  },
+  "accessories.slot.accessories.legs": {
+    "en": "Legs",
+    "mod": "Pernas"
+  },
+  "accessories.slot.accessories.feet": {
+    "en": "Feet",
+    "mod": "Pés"
+  },
+  "accessories.slot.accessories.animal_body": {
+    "en": "Body",
+    "mod": "Corpo"
+  },
+  "accessories.slot_group.misc": {
+    "en": "Misc",
+    "mod": "Diversos"
+  },
+  "accessories.slot_group.head": {
+    "en": "Head",
+    "mod": "Cabeça"
+  },
+  "accessories.slot_group.chest": {
+    "en": "Chest",
+    "mod": "Peito"
+  },
+  "accessories.slot_group.arm": {
+    "en": "Arms",
+    "mod": "Braços"
+  },
+  "accessories.slot_group.leg": {
+    "en": "Legs",
+    "mod": "Pernas"
+  },
+  "accessories.slot_group.feet": {
+    "en": "Feet",
+    "mod": "Pés"
+  },
+  "accessories.slot_group.unsorted": {
+    "en": "Unsorted",
+    "mod": "Não Classificado"
+  },
+  "accessories.key.category.accessories": {
+    "en": "Accessories",
+    "mod": "Acessórios"
+  },
+  "argument.livingEntities.nonLiving": {
+    "en": "Only living entities may be affected by this command, but the provided selector includes non living entities",
+    "mod": "Apenas entidades vivas podem ser afetadas por este comando, mas o seletor fornecido inclui entidades não vivas"
+  },
+  "#comment": {
+    "en": "Config Related Below"
+  },
+  "accessories.key.open_accessories_screen": {
+    "en": "Open Accessories Screen",
+    "mod": "Abrir Tela de Acessórios"
+  },
+  "accessories.slot.cosmetics.toggle.show": {
+    "en": "Show Cosmetic Slots",
+    "mod": "Mostrar Espaços Cosméticos"
+  },
+  "accessories.slot.cosmetics.toggle.hide": {
+    "en": "Hide Cosmetic Slots",
+    "mod": "Ocultar Espaços Cosméticos"
+  },
+  "accessories.display.toggle.show": {
+    "en": "Show Accessory",
+    "mod": "Mostrar Acessório"
+  },
+  "accessories.display.toggle.hide": {
+    "en": "Hide Accessory",
+    "mod": "Ocultar Acessório"
+  },
+  "accessories.lines.toggle.show": {
+    "en": "Show All Lines",
+    "mod": "Mostrar Todas as Linhas"
+  },
+  "accessories.lines.toggle.hide": {
+    "en": "Hide All Lines",
+    "mod": "Ocultar Todas as Linhas"
+  },
+  "accessories.unused_slots.toggle.show": {
+    "en": "Show Unused Slots",
+    "mod": "Mostrar Espaços Não Utilizados"
+  },
+  "accessories.unused_slots.toggle.hide": {
+    "en": "Hide Unused Slots",
+    "mod": "Ocultar Espaços Não Utilizados"
+  },
+  "accessories.slot_cosmetics.toggle.enabled": {
+    "en": "Show Accessories Slots",
+    "mod": "Mostrar Espaços de Acessórios"
+  },
+  "accessories.slot_cosmetics.toggle.disabled": {
+    "en": "Show Cosmetic Slots",
+    "mod": "Mostrar Espaços Cosméticos"
+  },
+  "accessories.advanced_options.toggle.enabled.tooltip": {
+    "en": "Hide Extra Screen configuration options",
+    "mod": "Ocultar opções de Configuração de Tela Extras"
+  },
+  "accessories.advanced_options.toggle.disabled.tooltip": {
+    "en": "Show Extra Screen configuration options",
+    "mod": "Mostrar Opções de Configuração de Tela Extras"
+  },
+  "accessories.unused_slots.label": {
+    "en": "Unused Slots:",
+    "mod": "Espaços Não Utilizados:"
+  },
+  "accessories.unused_slots.toggle.enabled.tooltip": {
+    "en": "Hide all Unused Slots",
+    "mod": "Ocultar todos os Espaços Não Utilizados"
+  },
+  "accessories.unused_slots.toggle.disabled.tooltip": {
+    "en": "Show all Unused Slots",
+    "mod": "Mostrar todos os Espaços Não Utilizados"
+  },
+  "accessories.column_amount_slider.label": {
+    "en": "Column Amount:",
+    "mod": "Quantidade de Colunas:"
+  },
+  "accessories.column_amount_slider.tooltip": {
+    "en": "Slider used to adjust Column amount for Accessories Layout",
+    "mod": "Controle deslizante usado para ajustar a quantidade de Colunas para o Layout de Acessórios"
+  },
+  "accessories.widget_type.label": {
+    "en": "Widget Variant:",
+    "mod": "Variante de Widget:"
+  },
+  "accessories.widget_type.paginated.tooltip": {
+    "en": "A Paginated Layout for Accessories Slots",
+    "mod": "Um Layout Paginado para Espaços de Acessórios"
+  },
+  "accessories.main_widget_position.label": {
+    "en": "Widget Position:",
+    "mod": "Posição do Widget:"
+  },
+  "accessories.main_widget_position.toggle.enabled.tooltip": {
+    "en": "Move Accessories Widget to the Right",
+    "mod": "Mover o Widget de Acessórios para a Direita"
+  },
+  "accessories.main_widget_position.toggle.disabled.tooltip": {
+    "en": "Move Accessories Widget to the Left",
+    "mod": "Mover o Widget de Acessórios para a Esquerda"
+  },
+  "accessories.group_filter.label": {
+    "en": "Group Filters:",
+    "mod": "Filtros de Grupo:"
+  },
+  "accessories.group_filter.toggle.enabled.tooltip": {
+    "en": "Hide group filter widget",
+    "mod": "Ocultar widget de filtro de grupo"
+  },
+  "accessories.group_filter.toggle.disabled.tooltip": {
+    "en": "Show group filter widget",
+    "mod": "Mostrar widget de filtro de grupo"
+  },
+  "accessories.side_widget_position.label": {
+    "en": "Side Position:",
+    "mod": "Posição Lateral:"
+  },
+  "accessories.side_widget_position.toggle.enabled.tooltip": {
+    "en": "Move Side Widget to be with the Accessories Widget",
+    "mod": "Mover Widget Lateral para ficar junto com o Widget de Acessórios"
+  },
+  "accessories.side_widget_position.toggle.disabled.tooltip": {
+    "en": "Move Side widget to be opposite to Accessories Widget",
+    "mod": "Mover Widget Lateral para ficar oposto ao Widget de Acessórios"
+  },
+  "accessories.dark_mode_toggle.label": {
+    "en": "Theme Mode:",
+    "mod": "Modo do Tema:"
+  },
+  "accessories.dark_mode_toggle.toggle.enabled.tooltip": {
+    "en": "Change theme to Light Mode",
+    "mod": "Mudar tema para Modo Claro"
+  },
+  "accessories.dark_mode_toggle.toggle.disabled.tooltip": {
+    "en": "Change theme to Dark Mode",
+    "mod": "Mudar tema para Modo Escuro"
+  },
+  "accessories.show_equipped_stack_slot_type.label": {
+    "en": "Equipped Type:",
+    "mod": "Tipo Equipado:"
+  },
+  "accessories.show_equipped_stack_slot_type.toggle.enabled.tooltip": {
+    "en": "Hide equipped stack Slot type",
+    "mod": "Ocultar o tipo de Espaço do item equipado"
+  },
+  "accessories.show_equipped_stack_slot_type.toggle.disabled.tooltip": {
+    "en": "Show equipped stack Slot type",
+    "mod": "Mostrar o tipo de Espaço do item equipado"
+  },
+  "accessories.entity_look_at_cursor.label": {
+    "en": "Look at Mouse:",
+    "mod": "Olhar para o Mouse:"
+  },
+  "accessories.entity_look_at_cursor.toggle.enabled.tooltip": {
+    "en": "Disable looking at cursor",
+    "mod": "Desabilitar o olhar para o cursor"
+  },
+  "accessories.entity_look_at_cursor.toggle.disabled.tooltip": {
+    "en": "Enable looking at cursor",
+    "mod": "Habilitar o olhar para o cursor"
+  },
+  "accessories.lines.toggle.enabled.tooltip": {
+    "en": "Hide all Line Rendering",
+    "mod": "Ocultar toda a Renderização de Linhas"
+  },
+  "accessories.lines.toggle.disabled.tooltip": {
+    "en": "Show all Line Rendering",
+    "mod": "Mostrar toda a Renderização de Linhas"
+  },
+  "accessories.crafting_grid.toggle.enabled.tooltip": {
+    "en": "Hide the small crafting grid",
+    "mod": "Ocultar a pequena grade de criação"
+  },
+  "accessories.crafting_grid.toggle.disabled.tooltip": {
+    "en": "Show the small crafting grid",
+    "mod": "Mostrar a pequena grade de criação"
+  },
+  "accessories.widget_type.scrollable.tooltip": {
+    "en": "A Scrollable Layout for Accessories Slots",
+    "mod": "Um Layout Rolável para Espaços de Acessórios"
+  },
+  "accessories.unique_slots.toggle.show": {
+    "en": "Show Unique Slots",
+    "mod": "Mostrar Espaços Únicos"
+  },
+  "accessories.unique_slots.toggle.hide": {
+    "en": "Hide Unique Slots",
+    "mod": "Ocultar Espaços Únicos"
+  },
+  "accessories.back.screen": {
+    "en": "To Previous Screen",
+    "mod": "Para a Tela Anterior"
+  },
+  "accessories.open.screen": {
+    "en": "Open Accessories Screen",
+    "mod": "Abrir Tela de Acessórios"
+  },
+  "accessories.reset.group_filter": {
+    "en": "Reset Group Filters",
+    "mod": "Redefinir Filtros de Grupo"
+  },
+  "text.config.accessories.title": {
+    "en": "Accessories Config",
+    "mod": "Configuração de Acessórios"
+  },
+  "text.config.accessories.option.useExperimentalCaching": {
+    "en": "Use Experimental Caching",
+    "mod": "Usar Cache Experimental"
+  },
+  "text.config.accessories.category.clientOptions": {
+    "en": "Client Options",
+    "mod": "Opções do Cliente"
+  },
+  "text.config.accessories.option.clientOptions.forceNullRenderReplacement": {
+    "en": "Force Empty Render Replacement",
+    "mod": "Forçar Substituição de Renderização Vazia"
+  },
+  "text.config.accessories.option.clientOptions.disableEmptySlotScreenError": {
+    "en": "Disable Empty Accessory Error",
+    "mod": "Desabilitar erro de tela de espaço vazio"
+  },
+  "text.config.accessories.option.clientOptions.showCosmeticAccessories": {
+    "en": "Show Item Cosmetic Rendering",
+    "mod": "Mostrar renderização cosmética de item"
+  },
+  "text.config.accessories.option.clientOptions.disabledDefaultRenders": {
+    "en": "Disabled Default Rendering",
+    "mod": "Renderizações padrão desabilitadas"
+  },
+  "text.config.accessories.option.clientOptions.equipControl": {
+    "en": "Quick Hand Equip Mode",
+    "mod": "Modo de equipar rápido da mão"
+  },
+  "text.config.accessories.enum.playerEquipControl.must_crouch": {
+    "en": "Requires Crouch",
+    "mod": "Requer Agachar"
+  },
+  "text.config.accessories.enum.playerEquipControl.must_not_crouch": {
+    "en": "Without Crouch",
+    "mod": "Sem Agachar"
+  },
+  "text.config.accessories.enum.playerEquipControl.disabled": {
+    "en": "Disabled",
+    "mod": "Desabilitado"
+  },
+  "text.config.accessories.category.screenOptions": {
+    "en": "Screen Options",
+    "mod": "Opções de Tela"
+  },
+  "text.config.accessories.option.screenOptions.selectedScreenType": {
+    "en": "Selected Screen Type",
+    "mod": "Tipo de Tela Selecionado"
+  },
+  "text.config.accessories.enum.screenType.none": {
+    "en": "Undecided",
+    "mod": "Não Decidido"
+  },
+  "text.config.accessories.enum.screenType.original": {
+    "en": "Original"
+  },
+  "text.config.accessories.enum.screenType.experimental_v1": {
+    "en": "Experimental"
+  },
+  "text.config.accessories.option.screenOptions.showUnusedSlots": {
+    "en": "Show Unused Slots",
+    "mod": "Mostrar Espaços Não Utilizados"
+  },
+  "text.config.accessories.option.screenOptions.showUnusedSlots.tooltip": {
+    "en": "Toggles filtering of unused slots",
+    "mod": "Alterna a filtragem de espaços não utilizados"
+  },
+  "text.config.accessories.option.screenOptions.allowSlotScrolling": {
+    "en": "Allow Screen Slot Scrolling",
+    "mod": "Permitir Rolagem de Espaços na Tela"
+  },
+  "text.config.accessories.option.screenOptions.showEquippedStackSlotType": {
+    "en": "Show Equipped Stacks Slot Type",
+    "mod": "Mostrar Tipo de Espaço dos Itens Equipados"
+  },
+  "text.config.accessories.option.screenOptions.entityLooksAtMouseCursor": {
+    "en": "Make Entity follow the Mouse Cursor",
+    "mod": "Fazer Entidade Seguir o Cursor do Mouse"
+  },
+  "text.config.accessories.option.screenOptions.allowSideBarCraftingGrid": {
+    "en": "Allow Crafting Grid within Sidebar",
+    "mod": "Permitir Grade de Criação na Barra Lateral"
+  },
+  "text.config.accessories.section.button_offsets": {
+    "en": "Injected Button Offsets",
+    "mod": "Deslocamentos de Botão Injetado"
+  },
+  "text.config.accessories.option.screenOptions.inventoryButtonOffset": {
+    "en": "Inventory Button Offset",
+    "mod": "Deslocamento do Botão do Inventário"
+  },
+  "text.config.accessories.option.screenOptions.inventoryButtonOffset.x": {
+    "en": "X Offset",
+    "mod": "Deslocamento X"
+  },
+  "text.config.accessories.option.screenOptions.inventoryButtonOffset.y": {
+    "en": "Y Offset",
+    "mod": "Deslocamento Y"
+  },
+  "text.config.accessories.option.screenOptions.creativeInventoryButtonOffset": {
+    "en": "Creative Inventory Button Offset",
+    "mod": "Deslocamento do Botão do Inventário Criativo"
+  },
+  "text.config.accessories.option.screenOptions.creativeInventoryButtonOffset.x": {
+    "en": "X Offset",
+    "mod": "Deslocamento X"
+  },
+  "text.config.accessories.option.screenOptions.creativeInventoryButtonOffset.y": {
+    "en": "Y Offset",
+    "mod": "Deslocamento Y"
+  },
+  "text.config.accessories.section.experimental": {
+    "en": "Experimental Screen",
+    "mod": "Tela Experimental"
+  },
+  "text.config.accessories.option.screenOptions.isDarkMode": {
+    "en": "Use Dark mode theme",
+    "mod": "Usar tema Modo Escuro"
+  },
+  "text.config.accessories.section.legacy": {
+    "en": "Original Screen",
+    "mod": "Tela Original"
+  },
+  "text.config.accessories.option.screenOptions.showGroupTabs": {
+    "en": "Show quick seeking group tabs",
+    "mod": "Mostrar abas de grupo para busca rápida"
+  },
+  "text.config.accessories.section.hover": {
+    "en": "Hovered Effects",
+    "mod": "Efeitos ao passar o mouse"
+  },
+  "text.config.accessories.category.screenOptions.hoveredOptions": {
+    "en": "Hovered Options",
+    "mod": "Opções ao passar o mouse"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.brightenHovered": {
+    "en": "Brighten Hovered",
+    "mod": "Clarear ao passar o mouse"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.cycleBrightness": {
+    "en": "Cycle Brightness",
+    "mod": "Alternar brilho"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.line": {
+    "en": "Draw Line",
+    "mod": "Desenhar Linha"
+  },
+  "text.config.accessories.option.screenOptions.hoveredOptions.clickbait": {
+    "en": "Clickbait"
+  },
+  "text.config.accessories.category.screenOptions.unHoveredOptions": {
+    "en": "UnHovered Options",
+    "mod": "Opções fora do cursor"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.renderUnHovered": {
+    "en": "Render UnHovered",
+    "mod": "Renderizar fora do cursor"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.darkenUnHovered": {
+    "en": "Darken UnHovered",
+    "mod": "Escurecer fora do cursor"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.darkenedBrightness": {
+    "en": "Darkened Brightness",
+    "mod": "Brilho escurecido"
+  },
+  "text.config.accessories.option.screenOptions.unHoveredOptions.darkenedOpacity": {
+    "en": "Darkened Opacity",
+    "mod": "Opacidade escurecida"
+  },
+  "text.config.accessories.option.disabledDefaultRenders": {
+    "en": "Disabled Default Renderers",
+    "mod": "Renderizadores Padrão Desabilitados"
+  },
+  "text.config.accessories.option.clientOptions.disabledDefaultRenders.slotType": {
+    "en": "Slot",
+    "mod": "Espaço"
+  },
+  "text.config.accessories.option.clientOptions.disabledDefaultRenders.targetType": {
+    "en": "Type",
+    "mod": "Tipo"
+  },
+  "text.config.accessories.enum.targetType.item": {
+    "en": "Item"
+  },
+  "text.config.accessories.enum.targetType.block": {
+    "en": "Block",
+    "mod": "Bloco"
+  },
+  "text.config.accessories.enum.targetType.all": {
+    "en": "All",
+    "mod": "Todos"
+  },
+  "text.config.accessories.option.modifiers": {
+    "en": "Slot Amount Modifiers",
+    "mod": "Modificadores de Quantidade de Espaço"
+  },
+  "text.config.accessories.option.modifiers.slotType": {
+    "en": "Slot",
+    "mod": "Espaço"
+  },
+  "text.config.accessories.option.modifiers.amount": {
+    "en": "Offset",
+    "mod": "Deslocamento"
+  }
+}

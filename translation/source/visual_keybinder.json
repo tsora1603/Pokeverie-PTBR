@@ -1,0 +1,35 @@
+{
+  "key.raws_visual_keybinder.category": {
+    "en": "Visual Keybinder"
+  },
+  "key.raws_visual_keybinder.open_screen": {
+    "en": "Open visual keybinder screen"
+  },
+  "key.raws_visual_keybinder.switch_to_preset_1": {
+    "en": "Switch to preset 1"
+  },
+  "key.raws_visual_keybinder.switch_to_preset_2": {
+    "en": "Switch to preset 2"
+  },
+  "key.raws_visual_keybinder.switch_to_preset_3": {
+    "en": "Switch to preset 3"
+  },
+  "key.raws_visual_keybinder.switch_to_preset_4": {
+    "en": "Switch to preset 4"
+  },
+  "key.raws_visual_keybinder.switch_to_preset_5": {
+    "en": "Switch to preset 5"
+  },
+  "raws_visual_keybinder.screen.button.raws_visual_keybinder_button": {
+    "en": "Visual Keybinder"
+  },
+  "raws_visual_keybinder.action_result_message.failed_to_get_presets": {
+    "en": "Could not find preset %s"
+  },
+  "raws_visual_keybinder.action_result_message.loading_preset_failed": {
+    "en": "Something went wrong loading preset: %s"
+  },
+  "raws_visual_keybinder.action_result_message.preset_loaded": {
+    "en": "Loaded preset %s"
+  }
+}

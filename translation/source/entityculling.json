@@ -1,0 +1,104 @@
+{
+  "text.entityculling.title": {
+    "en": "EntityCulling"
+  },
+  "key.category.minecraft.text.entityculling.title": {
+    "en": "EntityCulling"
+  },
+  "key.entityculling.toggle": {
+    "en": "Debug toggle culling",
+    "mod": "Alternância da depuração do culling"
+  },
+  "key.entityculling.toggleBoxes": {
+    "en": "Show culling boxes",
+    "mod": "Mostrar caixas de culling"
+  },
+  "text.entityculling.tab.general_options": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "text.entityculling.tab.tick_culling": {
+    "en": "Skip Tick Culling",
+    "mod": "Ignorar Culling de Ticks"
+  },
+  "text.entityculling.tab.tick_culling.tooltip": {
+    "en": "Entities selected in this tab will not have their tick method optimized when culled. This can be useful for entities that need to tick for certain functionality, such as Boats.",
+    "mod": "As entidades selecionadas nesta aba não terão seu método de tick otimizado quando ocultas. Isso pode ser útil para entidades que precisam de tick para determinadas funcionalidades, como barcos."
+  },
+  "text.entityculling.tab.entity_culling": {
+    "en": "Skip Entities",
+    "mod": "Ignorar Entidades"
+  },
+  "text.entityculling.tab.entity_culling.tooltip": {
+    "en": "Entities selected in this tab will not be culled at all. This is mainly needed for client-side entities or entities that need to be rendered regardless of their visibility.",
+    "mod": "As entidades selecionadas nesta aba não serão ocultas. Isso é necessário principalmente para entidades do lado do cliente ou entidades que precisam ser renderizadas independentemente de sua visibilidade."
+  },
+  "text.entityculling.tab.block_entity_culling": {
+    "en": "Skip Blockent.",
+    "mod": "Ignorar Bloco-entidades"
+  },
+  "text.entityculling.tab.block_entity_culling.tooltip": {
+    "en": "Block entities selected in this tab will not be culled at all. This is mainly needed for block entities that need to be rendered regardless of their visibility.",
+    "mod": "Os bloco-entidades selecionados nesta aba não serão ocultos. Isso é necessário principalmente para bloco-entidades que precisam ser renderizados independentemente de sua visibilidade."
+  },
+  "text.entityculling.renderNametagsThroughWalls": {
+    "en": "Render nametags through walls",
+    "mod": "Renderizar etiquetas através das paredes"
+  },
+  "text.entityculling.renderNametagsThroughWalls.tooltip": {
+    "en": "When turned off, culled entities will not have their nametags rendered through walls.",
+    "mod": "Quando desativado, as entidades ocultas não terão suas etiquetas renderizadas através das paredes."
+  },
+  "text.entityculling.tickCulling": {
+    "en": "Tick culling",
+    "mod": "Culling de tick"
+  },
+  "text.entityculling.tickCulling.tooltip": {
+    "en": "When turned on, entities that are culled will not tick. This can improve performance in some cases, but may cause issues with certain mods. Consider the finer control options in the other tab.",
+    "mod": "Quando ativado, as entidades que são ocultas não terão ticks. Isso pode melhorar o desempenho em alguns casos, mas pode causar problemas com certos mods. Considere as opções de controle mais precisas na outra aba."
+  },
+  "text.entityculling.disableF3": {
+    "en": "Disable F3 debug info",
+    "mod": "Desativar a informação de depuração no F3"
+  },
+  "text.entityculling.disableF3.tooltip": {
+    "en": "When turned on, the F3 debug info will not show culling information.",
+    "mod": "Quando ativado, a informação de depuração no F3 não mostrará informações de culling."
+  },
+  "text.entityculling.skipEntityCulling": {
+    "en": "Skip entity culling",
+    "mod": "Ignorar culling de entidades"
+  },
+  "text.entityculling.skipEntityCulling.tooltip": {
+    "en": "When turned on, culling of entities will be skipped entirely. This can be useful for debugging or when you want to disable culling temporarily.",
+    "mod": "Quando ativado, o culling de entidades será totalmente ignorado. Isso pode ser útil para depuração ou quando você deseja desativar o culling temporariamente."
+  },
+  "text.entityculling.skipBlockEntityCulling": {
+    "en": "Skip block entity culling",
+    "mod": "Ignorar culling de bloco-entidades"
+  },
+  "text.entityculling.skipBlockEntityCulling.tooltip": {
+    "en": "When turned on, culling of block entities will be skipped entirely. This can be useful for debugging or when you want to disable culling temporarily.",
+    "mod": "Quando ativado, o culling de bloco-entidades será totalmente ignorado. Isso pode ser útil para depuração ou quando você deseja desativar o culling temporariamente."
+  },
+  "text.entityculling.blockEntityFrustumCulling": {
+    "en": "Block entity frustum culling",
+    "mod": "Culling frustum de bloco-entidades"
+  },
+  "text.entityculling.blockEntityFrustumCulling.tooltip": {
+    "en": "When turned on, block entity state extraction will be culled based on the camera's view frustum. This can improve performance in case your modloader/another mod doesn't do this already.",
+    "mod": "Quando ativado, a extração do estado do bloco-entidade será selecionada com base no frustum de visão da câmera. Isso pode melhorar o desempenho caso seu modloader/outro mod ainda não faça isso."
+  },
+  "text.entityculling.forceDisplayCulling": {
+    "en": "Force display culling"
+  },
+  "text.entityculling.forceDisplayCulling.tooltip": {
+    "en": "When turned on, display entities without a bounding box will get assigned a default bounding box for culling purposes. This can improve performance for maps/servers that do not configure their display entities correctly, but can cause visual issues."
+  },
+  "text.entityculling.solidLeaves": {
+    "en": "Solid leaves"
+  },
+  "text.entityculling.solidLeaves.tooltip": {
+    "en": "When turned on, leaves will be treated as solid for culling purposes. This can improve performance in forests, but also cause visual issues. Useful when setting 'See-Through Leaves' to Off, or using a bushy leaves resource pack."
+  }
+}

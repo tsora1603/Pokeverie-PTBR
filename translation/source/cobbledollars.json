@@ -1,4 +1,10 @@
 {
+  "item.cobbledollars.cobble_merchant_spawn_egg": {
+    "en": "Cobble Merchant Spawn Egg"
+  },
+  "item.cobbledollars.cobble_dollars_omnitool": {
+    "en": "CobbleDollars Omnitool"
+  },
   "item.cobbledollars.cobble_dollars_omnitool.edit_shop": {
     "en": "Edit Shop"
   },
@@ -62,7 +68,13 @@
   "item.cobbledollars.cobble_dollars_omnitool.save_infos_2": {
     "en": " - The file will be created in %s"
   },
+  "key.cobbledollars.scroll": {
+    "en": "Scroll Up/Down"
+  },
   "entity.cobbledollars.cobble_merchant": {
+    "en": "Cobble Merchant"
+  },
+  "entity.minecraft.villager.cobble_merchant": {
     "en": "Cobble Merchant"
   },
   "gui.cobbledollars.shop": {
@@ -133,6 +145,78 @@
   },
   "chat.cobbledollars.copy_to_clipboard": {
     "en": "Click to copy to clipboard!"
+  },
+  "command.cobbledollars.pay.fail": {
+    "en": "Not enough CobbleDollars"
+  },
+  "command.cobbledollars.pay.success": {
+    "en": "Sent %s to %s"
+  },
+  "command.cobbledollars.pay.receive": {
+    "en": "%s sent you %s"
+  },
+  "command.cobbledollars.query.success": {
+    "en": "%s has %s"
+  },
+  "command.cobbledollars.give.success.single": {
+    "en": "Gave %s to %s"
+  },
+  "command.cobbledollars.give.success.multiple": {
+    "en": "Gave %s to %s players"
+  },
+  "command.cobbledollars.remove.success.single": {
+    "en": "Removed %s from %s"
+  },
+  "command.cobbledollars.remove.success.multiple": {
+    "en": "Removed %s from %s players"
+  },
+  "command.cobbledollars.set.success.single": {
+    "en": "Set %s for %s"
+  },
+  "command.cobbledollars.set.success.multiple": {
+    "en": "Set %s for %s players"
+  },
+  "command.cobbledollars.reload": {
+    "en": "Reloaded CobbleDollars config!"
+  },
+  "command.cobbledollars.leaderboard.update": {
+    "en": "Updated the CobbleDollars leaderboard!"
+  },
+  "command.cobbledollars.cobblemerchant.set.shop_id.success.single": {
+    "en": "Set the shop %s to %s"
+  },
+  "command.cobbledollars.cobblemerchant.set.shop_id.success.multiple": {
+    "en": "Set the shop %s to %s CobbleMerchants"
+  },
+  "command.cobbledollars.cobblemerchant.set.bank_id.success.single": {
+    "en": "Set the bank %s to %s"
+  },
+  "command.cobbledollars.cobblemerchant.set.bank_id.success.multiple": {
+    "en": "Set the bank %s to %s CobbleMerchants"
+  },
+  "command.cobbledollars.cobblemerchant.add.category.success.single": {
+    "en": "Added the category %s to %s"
+  },
+  "command.cobbledollars.cobblemerchant.add.category.success.multiple": {
+    "en": "Added the category %s to %s CobbleMerchants"
+  },
+  "command.cobbledollars.cobblemerchant.add.item.success.single": {
+    "en": "Added the offer %s to %s"
+  },
+  "command.cobbledollars.cobblemerchant.add.item.success.multiple": {
+    "en": "Added the offer %s to %s CobbleMerchants"
+  },
+  "command.cobbledollars.cobblemerchant.remove.category.success.single": {
+    "en": "Removed the category %s from %s"
+  },
+  "command.cobbledollars.cobblemerchant.remove.category.success.multiple": {
+    "en": "Removed the category %s from %s CobbleMerchants"
+  },
+  "command.cobbledollars.cobblemerchant.remove.item.success.single": {
+    "en": "Removed the offer %s from %s"
+  },
+  "command.cobbledollars.cobblemerchant.remove.item.success.multiple": {
+    "en": "Removed the offer %s from %s CobbleMerchants"
   },
   "argument.cobbledollars.big_integer.low": {
     "en": "Insufficient parameters for formatting 'Big Integer must not be less than %s, found %s'"

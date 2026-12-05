@@ -3,7 +3,7 @@
 
 Subcomandos:
   fetch                 baixa mods do manifest.json e DLCs para .cache/mods
-  catalog               extrai en_us/zh_cn de todos os mods/packs -> .cache/catalog.json
+  catalog               extrai en_us/zh_cn/pt_br de todos os mods/packs -> .cache/catalog.json
   sources               aplica translation/scope.json -> translation/source/<ns>.json
   status                progresso por namespace
   next NS [-n N]        gera lote de strings não traduzidas (.cache/batch/NS.tsv)
@@ -23,7 +23,7 @@ from tempfile import TemporaryDirectory
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.cache')
 TR = os.path.join(ROOT, 'translation')
-PACK_VERSION = '1.0.6'
+PACK_VERSION = '1.0.7'
 CJK = re.compile(r'[\u3400-\u9fff]')
 
 
@@ -89,7 +89,7 @@ def iter_zip(zf, prefix):
                     yield from iter_zip(z2, prefix + '!' + n)
             except zipfile.BadZipFile:
                 pass
-        elif (re.search(r'/lang/(en_us|zh_cn)\.json$', low)
+        elif (re.search(r'/lang/(en_us|zh_cn|pt_br)\.json$', low)
               or re.search(r'data/[^/]+/(npcs|dialogues)/.+\.json$', low)
               or re.search(r'data/rctmod/trainers/.+\.json$', low)):
             yield prefix + '!' + n, zf.read(n)
@@ -121,7 +121,7 @@ def cmd_catalog(a):
                 except zipfile.BadZipFile:
                     pass
     entries.sort(key=lambda e: layer_of(e[0]))
-    lang = {'en_us': defaultdict(OrderedDict), 'zh_cn': defaultdict(OrderedDict)}
+    lang = {'en_us': defaultdict(OrderedDict), 'zh_cn': defaultdict(OrderedDict), 'pt_br': defaultdict(OrderedDict)}
     npcs, trainers, dialogues = {}, {}, {}
     for path, data in entries:
         if '/zh_translation/' in path:
@@ -131,7 +131,7 @@ def cmd_catalog(a):
             obj = json.loads(data.decode('utf-8-sig'), object_pairs_hook=OrderedDict)
         except Exception:
             continue
-        m = re.search(r'assets/([^/]+)/lang/(en_us|zh_cn)\.json$', inner)
+        m = re.search(r'assets/([^/]+)/lang/(en_us|zh_cn|pt_br)\.json$', inner)
         if m and isinstance(obj, dict):
             lang[m.group(2)][m.group(1)].update({k: v for k, v in obj.items() if isinstance(v, str)})
         elif '/npcs/' in inner:
@@ -142,9 +142,9 @@ def cmd_catalog(a):
             tid = inner.split('/')[-1][:-5]
             trainers.setdefault(tid, {})[('pokeverie' if 'pokeverie' in path else 'rct')] = {
                 'src': path, 'name': obj.get('name') if isinstance(obj, dict) else None}
-    cat = {'en_us': lang['en_us'], 'zh_cn': lang['zh_cn'], 'npcs': npcs, 'trainers': trainers}
+    cat = {'en_us': lang['en_us'], 'zh_cn': lang['zh_cn'], 'pt_br': lang['pt_br'], 'npcs': npcs, 'trainers': trainers}
     jdump(cat, os.path.join(CACHE, 'catalog.json'))
-    print('namespaces en:', len(lang['en_us']), 'zh:', len(lang['zh_cn']),
+    print('namespaces en:', len(lang['en_us']), 'zh:', len(lang['zh_cn']), 'pt:', len(lang['pt_br']),
           '| npcs:', len(npcs), '| treinadores:', len(trainers))
 
 
@@ -153,6 +153,8 @@ def in_scope(key, rules):
     inc = rules.get('include')
     if inc and not any(re.search(p, key) for p in inc):
         return False
+    if any(re.search(p, key) for p in rules.get('allow', [])):
+        return True
     return not any(re.search(p, key) for p in rules.get('exclude', []))
 
 
@@ -160,10 +162,16 @@ def cmd_sources(a):
     cat = jload(os.path.join(CACHE, 'catalog.json'))
     scope = jload(os.path.join(TR, 'scope.json'))
     glob_ex = scope.get('global_exclude', [])
-    for ns, rules in scope['namespaces'].items():
+    skip = set(scope.get('skip_namespaces', []))
+    keep_en = scope.get('keep_english', [])
+    listed = scope['namespaces']
+    for ns in sorted(set(cat['en_us']) | set(listed)):
+        if ns in skip:
+            continue
         en = cat['en_us'].get(ns, {})
         zh = cat['zh_cn'].get(ns, {})
-        rules = dict(rules)
+        pt = cat['pt_br'].get(ns, {})
+        rules = dict(listed.get(ns, {}))
         rules['exclude'] = glob_ex + rules.get('exclude', [])
         out = OrderedDict()
         keys = list(en.keys()) + [k for k in zh if k not in en and rules.get('zh_only')]
@@ -177,9 +185,17 @@ def cmd_sources(a):
             item['en'] = e if e is not None else ''
             if z and (e is None or CJK.search(e) or rules.get('with_zh')):
                 item['zh'] = z
+            if any(re.search(p, k) for p in keep_en):
+                item['keep'] = True
+            elif pt.get(k) and pt[k] != e and not CJK.search(pt[k]):
+                item['mod'] = pt[k]
             out[k] = item
-        jdump(out, os.path.join(TR, 'source', ns + '.json'))
-        print(f'{ns}: {len(out)} chaves')
+        path = os.path.join(TR, 'source', ns + '.json')
+        if out:
+            jdump(out, path)
+        elif os.path.exists(path):
+            os.remove(path)
+    print('fontes:', len(os.listdir(os.path.join(TR, 'source'))), 'arquivos')
     # nomes de NPCs do Cobblemon (são chaves de tradução literais, às vezes em chinês)
     names = OrderedDict()
     allen = {}
@@ -201,6 +217,11 @@ def cmd_sources(a):
 
 
 # ---------------------------------------------------------------- batches
+def needs_pt(item):
+    """A chave precisa de tradução nossa: o mod não traz pt_br e ela não fica em inglês."""
+    return 'mod' not in item and not item.get('keep')
+
+
 def load_ns(ns):
     src = jload(os.path.join(TR, 'source', ns + '.json'))
     p = os.path.join(TR, 'pt_br', ns + '.json')
@@ -228,7 +249,7 @@ def unesc(s):
 
 def cmd_next(a):
     src, dst, _ = load_ns(a.ns)
-    keys = [k for k in src if k not in dst and (not a.prefix or k.startswith(a.prefix))]
+    keys = [k for k in src if k not in dst and needs_pt(src[k]) and (not a.prefix or k.startswith(a.prefix))]
     batch = keys[:a.n]
     os.makedirs(os.path.join(CACHE, 'batch'), exist_ok=True)
     idx = {k: i for i, k in enumerate(src)}
@@ -313,7 +334,7 @@ def cmd_validate(a):
         for pr in probs:
             print(f'[{ns}] {pr}')
         if a.complete:
-            missing = len(src.keys() - dst.keys())
+            missing = sum(1 for k in src if k not in dst and needs_pt(src[k]))
             pending += missing
             if missing:
                 print(f'[{ns}] {missing} textos pendentes')
@@ -328,6 +349,7 @@ def cmd_status(a):
     for f in sorted(os.listdir(os.path.join(TR, 'source'))):
         ns = f[:-5]
         src, dst, _ = load_ns(ns)
+        src = {k: v for k, v in src.items() if needs_pt(v) or k in dst}
         w = sum(len((v['en'] or v.get('zh', '')).split()) for v in src.values())
         wd = sum(len((src[k]['en'] or src[k].get('zh', '')).split()) for k in dst if k in src)
         rows.append((ns, len(dst), len(src), wd, w))
@@ -368,7 +390,7 @@ def cmd_build(a):
     files['pack.mcmeta'] = json.dumps({'pack': {
         'pack_format': PACK_FORMAT,
         'supported_formats': [34, 34],
-        'description': '§bPokéverie §fem Português Brasileiro §7(Minecraft em inglês)'}}, ensure_ascii=False, indent=2)
+        'description': '§bPokéverie §fem Português Brasileiro'}}, ensure_ascii=False, indent=2)
     readme = os.path.join(ROOT, 'translation', 'PACK_README.txt')
     if os.path.exists(readme):
         files['LEIA-ME.txt'] = open(readme, encoding='utf-8').read()
@@ -380,7 +402,7 @@ def cmd_build(a):
         if ns == '_rct_trainers' or not dst:
             continue
         target = meta.get('lang_namespace', {}).get(ns, ns.lstrip('_') if not ns.startswith('_') else 'pokeverie_ptbr')
-        path = f'assets/{target}/lang/en_us.json'
+        path = f'assets/{target}/lang/pt_br.json'
         for key, value in dst.items():
             if key in emitted:
                 old_ns, old_value = emitted[key]
@@ -389,6 +411,18 @@ def cmd_build(a):
                 continue
             emitted[key] = (ns, value)
             language_files[path][key] = value
+    # nomes que ficam em inglês mesmo quando o mod traz pt_br (golpes, Pokémon)
+    kept = 0
+    for f in sorted(os.listdir(os.path.join(TR, 'source'))):
+        ns = f[:-5]
+        if ns.startswith('_'):
+            continue
+        target = meta.get('lang_namespace', {}).get(ns, ns)
+        for key, item in jload(os.path.join(TR, 'source', f)).items():
+            if item.get('keep') and key not in emitted and item['en']:
+                emitted[key] = (ns, item['en'])
+                language_files[f'assets/{target}/lang/pt_br.json'][key] = item['en']
+                kept += 1
     for path, entries in language_files.items():
         files[path] = json.dumps(entries, ensure_ascii=False, indent=1)
     resources = os.path.join(TR, 'resources')
@@ -400,9 +434,12 @@ def cmd_build(a):
                 raise SystemExit(f'Recurso estático conflita com arquivo gerado: {path}')
             with open(full, encoding='utf-8') as resource:
                 files[path] = resource.read()
+            # manuais do Charta: o mod procura a pasta do idioma atual
+            if '/lang/charta_md/en_us/' in path:
+                files[path.replace('/en_us/', '/pt_br/')] = files[path]
     out = os.path.join(ROOT, 'overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip')
     zip_dir({k: v.encode('utf-8') for k, v in files.items()}, out)
-    print(f'resource pack: {len(emitted)} textos -> {os.path.relpath(out, ROOT)}')
+    print(f'resource pack: {len(emitted)} textos ({kept} mantidos em inglês) -> {os.path.relpath(out, ROOT)}')
 
     if a.resource_only:
         return

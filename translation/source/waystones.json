@@ -1,0 +1,1337 @@
+{
+  "itemGroup.waystones.waystones": {
+    "en": "Waystones"
+  },
+  "block.waystones.waystone": {
+    "en": "Waystone",
+    "mod": "Obelisco"
+  },
+  "block.waystones.mossy_waystone": {
+    "en": "Mossy Waystone",
+    "mod": "Obelisco Musgoso"
+  },
+  "block.waystones.sandy_waystone": {
+    "en": "Sandy Waystone",
+    "mod": "Obelisco Arenoso"
+  },
+  "block.waystones.blackstone_waystone": {
+    "en": "Black Waystone",
+    "mod": "Obelisco de Pedra-negra"
+  },
+  "block.waystones.deepslate_waystone": {
+    "en": "Deepslate Waystone",
+    "mod": "Obelisco de Ardosiabissal"
+  },
+  "block.waystones.end_stone_waystone": {
+    "en": "Ender Waystone",
+    "mod": "Obelisco do Ender"
+  },
+  "block.waystones.red_nether_bricks_waystone": {
+    "en": "Nether Waystone"
+  },
+  "block.waystones.purpur_waystone": {
+    "en": "Purpur Waystone"
+  },
+  "block.waystones.prismarine_waystone": {
+    "en": "Prismarine Waystone"
+  },
+  "block.waystones.mud_bricks_waystone": {
+    "en": "Muddy Waystone"
+  },
+  "block.waystones.orange_sharestone": {
+    "en": "Orange Sharestone",
+    "mod": "Pedra de Compartilhamento Laranja"
+  },
+  "block.waystones.magenta_sharestone": {
+    "en": "Magenta Sharestone",
+    "mod": "Pedra de Compartilhamento Magenta"
+  },
+  "block.waystones.light_blue_sharestone": {
+    "en": "Light Blue Sharestone",
+    "mod": "Pedra de Compartilhamento Azul-claro"
+  },
+  "block.waystones.yellow_sharestone": {
+    "en": "Yellow Sharestone",
+    "mod": "Pedra de Compartilhamento Amarela"
+  },
+  "block.waystones.lime_sharestone": {
+    "en": "Lime Sharestone",
+    "mod": "Pedra de Compartilhamento Lima"
+  },
+  "block.waystones.pink_sharestone": {
+    "en": "Pink Sharestone",
+    "mod": "Pedra de Compartilhamento Rosa"
+  },
+  "block.waystones.gray_sharestone": {
+    "en": "Gray Sharestone",
+    "mod": "Pedra de Compartilhamento Cinza"
+  },
+  "block.waystones.light_gray_sharestone": {
+    "en": "Light Gray Sharestone",
+    "mod": "Pedra de Compartilhamento Cinza-claro"
+  },
+  "block.waystones.cyan_sharestone": {
+    "en": "Cyan Sharestone",
+    "mod": "Pedra de Compartilhamento Ciano"
+  },
+  "block.waystones.purple_sharestone": {
+    "en": "Purple Sharestone",
+    "mod": "Pedra de Compartilhamento Roxa"
+  },
+  "block.waystones.blue_sharestone": {
+    "en": "Blue Sharestone",
+    "mod": "Pedra de Compartilhamento Azul"
+  },
+  "block.waystones.brown_sharestone": {
+    "en": "Brown Sharestone",
+    "mod": "Pedra de Compartilhamento Marrom"
+  },
+  "block.waystones.green_sharestone": {
+    "en": "Green Sharestone",
+    "mod": "Pedra de Compartilhamento Verde"
+  },
+  "block.waystones.red_sharestone": {
+    "en": "Red Sharestone",
+    "mod": "Pedra de Compartilhamento Vermelha"
+  },
+  "block.waystones.black_sharestone": {
+    "en": "Black Sharestone",
+    "mod": "Pedra de Compartilhamento Preta"
+  },
+  "block.waystones.warp_plate": {
+    "en": "Warp Plate",
+    "mod": "Placa de Teletransporte"
+  },
+  "block.waystones.warp_portal": {
+    "en": "Warp Portal"
+  },
+  "block.waystones.fleeting_memorial": {
+    "en": "Fleeting Memorial"
+  },
+  "block.waystones.white_portstone": {
+    "en": "Portstone",
+    "mod": "Pedra de Portal"
+  },
+  "block.waystones.orange_portstone": {
+    "en": "Orange Portstone",
+    "mod": "Pedra de Portal Laranja"
+  },
+  "block.waystones.magenta_portstone": {
+    "en": "Magenta Portstone",
+    "mod": "Pedra de Portal Magenta"
+  },
+  "block.waystones.light_blue_portstone": {
+    "en": "Light Blue Portstone",
+    "mod": "Pedra de Portal Azul-claro"
+  },
+  "block.waystones.yellow_portstone": {
+    "en": "Yellow Portstone",
+    "mod": "Pedra de Portal Amarela"
+  },
+  "block.waystones.lime_portstone": {
+    "en": "Lime Portstone",
+    "mod": "Pedra de Portal Lima"
+  },
+  "block.waystones.pink_portstone": {
+    "en": "Pink Portstone",
+    "mod": "Pedra de Portal Rosa"
+  },
+  "block.waystones.gray_portstone": {
+    "en": "Gray Portstone",
+    "mod": "Pedra de Portal Cinza"
+  },
+  "block.waystones.light_gray_portstone": {
+    "en": "Light Gray Portstone",
+    "mod": "Pedra de Portal Cinza-claro"
+  },
+  "block.waystones.cyan_portstone": {
+    "en": "Cyan Portstone",
+    "mod": "Pedra de Portal Ciano"
+  },
+  "block.waystones.purple_portstone": {
+    "en": "Purple Portstone",
+    "mod": "Pedra de Portal Roxa"
+  },
+  "block.waystones.blue_portstone": {
+    "en": "Blue Portstone",
+    "mod": "Pedra de Portal Azul"
+  },
+  "block.waystones.brown_portstone": {
+    "en": "Brown Portstone",
+    "mod": "Pedra de Portal Marrom"
+  },
+  "block.waystones.green_portstone": {
+    "en": "Green Portstone",
+    "mod": "Pedra de Portal Verde"
+  },
+  "block.waystones.red_portstone": {
+    "en": "Red Portstone",
+    "mod": "Pedra de Portal Vermelha"
+  },
+  "block.waystones.black_portstone": {
+    "en": "Black Portstone",
+    "mod": "Pedra de Portal Preta"
+  },
+  "item.waystones.warp_scroll": {
+    "en": "Warp Scroll",
+    "mod": "Pergaminho de Teletransporte"
+  },
+  "item.waystones.warp_scroll_bound": {
+    "en": "Warp Scroll (Bound)",
+    "mod": "Pergaminho de Teletransporte (Vinculado)"
+  },
+  "item.waystones.portal_scroll": {
+    "en": "Portal Scroll"
+  },
+  "item.waystones.return_scroll": {
+    "en": "Return Scroll",
+    "mod": "Pergaminho de Retorno"
+  },
+  "item.waystones.warp_stone": {
+    "en": "Warp Stone",
+    "mod": "Pedra de Teletransporte"
+  },
+  "item.waystones.blank_scroll": {
+    "en": "Blank Scroll",
+    "mod": "Pergaminho em Branco"
+  },
+  "item.waystones.bound_scroll": {
+    "en": "Bound Scroll",
+    "mod": "Pergaminho Vinculado"
+  },
+  "item.waystones.warp_dust": {
+    "en": "Warp Dust",
+    "mod": "Pó de Teletransporte"
+  },
+  "item.waystones.dormant_shard": {
+    "en": "Dormant Shard",
+    "mod": "Fragmento Adormecido"
+  },
+  "item.waystones.attuned_shard": {
+    "en": "Attuned Shard",
+    "mod": "Fragmento Sintonizado"
+  },
+  "item.waystones.crumbling_attuned_shard": {
+    "en": "Crumbling Attuned Shard",
+    "mod": "Fragmento Sintonizado Desgastado"
+  },
+  "item.waystones.deepslate_shard": {
+    "en": "Deepslate Shard",
+    "mod": "Fragmento de Ardosiabissal"
+  },
+  "item.waystones.twinbound_feather": {
+    "en": "Twinbound Feather"
+  },
+  "item.waystones.epitaph": {
+    "en": "Epitaph"
+  },
+  "container.waystones.waystone_settings": {
+    "en": "Edit %s",
+    "mod": "Editar %s"
+  },
+  "container.waystones.personal_waystone_settings": {
+    "en": "%s"
+  },
+  "container.waystones.waystone_modifiers": {
+    "en": "Warp Modifiers",
+    "mod": "Modificadores de Teletransporte"
+  },
+  "container.waystones.waystone_selection": {
+    "en": "Select your destination",
+    "mod": "Selecione seu destino:"
+  },
+  "container.waystones.manage_waystones": {
+    "en": "Manage Waystones"
+  },
+  "container.waystones.manage_groups": {
+    "en": "Manage Groups"
+  },
+  "container.waystones.edit_group": {
+    "en": "Edit Group"
+  },
+  "gui.waystones.manage_waystones.drag_to_reorder": {
+    "en": "Drag to reorder. Double-click to move to top. Shift-double-click to move to bottom."
+  },
+  "gui.waystones.manage_waystones.hide_waystone": {
+    "en": "Hide Waystone"
+  },
+  "gui.waystones.manage_waystones.show_waystone": {
+    "en": "Show Waystone"
+  },
+  "gui.waystones.manage_groups.no_groups": {
+    "en": "There are no groups available."
+  },
+  "gui.waystones.manage_groups.create": {
+    "en": "Create Group"
+  },
+  "gui.waystones.manage_groups.limit_reached": {
+    "en": "Group limit reached"
+  },
+  "gui.waystones.manage_groups.hide_group": {
+    "en": "Hide Inbuilt Group"
+  },
+  "gui.waystones.manage_groups.show_group": {
+    "en": "Unhide Inbuilt Group"
+  },
+  "gui.waystones.manage_groups.save": {
+    "en": "Save"
+  },
+  "gui.waystones.manage_groups.unnamed_group": {
+    "en": "Unnamed Group"
+  },
+  "color.waystones.group.white": {
+    "en": "White"
+  },
+  "color.waystones.group.gold": {
+    "en": "Gold"
+  },
+  "color.waystones.group.light_purple": {
+    "en": "Light Purple"
+  },
+  "color.waystones.group.aqua": {
+    "en": "Aqua"
+  },
+  "color.waystones.group.yellow": {
+    "en": "Yellow"
+  },
+  "color.waystones.group.green": {
+    "en": "Green"
+  },
+  "color.waystones.group.red": {
+    "en": "Red"
+  },
+  "color.waystones.group.gray": {
+    "en": "Gray"
+  },
+  "color.waystones.group.dark_gray": {
+    "en": "Dark Gray"
+  },
+  "color.waystones.group.dark_aqua": {
+    "en": "Dark Aqua"
+  },
+  "color.waystones.group.dark_purple": {
+    "en": "Dark Purple"
+  },
+  "color.waystones.group.blue": {
+    "en": "Blue"
+  },
+  "color.waystones.group.dark_blue": {
+    "en": "Dark Blue"
+  },
+  "color.waystones.group.dark_green": {
+    "en": "Dark Green"
+  },
+  "color.waystones.group.dark_red": {
+    "en": "Dark Red"
+  },
+  "color.waystones.group.black": {
+    "en": "Black"
+  },
+  "waystones.groups.community_hubs": {
+    "en": "Community Hubs"
+  },
+  "waystones.groups.dimension": {
+    "en": "Dimension"
+  },
+  "waystones.groups.dungeons": {
+    "en": "Dungeons"
+  },
+  "waystones.groups.favorites": {
+    "en": "Favorites"
+  },
+  "waystones.groups.global": {
+    "en": "Global Waystones"
+  },
+  "waystones.groups.overworld": {
+    "en": "Overworld"
+  },
+  "waystones.groups.players": {
+    "en": "Players"
+  },
+  "waystones.groups.player_homes": {
+    "en": "Player Homes"
+  },
+  "waystones.groups.resource_sites": {
+    "en": "Resource Sites"
+  },
+  "waystones.groups.teams": {
+    "en": "Teams"
+  },
+  "waystones.groups.villages": {
+    "en": "Villages"
+  },
+  "waystones.groups.dimension.minecraft.overworld": {
+    "en": "Overworld"
+  },
+  "waystones.groups.dimension.minecraft.the_nether": {
+    "en": "The Nether"
+  },
+  "waystones.groups.dimension.minecraft.the_end": {
+    "en": "The End"
+  },
+  "container.waystones.waystone_admin_selection": {
+    "en": "Select which waystone of <%s> you would like to visit:",
+    "mod": "Selecione qual Obelisco de <%s> você gostaria de visitar:"
+  },
+  "container.waystones.waystone": {
+    "en": "Waystone",
+    "mod": "Obelisco"
+  },
+  "container.waystones.white_portstone": {
+    "en": "Portstone",
+    "mod": "Pedra de Portal"
+  },
+  "container.waystones.orange_portstone": {
+    "en": "Orange Portstone",
+    "mod": "Pedra de Portal Laranja"
+  },
+  "container.waystones.magenta_portstone": {
+    "en": "Magenta Portstone",
+    "mod": "Pedra de Portal Magenta"
+  },
+  "container.waystones.light_blue_portstone": {
+    "en": "Light Blue Portstone",
+    "mod": "Pedra de Portal Azul-claro"
+  },
+  "container.waystones.yellow_portstone": {
+    "en": "Yellow Portstone",
+    "mod": "Pedra de Portal Amarela"
+  },
+  "container.waystones.lime_portstone": {
+    "en": "Lime Portstone",
+    "mod": "Pedra de Portal Lima"
+  },
+  "container.waystones.pink_portstone": {
+    "en": "Pink Portstone",
+    "mod": "Pedra de Portal Rosa"
+  },
+  "container.waystones.gray_portstone": {
+    "en": "Gray Portstone",
+    "mod": "Pedra de Portal Cinza"
+  },
+  "container.waystones.light_gray_portstone": {
+    "en": "Light Gray Portstone",
+    "mod": "Pedra de Portal Cinza-claro"
+  },
+  "container.waystones.cyan_portstone": {
+    "en": "Cyan Portstone",
+    "mod": "Pedra de Portal Ciano"
+  },
+  "container.waystones.purple_portstone": {
+    "en": "Purple Portstone",
+    "mod": "Pedra de Portal Roxa"
+  },
+  "container.waystones.blue_portstone": {
+    "en": "Blue Portstone",
+    "mod": "Pedra de Portal Azul"
+  },
+  "container.waystones.brown_portstone": {
+    "en": "Brown Portstone",
+    "mod": "Pedra de Portal Marrom"
+  },
+  "container.waystones.green_portstone": {
+    "en": "Green Portstone",
+    "mod": "Pedra de Portal Verde"
+  },
+  "container.waystones.red_portstone": {
+    "en": "Red Portstone",
+    "mod": "Pedra de Portal Vermelha"
+  },
+  "container.waystones.black_portstone": {
+    "en": "Black Portstone",
+    "mod": "Pedra de Portal Preta"
+  },
+  "container.waystones.sharestone": {
+    "en": "Sharestone",
+    "mod": "Pedra de Compartilhamento"
+  },
+  "container.waystones.warp_plate": {
+    "en": "Warp Plate",
+    "mod": "Placa de Teletransporte"
+  },
+  "container.waystones.fleeting_memorial": {
+    "en": "Fleeting Memorial"
+  },
+  "gui.waystones.waystone_selection.next_page": {
+    "en": "Next",
+    "mod": "Próximo"
+  },
+  "gui.waystones.waystone_selection.previous_page": {
+    "en": "Previous",
+    "mod": "Anterior"
+  },
+  "gui.waystones.waystone_selection.current_location": {
+    "en": "Current Location: %s",
+    "mod": "Localização Atual: %s"
+  },
+  "gui.waystones.waystone_selection.manage": {
+    "en": "Manage"
+  },
+  "gui.waystones.waystone_selection.back": {
+    "en": "Back"
+  },
+  "gui.waystones.waystone_selection.edit_personal_settings": {
+    "en": "Personal Settings"
+  },
+  "gui.waystones.waystone_selection.sort": {
+    "en": "Sort: %s"
+  },
+  "gui.waystones.waystone_selection.sort.manual": {
+    "en": "Manual"
+  },
+  "gui.waystones.waystone_selection.sort.name": {
+    "en": "By Name"
+  },
+  "gui.waystones.waystone_selection.sort.distance": {
+    "en": "By Distance"
+  },
+  "gui.waystones.waystone_selection.unnamed_waystone": {
+    "en": "<unnamed>",
+    "mod": "<sem nome>"
+  },
+  "gui.waystones.waystone_selection.hold_shift_to_delete": {
+    "en": "Hold shift and click to delete",
+    "mod": "Segure Shift e clique para excluir"
+  },
+  "gui.waystones.waystone_selection.click_to_delete": {
+    "en": "Click to delete",
+    "mod": "Clique para excluir"
+  },
+  "gui.waystones.waystone_selection.deleting_global_for_all": {
+    "en": "This will remove the waystone for everyone.",
+    "mod": "Isso removerá o Obelisco para todos."
+  },
+  "gui.waystones.waystone_selection.no_waystones_activated": {
+    "en": "You have not activated any waystones yet.",
+    "mod": "Você ainda não ativou nenhum obelisco."
+  },
+  "gui.waystones.waystone_selection.no_sharestones_available": {
+    "en": "There are no matching Sharestones to teleport to."
+  },
+  "gui.waystones.waystone_selection.level_requirement": {
+    "en": "Level Cost: %d",
+    "mod": "Custo de Nível: %d"
+  },
+  "gui.waystones.waystone_selection.xp_requirement": {
+    "en": "Experience Cost: %d",
+    "mod": "Custo de Experiência: %d"
+  },
+  "gui.waystones.waystone_selection.item_requirement": {
+    "en": "Item Cost: %d %s",
+    "mod": "Custo de Item: %d %s"
+  },
+  "gui.waystones.waystone_selection.twinbound_feather_requirement": {
+    "en": "%s"
+  },
+  "gui.waystones.waystone_selection.epitaph_requirement": {
+    "en": "%s"
+  },
+  "gui.waystones.waystone_selection.no_xp_requirement": {
+    "en": "Experience Cost: Free",
+    "mod": "Custo de Experiência: Grátis"
+  },
+  "gui.waystones.waystone_selection.twinbound_feather": {
+    "en": "%s"
+  },
+  "gui.waystones.waystone_settings.modifiers_active": {
+    "en": "%d modifiers active",
+    "mod": "%d modificadores ativos"
+  },
+  "gui.waystones.waystone_settings.no_modifiers_active": {
+    "en": "No modifiers active",
+    "mod": "Nenhum modificador ativo"
+  },
+  "gui.waystones.waystone_settings.personal_settings": {
+    "en": "Personal Settings"
+  },
+  "gui.waystones.waystone_settings.save": {
+    "en": "Save",
+    "mod": "Salvar"
+  },
+  "gui.waystones.waystone_settings.close": {
+    "en": "Close",
+    "mod": "Fechar"
+  },
+  "gui.waystones.waystone_settings.manage_modifiers": {
+    "en": "Manage Modifiers",
+    "mod": "Gerenciar Modificadores"
+  },
+  "gui.waystones.personal_waystone_settings.configure_waystone": {
+    "en": "Edit Waystone"
+  },
+  "gui.waystones.personal_waystone_settings.no_alias": {
+    "en": "No alias"
+  },
+  "gui.waystones.personal_waystone_settings.favorite": {
+    "en": "Favorite"
+  },
+  "gui.waystones.personal_waystone_settings.no_group": {
+    "en": "No Group"
+  },
+  "gui.waystones.personal_waystone_settings.no_groups_defined": {
+    "en": "No groups defined"
+  },
+  "gui.waystones.personal_waystone_settings.save": {
+    "en": "Save"
+  },
+  "gui.waystones.waystone_settings.visibility.activation": {
+    "en": "Visible upon Activation",
+    "mod": "Visível ao Ativar"
+  },
+  "gui.waystones.waystone_settings.visibility.global": {
+    "en": "Visible to Everyone",
+    "mod": "Visível para Todos"
+  },
+  "gui.waystones.waystone_settings.visibility.shard_only": {
+    "en": "Teleports via Attuned Shard",
+    "mod": "Teleporta via Fragmento Sintonizado"
+  },
+  "gui.waystones.waystone_settings.visibility.orange_sharestone": {
+    "en": "Visible to Orange Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Laranja"
+  },
+  "gui.waystones.waystone_settings.visibility.magenta_sharestone": {
+    "en": "Visible to Magenta Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Magenta"
+  },
+  "gui.waystones.waystone_settings.visibility.light_blue_sharestone": {
+    "en": "Visible to Light Blue Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Azul-claro"
+  },
+  "gui.waystones.waystone_settings.visibility.yellow_sharestone": {
+    "en": "Visible to Yellow Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Amarelas"
+  },
+  "gui.waystones.waystone_settings.visibility.lime_sharestone": {
+    "en": "Visible to Lime Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Lima"
+  },
+  "gui.waystones.waystone_settings.visibility.pink_sharestone": {
+    "en": "Visible to Pink Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Rosa"
+  },
+  "gui.waystones.waystone_settings.visibility.gray_sharestone": {
+    "en": "Visible to Gray Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Cinza"
+  },
+  "gui.waystones.waystone_settings.visibility.light_gray_sharestone": {
+    "en": "Visible to Light Gray Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Cinza-claro"
+  },
+  "gui.waystones.waystone_settings.visibility.cyan_sharestone": {
+    "en": "Visible to Cyan Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Ciano"
+  },
+  "gui.waystones.waystone_settings.visibility.purple_sharestone": {
+    "en": "Visible to Purple Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Roxas"
+  },
+  "gui.waystones.waystone_settings.visibility.blue_sharestone": {
+    "en": "Visible to Blue Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Azuis"
+  },
+  "gui.waystones.waystone_settings.visibility.brown_sharestone": {
+    "en": "Visible to Brown Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Marrom"
+  },
+  "gui.waystones.waystone_settings.visibility.green_sharestone": {
+    "en": "Visible to Green Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Verdes"
+  },
+  "gui.waystones.waystone_settings.visibility.red_sharestone": {
+    "en": "Visible to Red Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Vermelhas"
+  },
+  "gui.waystones.waystone_settings.visibility.black_sharestone": {
+    "en": "Visible to Black Sharestones",
+    "mod": "Visível para Pedras de Compartilhamento Pretas"
+  },
+  "gui.waystones.waystone_settings.visibility.sharestones": {
+    "en": "Visible to matching Sharestones"
+  },
+  "gui.waystones.waystone_settings.visibility.team": {
+    "en": "Visible to Team"
+  },
+  "gui.waystones.group_settings.color": {
+    "en": "Label Color: %s"
+  },
+  "gui.waystones.group_settings.icon": {
+    "en": "Icon: %s"
+  },
+  "gui.waystones.inventory.no_waystones_activated": {
+    "en": "You have not activated any waystones yet.",
+    "mod": "Você ainda não ativou nenhum obelisco."
+  },
+  "gui.waystones.inventory.confirm_return": {
+    "en": "Do you really want to warp back to this waystone?",
+    "mod": "Você realmente quer se teletransportar de volta para este obelisco?"
+  },
+  "gui.waystones.inventory.confirm_return_bound_to": {
+    "en": "Bound to: %s",
+    "mod": "Vinculado a: %s"
+  },
+  "gui.waystones.inventory.return_to_waystone": {
+    "en": "Return to Waystone ...",
+    "mod": "Retornar ao Obelisco ..."
+  },
+  "gui.waystones.inventory.return_to_nearest_waystone": {
+    "en": "Return to Nearest Waystone",
+    "mod": "Retornar ao Obelisco Mais Próximo"
+  },
+  "gui.waystones.waystone_selection.return_to_portal": {
+    "en": "Return to Portal"
+  },
+  "chat.waystones.waystone_activated": {
+    "en": "Activated Waystone: %s",
+    "mod": "Obelisco Ativado: %s"
+  },
+  "chat.waystones.scroll_bound": {
+    "en": "Scroll bound: %s",
+    "mod": "Pergaminho vinculado: %s"
+  },
+  "chat.waystones.scroll_not_yet_bound": {
+    "en": "This scroll is not bound to a waystone.",
+    "mod": "Este pergaminho não está vinculado a um obelisco."
+  },
+  "chat.waystones.cannot_dimension_warp": {
+    "en": "You cannot warp between these worlds.",
+    "mod": "Você não pode se teletransportar entre estes mundos."
+  },
+  "chat.waystones.waystone_missing": {
+    "en": "The waystone you tried to teleport to is currently being moved or has gone missing.",
+    "mod": "O Obelisco para o qual você tentou se teletransportar está sendo movido ou desapareceu."
+  },
+  "chat.waystones.cannot_transport_leashed": {
+    "en": "You cannot take leashed mobs with you",
+    "mod": "Você não pode levar criaturas no laço com você"
+  },
+  "chat.waystones.cannot_transport_leashed_dimensional": {
+    "en": "You cannot take leashed mobs with you between worlds",
+    "mod": "Você não pode levar criaturas no laço com você entre mundos"
+  },
+  "chat.waystones.cannot_transport_this_leashed": {
+    "en": "You cannot take this mob with you",
+    "mod": "Você não pode levar esta criatura com você"
+  },
+  "chat.waystones.only_owner_can_edit": {
+    "en": "Only the owner may edit this waystone.",
+    "mod": "Apenas o dono pode editar este obelisco."
+  },
+  "chat.waystones.only_creative_can_edit": {
+    "en": "Only creative users may edit this waystone.",
+    "mod": "Apenas usuários no criativo podem editar este obelisco."
+  },
+  "chat.waystones.waystone_to_waystone_disabled": {
+    "en": "You touch the waystone, but nothing happens.",
+    "mod": "Você toca o obelisco, mas nada acontece."
+  },
+  "chat.waystones.warp_plate_has_no_target": {
+    "en": "This warp plate is not bound to another warp plate yet.",
+    "mod": "Esta placa de teletransporte ainda não está vinculada a outra placa."
+  },
+  "chat.waystones.warp_plate_has_invalid_target": {
+    "en": "The shard inside this warp plate has lost its attunement.",
+    "mod": "O fragmento dentro desta placa de teletransporte perdeu sua sintonia."
+  },
+  "chat.waystones.cannot_break_waystone": {
+    "en": "You cannot break this waystone.",
+    "mod": "Você não pode quebrar este obelisco."
+  },
+  "chat.waystones.warp_portal_no_space": {
+    "en": "There is no space to open a Warp Portal here."
+  },
+  "chat.waystones.warp_portal_attunement_lost": {
+    "en": "This portal has closed because its target was destroyed."
+  },
+  "chat.waystones.not_enough_xp": {
+    "en": "You do not have enough experience to teleport.",
+    "mod": "Você não tem experiência suficiente para se teletransportar."
+  },
+  "chat.waystones.requirements_not_met": {
+    "en": "You do not meet the requirements to teleport."
+  },
+  "chat.waystones.teleport_no_longer_valid": {
+    "en": "The teleport could not be completed."
+  },
+  "chat.waystones.source_item_missing": {
+    "en": "You stopped holding the item to teleport."
+  },
+  "chat.waystones.source_waystone_out_of_range": {
+    "en": "You moved too far away from the waystone."
+  },
+  "chat.waystones.teleport_failed": {
+    "en": "The teleport failed."
+  },
+  "chat.waystones.destination_out_of_bounds": {
+    "en": "The destination is outside the world bounds."
+  },
+  "chat.waystones.destination_chunk_load_failed": {
+    "en": "The destination could not be loaded."
+  },
+  "tooltip.waystones.cooldown_left": {
+    "en": "Cooldown: %d seconds",
+    "mod": "Recarga: %d segundos"
+  },
+  "tooltip.waystones.bound_to": {
+    "en": "Bound to: %s",
+    "mod": "Vinculado a: %s"
+  },
+  "tooltip.waystones.bound_to_none": {
+    "en": "None",
+    "mod": "Nenhum"
+  },
+  "tooltip.waystones.portstone": {
+    "en": "Can not be teleported to.",
+    "mod": "Não pode ser usado como destino de teletransporte."
+  },
+  "tooltip.waystones.orange_sharestone": {
+    "en": "Teleport to any other Orange Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Laranja"
+  },
+  "tooltip.waystones.magenta_sharestone": {
+    "en": "Teleport to any other Magenta Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Magenta"
+  },
+  "tooltip.waystones.light_blue_sharestone": {
+    "en": "Teleport to any other Light Blue Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Azul-claro"
+  },
+  "tooltip.waystones.yellow_sharestone": {
+    "en": "Teleport to any other Yellow Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Amarela"
+  },
+  "tooltip.waystones.lime_sharestone": {
+    "en": "Teleport to any other Lime Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Lima"
+  },
+  "tooltip.waystones.pink_sharestone": {
+    "en": "Teleport to any other Pink Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Rosa"
+  },
+  "tooltip.waystones.gray_sharestone": {
+    "en": "Teleport to any other Gray Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Cinza"
+  },
+  "tooltip.waystones.light_gray_sharestone": {
+    "en": "Teleport to any other Light Gray Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Cinza-claro"
+  },
+  "tooltip.waystones.cyan_sharestone": {
+    "en": "Teleport to any other Cyan Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Ciano"
+  },
+  "tooltip.waystones.purple_sharestone": {
+    "en": "Teleport to any other Purple Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Roxa"
+  },
+  "tooltip.waystones.blue_sharestone": {
+    "en": "Teleport to any other Blue Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Azul"
+  },
+  "tooltip.waystones.brown_sharestone": {
+    "en": "Teleport to any other Brown Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Marrom"
+  },
+  "tooltip.waystones.green_sharestone": {
+    "en": "Teleport to any other Green Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Verde"
+  },
+  "tooltip.waystones.red_sharestone": {
+    "en": "Teleport to any other Red Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Vermelha"
+  },
+  "tooltip.waystones.black_sharestone": {
+    "en": "Teleport to any other Black Sharestone",
+    "mod": "Teletransportar para qualquer outra Pedra de Compartilhamento Preta"
+  },
+  "tooltip.waystones.attuned_shard.move_to_other_warp_plate": {
+    "en": "Bring this shard to another warp plate.",
+    "mod": "Leve este fragmento para outra placa de teletransporte."
+  },
+  "tooltip.waystones.attuned_shard.plug_into_warp_plate": {
+    "en": "Insert this shard into a warp plate.",
+    "mod": "Insira este fragmento em uma placa de teletransporte."
+  },
+  "tooltip.waystones.attuned_shard.attunement_crumbling": {
+    "en": "It will be consumed on next teleport.",
+    "mod": "Será consumido no próximo teletransporte."
+  },
+  "tooltip.waystones.attuned_shard.attunement_lost": {
+    "en": "This shard has lost its attunement.",
+    "mod": "Este fragmento perdeu sua sintonia."
+  },
+  "tooltip.waystones.dormant_shard.plug_into_warp_plate": {
+    "en": "Insert this shard into a warp plate to attune it.",
+    "mod": "Insira este fragmento em uma placa de teletransporte para sintonizá-lo."
+  },
+  "tooltip.waystones.deepslate_shard.plug_into_warp_plate": {
+    "en": "Insert this shard into a warp plate to lock it.",
+    "mod": "Insira este fragmento em uma placa de teletransporte para bloqueá-la."
+  },
+  "tooltip.waystones.not_enough_xp": {
+    "en": "Not enough experience! (%d levels needed)",
+    "mod": "Experiência insuficiente! (necessário %d níveis)"
+  },
+  "tooltip.waystones.undiscovered": {
+    "en": "Undiscovered",
+    "mod": "Não descoberto"
+  },
+  "tooltip.waystones.edit_restricted": {
+    "en": "This waystone cannot be edited.",
+    "mod": "Este Obelisco não pode ser editado."
+  },
+  "tooltip.waystones.blank_scroll": {
+    "en": "Use this scroll on a waystone to bind it.",
+    "mod": "Use este pergaminho em um Obelisco para vinculá-lo."
+  },
+  "stat.waystones.waystone_activated": {
+    "en": "Waystones Activated",
+    "mod": "Obeliscos Ativados"
+  },
+  "waystones.untitled_waystone": {
+    "en": "Untitled Waystone",
+    "mod": "Obelisco Sem Título"
+  },
+  "waystones:warp_plate": {
+    "en": "Warp Plate",
+    "mod": "Placa de Teletransporte"
+  },
+  "commands.waystones.count": {
+    "en": "%s has %d waystones activated and owns %d of those",
+    "mod": "%s possui %d obeliscos ativados e é dono de %d deles"
+  },
+  "commands.waystones.list.header": {
+    "en": "Waystones (x, y, z) by %s (owned only):",
+    "mod": "Obeliscos (x, y, z) de %s (apenas próprios):"
+  },
+  "commands.waystones.list.entry.owned": {
+    "en": "-     owned %s (%s): %s",
+    "mod": "-     próprio %s (%s): %s"
+  },
+  "commands.waystones.list.entry.activated": {
+    "en": "- activated %s (%s): %s",
+    "mod": "- ativado %s (%s): %s"
+  },
+  "commands.waystones.list.footer": {
+    "en": "%d waystones owned",
+    "mod": "%d obeliscos próprios"
+  },
+  "commands.waystones.list.all.header": {
+    "en": "Waystones (x, y, z) by %s:",
+    "mod": "Obeliscos (x, y, z) de %s:"
+  },
+  "commands.waystones.list.all.footer": {
+    "en": "%d waystones total, %d owned",
+    "mod": "%d obeliscos no total, %d próprios"
+  },
+  "commands.waystones.list.coordinates": {
+    "en": "%d, %d, %d"
+  },
+  "commands.waystones.list.in_dimension": {
+    "en": "in %s",
+    "mod": "em %s"
+  },
+  "commands.waystones.list.at_distance": {
+    "en": "at %d blocks away",
+    "mod": "a %d blocos de distância"
+  },
+  "commands.waystones.activate.success.single": {
+    "en": "Activated waystone %s for %s",
+    "mod": "Obelisco %s ativado para %s"
+  },
+  "commands.waystones.activate.success.multiple": {
+    "en": "Activated waystone %s for %d players",
+    "mod": "Obelisco %s ativado para %d jogadores"
+  },
+  "commands.waystones.forget.success.single": {
+    "en": "Deactivated waystone %s for %s",
+    "mod": "Obelisco %s desativado para %s"
+  },
+  "commands.waystones.forget.success.multiple": {
+    "en": "Deactivated waystone %s for %d players",
+    "mod": "Obelisco %s desativado para %d jogadores"
+  },
+  "commands.waystones.forget.all.success.single": {
+    "en": "Deactivated all waystones for %s",
+    "mod": "Desativados todos os obeliscos para %s"
+  },
+  "commands.waystones.forget.all.success.multiple": {
+    "en": "Deactivated all waystones for %d players",
+    "mod": "Desativados todos os obeliscos para %d jogadores"
+  },
+  "commands.waystones.cooldown.reset.all.success.single": {
+    "en": "Reset all cooldowns for %s",
+    "mod": "Resetadas todas as recargas para %s"
+  },
+  "commands.waystones.cooldown.reset.all.success.multiple": {
+    "en": "Reset all cooldowns for %d players",
+    "mod": "Resetadas todas as recargas para %d jogadores"
+  },
+  "commands.waystones.cooldown.reset.success.single": {
+    "en": "Reset cooldown %s for %s",
+    "mod": "Resetada recarga %s para %s"
+  },
+  "commands.waystones.cooldown.reset.success.multiple": {
+    "en": "Reset cooldown %s for %d players",
+    "mod": "Resetada recarga %s para %d jogadores"
+  },
+  "commands.waystones.cooldown.add.success.single": {
+    "en": "Added %d seconds to cooldown %s for %s"
+  },
+  "commands.waystones.cooldown.add.success.multiple": {
+    "en": "Added %d seconds to cooldown %s for %d players"
+  },
+  "commands.waystones.cooldown.set.success.single": {
+    "en": "Set cooldown %s to %d seconds for %s"
+  },
+  "commands.waystones.cooldown.set.success.multiple": {
+    "en": "Set cooldown %s to %d seconds for %d players"
+  },
+  "commands.waystones.twinbound.success": {
+    "en": "Linked Twinbound Feathers for %s and %s"
+  },
+  "commands.waystones.twinbound.already_linked": {
+    "en": "%s and %s already have linked Twinbound Feathers"
+  },
+  "commands.waystones.twinbound.same_player": {
+    "en": "Choose two different players"
+  },
+  "commands.waystones.twinbound.no_space": {
+    "en": "%s needs a free inventory slot for a Twinbound Feather"
+  },
+  "commands.waystones.waystone_not_found": {
+    "en": "Waystone not found at this position",
+    "mod": "Obelisco não encontrado nesta posição"
+  },
+  "waystones.configuration.title": {
+    "en": "Waystones"
+  },
+  "waystones.configuration.general": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "waystones.configuration.general.restrictedWaystones": {
+    "en": "Restricted Waystones",
+    "mod": "Obeliscos Restritos"
+  },
+  "waystones.configuration.general.restrictedWaystones.tooltip": {
+    "en": "List of waystone origins that should prevent others from editing. PLAYER is special in that it allows only edits by the owner of the waystone.",
+    "mod": "Lista de origens do obelisco que devem impedir outros de editar. PLAYER é especial, pois permite edições apenas pelo dono do obelisco."
+  },
+  "waystones.configuration.general.allowEveryoneToManageGlobalWaystones": {
+    "en": "Allow Global Waystones for Everyone"
+  },
+  "waystones.configuration.general.allowEveryoneToManageGlobalWaystones.tooltip": {
+    "en": "Set to true to allow everyone to manage global waystones."
+  },
+  "waystones.configuration.general.allowedVisibilities": {
+    "en": "Allowed Visibilities (Deprecated)",
+    "mod": "Visibilidades Permitidas"
+  },
+  "waystones.configuration.general.allowedVisibilities.tooltip": {
+    "en": "Deprecated - use allowEveryoneToManageGlobalWaystones instead.",
+    "mod": "Adicione \"GLOBAL\" para permitir que todos os jogadores criem obelisco globais."
+  },
+  "waystones.configuration.general.defaultVisibility": {
+    "en": "Default Visibility",
+    "mod": "Visibilidades Padrão"
+  },
+  "waystones.configuration.general.defaultVisibility.tooltip": {
+    "en": "Set to \"GLOBAL\" to have newly placed or found waystones be global by default.",
+    "mod": "Defina como \"GLOBAL\" para que os obelisco recém-colocadas ou encontradas sejam globais por padrão."
+  },
+  "waystones.configuration.general.warpStoneUseTime": {
+    "en": "Warp Stone Use Time",
+    "mod": "Tempo de Uso da Pedra de Teleporte"
+  },
+  "waystones.configuration.general.warpStoneUseTime.tooltip": {
+    "en": "The time in ticks that it takes to use a warp stone. This is the charge-up time when holding right-click.",
+    "mod": "O tempo em ticks que leva para usar uma pedra de teleporte. Este é o tempo de carregamento ao segurar o botão direito."
+  },
+  "waystones.configuration.general.scrollUseTime": {
+    "en": "Scroll Use Time",
+    "mod": "Tempo de Uso do Pergaminho"
+  },
+  "waystones.configuration.general.scrollUseTime.tooltip": {
+    "en": "The time in ticks it takes to use a scroll. This is the charge-up time when holding right-click.",
+    "mod": "O tempo em ticks que leva para usar um pergaminho. Este é o tempo de carregamento ao segurar o botão direito."
+  },
+  "waystones.configuration.general.warpPlateUseTime": {
+    "en": "Warp Plate Use Time",
+    "mod": "Tempo de Uso da Chapa de Teleporte"
+  },
+  "waystones.configuration.general.warpPlateUseTime.tooltip": {
+    "en": "The time in ticks that it takes to use a warp plate. This is the time the player has to stand on top for.",
+    "mod": "O tempo em ticks que leva para usar uma chapa de teleporte. Este é o tempo que o jogador deve ficar em cima dela."
+  },
+  "waystones.configuration.general.warpPlateCooldownTime": {
+    "en": "Warp Plate Cooldown Time"
+  },
+  "waystones.configuration.general.warpPlateCooldownTime.tooltip": {
+    "en": "The time in ticks that an entity has to be off of a target warp plate before it can teleport from that same warp plate again."
+  },
+  "waystones.configuration.teleports": {
+    "en": "Teleports",
+    "mod": "Teletransportes"
+  },
+  "waystones.configuration.teleports.enableCosts": {
+    "en": "Enable Costs",
+    "mod": "Habilitar Custos"
+  },
+  "waystones.configuration.teleports.enableCosts.tooltip": {
+    "en": "Set to false to simply disable all xp costs. See warpRequirements for more fine-grained control.",
+    "mod": "Defina como falso para simplesmente desativar todos os custos de XP. Veja warpRequirements para um controle mais detalhado."
+  },
+  "waystones.configuration.teleports.enableCooldowns": {
+    "en": "Enable Cooldowns",
+    "mod": "Habilitar Recargas"
+  },
+  "waystones.configuration.teleports.enableCooldowns.tooltip": {
+    "en": "Set to false to simply disable all cooldowns. See warpRequirements for more fine-grained control.",
+    "mod": "Defina como falso para simplesmente desativar todas as recargas. Veja warpRequirements para um controle mais detalhado."
+  },
+  "waystones.configuration.teleports.enableDurability": {
+    "en": "Enable Durability"
+  },
+  "waystones.configuration.teleports.enableDurability.tooltip": {
+    "en": "Set to false to disable durability loss on warp stones."
+  },
+  "waystones.configuration.teleports.enableModifiers": {
+    "en": "Enable Modifiers",
+    "mod": "Habilitar Modificadores"
+  },
+  "waystones.configuration.teleports.enableModifiers.tooltip": {
+    "en": "Set to true to enable warp modifier items for applying status effects on teleports.",
+    "mod": "Defina como verdadeiro para ativar itens modificadores de teleporte para aplicar efeitos de status ao se teleportar."
+  },
+  "waystones.configuration.teleports.warpRequirements": {
+    "en": "Warp Requirements",
+    "mod": "Requisitos de Teleporte"
+  },
+  "waystones.configuration.teleports.warpRequirements.tooltip": {
+    "en": "List of warp requirements with comma-separated parameters in parentheses. Conditions can be defined as comma-separated list in square brackets. Will be applied in order.",
+    "mod": "Lista de requisitos de teleporte com parâmetros separados por vírgula entre parênteses. As condições podem ser definidas como uma lista separada por vírgulas entre colchetes. Serão aplicadas em ordem."
+  },
+  "waystones.configuration.teleports.transportPets": {
+    "en": "Transport Pets",
+    "mod": "Transportar Pets"
+  },
+  "waystones.configuration.teleports.transportPets.tooltip": {
+    "en": "Set to ENABLED to have nearby pets teleport with you. Set to SAME_DIMENSION to have nearby pets teleport with you only if you're not changing dimensions. Set to DISABLED to disable.",
+    "mod": "Defina como ENABLED para que pets próximos se teleportem com você. Defina como SAME_DIMENSION para que se teleportem apenas se você não mudar de dimensão. Defina como DISABLED para desativar."
+  },
+  "waystones.configuration.teleports.transportLeashed": {
+    "en": "Transport Leashed",
+    "mod": "Transportar Criaturas na Coleira"
+  },
+  "waystones.configuration.teleports.transportLeashed.tooltip": {
+    "en": "Set to ENABLED to have leashed mobs teleport with you. Set to SAME_DIMENSION to have leashed mobs teleport with you only if you're not changing dimensions. Set to DISABLED to disable.",
+    "mod": "Defina como ENABLED para que criaturas na coleira se teleportem com você. Defina como SAME_DIMENSION para que se teleportem apenas se você não mudar de dimensão. Defina como DISABLED para desativar."
+  },
+  "waystones.configuration.teleports.entityDenyList": {
+    "en": "Entity Deny List",
+    "mod": "Lista de Entidades Negadas"
+  },
+  "waystones.configuration.teleports.entityDenyList.tooltip": {
+    "en": "List of entities that cannot be teleported, either as pet, leashed, or on warp plates.",
+    "mod": "Lista de entidades que não podem ser teleportadas, seja como pet, na coleira ou em chapas de teleporte."
+  },
+  "waystones.configuration.inventoryButton": {
+    "en": "Inventory Button",
+    "mod": "Botão do Inventário"
+  },
+  "waystones.configuration.inventoryButton.inventoryButton": {
+    "en": "Inventory Button Mode",
+    "mod": "Modo do Botão de Inventário"
+  },
+  "waystones.configuration.inventoryButton.inventoryButton.tooltip": {
+    "en": "Set to 'NONE' for no inventory button. Set to 'NEAREST' for an inventory button that teleports to the nearest waystone. Set to 'ANY' for an inventory button that opens the waystone selection menu. Set to a waystone name for an inventory button that teleports to a specifically named waystone.",
+    "mod": "Defina como 'NONE' para nenhum botão. 'NEAREST' para um botão que teleporta para o obelisco mais próxima. 'ANY' para abrir o menu de seleção. Defina o nome de um obelisco para teleportar para um específico."
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonX": {
+    "en": "Warp Button X Position",
+    "mod": "Posição X do Botão de Teleporte"
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonX.tooltip": {
+    "en": "The x position of the inventory button in the inventory.",
+    "mod": "A posição X do botão de teleporte no inventário."
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonY": {
+    "en": "Warp Button Y Position",
+    "mod": "Posição Y do Botão de Teleporte"
+  },
+  "waystones.configuration.inventoryButton.inventoryButtonY.tooltip": {
+    "en": "The y position of the inventory button in the inventory.",
+    "mod": "A posição Y do botão de teleporte no inventário."
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonX": {
+    "en": "Creative Mode Warp Button X Position",
+    "mod": "Posição X do Botão no Criativo"
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonX.tooltip": {
+    "en": "The x position of the inventory button in the creative menu.",
+    "mod": "A posição X do botão de teleporte no menu do criativo."
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonY": {
+    "en": "Creative Mode Warp Button Y Position",
+    "mod": "Posição Y do Botão no Criativo"
+  },
+  "waystones.configuration.inventoryButton.creativeInventoryButtonY.tooltip": {
+    "en": "The y position of the inventory button in the creative menu.",
+    "mod": "A posição Y do botão de teleporte no menu do criativo."
+  },
+  "waystones.configuration.worldGen": {
+    "en": "World Generation",
+    "mod": "Geração de Mundo"
+  },
+  "waystones.configuration.worldGen.wildWaystoneStyle": {
+    "en": "Wild Waystone Style",
+    "mod": "Estilo de Obelisco Selvagem"
+  },
+  "waystones.configuration.worldGen.wildWaystoneStyle.tooltip": {
+    "en": "Set to 'DEFAULT' to only generate the normally textured waystones. Set to 'MOSSY' or 'SANDY' to generate all as that variant. Set to 'BIOME' to make the style depend on the biome it is generated in.",
+    "mod": "Defina como 'DEFAULT' para gerar apenas obeliscos normais. 'MOSSY' ou 'SANDY' para gerar todas dessa variante. 'BIOME' para depender do bioma onde for gerada."
+  },
+  "waystones.configuration.worldGen.chunksBetweenWildWaystones": {
+    "en": "Chunks Between Wild Waystones",
+    "mod": "Chunks entre Obeliscos Selvagens"
+  },
+  "waystones.configuration.worldGen.chunksBetweenWildWaystones.tooltip": {
+    "en": "Approximate chunk distance between wild waystones being generated. Set to 0 to disable generation.",
+    "mod": "Distância aproximada em chunks entre obeliscos selvagens geradas. Defina como 0 para desativar a geração."
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionAllowList": {
+    "en": "Dimension Allow List",
+    "mod": "Lista de Dimensões Permitidas"
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionAllowList.tooltip": {
+    "en": "List of dimensions that wild waystones are allowed to spawn in. If left empty, all dimensions except those in wildWaystonesDimensionDenyList will be able to spawn waystones, provided the biomes are in the `has_structure/waystone` tag.",
+    "mod": "Lista de dimensões onde os obeliscos selvagens podem surgir. Se vazio, todas exceto as da lista de negadas serão permitidas."
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionDenyList": {
+    "en": "Dimension Deny List",
+    "mod": "Lista de Dimensões Negadas"
+  },
+  "waystones.configuration.worldGen.wildWaystonesDimensionDenyList.tooltip": {
+    "en": "List of dimensions that wild waystones are not allowed to spawn in, even if the biome is in the `has_structure/waystone` tag. Only used if wildWaystonesDimensionAllowList is empty.",
+    "mod": "Lista de dimensões onde os obeliscos selvagens não podem surgir. Usada apenas se a lista de permitidas estiver vazia."
+  },
+  "waystones.configuration.worldGen.nameGenerationMode": {
+    "en": "Name Generation Mode",
+    "mod": "Modo de Geração de Nomes"
+  },
+  "waystones.configuration.worldGen.nameGenerationMode.tooltip": {
+    "en": "Set to 'PRESET_FIRST' to first use names from the nameGenerationPresets. Set to 'PRESET_ONLY' to use only those custom names. Set to 'MIXED' to have some waystones use custom names, and others random names.",
+    "mod": "Defina como 'PRESET_FIRST' para usar nomes pré-definidos primeiro. 'PRESET_ONLY' para usar apenas nomes customizados. 'MIXED' para misturar nomes customizados e aleatórios."
+  },
+  "waystones.configuration.worldGen.nameGenerationTemplate": {
+    "en": "Name Generation Template",
+    "mod": "Modelo de Geração de Nomes"
+  },
+  "waystones.configuration.worldGen.nameGenerationTemplate.tooltip": {
+    "en": "The template to use when generating new names. Supported placeholders are {Biome} (english biome name) and {MrPork} (the default name generator).",
+    "mod": "O modelo a ser usado ao gerar novos nomes. Espaços reservados suportados: {Biome} (nome do bioma em inglês) e {MrPork} (gerador de nomes padrão)."
+  },
+  "waystones.configuration.worldGen.nameGenerationPresets": {
+    "en": "Name Generation Presets",
+    "mod": "Nomes Pré-definidos"
+  },
+  "waystones.configuration.worldGen.nameGenerationPresets.tooltip": {
+    "en": "These names will be used for the PRESET name generation mode. See the nameGenerationMode option for more info.",
+    "mod": "Estes nomes serão usados para o modo de geração PRESET."
+  },
+  "waystones.configuration.worldGen.spawnInVillages": {
+    "en": "Spawn in Villages",
+    "mod": "Gerar em Vilas"
+  },
+  "waystones.configuration.worldGen.spawnInVillages.tooltip": {
+    "en": "Set to REGULAR to have waystones spawn in some villages. Set to FREQUENT to have waystones spawn in most villages. Set to DISABLED to disable waystone generation in villages. Waystones will only spawn in vanilla or supported villages.",
+    "mod": "Defina como REGULAR para gerar em algumas vilas. FREQUENT para a maioria das vilas. DISABLED para desativar. Funciona apenas em vilas Vanilla ou suportadas."
+  },
+  "waystones.configuration.client": {
+    "en": "Client Options",
+    "mod": "Opções do Cliente"
+  },
+  "waystones.configuration.client.disableTextGlow": {
+    "en": "Disable Text Glow",
+    "mod": "Desativar Brilho do Texto"
+  },
+  "waystones.configuration.client.disableTextGlow.tooltip": {
+    "en": "If enabled, the text overlay on waystones will no longer always render at full brightness.",
+    "mod": "Se ativado, a sobreposição de texto nos obeliscos não brilhará mais intensamente o tempo todo."
+  },
+  "waystones.configuration.compatibility": {
+    "en": "Mod Integrations",
+    "mod": "Integrações de Mods"
+  },
+  "waystones.configuration.compatibility.journeyMap": {
+    "en": "Enable JourneyMap Support",
+    "mod": "Habilitar Suporte ao JourneyMap"
+  },
+  "waystones.configuration.compatibility.journeyMap.tooltip": {
+    "en": "If enabled, JourneyMap waypoints will be created for each activated waystone.",
+    "mod": "Se ativado, marcos do JourneyMap serão criados para cada obelisco ativada."
+  },
+  "waystones.configuration.compatibility.preferJourneyMapIntegrationMod": {
+    "en": "Prefer 'JourneyMap Integration' mod",
+    "mod": "Preferir o mod 'JourneyMap Integration'"
+  },
+  "waystones.configuration.compatibility.preferJourneyMapIntegrationMod.tooltip": {
+    "en": "If enabled, JourneyMap waypoints will only be created if the mod 'JourneyMap Integration' is not installed.",
+    "mod": "Se ativado, marcos só serão criados se o mod 'JourneyMap Integration' não estiver instalado."
+  },
+  "waystones.configuration.compatibility.dynmap": {
+    "en": "Enable Dynmap Support",
+    "mod": "Habilitar Suporte ao Dynmap"
+  },
+  "waystones.configuration.compatibility.dynmap.tooltip": {
+    "en": "If enabled, Waystones will add markers for waystones and sharestones to Dynmap.",
+    "mod": "Se ativado, os obeliscos e Pedra de Compartilhamento aparecerão no Dynmap."
+  },
+  "waystones.configuration.blueMap": {
+    "en": "BlueMap"
+  },
+  "waystones.configuration.blueMap.enabled": {
+    "en": "Enable BlueMap Support",
+    "mod": "Habilitar Suporte ao BlueMap"
+  },
+  "waystones.configuration.blueMap.enabled.tooltip": {
+    "en": "Controls whether Waystones' BlueMap integration should be loaded",
+    "mod": "Controla se a integração dos obeliscos com o BlueMap deve ser carregada"
+  },
+  "waystones.configuration.blueMap.includeWaystones": {
+    "en": "Include Waystones",
+    "mod": "Incluir obeliscos"
+  },
+  "waystones.configuration.blueMap.includeWaystones.tooltip": {
+    "en": "If enabled, waystones will be tracked as markers on BlueMap",
+    "mod": "Se ativado, os obeliscos serão rastreados como marcadores no BlueMap"
+  },
+  "waystones.configuration.blueMap.includeSharestones": {
+    "en": "Include Sharestones",
+    "mod": "Incluir Pedras de Compartilhamento"
+  },
+  "waystones.configuration.blueMap.includeSharestones.tooltip": {
+    "en": "If enabled, sharestones will be tracked as markers on BlueMap",
+    "mod": "Se ativado, as Pedras de Compartilhamento serão rastreados como marcadores no BlueMap"
+  },
+  "waystones.configuration.blueMap.includeUndiscoveredWaystones": {
+    "en": "Include Undiscovered Waystones",
+    "mod": "Incluir obeliscos não descobertos"
+  },
+  "waystones.configuration.blueMap.includeUndiscoveredWaystones.tooltip": {
+    "en": "If enabled, undiscovered waystones will be tracked as markers on BlueMap",
+    "mod": "Se ativado, obeliscos não descobertos serão rastreados como marcadores no BlueMap"
+  },
+  "waystones.iconCredits": {
+    "en": "Icons by JoeCreates (CC-BY-SA 3.0)",
+    "mod": "Ícones por JoeCreates (CC-BY-SA 3.0)"
+  },
+  "waystones.map.untitled_waystone": {
+    "en": "Untitled Waystone",
+    "mod": "Obelisco Sem Título"
+  },
+  "config.jade.plugin_waystones.waystone": {
+    "en": "Waystones"
+  }
+}

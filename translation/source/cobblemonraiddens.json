@@ -1,15 +1,18 @@
 {
   "advancement.cobblemonraiddens.great_friend.title": {
-    "en": "The Great Friend"
+    "en": "The Great Friend",
+    "mod": "O grande amigo"
   },
   "advancement.cobblemonraiddens.great_friend.description": {
-    "en": "Use one of each Cheer."
+    "en": "Use one of each Cheer.",
+    "mod": "Utilize um de cada tipo de Apoio."
   },
   "advancement.cobblemonraiddens.join_raid.title": {
     "en": "Cobblemon Raid Dens"
   },
   "advancement.cobblemonraiddens.join_raid.description": {
-    "en": "Join your first raid."
+    "en": "Join your first raid.",
+    "mod": "Entre na sua primeira invasão."
   },
   "advancement.cobblemonraiddens.raid_adventure.title": {
     "en": "I'm Going on an Adventure!"
@@ -18,148 +21,218 @@
     "en": "Complete a raid adventure."
   },
   "advancement.cobblemonraiddens.raid_dynamax.title": {
-    "en": "A Dynamax Adventure"
+    "en": "A Dynamax Adventure",
+    "mod": "Uma aventura Dynamax"
   },
   "advancement.cobblemonraiddens.raid_dynamax.description": {
-    "en": "Defeat a dynamax raid."
+    "en": "Defeat a dynamax raid.",
+    "mod": "Derrote uma invasão dynamax."
   },
   "advancement.cobblemonraiddens.raid_mega.title": {
-    "en": "Overflowing With Power"
+    "en": "Overflowing With Power",
+    "mod": "Transbordando poder"
   },
   "advancement.cobblemonraiddens.raid_mega.description": {
-    "en": "Defeat a mega raid."
+    "en": "Defeat a mega raid.",
+    "mod": "Derrote uma invasão mega."
   },
   "advancement.cobblemonraiddens.raid_shard_charge.title": {
-    "en": "Now You're Thinking With Raid Dens"
+    "en": "Now You're Thinking With Raid Dens",
+    "mod": "Agora você está pensando com as Tocas de Invasão"
   },
   "advancement.cobblemonraiddens.raid_shard_charge.description": {
-    "en": "Fully charge a Raid Shard."
+    "en": "Fully charge a Raid Shard.",
+    "mod": "Carregue totalmente um Fragmento de Invasão."
   },
   "advancement.cobblemonraiddens.raid_shiny.title": {
-    "en": "A Sparkling Success"
+    "en": "A Sparkling Success",
+    "mod": "Um sucesso brilhante"
   },
   "advancement.cobblemonraiddens.raid_shiny.description": {
-    "en": "Receive a shiny from a raid."
+    "en": "Receive a shiny from a raid.",
+    "mod": "Receba um brilhante de uma invasão."
   },
   "advancement.cobblemonraiddens.raid_tera.title": {
-    "en": "The Treasure of Area Zero"
+    "en": "The Treasure of Area Zero",
+    "mod": "O tesouro da Área Zero"
   },
   "advancement.cobblemonraiddens.raid_tera.description": {
-    "en": "Defeat a tera raid."
+    "en": "Defeat a tera raid.",
+    "mod": "Derrote uma invasão tera."
   },
   "advancement.cobblemonraiddens.tier_one.title": {
-    "en": "First Steps"
+    "en": "First Steps",
+    "mod": "Primeiros passos"
   },
   "advancement.cobblemonraiddens.tier_one.description": {
-    "en": "Defeat a tier one raid."
+    "en": "Defeat a tier one raid.",
+    "mod": "Derrote uma invasão de nível um."
   },
   "advancement.cobblemonraiddens.tier_two.title": {
-    "en": "Raid Buddy"
+    "en": "Raid Buddy",
+    "mod": "Parceiro de invasão"
   },
   "advancement.cobblemonraiddens.tier_two.description": {
-    "en": "Defeat a tier two raid."
+    "en": "Defeat a tier two raid.",
+    "mod": "Derrote uma invasão de nível dois."
   },
   "advancement.cobblemonraiddens.tier_three.title": {
-    "en": "A Formidable Foe"
+    "en": "A Formidable Foe",
+    "mod": "Um inimigo formidável"
   },
   "advancement.cobblemonraiddens.tier_three.description": {
-    "en": "Defeat a tier three raid."
+    "en": "Defeat a tier three raid.",
+    "mod": "Derrote uma invasão de nível três."
   },
   "advancement.cobblemonraiddens.tier_four.title": {
-    "en": "Raid Veteran"
+    "en": "Raid Veteran",
+    "mod": "Veterano de invasão"
   },
   "advancement.cobblemonraiddens.tier_four.description": {
-    "en": "Defeat a tier four raid."
+    "en": "Defeat a tier four raid.",
+    "mod": "Derrote uma invasão de nível quatro."
   },
   "advancement.cobblemonraiddens.tier_five.title": {
-    "en": "Raid Master"
+    "en": "Raid Master",
+    "mod": "Mestre de invasão"
   },
   "advancement.cobblemonraiddens.tier_five.description": {
-    "en": "Defeat a tier five raid."
+    "en": "Defeat a tier five raid.",
+    "mod": "Derrote uma invasão de nível cinco."
   },
   "advancement.cobblemonraiddens.tier_six.title": {
-    "en": "Even Further Beyond"
+    "en": "Even Further Beyond",
+    "mod": "Ainda mais além"
   },
   "advancement.cobblemonraiddens.tier_six.description": {
-    "en": "Defeat a tier six raid."
+    "en": "Defeat a tier six raid.",
+    "mod": "Derrote uma invasão de nível seis."
   },
   "advancement.cobblemonraiddens.tier_seven.title": {
-    "en": "The Mightiest"
+    "en": "The Mightiest",
+    "mod": "O mais poderoso"
   },
   "advancement.cobblemonraiddens.tier_seven.description": {
-    "en": "Defeat a tier seven raid."
+    "en": "Defeat a tier seven raid.",
+    "mod": "Derrote uma invasão de nível sete."
   },
   "battle.cobblemonraiddens.cheer.cannot": {
-    "en": "You have no more cheers left."
+    "en": "You have no more cheers left.",
+    "mod": "Você não tem mais apoios restantes."
   },
   "battle.cobblemonraiddens.cheer.cheer_attack": {
-    "en": "%1$s cheered with \"Go All Out\"!"
+    "en": "%1$s cheered with \"Go All Out\"!",
+    "mod": "%1$s deu apoio com \"Vá com Tudo\"!"
   },
   "battle.cobblemonraiddens.cheer.cheer_defense": {
-    "en": "%1$s cheered with \"Hang tough\"!"
+    "en": "%1$s cheered with \"Hang tough\"!",
+    "mod": "%1$s deu apoio com \"Aguente firme\"!"
   },
   "battle.cobblemonraiddens.cheer.cheer_heal": {
-    "en": "%1$s cheered with \"Heal up\"!"
+    "en": "%1$s cheered with \"Heal up\"!",
+    "mod": "%1$s deu apoio com \"Se cure\"!"
   },
   "battle.cobblemonraiddens.log.used_move": {
-    "en": "%1$s used %2$s!"
+    "en": "%1$s used %2$s!",
+    "mod": "%1$s usou %2$s!"
   },
   "battle.cobblemonraiddens.player_join": {
-    "en": "%1$s has joined the raid!"
+    "en": "%1$s has joined the raid!",
+    "mod": "%1$s entrou na invasão!"
   },
   "battle.cobblemonraiddens.raid_energy": {
-    "en": "A burst of energy was released from %1$s!"
+    "en": "A burst of energy was released from %1$s!",
+    "mod": "Uma explosão de energia foi liberada de %1$s!"
   },
   "battle.cobblemonraiddens.reset.boss": {
-    "en": "%1$s cleared its own negative effects!"
+    "en": "%1$s cleared its own negative effects!",
+    "mod": "%1$s limpou seus próprios efeitos negativos!"
   },
   "battle.cobblemonraiddens.reset.player": {
-    "en": "%1$s cleared your positive stat changes!"
+    "en": "%1$s cleared your positive stat changes!",
+    "mod": "%1$s limpou suas alterações de status positivas!"
+  },
+  "biome.cobblemonraiddens.raid_den": {
+    "en": "Crystal Cavern",
+    "mod": "Caverna de Cristal"
+  },
+  "block.cobblemonraiddens.deepslate_raidite_ore": {
+    "en": "Deepslate Raidite Ore"
+  },
+  "block.cobblemonraiddens.raidite_ore": {
+    "en": "Raidite Ore"
+  },
+  "block.cobblemonraiddens.raid_crystal_block": {
+    "en": "Raid Den Crystal",
+    "mod": "Cristal da Toca de Invasão"
+  },
+  "block.cobblemonraiddens.raid_home_block": {
+    "en": "Raid Den Crystal",
+    "mod": "Cristal da Toca de Invasão"
   },
   "category.cobblemonraiddens.raid_dens": {
-    "en": "Raid Dens"
+    "en": "Raid Dens",
+    "mod": "Tocas de Invasão"
   },
   "cobblemon.battle.heal.bagitemcheerheal": {
-    "en": "%1$s restored HP from the Heal Cheer!"
+    "en": "%1$s restored HP from the Heal Cheer!",
+    "mod": "%1$s recuperou PS com o Apoio de Cura!"
   },
   "cobblemon.battle.start.dragoncheer": {
-    "en": "%1$s is getting pumped!"
+    "en": "%1$s is getting pumped!",
+    "mod": "%1$s está ficando animado!"
   },
   "cobblemon.ui.status.shield": {
-    "en": "SHD"
+    "en": "SHD",
+    "mod": "ESD"
   },
   "cobblemonraiddens.status.shield.apply": {
-    "en": "Energy has begun to gather around %1$s!"
+    "en": "Energy has begun to gather around %1$s!",
+    "mod": "Energia começou a se reunir ao redor de %1$s!"
   },
   "cobblemonraiddens.status.shield.cure": {
-    "en": "%1$s succumbed to the onslaught and broke its stance!"
+    "en": "%1$s succumbed to the onslaught and broke its stance!",
+    "mod": "%1$s sucumbiu ao ataque e quebrou sua postura!"
+  },
+  "config.jade.plugin_cobblemonraiddens.raid_crystal": {
+    "en": "Raid Den",
+    "mod": "Toca de Invasão"
   },
   "error.cobblemonraiddens.command_blacklist": {
-    "en": "You cannot use that command in a raid."
+    "en": "You cannot use that command in a raid.",
+    "mod": "Você não pode usar esse comando em uma invasão."
   },
   "error.cobblemonraiddens.dimension_exist": {
-    "en": "You are already hosting another raid. If this is an error, use /crd refresh or contact an admin."
+    "en": "You are already hosting another raid. If this is an error, use /crd refresh or contact an admin.",
+    "mod": "Você já está hospedando outra invasão. Se isso for um erro, use /crd refresh ou contate um admin."
   },
   "error.cobblemonraiddens.invalid_dimension": {
-    "en": "Invalid dimension."
+    "en": "Invalid dimension.",
+    "mod": "Dimensão inválida."
   },
   "error.cobblemonraiddens.missing_boss_for_tier": {
-    "en": "No raid bosses for that tier could be found. Rolling random tier."
+    "en": "No raid bosses for that tier could be found. Rolling random tier.",
+    "mod": "Nenhum chefe de invasão para este nível foi encontrado. Sorteando nível aleatório."
   },
   "error.cobblemonraiddens.players_in_dimension": {
-    "en": "There are still players in that dimension."
+    "en": "There are still players in that dimension.",
+    "mod": "Ainda há jogadores nessa dimensão."
   },
   "error.cobblemonraiddens.player_in_raid": {
-    "en": "You cannot refresh a player that's in the middle of a raid."
+    "en": "You cannot refresh a player that's in the middle of a raid.",
+    "mod": "Você não pode atualizar um jogador que está no meio de uma invasão."
   },
   "error.cobblemonraiddens.raid_boss_not_found": {
-    "en": "Failed to build raid pouch due to missing raid boss."
+    "en": "Failed to build raid pouch due to missing raid boss.",
+    "mod": "Falha ao criar a bolsa de invasão devido à ausência do chefe de invasão."
   },
   "error.cobblemonraiddens.raid_boss_spawn_fail": {
-    "en": "Failed to create raid. Check logs for error."
+    "en": "Failed to create raid. Check logs for error.",
+    "mod": "Não foi possível criar uma invasão. Verifique os registros para ver o erro."
   },
   "error.cobblemonraiddens.reset_mode_not_global": {
-    "en": "Reset Mode must be a global mode."
+    "en": "Reset Mode must be a global mode.",
+    "mod": "Modo de Redefinição deve ser um modo global."
   },
   "feature.cobblemonraiddens.adventure": {
     "en": "Adventure"
@@ -192,31 +265,70 @@
     "en": "Tera"
   },
   "feature.cobblemonraiddens.shadow": {
-    "en": "Shadow"
+    "en": "Shadow",
+    "mod": "Sombra"
   },
   "feature.cobblemonraiddens.stellar": {
-    "en": "Stellar"
+    "en": "Stellar",
+    "mod": "Estelar"
+  },
+  "item.cobblemonraiddens.catching_charm": {
+    "en": "Catching Charm",
+    "mod": "Amuleto de Captura"
   },
   "item.cobblemonraiddens.catching_charm.tooltip.1": {
-    "en": "Hold in your offhand to increase the"
+    "en": "Hold in your offhand to increase the",
+    "mod": "Segure em sua mão secundária para aumentar a"
   },
   "item.cobblemonraiddens.catching_charm.tooltip.2": {
-    "en": "catch rate of a raid boss by %d%%"
+    "en": "catch rate of a raid boss by %d%%",
+    "mod": "taxa de captura de um chefe de invasão em %d%%"
   },
   "item.cobblemonraiddens.cheer.tooltip": {
-    "en": "Can only be used in Raid Battles"
+    "en": "Can only be used in Raid Battles",
+    "mod": "Só pode ser usado em Batalhas de Invasão"
+  },
+  "item.cobblemonraiddens.cheer_attack": {
+    "en": "Attack Cheer",
+    "mod": "Apoio de Ataque"
   },
   "item.cobblemonraiddens.cheer_attack.tooltip": {
-    "en": "Raise your party's Atk and Sp. Atk by 50%"
+    "en": "Raise your party's Atk and Sp. Atk by 50%",
+    "mod": "Aumenta o Atk e Sp. Atk do seu grupo em 50%"
+  },
+  "item.cobblemonraiddens.cheer_defense": {
+    "en": "Defense Cheer",
+    "mod": "Apoio de Defesa"
   },
   "item.cobblemonraiddens.cheer_defense.tooltip": {
-    "en": "Raise your party's Def and Sp. Def by 50%"
+    "en": "Raise your party's Def and Sp. Def by 50%",
+    "mod": "Aumenta a Def e Sp. Def do seu grupo em 50%"
+  },
+  "item.cobblemonraiddens.cheer_heal": {
+    "en": "Heal Cheer",
+    "mod": "Apoio de Cura"
   },
   "item.cobblemonraiddens.cheer_heal.tooltip": {
-    "en": "Restores 50% HP for your party"
+    "en": "Restores 50% HP for your party",
+    "mod": "Restaura 50% do PS do seu grupo"
+  },
+  "item.cobblemonraiddens.raidite": {
+    "en": "Raidite"
+  },
+  "item.cobblemonraiddens.raid_pouch": {
+    "en": "Raid Pouch",
+    "mod": "Bolsa de Invasão"
+  },
+  "item.cobblemonraiddens.raid_shard": {
+    "en": "Raid Shard",
+    "mod": "Fragmento de Invasão"
   },
   "item.cobblemonraiddens.raid_shard.tooltip": {
-    "en": "Clear raids to gain raid energy"
+    "en": "Clear raids to gain raid energy",
+    "mod": "Conclua invasões para ganhar energia de invasão"
+  },
+  "item.cobblemonraiddens.wishing_piece": {
+    "en": "Wishing Piece"
   },
   "item.cobblemonraiddens.wishing_piece.cannot": {
     "en": "You cannot use a Wishing Piece on this Raid Den yet!"
@@ -234,88 +346,163 @@
     "en": "Raid Dens"
   },
   "jade.cobblemonraiddens.player_count": {
-    "en": "%s Inside"
+    "en": "%s Inside",
+    "mod": "%s dentro"
   },
   "jade.cobblemonraiddens.max_catches": {
-    "en": "Max Catchable: %s"
+    "en": "Max Catchable: %s",
+    "mod": "Máx capturável: %s"
   },
   "jade.cobblemonraiddens.not_catchable": {
-    "en": "Cannot Be Caught"
+    "en": "Cannot Be Caught",
+    "mod": "Não Pode Ser Capturado"
   },
   "jade.cobblemonraiddens.catch_rate": {
-    "en": "%d%% Catch Rate"
+    "en": "%d%% Catch Rate",
+    "mod": "%d%% de Taxa de Captura"
+  },
+  "key.cobblemonraiddens.accept": {
+    "en": "Accept Shortcut",
+    "mod": "Aceitar Atalho"
+  },
+  "key.cobblemonraiddens.deny": {
+    "en": "Deny Shortcut",
+    "mod": "Recusar Atalho"
+  },
+  "key.cobblemonraiddens.mouse": {
+    "en": "Show Mouse",
+    "mod": "Mostrar Mouse"
+  },
+  "key.cobblemonraiddens.short.left_control": {
+    "en": "L CTRL",
+    "mod": "CTRL ESQ"
+  },
+  "key.cobblemonraiddens.short.left_alt": {
+    "en": "L ALT",
+    "mod": "ALT ESQ"
+  },
+  "key.cobblemonraiddens.short.left_shift": {
+    "en": "L SHIFT",
+    "mod": "SHIFT ESQ"
+  },
+  "key.cobblemonraiddens.short.right_control": {
+    "en": "R CTRL",
+    "mod": "CTRL DIR"
+  },
+  "key.cobblemonraiddens.short.right_alt": {
+    "en": "R ALT",
+    "mod": "ALT DIR"
+  },
+  "key.cobblemonraiddens.short.right_shift": {
+    "en": "R SHIFT",
+    "mod": "SHIFT DIR"
+  },
+  "key.cobblemonraiddens.short.left_mouse": {
+    "en": "LMB",
+    "mod": "MOUSE ESQ"
+  },
+  "key.cobblemonraiddens.short.middle_mouse": {
+    "en": "MMB",
+    "mod": "MOUSE MEIO"
+  },
+  "key.cobblemonraiddens.short.right_mouse": {
+    "en": "RMB",
+    "mod": "MOUSE DIR"
   },
   "message.cobblemonraiddens.command.cycle_raids": {
-    "en": "All raids have been successfully cycled."
+    "en": "All raids have been successfully cycled.",
+    "mod": "Todas as invasões foram alternadas com sucesso."
   },
   "message.cobblemonraiddens.command.refresh_player": {
-    "en": "%s has been refreshed."
+    "en": "%s has been refreshed.",
+    "mod": "%s foi atualizado."
   },
   "message.cobblemonraiddens.command.reset_clears": {
-    "en": "Successfully reset clears."
+    "en": "Successfully reset clears.",
+    "mod": "Conclusões redefinidas com sucesso."
   },
   "message.cobblemonraiddens.command.reset_clears_not_found": {
-    "en": "Could not find raid crystal at that location."
+    "en": "Could not find raid crystal at that location.",
+    "mod": "Não foi possível encontrar o cristal de invasão naquele local."
   },
   "message.cobblemonraiddens.command.remove_dimension": {
-    "en": "The raid dimension has been removed."
+    "en": "The raid dimension has been removed.",
+    "mod": "A dimensão da invasão foi removida."
   },
   "message.cobblemonraiddens.raid.accepted_request": {
-    "en": "Your request has been accepted."
+    "en": "Your request has been accepted.",
+    "mod": "Seu pedido foi aceito."
   },
   "message.cobblemonraiddens.raid.adventure_started": {
     "en": "The raid adventure has already started."
   },
   "message.cobblemonraiddens.raid.already_hosting": {
-    "en": "You are already hosting another raid."
+    "en": "You are already hosting another raid.",
+    "mod": "Você já está hospedando outra invasão."
   },
   "message.cobblemonraiddens.raid.already_in_queue": {
-    "en": "You are already waiting to join a raid."
+    "en": "You are already waiting to join a raid.",
+    "mod": "Você já está esperando para entrar em uma invasão."
   },
   "message.cobblemonraiddens.raid.already_participating": {
-    "en": "You are already participating in another raid."
+    "en": "You are already participating in another raid.",
+    "mod": "Você já está participando de outra invasão."
   },
   "message.cobblemonraiddens.raid.boss_spawn_failed": {
-    "en": "The raid boss or raid den failed to spawn."
+    "en": "The raid boss or raid den failed to spawn.",
+    "mod": "O chefe da invasão ou a toca de invasão falhou ao ser gerada."
   },
   "message.cobblemonraiddens.raid.confirm_accept_request": {
-    "en": "You have accepted the join request."
+    "en": "You have accepted the join request.",
+    "mod": "Você aceitou o pedido de entrada."
   },
   "message.cobblemonraiddens.raid.confirm_deny_request": {
-    "en": "You have rejected the join request."
+    "en": "You have rejected the join request.",
+    "mod": "Você rejeitou o pedido de entrada."
   },
   "message.cobblemonraiddens.raid.fainted_lead": {
-    "en": "Your %s has already fainted!"
+    "en": "Your %s has already fainted!",
+    "mod": "Seu %s já desmaiou!"
   },
   "message.cobblemonraiddens.raid.forbidden_ability": {
-    "en": "You cannot use a Pokemon with %s in a raid battle."
+    "en": "You cannot use a Pokemon with %s in a raid battle.",
+    "mod": "Você não pode usar um Pokémon com %s em uma batalha de invasão."
   },
   "message.cobblemonraiddens.raid.forbidden_held_item": {
-    "en": "You cannot use a %s in a raid battle."
+    "en": "You cannot use a %s in a raid battle.",
+    "mod": "Você não pode usar um %s em uma batalha de invasão."
   },
   "message.cobblemonraiddens.raid.forbidden_item": {
-    "en": "You cannot use items in a raid battle."
+    "en": "You cannot use items in a raid battle.",
+    "mod": "Você não pode usar itens em uma batalha de invasão."
   },
   "message.cobblemonraiddens.raid.forbidden_move": {
-    "en": "%s cannot be selected in a raid battle."
+    "en": "%s cannot be selected in a raid battle.",
+    "mod": "%s não pode ser selecionado em uma batalha de invasão."
   },
   "message.cobblemonraiddens.raid.forbidden_pokemon": {
-    "en": "You cannot use %s in raid battles."
+    "en": "You cannot use %s in raid battles.",
+    "mod": "Você não pode usar %s em batalhas de invasão."
   },
   "message.cobblemonraiddens.raid.has_fainted": {
-    "en": "You have already fainted!"
+    "en": "You have already fainted!",
+    "mod": "Você já desmaiou!"
   },
   "message.cobblemonraiddens.raid.is_not_active": {
-    "en": "The raid den is not active right now."
+    "en": "The raid den is not active right now.",
+    "mod": "A toca de invasão não está ativa no momento."
   },
   "message.cobblemonraiddens.raid.lobby_is_full": {
-    "en": "This lobby is already full!"
+    "en": "This lobby is already full!",
+    "mod": "Este lobby já está cheio!"
   },
   "message.cobblemonraiddens.raid.no_host": {
-    "en": "The host could not be reached..."
+    "en": "The host could not be reached...",
+    "mod": "O anfitrião não pôde ser alcançado..."
   },
   "message.cobblemonraiddens.raid.no_key": {
-    "en": "You do not have a Raid Den Key!"
+    "en": "You do not have a Raid Den Key!",
+    "mod": "Você não tem uma Chave da Toca de Invasão!"
   },
   "message.cobblemonraiddens.raid.no_unique_key": {
     "en": "You need %s to join this raid!"
@@ -324,129 +511,252 @@
     "en": "You need a special %s to join this raid!"
   },
   "message.cobblemonraiddens.raid.not_enough_damage": {
-    "en": "You did not deal enough damage!"
+    "en": "You did not deal enough damage!",
+    "mod": "Você não causou dano suficiente!"
   },
   "message.cobblemonraiddens.raid.not_participating": {
-    "en": "You have not registered for the raid. Leave and rejoin the lobby."
+    "en": "You have not registered for the raid. Leave and rejoin the lobby.",
+    "mod": "Você não se registrou para a invasão. Saia e entre novamente no lobby."
   },
   "message.cobblemonraiddens.raid.pending_removal": {
-    "en": "Please wait before hosting another raid."
+    "en": "Please wait before hosting another raid.",
+    "mod": "Por favor, aguarde antes de hospedar outra invasão."
   },
   "message.cobblemonraiddens.raid.player_cleared": {
-    "en": "You have already cleared this raid."
+    "en": "You have already cleared this raid.",
+    "mod": "Você já concluiu esta invasão."
   },
   "message.cobblemonraiddens.raid.raid_fail": {
-    "en": "The raid boss was too strong!"
+    "en": "The raid boss was too strong!",
+    "mod": "O chefe da invasão era muito forte!"
   },
   "message.cobblemonraiddens.raid.raid_start": {
-    "en": "A powerful %1$s has appeared!"
+    "en": "A powerful %1$s has appeared!",
+    "mod": "Um poderoso %1$s apareceu!"
   },
   "message.cobblemonraiddens.raid.rejected_request": {
-    "en": "%s has rejected your join request."
+    "en": "%s has rejected your join request.",
+    "mod": "%s rejeitou seu pedido de entrada."
   },
   "message.cobblemonraiddens.raid.request_time_out": {
-    "en": "The join request has timed out."
+    "en": "The join request has timed out.",
+    "mod": "O pedido de entrada expirou."
   },
   "message.cobblemonraiddens.raid_shard.not_fully_charged": {
-    "en": "You have not gathered enough raid energy."
+    "en": "You have not gathered enough raid energy.",
+    "mod": "Você não reuniu energia de Invasão suficiente."
   },
   "message.cobblemonraiddens.reward.already_received_reward": {
-    "en": "You have already claimed the rewards."
+    "en": "You have already claimed the rewards.",
+    "mod": "Você já reivindicou as recompensas."
   },
   "message.cobblemonraiddens.reward.failed_catch_rate": {
-    "en": "The Pokemon broke free!"
+    "en": "The Pokemon broke free!",
+    "mod": "O Pokémon se libertou!"
   },
   "message.cobblemonraiddens.reward.reward_item": {
-    "en": "You have received the reward!"
+    "en": "You have received the reward!",
+    "mod": "Você recebeu a recompensa!"
   },
   "message.cobblemonraiddens.reward.reward_not_pokeball": {
-    "en": "You need to hold a Pokeball to claim the Pokemon."
+    "en": "You need to hold a Pokeball to claim the Pokemon.",
+    "mod": "Você precisa segurar uma Pokébola para reivindicar o Pokémon."
   },
   "message.cobblemonraiddens.reward.reward_pokemon": {
-    "en": "You have received the Pokemon!"
+    "en": "You have received the Pokemon!",
+    "mod": "Você recebeu o Pokémon!"
   },
   "screen.cobblemonraiddens.adventure.title": {
     "en": "Choose Your Path"
   },
   "screen.cobblemonraiddens.raid.title": {
-    "en": "Raid In Progress"
+    "en": "Raid In Progress",
+    "mod": "Invasão em Andamento"
   },
   "screen.cobblemonraiddens.raid.title.1": {
-    "en": "Raid In"
+    "en": "Raid In",
+    "mod": "Invasão em"
   },
   "screen.cobblemonraiddens.raid.title.2": {
-    "en": "Progress"
+    "en": "Progress",
+    "mod": "Andamento"
   },
   "screen.cobblemonraiddens.raid.button": {
-    "en": "Leave"
+    "en": "Leave",
+    "mod": "Sair"
   },
   "screen.cobblemonraiddens.request.title": {
-    "en": "New Join Request!"
+    "en": "New Join Request!",
+    "mod": "Novo pedido de entrada!"
   },
   "screen.cobblemonraiddens.request.description": {
-    "en": "%s has requested to join the raid."
+    "en": "%s has requested to join the raid.",
+    "mod": "%s pediu para entrar na invasão."
   },
   "screen.cobblemonraiddens.request.accept": {
-    "en": "Accept"
+    "en": "Accept",
+    "mod": "Aceitar"
   },
   "screen.cobblemonraiddens.request.deny": {
-    "en": "Deny"
+    "en": "Deny",
+    "mod": "Recusar"
   },
   "screen.cobblemonraiddens.reward.title": {
-    "en": "Raid Success!"
+    "en": "Raid Success!",
+    "mod": "Sucesso na Invasão!"
   },
   "screen.cobblemonraiddens.reward.description.1": {
-    "en": "Would you like to catch %s?"
+    "en": "Would you like to catch %s?",
+    "mod": "Você gostaria de capturar %s?"
   },
   "screen.cobblemonraiddens.reward.description.2": {
-    "en": "%s disappeared somewhere..."
+    "en": "%s disappeared somewhere...",
+    "mod": "%s desapareceu em algum lugar..."
   },
   "screen.cobblemonraiddens.reward.pokemon": {
-    "en": "Catch"
+    "en": "Catch",
+    "mod": "Capturar"
   },
   "screen.cobblemonraiddens.reward.item": {
-    "en": "Pass"
+    "en": "Pass",
+    "mod": "Passar"
   },
   "screen.cobblemonraiddens.reward.force_item": {
-    "en": "Claim Rewards"
+    "en": "Claim Rewards",
+    "mod": "Resgatar recompensas"
   },
   "screen.cobblemonraiddens.footer": {
-    "en": "%s: Mouse Mode"
+    "en": "%s: Mouse Mode",
+    "mod": "%s: Modo Mouse"
   },
   "stat.cobblemonraiddens.raids_hosted": {
-    "en": "Raid Dens Hosted"
+    "en": "Raid Dens Hosted",
+    "mod": "Tocas de Invasão hospedadas"
   },
   "stat.cobblemonraiddens.raids_joined": {
-    "en": "Raid Dens Joined"
+    "en": "Raid Dens Joined",
+    "mod": "Tocas de Invasão ingressadas"
   },
   "stat.cobblemonraiddens.raids_completed": {
-    "en": "Raid Dens Completed"
+    "en": "Raid Dens Completed",
+    "mod": "Tocas de Invasão concluídas"
   },
   "stat.cobblemonraiddens.tier_one_completed": {
-    "en": "Tier One Raids Completed"
+    "en": "Tier One Raids Completed",
+    "mod": "Invasões de nível um concluídas"
   },
   "stat.cobblemonraiddens.tier_two_completed": {
-    "en": "Tier Two Raids Completed"
+    "en": "Tier Two Raids Completed",
+    "mod": "Invasões de nível dois concluídas"
   },
   "stat.cobblemonraiddens.tier_three_completed": {
-    "en": "Tier Three Raids Completed"
+    "en": "Tier Three Raids Completed",
+    "mod": "Invasões de nível três concluídas"
   },
   "stat.cobblemonraiddens.tier_four_completed": {
-    "en": "Tier Four Raids Completed"
+    "en": "Tier Four Raids Completed",
+    "mod": "Invasões de nível quatro concluídas"
   },
   "stat.cobblemonraiddens.tier_five_completed": {
-    "en": "Tier Five Raids Completed"
+    "en": "Tier Five Raids Completed",
+    "mod": "Invasões de nível cinco concluídas"
   },
   "stat.cobblemonraiddens.tier_six_completed": {
-    "en": "Tier Six Raids Completed"
+    "en": "Tier Six Raids Completed",
+    "mod": "Invasões de nível seis concluídas"
   },
   "stat.cobblemonraiddens.tier_seven_completed": {
-    "en": "Tier Seven Raids Completed"
+    "en": "Tier Seven Raids Completed",
+    "mod": "Invasões de nível sete concluídas"
   },
   "stat.cobblemonraiddens.adventure_completed": {
     "en": "Raid Adventures Completed"
   },
+  "text.autoconfig.cobblemonraiddens/client.title": {
+    "en": "Cobblemon Raid Dens Config",
+    "mod": "Configurações do Cobblemon Raid Dens"
+  },
+  "text.autoconfig.cobblemonraiddens/client.category.beacon_beam": {
+    "en": "Beacon Beams",
+    "mod": "Feixes de sinalizador"
+  },
+  "text.autoconfig.cobblemonraiddens/client.category.gui": {
+    "en": "Gui",
+    "mod": "Interface"
+  },
+  "text.autoconfig.cobblemonraiddens/client.category.raiding": {
+    "en": "Raiding",
+    "mod": "Invasão"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_one": {
+    "en": "Tier One Beacon",
+    "mod": "Sinalizador de Nível Um"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_two": {
+    "en": "Tier Two Beacon",
+    "mod": "Sinalizador de Nível Dois"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_three": {
+    "en": "Tier Three Beacon",
+    "mod": "Sinalizador de Nível Três"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_four": {
+    "en": "Tier Four Beacon",
+    "mod": "Sinalizador de Nível Quatro"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_five": {
+    "en": "Tier Five Beacon",
+    "mod": "Sinalizador de Nível Cinco"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_six": {
+    "en": "Tier Six Beacon",
+    "mod": "Sinalizador de Nível Seis"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_tier_seven": {
+    "en": "Tier Seven Beacon",
+    "mod": "Sinalizador de Nível Sete"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.beam_strength_adventure": {
+    "en": "Raid Adventure Beacon"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.show_legacy_beacon": {
+    "en": "Render the legacy beacon effect",
+    "mod": "Renderizar o efeito de sinalizador legado"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.show_particles": {
+    "en": "Render the raid crystal particle effects",
+    "mod": "Renderizar os efeitos de partículas do cristal de invasão"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.auto_accept_requests": {
+    "en": "Auto-Accept Join Requests",
+    "mod": "Aceitar pedidos de entrada automaticamente"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.enable_raid_logs": {
+    "en": "Show Raid Logs",
+    "mod": "Mostrar logs da Invasão"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.enable_health_bars": {
+    "en": "Show Health Bars",
+    "mod": "Mostrar Barras de Vida"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_popup_x": {
+    "en": "Raid Popup X (%)",
+    "mod": "Popup da Invasão X (%)"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_popup_y": {
+    "en": "Raid Popup Y (%)",
+    "mod": "Popup da Invasão Y (%)"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_status_x": {
+    "en": "Raid Status X (%)",
+    "mod": "Status da Invasão X (%)"
+  },
+  "text.autoconfig.cobblemonraiddens/client.option.raid_status_y": {
+    "en": "Raid Status Y (%)",
+    "mod": "Status da Invasão Y (%)"
+  },
   "xei.cobblemonraiddens.raid_shard": {
-    "en": "Clear raids with this in your inventory to slowly gain Raid Energy. Once the raid shard is full, right clicking it will transform it into a Raid Den Crystal, which can be placed in the world."
+    "en": "Clear raids with this in your inventory to slowly gain Raid Energy. Once the raid shard is full, right clicking it will transform it into a Raid Den Crystal, which can be placed in the world.",
+    "mod": "Conclua invasões com isso em seu inventário para ganhar Energia de Invasão lentamente. Assim que o fragmento de invasão estiver cheio, clicar com o botão direito nele o transformará em um Cristal de Covil de Invasão, que pode ser colocado no mundo."
   }
 }

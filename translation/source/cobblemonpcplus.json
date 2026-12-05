@@ -1,269 +1,354 @@
 {
   "cobblemonpcplus.terminal.filterLabel": {
-    "en": "Filter:"
+    "en": "Filter:",
+    "mod": "Filtro:"
   },
   "cobblemonpcplus.terminal.sortLabel": {
-    "en": "Sort:"
+    "en": "Sort:",
+    "mod": "Classificar:"
   },
   "cobblemonpcplus.terminal.markFavorites": {
-    "en": "Mark Favorites"
+    "en": "Mark Favorites",
+    "mod": "Marcar favoritos"
   },
   "cobblemonpcplus.terminal.markFavorites.tooltip": {
-    "en": "Click Pokémon to favorite them"
+    "en": "Click Pokémon to favorite them",
+    "mod": "Clique em um Pokémon para favoritá-lo"
   },
   "cobblemonpcplus.terminal.viewList": {
-    "en": "View: List"
+    "en": "View: List",
+    "mod": "Visualização: Lista"
   },
   "cobblemonpcplus.terminal.viewBox": {
-    "en": "View: Box"
+    "en": "View: Box",
+    "mod": "Visualização: Pasta"
   },
   "cobblemonpcplus.terminal.hideFilters": {
-    "en": "Hide Filters"
+    "en": "Hide Filters",
+    "mod": "Ocultar filtros"
   },
   "cobblemonpcplus.terminal.showFilters": {
-    "en": "Show Filters"
+    "en": "Show Filters",
+    "mod": "Mostrar filtros"
   },
   "cobblemonpcplus.filter.type": {
-    "en": "Type"
+    "en": "Type",
+    "mod": "Tipo"
   },
   "cobblemonpcplus.filter.gender": {
-    "en": "Gender"
+    "en": "Gender",
+    "mod": "Gênero"
   },
   "cobblemonpcplus.filter.level": {
-    "en": "Level"
+    "en": "Level",
+    "mod": "Nível"
   },
   "cobblemonpcplus.filter.shiny": {
     "en": "Shiny"
   },
   "cobblemonpcplus.filter.nature": {
-    "en": "Nature"
+    "en": "Nature",
+    "mod": "Natureza"
   },
   "cobblemonpcplus.filter.ability": {
-    "en": "Ability"
+    "en": "Ability",
+    "mod": "Habilidade"
   },
   "cobblemonpcplus.filter.takesNone": {
-    "en": "Takes 0×"
+    "en": "Takes 0×",
+    "mod": "Recebe 0×"
   },
   "cobblemonpcplus.filter.takesNone.tooltip": {
-    "en": "Immune: the chosen type has no effect at all"
+    "en": "Immune: the chosen type has no effect at all",
+    "mod": "Imune: o tipo escolhido não tem efeito algum"
   },
   "cobblemonpcplus.filter.takesHalfOrLess": {
-    "en": "Takes 0.5× or less"
+    "en": "Takes 0.5× or less",
+    "mod": "Recebe 0,5× ou menos"
   },
   "cobblemonpcplus.filter.takesHalfOrLess.tooltip": {
-    "en": "The chosen type is not very effective; includes 0.25× and immunities"
+    "en": "The chosen type is not very effective; includes 0.25× and immunities",
+    "mod": "O tipo escolhido é pouco eficaz; inclui 0,25× e imunidades"
   },
   "cobblemonpcplus.filter.takesFull": {
-    "en": "Takes 1×"
+    "en": "Takes 1×",
+    "mod": "Recebe 1×"
   },
   "cobblemonpcplus.filter.takesFull.tooltip": {
-    "en": "Full damage: neither resisted nor super effective"
+    "en": "Full damage: neither resisted nor super effective",
+    "mod": "Dano completo: nem resistido nem supereficaz"
   },
   "cobblemonpcplus.filter.takesFullOrLess": {
-    "en": "Takes 1× or less"
+    "en": "Takes 1× or less",
+    "mod": "Recebe 1× ou menos"
   },
   "cobblemonpcplus.filter.takesFullOrLess.tooltip": {
-    "en": "Anything the chosen type is never super effective against"
+    "en": "Anything the chosen type is never super effective against",
+    "mod": "Tudo aquilo contra o que o tipo escolhido nunca é supereficaz"
   },
   "cobblemonpcplus.filter.takesDoubleOrMore": {
-    "en": "Takes 2× or more"
+    "en": "Takes 2× or more",
+    "mod": "Recebe 2× ou mais"
   },
   "cobblemonpcplus.filter.takesDoubleOrMore.tooltip": {
-    "en": "The chosen type is super effective; includes 4× weaknesses"
+    "en": "The chosen type is super effective; includes 4× weaknesses",
+    "mod": "O tipo escolhido é supereficaz; inclui fraquezas de 4×"
   },
   "cobblemonpcplus.filter.ivTotal": {
     "en": "IV total"
   },
   "cobblemonpcplus.filter.ivOf": {
-    "en": "%s IV"
+    "en": "%s IV",
+    "mod": "IV de %s"
   },
   "cobblemonpcplus.filter.evTotal": {
     "en": "EV total"
   },
   "cobblemonpcplus.filter.evOf": {
-    "en": "%s EV"
+    "en": "%s EV",
+    "mod": "EV de %s"
   },
   "cobblemonpcplus.filter.statTotal": {
-    "en": "Stat total"
+    "en": "Stat total",
+    "mod": "Atrib. total"
   },
   "cobblemonpcplus.filter.statOf": {
-    "en": "%s stat"
+    "en": "%s stat",
+    "mod": "Atrib. de %s"
   },
   "cobblemonpcplus.filter.bucket.perfect": {
-    "en": "Perfect"
+    "en": "Perfect",
+    "mod": "Perfeito"
   },
   "cobblemonpcplus.filter.bucket.untrained": {
-    "en": "Untrained"
+    "en": "Untrained",
+    "mod": "Sem treino"
   },
   "cobblemonpcplus.filter.bucket.maxed": {
-    "en": "Maxed"
+    "en": "Maxed",
+    "mod": "Maximizado"
   },
   "cobblemonpcplus.filter.bucket.fullyTrained": {
-    "en": "Fully trained"
+    "en": "Fully trained",
+    "mod": "Totalmente treinado"
   },
   "cobblemonpcplus.filter.any": {
-    "en": "Any"
+    "en": "Any",
+    "mod": "Qualquer"
   },
   "cobblemonpcplus.filter.or": {
-    "en": "or"
+    "en": "or",
+    "mod": "ou"
   },
   "cobblemonpcplus.filter.and": {
-    "en": "and"
+    "en": "and",
+    "mod": "e"
   },
   "cobblemonpcplus.filter.matchAll": {
-    "en": "AND"
+    "en": "AND",
+    "mod": "E"
   },
   "cobblemonpcplus.filter.matchAny": {
-    "en": "OR"
+    "en": "OR",
+    "mod": "OU"
   },
   "cobblemonpcplus.filter.matchAll.tooltip": {
-    "en": "Match every type you pick for type effectiveness"
+    "en": "Match every type you pick for type effectiveness",
+    "mod": "Corresponder a todos os tipos escolhidos na eficácia de tipos"
   },
   "cobblemonpcplus.filter.matchAny.tooltip": {
-    "en": "Match any type you pick for type effectiveness"
+    "en": "Match any type you pick for type effectiveness",
+    "mod": "Corresponder a qualquer um dos tipos escolhidos na eficácia de tipos"
   },
   "cobblemonpcplus.filter.yes": {
-    "en": "Yes"
+    "en": "Yes",
+    "mod": "Sim"
   },
   "cobblemonpcplus.filter.no": {
-    "en": "No"
+    "en": "No",
+    "mod": "Não"
   },
   "cobblemonpcplus.filter.allPokemon": {
-    "en": "All Pokémon"
+    "en": "All Pokémon",
+    "mod": "Todos os Pokémon"
   },
   "cobblemonpcplus.filter.favoritesOnly": {
-    "en": "Favorites only"
+    "en": "Favorites only",
+    "mod": "Apenas favoritos"
   },
   "cobblemonpcplus.gender.male": {
-    "en": "Male"
+    "en": "Male",
+    "mod": "Macho"
   },
   "cobblemonpcplus.gender.female": {
-    "en": "Female"
+    "en": "Female",
+    "mod": "Fêmea"
   },
   "cobblemonpcplus.gender.genderless": {
-    "en": "Genderless"
+    "en": "Genderless",
+    "mod": "Sem Gênero"
   },
   "cobblemonpcplus.sort.none": {
-    "en": "None"
+    "en": "None",
+    "mod": "Nenhum"
   },
   "cobblemonpcplus.sort.none.tooltip": {
-    "en": "No sorting (box order)"
+    "en": "No sorting (box order)",
+    "mod": "Sem classificação (ordem da pasta)"
   },
   "cobblemonpcplus.sort.level": {
-    "en": "Level"
+    "en": "Level",
+    "mod": "Nível"
   },
   "cobblemonpcplus.sort.level.tooltip": {
-    "en": "Sort by level (click again to flip)"
+    "en": "Sort by level (click again to flip)",
+    "mod": "Classificar por nível (clique novamente para inverter)"
   },
   "cobblemonpcplus.sort.dex": {
     "en": "Pokédex"
   },
   "cobblemonpcplus.sort.dex.tooltip": {
-    "en": "Sort by Pokédex # (click again to flip)"
+    "en": "Sort by Pokédex # (click again to flip)",
+    "mod": "Classificar por número do Pokédex (clique novamente para inverter)"
   },
   "cobblemonpcplus.sort.stat.tooltip": {
-    "en": "Sort by %s (click again to flip)"
+    "en": "Sort by %s (click again to flip)",
+    "mod": "Classificar por %s (clique novamente para inverter)"
   },
   "cobblemonpcplus.sort.favoritesFirst": {
-    "en": "Favorites First"
+    "en": "Favorites First",
+    "mod": "Favoritos primeiro"
   },
   "cobblemonpcplus.sort.favoritesFirst.tooltip": {
-    "en": "Pin favorites to the top"
+    "en": "Pin favorites to the top",
+    "mod": "Fixar os favoritos no topo"
   },
   "cobblemonpcplus.sort.locked.tooltip": {
-    "en": "Switch to List view to sort"
+    "en": "Switch to List view to sort",
+    "mod": "Mude para a visualização de Lista para classificar"
   },
   "cobblemonpcplus.button.clear": {
-    "en": "Clear"
+    "en": "Clear",
+    "mod": "Limpar"
   },
   "cobblemonpcplus.button.clear.tooltip": {
-    "en": "Clear all filters and sorting"
+    "en": "Clear all filters and sorting",
+    "mod": "Limpar todos os filtros e a classificação"
   },
   "cobblemonpcplus.button.clear.disabledTooltip": {
-    "en": "No filters or sorting to clear"
+    "en": "No filters or sorting to clear",
+    "mod": "Nenhum filtro ou classificação para limpar"
   },
   "cobblemonpcplus.catalog.title": {
-    "en": "Filters"
+    "en": "Filters",
+    "mod": "Filtros"
   },
   "cobblemonpcplus.catalog.heading": {
-    "en": "Filter Catalog"
+    "en": "Filter Catalog",
+    "mod": "Catálogo de filtros"
   },
   "cobblemonpcplus.catalog.section.filters": {
-    "en": "Filters"
+    "en": "Filters",
+    "mod": "Filtros"
   },
   "cobblemonpcplus.catalog.section.typeEffectiveness": {
-    "en": "Type effectiveness"
+    "en": "Type effectiveness",
+    "mod": "eficácia de tipos"
   },
   "cobblemonpcplus.catalog.section.stats": {
-    "en": "Stats"
+    "en": "Stats",
+    "mod": "atributos"
   },
   "cobblemonpcplus.catalog.section.sort": {
-    "en": "Sort"
+    "en": "Sort",
+    "mod": "Classificação"
   },
   "cobblemonpcplus.catalog.section.sortBy": {
-    "en": "Sort by %s"
+    "en": "Sort by %s",
+    "mod": "Classificar por %s"
   },
   "cobblemonpcplus.catalog.section.filterBy": {
-    "en": "Filter by %s"
+    "en": "Filter by %s",
+    "mod": "Filtrar por %s"
   },
   "cobblemonpcplus.catalog.sortNone": {
-    "en": "No sorting"
+    "en": "No sorting",
+    "mod": "Sem classificação"
   },
   "cobblemonpcplus.catalog.sortAscending": {
-    "en": "Ascending"
+    "en": "Ascending",
+    "mod": "Crescente"
   },
   "cobblemonpcplus.catalog.sortDescending": {
-    "en": "Descending"
+    "en": "Descending",
+    "mod": "Decrescente"
   },
   "cobblemonpcplus.catalog.on": {
-    "en": "On"
+    "en": "On",
+    "mod": "Ativado"
   },
   "cobblemonpcplus.catalog.off": {
-    "en": "Off"
+    "en": "Off",
+    "mod": "Desativado"
   },
   "cobblemonpcplus.catalog.favorites": {
-    "en": "Favorites"
+    "en": "Favorites",
+    "mod": "Favoritos"
   },
   "cobblemonpcplus.catalog.pinTooltip": {
-    "en": "Pin to the terminal"
+    "en": "Pin to the terminal",
+    "mod": "Fixar no terminal"
   },
   "cobblemonpcplus.catalog.unpinTooltip": {
-    "en": "Remove from the terminal"
+    "en": "Remove from the terminal",
+    "mod": "Remover do terminal"
   },
   "cobblemonpcplus.catalog.pinSectionTooltip": {
-    "en": "Pin this whole section to the terminal"
+    "en": "Pin this whole section to the terminal",
+    "mod": "Fixar toda esta seção no terminal"
   },
   "cobblemonpcplus.catalog.unpinSectionTooltip": {
-    "en": "Remove this whole section from the terminal"
+    "en": "Remove this whole section from the terminal",
+    "mod": "Remover toda esta seção do terminal"
   },
   "cobblemonpcplus.catalog.clearConfirm": {
-    "en": "Click again to clear"
+    "en": "Click again to clear",
+    "mod": "Clique novamente para limpar"
   },
   "cobblemonpcplus.catalog.openTooltip": {
-    "en": "Open its options"
+    "en": "Open its options",
+    "mod": "Abrir suas opções"
   },
   "cobblemonpcplus.catalog.sortTooltip": {
-    "en": "Use this sort"
+    "en": "Use this sort",
+    "mod": "Usar esta classificação"
   },
   "cobblemonpcplus.catalog.sortListOnlyTooltip": {
-    "en": "Sorting only works in List view"
+    "en": "Sorting only works in List view",
+    "mod": "A classificação só funciona na visualização de Lista"
   },
   "cobblemonpcplus.catalog.searchHint": {
-    "en": "Type to search…"
+    "en": "Type to search…",
+    "mod": "Digite para buscar…"
   },
   "cobblemonpcplus.catalog.rangeHint": {
-    "en": "Custom range, e.g. 20-45"
+    "en": "Custom range, e.g. 20-45",
+    "mod": "Intervalo personalizado, ex. 20-45"
   },
   "cobblemonpcplus.catalog.drillHint": {
-    "en": "Click an option to choose it"
+    "en": "Click an option to choose it",
+    "mod": "Clique em uma opção para escolhê-la"
   },
   "cobblemonpcplus.catalog.drillHintMulti": {
-    "en": "Click to pick one · Shift+click to pick more"
+    "en": "Click to pick one · Shift+click to pick more",
+    "mod": "Clique para escolher uma · Shift+clique para escolher várias"
   },
   "cobblemonpcplus.header.list": {
-    "en": "List"
+    "en": "List",
+    "mod": "Lista"
   },
   "cobblemonpcplus.favoriteStar.tooltip": {
-    "en": "Click to favorite this Pokémon — or use Favorite mode to mark them in the grid"
+    "en": "Click to favorite this Pokémon — or use Favorite mode to mark them in the grid",
+    "mod": "Clique para favoritar este Pokémon — ou use o modo Favoritos para marcá-los na grade"
   }
 }

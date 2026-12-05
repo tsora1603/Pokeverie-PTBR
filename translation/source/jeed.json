@@ -1,0 +1,199 @@
+{
+  "jeed.category.effect_info": {
+    "en": "Effects",
+    "mod": "Efeitos"
+  },
+  "jeed.tooltip.color_complete": {
+    "en": "%1$s: %2$s"
+  },
+  "jeed.tooltip.color": {
+    "en": "Color",
+    "mod": "Cor"
+  },
+  "jeed.tooltip.beneficial": {
+    "en": "Beneficial",
+    "mod": "Positivo"
+  },
+  "jeed.tooltip.neutral": {
+    "en": "Neutral"
+  },
+  "jeed.tooltip.harmful": {
+    "en": "Harmful",
+    "mod": "Negativo"
+  },
+  "jeed.description.missing": {
+    "en": "No description available",
+    "mod": "Sem descrição"
+  },
+  "effect.minecraft.absorption.description": {
+    "en": "Adds some damaging absorbing hearts (which can't be regenerated); higher levels give more absorption.",
+    "mod": "Adiciona absorção de danos, níveis mais altos fornecem mais absorção "
+  },
+  "effect.minecraft.bad_omen.description": {
+    "en": "Causes an ominous event upon entering a village or the trial chambers; higher levels increase the event difficulty.",
+    "mod": "Faz com que uma invasão do Illager comece ao entrar em uma vila"
+  },
+  "effect.minecraft.blindness.description": {
+    "en": "Impairs vision and disables the ability to sprint and critical hit.",
+    "mod": "Diminui a visão e desabilita a habilidade de correr e de dar dano crítico"
+  },
+  "effect.minecraft.conduit_power.description": {
+    "en": "Increases underwater visibility and mining speed, prevents drowning.",
+    "mod": "Aumenta a visibilidade embaixo d'água e de mineração e previne o afogamento"
+  },
+  "effect.minecraft.darkness.description": {
+    "en": "Adds a pulsating darkening affect to the players screen and pulsating black fog.",
+    "mod": "Diminui a visão e desabilita a habilidade de correr e de dar dano crítico"
+  },
+  "effect.minecraft.trial_omen.description": {
+    "en": "Transforms nearby trial spawners into ominous trial spawners. Last 15 minutes tiles the levels of the original Bad Omen effect"
+  },
+  "effect.minecraft.raid_omen.description": {
+    "en": "Starts a raid at the location the effect was gained, once the effect expires. Lasts 30 seconds."
+  },
+  "effect.minecraft.dolphins_grace.description": {
+    "en": "Drastically increases swimming speed. Effect given by dolphins.",
+    "mod": "Aumenta a velocidade de natação"
+  },
+  "effect.minecraft.wind_charged.description": {
+    "en": "Makes affected entities emit a burst of wind on death."
+  },
+  "effect.minecraft.weaving.description": {
+    "en": "Makes affected entities spread cobweb blocks upon death."
+  },
+  "effect.minecraft.oozing.description": {
+    "en": "Makes affected entities spawn two slimes upon death."
+  },
+  "effect.minecraft.infested.description": {
+    "en": "Gives affected entities a 10% chance to spawn between 1 and 2 silverfish when hurt."
+  },
+  "effect.minecraft.fire_resistance.description": {
+    "en": "Grants immunity to fire damage as well as damage from lava.",
+    "mod": "Impede que o jogador receba dano devido a Fogo e lava."
+  },
+  "effect.minecraft.glowing.description": {
+    "en": "Marks affected entities with an outline glow, allowing them to be seen through blocks.",
+    "mod": "Contorna entidades e faz com que sejam vistos através de blocos"
+  },
+  "effect.minecraft.haste.description": {
+    "en": "Increases mining and attack speed; higher levels increase both stats further.",
+    "mod": "Aumenta a velocidade de ataque e de mineração, níveis mais altos aumentam a velocidade de mineração e ataque do jogador"
+  },
+  "effect.minecraft.health_boost.description": {
+    "en": "Increases maximum health; higher levels give more additional hearts.",
+    "mod": "Aumenta a saúde máxima, níveis mais altos dão ao jogador mais saúde"
+  },
+  "effect.minecraft.hero_of_the_village.description": {
+    "en": "Gives discounts on trades with villagers, and makes villagers throw items at the player depending on their profession.",
+    "mod": "Dá descontos em trocas com aldeões e faz os aldeões jogarem itens no jogador, dependendo de sua profissão"
+  },
+  "effect.minecraft.hunger.description": {
+    "en": "Increases food exhaustion; higher levels cause to starve quicker.",
+    "mod": "Aumenta a exaustão de comida, níveis mais altos fazem o jogador morrer de fome mais rápido"
+  },
+  "effect.minecraft.instant_damage.description": {
+    "en": "Damages living entities, heals undead; higher levels increase the effect potency.",
+    "mod": "Causa danos a entidades vivas, cura mortos-vivos, níveis mais altos causam mais danos"
+  },
+  "effect.minecraft.instant_health.description": {
+    "en": "Heals living entities, damages undead; higher levels increase the effect potency.",
+    "mod": "Cura entidades vivas, causa danos a mortos-vivos, níveis mais altos curam mais saúde"
+  },
+  "effect.minecraft.invisibility.description": {
+    "en": "Grants invisibility, making the user invisible and reducing its detection range. Held or worn items will still be visible. Higher levels further decrease the detection range",
+    "mod": "Concede invisibilidade, tornando o jogador invisível (mas não o item que ele segura ou a armadura que veste)"
+  },
+  "effect.minecraft.jump_boost.description": {
+    "en": "Increases jump height and reduces fall damage; higher levels increase both effects.",
+    "mod": "Aumenta a altura do pulo e diminui o dano de queda, níveis mais altos aumentam esses efeitos"
+  },
+  "effect.minecraft.levitation.description": {
+    "en": "Make affected entities float upwards.",
+    "mod": "Faz entidades flutuarem"
+  },
+  "effect.minecraft.luck.description": {
+    "en": "Can increase chances of high-quality and more loot; higher levels increase the chances of better loot.",
+    "mod": "Pode aumentar as chances de mais loots e de alta-qualidade, níveis mais altos aumentam as chances de itens de melhor qualidade"
+  },
+  "effect.minecraft.mining_fatigue.description": {
+    "en": "Decreases mining and attack speed; higher levels decrease both stats further.",
+    "mod": "Diminui a velocidade de ataque e de mineração, níveis mais altos diminuem a velocidade de mineração e ataque do jogador"
+  },
+  "effect.minecraft.nausea.description": {
+    "en": "Wobbles and warps the screen.",
+    "mod": "Balança e deforma a imagem"
+  },
+  "effect.minecraft.night_vision.description": {
+    "en": "Improves vision in dark areas and underwater.",
+    "mod": "Permite ver no escuro"
+  },
+  "effect.minecraft.poison.description": {
+    "en": "Inflicts non lethal damage over time; higher levels do more damage per second. Does not affect undeads.",
+    "mod": "Inflinge dano ao longo do tempo, mas não mata, níveis mais altos causam mais danos por segundo"
+  },
+  "effect.minecraft.regeneration.description": {
+    "en": "Regenerates health over time; higher levels make health regenerate quicker.",
+    "mod": "Regenera a saúde ao longo do tempo, níveis mais altos tornam a saúde regenerada mais rapidamente"
+  },
+  "effect.minecraft.resistance.description": {
+    "en": "Provides 20% damage reduction per level.",
+    "mod": "Reduz o dano recebido. Níveis mais altos aumentam ainda mais a mitigação"
+  },
+  "effect.minecraft.saturation.description": {
+    "en": "Restores hunger and saturation.",
+    "mod": "Restaura a fome e saturação"
+  },
+  "effect.minecraft.slow_falling.description": {
+    "en": "Decreases falling speed and negates fall damage.",
+    "mod": "Diminui a velocidade de queda e previne o dano de queda"
+  },
+  "effect.minecraft.slowness.description": {
+    "en": "Decreases walking speed; higher levels make the user slower and decrease their field of view.",
+    "mod": "Diminui a velocidade de movimento; níveis mais altos tornam o jogador mais lento e diminuem seu campo de visão"
+  },
+  "effect.minecraft.speed.description": {
+    "en": "Increases walking speed; higher levels make the user faster and increase their field of view.",
+    "mod": "Aumenta a velocidade de movimento; níveis mais altos tornam o jogador mais rápido e expandem seu campo de visão"
+  },
+  "effect.minecraft.strength.description": {
+    "en": "Increases melee damage; higher levels increase the damage boost power.",
+    "mod": "Aumenta o dano corpo-a-corpo, níveis mais altos fazem o jogador causar mais dano corpo-a-corpo"
+  },
+  "effect.minecraft.unluck.description": {
+    "en": "Can reduce chances of high-quality and more loot; higher levels reduce the chance of good loot.",
+    "mod": "Pode reduzir as chances de mais loots e de alta-qualidade, níveis mais altos reduzem a chance de saques bons"
+  },
+  "effect.minecraft.water_breathing.description": {
+    "en": "Prevents drowning and allows to breathe underwater.",
+    "mod": "Previne o afogamento e permite que o jogador respire debaixo d'água"
+  },
+  "effect.minecraft.weakness.description": {
+    "en": "Decreases melee damage; higher levels decrease damage dealt further.",
+    "mod": "Diminui o dano corpo-a-corpo, níveis mais altos diminuem mais dano corpo-a-corpo"
+  },
+  "effect.minecraft.wither.description": {
+    "en": "Inflicts lethal damage over time; higher levels do more damage per second.",
+    "mod": "Inflinge dano ao longo do tempo e pode matar, níveis mais altos causam mais dano por segundo"
+  },
+  "effect.mowziesmobs.frozen.description": {
+    "en": "Freezes and immobilizes the affected entity while also dealing some damage over time."
+  },
+  "effect.mowziesmobs.geomancy.description": {
+    "en": "Right-click earthen ground with empty hand to spawn a boulder. Charge right-click to spawn bigger boulders. Punch the boulder to fire it as projectile. While in the air, double-tap and hold sneak to begin tunneling while looking in the direction you'd like to dig. Release sneak to stop tunneling and surface."
+  },
+  "effect.mowziesmobs.poison_resist.description": {
+    "en": "Grants immunity to poison."
+  },
+  "effect.mowziesmobs.suns_blessing.description": {
+    "en": "Right-click with an empty hand to call down a sunstrike, shift-right-click with an empty hand to fire a solar beam."
+  },
+  "effect.quark.danger_sight.description": {
+    "en": "Highlights areas where hostile mobs can spawn."
+  },
+  "effect.quark.resilience.description": {
+    "en": "Provides 50% knockback resistance."
+  },
+  "effect.mowziesmobs.sunblock.description": {
+    "en": "The Umvuthana are protecting their chief!  Stop them before you're overwhelmed!"
+  }
+}

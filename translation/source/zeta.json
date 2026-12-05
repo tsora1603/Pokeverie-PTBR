@@ -1,0 +1,35 @@
+{
+  "zeta.misc.mod_disabled": {
+    "en": "Disabled. Install %s to enable."
+  },
+  "zeta.jei.hint_preamble": {
+    "en": "[Zeta]\n"
+  },
+  "zeta.gui.config.save": {
+    "en": "Save Changes"
+  },
+  "zeta.gui.config.header": {
+    "en": "%s Configuration"
+  },
+  "zeta.gui.config.default": {
+    "en": "Set to Default"
+  },
+  "zeta.gui.config.discard": {
+    "en": "Discard Changes"
+  },
+  "zeta.gui.config.subcategories": {
+    "en": "------- Sub Categories -------"
+  },
+  "zeta.gui.config.onechild": {
+    "en": "1 child"
+  },
+  "zeta.gui.config.nchildren": {
+    "en": "%d children"
+  },
+  "zeta.gui.config.defaultvalue": {
+    "en": "Default: %s"
+  },
+  "zeta.gui.config.missingaddon": {
+    "en": "You're missing the necessary addon mod for this category"
+  }
+}

@@ -1,470 +1,685 @@
 {
+  "block.cobblemonminigames.arcade_block": {
+    "en": "MiniGames Machine",
+    "mod": "Máquina de Minijogos"
+  },
+  "block.cobblemonminigames.basic_gacha_machine": {
+    "en": "Basic Gacha Machine",
+    "mod": "Máquina Gacha Básica"
+  },
+  "block.cobblemonminigames.great_gacha_machine": {
+    "en": "Great Gacha Machine",
+    "mod": "Máquina Gacha Avançada"
+  },
+  "block.cobblemonminigames.ultra_gacha_machine": {
+    "en": "Ultra Gacha Machine",
+    "mod": "Máquina Gacha Ultra"
+  },
+  "block.cobblemonminigames.master_gacha_machine": {
+    "en": "Master Gacha Machine",
+    "mod": "Máquina Gacha Mestre"
+  },
   "itemgroup.cobblemonminigames.arcade_items": {
-    "en": "MiniGames Mod Items"
+    "en": "MiniGames Mod Items",
+    "mod": "Itens do Mod MiniGames"
+  },
+  "item.cobblemonminigames.arcade_coin": {
+    "en": "MiniGames Coin",
+    "mod": "Moeda de Arcade"
+  },
+  "item.cobblemonminigames.arcade_coin_case": {
+    "en": "Coin Case",
+    "mod": "Porta-moedas"
   },
   "text.cobblemonminigames.home": {
-    "en": "Home"
+    "en": "Home",
+    "mod": "Início"
   },
   "text.cobblemonminigames.home.title": {
     "en": "Arcade"
   },
   "text.cobblemonminigames.shop.title": {
-    "en": "Shop"
+    "en": "Shop",
+    "mod": "Loja"
   },
   "text.cobblemonminigames.coin_case.title": {
-    "en": "Coin Case"
+    "en": "Coin Case",
+    "mod": "Porta-moedas"
   },
   "text.cobblemonminigames.coin_case.stored": {
-    "en": "Stored"
+    "en": "Stored",
+    "mod": "Armazenado"
   },
   "text.cobblemonminigames.coin_case.inventory": {
-    "en": "Inventory"
+    "en": "Inventory",
+    "mod": "Inventário"
   },
   "text.cobblemonminigames.coin_case.deposit_all": {
-    "en": "Deposit all"
+    "en": "Deposit all",
+    "mod": "Depositar tudo"
   },
   "text.cobblemonminigames.coin_case.withdraw_stack": {
-    "en": "Withdraw %1$s"
+    "en": "Withdraw %1$s",
+    "mod": "Retirar %1$s"
   },
   "text.cobblemonminigames.coin_case.collected": {
-    "en": "Moved %1$s Arcade Coins into your Coin Case."
+    "en": "Moved %1$s Arcade Coins into your Coin Case.",
+    "mod": "Você guardou %1$s Arcade Coins na sua Coin Case."
   },
   "text.cobblemonminigames.coin_case.collect_none": {
-    "en": "There are no Arcade Coins in this container."
+    "en": "There are no Arcade Coins in this container.",
+    "mod": "Não há Arcade Coins neste recipiente."
   },
   "text.cobblemonminigames.coin_case.collect_full": {
-    "en": "Your Coin Case is full."
+    "en": "Your Coin Case is full.",
+    "mod": "Sua Coin Case está cheia."
   },
   "text.cobblemonminigames.coin_case.total": {
     "en": "Total"
   },
   "text.cobblemonminigames.pokemon_added": {
-    "en": "Pokémon was added to your team!"
+    "en": "Pokémon was added to your team!",
+    "mod": "O Pokémon foi adicionado à sua equipe!"
   },
   "text.cobblemonminigames.pokemon_added_to_pc": {
-    "en": "Pokémon was sent to your PC because your team is full!"
+    "en": "Pokémon was sent to your PC because your team is full!",
+    "mod": "O Pokémon foi enviado ao seu PC porque sua equipe está cheia!"
   },
   "text.cobblemonminigames.pokemon_obtained": {
-    "en": "You obtained a: "
+    "en": "You obtained a: ",
+    "mod": "Você recebeu: "
   },
   "text.cobblemonminigames.no_coins": {
-    "en": "No Coins!"
+    "en": "No Coins!",
+    "mod": "Sem moedas!"
   },
   "text.cobblemonminigames.no_coins.cost": {
-    "en": "Cost: %1$s Arcade Coins."
+    "en": "Cost: %1$s Arcade Coins.",
+    "mod": "Custo: %1$s moedas de Arcade."
   },
   "text.cobblemonminigames.config_reloaded_success": {
-    "en": "Configuration loaded successfully!"
+    "en": "Configuration loaded successfully!",
+    "mod": "Configuração carregada com sucesso!"
   },
   "text.cobblemonminigames.config_reloaded_failed": {
-    "en": "Failed to load configuration: %1$s"
+    "en": "Failed to load configuration: %1$s",
+    "mod": "Não foi possível carregar a configuração: %1$s"
   },
   "text.cobblemonminigames.command.givecoins.received": {
-    "en": "You received %1$s Arcade Coins."
+    "en": "You received %1$s Arcade Coins.",
+    "mod": "Você recebeu %1$s moedas de Arcade."
   },
   "text.cobblemonminigames.command.givecoins.success": {
-    "en": "Gave %1$s Arcade Coins to %2$s."
+    "en": "Gave %1$s Arcade Coins to %2$s.",
+    "mod": "Foram entregues %1$s moedas de Arcade a %2$s."
   },
   "text.cobblemonminigames.command.givecoins.no_space.no_coin_case": {
-    "en": "You could not receive %1$s Arcade Coins because your inventory is full. You need a Coin Case. No coins were delivered."
+    "en": "You could not receive %1$s Arcade Coins because your inventory is full. You need a Coin Case. No coins were delivered.",
+    "mod": "Você não pôde receber %1$s moedas de Arcade porque seu inventário está cheio. Você precisa de um porta-moedas. Nenhuma moeda foi entregue."
   },
   "text.cobblemonminigames.command.givecoins.no_space": {
-    "en": "You could not receive %1$s Arcade Coins because your Coin Cases and inventory do not have enough space. You need another Coin Case or more inventory space. No coins were delivered."
+    "en": "You could not receive %1$s Arcade Coins because your Coin Cases and inventory do not have enough space. You need another Coin Case or more inventory space. No coins were delivered.",
+    "mod": "Você não pôde receber %1$s moedas de Arcade porque seus porta-moedas e seu inventário não têm espaço suficiente. Você precisa de outro porta-moedas ou de mais espaço no inventário. Nenhuma moeda foi entregue."
   },
   "text.cobblemonminigames.keybinds_reloaded_success": {
-    "en": "Keybinds reloaded! Changes are now active."
+    "en": "Keybinds reloaded! Changes are now active.",
+    "mod": "Atalhos recarregados! As alterações já estão ativas."
   },
   "text.cobblemonminigames.keybinds_reloaded_failed": {
-    "en": "Failed to reload keybinds: %1$s"
+    "en": "Failed to reload keybinds: %1$s",
+    "mod": "Não foi possível recarregar os atalhos: %1$s"
   },
   "text.cobblemonminigames.client_config_reloaded_success": {
-    "en": "Client settings reloaded! Changes are now active."
+    "en": "Client settings reloaded! Changes are now active.",
+    "mod": "Configurações do cliente recarregadas! As alterações já estão ativas."
   },
   "text.cobblemonminigames.client_config_reloaded_failed": {
-    "en": "Failed to reload client settings: %1$s"
+    "en": "Failed to reload client settings: %1$s",
+    "mod": "Não foi possível recarregar as configurações do cliente: %1$s"
   },
   "text.cobblemonminigames.roulette.title": {
-    "en": "Roulette"
+    "en": "Roulette",
+    "mod": "Roleta"
   },
   "text.cobblemonminigames.roulette.no_coins.1": {
-    "en": "You do not have"
+    "en": "You do not have",
+    "mod": "Você não tem"
   },
   "text.cobblemonminigames.roulette.no_coins.2": {
-    "en": "Arcade Coins."
+    "en": "Arcade Coins.",
+    "mod": "moedas de Arcade."
   },
   "text.cobblemonminigames.roulette.table_select.title": {
-    "en": "Choose a table"
+    "en": "Choose a table",
+    "mod": "Escolha uma mesa"
   },
   "text.cobblemonminigames.roulette.table_select.hint": {
-    "en": "Click a table to choose. Left/Right changes, A confirms."
+    "en": "Click a table to choose. Left/Right changes, A confirms.",
+    "mod": "Clique em uma mesa. Esquerda/Direita muda, A confirma."
   },
   "text.cobblemonminigames.roulette.service_day": {
-    "en": "Service day: right table wager is 6."
+    "en": "Service day: right table wager is 6.",
+    "mod": "Dia de serviço: a aposta da mesa direita é 6."
   },
   "text.cobblemonminigames.roulette.wager": {
-    "en": "Wager %1$s"
+    "en": "Wager %1$s",
+    "mod": "Aposta %1$s"
   },
   "text.cobblemonminigames.roulette.table.left": {
-    "en": "Left Table"
+    "en": "Left Table",
+    "mod": "Mesa da esquerda"
   },
   "text.cobblemonminigames.roulette.table.right": {
-    "en": "Right Table"
+    "en": "Right Table",
+    "mod": "Mesa da direita"
   },
   "text.cobblemonminigames.roulette.table.special": {
-    "en": "Special Table"
+    "en": "Special Table",
+    "mod": "Mesa especial"
   },
   "text.cobblemonminigames.roulette.message.jackpot": {
     "en": "Jackpot!"
   },
   "text.cobblemonminigames.roulette.message.hit": {
-    "en": "It's a hit!"
+    "en": "It's a hit!",
+    "mod": "Acertou!"
   },
   "text.cobblemonminigames.roulette.message.miss": {
-    "en": "Nothing doing!"
+    "en": "Nothing doing!",
+    "mod": "Não foi dessa vez!"
   },
   "text.cobblemonminigames.roulette.message.board_cleared": {
-    "en": "The board was cleared."
+    "en": "The board was cleared.",
+    "mod": "O tabuleiro foi limpo."
   },
   "text.cobblemonminigames.slot.title": {
-    "en": "Slot Machine"
+    "en": "Slot Machine",
+    "mod": "Caça-níqueis"
   },
   "text.cobblemonminigames.slot_machine.no_coins.1": {
-    "en": "You do not have"
+    "en": "You do not have",
+    "mod": "Você não tem"
   },
   "text.cobblemonminigames.slot_machine.no_coins.2": {
-    "en": "Arcade Coins."
+    "en": "Arcade Coins.",
+    "mod": "moedas de Arcade."
   },
   "text.cobblemonminigames.slot_machine.button.bet": {
-    "en": "Bet"
+    "en": "Bet",
+    "mod": "Apostar"
   },
   "text.cobblemonminigames.slot_machine.button.max": {
-    "en": "Max"
+    "en": "Max",
+    "mod": "Máx."
   },
   "text.cobblemonminigames.slot_machine.button.info": {
     "en": "Info"
   },
   "text.cobblemonminigames.slot_machine.button.quit": {
-    "en": "Quit"
+    "en": "Quit",
+    "mod": "Sair"
   },
   "text.cobblemonminigames.slot_machine.button.back": {
-    "en": "Back"
+    "en": "Back",
+    "mod": "Voltar"
   },
   "text.cobblemonminigames.slot_machine.info.title": {
     "en": "REEL TIME"
   },
   "text.cobblemonminigames.slot_machine.info.1": {
-    "en": "Take aim and nail marks!"
+    "en": "Take aim and nail marks!",
+    "mod": "Mire e acerte as marcas!"
   },
   "text.cobblemonminigames.slot_machine.info.2": {
-    "en": "Reel Time continues"
+    "en": "Reel Time continues",
+    "mod": "O Reel Time continua"
   },
   "text.cobblemonminigames.slot_machine.info.3": {
-    "en": "for awarded spins."
+    "en": "for awarded spins.",
+    "mod": "pelas rodadas ganhas."
   },
   "text.cobblemonminigames.slot_machine.info.4": {
-    "en": "It all ends on"
+    "en": "It all ends on",
+    "mod": "Tudo termina com"
   },
   "text.cobblemonminigames.slot_machine.info.5": {
-    "en": "a Big Bonus."
+    "en": "a Big Bonus.",
+    "mod": "um Big Bonus."
   },
   "text.cobblemonminigames.derby.title": {
     "en": "Derby"
   },
   "text.cobblemonminigames.derby.no_coins.1": {
-    "en": "You do not have"
+    "en": "You do not have",
+    "mod": "Você não tem"
   },
   "text.cobblemonminigames.derby.no_coins.2": {
-    "en": "enough Arcade Coins."
+    "en": "enough Arcade Coins.",
+    "mod": "moedas de Arcade suficientes."
   },
   "text.cobblemonminigames.derby.no_bet.1": {
-    "en": "Place a bet"
+    "en": "Place a bet",
+    "mod": "Faça uma aposta"
   },
   "text.cobblemonminigames.derby.no_bet.2": {
-    "en": "before starting the race."
+    "en": "before starting the race.",
+    "mod": "antes de iniciar a corrida."
   },
   "text.cobblemonminigames.derby.result.win": {
-    "en": "You Win"
+    "en": "You Win",
+    "mod": "Você venceu"
   },
   "text.cobblemonminigames.derby.result.lose": {
-    "en": "You Lose"
+    "en": "You Lose",
+    "mod": "Você perdeu"
   },
   "text.cobblemonminigames.snake.title": {
     "en": "Snake"
   },
   "text.cobblemonminigames.snake.no_coins.1": {
-    "en": "You do not have"
+    "en": "You do not have",
+    "mod": "Você não tem"
   },
   "text.cobblemonminigames.snake.no_coins.2": {
-    "en": "Arcade Coins."
+    "en": "Arcade Coins.",
+    "mod": "moedas de Arcade."
   },
   "text.cobblemonminigames.flappybird.title": {
     "en": "Flappy Bird"
   },
   "text.cobblemonminigames.flappybird.no_coins.1": {
-    "en": "You do not have"
+    "en": "You do not have",
+    "mod": "Você não tem"
   },
   "text.cobblemonminigames.flappybird.no_coins.2": {
-    "en": "Arcade Coins."
+    "en": "Arcade Coins.",
+    "mod": "moedas de Arcade."
   },
   "text.cobblemonminigames.block_stacker.title": {
-    "en": "Block Stacker"
+    "en": "Block Stacker",
+    "mod": "Empilha Blocos"
   },
   "text.cobblemonminigames.block_stacker.no_coins.1": {
-    "en": "You do not have"
+    "en": "You do not have",
+    "mod": "Você não tem"
   },
   "text.cobblemonminigames.block_stacker.no_coins.2": {
-    "en": "Arcade Coins."
+    "en": "Arcade Coins.",
+    "mod": "moedas de Arcade."
   },
   "text.cobblemonminigames.voltorb_flip.title": {
     "en": "Voltorb Flip"
   },
   "text.cobblemonminigames.voltorb_flip.no_coins.1": {
-    "en": "You do not have enough"
+    "en": "You do not have enough",
+    "mod": "Você não tem"
   },
   "text.cobblemonminigames.voltorb_flip.no_coins.2": {
-    "en": "Arcade Coins."
+    "en": "Arcade Coins.",
+    "mod": "moedas Arcade suficientes."
   },
   "text.cobblemonminigames.voltorb_flip.win": {
-    "en": "Board cleared!"
+    "en": "Board cleared!",
+    "mod": "Tabuleiro completo!"
   },
   "text.cobblemonminigames.voltorb_flip.lose": {
     "en": "Voltorb!"
   },
   "text.cobblemonminigames.voltorb_flip.cashout": {
-    "en": "Collect"
+    "en": "Collect",
+    "mod": "Receber"
   },
   "text.cobblemonminigames.voltorb_flip.continue": {
-    "en": "Continue"
+    "en": "Continue",
+    "mod": "Continuar"
   },
   "text.cobblemonminigames.voltorb_flip.quit": {
-    "en": "Quit"
+    "en": "Quit",
+    "mod": "Sair"
   },
   "text.cobblemonminigames.voltorb_flip.open_memo": {
-    "en": "Open\nMemo"
+    "en": "Open\nMemo",
+    "mod": "Abrir\nNotas"
   },
   "text.cobblemonminigames.voltorb_flip.close_memo": {
-    "en": "Close\nMemo"
+    "en": "Close\nMemo",
+    "mod": "Fechar\nNotas"
   },
   "text.cobblemonminigames.voltorb_flip.level": {
-    "en": "Level %1$s"
+    "en": "Level %1$s",
+    "mod": "Nível %1$s"
   },
   "text.cobblemonminigames.voltorb_flip.round_coins": {
-    "en": "Round: %1$s"
+    "en": "Round: %1$s",
+    "mod": "Rodada: %1$s"
   },
   "text.cobblemonminigames.voltorb_flip.rules": {
-    "en": "Find every x2 and x3. Avoid Voltorb!"
+    "en": "Find every x2 and x3. Avoid Voltorb!",
+    "mod": "Encontre todos os x2 e x3. Evite os Voltorb!"
   },
   "text.cobblemonminigames.voltorb_flip.entry_cost": {
-    "en": "Entry: %1$s Arcade Coins"
+    "en": "Entry: %1$s Arcade Coins",
+    "mod": "Entrada: %1$s moedas Arcade"
   },
   "text.cobblemonminigames.voltorb_flip.next_level": {
-    "en": "Next level: %1$s"
+    "en": "Next level: %1$s",
+    "mod": "Próximo nível: %1$s"
   },
   "text.cobblemonminigames.voltorb_flip.start": {
-    "en": "Play"
+    "en": "Play",
+    "mod": "Jogar"
   },
   "text.cobblemonminigames.voltorb_flip.close": {
-    "en": "Close"
+    "en": "Close",
+    "mod": "Fechar"
   },
   "text.cobblemonminigames.voltorb_flip.retire_confirm": {
-    "en": "Collect %1$s Arcade Coins and end this round?"
+    "en": "Collect %1$s Arcade Coins and end this round?",
+    "mod": "Receber %1$s moedas Arcade e encerrar esta rodada?"
   },
   "text.cobblemonminigames.voltorb_flip.retire_warning": {
-    "en": "Your next level depends on the cards you flipped."
+    "en": "Your next level depends on the cards you flipped.",
+    "mod": "Seu próximo nível depende das cartas viradas."
   },
   "text.cobblemonminigames.voltorb_flip.retired": {
-    "en": "Round finished"
+    "en": "Round finished",
+    "mod": "Rodada encerrada"
   },
   "text.cobblemonminigames.voltorb_flip.paid": {
-    "en": "Collected: %1$s Arcade Coins"
+    "en": "Collected: %1$s Arcade Coins",
+    "mod": "Recebeu %1$s moedas Arcade"
   },
   "text.cobblemonminigames.voltorb_flip.lost_round": {
-    "en": "Only this round's coins were lost."
+    "en": "Only this round's coins were lost.",
+    "mod": "Você perdeu apenas as moedas desta rodada."
   },
   "text.cobblemonminigames.blackjack.title": {
     "en": "Blackjack"
   },
   "text.cobblemonminigames.blackjack.no_coins.1": {
-    "en": "You do not have enough"
+    "en": "You do not have enough",
+    "mod": "Você não tem moedas"
   },
   "text.cobblemonminigames.blackjack.no_coins.2": {
-    "en": "Arcade Coins."
+    "en": "Arcade Coins.",
+    "mod": "de Arcade suficientes."
   },
   "text.cobblemonminigames.blackjack.message.place_bet": {
-    "en": "Minimum bet: %1$s"
+    "en": "Minimum bet: %1$s",
+    "mod": "Aposta mínima: %1$s"
   },
   "text.cobblemonminigames.blackjack.message.bet": {
-    "en": "Current bet: %1$s"
+    "en": "Current bet: %1$s",
+    "mod": "Aposta atual: %1$s"
   },
   "text.cobblemonminigames.blackjack.message.minimum": {
-    "en": "Bet at least %1$s"
+    "en": "Bet at least %1$s",
+    "mod": "Aposte pelo menos %1$s"
   },
   "text.cobblemonminigames.blackjack.message.turn": {
-    "en": "Your move"
+    "en": "Your move",
+    "mod": "Sua vez"
   },
   "text.cobblemonminigames.blackjack.message.dealer": {
-    "en": "Dealer's turn"
+    "en": "Dealer's turn",
+    "mod": "Vez da banca"
   },
   "text.cobblemonminigames.blackjack.message.insured": {
-    "en": "Insurance placed"
+    "en": "Insurance placed",
+    "mod": "Seguro contratado"
   },
   "text.cobblemonminigames.blackjack.message.win": {
-    "en": "You win! Pays %1$s"
+    "en": "You win! Pays %1$s",
+    "mod": "Você ganhou! Prêmio: %1$s"
   },
   "text.cobblemonminigames.blackjack.message.lose": {
-    "en": "You lose!"
+    "en": "You lose!",
+    "mod": "Você perdeu!"
   },
   "text.cobblemonminigames.blackjack.message.bust": {
-    "en": "Bust!"
+    "en": "Bust!",
+    "mod": "Estourou!"
   },
   "text.cobblemonminigames.blackjack.message.push": {
-    "en": "Push!"
+    "en": "Push!",
+    "mod": "Empate!"
   },
   "text.cobblemonminigames.blackjack.message.blackjack": {
-    "en": "Blackjack! Pays %1$s"
+    "en": "Blackjack! Pays %1$s",
+    "mod": "Blackjack! Prêmio: %1$s"
   },
   "text.cobblemonminigames.blackjack.insurance": {
-    "en": "INSURED"
+    "en": "INSURED",
+    "mod": "SEGURADO"
   },
   "text.cobblemonminigames.blackjack.panel.min_bet": {
-    "en": "Minimum bet"
+    "en": "Minimum bet",
+    "mod": "Aposta mínima"
   },
   "text.cobblemonminigames.blackjack.panel.wager": {
-    "en": "Bet"
+    "en": "Bet",
+    "mod": "Aposta"
   },
   "text.cobblemonminigames.blackjack.panel.turn": {
-    "en": "Turn"
+    "en": "Turn",
+    "mod": "Vez"
   },
   "text.cobblemonminigames.blackjack.panel.turn.betting": {
-    "en": "Betting"
+    "en": "Betting",
+    "mod": "Apostas"
   },
   "text.cobblemonminigames.blackjack.panel.turn.player": {
-    "en": "You"
+    "en": "You",
+    "mod": "Você"
   },
   "text.cobblemonminigames.blackjack.panel.turn.dealer": {
-    "en": "Dealer"
+    "en": "Dealer",
+    "mod": "Banca"
   },
   "text.cobblemonminigames.blackjack.panel.turn.result": {
-    "en": "Hand over"
+    "en": "Hand over",
+    "mod": "Mão encerrada"
   },
   "text.cobblemonminigames.gacha.title": {
-    "en": "Pokémon Gacha"
+    "en": "Pokémon Gacha",
+    "mod": "Gacha Pokémon"
   },
   "text.cobblemonminigames.gacha.disabled": {
-    "en": "This gacha machine is disabled."
+    "en": "This gacha machine is disabled.",
+    "mod": "Esta máquina gacha está desativada."
   },
   "text.cobblemonminigames.gacha.unavailable": {
-    "en": "No Pokémon are available for this machine."
+    "en": "No Pokémon are available for this machine.",
+    "mod": "Não há Pokémon disponíveis para esta máquina."
   },
   "text.cobblemonminigames.gacha.empty_pool": {
-    "en": "The configured Pokémon pool is empty."
+    "en": "The configured Pokémon pool is empty.",
+    "mod": "O grupo de Pokémon configurado está vazio."
   },
   "text.cobblemonminigames.gacha.no_coins": {
-    "en": "Not enough Arcade Coins"
+    "en": "Not enough Arcade Coins",
+    "mod": "Você não tem moedas de Arcade suficientes"
   },
   "text.cobblemonminigames.gacha.award_failed": {
-    "en": "The pull failed. Your coins were returned."
+    "en": "The pull failed. Your coins were returned.",
+    "mod": "A tentativa falhou. Suas moedas foram devolvidas."
   },
   "text.cobblemonminigames.gacha.spinning": {
-    "en": "Dispensing..."
+    "en": "Dispensing...",
+    "mod": "Dispensando..."
   },
   "text.cobblemonminigames.gacha.result": {
-    "en": "Pokémon obtained!"
+    "en": "Pokémon obtained!",
+    "mod": "Pokémon obtido!"
   },
   "text.cobblemonminigames.gacha.ready": {
-    "en": "Wager: %1$s–%2$s"
+    "en": "Wager: %1$s–%2$s",
+    "mod": "Aposta: %1$s–%2$s"
   },
   "text.cobblemonminigames.gacha.ready_fixed": {
-    "en": "Wager: %1$s"
+    "en": "Wager: %1$s",
+    "mod": "Aposta: %1$s"
   },
   "text.cobblemonminigames.gacha.new_chance": {
-    "en": "New: %1$s"
+    "en": "New: %1$s",
+    "mod": "Novo: %1$s"
   },
   "text.cobblemonminigames.gacha.new": {
-    "en": "NEW"
+    "en": "NEW",
+    "mod": "NOVO"
   },
   "text.cobblemonminigames.gacha.shiny": {
     "en": "SHINY"
   },
   "text.cobblemonminigames.gacha.aspect": {
-    "en": "SPECIAL ASPECT"
+    "en": "SPECIAL ASPECT",
+    "mod": "ASPECTO ESPECIAL"
   },
   "text.cobblemonminigames.gacha.no_items": {
-    "en": "No items are available for this machine."
+    "en": "No items are available for this machine.",
+    "mod": "Não há itens disponíveis para esta máquina."
   },
   "text.cobblemonminigames.gacha.conflicting_lists": {
-    "en": "This gacha machine is not configured correctly."
+    "en": "This gacha machine is not configured correctly.",
+    "mod": "Esta máquina gacha não está configurada corretamente."
   },
   "text.cobblemonminigames.gacha.item_result": {
-    "en": "Item obtained!"
+    "en": "Item obtained!",
+    "mod": "Item obtido!"
   },
   "text.cobblemonminigames.gacha.item_obtained": {
-    "en": "You obtained: %1$s"
+    "en": "You obtained: %1$s",
+    "mod": "Você recebeu: %1$s"
   },
   "text.cobblemonminigames.command.open.success": {
-    "en": "Opened %1$s for %2$s player(s)."
+    "en": "Opened %1$s for %2$s player(s).",
+    "mod": "%1$s foi aberto para %2$s jogador(es)."
   },
   "text.cobblemonminigames.command.open.failed": {
-    "en": "Could not open %1$s. It may be disabled or unavailable."
+    "en": "Could not open %1$s. It may be disabled or unavailable.",
+    "mod": "Não foi possível abrir %1$s. Pode estar desativado ou indisponível."
   },
   "text.cobblemonminigames.pinball.title": {
     "en": "Pinball"
   },
   "text.cobblemonminigames.pinball.coins": {
-    "en": "Coins: %s"
+    "en": "Coins: %s",
+    "mod": "Moedas: %s"
   },
   "text.cobblemonminigames.pinball.cost": {
-    "en": "Play: %s"
+    "en": "Play: %s",
+    "mod": "Jogar: %s"
   },
   "text.cobblemonminigames.pinball.score": {
-    "en": "Score: %s"
+    "en": "Score: %s",
+    "mod": "Pontos: %s"
   },
   "text.cobblemonminigames.pinball.prize": {
-    "en": "Prize: %s"
+    "en": "Prize: %s",
+    "mod": "Prêmio: %s"
   },
   "text.cobblemonminigames.pinball.time": {
-    "en": "Time: %s"
+    "en": "Time: %s",
+    "mod": "Tempo: %s"
   },
   "text.cobblemonminigames.pinball.one_ball": {
-    "en": "One ball"
+    "en": "One ball",
+    "mod": "Uma bola"
   },
   "text.cobblemonminigames.pinball.controls": {
-    "en": "A/Z: left flipper   D/X: right flipper   Esc: exit"
+    "en": "A/Z: left flipper   D/X: right flipper   Esc: exit",
+    "mod": "A/Z: rebatedor esq.   D/X: rebatedor dir.   Esc: sair"
   },
   "text.cobblemonminigames.pinball.win": {
-    "en": "Table cleared!"
+    "en": "Table cleared!",
+    "mod": "Mesa concluída!"
   },
   "text.cobblemonminigames.pinball.no_coins": {
-    "en": "Not enough coins"
+    "en": "Not enough coins",
+    "mod": "Moedas insuficientes"
   },
   "text.cobblemonminigames.pinball.goal.meowth": {
-    "en": "Hit Meowth, then collect jewels. Reach 20 points."
+    "en": "Hit Meowth, then collect jewels. Reach 20 points.",
+    "mod": "Acerte Meowth e recolha joias. Alcance 20 pontos."
   },
   "text.cobblemonminigames.pinball.goal.diglett": {
-    "en": "One ball: hit all 31 Diglett, then Dugtrio three times."
+    "en": "One ball: hit all 31 Diglett, then Dugtrio three times.",
+    "mod": "Uma bola: acerte os 31 Diglett e Dugtrio três vezes."
   },
   "text.cobblemonminigames.pinball.goal.seel": {
-    "en": "Hit Seel when it surfaces. Reach 20 points."
+    "en": "Hit Seel when it surfaces. Reach 20 points.",
+    "mod": "Acerte Seel quando surgir. Alcance 20 pontos."
   },
   "text.cobblemonminigames.pinball.goal.gengar": {
-    "en": "Hit Gastly 10 times, Haunter 10 times, then Gengar 5 times."
+    "en": "Hit Gastly 10 times, Haunter 10 times, then Gengar 5 times.",
+    "mod": "Acerte Gastly 10 vezes, Haunter 10 vezes e Gengar 5 vezes."
+  },
+  "block.cobblemonminigames.meowth_pinball": {
+    "en": "Pinball Meowth"
   },
   "text.cobblemonminigames.pinball.table.meowth": {
     "en": "Pinball Meowth"
   },
+  "block.cobblemonminigames.diglett_pinball": {
+    "en": "Pinball Diglett"
+  },
   "text.cobblemonminigames.pinball.table.diglett": {
     "en": "Pinball Diglett"
+  },
+  "block.cobblemonminigames.seel_pinball": {
+    "en": "Pinball Seel"
   },
   "text.cobblemonminigames.pinball.table.seel": {
     "en": "Pinball Seel"
   },
+  "block.cobblemonminigames.gengar_pinball": {
+    "en": "Pinball Gengar"
+  },
   "text.cobblemonminigames.pinball.table.gengar": {
     "en": "Pinball Gengar"
   },
+  "block.cobblemonminigames.snake_machine": {
+    "en": "Snake Machine",
+    "mod": "Máquina de Snake"
+  },
+  "block.cobblemonminigames.flappybird_machine": {
+    "en": "Flappy Bird Machine",
+    "mod": "Máquina de Flappy Bird"
+  },
+  "block.cobblemonminigames.blockstacker_machine": {
+    "en": "Block Stacker Machine",
+    "mod": "Máquina de Block Stacker"
+  },
+  "block.cobblemonminigames.blackjack_machine": {
+    "en": "Blackjack Machine",
+    "mod": "Máquina de Blackjack"
+  },
+  "block.cobblemonminigames.derby_machine": {
+    "en": "Derby Machine",
+    "mod": "Máquina de Derby"
+  },
+  "block.cobblemonminigames.voltorbflip_machine": {
+    "en": "Voltorb Flip Machine",
+    "mod": "Máquina de Voltorb Flip"
+  },
+  "block.cobblemonminigames.slotmachine_machine": {
+    "en": "Slot Machine",
+    "mod": "Máquina de caça-níqueis"
+  },
+  "block.cobblemonminigames.roulette_machine": {
+    "en": "Roulette Machine",
+    "mod": "Máquina de roleta"
+  },
+  "block.cobblemonminigames.shop_machine": {
+    "en": "Shop Machine",
+    "mod": "Máquina da Loja"
+  },
   "text.cobblemonminigames.blackjack.panel.bet_step": {
-    "en": "Bet step"
+    "en": "Bet step",
+    "mod": "Incremento"
   },
   "text.cobblemonminigames.blackjack.continue_hint": {
-    "en": "Confirm to continue"
+    "en": "Confirm to continue",
+    "mod": "Confirmar para seguir"
   }
 }

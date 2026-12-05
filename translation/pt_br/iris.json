@@ -1,0 +1,10 @@
+{
+  "iris.shaders.debug.restartNoDebug": "A depuração de shaders foi ativada; a depuração do OpenGL não é suportada no NeoForge.",
+  "iris.load.failure.shader": "O pacote de shaders falhou ao carregar! Informe o erro ao desenvolvedor do shader. ",
+  "iris.load.failure.generic": "O Iris encontrou um problema ao carregar o shader; informe isto aos desenvolvedores do Iris. ",
+  "iris.keybind.wireframe": "Aramado (só um jogador)",
+  "iris.keybinds": "Iris",
+  "iris.unsupported.iris": "Iris",
+  "options.iris.colorSpace": "Espaço de cor",
+  "options.iris.colorSpace.sodium_tooltip": "O espaço de cor para o qual a tela é transformada. Funciona por cima dos pacotes de shaders. Use SRGB se não tiver certeza."
+}

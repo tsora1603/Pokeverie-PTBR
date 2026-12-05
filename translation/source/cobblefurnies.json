@@ -1,0 +1,1641 @@
+{
+  "item_group.cobblefurnies.tab": {
+    "en": "CobbleFurnies"
+  },
+  "gui.cobblefurnies.hold_shift_for_details": {
+    "en": "Hold SHIFT for details.",
+    "mod": "Segure SHIFT para mais detalhes."
+  },
+  "gui.cobblefurnies.add_campfire_pot": {
+    "en": "Click using a Campfire Pot to cook.",
+    "mod": "Clique com uma Panela de Acampamento para cozinhar."
+  },
+  "entity.cobblefurnies.seat": {
+    "en": "Seat",
+    "mod": "Assento"
+  },
+  "block.cobblefurnies.furnicrafter": {
+    "en": "Furni Crafter",
+    "mod": "Fabricador de Móveis"
+  },
+  "block.cobblefurnies.kitchen_floor": {
+    "en": "Kitchen Floor",
+    "mod": "Piso de Cozinha"
+  },
+  "block.cobblefurnies.bamboo_floor": {
+    "en": "Bamboo Floor",
+    "mod": "Piso de Bambu"
+  },
+  "block.cobblefurnies.bamboo_planks": {
+    "en": "Bamboo Planks",
+    "mod": "Tábuas de Bambu"
+  },
+  "block.cobblefurnies.azure_mosaic": {
+    "en": "Azure Mosaic",
+    "mod": "Mosaico Azul-Celeste"
+  },
+  "block.cobblefurnies.butter_mosaic": {
+    "en": "Butter Mosaic",
+    "mod": "Mosaico de Manteiga"
+  },
+  "block.cobblefurnies.vanilla_mosaic": {
+    "en": "Vanilla Mosaic",
+    "mod": "Mosaico de Baunilha"
+  },
+  "block.cobblefurnies.goldenrod_mosaic": {
+    "en": "Goldenrod Mosaic",
+    "mod": "Mosaico de Douradinha"
+  },
+  "block.cobblefurnies.ironlace_ceramic": {
+    "en": "Ironlace Ceramic",
+    "mod": "Cerâmica de Renda de Ferro"
+  },
+  "block.cobblefurnies.lab_floor": {
+    "en": "Lab Floor",
+    "mod": "Piso de Laboratório"
+  },
+  "block.cobblefurnies.minted_porcelain": {
+    "en": "Minted Porcelain",
+    "mod": "Porcelana Menta"
+  },
+  "block.cobblefurnies.iced_porcelain": {
+    "en": "Iced Porcelain",
+    "mod": "Porcelana Gelada"
+  },
+  "block.cobblefurnies.pale_ceramic": {
+    "en": "Pale Ceramic",
+    "mod": "Cerâmica Clara"
+  },
+  "block.cobblefurnies.pool_ceramic": {
+    "en": "Pool Ceramic",
+    "mod": "Cerâmica de Piscina"
+  },
+  "block.cobblefurnies.light_fridge": {
+    "en": "Light Fridge",
+    "mod": "Geladeira Clara"
+  },
+  "block.cobblefurnies.light_freezer": {
+    "en": "Light Freezer",
+    "mod": "Freezer Claro"
+  },
+  "block.cobblefurnies.dark_fridge": {
+    "en": "Dark Fridge",
+    "mod": "Geladeira Escura"
+  },
+  "block.cobblefurnies.dark_freezer": {
+    "en": "Dark Freezer",
+    "mod": "Freezer Escuro"
+  },
+  "block.cobblefurnies.light_toilet": {
+    "en": "Light Toilet",
+    "mod": "Vaso Sanitário Claro"
+  },
+  "block.cobblefurnies.dark_toilet": {
+    "en": "Dark Toilet",
+    "mod": "Vaso Sanitário Escuro"
+  },
+  "block.cobblefurnies.bonsai_plant": {
+    "en": "Bonsai Plant",
+    "mod": "Planta Bonsai"
+  },
+  "block.cobblefurnies.potted_pothos": {
+    "en": "Potted Pothos",
+    "mod": "Jiboia em Vaso"
+  },
+  "block.cobblefurnies.mini_topiary": {
+    "en": "Mini Topiary",
+    "mod": "Topiária Miniatura"
+  },
+  "block.cobblefurnies.poke_ball_desk": {
+    "en": "Poké Ball Desk",
+    "mod": "Mesa de Poké Bola"
+  },
+  "block.cobblefurnies.poke_ball_chair": {
+    "en": "Poké Ball Chair",
+    "mod": "Cadeira de Poké Bola"
+  },
+  "block.cobblefurnies.statue_ancient": {
+    "en": "Ancient Statue",
+    "mod": "Estátua Antiga"
+  },
+  "block.cobblefurnies.statue_bulbasaur": {
+    "en": "Bulbasaur Statue",
+    "mod": "Estátua do Bulbasaur"
+  },
+  "block.cobblefurnies.statue_squirtle": {
+    "en": "Squirtle Statue",
+    "mod": "Estátua do Squirtle"
+  },
+  "block.cobblefurnies.statue_charmander": {
+    "en": "Charmander Statue",
+    "mod": "Estátua do Charmander"
+  },
+  "block.cobblefurnies.statue_pikachu": {
+    "en": "Pikachu Statue",
+    "mod": "Estátua do Pikachu"
+  },
+  "block.cobblefurnies.tv": {
+    "en": "TV"
+  },
+  "block.cobblefurnies.ces": {
+    "en": "CES (Cobble Entertainment System)",
+    "mod": "CES (Sistema de Entretenimento Cobble)"
+  },
+  "block.cobblefurnies.red_poke_wool": {
+    "en": "Red Poké Wool",
+    "mod": "Lã Poké Vermelha"
+  },
+  "block.cobblefurnies.red_poke_wool_carpet": {
+    "en": "Red Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Vermelha"
+  },
+  "block.cobblefurnies.orange_poke_wool": {
+    "en": "Orange Poké Wool",
+    "mod": "Lã Poké Laranja"
+  },
+  "block.cobblefurnies.orange_poke_wool_carpet": {
+    "en": "Orange Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Laranja"
+  },
+  "block.cobblefurnies.yellow_poke_wool": {
+    "en": "Yellow Poké Wool",
+    "mod": "Lã Poké Amarela"
+  },
+  "block.cobblefurnies.yellow_poke_wool_carpet": {
+    "en": "Yellow Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Amarela"
+  },
+  "block.cobblefurnies.lime_poke_wool": {
+    "en": "Lime Poké Wool",
+    "mod": "Lã Poké Verde-limão"
+  },
+  "block.cobblefurnies.lime_poke_wool_carpet": {
+    "en": "Lime Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Verde-limão"
+  },
+  "block.cobblefurnies.green_poke_wool": {
+    "en": "Green Poké Wool",
+    "mod": "Lã Poké Verde"
+  },
+  "block.cobblefurnies.green_poke_wool_carpet": {
+    "en": "Green Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Verde"
+  },
+  "block.cobblefurnies.cyan_poke_wool": {
+    "en": "Cyan Poké Wool",
+    "mod": "Lã Poké Ciano"
+  },
+  "block.cobblefurnies.cyan_poke_wool_carpet": {
+    "en": "Cyan Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Ciano"
+  },
+  "block.cobblefurnies.light_blue_poke_wool": {
+    "en": "Light Blue Poké Wool",
+    "mod": "Lã Poké Azul-clara"
+  },
+  "block.cobblefurnies.light_blue_poke_wool_carpet": {
+    "en": "Light Blue Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Azul-clara"
+  },
+  "block.cobblefurnies.blue_poke_wool": {
+    "en": "Blue Poké Wool",
+    "mod": "Lã Poké Azul"
+  },
+  "block.cobblefurnies.blue_poke_wool_carpet": {
+    "en": "Blue Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Azul"
+  },
+  "block.cobblefurnies.magenta_poke_wool": {
+    "en": "Magenta Poké Wool",
+    "mod": "Lã Poké Magenta"
+  },
+  "block.cobblefurnies.magenta_poke_wool_carpet": {
+    "en": "Magenta Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Magenta"
+  },
+  "block.cobblefurnies.purple_poke_wool": {
+    "en": "Purple Poké Wool",
+    "mod": "Lã Poké Roxa"
+  },
+  "block.cobblefurnies.purple_poke_wool_carpet": {
+    "en": "Purple Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Roxa"
+  },
+  "block.cobblefurnies.pink_poke_wool": {
+    "en": "Pink Poké Wool",
+    "mod": "Lã Poké Rosa"
+  },
+  "block.cobblefurnies.pink_poke_wool_carpet": {
+    "en": "Pink Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Rosa"
+  },
+  "block.cobblefurnies.white_poke_wool": {
+    "en": "White Poké Wool",
+    "mod": "Lã Poké Branca"
+  },
+  "block.cobblefurnies.white_poke_wool_carpet": {
+    "en": "White Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Branca"
+  },
+  "block.cobblefurnies.light_gray_poke_wool": {
+    "en": "Light Gray Poké Wool",
+    "mod": "Lã Poké Cinza-clara"
+  },
+  "block.cobblefurnies.light_gray_poke_wool_carpet": {
+    "en": "Light Gray Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Cinza-clara"
+  },
+  "block.cobblefurnies.gray_poke_wool": {
+    "en": "Gray Poké Wool",
+    "mod": "Lã Poké Cinza"
+  },
+  "block.cobblefurnies.gray_poke_wool_carpet": {
+    "en": "Gray Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Cinza"
+  },
+  "block.cobblefurnies.black_poke_wool": {
+    "en": "Black Poké Wool",
+    "mod": "Lã Poké Preta"
+  },
+  "block.cobblefurnies.black_poke_wool_carpet": {
+    "en": "Black Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Preta"
+  },
+  "block.cobblefurnies.brown_poke_wool": {
+    "en": "Brown Poké Wool",
+    "mod": "Lã Poké Marrom"
+  },
+  "block.cobblefurnies.brown_poke_wool_carpet": {
+    "en": "Brown Poké Wool Carpet",
+    "mod": "Tapete de Lã Poké Marrom"
+  },
+  "block.cobblefurnies.red_curtain": {
+    "en": "Red Curtain",
+    "mod": "Cortina Vermelha"
+  },
+  "block.cobblefurnies.orange_curtain": {
+    "en": "Orange Curtain",
+    "mod": "Cortina Laranja"
+  },
+  "block.cobblefurnies.yellow_curtain": {
+    "en": "Yellow Curtain",
+    "mod": "Cortina Amarela"
+  },
+  "block.cobblefurnies.lime_curtain": {
+    "en": "Lime Curtain",
+    "mod": "Cortina Verde-limão"
+  },
+  "block.cobblefurnies.green_curtain": {
+    "en": "Green Curtain",
+    "mod": "Cortina Verde"
+  },
+  "block.cobblefurnies.cyan_curtain": {
+    "en": "Cyan Curtain",
+    "mod": "Cortina Ciano"
+  },
+  "block.cobblefurnies.light_blue_curtain": {
+    "en": "Light Blue Curtain",
+    "mod": "Cortina Azul-clara"
+  },
+  "block.cobblefurnies.blue_curtain": {
+    "en": "Blue Curtain",
+    "mod": "Cortina Azul"
+  },
+  "block.cobblefurnies.magenta_curtain": {
+    "en": "Magenta Curtain",
+    "mod": "Cortina Magenta"
+  },
+  "block.cobblefurnies.purple_curtain": {
+    "en": "Purple Curtain",
+    "mod": "Cortina Roxa"
+  },
+  "block.cobblefurnies.pink_curtain": {
+    "en": "Pink Curtain",
+    "mod": "Cortina Rosa"
+  },
+  "block.cobblefurnies.white_curtain": {
+    "en": "White Curtain",
+    "mod": "Cortina Branca"
+  },
+  "block.cobblefurnies.light_gray_curtain": {
+    "en": "Light Gray Curtain",
+    "mod": "Cortina Cinza-clara"
+  },
+  "block.cobblefurnies.gray_curtain": {
+    "en": "Gray Curtain",
+    "mod": "Cortina Cinza"
+  },
+  "block.cobblefurnies.black_curtain": {
+    "en": "Black Curtain",
+    "mod": "Cortina Preta"
+  },
+  "block.cobblefurnies.brown_curtain": {
+    "en": "Brown Curtain",
+    "mod": "Cortina Marrom"
+  },
+  "block.cobblefurnies.red_lamp": {
+    "en": "Red Lamp",
+    "mod": "Lâmpada Vermelha"
+  },
+  "block.cobblefurnies.orange_lamp": {
+    "en": "Orange Lamp",
+    "mod": "Lâmpada Laranja"
+  },
+  "block.cobblefurnies.yellow_lamp": {
+    "en": "Yellow Lamp",
+    "mod": "Lâmpada Amarela"
+  },
+  "block.cobblefurnies.lime_lamp": {
+    "en": "Lime Lamp",
+    "mod": "Lâmpada Verde-limão"
+  },
+  "block.cobblefurnies.green_lamp": {
+    "en": "Green Lamp",
+    "mod": "Lâmpada Verde"
+  },
+  "block.cobblefurnies.cyan_lamp": {
+    "en": "Cyan Lamp",
+    "mod": "Lâmpada Ciano"
+  },
+  "block.cobblefurnies.light_blue_lamp": {
+    "en": "Light Blue Lamp",
+    "mod": "Lâmpada Azul-clara"
+  },
+  "block.cobblefurnies.blue_lamp": {
+    "en": "Blue Lamp",
+    "mod": "Lâmpada Azul"
+  },
+  "block.cobblefurnies.magenta_lamp": {
+    "en": "Magenta Lamp",
+    "mod": "Lâmpada Magenta"
+  },
+  "block.cobblefurnies.purple_lamp": {
+    "en": "Purple Lamp",
+    "mod": "Lâmpada Roxa"
+  },
+  "block.cobblefurnies.pink_lamp": {
+    "en": "Pink Lamp",
+    "mod": "Lâmpada Rosa"
+  },
+  "block.cobblefurnies.white_lamp": {
+    "en": "White Lamp",
+    "mod": "Lâmpada Branca"
+  },
+  "block.cobblefurnies.light_gray_lamp": {
+    "en": "Light Gray Lamp",
+    "mod": "Lâmpada Cinza-clara"
+  },
+  "block.cobblefurnies.gray_lamp": {
+    "en": "Gray Lamp",
+    "mod": "Lâmpada Cinza"
+  },
+  "block.cobblefurnies.black_lamp": {
+    "en": "Black Lamp",
+    "mod": "Lâmpada Preta"
+  },
+  "block.cobblefurnies.brown_lamp": {
+    "en": "Brown Lamp",
+    "mod": "Lâmpada Marrom"
+  },
+  "block.cobblefurnies.red_chair": {
+    "en": "Red Chair",
+    "mod": "Cadeira Vermelha"
+  },
+  "block.cobblefurnies.orange_chair": {
+    "en": "Orange Chair",
+    "mod": "Cadeira Laranja"
+  },
+  "block.cobblefurnies.yellow_chair": {
+    "en": "Yellow Chair",
+    "mod": "Cadeira Amarela"
+  },
+  "block.cobblefurnies.lime_chair": {
+    "en": "Lime Chair",
+    "mod": "Cadeira Verde-limão"
+  },
+  "block.cobblefurnies.green_chair": {
+    "en": "Green Chair",
+    "mod": "Cadeira Verde"
+  },
+  "block.cobblefurnies.cyan_chair": {
+    "en": "Cyan Chair",
+    "mod": "Cadeira Ciano"
+  },
+  "block.cobblefurnies.light_blue_chair": {
+    "en": "Light Blue Chair",
+    "mod": "Cadeira Azul-clara"
+  },
+  "block.cobblefurnies.blue_chair": {
+    "en": "Blue Chair",
+    "mod": "Cadeira Azul"
+  },
+  "block.cobblefurnies.magenta_chair": {
+    "en": "Magenta Chair",
+    "mod": "Cadeira Magenta"
+  },
+  "block.cobblefurnies.purple_chair": {
+    "en": "Purple Chair",
+    "mod": "Cadeira Roxa"
+  },
+  "block.cobblefurnies.pink_chair": {
+    "en": "Pink Chair",
+    "mod": "Cadeira Rosa"
+  },
+  "block.cobblefurnies.white_chair": {
+    "en": "White Chair",
+    "mod": "Cadeira Branca"
+  },
+  "block.cobblefurnies.light_gray_chair": {
+    "en": "Light Gray Chair",
+    "mod": "Cadeira Cinza-clara"
+  },
+  "block.cobblefurnies.gray_chair": {
+    "en": "Gray Chair",
+    "mod": "Cadeira Cinza"
+  },
+  "block.cobblefurnies.black_chair": {
+    "en": "Black Chair",
+    "mod": "Cadeira Preta"
+  },
+  "block.cobblefurnies.brown_chair": {
+    "en": "Brown Chair",
+    "mod": "Cadeira Marrom"
+  },
+  "block.cobblefurnies.red_dark_chair": {
+    "en": "Red Dark Chair",
+    "mod": "Cadeira Escura Vermelha"
+  },
+  "block.cobblefurnies.orange_dark_chair": {
+    "en": "Orange Dark Chair",
+    "mod": "Cadeira Escura Laranja"
+  },
+  "block.cobblefurnies.yellow_dark_chair": {
+    "en": "Yellow Dark Chair",
+    "mod": "Cadeira Escura Amarela"
+  },
+  "block.cobblefurnies.lime_dark_chair": {
+    "en": "Lime Dark Chair",
+    "mod": "Cadeira Escura Verde-limão"
+  },
+  "block.cobblefurnies.green_dark_chair": {
+    "en": "Green Dark Chair",
+    "mod": "Cadeira Escura Verde"
+  },
+  "block.cobblefurnies.cyan_dark_chair": {
+    "en": "Cyan Dark Chair",
+    "mod": "Cadeira Escura Ciano"
+  },
+  "block.cobblefurnies.light_blue_dark_chair": {
+    "en": "Light Blue Dark Chair",
+    "mod": "Cadeira Escura Azul-clara"
+  },
+  "block.cobblefurnies.blue_dark_chair": {
+    "en": "Blue Dark Chair",
+    "mod": "Cadeira Escura Azul"
+  },
+  "block.cobblefurnies.magenta_dark_chair": {
+    "en": "Magenta Dark Chair",
+    "mod": "Cadeira Escura Magenta"
+  },
+  "block.cobblefurnies.purple_dark_chair": {
+    "en": "Purple Dark Chair",
+    "mod": "Cadeira Escura Roxa"
+  },
+  "block.cobblefurnies.pink_dark_chair": {
+    "en": "Pink Dark Chair",
+    "mod": "Cadeira Escura Rosa"
+  },
+  "block.cobblefurnies.white_dark_chair": {
+    "en": "White Dark Chair",
+    "mod": "Cadeira Escura Branca"
+  },
+  "block.cobblefurnies.light_gray_dark_chair": {
+    "en": "Light Gray Dark Chair",
+    "mod": "Cadeira Escura Cinza-clara"
+  },
+  "block.cobblefurnies.gray_dark_chair": {
+    "en": "Gray Dark Chair",
+    "mod": "Cadeira Escura Cinza"
+  },
+  "block.cobblefurnies.black_dark_chair": {
+    "en": "Black Dark Chair",
+    "mod": "Cadeira Escura Preta"
+  },
+  "block.cobblefurnies.brown_dark_chair": {
+    "en": "Brown Dark Chair",
+    "mod": "Cadeira Escura Marrom"
+  },
+  "block.cobblefurnies.bamboo_chair": {
+    "en": "Bamboo Chair",
+    "mod": "Cadeira de Bambu"
+  },
+  "block.cobblefurnies.birch_chair": {
+    "en": "Birch Chair",
+    "mod": "Cadeira de Bétula"
+  },
+  "block.cobblefurnies.cherry_chair": {
+    "en": "Cherry Chair",
+    "mod": "Cadeira de Cerejeira"
+  },
+  "block.cobblefurnies.crimson_chair": {
+    "en": "Crimson Chair",
+    "mod": "Cadeira Carmesim"
+  },
+  "block.cobblefurnies.dark_oak_chair": {
+    "en": "Dark Oak Chair",
+    "mod": "Cadeira de Carvalho Escuro"
+  },
+  "block.cobblefurnies.jungle_chair": {
+    "en": "Jungle Chair",
+    "mod": "Cadeira da Selva"
+  },
+  "block.cobblefurnies.acacia_chair": {
+    "en": "Acacia Chair",
+    "mod": "Cadeira de Acácia"
+  },
+  "block.cobblefurnies.mangrove_chair": {
+    "en": "Mangrove Chair",
+    "mod": "Cadeira de Mangue"
+  },
+  "block.cobblefurnies.oak_chair": {
+    "en": "Oak Chair",
+    "mod": "Cadeira de Carvalho"
+  },
+  "block.cobblefurnies.spruce_chair": {
+    "en": "Spruce Chair",
+    "mod": "Cadeira de Pinheiro"
+  },
+  "block.cobblefurnies.warped_chair": {
+    "en": "Warped Chair",
+    "mod": "Cadeira Distorcida"
+  },
+  "block.cobblefurnies.apricorn_chair": {
+    "en": "Apricorn Chair",
+    "mod": "Cadeira de Azinheira"
+  },
+  "block.cobblefurnies.saccharine_chair": {
+    "en": "Saccharine Chair",
+    "mod": "Cadeira de Sacarina"
+  },
+  "block.cobblefurnies.bamboo_nightstand": {
+    "en": "Bamboo Night Stand",
+    "mod": "Mesa de Cabeceira de Bambu"
+  },
+  "block.cobblefurnies.birch_nightstand": {
+    "en": "Birch Night Stand",
+    "mod": "Mesa de Cabeceira de Bétula"
+  },
+  "block.cobblefurnies.cherry_nightstand": {
+    "en": "Cherry Night Stand",
+    "mod": "Mesa de Cabeceira de Cerejeira"
+  },
+  "block.cobblefurnies.crimson_nightstand": {
+    "en": "Crimson Night Stand",
+    "mod": "Mesa de Cabeceira Carmesim"
+  },
+  "block.cobblefurnies.dark_oak_nightstand": {
+    "en": "Dark Oak Night Stand",
+    "mod": "Mesa de Cabeceira de Carvalho Escuro"
+  },
+  "block.cobblefurnies.jungle_nightstand": {
+    "en": "Jungle Night Stand",
+    "mod": "Mesa de Cabeceira da Selva"
+  },
+  "block.cobblefurnies.acacia_nightstand": {
+    "en": "Acacia Night Stand",
+    "mod": "Mesa de Cabeceira de Acácia"
+  },
+  "block.cobblefurnies.mangrove_nightstand": {
+    "en": "Mangrove Night Stand",
+    "mod": "Mesa de Cabeceira de Mangue"
+  },
+  "block.cobblefurnies.oak_nightstand": {
+    "en": "Oak Night Stand",
+    "mod": "Mesa de Cabeceira de Carvalho"
+  },
+  "block.cobblefurnies.spruce_nightstand": {
+    "en": "Spruce Night Stand",
+    "mod": "Mesa de Cabeceira de Pinheiro"
+  },
+  "block.cobblefurnies.warped_nightstand": {
+    "en": "Warped Night Stand",
+    "mod": "Mesa de Cabeceira Distorcida"
+  },
+  "block.cobblefurnies.apricorn_nightstand": {
+    "en": "Apricorn Night Stand",
+    "mod": "Mesa de Cabeceira de Azinheira"
+  },
+  "block.cobblefurnies.saccharine_nightstand": {
+    "en": "Saccharine Night Stand",
+    "mod": "Mesa de Cabeceira de Sacarina"
+  },
+  "tooltip.cobblefurnies.bamboo_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.birch_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.cherry_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.crimson_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.dark_oak_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.jungle_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.acacia_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.mangrove_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.oak_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.spruce_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.warped_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.apricorn_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "tooltip.cobblefurnies.saccharine_nightstand": {
+    "en": "Right Click using any concrete block to change color"
+  },
+  "block.cobblefurnies.bamboo_wall_support": {
+    "en": "Bamboo Wall Support",
+    "mod": "Suporte de Parede de Bambu"
+  },
+  "block.cobblefurnies.birch_wall_support": {
+    "en": "Birch Wall Support",
+    "mod": "Suporte de Parede de Bétula"
+  },
+  "block.cobblefurnies.cherry_wall_support": {
+    "en": "Cherry Wall Support",
+    "mod": "Suporte de Parede de Cerejeira"
+  },
+  "block.cobblefurnies.crimson_wall_support": {
+    "en": "Crimson Wall Support",
+    "mod": "Suporte de Parede Carmesim"
+  },
+  "block.cobblefurnies.dark_oak_wall_support": {
+    "en": "Dark Oak Wall Support",
+    "mod": "Suporte de Parede de Carvalho Escuro"
+  },
+  "block.cobblefurnies.jungle_wall_support": {
+    "en": "Jungle Wall Support",
+    "mod": "Suporte de Parede da Selva"
+  },
+  "block.cobblefurnies.acacia_wall_support": {
+    "en": "Acacia Wall Support",
+    "mod": "Suporte de Parede de Acácia"
+  },
+  "block.cobblefurnies.mangrove_wall_support": {
+    "en": "Mangrove Wall Support",
+    "mod": "Suporte de Parede de Mangue"
+  },
+  "block.cobblefurnies.oak_wall_support": {
+    "en": "Oak Wall Support",
+    "mod": "Suporte de Parede de Carvalho"
+  },
+  "block.cobblefurnies.spruce_wall_support": {
+    "en": "Spruce Wall Support",
+    "mod": "Suporte de Parede de Pinheiro"
+  },
+  "block.cobblefurnies.warped_wall_support": {
+    "en": "Warped Wall Support",
+    "mod": "Suporte de Parede Distorcido"
+  },
+  "block.cobblefurnies.apricorn_wall_support": {
+    "en": "Apricorn Wall Support",
+    "mod": "Suporte de Parede de Azinheira"
+  },
+  "block.cobblefurnies.saccharine_wall_support": {
+    "en": "Saccharine Wall Support",
+    "mod": "Suporte de Parede de Sacarina"
+  },
+  "block.cobblefurnies.red_stool": {
+    "en": "Red Stool",
+    "mod": "Banco Vermelho"
+  },
+  "block.cobblefurnies.orange_stool": {
+    "en": "Orange Stool",
+    "mod": "Banco Laranja"
+  },
+  "block.cobblefurnies.yellow_stool": {
+    "en": "Yellow Stool",
+    "mod": "Banco Amarelo"
+  },
+  "block.cobblefurnies.lime_stool": {
+    "en": "Lime Stool",
+    "mod": "Banco Verde-limão"
+  },
+  "block.cobblefurnies.green_stool": {
+    "en": "Green Stool",
+    "mod": "Banco Verde"
+  },
+  "block.cobblefurnies.cyan_stool": {
+    "en": "Cyan Stool",
+    "mod": "Banco Ciano"
+  },
+  "block.cobblefurnies.light_blue_stool": {
+    "en": "Light Blue Stool",
+    "mod": "Banco Azul-claro"
+  },
+  "block.cobblefurnies.blue_stool": {
+    "en": "Blue Stool",
+    "mod": "Banco Azul"
+  },
+  "block.cobblefurnies.magenta_stool": {
+    "en": "Magenta Stool",
+    "mod": "Banco Magenta"
+  },
+  "block.cobblefurnies.purple_stool": {
+    "en": "Purple Stool",
+    "mod": "Banco Roxo"
+  },
+  "block.cobblefurnies.pink_stool": {
+    "en": "Pink Stool",
+    "mod": "Banco Rosa"
+  },
+  "block.cobblefurnies.white_stool": {
+    "en": "White Stool",
+    "mod": "Banco Branco"
+  },
+  "block.cobblefurnies.light_gray_stool": {
+    "en": "Light Gray Stool",
+    "mod": "Banco Cinza-claro"
+  },
+  "block.cobblefurnies.gray_stool": {
+    "en": "Gray Stool",
+    "mod": "Banco Cinza"
+  },
+  "block.cobblefurnies.black_stool": {
+    "en": "Black Stool",
+    "mod": "Banco Preto"
+  },
+  "block.cobblefurnies.brown_stool": {
+    "en": "Brown Stool",
+    "mod": "Banco Marrom"
+  },
+  "block.cobblefurnies.red_dark_stool": {
+    "en": "Red Dark Stool",
+    "mod": "Banco Escuro Vermelho"
+  },
+  "block.cobblefurnies.orange_dark_stool": {
+    "en": "Orange Dark Stool",
+    "mod": "Banco Escuro Laranja"
+  },
+  "block.cobblefurnies.yellow_dark_stool": {
+    "en": "Yellow Dark Stool",
+    "mod": "Banco Escuro Amarelo"
+  },
+  "block.cobblefurnies.lime_dark_stool": {
+    "en": "Lime Dark Stool",
+    "mod": "Banco Escuro Verde-limão"
+  },
+  "block.cobblefurnies.green_dark_stool": {
+    "en": "Green Dark Stool",
+    "mod": "Banco Escuro Verde"
+  },
+  "block.cobblefurnies.cyan_dark_stool": {
+    "en": "Cyan Dark Stool",
+    "mod": "Banco Escuro Ciano"
+  },
+  "block.cobblefurnies.light_blue_dark_stool": {
+    "en": "Light Blue Dark Stool",
+    "mod": "Banco Escuro Azul-claro"
+  },
+  "block.cobblefurnies.blue_dark_stool": {
+    "en": "Blue Dark Stool",
+    "mod": "Banco Escuro Azul"
+  },
+  "block.cobblefurnies.magenta_dark_stool": {
+    "en": "Magenta Dark Stool",
+    "mod": "Banco Escuro Magenta"
+  },
+  "block.cobblefurnies.purple_dark_stool": {
+    "en": "Purple Dark Stool",
+    "mod": "Banco Escuro Roxo"
+  },
+  "block.cobblefurnies.pink_dark_stool": {
+    "en": "Pink Dark Stool",
+    "mod": "Banco Escuro Rosa"
+  },
+  "block.cobblefurnies.white_dark_stool": {
+    "en": "White Dark Stool",
+    "mod": "Banco Escuro Branco"
+  },
+  "block.cobblefurnies.light_gray_dark_stool": {
+    "en": "Light Gray Dark Stool",
+    "mod": "Banco Escuro Cinza-claro"
+  },
+  "block.cobblefurnies.gray_dark_stool": {
+    "en": "Gray Dark Stool",
+    "mod": "Banco Escuro Cinza"
+  },
+  "block.cobblefurnies.black_dark_stool": {
+    "en": "Black Dark Stool",
+    "mod": "Banco Escuro Preto"
+  },
+  "block.cobblefurnies.brown_dark_stool": {
+    "en": "Brown Dark Stool",
+    "mod": "Banco Escuro Marrom"
+  },
+  "block.cobblefurnies.red_table": {
+    "en": "Red Table",
+    "mod": "Mesa Vermelha"
+  },
+  "block.cobblefurnies.orange_table": {
+    "en": "Orange Table",
+    "mod": "Mesa Laranja"
+  },
+  "block.cobblefurnies.yellow_table": {
+    "en": "Yellow Table",
+    "mod": "Mesa Amarela"
+  },
+  "block.cobblefurnies.lime_table": {
+    "en": "Lime Table",
+    "mod": "Mesa Verde-limão"
+  },
+  "block.cobblefurnies.green_table": {
+    "en": "Green Table",
+    "mod": "Mesa Verde"
+  },
+  "block.cobblefurnies.cyan_table": {
+    "en": "Cyan Table",
+    "mod": "Mesa Ciano"
+  },
+  "block.cobblefurnies.light_blue_table": {
+    "en": "Light Blue Table",
+    "mod": "Mesa Azul-clara"
+  },
+  "block.cobblefurnies.blue_table": {
+    "en": "Blue Table",
+    "mod": "Mesa Azul"
+  },
+  "block.cobblefurnies.magenta_table": {
+    "en": "Magenta Table",
+    "mod": "Mesa Magenta"
+  },
+  "block.cobblefurnies.purple_table": {
+    "en": "Purple Table",
+    "mod": "Mesa Roxa"
+  },
+  "block.cobblefurnies.pink_table": {
+    "en": "Pink Table",
+    "mod": "Mesa Rosa"
+  },
+  "block.cobblefurnies.white_table": {
+    "en": "White Table",
+    "mod": "Mesa Branca"
+  },
+  "block.cobblefurnies.light_gray_table": {
+    "en": "Light Gray Table",
+    "mod": "Mesa Cinza-clara"
+  },
+  "block.cobblefurnies.gray_table": {
+    "en": "Gray Table",
+    "mod": "Mesa Cinza"
+  },
+  "block.cobblefurnies.black_table": {
+    "en": "Black Table",
+    "mod": "Mesa Preta"
+  },
+  "block.cobblefurnies.brown_table": {
+    "en": "Brown Table",
+    "mod": "Mesa Marrom"
+  },
+  "block.cobblefurnies.red_dark_table": {
+    "en": "Red Dark Table",
+    "mod": "Mesa Escura Vermelha"
+  },
+  "block.cobblefurnies.orange_dark_table": {
+    "en": "Orange Dark Table",
+    "mod": "Mesa Escura Laranja"
+  },
+  "block.cobblefurnies.yellow_dark_table": {
+    "en": "Yellow Dark Table",
+    "mod": "Mesa Escura Amarela"
+  },
+  "block.cobblefurnies.lime_dark_table": {
+    "en": "Lime Dark Table",
+    "mod": "Mesa Escura Verde-limão"
+  },
+  "block.cobblefurnies.green_dark_table": {
+    "en": "Green Dark Table",
+    "mod": "Mesa Escura Verde"
+  },
+  "block.cobblefurnies.cyan_dark_table": {
+    "en": "Cyan Dark Table",
+    "mod": "Mesa Escura Ciano"
+  },
+  "block.cobblefurnies.light_blue_dark_table": {
+    "en": "Light Blue Dark Table",
+    "mod": "Mesa Escura Azul-clara"
+  },
+  "block.cobblefurnies.blue_dark_table": {
+    "en": "Blue Dark Table",
+    "mod": "Mesa Escura Azul"
+  },
+  "block.cobblefurnies.magenta_dark_table": {
+    "en": "Magenta Dark Table",
+    "mod": "Mesa Escura Magenta"
+  },
+  "block.cobblefurnies.purple_dark_table": {
+    "en": "Purple Dark Table",
+    "mod": "Mesa Escura Roxa"
+  },
+  "block.cobblefurnies.pink_dark_table": {
+    "en": "Pink Dark Table",
+    "mod": "Mesa Escura Rosa"
+  },
+  "block.cobblefurnies.white_dark_table": {
+    "en": "White Dark Table",
+    "mod": "Mesa Escura Branca"
+  },
+  "block.cobblefurnies.light_gray_dark_table": {
+    "en": "Light Gray Dark Table",
+    "mod": "Mesa Escura Cinza-clara"
+  },
+  "block.cobblefurnies.gray_dark_table": {
+    "en": "Gray Dark Table",
+    "mod": "Mesa Escura Cinza"
+  },
+  "block.cobblefurnies.black_dark_table": {
+    "en": "Black Dark Table",
+    "mod": "Mesa Escura Preta"
+  },
+  "block.cobblefurnies.brown_dark_table": {
+    "en": "Brown Dark Table",
+    "mod": "Mesa Escura Marrom"
+  },
+  "block.cobblefurnies.bamboo_table": {
+    "en": "Bamboo Table",
+    "mod": "Mesa de Bambu"
+  },
+  "block.cobblefurnies.birch_table": {
+    "en": "Birch Table",
+    "mod": "Mesa de Bétula"
+  },
+  "block.cobblefurnies.cherry_table": {
+    "en": "Cherry Table",
+    "mod": "Mesa de Cerejeira"
+  },
+  "block.cobblefurnies.crimson_table": {
+    "en": "Crimson Table",
+    "mod": "Mesa Carmesim"
+  },
+  "block.cobblefurnies.dark_oak_table": {
+    "en": "Dark Oak Table",
+    "mod": "Mesa de Carvalho Escuro"
+  },
+  "block.cobblefurnies.jungle_table": {
+    "en": "Jungle Table",
+    "mod": "Mesa da Selva"
+  },
+  "block.cobblefurnies.acacia_table": {
+    "en": "Acacia Table",
+    "mod": "Mesa de Acácia"
+  },
+  "block.cobblefurnies.mangrove_table": {
+    "en": "Mangrove Table",
+    "mod": "Mesa de Mangue"
+  },
+  "block.cobblefurnies.oak_table": {
+    "en": "Oak Table",
+    "mod": "Mesa de Carvalho"
+  },
+  "block.cobblefurnies.spruce_table": {
+    "en": "Spruce Table",
+    "mod": "Mesa de Pinheiro"
+  },
+  "block.cobblefurnies.warped_table": {
+    "en": "Warped Table",
+    "mod": "Mesa Distorcida"
+  },
+  "block.cobblefurnies.apricorn_table": {
+    "en": "Apricorn Table",
+    "mod": "Mesa de Azinheira"
+  },
+  "block.cobblefurnies.saccharine_table": {
+    "en": "Saccharine Table",
+    "mod": "Mesa de Sacarina"
+  },
+  "block.cobblefurnies.red_sink": {
+    "en": "Red Sink",
+    "mod": "Pia Vermelha"
+  },
+  "block.cobblefurnies.orange_sink": {
+    "en": "Orange Sink",
+    "mod": "Pia Laranja"
+  },
+  "block.cobblefurnies.yellow_sink": {
+    "en": "Yellow Sink",
+    "mod": "Pia Amarela"
+  },
+  "block.cobblefurnies.lime_sink": {
+    "en": "Lime Sink",
+    "mod": "Pia Verde-limão"
+  },
+  "block.cobblefurnies.green_sink": {
+    "en": "Green Sink",
+    "mod": "Pia Verde"
+  },
+  "block.cobblefurnies.cyan_sink": {
+    "en": "Cyan Sink",
+    "mod": "Pia Ciano"
+  },
+  "block.cobblefurnies.light_blue_sink": {
+    "en": "Light Blue Sink",
+    "mod": "Pia Azul-clara"
+  },
+  "block.cobblefurnies.blue_sink": {
+    "en": "Blue Sink",
+    "mod": "Pia Azul"
+  },
+  "block.cobblefurnies.magenta_sink": {
+    "en": "Magenta Sink",
+    "mod": "Pia Magenta"
+  },
+  "block.cobblefurnies.purple_sink": {
+    "en": "Purple Sink",
+    "mod": "Pia Roxa"
+  },
+  "block.cobblefurnies.pink_sink": {
+    "en": "Pink Sink",
+    "mod": "Pia Rosa"
+  },
+  "block.cobblefurnies.white_sink": {
+    "en": "White Sink",
+    "mod": "Pia Branca"
+  },
+  "block.cobblefurnies.light_gray_sink": {
+    "en": "Light Gray Sink",
+    "mod": "Pia Cinza-clara"
+  },
+  "block.cobblefurnies.gray_sink": {
+    "en": "Gray Sink",
+    "mod": "Pia Cinza"
+  },
+  "block.cobblefurnies.black_sink": {
+    "en": "Black Sink",
+    "mod": "Pia Preta"
+  },
+  "block.cobblefurnies.brown_sink": {
+    "en": "Brown Sink",
+    "mod": "Pia Marrom"
+  },
+  "block.cobblefurnies.red_stove": {
+    "en": "Red Stove",
+    "mod": "Fogão Vermelho"
+  },
+  "block.cobblefurnies.orange_stove": {
+    "en": "Orange Stove",
+    "mod": "Fogão Laranja"
+  },
+  "block.cobblefurnies.yellow_stove": {
+    "en": "Yellow Stove",
+    "mod": "Fogão Amarelo"
+  },
+  "block.cobblefurnies.lime_stove": {
+    "en": "Lime Stove",
+    "mod": "Fogão Verde-limão"
+  },
+  "block.cobblefurnies.green_stove": {
+    "en": "Green Stove",
+    "mod": "Fogão Verde"
+  },
+  "block.cobblefurnies.cyan_stove": {
+    "en": "Cyan Stove",
+    "mod": "Fogão Ciano"
+  },
+  "block.cobblefurnies.light_blue_stove": {
+    "en": "Light Blue Stove",
+    "mod": "Fogão Azul-claro"
+  },
+  "block.cobblefurnies.blue_stove": {
+    "en": "Blue Stove",
+    "mod": "Fogão Azul"
+  },
+  "block.cobblefurnies.magenta_stove": {
+    "en": "Magenta Stove",
+    "mod": "Fogão Magenta"
+  },
+  "block.cobblefurnies.purple_stove": {
+    "en": "Purple Stove",
+    "mod": "Fogão Roxo"
+  },
+  "block.cobblefurnies.pink_stove": {
+    "en": "Pink Stove",
+    "mod": "Fogão Rosa"
+  },
+  "block.cobblefurnies.white_stove": {
+    "en": "White Stove",
+    "mod": "Fogão Branco"
+  },
+  "block.cobblefurnies.light_gray_stove": {
+    "en": "Light Gray Stove",
+    "mod": "Fogão Cinza-claro"
+  },
+  "block.cobblefurnies.gray_stove": {
+    "en": "Gray Stove",
+    "mod": "Fogão Cinza"
+  },
+  "block.cobblefurnies.black_stove": {
+    "en": "Black Stove",
+    "mod": "Fogão Preto"
+  },
+  "block.cobblefurnies.brown_stove": {
+    "en": "Brown Stove",
+    "mod": "Fogão Marrom"
+  },
+  "tooltip.cobblefurnies.red_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.orange_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.yellow_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.lime_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.green_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.cyan_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.light_blue_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.blue_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.magenta_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.purple_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.pink_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.white_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.light_gray_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.gray_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.black_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "tooltip.cobblefurnies.brown_stove": {
+    "en": "Right Click using a Campfire Pot to cook!"
+  },
+  "block.cobblefurnies.red_cabinetry": {
+    "en": "Red Cabinetry",
+    "mod": "Armário Vermelho"
+  },
+  "block.cobblefurnies.orange_cabinetry": {
+    "en": "Orange Cabinetry",
+    "mod": "Armário Laranja"
+  },
+  "block.cobblefurnies.yellow_cabinetry": {
+    "en": "Yellow Cabinetry",
+    "mod": "Armário Amarelo"
+  },
+  "block.cobblefurnies.lime_cabinetry": {
+    "en": "Lime Cabinetry",
+    "mod": "Armário Verde-limão"
+  },
+  "block.cobblefurnies.green_cabinetry": {
+    "en": "Green Cabinetry",
+    "mod": "Armário Verde"
+  },
+  "block.cobblefurnies.cyan_cabinetry": {
+    "en": "Cyan Cabinetry",
+    "mod": "Armário Ciano"
+  },
+  "block.cobblefurnies.light_blue_cabinetry": {
+    "en": "Light Blue Cabinetry",
+    "mod": "Armário Azul-claro"
+  },
+  "block.cobblefurnies.blue_cabinetry": {
+    "en": "Blue Cabinetry",
+    "mod": "Armário Azul"
+  },
+  "block.cobblefurnies.magenta_cabinetry": {
+    "en": "Magenta Cabinetry",
+    "mod": "Armário Magenta"
+  },
+  "block.cobblefurnies.purple_cabinetry": {
+    "en": "Purple Cabinetry",
+    "mod": "Armário Roxo"
+  },
+  "block.cobblefurnies.pink_cabinetry": {
+    "en": "Pink Cabinetry",
+    "mod": "Armário Rosa"
+  },
+  "block.cobblefurnies.white_cabinetry": {
+    "en": "White Cabinetry",
+    "mod": "Armário Branco"
+  },
+  "block.cobblefurnies.light_gray_cabinetry": {
+    "en": "Light Gray Cabinetry",
+    "mod": "Armário Cinza-claro"
+  },
+  "block.cobblefurnies.gray_cabinetry": {
+    "en": "Gray Cabinetry",
+    "mod": "Armário Cinza"
+  },
+  "block.cobblefurnies.black_cabinetry": {
+    "en": "Black Cabinetry",
+    "mod": "Armário Preto"
+  },
+  "block.cobblefurnies.brown_cabinetry": {
+    "en": "Brown Cabinetry",
+    "mod": "Armário Marrom"
+  },
+  "block.cobblefurnies.red_sofa": {
+    "en": "Red Sofa",
+    "mod": "Sofá Vermelho"
+  },
+  "block.cobblefurnies.orange_sofa": {
+    "en": "Orange Sofa",
+    "mod": "Sofá Laranja"
+  },
+  "block.cobblefurnies.yellow_sofa": {
+    "en": "Yellow Sofa",
+    "mod": "Sofá Amarelo"
+  },
+  "block.cobblefurnies.lime_sofa": {
+    "en": "Lime Sofa",
+    "mod": "Sofá Verde-limão"
+  },
+  "block.cobblefurnies.green_sofa": {
+    "en": "Green Sofa",
+    "mod": "Sofá Verde"
+  },
+  "block.cobblefurnies.cyan_sofa": {
+    "en": "Cyan Sofa",
+    "mod": "Sofá Ciano"
+  },
+  "block.cobblefurnies.light_blue_sofa": {
+    "en": "Light Blue Sofa",
+    "mod": "Sofá Azul-claro"
+  },
+  "block.cobblefurnies.blue_sofa": {
+    "en": "Blue Sofa",
+    "mod": "Sofá Azul"
+  },
+  "block.cobblefurnies.magenta_sofa": {
+    "en": "Magenta Sofa",
+    "mod": "Sofá Magenta"
+  },
+  "block.cobblefurnies.purple_sofa": {
+    "en": "Purple Sofa",
+    "mod": "Sofá Roxo"
+  },
+  "block.cobblefurnies.pink_sofa": {
+    "en": "Pink Sofa",
+    "mod": "Sofá Rosa"
+  },
+  "block.cobblefurnies.white_sofa": {
+    "en": "White Sofa",
+    "mod": "Sofá Branco"
+  },
+  "block.cobblefurnies.light_gray_sofa": {
+    "en": "Light Gray Sofa",
+    "mod": "Sofá Cinza-claro"
+  },
+  "block.cobblefurnies.gray_sofa": {
+    "en": "Gray Sofa",
+    "mod": "Sofá Cinza"
+  },
+  "block.cobblefurnies.black_sofa": {
+    "en": "Black Sofa",
+    "mod": "Sofá Preto"
+  },
+  "block.cobblefurnies.brown_sofa": {
+    "en": "Brown Sofa",
+    "mod": "Sofá Marrom"
+  },
+  "block.cobblefurnies.red_armchair": {
+    "en": "Red Armchair",
+    "mod": "Poltrona Vermelha"
+  },
+  "block.cobblefurnies.orange_armchair": {
+    "en": "Orange Armchair",
+    "mod": "Poltrona Laranja"
+  },
+  "block.cobblefurnies.yellow_armchair": {
+    "en": "Yellow Armchair",
+    "mod": "Poltrona Amarela"
+  },
+  "block.cobblefurnies.lime_armchair": {
+    "en": "Lime Armchair",
+    "mod": "Poltrona Verde-limão"
+  },
+  "block.cobblefurnies.green_armchair": {
+    "en": "Green Armchair",
+    "mod": "Poltrona Verde"
+  },
+  "block.cobblefurnies.cyan_armchair": {
+    "en": "Cyan Armchair",
+    "mod": "Poltrona Ciano"
+  },
+  "block.cobblefurnies.light_blue_armchair": {
+    "en": "Light Blue Armchair",
+    "mod": "Poltrona Azul-clara"
+  },
+  "block.cobblefurnies.blue_armchair": {
+    "en": "Blue Armchair",
+    "mod": "Poltrona Azul"
+  },
+  "block.cobblefurnies.magenta_armchair": {
+    "en": "Magenta Armchair",
+    "mod": "Poltrona Magenta"
+  },
+  "block.cobblefurnies.purple_armchair": {
+    "en": "Purple Armchair",
+    "mod": "Poltrona Roxa"
+  },
+  "block.cobblefurnies.pink_armchair": {
+    "en": "Pink Armchair",
+    "mod": "Poltrona Rosa"
+  },
+  "block.cobblefurnies.white_armchair": {
+    "en": "White Armchair",
+    "mod": "Poltrona Branca"
+  },
+  "block.cobblefurnies.light_gray_armchair": {
+    "en": "Light Gray Armchair",
+    "mod": "Poltrona Cinza-clara"
+  },
+  "block.cobblefurnies.gray_armchair": {
+    "en": "Gray Armchair",
+    "mod": "Poltrona Cinza"
+  },
+  "block.cobblefurnies.black_armchair": {
+    "en": "Black Armchair",
+    "mod": "Poltrona Preta"
+  },
+  "block.cobblefurnies.brown_armchair": {
+    "en": "Brown Armchair",
+    "mod": "Poltrona Marrom"
+  },
+  "block.cobblefurnies.red_drawer": {
+    "en": "Red Drawer",
+    "mod": "Cômoda Vermelha"
+  },
+  "block.cobblefurnies.orange_drawer": {
+    "en": "Orange Drawer",
+    "mod": "Cômoda Laranja"
+  },
+  "block.cobblefurnies.yellow_drawer": {
+    "en": "Yellow Drawer",
+    "mod": "Cômoda Amarela"
+  },
+  "block.cobblefurnies.lime_drawer": {
+    "en": "Lime Drawer",
+    "mod": "Cômoda Verde-limão"
+  },
+  "block.cobblefurnies.green_drawer": {
+    "en": "Green Drawer",
+    "mod": "Cômoda Verde"
+  },
+  "block.cobblefurnies.cyan_drawer": {
+    "en": "Cyan Drawer",
+    "mod": "Cômoda Ciano"
+  },
+  "block.cobblefurnies.light_blue_drawer": {
+    "en": "Light Blue Drawer",
+    "mod": "Cômoda Azul-clara"
+  },
+  "block.cobblefurnies.blue_drawer": {
+    "en": "Blue Drawer",
+    "mod": "Cômoda Azul"
+  },
+  "block.cobblefurnies.magenta_drawer": {
+    "en": "Magenta Drawer",
+    "mod": "Cômoda Magenta"
+  },
+  "block.cobblefurnies.purple_drawer": {
+    "en": "Purple Drawer",
+    "mod": "Cômoda Roxa"
+  },
+  "block.cobblefurnies.pink_drawer": {
+    "en": "Pink Drawer",
+    "mod": "Cômoda Rosa"
+  },
+  "block.cobblefurnies.white_drawer": {
+    "en": "White Drawer",
+    "mod": "Cômoda Branca"
+  },
+  "block.cobblefurnies.light_gray_drawer": {
+    "en": "Light Gray Drawer",
+    "mod": "Cômoda Cinza-clara"
+  },
+  "block.cobblefurnies.gray_drawer": {
+    "en": "Gray Drawer",
+    "mod": "Cômoda Cinza"
+  },
+  "block.cobblefurnies.black_drawer": {
+    "en": "Black Drawer",
+    "mod": "Cômoda Preta"
+  },
+  "block.cobblefurnies.brown_drawer": {
+    "en": "Brown Drawer",
+    "mod": "Cômoda Marrom"
+  },
+  "block.cobblefurnies.bamboo_cabinet": {
+    "en": "Bamboo Cabinet",
+    "mod": "Armário de Bambu"
+  },
+  "block.cobblefurnies.birch_cabinet": {
+    "en": "Birch Cabinet",
+    "mod": "Armário de Bétula"
+  },
+  "block.cobblefurnies.cherry_cabinet": {
+    "en": "Cherry Cabinet",
+    "mod": "Armário de Cerejeira"
+  },
+  "block.cobblefurnies.crimson_cabinet": {
+    "en": "Crimson Cabinet",
+    "mod": "Armário Carmesim"
+  },
+  "block.cobblefurnies.dark_oak_cabinet": {
+    "en": "Dark Oak Cabinet",
+    "mod": "Armário de Carvalho Escuro"
+  },
+  "block.cobblefurnies.jungle_cabinet": {
+    "en": "Jungle Cabinet",
+    "mod": "Armário da Selva"
+  },
+  "block.cobblefurnies.acacia_cabinet": {
+    "en": "Acacia Cabinet",
+    "mod": "Armário de Acácia"
+  },
+  "block.cobblefurnies.mangrove_cabinet": {
+    "en": "Mangrove Cabinet",
+    "mod": "Armário de Mangue"
+  },
+  "block.cobblefurnies.oak_cabinet": {
+    "en": "Oak Cabinet",
+    "mod": "Armário de Carvalho"
+  },
+  "block.cobblefurnies.spruce_cabinet": {
+    "en": "Spruce Cabinet",
+    "mod": "Armário de Pinheiro"
+  },
+  "block.cobblefurnies.warped_cabinet": {
+    "en": "Warped Cabinet",
+    "mod": "Armário Distorcido"
+  },
+  "block.cobblefurnies.apricorn_cabinet": {
+    "en": "Apricorn Cabinet",
+    "mod": "Armário de Azinheira"
+  },
+  "block.cobblefurnies.saccharine_cabinet": {
+    "en": "Saccharine Cabinet",
+    "mod": "Armário de Sacarina"
+  },
+  "block.cobblefurnies.red_upper_cabinet": {
+    "en": "Red Upper Cabinet"
+  },
+  "block.cobblefurnies.orange_upper_cabinet": {
+    "en": "Orange Upper Cabinet"
+  },
+  "block.cobblefurnies.yellow_upper_cabinet": {
+    "en": "Yellow Upper Cabinet"
+  },
+  "block.cobblefurnies.lime_upper_cabinet": {
+    "en": "Lime Upper Cabinet"
+  },
+  "block.cobblefurnies.green_upper_cabinet": {
+    "en": "Green Upper Cabinet"
+  },
+  "block.cobblefurnies.cyan_upper_cabinet": {
+    "en": "Cyan Upper Cabinet"
+  },
+  "block.cobblefurnies.light_blue_upper_cabinet": {
+    "en": "Light Blue Upper Cabinet"
+  },
+  "block.cobblefurnies.blue_upper_cabinet": {
+    "en": "Blue Upper Cabinet"
+  },
+  "block.cobblefurnies.magenta_upper_cabinet": {
+    "en": "Magenta Upper Cabinet"
+  },
+  "block.cobblefurnies.purple_upper_cabinet": {
+    "en": "Purple Upper Cabinet"
+  },
+  "block.cobblefurnies.pink_upper_cabinet": {
+    "en": "Pink Upper Cabinet"
+  },
+  "block.cobblefurnies.white_upper_cabinet": {
+    "en": "White Upper Cabinet"
+  },
+  "block.cobblefurnies.light_gray_upper_cabinet": {
+    "en": "Light Gray Upper Cabinet"
+  },
+  "block.cobblefurnies.gray_upper_cabinet": {
+    "en": "Gray Upper Cabinet"
+  },
+  "block.cobblefurnies.black_upper_cabinet": {
+    "en": "Black Upper Cabinet"
+  },
+  "block.cobblefurnies.brown_upper_cabinet": {
+    "en": "Brown Upper Cabinet"
+  },
+  "tooltip.cobblefurnies.red_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.orange_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.yellow_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.lime_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.green_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.cyan_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.light_blue_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.blue_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.magenta_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.purple_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.pink_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.white_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.light_gray_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.gray_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.black_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "tooltip.cobblefurnies.brown_upper_cabinet": {
+    "en": "Right Click using a Glass Pane to change shape!"
+  },
+  "container.cobblefurnies.furni_crafter": {
+    "en": "Furni Crafter",
+    "mod": "Fabricador de Móveis"
+  },
+  "container.cobblefurnies.stove": {
+    "en": "Stove",
+    "mod": "Fogão"
+  },
+  "container.cobblefurnies.cabinet": {
+    "en": "Cabinet",
+    "mod": "Armário"
+  },
+  "container.cobblefurnies.drawer": {
+    "en": "Drawer",
+    "mod": "Cômoda"
+  },
+  "container.cobblefurnies.freezer": {
+    "en": "Freezer"
+  },
+  "container.cobblefurnies.fridge": {
+    "en": "Fridge",
+    "mod": "Geladeira"
+  },
+  "container.cobblefurnies.nightstand": {
+    "en": "Night Stand",
+    "mod": "Mesa de Cabeceira"
+  },
+  "container.cobblefurnies.upper_cabinet": {
+    "en": "Upper Cabinet"
+  }
+}

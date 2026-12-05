@@ -1,0 +1,7 @@
+{
+  "jecharacters.chat.start": "Iniciar perfilamento",
+  "jecharacters.chat.saved": "Pronto! Saída salva em logs/jecharacters.txt.",
+  "jecharacters.chat.error": "Ops! Ocorreu um erro ao gravar o arquivo.",
+  "jecharacters.chat.taiwan": "Erro interno.",
+  "jecharacters.chat.help": "/jech [profile] / [verbose true/false]"
+}

@@ -1,0 +1,812 @@
+{
+  "block.lootr.decorated_pot": {
+    "en": "Decorated Loot Pot",
+    "mod": "Pote Decorado de Loot"
+  },
+  "block.lootr.lootr_barrel": {
+    "en": "Loot Barrel",
+    "mod": "Barril de loot"
+  },
+  "block.lootr.lootr_chest": {
+    "en": "Loot Chest",
+    "mod": "Baú de loot"
+  },
+  "block.lootr.lootr_inventory": {
+    "en": "Loot Chest",
+    "mod": "Baú de loot"
+  },
+  "block.lootr.lootr_shulker": {
+    "en": "Loot Shulker",
+    "mod": "Shulker de loot"
+  },
+  "block.lootr.lootr_trapped_chest": {
+    "en": "Loot Chest",
+    "mod": "Baú de loot"
+  },
+  "block.lootr.suspicious_gravel": {
+    "en": "Gravel",
+    "mod": "Cascalho"
+  },
+  "block.lootr.suspicious_sand": {
+    "en": "Sand",
+    "mod": "Areia"
+  },
+  "block.lootr.trophy": {
+    "en": "Centennial Trophy",
+    "mod": "Troféu centenário"
+  },
+  "entity.lootr.item_frame": {
+    "en": "Item Frame with Loot",
+    "mod": "Moldura com Saque"
+  },
+  "entity.lootr.lootr_minecart": {
+    "en": "Minecart with Loot Chest",
+    "mod": "Minecart com Baú de Loot"
+  },
+  "itemGroup.lootr": {
+    "en": "Lootr"
+  },
+  "itemGroup.lootr.lootr": {
+    "en": "Lootr"
+  },
+  "lootr.advancements.100loot.description": {
+    "en": "Open 100 Lootr containers!",
+    "mod": "Abra 100 Contêineres Lootr!"
+  },
+  "lootr.advancements.100loot.title": {
+    "en": "Centennial",
+    "mod": "Centenário"
+  },
+  "lootr.advancements.10loot.description": {
+    "en": "Open 10 Lootr containers!",
+    "mod": "Abra 10 Contêineres Lootr!"
+  },
+  "lootr.advancements.10loot.title": {
+    "en": "Delightful Decade"
+  },
+  "lootr.advancements.1barrel.description": {
+    "en": "Open your first Lootr barrel!",
+    "mod": "Abra seu primeiro barril Lootr!"
+  },
+  "lootr.advancements.1barrel.title": {
+    "en": "Barrel Booty",
+    "mod": "Tesouro de barril"
+  },
+  "lootr.advancements.1cart.description": {
+    "en": "Open your first Lootr minecart!",
+    "mod": "Abra seu primeiro minecart Lootr!"
+  },
+  "lootr.advancements.1cart.title": {
+    "en": "Tunnel Treasures",
+    "mod": "Tesouros subterrâneos"
+  },
+  "lootr.advancements.1chest.description": {
+    "en": "Open your first Lootr chest!",
+    "mod": "Abra seu primeiro baú Lootr!"
+  },
+  "lootr.advancements.1chest.title": {
+    "en": "'X' Marks the Spot",
+    "mod": "'X' marca o lugar"
+  },
+  "lootr.advancements.1frame.description": {
+    "en": "Loot an item from a Lootr item frame!",
+    "mod": "Saqueie um item de uma moldura Lootr!"
+  },
+  "lootr.advancements.1frame.title": {
+    "en": "I was framed!",
+    "mod": "Fui emoldurado!"
+  },
+  "lootr.advancements.1shulker.description": {
+    "en": "Open your first Lootr shulker box!",
+    "mod": "Abrir sua primeira caixa Shulker do Lootr!"
+  },
+  "lootr.advancements.1shulker.title": {
+    "en": "Bounty Box",
+    "mod": "Caixa de recompensas"
+  },
+  "lootr.advancements.25loot.description": {
+    "en": "Open 25 Lootr containers!",
+    "mod": "Abra 25 Contêineres Lootr!"
+  },
+  "lootr.advancements.25loot.title": {
+    "en": "Close Quarters",
+    "mod": "Quartel-fechado"
+  },
+  "lootr.advancements.50loot.description": {
+    "en": "Open 50 Lootr containers!",
+    "mod": "Abra 50 Contêineres Lootr!"
+  },
+  "lootr.advancements.50loot.title": {
+    "en": "Half-Century",
+    "mod": "Meio Século"
+  },
+  "lootr.advancements.a_pot.description": {
+    "en": "Loot your first Lootr decorated pot!",
+    "mod": "Saquear seu primeiro pote decorado do Lootr!"
+  },
+  "lootr.advancements.a_pot.title": {
+    "en": "Woe to the Pot",
+    "mod": "Ai do Pot"
+  },
+  "lootr.advancements.all_gravel.description": {
+    "en": "Brush all types of suspicious Lootr blocks!",
+    "mod": "Escove todos os tipos de blocos suspeitos do Lootr!"
+  },
+  "lootr.advancements.all_gravel.title": {
+    "en": "Brush It Off",
+    "mod": "Escove Tudo"
+  },
+  "lootr.advancements.archaeologist.description": {
+    "en": "Loot all of Lootr's archaeological blocks!",
+    "mod": "Saquear todos os blocos arqueológicos do Lootr!"
+  },
+  "lootr.advancements.archaeologist.title": {
+    "en": "That Was 90% Gravity",
+    "mod": "Isso foi 90% Gravidade"
+  },
+  "lootr.advancements.emergency_escape_hatch.description": {
+    "en": "Trigger Lootr's emergency conversion contingency on an eligible chest!"
+  },
+  "lootr.advancements.emergency_escape_hatch.title": {
+    "en": "Emergency Escape Hatch!"
+  },
+  "lootr.advancements.root.description": {
+    "en": "It belongs in a museum! Bring instanced loot to your world.",
+    "mod": "Isso pertence a um museu! Traga saques instanciados para o seu mundo."
+  },
+  "lootr.advancements.root.title": {
+    "en": "Lootr"
+  },
+  "lootr.advancements.social.description": {
+    "en": "Open one of every Lootr container type!",
+    "mod": "Abra um de cada tipo de container Lootr!"
+  },
+  "lootr.advancements.social.title": {
+    "en": "Socialised Loot",
+    "mod": "Loot socializado"
+  },
+  "lootr.advancements.trapped_chest.description": {
+    "en": "Open your first Lootr trapped chest!"
+  },
+  "lootr.advancements.trapped_chest.title": {
+    "en": "Surprise!"
+  },
+  "lootr.commands.blockpos": {
+    "en": "%s,%s,%s"
+  },
+  "lootr.commands.create": {
+    "en": "Created a Lootr %s at %s using the loot table %s.",
+    "mod": "Criou um Lootr %s em %s usando a tabela de loot %s."
+  },
+  "lootr.commands.summon": {
+    "en": "Summoned a Lootr %s at %s using the loot table %s."
+  },
+  "lootr.commands.usage": {
+    "en": "/lootr cart | cart <loot-table> | %s | custom-chest | custom-area <x> <y> <z> <x> <y> <z> | refresh | decay | open_as <player> | open_as_uuid <uuid> | id | openers | clear <player> | cclear <entity matcher>"
+  },
+  "lootr.configuration.blast_immune": {
+    "en": "Blast Immunity",
+    "mod": "Imunidade a Explosões"
+  },
+  "lootr.configuration.blast_resistant": {
+    "en": "Blast Resistance",
+    "mod": "Resistência a Explosões"
+  },
+  "lootr.configuration.break_to_drop_loot": {
+    "en": "Break To Drop Loot"
+  },
+  "lootr.configuration.breaking": {
+    "en": "Breaking",
+    "mod": "Quebrando"
+  },
+  "lootr.configuration.brushables_self_support": {
+    "en": "Lootr Brushable Blocks Don't Fall",
+    "mod": "Blocos Escováveis Lootr Não Caem"
+  },
+  "lootr.configuration.bypass_spawn_protection": {
+    "en": "Bypass Spawn Protection",
+    "mod": "Ignorar Proteção de Geração"
+  },
+  "lootr.configuration.check_world_border": {
+    "en": "Disable Conversion Outside World Border",
+    "mod": "Desabilitar Conversão Fora da Fronteira do Mundo"
+  },
+  "lootr.configuration.conversion": {
+    "en": "Conversion",
+    "mod": "Conversão"
+  },
+  "lootr.configuration.convert_elytras": {
+    "en": "Convert Elytra Item Frames",
+    "mod": "Converter Quadros de Élitra"
+  },
+  "lootr.configuration.convert_elytras_to_chests": {
+    "en": "Convert Elytra Item Frames into Chests",
+    "mod": "Converter Molduras de Élitros em Baús"
+  },
+  "lootr.configuration.convert_elytras_to_item_frames": {
+    "en": "Convert Elytra Item Frames into Lootr Item Frames",
+    "mod": "Converter Molduras de Élitros em Molduras Lootr"
+  },
+  "lootr.configuration.convert_item_frames": {
+    "en": "Convert Structure Item Frames",
+    "mod": "Converter Molduras de Estrutura"
+  },
+  "lootr.configuration.convert_mineshafts": {
+    "en": "Convert Mineshaft Chest Carts",
+    "mod": "Converter Minecarts de Baú de Mineração"
+  },
+  "lootr.configuration.decay": {
+    "en": "Decay",
+    "mod": "Decair"
+  },
+  "lootr.configuration.decay_all": {
+    "en": "Decay All",
+    "mod": "Decompor Tudo"
+  },
+  "lootr.configuration.decay_dimensions": {
+    "en": "Decay Dimensions",
+    "mod": "Dimensões de Decomposição"
+  },
+  "lootr.configuration.decay_loot_tables": {
+    "en": "Decay Loot Tables",
+    "mod": "Decompor Tabelas de Loot"
+  },
+  "lootr.configuration.decay_modids": {
+    "en": "Decay ModIDs",
+    "mod": "Decompor ModIDs"
+  },
+  "lootr.configuration.decay_particles": {
+    "en": "Decay Particles"
+  },
+  "lootr.configuration.decay_value": {
+    "en": "Decay Value",
+    "mod": "Valor de Decomposição"
+  },
+  "lootr.configuration.dimension_blacklist": {
+    "en": "Dimension Blacklist",
+    "mod": "Lista Negra de Dimensões"
+  },
+  "lootr.configuration.dimension_whitelist": {
+    "en": "Dimension Whitelist",
+    "mod": "Lista Branca de Dimensões"
+  },
+  "lootr.configuration.disable": {
+    "en": "Disable Conversion",
+    "mod": "Desabilitar Conversão"
+  },
+  "lootr.configuration.disable_break": {
+    "en": "Disable Break",
+    "mod": "Desabilitar Quebra"
+  },
+  "lootr.configuration.disable_message_styles": {
+    "en": "Disable Style And Formatting In Notifications",
+    "mod": "Desabilitar Estilos e Formatação nas Notificações"
+  },
+  "lootr.configuration.disable_notifications": {
+    "en": "Disable Notifications",
+    "mod": "Desativar Notificações"
+  },
+  "lootr.configuration.display_toasts": {
+    "en": "Toast Notifications"
+  },
+  "lootr.configuration.enable_break": {
+    "en": "Enable All Breaking",
+    "mod": "Habilitar Quebra Total"
+  },
+  "lootr.configuration.enable_fake_player_break": {
+    "en": "Enable Fake Player Breaking",
+    "mod": "Habilitar Quebra de Jogador Falso"
+  },
+  "lootr.configuration.item_frames_self_support": {
+    "en": "Lootr Item Frames Don't Break",
+    "mod": "Molduras Lootr Não Quebram"
+  },
+  "lootr.configuration.loot_modid_blacklist": {
+    "en": "Loot ModID Blacklist",
+    "mod": "Lista Negra de ModIDs de Loot"
+  },
+  "lootr.configuration.loot_table_blacklist": {
+    "en": "Loot Table Blacklist",
+    "mod": "Lista Negra de Tabelas de Loot"
+  },
+  "lootr.configuration.max_age": {
+    "en": "Maximum Block Entity Age",
+    "mod": "Idade Máxima da Entidade de Bloco"
+  },
+  "lootr.configuration.modid_dimension_blacklist": {
+    "en": "Dimension Modid Blacklist",
+    "mod": "Lista Negra de ModID de Dimensão"
+  },
+  "lootr.configuration.modid_dimension_whitelist": {
+    "en": "Dimension Modid Whitelist",
+    "mod": "Lista Branca de ModID de Dimensão"
+  },
+  "lootr.configuration.new_textures": {
+    "en": "Classic Textures",
+    "mod": "Texturas Clássicas"
+  },
+  "lootr.configuration.notification_delay": {
+    "en": "Notification Delay"
+  },
+  "lootr.configuration.notifications": {
+    "en": "Notifications",
+    "mod": "Notificações"
+  },
+  "lootr.configuration.particles": {
+    "en": "Particle Options"
+  },
+  "lootr.configuration.perform_decay_while_ticking": {
+    "en": "Perform Decay While Ticking",
+    "mod": "Realizar Decomposição Durante o Tick"
+  },
+  "lootr.configuration.perform_piecewise_check": {
+    "en": "Perform Piecewise Check",
+    "mod": "Realizar Checagem em Partes"
+  },
+  "lootr.configuration.perform_refresh_while_ticking": {
+    "en": "Perform Refresh While Ticking",
+    "mod": "Realizar Atualização Durante o Tick"
+  },
+  "lootr.configuration.pinned_team_resolver": {
+    "en": "Pinned Team Resolver"
+  },
+  "lootr.configuration.power": {
+    "en": "Redstone Power",
+    "mod": "Pó de Redstone"
+  },
+  "lootr.configuration.power_comparators": {
+    "en": "Power Comparators",
+    "mod": "Comparadores de Potência"
+  },
+  "lootr.configuration.problematic_loot_tables": {
+    "en": "Problematic Loot Tables",
+    "mod": "Tabelas de Saque Problemáticas"
+  },
+  "lootr.configuration.randomise_seed": {
+    "en": "Randomize Seed",
+    "mod": "Semente aleatória"
+  },
+  "lootr.configuration.refresh": {
+    "en": "Refresh",
+    "mod": "Atualizar"
+  },
+  "lootr.configuration.refresh_all": {
+    "en": "Refresh All",
+    "mod": "Atualizar Todas"
+  },
+  "lootr.configuration.refresh_dimensions": {
+    "en": "Refresh Dimensions",
+    "mod": "Atualizar Dimensões"
+  },
+  "lootr.configuration.refresh_loot_tables": {
+    "en": "Refresh Loot Tables",
+    "mod": "Atualizar Tabelas de Loot"
+  },
+  "lootr.configuration.refresh_modids": {
+    "en": "Refresh ModIDs",
+    "mod": "Atualizar ModIDs"
+  },
+  "lootr.configuration.refresh_particles": {
+    "en": "Refresh Particles"
+  },
+  "lootr.configuration.refresh_value": {
+    "en": "Refresh Value",
+    "mod": "Atualizar Valor"
+  },
+  "lootr.configuration.replace_when_decayed": {
+    "en": "Replace When Decayed",
+    "mod": "Substituir Quando Decaído"
+  },
+  "lootr.configuration.report_unresolved_tables": {
+    "en": "Report Unresolved Loot Tables to Players",
+    "mod": "Relatar Tabelas de Loot Não Resolvidas para os Jogadores"
+  },
+  "lootr.configuration.save_mode": {
+    "en": "Container Data Save Mode",
+    "mod": "Modo de Salvamento de Dados de Contêiner"
+  },
+  "lootr.configuration.should_drop_player_loot": {
+    "en": "Broken Containers Drop Player's Loot",
+    "mod": "Contêineres Quebrados Soltam Loot do Jogador"
+  },
+  "lootr.configuration.skip_logging_no_loot_table_at_generation": {
+    "en": "Skip Logging LootTable-less Block Entities during Generation",
+    "mod": "Pular o Registro de Entidades de Bloco Sem Tabela de Saque Durante a Geração"
+  },
+  "lootr.configuration.start_decay_while_ticking": {
+    "en": "Start Decay While Ticking",
+    "mod": "Iniciar Decomposição Durante o Tick"
+  },
+  "lootr.configuration.start_refresh_while_ticking": {
+    "en": "Start Refresh While Ticking",
+    "mod": "Iniciar Atualização Durante o Tick"
+  },
+  "lootr.configuration.team": {
+    "en": "Shared Team Inventories"
+  },
+  "lootr.configuration.team_loot": {
+    "en": "Enable Shared Team Inventories"
+  },
+  "lootr.configuration.textures": {
+    "en": "Client Textures",
+    "mod": "Texturas do Cliente"
+  },
+  "lootr.configuration.trapped_custom": {
+    "en": "Custom Inventories Are Trapped",
+    "mod": "Inventários Personalizados São Presos"
+  },
+  "lootr.configuration.unopened_particles": {
+    "en": "Unopened Particles"
+  },
+  "lootr.configuration.vanilla_textures": {
+    "en": "Vanilla Textures",
+    "mod": "Texturas Vanilla"
+  },
+  "lootr.configuration.whitelist": {
+    "en": "Lists",
+    "mod": "Listas"
+  },
+  "lootr.message.cannot_break": {
+    "en": "Lootr blocks and entities cannot be broken or destroyed.",
+    "mod": "Blocos e entidades Lootr não podem ser quebrados ou destruídos."
+  },
+  "lootr.message.cannot_break_sneak": {
+    "en": "While in creative mode, you must sneak to break or destroy Lootr blocks and entities.",
+    "mod": "Enquanto estiver no modo criativo, você deve agachar para quebrar ou destruir blocos e entidades Lootr."
+  },
+  "lootr.message.cannot_insert": {
+    "en": "Items cannot be inserted into Item Frames with Loot."
+  },
+  "lootr.message.cart_should_sneak": {
+    "en": "Destroying this entity will prevent others from obtaining loot! Only destroy if really needed.",
+    "mod": "Destruir esta entidade impedirá que outros obtenham saques! Destrua apenas se for realmente necessário."
+  },
+  "lootr.message.cart_should_sneak2": {
+    "en": "To destroy this entity anyway, sneak while attacking.",
+    "mod": "Para destruir esta entidade mesmo assim, agache enquanto ataca."
+  },
+  "lootr.message.decay_in": {
+    "en": "This container will decay completely in %s seconds.",
+    "mod": "Este contêiner se desintegrará completamente em %s segundos."
+  },
+  "lootr.message.decay_start": {
+    "en": "The container begins to crumble at your touch! It will decay completely in %s seconds.",
+    "mod": "O contêiner começa a desmoronar ao seu toque! Ele se desintegrará completamente em %s segundos."
+  },
+  "lootr.message.decayed": {
+    "en": "The decaying container crumbles at your touch!",
+    "mod": "O contêiner em decomposição se desmancha ao seu toque!"
+  },
+  "lootr.message.emergency_conversion": {
+    "en": "The container you just opened has been converted into a Lootr container!"
+  },
+  "lootr.message.invalid_table": {
+    "en": "Error with mod [%s], not Lootr! The loot table for this container [%s] does not exist or could not be loaded. Please report this to the mod author, not to Lootr.",
+    "mod": "Erro com o mod [%s], não Lootr! A tabela de loot para este contêiner [%s] não existe ou não pôde ser carregada. Por favor, reporte isso ao autor do mod, não ao Lootr."
+  },
+  "lootr.message.refresh_in": {
+    "en": "This container will refresh its contents in %s seconds.",
+    "mod": "Este contêiner renovará seu conteúdo em %s segundos."
+  },
+  "lootr.message.refresh_start": {
+    "en": "The container will refresh with new contents in %s seconds!",
+    "mod": "O contêiner será renovado com novos conteúdos em %s segundos!"
+  },
+  "lootr.message.refreshed": {
+    "en": "The contents of the container are refreshed at your touch!",
+    "mod": "O conteúdo do contêiner é renovado ao seu toque!"
+  },
+  "lootr.message.should_sneak": {
+    "en": "Breaking this block will prevent others from obtaining loot! Only break if really needed.",
+    "mod": "Quebrar este bloco impedirá que outros obtenham loot! Quebre apenas se realmente necessário."
+  },
+  "lootr.message.should_sneak2": {
+    "en": "To break the block anyway, sneak while breaking.",
+    "mod": "Para quebrar o bloco mesmo assim, agache enquanto quebra."
+  },
+  "lootr.toast.decay.complete": {
+    "en": "Container decayed!"
+  },
+  "lootr.toast.decay.message": {
+    "en": "%s seconds remaining."
+  },
+  "lootr.toast.decay.ongoing": {
+    "en": "Container decaying!"
+  },
+  "lootr.toast.decay.start": {
+    "en": "Container decaying!"
+  },
+  "lootr.toast.refresh.complete": {
+    "en": "Container refreshed!"
+  },
+  "lootr.toast.refresh.complete_message": {
+    "en": "New items available!"
+  },
+  "lootr.toast.refresh.message": {
+    "en": "%s seconds remaining."
+  },
+  "lootr.toast.refresh.ongoing": {
+    "en": "Container refreshing!"
+  },
+  "lootr.toast.refresh.start": {
+    "en": "Container refreshing!"
+  },
+  "stat.lootr.looted_stat": {
+    "en": "Containers and entities looted",
+    "mod": "Contêineres e entidades saqueados"
+  },
+  "text.autoconfig.lootr.option.breaking": {
+    "en": "Breaking",
+    "mod": "Quebrando"
+  },
+  "text.autoconfig.lootr.option.breaking.blast_immune": {
+    "en": "Blast Immunity",
+    "mod": "Imunidade a Explosões"
+  },
+  "text.autoconfig.lootr.option.breaking.blast_resistant": {
+    "en": "Blast Resistance",
+    "mod": "Resistência a Explosões"
+  },
+  "text.autoconfig.lootr.option.breaking.break_to_drop_loot": {
+    "en": "Break To Drop Loot"
+  },
+  "text.autoconfig.lootr.option.breaking.brushables_self_support": {
+    "en": "Lootr Brushable Blocks Don't Fall",
+    "mod": "Blocos Escováveis Lootr Não Caem"
+  },
+  "text.autoconfig.lootr.option.breaking.disable_break": {
+    "en": "Disable Break",
+    "mod": "Desabilitar Quebra"
+  },
+  "text.autoconfig.lootr.option.breaking.enable_break": {
+    "en": "Enable All Breaking",
+    "mod": "Habilitar Quebra Total"
+  },
+  "text.autoconfig.lootr.option.breaking.enable_fake_player_break": {
+    "en": "Enable Fake Player Breaking",
+    "mod": "Habilitar Quebra de Jogador Falso"
+  },
+  "text.autoconfig.lootr.option.breaking.item_frames_self_support": {
+    "en": "Lootr Item Frames Don't Break",
+    "mod": "Molduras Lootr Não Quebram"
+  },
+  "text.autoconfig.lootr.option.breaking.power_comparators": {
+    "en": "Power Comparators",
+    "mod": "Comparadores de Potência"
+  },
+  "text.autoconfig.lootr.option.breaking.should_drop_player_loot": {
+    "en": "Broken Containers Drop Player's Loot",
+    "mod": "Contêineres Quebrados Soltam Loot do Jogador"
+  },
+  "text.autoconfig.lootr.option.breaking.trapped_custom": {
+    "en": "Custom Inventories Are Trapped",
+    "mod": "Inventários Personalizados São Presos"
+  },
+  "text.autoconfig.lootr.option.client": {
+    "en": "Client",
+    "mod": "Cliente"
+  },
+  "text.autoconfig.lootr.option.client.decay_particles": {
+    "en": "Decay Particles"
+  },
+  "text.autoconfig.lootr.option.client.disable_notifications": {
+    "en": "Disable Notifications",
+    "mod": "Desativar Notificações"
+  },
+  "text.autoconfig.lootr.option.client.display_toasts": {
+    "en": "Toast Notifications"
+  },
+  "text.autoconfig.lootr.option.client.new_textures": {
+    "en": "New Textures",
+    "mod": "Novas Texturas"
+  },
+  "text.autoconfig.lootr.option.client.notification_delay": {
+    "en": "Notification Delay"
+  },
+  "text.autoconfig.lootr.option.client.old_textures": {
+    "en": "Classic Textures",
+    "mod": "Texturas Clássicas"
+  },
+  "text.autoconfig.lootr.option.client.refresh_particles": {
+    "en": "Refresh Particles"
+  },
+  "text.autoconfig.lootr.option.client.unopened_particles": {
+    "en": "Unopened Particles"
+  },
+  "text.autoconfig.lootr.option.client.vanilla_textures": {
+    "en": "Vanilla Textures",
+    "mod": "Texturas Vanilla"
+  },
+  "text.autoconfig.lootr.option.conversion": {
+    "en": "Conversion",
+    "mod": "Conversão"
+  },
+  "text.autoconfig.lootr.option.conversion.bypass_spawn_protection": {
+    "en": "Bypass Spawn Protection",
+    "mod": "Ignorar Proteção de Geração"
+  },
+  "text.autoconfig.lootr.option.conversion.convert_elytras": {
+    "en": "Convert Elytra Item Frames",
+    "mod": "Converter Quadros de Élitra"
+  },
+  "text.autoconfig.lootr.option.conversion.convert_elytras_to_chests": {
+    "en": "Convert Elytra Item Frames into Chests",
+    "mod": "Converter Molduras de Élitros em Baús"
+  },
+  "text.autoconfig.lootr.option.conversion.convert_elytras_to_item_frames": {
+    "en": "Convert Elytra Item Frames into Lootr Item Frames",
+    "mod": "Converter Molduras de Élitros em Molduras Lootr"
+  },
+  "text.autoconfig.lootr.option.conversion.convert_mineshafts": {
+    "en": "Convert Mineshaft Chest Carts",
+    "mod": "Converter Minecarts de Baú de Mineração"
+  },
+  "text.autoconfig.lootr.option.conversion.convert_structure_item_frames": {
+    "en": "Convert Structure Item Frames",
+    "mod": "Converter Molduras de Estrutura"
+  },
+  "text.autoconfig.lootr.option.conversion.disable": {
+    "en": "Disable Conversion",
+    "mod": "Desabilitar Conversão"
+  },
+  "text.autoconfig.lootr.option.conversion.max_entry_age": {
+    "en": "Maximum Block Entity Age",
+    "mod": "Idade Máxima da Entidade de Bloco"
+  },
+  "text.autoconfig.lootr.option.conversion.perform_piecewise_check": {
+    "en": "Perform Piecewise Check",
+    "mod": "Realizar Checagem em Partes"
+  },
+  "text.autoconfig.lootr.option.conversion.rename_container_block_entities": {
+    "en": "Rename Container Block Entities",
+    "mod": "Renomear Entidades de Bloco de Contêiner"
+  },
+  "text.autoconfig.lootr.option.conversion.save_mode": {
+    "en": "Container Data Save Mode",
+    "mod": "Modo de Salvamento de Dados de Contêiner"
+  },
+  "text.autoconfig.lootr.option.conversion.skip_logging_no_loot_table_at_generation": {
+    "en": "Skip Logging LootTable-less Block Entities during Generation",
+    "mod": "Pular o Registro de Entidades de Bloco Sem Tabela de Saque Durante a Geração"
+  },
+  "text.autoconfig.lootr.option.conversion.world_border": {
+    "en": "Disable Conversion Outside World Border",
+    "mod": "Desabilitar Conversão Fora da Fronteira do Mundo"
+  },
+  "text.autoconfig.lootr.option.debug": {
+    "en": "Debug",
+    "mod": "Depuração"
+  },
+  "text.autoconfig.lootr.option.debug.report_invalid_tables": {
+    "en": "Report Invalid Tables",
+    "mod": "Report Invaild Tables"
+  },
+  "text.autoconfig.lootr.option.debug.report_unresolved_tables": {
+    "en": "Report Unresolved Loot Tables to Players",
+    "mod": "Relatar Tabelas de Loot Não Resolvidas para os Jogadores"
+  },
+  "text.autoconfig.lootr.option.decay": {
+    "en": "Decay",
+    "mod": "Decair"
+  },
+  "text.autoconfig.lootr.option.decay.decay_all": {
+    "en": "Decay All",
+    "mod": "Decompor Tudo"
+  },
+  "text.autoconfig.lootr.option.decay.decay_dimensions": {
+    "en": "Decay Dimensions",
+    "mod": "Dimensões de Decomposição"
+  },
+  "text.autoconfig.lootr.option.decay.decay_loot_tables": {
+    "en": "Decay Loot Tables",
+    "mod": "Decompor Tabelas de Loot"
+  },
+  "text.autoconfig.lootr.option.decay.decay_modids": {
+    "en": "Decay ModIDs",
+    "mod": "Decompor ModIDs"
+  },
+  "text.autoconfig.lootr.option.decay.decay_value": {
+    "en": "Decay Value",
+    "mod": "Valor de Decomposição"
+  },
+  "text.autoconfig.lootr.option.decay.perform_tick_decay": {
+    "en": "Perform Decay While Ticking",
+    "mod": "Realizar Decomposição Durante o Tick"
+  },
+  "text.autoconfig.lootr.option.decay.replace_when_decayed": {
+    "en": "Replace When Decayed",
+    "mod": "Substituir Quando Decaído"
+  },
+  "text.autoconfig.lootr.option.decay.start_tick_decay": {
+    "en": "Start Decay While Ticking",
+    "mod": "Iniciar Decomposição Durante o Tick"
+  },
+  "text.autoconfig.lootr.option.lists": {
+    "en": "Lists",
+    "mod": "Listas"
+  },
+  "text.autoconfig.lootr.option.lists.dimension_blacklist": {
+    "en": "Dimension Blacklist",
+    "mod": "Lista Negra de Dimensões"
+  },
+  "text.autoconfig.lootr.option.lists.dimension_whitelist": {
+    "en": "Dimension Whitelist",
+    "mod": "Lista Branca de Dimensões"
+  },
+  "text.autoconfig.lootr.option.lists.loot_modid_blacklist": {
+    "en": "Loot ModID Blacklist",
+    "mod": "Lista Negra de ModIDs de Loot"
+  },
+  "text.autoconfig.lootr.option.lists.loot_table_blacklist": {
+    "en": "Loot Table Blacklist",
+    "mod": "Lista Negra de Tabelas de Loot"
+  },
+  "text.autoconfig.lootr.option.lists.modid_dimension_blacklist": {
+    "en": "Dimension Modid Blacklist",
+    "mod": "Lista Negra de ModID de Dimensão"
+  },
+  "text.autoconfig.lootr.option.lists.modid_dimension_whitelist": {
+    "en": "Dimension Modid Whitelist",
+    "mod": "Lista Branca de ModID de Dimensão"
+  },
+  "text.autoconfig.lootr.option.notifications": {
+    "en": "Notifications",
+    "mod": "Notificações"
+  },
+  "text.autoconfig.lootr.option.notifications.disable_message_styles": {
+    "en": "Disable Style And Formatting In Notifications",
+    "mod": "Desabilitar Estilos e Formatação nas Notificações"
+  },
+  "text.autoconfig.lootr.option.refresh": {
+    "en": "Refresh",
+    "mod": "Atualizar"
+  },
+  "text.autoconfig.lootr.option.refresh.perform_tick_refresh": {
+    "en": "Perform Refresh While Ticking",
+    "mod": "Realizar Atualização Durante o Tick"
+  },
+  "text.autoconfig.lootr.option.refresh.refresh_all": {
+    "en": "Refresh All",
+    "mod": "Atualizar Todas"
+  },
+  "text.autoconfig.lootr.option.refresh.refresh_dimensions": {
+    "en": "Refresh Dimensions",
+    "mod": "Atualizar Dimensões"
+  },
+  "text.autoconfig.lootr.option.refresh.refresh_loot_tables": {
+    "en": "Refresh Loot Tables",
+    "mod": "Atualizar Tabelas de Loot"
+  },
+  "text.autoconfig.lootr.option.refresh.refresh_modids": {
+    "en": "Refresh ModIDs",
+    "mod": "Atualizar ModIDs"
+  },
+  "text.autoconfig.lootr.option.refresh.refresh_value": {
+    "en": "Refresh Value",
+    "mod": "Atualizar Valor"
+  },
+  "text.autoconfig.lootr.option.refresh.start_tick_refresh": {
+    "en": "Start Refresh While Ticking",
+    "mod": "Iniciar Atualização Durante o Tick"
+  },
+  "text.autoconfig.lootr.option.seed": {
+    "en": "Seed",
+    "mod": "Semente"
+  },
+  "text.autoconfig.lootr.option.seed.randomize_seed": {
+    "en": "Randomize Seed",
+    "mod": "Semente aleatória"
+  },
+  "text.autoconfig.lootr.option.team": {
+    "en": "Shared Team Inventories"
+  },
+  "text.autoconfig.lootr.option.team.pinned_team_resolver": {
+    "en": "Pinned Team Resolver"
+  },
+  "text.autoconfig.lootr.option.team.team_loot": {
+    "en": "Enable Shared Team Inventories"
+  },
+  "text.autoconfig.lootr.title": {
+    "en": "Lootr"
+  }
+}

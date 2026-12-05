@@ -1,0 +1,14 @@
+{
+ "biomesoplenty": {
+  "block.biomesoplenty.black_sandstone_slab": "Laje de arenito preto",
+  "block.biomesoplenty.black_sandstone_stairs": "Escadas de arenito preto",
+  "block.biomesoplenty.fir_wall_sign": "Placa de abeto de parede",
+  "block.biomesoplenty.hellbark_fence_gate": "Portão de árvore do submundo",
+  "block.biomesoplenty.hellbark_wall_sign": "Placa de árvore do submundo de parede",
+  "block.biomesoplenty.potted_flowering_oak_sapling": "Muda de carvalho florescente envasada",
+  "block.biomesoplenty.potted_glowshroom": "Cogumelo brilhante envasado",
+  "block.biomesoplenty.potted_magic_sapling": "Muda de árvore mágica envasada",
+  "block.biomesoplenty.potted_origin_sapling": "Muda primordial envasada",
+  "block.biomesoplenty.potted_wilted_lily": "Lírio-murcho envasado"
+ }
+}

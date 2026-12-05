@@ -1,0 +1,32 @@
+{
+  "text.trender.name": {
+    "en": "Trender"
+  },
+  "text.trender.tab.general_options": {
+    "en": "Options"
+  },
+  "text.trender.style": {
+    "en": "UI Style"
+  },
+  "text.trender.style.tooltip": {
+    "en": "Changes the UI Style for all of mods by tr7zw."
+  },
+  "text.trender.style.MODERN": {
+    "en": "Modern"
+  },
+  "text.trender.style.MODERN_DARK": {
+    "en": "Modern Dark"
+  },
+  "text.trender.style.VANILLA_OLD": {
+    "en": "Old Vanilla"
+  },
+  "text.trender.style.VANILLA_MODERN": {
+    "en": "Modern Vanilla"
+  },
+  "text.trender.sendstacktraces": {
+    "en": "Send Stacktraces"
+  },
+  "text.trender.sendstacktraces.tooltip": {
+    "en": "When enabled, stacktraces in the log or game crashes that contain mod references to mods by tr7zw will be sent to the mod author via Sentry (Sentry.io) to help fix bugs faster. No personal information is collected or sent. (Restart the game after turning it on)"
+  }
+}

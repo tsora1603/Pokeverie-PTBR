@@ -1,321 +1,434 @@
 {
+  "block.cobblemon_battle_tower.holo_battle_tower": {
+    "en": "Holo Battle Tower",
+    "mod": "Torre de Batalha Cobblemon"
+  },
+  "itemGroup.cobblemon_battle_tower": {
+    "en": "Battle Tower",
+    "mod": "Torre de Batalha"
+  },
   "battletower.gui.title": {
-    "en": "Battle Tower"
+    "en": "Battle Tower",
+    "mod": "Torre de Batalha"
   },
   "battletower.gui.tab.tower": {
-    "en": "Battle Tower"
+    "en": "Battle Tower",
+    "mod": "Torre de Batalha"
   },
   "battletower.gui.tab.tasks": {
-    "en": "Tasks"
+    "en": "Tasks",
+    "mod": "Desafios"
   },
   "battletower.gui.tasks.title": {
-    "en": "Tower Tasks"
+    "en": "Tower Tasks",
+    "mod": "Desafios da Torre"
   },
   "battletower.gui.tasks.subtitle": {
-    "en": "Complete battle tower challenges and claim the rewards."
+    "en": "Complete battle tower challenges and claim the rewards.",
+    "mod": "Complete os desafios da Torre de Batalha e resgate as recompensas."
   },
   "battletower.gui.tasks.claim": {
-    "en": "Claim"
+    "en": "Claim",
+    "mod": "Resgatar"
   },
   "battletower.gui.tasks.claimed": {
-    "en": "Claimed"
+    "en": "Claimed",
+    "mod": "Resgatado"
   },
   "battletower.gui.tasks.ready": {
-    "en": "Ready"
+    "en": "Ready",
+    "mod": "Pronto"
   },
   "battletower.gui.tasks.in_progress": {
-    "en": "Progress"
+    "en": "Progress",
+    "mod": "Progresso"
   },
   "battletower.gui.tasks.page": {
-    "en": "Page %d/%d"
+    "en": "Page %d/%d",
+    "mod": "Página %d/%d"
   },
   "battletower.gui.tasks.rewards": {
-    "en": "Rewards:"
+    "en": "Rewards:",
+    "mod": "Recompensas:"
   },
   "battletower.gui.tasks.custom_reward": {
-    "en": "Custom Reward"
+    "en": "Custom Reward",
+    "mod": "Recompensa especial"
   },
   "battletower.task.lock_team_first.title": {
-    "en": "Tower Registration"
+    "en": "Tower Registration",
+    "mod": "Registro da Torre"
   },
   "battletower.task.lock_team_first.description": {
-    "en": "Lock in a team for the Battle Tower."
+    "en": "Lock in a team for the Battle Tower.",
+    "mod": "Bloqueie uma equipe para a Torre de Batalha."
   },
   "battletower.task.start_run_first.title": {
-    "en": "First Ascent"
+    "en": "First Ascent",
+    "mod": "Primeira Ascensão"
   },
   "battletower.task.start_run_first.description": {
-    "en": "Start your first Battle Tower run."
+    "en": "Start your first Battle Tower run.",
+    "mod": "Comece seu primeiro desafio da Torre de Batalha."
   },
   "battletower.task.win_any_5.title": {
-    "en": "Warm-Up Wins"
+    "en": "Warm-Up Wins",
+    "mod": "Vitórias de Aquecimento"
   },
   "battletower.task.win_any_5.description": {
-    "en": "Win 5 Battle Tower battles."
+    "en": "Win 5 Battle Tower battles.",
+    "mod": "Vença 5 batalhas da Torre de Batalha."
   },
   "battletower.task.win_any_15.title": {
-    "en": "Tower Contender"
+    "en": "Tower Contender",
+    "mod": "Desafiante da Torre"
   },
   "battletower.task.win_any_15.description": {
-    "en": "Win 15 Battle Tower battles."
+    "en": "Win 15 Battle Tower battles.",
+    "mod": "Vença 15 batalhas da Torre de Batalha."
   },
   "battletower.task.win_any_30.title": {
-    "en": "Tower Veteran"
+    "en": "Tower Veteran",
+    "mod": "Veterano da Torre"
   },
   "battletower.task.win_any_30.description": {
-    "en": "Win 30 Battle Tower battles."
+    "en": "Win 30 Battle Tower battles.",
+    "mod": "Vença 30 batalhas da Torre de Batalha."
   },
   "battletower.task.floor_any_5.title": {
-    "en": "Fifth Floor"
+    "en": "Fifth Floor",
+    "mod": "Quinto Andar"
   },
   "battletower.task.floor_any_5.description": {
-    "en": "Reach floor 5 in the Battle Tower."
+    "en": "Reach floor 5 in the Battle Tower.",
+    "mod": "Alcance o andar 5 na Torre de Batalha."
   },
   "battletower.task.floor_any_10.title": {
-    "en": "Double Digits"
+    "en": "Double Digits",
+    "mod": "Dois Dígitos"
   },
   "battletower.task.floor_any_10.description": {
-    "en": "Reach floor 10 in the Battle Tower."
+    "en": "Reach floor 10 in the Battle Tower.",
+    "mod": "Alcance o andar 10 na Torre de Batalha."
   },
   "battletower.task.floor_any_20.title": {
-    "en": "Tower Climber"
+    "en": "Tower Climber",
+    "mod": "Escalador da Torre"
   },
   "battletower.task.floor_any_20.description": {
-    "en": "Reach floor 20 in the Battle Tower."
+    "en": "Reach floor 20 in the Battle Tower.",
+    "mod": "Alcance o andar 20 na Torre de Batalha."
   },
   "battletower.task.floor_any_33.title": {
-    "en": "Apex Challenger"
+    "en": "Apex Challenger",
+    "mod": "Desafiante do Topo"
   },
   "battletower.task.floor_any_33.description": {
-    "en": "Reach floor 33 in the Battle Tower."
+    "en": "Reach floor 33 in the Battle Tower.",
+    "mod": "Alcance o andar 33 na Torre de Batalha."
   },
   "battletower.task.streak_any_5.title": {
-    "en": "Win Streak"
+    "en": "Win Streak",
+    "mod": "Sequência de Vitórias"
   },
   "battletower.task.streak_any_5.description": {
-    "en": "Reach a 5-win streak in a single run."
+    "en": "Reach a 5-win streak in a single run.",
+    "mod": "Alcance uma sequencia de 5 vitorias em um unico desafio."
   },
   "battletower.task.streak_any_10.title": {
-    "en": "Unbroken Momentum"
+    "en": "Unbroken Momentum",
+    "mod": "Impulso Inquebrável"
   },
   "battletower.task.streak_any_10.description": {
-    "en": "Reach a 10-win streak in a single run."
+    "en": "Reach a 10-win streak in a single run.",
+    "mod": "Alcance uma sequencia de 10 vitorias em um unico desafio."
   },
   "battletower.task.streak_any_20.title": {
-    "en": "Endless Pressure"
+    "en": "Endless Pressure",
+    "mod": "Pressão Infinita"
   },
   "battletower.task.streak_any_20.description": {
-    "en": "Reach a 20-win streak in a single run."
+    "en": "Reach a 20-win streak in a single run.",
+    "mod": "Alcance uma sequencia de 20 vitorias em um unico desafio."
   },
   "battletower.task.singles_floor_10.title": {
-    "en": "Singles Specialist"
+    "en": "Singles Specialist",
+    "mod": "Especialista em Simples"
   },
   "battletower.task.singles_floor_10.description": {
-    "en": "Reach floor 10 in Singles."
+    "en": "Reach floor 10 in Singles.",
+    "mod": "Alcance o andar 10 no modo Simples."
   },
   "battletower.task.doubles_floor_10.title": {
-    "en": "Doubles Specialist"
+    "en": "Doubles Specialist",
+    "mod": "Especialista em Duplas"
   },
   "battletower.task.doubles_floor_10.description": {
-    "en": "Reach floor 10 in Doubles."
+    "en": "Reach floor 10 in Doubles.",
+    "mod": "Alcance o andar 10 no modo Duplas."
   },
   "battletower.task.coop_floor_5.title": {
-    "en": "Co-Op Pairing"
+    "en": "Co-Op Pairing",
+    "mod": "Dupla Cooperativa"
   },
   "battletower.task.coop_floor_5.description": {
-    "en": "Reach floor 5 in Co-Op Doubles."
+    "en": "Reach floor 5 in Co-Op Doubles.",
+    "mod": "Alcance o andar 5 no modo Duplas Cooperativas."
   },
   "battletower.task.boss_floor_5.title": {
-    "en": "Boss Climber"
+    "en": "Boss Climber",
+    "mod": "Escalada do Chefe"
   },
   "battletower.task.boss_floor_5.description": {
-    "en": "Reach floor 5 in Boss mode."
+    "en": "Reach floor 5 in Boss mode.",
+    "mod": "Alcance o andar 5 no modo Chefe."
   },
   "battletower.task.random_wins_5.title": {
-    "en": "Random Resolve"
+    "en": "Random Resolve",
+    "mod": "Determinação Aleatória"
   },
   "battletower.task.random_wins_5.description": {
-    "en": "Win 5 battles using Random team mode."
+    "en": "Win 5 battles using Random team mode.",
+    "mod": "Vença 5 batalhas usando o modo de equipe Aleatorio."
   },
   "battletower.task.open_level_wins_5.title": {
-    "en": "Open Level Expert"
+    "en": "Open Level Expert",
+    "mod": "Especialista em Nível 100"
   },
   "battletower.task.open_level_wins_5.description": {
-    "en": "Win 5 battles in Level 100 mode."
+    "en": "Win 5 battles in Level 100 mode.",
+    "mod": "Vença 5 batalhas no modo Nível 100."
   },
   "battletower.task.clean_rules_wins_10.title": {
-    "en": "Clean Rulebook"
+    "en": "Clean Rulebook",
+    "mod": "Regras Estritas"
   },
   "battletower.task.clean_rules_wins_10.description": {
-    "en": "Win 10 battles with restricted Pokemon disabled."
+    "en": "Win 10 battles with restricted Pokemon disabled.",
+    "mod": "Vença 10 batalhas com Pokémon restritos desativados."
   },
   "battletower.task.boss_queue_three_player.title": {
-    "en": "Full Squad"
+    "en": "Full Squad",
+    "mod": "Esquadrão Completo"
   },
   "battletower.task.boss_queue_three_player.description": {
-    "en": "Start a 3-player Boss run."
+    "en": "Start a 3-player Boss run.",
+    "mod": "Comece um desafio de Chefe para 3 jogadores."
   },
   "battletower.task.tower_runs_3.title": {
-    "en": "Tower Habit"
+    "en": "Tower Habit",
+    "mod": "Rotina da Torre"
   },
   "battletower.task.tower_runs_3.description": {
-    "en": "Complete 3 Battle Tower runs."
+    "en": "Complete 3 Battle Tower runs.",
+    "mod": "Conclua 3 desafios da Torre de Batalha."
   },
   "battletower.task.tower_runs_10.title": {
-    "en": "Tower Regular"
+    "en": "Tower Regular",
+    "mod": "Frequentador da Torre"
   },
   "battletower.task.tower_runs_10.description": {
-    "en": "Complete 10 Battle Tower runs."
+    "en": "Complete 10 Battle Tower runs.",
+    "mod": "Conclua 10 desafios da Torre de Batalha."
   },
   "battletower.gui.tasks.battle_points": {
-    "en": "%d BP"
+    "en": "%d BP",
+    "mod": "%d PB"
   },
   "battletower.gui.tab.leaderboard": {
-    "en": "Leaderboard"
+    "en": "Leaderboard",
+    "mod": "Classificação"
   },
   "battletower.gui.leaderboard.highest_floor": {
-    "en": "Highest Floor"
+    "en": "Highest Floor",
+    "mod": "Andar Mais Alto"
   },
   "battletower.gui.leaderboard.best_streak": {
-    "en": "Best Streak"
+    "en": "Best Streak",
+    "mod": "Melhor Sequência"
   },
   "battletower.gui.leaderboard.no_entries": {
-    "en": "No entries yet"
+    "en": "No entries yet",
+    "mod": "Nenhuma entrada ainda"
   },
   "battletower.gui.leaderboard.your_rank": {
-    "en": "Your Rank: #%d - %d"
+    "en": "Your Rank: #%d - %d",
+    "mod": "Seu Rank: #%d - %d"
   },
   "battletower.gui.leaderboard.mode.singles": {
-    "en": "Singles"
+    "en": "Singles",
+    "mod": "Simples"
   },
   "battletower.gui.leaderboard.mode.doubles": {
-    "en": "Doubles"
+    "en": "Doubles",
+    "mod": "Duplas"
   },
   "battletower.gui.leaderboard.mode.coop": {
-    "en": "Co-Op"
+    "en": "Co-Op",
+    "mod": "Cooperativo"
   },
   "battletower.gui.team": {
-    "en": "Team:"
+    "en": "Team:",
+    "mod": "Equipe:"
   },
   "battletower.gui.button.close": {
-    "en": "Close"
+    "en": "Close",
+    "mod": "Fechar"
   },
   "battletower.gui.tooltip.lock_team": {
-    "en": "Please lock in your team to start"
+    "en": "Please lock in your team to start",
+    "mod": "Por favor, bloqueie sua equipe para começar"
   },
   "battletower.gui.stats.floor": {
-    "en": "Floor: %d"
+    "en": "Floor: %d",
+    "mod": "Andar: %d"
   },
   "battletower.gui.stats.streak": {
-    "en": "Streak: %d"
+    "en": "Streak: %d",
+    "mod": "Sequência: %d"
   },
   "battletower.gui.stats.best": {
-    "en": "Best: %d"
+    "en": "Best: %d",
+    "mod": "Melhor: %d"
   },
   "battletower.gui.button.lock_in": {
-    "en": "Lock In"
+    "en": "Lock In",
+    "mod": "Bloquear"
   },
   "battletower.gui.button.locked": {
-    "en": "✓ Locked"
+    "en": "✓ Locked",
+    "mod": "✓ Bloqueado"
   },
   "battletower.gui.button.battle": {
-    "en": "Battle"
+    "en": "Battle",
+    "mod": "Batalha"
   },
   "battletower.gui.button.forfeit": {
-    "en": "Forfeit"
+    "en": "Forfeit",
+    "mod": "Desistir"
   },
   "battletower.gui.warning.need_pokemon": {
-    "en": "Need at least 1 Pokemon!"
+    "en": "Need at least 1 Pokemon!",
+    "mod": "Precisa de pelo menos 1 Pokémon!"
   },
   "battletower.gui.tooltip.lock_in.boss.one": {
-    "en": "1-Player Boss mode requires 6 Pokemon."
+    "en": "1-Player Boss mode requires 6 Pokemon.",
+    "mod": "O modo Chefe para 1 jogador exige 6 Pokémon."
   },
   "battletower.gui.tooltip.lock_in.boss.two": {
-    "en": "2-Player boss mode requires 3 pokemon."
+    "en": "2-Player boss mode requires 3 pokemon.",
+    "mod": "O modo Chefe para 2 jogadores exige 3 Pokémon."
   },
   "battletower.gui.tooltip.lock_in.boss.three": {
-    "en": "3-Player boss mode requires 2 pokemon."
+    "en": "3-Player boss mode requires 2 pokemon.",
+    "mod": "O modo Chefe para 3 jogadores exige 2 Pokémon."
   },
   "battletower.gui.tooltip.lock_in.current_party": {
-    "en": "Current party: %d"
+    "en": "Current party: %d",
+    "mod": "Equipe atual: %d"
   },
   "battletower.gui.tooltip.lock_in.mode_range": {
-    "en": "This mode requires %d-%d Pokemon."
+    "en": "This mode requires %d-%d Pokemon.",
+    "mod": "Este modo exige %d-%d Pokémon."
   },
   "battletower.gui.tooltip.lock_in.mode_exact": {
-    "en": "This mode requires exactly %d Pokemon."
+    "en": "This mode requires exactly %d Pokemon.",
+    "mod": "Este modo exige exatamente %d Pokémon."
   },
   "battletower.gui.settings.level.label": {
-    "en": "Level:"
+    "en": "Level:",
+    "mod": "Nível:"
   },
   "battletower.gui.settings.level": {
-    "en": "Level: %s"
+    "en": "Level: %s",
+    "mod": "Nível: %s"
   },
   "battletower.gui.settings.level.50": {
-    "en": "Lv50"
+    "en": "Lv50",
+    "mod": "Nv50"
   },
   "battletower.gui.settings.level.100": {
-    "en": "Lv100"
+    "en": "Lv100",
+    "mod": "Nv100"
   },
   "battletower.gui.settings.legends.label": {
-    "en": "Legends:"
+    "en": "Legends:",
+    "mod": "Lendários:"
   },
   "battletower.gui.settings.legends": {
-    "en": "Legends: %s"
+    "en": "Legends: %s",
+    "mod": "Lendários: %s"
   },
   "battletower.gui.settings.on": {
-    "en": "ON"
+    "en": "ON",
+    "mod": "SIM"
   },
   "battletower.gui.settings.off": {
-    "en": "OFF"
+    "en": "OFF",
+    "mod": "NÃO"
   },
   "battletower.gui.settings.format.label": {
-    "en": "Format:"
+    "en": "Format:",
+    "mod": "Formato:"
   },
   "battletower.gui.settings.format": {
-    "en": "Format: %s"
+    "en": "Format: %s",
+    "mod": "Formato: %s"
   },
   "battletower.gui.settings.mode.label": {
-    "en": "Mode:"
+    "en": "Mode:",
+    "mod": "Modo:"
   },
   "battletower.gui.settings.mode": {
-    "en": "Mode: %s"
+    "en": "Mode: %s",
+    "mod": "Modo: %s"
   },
   "battletower.gui.settings.mode.normal": {
-    "en": "Normal"
+    "en": "Normal",
+    "mod": "Padrão"
   },
   "battletower.gui.settings.mode.random": {
-    "en": "Random"
+    "en": "Random",
+    "mod": "Aleatório"
   },
   "battletower.gui.settings.mode.singles": {
-    "en": "Singles"
+    "en": "Singles",
+    "mod": "Simples"
   },
   "battletower.gui.settings.mode.doubles": {
-    "en": "Doubles"
+    "en": "Doubles",
+    "mod": "Duplas"
   },
   "battletower.gui.settings.mode.coop": {
-    "en": "Co-Op"
+    "en": "Co-Op",
+    "mod": "Cooperativo"
   },
   "battletower.gui.settings.mode.solo": {
     "en": "Solo"
   },
   "battletower.gui.settings.mode.boss": {
-    "en": "Boss"
+    "en": "Boss",
+    "mod": "Chefe"
   },
   "battletower.gui.settings.bp_warning": {
-    "en": "BP: 1/win"
+    "en": "BP: 1/win",
+    "mod": "BP: 1/vitória"
   },
   "battletower.gui.shop.title": {
-    "en": "BP Shop"
+    "en": "BP Shop",
+    "mod": "Loja BP"
   },
   "battletower.gui.shop.hint": {
-    "en": "Click to buy"
+    "en": "Click to buy",
+    "mod": "Clique para comprar"
   },
   "battletower.gui.shop.cart": {
-    "en": "Cart:"
+    "en": "Cart:",
+    "mod": "Carrinho:"
   },
   "battletower.gui.shop.items": {
-    "en": "items"
+    "en": "items",
+    "mod": "itens"
   },
   "battletower.gui.shop.item": {
     "en": "item"
@@ -324,37 +437,48 @@
     "en": "Total:"
   },
   "battletower.gui.shop.purchase": {
-    "en": "Purchase"
+    "en": "Purchase",
+    "mod": "Comprar"
   },
   "battletower.gui.shop.clear": {
-    "en": "Clear"
+    "en": "Clear",
+    "mod": "Limpar"
   },
   "battletower.gui.stats.items": {
-    "en": "Items:"
+    "en": "Items:",
+    "mod": "Itens:"
   },
   "battletower.command.reload.success": {
-    "en": "Battle Tower config reloaded successfully!"
+    "en": "Battle Tower config reloaded successfully!",
+    "mod": "Configuração da Torre de Batalha recarregada com sucesso!"
   },
   "battletower.command.reload.failed": {
-    "en": "Failed to reload config: %s"
+    "en": "Failed to reload config: %s",
+    "mod": "Falha ao recarregar configuração: %s"
   },
   "battletower.command.bp.player_only": {
-    "en": "This command can only be used by players!"
+    "en": "This command can only be used by players!",
+    "mod": "Este comando só pode ser usado por jogadores!"
   },
   "battletower.command.bp.failed": {
-    "en": "Failed to give BP: %s"
+    "en": "Failed to give BP: %s",
+    "mod": "Falha ao dar BP: %s"
   },
   "battletower.command.bp.added": {
-    "en": "+%d BP (Total: %d BP)"
+    "en": "+%d BP (Total: %d BP)",
+    "mod": "+%d PB (Total: %d PB)"
   },
   "battletower.command.bp.removed": {
-    "en": "%d BP (Total: %d BP)"
+    "en": "%d BP (Total: %d BP)",
+    "mod": "%d PB (Total: %d PB)"
   },
   "battletower.command.bp.gave": {
-    "en": "Gave %d BP to %s"
+    "en": "Gave %d BP to %s",
+    "mod": "Deu %d BP para %s"
   },
   "battletower.command.bp.took": {
-    "en": "Removed %d BP from %s"
+    "en": "Removed %d BP from %s",
+    "mod": "Removeu %d BP de %s"
   },
   "battletower.command.tasks.reset.player_required": {
     "en": "This command needs a player target when run from console."
@@ -375,283 +499,376 @@
     "en": "Reset %d completed Battle Tower tasks for %s."
   },
   "battletower.command.runcooldown.disabled": {
-    "en": "Run cooldown is currently disabled (0 seconds)"
+    "en": "Run cooldown is currently disabled (0 seconds)",
+    "mod": "O tempo de recarga da corrida está desativado (0 segundos)"
   },
   "battletower.command.runcooldown.current": {
-    "en": "Run cooldown is currently set to %s (%d seconds)"
+    "en": "Run cooldown is currently set to %s (%d seconds)",
+    "mod": "O tempo de recarga da corrida está definido para %s (%d segundos)"
   },
   "battletower.command.runcooldown.set_disabled": {
-    "en": "Run cooldown disabled"
+    "en": "Run cooldown disabled",
+    "mod": "Tempo de recarga da corrida desativado"
   },
   "battletower.command.runcooldown.set": {
-    "en": "Run cooldown set to %s (%d seconds)"
+    "en": "Run cooldown set to %s (%d seconds)",
+    "mod": "Tempo de recarga da corrida definido para %s (%d segundos)"
   },
   "battletower.command.setfloor.player_only": {
-    "en": "This command can only be used by players"
+    "en": "This command can only be used by players",
+    "mod": "Este comando só pode ser usado por jogadores"
   },
   "battletower.command.setfloor.need_pokemon": {
-    "en": "You need at least one non-fainted Pokemon"
+    "en": "You need at least one non-fainted Pokemon",
+    "mod": "Você precisa de pelo menos um Pokémon que não esteja desmaiado"
   },
   "battletower.command.setfloor.success": {
-    "en": "Set Battle Tower floor to %d (run activated with current team)"
+    "en": "Set Battle Tower floor to %d (run activated with current team)",
+    "mod": "Andar da Torre de Batalha definido para %d (corrida ativada com a equipe atual)"
   },
   "battletower.command.setfloor.failed": {
-    "en": "Failed to set floor: %s"
+    "en": "Failed to set floor: %s",
+    "mod": "Falha ao definir o andar: %s"
   },
   "battletower.command.resetleaderboard.success": {
-    "en": "Reset leaderboard data for %d players."
+    "en": "Reset leaderboard data for %d players.",
+    "mod": "Dados da classificação redefinidos para %d jogadores."
   },
   "battletower.command.resetleaderboard.failed": {
-    "en": "Failed to reset leaderboard: %s"
+    "en": "Failed to reset leaderboard: %s",
+    "mod": "Falha ao redefinir a classificação: %s"
   },
   "battletower.command.resetleaderboard.player_success": {
-    "en": "Reset leaderboard data for player: %s"
+    "en": "Reset leaderboard data for player: %s",
+    "mod": "Dados da classificação redefinidos para o jogador: %s"
   },
   "battletower.command.resetleaderboard.player_failed": {
-    "en": "Failed to reset player leaderboard: %s"
+    "en": "Failed to reset player leaderboard: %s",
+    "mod": "Falha ao redefinir a classificação do jogador: %s"
   },
   "battletower.command.leaderboard.title": {
-    "en": "  Battle Tower Leaderboard - %s (Top %d)\n"
+    "en": "  Battle Tower Leaderboard - %s (Top %d)\n",
+    "mod": "  Classificação da Torre de Batalha - %s (Top %d)\n"
   },
   "battletower.command.leaderboard.floor_header": {
-    "en": "▶ Highest Floor Reached:\n"
+    "en": "▶ Highest Floor Reached:\n",
+    "mod": "▶ Andar mais alto alcançado:\n"
   },
   "battletower.command.leaderboard.streak_header": {
-    "en": "▶ Best Win Streak:\n"
+    "en": "▶ Best Win Streak:\n",
+    "mod": "▶ Melhor sequência de vitórias:\n"
   },
   "battletower.command.leaderboard.no_records": {
-    "en": "  No records yet for this mode.\n"
+    "en": "  No records yet for this mode.\n",
+    "mod": "  Ainda não há registros para este modo.\n"
   },
   "battletower.command.leaderboard.value.floor": {
-    "en": "Floor"
+    "en": "Floor",
+    "mod": "Andar"
   },
   "battletower.command.leaderboard.value.wins": {
-    "en": "Wins"
+    "en": "Wins",
+    "mod": "Vitórias"
   },
   "battletower.command.leaderboard.failed": {
-    "en": "Failed to display leaderboard: %s"
+    "en": "Failed to display leaderboard: %s",
+    "mod": "Falha ao exibir a classificação: %s"
   },
   "battletower.command.leaderboard.mode.singles": {
-    "en": "Singles"
+    "en": "Singles",
+    "mod": "Simples"
   },
   "battletower.command.leaderboard.mode.doubles": {
-    "en": "Doubles"
+    "en": "Doubles",
+    "mod": "Duplas"
   },
   "battletower.command.leaderboard.mode.coop_doubles": {
-    "en": "Co-Op Doubles"
+    "en": "Co-Op Doubles",
+    "mod": "Duplas Cooperativas"
   },
   "battletower.command.leaderboard.mode.boss": {
-    "en": "Boss"
+    "en": "Boss",
+    "mod": "Chefe"
   },
   "battletower.coop.already_queued": {
-    "en": "You are already in the matchmaking queue!"
+    "en": "You are already in the matchmaking queue!",
+    "mod": "Você já está na fila de matchmaking!"
   },
   "battletower.coop.waiting": {
-    "en": "Waiting for other player..."
+    "en": "Waiting for other player...",
+    "mod": "Aguardando outro jogador..."
   },
   "battletower.coop.timeout": {
-    "en": "Matchmaking timed out. Please try again."
+    "en": "Matchmaking timed out. Please try again.",
+    "mod": "Tempo de matchmaking esgotado. Tente novamente."
   },
   "battletower.boss.already_queued": {
-    "en": "You are already in the Boss queue!"
+    "en": "You are already in the Boss queue!",
+    "mod": "Você já está na fila do Chefe!"
   },
   "battletower.boss.waiting": {
-    "en": "Waiting for 2 more players on the same floor..."
+    "en": "Waiting for 2 more players on the same floor...",
+    "mod": "Aguardando mais 2 jogadores no mesmo andar..."
   },
   "battletower.boss.waiting.two": {
-    "en": "Boss queue: waiting for 1 more player with matching settings..."
+    "en": "Boss queue: waiting for 1 more player with matching settings...",
+    "mod": "Fila de Chefe: aguardando mais 1 jogador com configurações iguais..."
   },
   "battletower.boss.waiting.three": {
-    "en": "Boss queue: waiting for 2 more players with matching settings..."
+    "en": "Boss queue: waiting for 2 more players with matching settings...",
+    "mod": "Fila de Chefe: aguardando mais 2 jogadores com configurações iguais..."
   },
   "battletower.boss.timeout": {
-    "en": "Boss matchmaking timed out. Please try again."
+    "en": "Boss matchmaking timed out. Please try again.",
+    "mod": "O tempo de matchmaking do Chefe expirou. Tente novamente."
   },
   "battletower.boss.requires_mega_showdown": {
-    "en": "Boss mode requires Cobblemon: Mega Showdown to be installed."
+    "en": "Boss mode requires Cobblemon: Mega Showdown to be installed.",
+    "mod": "O modo Chefe exige o Cobblemon: Mega Showdown instalado."
   },
   "battletower.boss.requirements.one_player_exact": {
-    "en": "1-Player Boss mode requires 6 Pokemon."
+    "en": "1-Player Boss mode requires 6 Pokemon.",
+    "mod": "O modo Chefe para 1 jogador exige 6 Pokémon."
   },
   "battletower.boss.requirements.two_player_exact": {
-    "en": "2-Player boss mode requires 3 pokemon."
+    "en": "2-Player boss mode requires 3 pokemon.",
+    "mod": "O modo Chefe para 2 jogadores exige 3 Pokémon."
   },
   "battletower.boss.requirements.three_player_exact": {
-    "en": "3-Player boss mode requires 2 pokemon."
+    "en": "3-Player boss mode requires 2 pokemon.",
+    "mod": "O modo Chefe para 3 jogadores exige 2 Pokémon."
   },
   "battletower.gui.settings.boss.players.1": {
-    "en": "1 Player"
+    "en": "1 Player",
+    "mod": "1 Jogador"
   },
   "battletower.gui.settings.boss.players.2": {
-    "en": "2 Players"
+    "en": "2 Players",
+    "mod": "2 Jogadores"
   },
   "battletower.gui.settings.boss.players.3": {
-    "en": "3 Players"
+    "en": "3 Players",
+    "mod": "3 Jogadores"
   },
   "battletower.team.locked": {
-    "en": "Team locked in! Click 'Battle' to start your run."
+    "en": "Team locked in! Click 'Battle' to start your run.",
+    "mod": "Equipe bloqueada! Clique em 'Batalha' para começar."
   },
   "battletower.team.mode": {
-    "en": "Level: %s | Format: %s | Mode: %s"
+    "en": "Level: %s | Format: %s | Mode: %s",
+    "mod": "Nível: %s | Formato: %s | Modo: %s"
   },
   "battletower.team.already_locked": {
-    "en": "You already have a team locked in! Forfeit first to start a new run."
+    "en": "You already have a team locked in! Forfeit first to start a new run.",
+    "mod": "Sua equipe já está bloqueada!"
   },
   "battletower.team.not_locked": {
-    "en": "You need to lock in your team first!"
+    "en": "You need to lock in your team first!",
+    "mod": "Você precisa bloquear sua equipe primeiro!"
   },
   "battletower.team.changed": {
-    "en": "Your party has changed from the locked-in team!"
+    "en": "Your party has changed from the locked-in team!",
+    "mod": "Seu time mudou da equipe bloqueada!"
   },
   "battletower.team.restore": {
-    "en": "Please restore your original Pokemon (species, held items, and abilities must match) to continue your run."
+    "en": "Please restore your original Pokemon (species, held items, and abilities must match) to continue your run.",
+    "mod": "Restaure seus Pokémon originais (espécie, itens segurados e habilidades devem corresponder) para continuar."
   },
   "battletower.team.need_pokemon": {
-    "en": "You need at least one healthy Pokemon!"
+    "en": "You need at least one healthy Pokemon!",
+    "mod": "Você precisa de pelo menos um Pokémon saudável!"
   },
   "battletower.team.min_required": {
-    "en": "You need at least %d Pokemon for %s!"
+    "en": "You need at least %d Pokemon for %s!",
+    "mod": "Você precisa de pelo menos %d Pokémon para %s!"
   },
   "battletower.team.max_required": {
-    "en": "You can have at most %d Pokemon for %s!"
+    "en": "You can have at most %d Pokemon for %s!",
+    "mod": "Você pode ter no máximo %d Pokémon para %s!"
   },
   "battletower.team.restricted": {
-    "en": "%s is restricted (%s)!"
+    "en": "%s is restricted (%s)!",
+    "mod": "%s está restrito (%s)!"
   },
   "battletower.team.legendary_warning": {
-    "en": "Enable 'Allow Legendaries' to use restricted Pokemon (reduces BP to 1 per win)"
+    "en": "Enable 'Allow Legendaries' to use restricted Pokemon (reduces BP to 1 per win)",
+    "mod": "Ative 'Permitir Lendários' para usar Pokémon restritos (reduz BP para 1 por vitória)"
   },
   "battletower.team.legendary_limit_exceeded": {
-    "en": "Your team has %d restricted Pokemon but the limit is %d!"
+    "en": "Your team has %d restricted Pokemon but the limit is %d!",
+    "mod": "Seu time tem %d Pokémon restritos mas o limite é %d!"
   },
   "battletower.team.legendary_limit_info": {
-    "en": "Either reduce your restricted Pokemon count or enable 'Allow Legendaries' (reduces BP to 1 per win)"
+    "en": "Either reduce your restricted Pokemon count or enable 'Allow Legendaries' (reduces BP to 1 per win)",
+    "mod": "Reduza o número de Pokémon restritos ou ative 'Permitir Lendários' (reduz BP para 1 por vitória)"
   },
   "battletower.team.legendary_limit_ok": {
-    "en": "Using %d/%d restricted Pokemon (within limit - no leaderboard penalty)"
+    "en": "Using %d/%d restricted Pokemon (within limit - no leaderboard penalty)",
+    "mod": "Usando %d/%d Pokémon restritos (dentro do limite - sem penalidade no ranking)"
   },
   "battletower.team.duplicate_species": {
-    "en": "Your team has duplicate species! Each Pokemon must be a different species."
+    "en": "Your team has duplicate species! Each Pokemon must be a different species.",
+    "mod": "Sua equipe tem espécies duplicadas! Cada Pokémon deve ser de uma espécie diferente."
   },
   "battletower.team.duplicate_species.found": {
-    "en": "Duplicate found: %s"
+    "en": "Duplicate found: %s",
+    "mod": "Duplicado encontrado: %s"
   },
   "battletower.team.duplicate_items": {
-    "en": "Your team has duplicate held items! Each Pokemon must hold a different item."
+    "en": "Your team has duplicate held items! Each Pokemon must hold a different item.",
+    "mod": "Sua equipe tem itens segurados duplicados! Cada Pokémon deve segurar um item diferente."
   },
   "battletower.team.duplicate_items.found": {
-    "en": "Duplicate item found: %s"
+    "en": "Duplicate item found: %s",
+    "mod": "Item duplicado encontrado: %s"
   },
   "battletower.team.banned_pokemon": {
-    "en": "%s is banned from Battle Tower!"
+    "en": "%s is banned from Battle Tower!",
+    "mod": "%s está banido da Torre de Batalha!"
   },
   "battletower.team.banned_pokemon_info": {
-    "en": "This Pokemon cannot be used in Battle Tower (server configuration)"
+    "en": "This Pokemon cannot be used in Battle Tower (server configuration)",
+    "mod": "Este Pokémon não pode ser usado na Torre de Batalha (configuração do servidor)"
   },
   "battletower.team.unlock.not_locked": {
-    "en": "Your team is not locked in."
+    "en": "Your team is not locked in.",
+    "mod": "Sua equipe não está bloqueada."
   },
   "battletower.team.unlock.run_active": {
-    "en": "Cannot unlock team - run is already active. Use /bt forfeit to end your run."
+    "en": "Cannot unlock team - run is already active. Use /bt forfeit to end your run.",
+    "mod": "Não é possível desbloquear a equipe - a corrida já está ativa. Use /bt forfeit para encerrar sua corrida."
   },
   "battletower.team.unlock.success": {
-    "en": "Team unlocked! You can now change your party or settings."
+    "en": "Team unlocked! You can now change your party or settings.",
+    "mod": "Equipe desbloqueada! Agora você pode mudar sua equipe ou configurações."
   },
   "battletower.run.no_active": {
-    "en": "You don't have an active run!"
+    "en": "You don't have an active run!",
+    "mod": "Você não tem um desafio ativo!"
   },
   "battletower.run.forfeited": {
-    "en": "Run forfeited. You reached floor %d."
+    "en": "Run forfeited. You reached floor %d.",
+    "mod": "Desafio abandonado. Você alcançou o andar %d."
   },
   "battletower.run.cooldown": {
-    "en": "You must wait %s before starting a new run"
+    "en": "You must wait %s before starting a new run",
+    "mod": "Você deve esperar %s antes de iniciar uma nova corrida"
   },
   "battletower.battle.floor": {
-    "en": "Battle Tower - Floor %d"
+    "en": "Battle Tower - Floor %d",
+    "mod": "Torre de Batalha - Andar %d"
   },
   "battletower.battle.coop_floor": {
-    "en": "Battle Tower Co-op - Floor %d"
+    "en": "Battle Tower Co-op - Floor %d",
+    "mod": "Torre de Batalha Cooperativa - Andar %d"
   },
   "battletower.battle.partner": {
-    "en": "Partner: %s"
+    "en": "Partner: %s",
+    "mod": "Parceiro: %s"
   },
   "battletower.battle.already_in_battle": {
-    "en": "You are already in a battle!"
+    "en": "You are already in a battle!",
+    "mod": "Você já está em uma batalha!"
   },
   "battletower.battle.initiation_cooldown": {
-    "en": "Please wait a moment before starting another battle."
+    "en": "Please wait a moment before starting another battle.",
+    "mod": "Aguarde um momento antes de iniciar outra batalha."
   },
   "battletower.result.victory": {
-    "en": "Victory!"
+    "en": "Victory!",
+    "mod": "Vitória!"
   },
   "battletower.result.defeat": {
-    "en": "Defeat!"
+    "en": "Defeat!",
+    "mod": "Derrota!"
   },
   "battletower.result.floor_streak": {
-    "en": "Floor %d | Streak: %d"
+    "en": "Floor %d | Streak: %d",
+    "mod": "Andar %d | Sequência: %d"
   },
   "battletower.result.reached_floor": {
-    "en": "You reached floor %d"
+    "en": "You reached floor %d",
+    "mod": "Você alcançou o andar %d"
   },
   "battletower.result.bp_earned": {
-    "en": "+%d BP earned from this run!"
+    "en": "+%d BP earned from this run!",
+    "mod": "+%d BP ganhos neste desafio!"
   },
   "battletower.error.failed_party": {
-    "en": "Failed to access your Pokemon party!"
+    "en": "Failed to access your Pokemon party!",
+    "mod": "Falha ao acessar seu time Pokémon!"
   },
   "battletower.error.failed_team": {
-    "en": "Failed to create opponent team!"
+    "en": "Failed to create opponent team!",
+    "mod": "Falha ao criar equipe oponente!"
   },
   "battletower.error.failed_trainer": {
-    "en": "Failed to create trainer!"
+    "en": "Failed to create trainer!",
+    "mod": "Falha ao criar treinador!"
   },
   "battletower.error.failed_battle": {
-    "en": "Failed to start battle!"
+    "en": "Failed to start battle!",
+    "mod": "Falha ao iniciar batalha!"
   },
   "battletower.error.failed_coop": {
-    "en": "Failed to start Co-op battle!"
+    "en": "Failed to start Co-op battle!",
+    "mod": "Falha ao iniciar batalha cooperativa!"
   },
   "battletower.error.rct_unavailable": {
-    "en": "RCT API not available!"
+    "en": "RCT API not available!",
+    "mod": "RCT API não disponível!"
   },
   "battletower.mode.level50": {
-    "en": "Level 50"
+    "en": "Level 50",
+    "mod": "Nível 50"
   },
   "battletower.mode.level100": {
-    "en": "Level 100"
+    "en": "Level 100",
+    "mod": "Nível 100"
   },
   "battletower.mode.open_level": {
-    "en": "Open Level"
+    "en": "Open Level",
+    "mod": "Nível Aberto"
   },
   "battletower.mode.singles": {
-    "en": "Singles"
+    "en": "Singles",
+    "mod": "Simples"
   },
   "battletower.mode.doubles": {
-    "en": "Doubles"
+    "en": "Doubles",
+    "mod": "Duplas"
   },
   "battletower.mode.coop_doubles": {
-    "en": "Co-op Doubles"
+    "en": "Co-op Doubles",
+    "mod": "Duplas Cooperativas"
   },
   "battletower.mode.boss": {
-    "en": "Boss"
+    "en": "Boss",
+    "mod": "Chefe"
   },
   "battletower.gui.stats.bp": {
-    "en": "BP:"
+    "en": "BP:",
+    "mod": "PB:"
   },
   "battletower.gui.stats.items.none": {
-    "en": "None"
+    "en": "None",
+    "mod": "Nenhum"
   },
   "battletower.gui.tooltip.party.shiny": {
-    "en": "✦ Shiny"
+    "en": "✦ Shiny",
+    "mod": "✦ Brilhante"
   },
   "battletower.gui.tooltip.party.held_item": {
-    "en": "Held Item: %s"
+    "en": "Held Item: %s",
+    "mod": "Item segurado: %s"
   },
   "battletower.gui.tooltip.party.ball": {
-    "en": "Ball: %s"
+    "en": "Ball: %s",
+    "mod": "Pokébola: %s"
   },
   "battletower.gui.tooltip.party.level_short": {
-    "en": "Lv%s"
+    "en": "Lv%s",
+    "mod": "Nv%s"
   },
   "battletower.gui.badge.mega": {
     "en": "Mega"
@@ -663,180 +880,239 @@
     "en": "Dyna"
   },
   "battletower.gui.tooltip.tower.floor_active": {
-    "en": "Floor %d - Active Players:"
+    "en": "Floor %d - Active Players:",
+    "mod": "Andar %d - Jogadores ativos:"
   },
   "battletower.gui.tooltip.tower.more_players": {
-    "en": "...and %d more"
+    "en": "...and %d more",
+    "mod": "...e mais %d"
   },
   "battletower.arena.teleport": {
-    "en": "Teleporting to arena: %s"
+    "en": "Teleporting to arena: %s",
+    "mod": "Teleportando para a arena: %s"
   },
   "battletower.arena.fallback_terminal": {
-    "en": "All arenas busy or unavailable. Using terminal battle location."
+    "en": "All arenas busy or unavailable. Using terminal battle location.",
+    "mod": "Todas as arenas estao ocupadas ou indisponiveis. Usando o local de batalha do terminal."
   },
   "cobblemon.battle.sidestart.ally.gmaxvinelash": {
-    "en": "Vines spread around your side of the field!"
+    "en": "Vines spread around your side of the field!",
+    "mod": "Vinhas se espalham pelo seu lado do campo!"
   },
   "cobblemon.battle.sidestart.opponent.gmaxvinelash": {
-    "en": "Vines spread around the opposing side of the field!"
+    "en": "Vines spread around the opposing side of the field!",
+    "mod": "Vinhas se espalham pelo lado adversário do campo!"
   },
   "cobblemon.battle.sidestart.ally.gmaxwildfire": {
-    "en": "A sea of fire surrounds your side of the field!"
+    "en": "A sea of fire surrounds your side of the field!",
+    "mod": "Um mar de fogo cerca o seu lado do campo!"
   },
   "cobblemon.battle.sidestart.opponent.gmaxwildfire": {
-    "en": "A sea of fire surrounds the opposing side of the field!"
+    "en": "A sea of fire surrounds the opposing side of the field!",
+    "mod": "Um mar de fogo cerca o lado adversário do campo!"
   },
   "cobblemon.battle.sidestart.ally.gmaxcannonade": {
-    "en": "A storm of water surrounds your side of the field!"
+    "en": "A storm of water surrounds your side of the field!",
+    "mod": "Uma tempestade de água cerca o seu lado do campo!"
   },
   "cobblemon.battle.sidestart.opponent.gmaxcannonade": {
-    "en": "A storm of water surrounds the opposing side of the field!"
+    "en": "A storm of water surrounds the opposing side of the field!",
+    "mod": "Uma tempestade de água cerca o lado adversário do campo!"
   },
   "cobblemon.battle.sidestart.ally.gmaxvolcalith": {
-    "en": "Rocks blaze around your side of the field!"
+    "en": "Rocks blaze around your side of the field!",
+    "mod": "Rochas em chamas cercam o seu lado do campo!"
   },
   "cobblemon.battle.sidestart.opponent.gmaxvolcalith": {
-    "en": "Rocks blaze around the opposing side of the field!"
+    "en": "Rocks blaze around the opposing side of the field!",
+    "mod": "Rochas em chamas cercam o lado adversário do campo!"
   },
   "cobblemon.battle.sidestart.gmaxvinelash": {
-    "en": "Vines spread around the field!"
+    "en": "Vines spread around the field!",
+    "mod": "Vinhas se espalham pelo campo!"
   },
   "cobblemon.battle.sidestart.gmaxwildfire": {
-    "en": "A sea of fire surrounds the field!"
+    "en": "A sea of fire surrounds the field!",
+    "mod": "Um mar de fogo cerca o campo!"
   },
   "cobblemon.battle.sidestart.gmaxcannonade": {
-    "en": "A storm of water surrounds the field!"
+    "en": "A storm of water surrounds the field!",
+    "mod": "Uma tempestade de água cerca o campo!"
   },
   "cobblemon.battle.sidestart.gmaxvolcalith": {
-    "en": "Rocks blaze around the field!"
+    "en": "Rocks blaze around the field!",
+    "mod": "Rochas em chamas cercam o campo!"
   },
   "battletower.gui.tab.tips": {
-    "en": "Guide"
+    "en": "Guide",
+    "mod": "Guia"
   },
   "battletower.gui.tips.subtitle": {
-    "en": "Mode explanations and progression advice from the server config."
+    "en": "Mode explanations and progression advice from the server config.",
+    "mod": "Explicacoes dos modos e dicas de progressao vindas da configuracao do servidor."
   },
   "battletower.gui.tips.no_entries": {
-    "en": "No guide entries are currently configured."
+    "en": "No guide entries are currently configured.",
+    "mod": "Nenhuma entrada de guia esta configurada no momento."
   },
   "screen.cobblemon_battle_tower.tips": {
-    "en": "Battle Tower Guide"
+    "en": "Battle Tower Guide",
+    "mod": "Guia da Torre de Batalha"
   },
   "battletower.guide.category.sustain": {
-    "en": "Sustain:"
+    "en": "Sustain:",
+    "mod": "Sustento:"
   },
   "battletower.guide.category.damage": {
-    "en": "Damage:"
+    "en": "Damage:",
+    "mod": "Dano:"
   },
   "battletower.guide.category.utility": {
-    "en": "Utility:"
+    "en": "Utility:",
+    "mod": "Utilidade:"
   },
   "battletower.guide.section.climbing_basics.title": {
-    "en": "Climbing Basics"
+    "en": "Climbing Basics",
+    "mod": "Fundamentos da Escalada"
   },
   "battletower.guide.section.climbing_basics.line1": {
-    "en": "Lock your team in only after checking format and team mode, because changing settings after that can invalidate the run."
+    "en": "Lock your team in only after checking format and team mode, because changing settings after that can invalidate the run.",
+    "mod": "Trave sua equipe somente depois de conferir o formato e o modo de equipe, porque mudar essas configuracoes depois pode invalidar a tentativa."
   },
   "battletower.guide.section.climbing_basics.line2": {
-    "en": "Normal mode uses curated full trainer teams for each floor range, so steady progress comes from covering common threats instead of hard-countering one matchup."
+    "en": "Normal mode uses curated full trainer teams for each floor range, so steady progress comes from covering common threats instead of hard-countering one matchup.",
+    "mod": "O modo normal usa equipes completas de treinadores preparadas para cada faixa de andares, entao o progresso constante vem de cobrir ameacas comuns em vez de contra-atacar apenas um confronto."
   },
   "battletower.guide.section.climbing_basics.line3": {
-    "en": "Use the first floors to build streak momentum, scout which gimmicks start appearing, and save risky experimental teams for lower stakes attempts."
+    "en": "Use the first floors to build streak momentum, scout which gimmicks start appearing, and save risky experimental teams for lower stakes attempts.",
+    "mod": "Use os primeiros andares para ganhar embalo de sequencia, observar quais gimmicks comecam a aparecer e guardar equipes experimentais arriscadas para tentativas com menos pressao."
   },
   "battletower.guide.section.singles.title": {
-    "en": "Singles"
+    "en": "Singles",
+    "mod": "Simples"
   },
   "battletower.guide.section.singles.line1": {
-    "en": "Singles is the safest place to learn the tower because you can bring anywhere from 1 to 6 Pokemon and play around one threat at a time."
+    "en": "Singles is the safest place to learn the tower because you can bring anywhere from 1 to 6 Pokemon and play around one threat at a time.",
+    "mod": "Singles e o lugar mais seguro para aprender a torre porque voce pode levar de 1 a 6 Pokémon e jogar em torno de uma ameaca por vez."
   },
   "battletower.guide.section.singles.line2": {
-    "en": "Reliable pivoting, recovery, hazard control, and at least one speed control option usually matter more here than flashy combo lines."
+    "en": "Reliable pivoting, recovery, hazard control, and at least one speed control option usually matter more here than flashy combo lines.",
+    "mod": "Trocas confiaveis, recuperacao, controle de hazards e pelo menos uma opcao de controle de velocidade costumam importar mais aqui do que combos chamativos."
   },
   "battletower.guide.section.singles.line3": {
-    "en": "If you are trying to push a deep floor record, prioritize consistency and broad defensive coverage over narrow anti-meta picks."
+    "en": "If you are trying to push a deep floor record, prioritize consistency and broad defensive coverage over narrow anti-meta picks.",
+    "mod": "Se voce estiver tentando empurrar um recorde de andares altos, priorize consistencia e cobertura defensiva ampla em vez de picks anti-meta muito estreitos."
   },
   "battletower.guide.section.doubles.title": {
-    "en": "Doubles"
+    "en": "Doubles",
+    "mod": "Duplas"
   },
   "battletower.guide.section.doubles.line1": {
-    "en": "Doubles requires 2 to 6 Pokemon and rewards immediate pressure, board control, and move synergy much more than raw individual bulk."
+    "en": "Doubles requires 2 to 6 Pokemon and rewards immediate pressure, board control, and move synergy much more than raw individual bulk.",
+    "mod": "Duplas exige de 2 a 6 Pokémon e recompensa muito mais a pressao imediata, o controle de campo e a sinergia de golpes do que a resistencia bruta individual."
   },
   "battletower.guide.section.doubles.line2": {
-    "en": "Bring tools like speed control, spread damage, fake out pressure, redirection, or protect cycling so your team can survive bad leads."
+    "en": "Bring tools like speed control, spread damage, fake out pressure, redirection, or protect cycling so your team can survive bad leads.",
+    "mod": "Leve ferramentas como controle de velocidade, dano em area, pressao de Fake Out, redirecionamento ou ciclos de Protect para que sua equipe sobreviva a leads ruins."
   },
   "battletower.guide.section.doubles.line3": {
-    "en": "Test whether your pairs can function even if one lead gets forced out early, because tower doubles punishes fragile two-mon cores."
+    "en": "Test whether your pairs can function even if one lead gets forced out early, because tower doubles punishes fragile two-mon cores.",
+    "mod": "Teste se suas duplas funcionam mesmo quando um dos leads e forcado a sair cedo, porque as duplas da torre punem nucleos frageis de dois Pokémon."
   },
   "battletower.guide.section.coop_doubles.title": {
-    "en": "Co-Op Doubles"
+    "en": "Co-Op Doubles",
+    "mod": "Duplas Cooperativas"
   },
   "battletower.guide.section.coop_doubles.line1": {
-    "en": "Co-Op Doubles uses teams of exactly 3 Pokemon per player, so each slot needs to contribute without assuming perfect support from a fourth reserve slot."
+    "en": "Co-Op Doubles uses teams of exactly 3 Pokemon per player, so each slot needs to contribute without assuming perfect support from a fourth reserve slot.",
+    "mod": "Duplas Cooperativas usa equipes de exatamente 3 Pokémon por jogador, entao cada vaga precisa contribuir sem depender de um quarto slot reserva perfeito."
   },
   "battletower.guide.section.coop_doubles.line2": {
-    "en": "Coordinate roles with your partner before locking in: one player can focus on speed control or utility while the other handles damage and cleanup."
+    "en": "Coordinate roles with your partner before locking in: one player can focus on speed control or utility while the other handles damage and cleanup.",
+    "mod": "Combine os papeis com seu parceiro antes de travar: um jogador pode focar em controle de velocidade ou utilidade enquanto o outro cuida do dano e da limpeza."
   },
   "battletower.guide.section.coop_doubles.line3": {
-    "en": "Shared planning matters more than greedy set-up. Choose coverage focused moves and avoid stacking the same weaknesses across pokemon from both players for maximum benefit."
+    "en": "Shared planning matters more than greedy set-up. Choose coverage focused moves and avoid stacking the same weaknesses across pokemon from both players for maximum benefit.",
+    "mod": "Planejamento compartilhado importa mais do que set-up ganancioso. Escolha golpes focados em cobertura e evite empilhar as mesmas fraquezas entre os Pokémon dos dois jogadores."
   },
   "battletower.guide.section.boss_mode.title": {
-    "en": "Boss Mode"
+    "en": "Boss Mode",
+    "mod": "Modo Chefe"
   },
   "battletower.guide.section.boss_mode.line1": {
-    "en": "Boss mode is a separate shared battle mode that requires Cobblemon: Mega Showdown and always uses the co-op boss rules instead of normal trainer battles."
+    "en": "Boss mode is a separate shared battle mode that requires Cobblemon: Mega Showdown and always uses the co-op boss rules instead of normal trainer battles.",
+    "mod": "O modo chefe e um modo de batalha cooperativa separado que exige Cobblemon: Mega Showdown e sempre usa as regras de chefe cooperativo em vez de batalhas normais contra treinadores."
   },
   "battletower.guide.section.boss_mode.line2": {
-    "en": "Party size is exact in boss mode: 6 Pokemon for 1-player, 3 pokemon each for 2-player, and 2 pokemon each for 3-player runs respectively."
+    "en": "Party size is exact in boss mode: 6 Pokemon for 1-player, 3 pokemon each for 2-player, and 2 pokemon each for 3-player runs respectively.",
+    "mod": "O tamanho da equipe e exato no modo chefe: 6 Pokémon para 1 jogador, 3 Pokémon para cada jogador em grupos de 2 e 2 Pokémon para cada jogador em grupos de 3."
   },
   "battletower.guide.section.boss_mode.line3": {
-    "en": "Draining and health recovery moves are paramount in boss mode, because the goal is lasting as long as you can while surviving for long-term damage output instead of basic burst damage. Bring moves such as Drain Punch, Giga Drain, Draining Kiss, and similar sustain options."
+    "en": "Draining and health recovery moves are paramount in boss mode, because the goal is lasting as long as you can while surviving for long-term damage output instead of basic burst damage. Bring moves such as Drain Punch, Giga Drain, Draining Kiss, and similar sustain options.",
+    "mod": "Golpes de drenagem e recuperacao de vida sao fundamentais no modo chefe, porque o objetivo e durar o maximo possivel e sobreviver para causar dano de longo prazo em vez de depender de burst. Leve golpes como Drain Punch, Giga Drain, Draining Kiss e opcoes de sustento parecidas."
   },
   "battletower.guide.section.boss_mode.line4": {
-    "en": "Boss progress is smoother when each player specializes. Mix survival tools, guaranteed chip, and status or support options so the group can keep pressure on the boss every turn."
+    "en": "Boss progress is smoother when each player specializes. Mix survival tools, guaranteed chip, and status or support options so the group can keep pressure on the boss every turn.",
+    "mod": "O progresso contra chefes fica mais suave quando cada jogador se especializa. Misture ferramentas de sobrevivencia, chip garantido e opcoes de status ou suporte para que o grupo mantenha pressao no chefe a cada turno."
   },
   "battletower.guide.section.boss_mode_hold_items.title": {
-    "en": "Boss Mode Hold Items"
+    "en": "Boss Mode Hold Items",
+    "mod": "Itens Segurados para o Modo Chefe"
   },
   "battletower.guide.section.boss_mode_hold_items.line1": {
-    "en": "Sustain: Big Root - Only use this with draining moves; it adds a consistently useful amount of extra healing."
+    "en": "Sustain: Big Root - Only use this with draining moves; it adds a consistently useful amount of extra healing.",
+    "mod": "Sustento: Big Root - Use apenas com golpes de drenagem; ele adiciona uma quantidade consistentemente util de cura extra."
   },
   "battletower.guide.section.boss_mode_hold_items.line2": {
-    "en": "Sustain: Assault Vest - Helps cover a lower base special defense stat and works well with four coverage moves."
+    "en": "Sustain: Assault Vest - Helps cover a lower base special defense stat and works well with four coverage moves.",
+    "mod": "Sustento: Assault Vest - Ajuda a cobrir uma defesa especial base mais baixa e funciona bem com quatro golpes de cobertura."
   },
   "battletower.guide.section.boss_mode_hold_items.line3": {
-    "en": "Sustain: Bright Powder - Bosses sometimes rely on already low accuracy moves, so cutting accuracy by another 10 percent can swing long fights."
+    "en": "Sustain: Bright Powder - Bosses sometimes rely on already low accuracy moves, so cutting accuracy by another 10 percent can swing long fights.",
+    "mod": "Sustento: Bright Powder - Chefes as vezes dependem de golpes que ja tem baixa precisao, entao cortar mais 10 por cento pode decidir lutas longas."
   },
   "battletower.guide.section.boss_mode_hold_items.line4": {
-    "en": "Sustain: Leftovers - This heals based on a percentage of max HP, so it is strongest on Pokemon with base HP above 100 and tank or stall builds."
+    "en": "Sustain: Leftovers - This heals based on a percentage of max HP, so it is strongest on Pokemon with base HP above 100 and tank or stall builds.",
+    "mod": "Sustento: Leftovers - Cura com base em uma porcentagem do HP maximo, entao e mais forte em Pokémon com HP base acima de 100 e em builds tank ou stall."
   },
   "battletower.guide.section.boss_mode_hold_items.line5": {
-    "en": "Damage: Expert Belt - Great for Pokemon using a variety of coverage moves because it adds extra damage with no drawback."
+    "en": "Damage: Expert Belt - Great for Pokemon using a variety of coverage moves because it adds extra damage with no drawback.",
+    "mod": "Dano: Expert Belt - Excelente para Pokémon que usam varias opcoes de cobertura porque adiciona dano extra sem desvantagem."
   },
   "battletower.guide.section.boss_mode_hold_items.line6": {
-    "en": "Damage: Weakness Policy - This can effectively double your damage output if you survive a super-effective hit, especially on tankier Pokemon that answer back with a draining move."
+    "en": "Damage: Weakness Policy - This can effectively double your damage output if you survive a super-effective hit, especially on tankier Pokemon that answer back with a draining move.",
+    "mod": "Dano: Weakness Policy - Pode dobrar efetivamente sua saida de dano se voce aguentar um golpe super efetivo, especialmente em Pokémon mais resistentes que respondem com um golpe de drenagem."
   },
   "battletower.guide.section.boss_mode_hold_items.line7": {
-    "en": "Damage: Punching Glove - Excellent with Drain Punch because it boosts the move's damage and prevents contact effects."
+    "en": "Damage: Punching Glove - Excellent with Drain Punch because it boosts the move's damage and prevents contact effects.",
+    "mod": "Dano: Punching Glove - Excelente com Drain Punch porque aumenta o dano do golpe e impede efeitos de contato."
   },
   "battletower.guide.section.boss_mode_hold_items.line8": {
-    "en": "Utility: Clear Amulet - Prevents your Pokemon's stats from being lowered."
+    "en": "Utility: Clear Amulet - Prevents your Pokemon's stats from being lowered.",
+    "mod": "Utilidade: Clear Amulet - Impede que os atributos dos seus Pokémon sejam reduzidos."
   },
   "battletower.guide.section.boss_mode_hold_items.line9": {
-    "en": "Utility: Covert Cloak - Blocks additional move effects like Body Slam paralysis or Garbodor flinch builds using Stench."
+    "en": "Utility: Covert Cloak - Blocks additional move effects like Body Slam paralysis or Garbodor flinch builds using Stench.",
+    "mod": "Utilidade: Covert Cloak - Bloqueia efeitos adicionais de golpes como a paralisia de Body Slam ou builds de flinch de Garbodor com Stench."
   },
   "battletower.guide.section.boss_mode_hold_items.line10": {
-    "en": "Utility: Protective Pads - Prevents contact-based side effects."
+    "en": "Utility: Protective Pads - Prevents contact-based side effects.",
+    "mod": "Utilidade: Protective Pads - Impede efeitos colaterais baseados em contato."
   },
   "battletower.guide.section.team_modes_and_rewards.title": {
-    "en": "Team Modes And Rewards"
+    "en": "Team Modes And Rewards",
+    "mod": "Modos de Equipe e Recompensas"
   },
   "battletower.guide.section.team_modes_and_rewards.line1": {
-    "en": "Random mode builds a team by sampling from the floor's available Pokemon pool, which is useful when you want variety or to play around the tower's normal repeat protection."
+    "en": "Random mode builds a team by sampling from the floor's available Pokemon pool, which is useful when you want variety or to play around the tower's normal repeat protection.",
+    "mod": "O modo aleatorio monta uma equipe a partir do pool de Pokémon disponiveis naquele andar, o que e util quando voce quer variedade ou quer jogar em volta da protecao normal contra repeticao da torre."
   },
   "battletower.guide.section.team_modes_and_rewards.line2": {
-    "en": "From floor 30 onward, random teams try to include a restricted Pokemon when possible, so prepare answers for stronger late-floor power spikes."
+    "en": "From floor 30 onward, random teams try to include a restricted Pokemon when possible, so prepare answers for stronger late-floor power spikes.",
+    "mod": "A partir do andar 30, equipes aleatorias tentam incluir um Pokémon restrito quando possivel, entao prepare respostas para picos de poder mais fortes nos andares finais."
   },
   "battletower.guide.section.team_modes_and_rewards.line3": {
-    "en": "Allowing legendaries can make runs easier, but it also reduces BP rewards and marks leaderboard entries, so use it when progression matters more than ranking."
+    "en": "Allowing legendaries can make runs easier, but it also reduces BP rewards and marks leaderboard entries, so use it when progression matters more than ranking.",
+    "mod": "Permitir lendarios pode facilitar as corridas, mas tambem reduz as recompensas de BP e marca as entradas no ranking, entao use isso quando o progresso importar mais do que a colocacao."
   }
 }

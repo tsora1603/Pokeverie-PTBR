@@ -1,0 +1,853 @@
+{
+  "menu.title.beyonddimensions.dimensionnetmenu": {
+    "en": "Network",
+    "mod": "Rede Dimensional"
+  },
+  "menu.title.beyonddimensions.net_control_menu": {
+    "en": "Network Controller",
+    "mod": "Controlador de Permissões"
+  },
+  "menu.title.beyonddimensions.net_interface_menu": {
+    "en": "Network Interface",
+    "mod": "Interface de Rede"
+  },
+  "menu.title.beyonddimensions.net_energy_menu": {
+    "en": "Energy Network",
+    "mod": "Rede de Energia"
+  },
+  "menu.title.beyonddimensions.pump_menu": {
+    "en": "Network Pump",
+    "mod": "Bomba Dimensional"
+  },
+  "menu.title.beyonddimensions.hopper_menu": {
+    "en": "Network Hopper",
+    "mod": "Funil Dimensional"
+  },
+  "menu.title.beyonddimensions.furnace_menu": {
+    "en": "Network Furnace",
+    "mod": "Fornalha Dimensional"
+  },
+  "menu.title.beyonddimensions.blast_furnace_menu": {
+    "en": "Network Blast Furnace",
+    "mod": "Alto-forno Dimensional"
+  },
+  "menu.title.beyonddimensions.smoker_menu": {
+    "en": "Network Smoker",
+    "mod": "Defumador Dimensional"
+  },
+  "menu.title.beyonddimensions.magnet_menu": {
+    "en": "Network Magnet",
+    "mod": "Ímã Dimensional"
+  },
+  "menu.title.beyonddimensions.feeder_menu": {
+    "en": "Network Feeder",
+    "mod": "Alimentador Dimensional"
+  },
+  "menu.title.beyonddimensions.restocker_menu": {
+    "en": "Network Restocker"
+  },
+  "menu.title.beyonddimensions.primary_net_switcher": {
+    "en": "Primary Network Switcher",
+    "mod": "Alternador de rede principal"
+  },
+  "beyonddimensions.scrollbar.usage.focused": {
+    "en": "Scrollbar is focused",
+    "mod": "Barra de rolagem focada"
+  },
+  "beyonddimensions.scrollbar.usage.hovered": {
+    "en": "Mouse is currently hovering over the scrollbar",
+    "mod": "Cursor sobre a barra"
+  },
+  "wintercogs.beyonddimensions.dimensionsguisearch": {
+    "en": "Search...",
+    "mod": "Pesquisar..."
+  },
+  "menu.button.beyonddimensions.setowner": {
+    "en": "Transfer Ownership",
+    "mod": "Transferir dono"
+  },
+  "menu.button.beyonddimensions.setmanager": {
+    "en": "Set as Manager",
+    "mod": "Tornar administrador"
+  },
+  "menu.button.beyonddimensions.removemanager": {
+    "en": "Remove Manager Permissions",
+    "mod": "Remover admin"
+  },
+  "menu.button.beyonddimensions.removemember": {
+    "en": "Remove Member",
+    "mod": "Remover membro"
+  },
+  "menu.text.beyonddimensions.permission.level.zero": {
+    "en": "Permission Level: None",
+    "mod": "Nível de permissão: Nenhum"
+  },
+  "menu.text.beyonddimensions.name.player": {
+    "en": "Name: %s",
+    "mod": "Nome: %s"
+  },
+  "menu.text.beyonddimensions.permission.level.prefix": {
+    "en": "Permission Level: %s",
+    "mod": "Nível de permissão: %s"
+  },
+  "menu.label.beyonddimensions.filter_slots": {
+    "en": "Filter Slots",
+    "mod": "Slots de Filtro"
+  },
+  "menu.label.beyonddimensions.restock_slots": {
+    "en": "Restock Slots"
+  },
+  "menu.label.beyonddimensions.tag_and_stored_slots": {
+    "en": "Tag & Storage Slots",
+    "mod": "Tags e Slots de Armazenamento"
+  },
+  "menu.label.beyonddimensions.input_filter_slots": {
+    "en": "Input",
+    "mod": "Entrada"
+  },
+  "menu.label.beyonddimensions.fuel_filter_slots": {
+    "en": "Fuel",
+    "mod": "Combustível"
+  },
+  "tooltip.beyonddimensions.network_open_key": {
+    "en": "Press [%s] to open dimension network"
+  },
+  "tooltip.button.beyonddimensions.sort_asc": {
+    "en": "Current: Ascending Order",
+    "mod": "Atual: Ordem crescente"
+  },
+  "tooltip.button.beyonddimensions.sort_desc": {
+    "en": "Current: Descending Order",
+    "mod": "Atual: Ordem decrescente"
+  },
+  "tooltip.button.beyonddimensions.search_disable": {
+    "en": "Clear search when disabled",
+    "mod": "Limpar busca ao desativar"
+  },
+  "tooltip.button.beyonddimensions.search_enable": {
+    "en": "Always keep search content",
+    "mod": "Manter conteúdo da busca"
+  },
+  "tooltip.button.beyonddimensions.sort_creative_tab": {
+    "en": "Sorting Strategy: By Creative Tab Order",
+    "mod": "Estratégia de Ordenação: Por Ordem das Abas do Criativo"
+  },
+  "tooltip.button.beyonddimensions.sort_max_stack": {
+    "en": "Sorting Strategy: By Max Stack Size",
+    "mod": "Estratégia de Ordenação: Por Tamanho Máximo de Pilha"
+  },
+  "tooltip.button.beyonddimensions.sort_quantity": {
+    "en": "Sorting Strategy: By Quantity",
+    "mod": "Estratégia de Ordenação: Por Quantidade"
+  },
+  "tooltip.button.beyonddimensions.sort_name": {
+    "en": "Sorting Strategy: By Name",
+    "mod": "Estratégia de Ordenação: Por Nome"
+  },
+  "tooltip.button.beyonddimensions.sort_modid": {
+    "en": "Sorting Strategy: By Mod ID",
+    "mod": "Estratégia de Ordenação: Por ID de Mod"
+  },
+  "tooltip.button.beyonddimensions.sort_inserted_time": {
+    "en": "Sorting Strategy: By Category Insertion Time",
+    "mod": "Estratégia de Ordenação: Por Tempo de Inserção da Categoria"
+  },
+  "tooltip.button.beyonddimensions.sort_modified_time": {
+    "en": "Sorting Strategy: By Quantity Modification Time",
+    "mod": "Estratégia de Ordenação: Por Tempo de Modificação de Quantidade"
+  },
+  "tooltip.button.beyonddimensions.sort_creative_tab_second": {
+    "en": "Second Sorting Strategy: By Creative Tab Order",
+    "mod": "Segunda Estratégia de Ordenação: Por Ordem das Abas do Criativo"
+  },
+  "tooltip.button.beyonddimensions.sort_max_stack_second": {
+    "en": "Second Sorting Strategy: By Max Stack Size",
+    "mod": "Segunda Estratégia de Ordenação: Por Tamanho Máximo de Pilha"
+  },
+  "tooltip.button.beyonddimensions.sort_quantity_second": {
+    "en": "Second Sorting Strategy: By Quantity",
+    "mod": "Segunda Estratégia de Ordenação: Por Quantidade"
+  },
+  "tooltip.button.beyonddimensions.sort_name_second": {
+    "en": "Second Sorting Strategy: By Name",
+    "mod": "Segunda Estratégia de Ordenação: Por Nome"
+  },
+  "tooltip.button.beyonddimensions.sort_modid_second": {
+    "en": "Second Sorting Strategy: By Mod ID",
+    "mod": "Segunda Estratégia de Ordenação: Por ID de Mod"
+  },
+  "tooltip.button.beyonddimensions.sort_inserted_time_second": {
+    "en": "Second Sorting Strategy: By Category Insertion Time",
+    "mod": "Segunda Estratégia de Ordenação: Por Tempo de Inserção da Categoria"
+  },
+  "tooltip.button.beyonddimensions.sort_modified_time_second": {
+    "en": "Second Sorting Strategy: By Quantity Modification Time",
+    "mod": "Segunda Estratégia de Ordenação: Por Tempo de Modificação de Quantidade"
+  },
+  "tooltip.button.beyonddimensions.first_storage": {
+    "en": "Current: Transfer leftovers to storage first",
+    "mod": "Atual: Priorizar armazenamento"
+  },
+  "tooltip.button.beyonddimensions.first_inv": {
+    "en": "Current: Transfer leftovers to inventory first",
+    "mod": "Atual: Priorizar inventário"
+  },
+  "tooltip.button.beyonddimensions.transfer_to_inv": {
+    "en": "Transfer leftovers to inventory",
+    "mod": "Transferir restos para inventário"
+  },
+  "tooltip.button.beyonddimensions.transfer_to_storage": {
+    "en": "Transfer leftovers to storage",
+    "mod": "Transferir restos para armazenamento"
+  },
+  "tooltip.button.beyonddimensions.add_page": {
+    "en": "Increase displayed rows",
+    "mod": "Aumentar linhas exibidas"
+  },
+  "tooltip.button.beyonddimensions.remove_page": {
+    "en": "Decrease displayed rows",
+    "mod": "Reduzir linhas exibidas"
+  },
+  "tooltip.button.beyonddimensions.craft_toggle": {
+    "en": "Toggle crafting slot visibility",
+    "mod": "Alternar slot de crafting"
+  },
+  "tooltip.button.beyonddimensions.popmode_off": {
+    "en": "Current: Popup mode disabled",
+    "mod": "Atual: Modo popup desativado"
+  },
+  "tooltip.button.beyonddimensions.popmode_on": {
+    "en": "Current: Popup mode enabled",
+    "mod": "Atual: Modo popup ativado"
+  },
+  "tooltip.button.beyonddimensions.popmode_mounted_unavailable": {
+    "en": "Popup mode is unavailable on moving contraptions",
+    "mod": "O modo popup nao esta disponivel em engenhocas em movimento"
+  },
+  "tooltip.button.beyonddimensions.filter_mode_ignore": {
+    "en": "Current: Ignore Filter",
+    "mod": "Atual: Ignorar filtro"
+  },
+  "tooltip.button.beyonddimensions.filter_mode_white": {
+    "en": "Current: Whitelist Mode",
+    "mod": "Atual: Modo lista branca"
+  },
+  "tooltip.button.beyonddimensions.filter_mode_black": {
+    "en": "Current: Blacklist Mode",
+    "mod": "Atual: Modo lista negra"
+  },
+  "tooltip.button.beyonddimensions.control_mode_ignore": {
+    "en": "Current: Always Active",
+    "mod": "Atual: Sempre ativo"
+  },
+  "tooltip.button.beyonddimensions.control_mode_powered": {
+    "en": "Current: Active with Redstone",
+    "mod": "Atual: Ativo com redstone"
+  },
+  "tooltip.button.beyonddimensions.control_mode_unpowered": {
+    "en": "Current: Inactive with Redstone",
+    "mod": "Atual: Inativo com redstone"
+  },
+  "tooltip.button.beyonddimensions.control_mode_not_working": {
+    "en": "Current: Disabled",
+    "mod": "Atual: Desativado"
+  },
+  "tooltip.button.beyonddimensions.fuzzy_mode_disable": {
+    "en": "Current: Fuzzy Mode Disabled",
+    "mod": "Atual: Modo Fuzzy Desativado"
+  },
+  "tooltip.button.beyonddimensions.fuzzy_mode_enable": {
+    "en": "Current: Fuzzy Mode Enabled",
+    "mod": "Atual: Modo Fuzzy ativado"
+  },
+  "tooltip.button.beyonddimensions.hopper_item_mode_deny": {
+    "en": "Current: Deny Item Collection",
+    "mod": "Atual: Não coletar itens"
+  },
+  "tooltip.button.beyonddimensions.hopper_item_mode_allow": {
+    "en": "Current: Allow Item Collection",
+    "mod": "Atual: Coletar itens"
+  },
+  "tooltip.button.beyonddimensions.hopper_xp_mode_deny": {
+    "en": "Current: Deny XP Collection",
+    "mod": "Atual: Não coletar XP"
+  },
+  "tooltip.button.beyonddimensions.hopper_xp_mode_allow": {
+    "en": "Current: Allow XP Collection",
+    "mod": "Atual: Coletar XP"
+  },
+  "tooltip.button.beyonddimensions.hopper_nbt_mode_deny": {
+    "en": "Current: No NBT Items",
+    "mod": "Atual: Rejeitar itens com NBT"
+  },
+  "tooltip.button.beyonddimensions.hopper_nbt_mode_allow": {
+    "en": "Current: Accept NBT Items",
+    "mod": "Atual: Aceitar itens com NBT"
+  },
+  "tooltip.button.beyonddimensions.hopper_fluid_mode_deny": {
+    "en": "Current: No Fluids",
+    "mod": "Atual: Rejeitar fluidos"
+  },
+  "tooltip.button.beyonddimensions.hopper_fluid_mode_allow": {
+    "en": "Current: Accept Fluids",
+    "mod": "Atual: Aceitar fluidos"
+  },
+  "tooltip.button.beyonddimensions.hopper_range_mode_lowest": {
+    "en": "Current: Range 2 blocks, 5 ticks",
+    "mod": "Atual: Raio 2 blocos, 5 ticks"
+  },
+  "tooltip.button.beyonddimensions.hopper_range_mode_low": {
+    "en": "Current: Range 3 blocks, 10 ticks",
+    "mod": "Atual: Raio 3 blocos, 10 ticks"
+  },
+  "tooltip.button.beyonddimensions.hopper_range_mode_mid": {
+    "en": "Current: Range 5 blocks, 20 ticks",
+    "mod": "Atual: Raio 5 blocos, 20 ticks"
+  },
+  "tooltip.button.beyonddimensions.hopper_range_mode_high": {
+    "en": "Current: Range 7 blocks, 60 ticks",
+    "mod": "Atual: Raio 7 blocos, 60 ticks"
+  },
+  "tooltip.button.beyonddimensions.hopper_range_mode_highest": {
+    "en": "Current: Range 10 blocks, 100 ticks",
+    "mod": "Atual: Raio 10 blocos, 100 ticks"
+  },
+  "tooltip.button.beyonddimensions.hopper_range_mode_chunk": {
+    "en": "Current: Whole Chunk, 1200 ticks",
+    "mod": "Atual: Chunk inteiro, 1200 ticks"
+  },
+  "tooltip.button.beyonddimensions.magnet_range_mode_lowest": {
+    "en": "Current: Range 2 blocks, every tick",
+    "mod": "Atual: Raio 2 blocos, todo tick"
+  },
+  "tooltip.button.beyonddimensions.magnet_range_mode_low": {
+    "en": "Current: Range 3 blocks, every tick",
+    "mod": "Atual: Raio 3 blocos, todo tick"
+  },
+  "tooltip.button.beyonddimensions.magnet_range_mode_mid": {
+    "en": "Current: Range 5 blocks, 2 ticks\nWith Fluid Mode: 10 ticks",
+    "mod": "Atual: Raio 5 blocos, 2 ticks\nModo fluido: 10 ticks"
+  },
+  "tooltip.button.beyonddimensions.magnet_range_mode_high": {
+    "en": "Current: Range 7 blocks, 5 ticks\nWith Fluid Mode: 20 ticks",
+    "mod": "Atual: Raio 7 blocos, 5 ticks\nModo fluido: 20 ticks"
+  },
+  "tooltip.button.beyonddimensions.magnet_range_mode_highest": {
+    "en": "Current: Range 10 blocks, 10 ticks\nWith Fluid Mode: 50 ticks",
+    "mod": "Atual: Raio 10 blocos, 10 ticks\nModo fluido: 50 ticks"
+  },
+  "tooltip.button.beyonddimensions.magnet_range_mode_chunk": {
+    "en": "Current: Whole Chunk, 1200 ticks",
+    "mod": "Atual: Chunk inteiro, 1200 ticks"
+  },
+  "tooltip.button.beyonddimensions.receive_mode_stop": {
+    "en": "Current: Stop Receiving",
+    "mod": "Atual: Parar recebimento"
+  },
+  "tooltip.button.beyonddimensions.receive_mode_open": {
+    "en": "Current: Import to Network",
+    "mod": "Atual: Importar para rede dimensional"
+  },
+  "tooltip.button.beyonddimensions.feeder_mode_hunger_to_eat": {
+    "en": "Current: Feed below 10%",
+    "mod": "Atual: Alimentar abaixo de 10%"
+  },
+  "tooltip.button.beyonddimensions.feeder_mode_normal": {
+    "en": "Current: Feed below 50%",
+    "mod": "Atual: Alimentar abaixo de 50%"
+  },
+  "tooltip.button.beyonddimensions.feeder_mode_saturation_keep": {
+    "en": "Current: Maintain >0 saturation",
+    "mod": "Atual: Manter saturação >0"
+  },
+  "tooltip.button.beyonddimensions.feeder_mode_crazy": {
+    "en": "Current: Always Full Saturation",
+    "mod": "Atual: Saciedade sempre completa"
+  },
+  "tooltip.button.beyonddimensions.sort_mode_open": {
+    "en": "Current: Auto-sort enabled",
+    "mod": "Atual: Ordenação automática ativada"
+  },
+  "tooltip.button.beyonddimensions.sort_mode_stop": {
+    "en": "Current: Auto-sort disabled",
+    "mod": "Atual: Ordenação automática desativada"
+  },
+  "tooltip.item.unstable_space_time.long_data": {
+    "en": "Spacetime is stabilizing, requires %s more stabilization cycles. Please keep it on your person.",
+    "mod": "O espaço-tempo está estabilizando, faltam %s ciclos. Mantenha-o sempre com você."
+  },
+  "tooltip.beyonddimensions.item.xp_exchange": {
+    "en": "When held: Right-click to open settings\nIn storage GUIs: Right-click to store XP, Middle-click to retrieve XP",
+    "mod": "Segurando: Botão direito abre as configurações\nEm GUIs de armazenamento: Botão direito para guardar XP, Botão do meio para recuperar XP"
+  },
+  "tooltip.editbox.beyonddimensions.search": {
+    "en": "Type text to search by name\nType '@' to filter mod IDs\nType '$' to filter tooltip contents\nType '#' to filter tags\nType '*' to filter item IDs\nUse spaces to separate multiple filters; wrap in quotes to search spaces\nUse '|' for OR matches and '-' to exclude matches\nPress Shift+Z to toggle JEI/EMI search box linking",
+    "mod": "Digite texto para pesquisar por nome\nDigite '@' para filtrar IDs de mods\nDigite '$' para filtrar conteúdo de tooltips\nDigite '#' para filtrar tags\nDigite '*' para filtrar IDs de itens\nSepare vários filtros com espaços; use aspas para pesquisar caracteres de espaço\nUse '|' para correspondência OU e '-' para excluir correspondências\nPressione Shift+Z para alternar a vinculação da caixa de pesquisa JEI/EMI"
+  },
+  "tooltip.editbox.beyonddimensions.xp_exchange_target_level": {
+    "en": "Enter the XP level to keep or use for manual exchange\nValues above the limit are clamped automatically",
+    "mod": "Digite o nível de XP para manter ou usar na troca manual\nValores acima do limite são reduzidos automaticamente"
+  },
+  "tooltip.button.beyonddimensions.xp_exchange.keep_mode_working": {
+    "en": "Current: Working (actively keeps target level)",
+    "mod": "Atual: Trabalhando (mantém o nível alvo ativamente)"
+  },
+  "tooltip.button.beyonddimensions.xp_exchange.keep_mode_not_working": {
+    "en": "Current: Not Working (manual exchange only)",
+    "mod": "Atual: Não trabalhando (apenas troca manual)"
+  },
+  "tooltip.editbox.beyonddimensions.primary_net_switcher.search": {
+    "en": "Search by network ID or permission level",
+    "mod": "Pesquisar por ID da rede ou nível de permissão"
+  },
+  "tooltip.button.beyonddimensions.primary_net_switcher.clear": {
+    "en": "Keep memberships, but stop using any primary network",
+    "mod": "Manter as participações, mas parar de usar uma rede principal"
+  },
+  "tooltip.button.beyonddimensions.open_primary_net_switcher": {
+    "en": "Switch to the primary network switcher",
+    "mod": "Alternar para o seletor de rede principal"
+  },
+  "tooltip.button.beyonddimensions.open_dimensions_net_menu": {
+    "en": "Switch to the network storage menu",
+    "mod": "Alternar para o menu de armazenamento da rede"
+  },
+  "tooltip.button.beyonddimensions.primary_net_switcher.recent": {
+    "en": "Quick switch to network #%s",
+    "mod": "Trocar rapidamente para a rede #%s"
+  },
+  "tooltip.button.beyonddimensions.primary_net_switcher.option": {
+    "en": "Network #%s\nPermission: %s",
+    "mod": "Rede #%s\nPermissão: %s"
+  },
+  "tooltip.jade.beyonddimensions.net.bound": {
+    "en": "Network: %1$s (#%2$s) (%3$s)",
+    "mod": "Rede: %1$s (#%2$s) (%3$s)"
+  },
+  "tooltip.jade.beyonddimensions.net.unbound": {
+    "en": "Network: Unbound",
+    "mod": "Rede: desvinculada"
+  },
+  "tooltip.jade.beyonddimensions.net.permission.none": {
+    "en": "None",
+    "mod": "Nenhuma"
+  },
+  "istack.beyonddimensions.storage_num.item": {
+    "en": "Stored: %s Items",
+    "mod": "Armazenado: %s itens"
+  },
+  "istack.beyonddimensions.storage_num.fluid": {
+    "en": "Stored: %s mB",
+    "mod": "Armazenado: %s mB"
+  },
+  "istack.beyonddimensions.storage_num.long_type": {
+    "en": "Stored: %s",
+    "mod": "Armazenado: %s"
+  },
+  "key.categories.beyonddimensions": {
+    "en": "Beyond Dimensions",
+    "mod": "Além das Dimensões"
+  },
+  "key.beyonddimensions.open_gui": {
+    "en": "Open Dimensional Network UI",
+    "mod": "Abrir rede"
+  },
+  "key.beyonddimensions.open_terminal_quick_key": {
+    "en": "Quickly open the terminal in the inventory",
+    "mod": "Abrir rapidamente o terminal no inventário"
+  },
+  "key.beyonddimensions.main_hand_item_transfer_key": {
+    "en": "Quick Transfer Item from Main Hand",
+    "mod": "Transferência rápida de item na mão principal"
+  },
+  "key.beyonddimensions.toggle_magnet_key": {
+    "en": "Toggle Magnet",
+    "mod": "Alternar ímã"
+  },
+  "key.beyonddimensions.toggle_magnet_item_key": {
+    "en": "Toggle Item Magnet",
+    "mod": "Alternar ímã (modo item)"
+  },
+  "key.beyonddimensions.toggle_magnet_fluid_key": {
+    "en": "Toggle Fluid Magnet",
+    "mod": "Alternar ímã (modo fluido)"
+  },
+  "key.beyonddimensions.open_magnet_gui_key": {
+    "en": "Open Magnet GUI",
+    "mod": "Abrir GUI do ímã"
+  },
+  "key.beyonddimensions.open_primary_net_switcher_key": {
+    "en": "Open Primary Network Switcher",
+    "mod": "Abrir alternador de rede principal"
+  },
+  "key.beyonddimensions.cycle_primary_net_key": {
+    "en": "Cycle Primary Network",
+    "mod": "Alternar rede principal"
+  },
+  "item.beyonddimensions.net_creater": {
+    "en": "Dimensional Network Generator",
+    "mod": "Gerador Dimensional"
+  },
+  "item.beyonddimensions.net_member_inviter": {
+    "en": "Member Connector",
+    "mod": "Conector de Membros"
+  },
+  "item.beyonddimensions.net_manager_inviter": {
+    "en": "Manager Connector",
+    "mod": "Conector de Admins"
+  },
+  "item.beyonddimensions.unstable_space_time_fragment": {
+    "en": "Unstable Space-Time Fragment",
+    "mod": "Fragmento Espaço-Temporal Instável"
+  },
+  "item.beyonddimensions.stable_space_time_fragment": {
+    "en": "Stable Space-Time Fragment",
+    "mod": "Fragmento Espaço-Temporal Estável"
+  },
+  "item.beyonddimensions.space_time_stable_frame": {
+    "en": "Stable Space-Time Frame",
+    "mod": "Estrutura Estabilizadora"
+  },
+  "item.beyonddimensions.shattered_space_time_crystallization": {
+    "en": "Shattered Space-Time Crystallization",
+    "mod": "Cristal Espaço-Temporal Quebrado"
+  },
+  "item.beyonddimensions.space_time_bar": {
+    "en": "Space-Time Ingot",
+    "mod": "Barra Espaço-Temporal"
+  },
+  "item.beyonddimensions.test_item_generate": {
+    "en": "Test-itemGenerator",
+    "mod": "Gerador de Itens (Teste)"
+  },
+  "item.beyonddimensions.net_terminal_item": {
+    "en": "Portable Network Terminal",
+    "mod": "Terminal de Rede Portátil"
+  },
+  "item.beyonddimensions.net_ae_storage_cell": {
+    "en": "Dimensional ME Storage Cell",
+    "mod": "Célula de armazenamento ME dimensional"
+  },
+  "item.beyonddimensions.net_gifter": {
+    "en": "Network Gifter",
+    "mod": "Item de presente de rede"
+  },
+  "item.beyonddimensions.net_destroyer": {
+    "en": "Network Destructor Charm",
+    "mod": "Amuleto Destruidor de Rede"
+  },
+  "item.beyonddimensions.matter_compress_ball": {
+    "en": "Compressed Matter Orb",
+    "mod": "Esfera de Matéria Comprimida"
+  },
+  "item.beyonddimensions.net_magnet_item": {
+    "en": "Net Magnet",
+    "mod": "Ímã de Rede"
+  },
+  "item.beyonddimensions.net_feeder_item": {
+    "en": "Net Feeder",
+    "mod": "Alimentador de Rede"
+  },
+  "item.beyonddimensions.net_restocker_item": {
+    "en": "Net Restocker"
+  },
+  "item.beyonddimensions.xp_fluid_bucket": {
+    "en": "Bucket of Liquid XP",
+    "mod": "Balde de XP líquido"
+  },
+  "item.beyonddimensions.xp_exchange_item": {
+    "en": "XP Rod",
+    "mod": "Varinha de XP"
+  },
+  "item.beyonddimensions.warden_soul_tag_item": {
+    "en": "Warden Soul Tagger",
+    "mod": "Marcador de Almas"
+  },
+  "menu.title.beyonddimensions.xp_exchange_menu": {
+    "en": "XP Rod Settings",
+    "mod": "Configurações da Varinha de XP"
+  },
+  "menu.label.beyonddimensions.xp_exchange.target_level": {
+    "en": "Target Level",
+    "mod": "Nível Alvo"
+  },
+  "menu.label.beyonddimensions.xp_exchange.max_level": {
+    "en": "Max: %s",
+    "mod": "Máx: %s"
+  },
+  "menu.label.beyonddimensions.primary_net_switcher.search": {
+    "en": "Search networks...",
+    "mod": "Pesquisar redes..."
+  },
+  "menu.label.beyonddimensions.primary_net_switcher.recent": {
+    "en": "Recent",
+    "mod": "Recentes"
+  },
+  "menu.label.beyonddimensions.primary_net_switcher.all_networks": {
+    "en": "Available Networks",
+    "mod": "Redes disponíveis"
+  },
+  "menu.label.beyonddimensions.primary_net_switcher.rename": {
+    "en": "Rename Network",
+    "mod": "Renomear rede"
+  },
+  "menu.button.beyonddimensions.primary_net_switcher.clear": {
+    "en": "Use No Primary Network",
+    "mod": "Não usar rede principal"
+  },
+  "menu.text.beyonddimensions.primary_net_switcher.current": {
+    "en": "Current Primary: %s",
+    "mod": "Rede principal atual: %s"
+  },
+  "menu.text.beyonddimensions.primary_net_switcher.none": {
+    "en": "None",
+    "mod": "Nenhuma"
+  },
+  "menu.text.beyonddimensions.primary_net_switcher.current_suffix": {
+    "en": " [Current]",
+    "mod": " [Atual]"
+  },
+  "menu.text.beyonddimensions.net.default_name": {
+    "en": "Net #%s",
+    "mod": "Rede #%s"
+  },
+  "menu.text.beyonddimensions.primary_net_switcher.hint": {
+    "en": "Up/Down to select, Enter to switch, right-click search to clear",
+    "mod": "Cima/Baixo para selecionar, Enter para trocar, clique direito limpa a busca"
+  },
+  "menu.text.beyonddimensions.primary_net_switcher.permission.member": {
+    "en": "Member",
+    "mod": "Membro"
+  },
+  "menu.text.beyonddimensions.primary_net_switcher.permission.manager": {
+    "en": "Manager",
+    "mod": "Gerente"
+  },
+  "menu.text.beyonddimensions.primary_net_switcher.permission.owner": {
+    "en": "Owner",
+    "mod": "Dono"
+  },
+  "block.beyonddimensions.net_control": {
+    "en": "Network Controller",
+    "mod": "Controlador de Rede"
+  },
+  "block.beyonddimensions.net_interface": {
+    "en": "Network Interface",
+    "mod": "Interface de Rede"
+  },
+  "block.beyonddimensions.net_pathway": {
+    "en": "Dimensional Network Pathway",
+    "mod": "Caminho Dimensional"
+  },
+  "block.beyonddimensions.net_energy_pathway": {
+    "en": "Dimensional Network Energy Pathway",
+    "mod": "Canal de Energia"
+  },
+  "block.beyonddimensions.net_terminal_block": {
+    "en": "Network Terminal",
+    "mod": "Terminal de Rede"
+  },
+  "block.beyonddimensions.net_pump_block": {
+    "en": "Net Pump",
+    "mod": "Bomba de Rede"
+  },
+  "block.beyonddimensions.net_hopper_block": {
+    "en": "Net Hopper",
+    "mod": "Funil de Rede"
+  },
+  "block.beyonddimensions.net_furnace_block": {
+    "en": "Net Furnace",
+    "mod": "Fornalha de Rede"
+  },
+  "block.beyonddimensions.net_blast_furnace_block": {
+    "en": "Net Blast Furnace",
+    "mod": "Alto-forno de Rede"
+  },
+  "block.beyonddimensions.net_smoker_block": {
+    "en": "Net Smoker",
+    "mod": "Defumador de Rede"
+  },
+  "block.beyonddimensions.dimensional_connect_block": {
+    "en": "Dimensional Connect Block",
+    "mod": "bloco de conexão dimensional"
+  },
+  "block.beyonddimensions.rs_net_pathway": {
+    "en": "Dimensional Network RS Pathway",
+    "mod": "Caminho de Rede Dimensional RS"
+  },
+  "block.beyonddimensions.xp_fluid": {
+    "en": "Liquid XP",
+    "mod": "XP líquido"
+  },
+  "block.beyonddimensions.ars_source_pathway": {
+    "en": "Interdimensional Source Pathway",
+    "mod": "Caminho da Fonte Interdimensional"
+  },
+  "block.beyonddimensions.mana_pool_pathway": {
+    "en": "Dimensional Mana Pool",
+    "mod": "Poço de Mana Dimensional"
+  },
+  "block.beyonddimensions.schematicannon_pathway": {
+    "en": "Schematic Interface",
+    "mod": "Interface de esquema"
+  },
+  "fluid_type.beyonddimensions.xp_fluid": {
+    "en": "Liquid XP",
+    "mod": "XP líquido"
+  },
+  "creativetab.beyonddimensions.items": {
+    "en": "Beyond Dimensions - Items",
+    "mod": "Além das Dimensões - Itens"
+  },
+  "creativetab.beyonddimensions.blocks": {
+    "en": "Beyond Dimensions - Blocks",
+    "mod": "Além das Dimensões - Blocos"
+  },
+  "beyonddimensions.message.insufficient_materials": {
+    "en": "Lack of sufficient materials",
+    "mod": "Materiais insuficientes"
+  },
+  "msg.beyonddimensions.network_created": {
+    "en": "You ripped a rift through the cosmos...",
+    "mod": "Você abriu uma fenda no cosmos...\nDica: Por padrão pressione [O] para abrir a rede dimensional."
+  },
+  "msg.beyonddimensions.item_net_bound": {
+    "en": "Item bound to network #%d",
+    "mod": "Item vinculado à rede nº%d"
+  },
+  "msg.beyonddimensions.item_net_unbound": {
+    "en": "Item unbound from network #%d",
+    "mod": "Item desvinculado da rede nº%d"
+  },
+  "msg.beyonddimensions.block_net_bound": {
+    "en": "Block bound to network #%d",
+    "mod": "Bloco vinculado à rede nº%d"
+  },
+  "msg.beyonddimensions.block_net_unbound": {
+    "en": "Block unbound from network #%d",
+    "mod": "Bloco desvinculado da rede nº%d"
+  },
+  "msg.beyonddimensions.item_need_bound": {
+    "en": "Item must be bound before use",
+    "mod": "O item precisa ser vinculado antes de ser usado"
+  },
+  "msg.beyonddimensions.error_item_net": {
+    "en": "Das mit diesem Gegenstand verbundene Netzwerk ist nicht verfügbar",
+    "mod": "A rede vinculada a este item não está disponível"
+  },
+  "msg.beyonddimensions.cant_merge_net": {
+    "en": "Das Zielnetzwerk kann nicht zusammengeführt werden. Sie müssen der Netzwerkbesitzer sein, um andere Netzwerke zusammenzuführen",
+    "mod": "Não é possível mesclar a rede alvo. Você deve ser o proprietário da rede para mesclar outras redes"
+  },
+  "msg.beyonddimensions.no_right_to_bound_item": {
+    "en": "Sie sind nicht berechtigt, die Netzwerkbindung dieses Gegenstands zu ändern",
+    "mod": "Você não tem permissão para alterar o vínculo de rede deste item"
+  },
+  "msg.beyonddimensions.no_right_to_bound_block": {
+    "en": "Sie sind nicht berechtigt, die Netzwerkbindung dieses Blocks zu ändern",
+    "mod": "Você não tem permissão para alterar o vínculo de rede deste bloco"
+  },
+  "msg.beyonddimensions.cant_delete_net": {
+    "en": "Cannot delete network – You must be the owner",
+    "mod": "Não é possível deletar a rede – Apenas o dono pode fazer isso"
+  },
+  "msg.beyonddimensions.item_net_destroyed": {
+    "en": "You destroyed the network you were in",
+    "mod": "Você destruiu a rede em que estava"
+  },
+  "msg.beyonddimensions.net_gift_done": {
+    "en": "Merged Network #%s",
+    "mod": "Rede %s fundida com sucesso"
+  },
+  "msg.beyonddimensions.xp_mode.switch.slow": {
+    "en": "XP transfer amount switched to: 1 level",
+    "mod": "Quantidade de transferência XP alterada para: 1 nível"
+  },
+  "msg.beyonddimensions.xp_mode.switch.mid": {
+    "en": "XP transfer amount switched to: 10 levels",
+    "mod": "Quantidade de transferência XP alterada para: 10 níveis"
+  },
+  "msg.beyonddimensions.xp_mode.switch.high": {
+    "en": "XP transfer amount switched to: 30 levels",
+    "mod": "Quantidade de transferência XP alterada para: 30 níveis"
+  },
+  "msg.beyonddimensions.xp_mode.switch.highest": {
+    "en": "XP transfer amount switched to: 100 levels",
+    "mod": "Quantidade de transferência XP alterada para: 100 níveis"
+  },
+  "msg.beyonddimensions.xp_mode.switch.over_highest": {
+    "en": "XP transfer amount switched to: 150 levels",
+    "mod": "Quantidade de transferência XP alterada para: 150 níveis"
+  },
+  "types.beyonddimensions.energytype.name": {
+    "en": "FE"
+  },
+  "types.beyonddimensions.warden_soul_type.name": {
+    "en": "Warden Souls",
+    "mod": "Almas do Guardião"
+  },
+  "types.beyonddimensions.source_type.name": {
+    "en": "Source",
+    "mod": "Fonte"
+  },
+  "types.beyonddimensions.mana_type.name": {
+    "en": "Plant Mana",
+    "mod": "Mana Vegetal"
+  },
+  "msg.beyonddimensions.magnet.close": {
+    "en": "Magnet disabled",
+    "mod": "Ímã desativado"
+  },
+  "msg.beyonddimensions.magnet.open": {
+    "en": "Magnet enabled",
+    "mod": "Ímã ativado"
+  },
+  "msg.beyonddimensions.magnet.itemclose": {
+    "en": "Magnet item pickup disabled",
+    "mod": "Desativar ímã para itens"
+  },
+  "msg.beyonddimensions.magnet.itemopen": {
+    "en": "Magnet item pickup enabled",
+    "mod": "Ativar ímã para itens"
+  },
+  "msg.beyonddimensions.magnet.fluidclose": {
+    "en": "Magnet fluid pickup disabled",
+    "mod": "Desativar ímã para fluidos"
+  },
+  "msg.beyonddimensions.magnet.fluidopen": {
+    "en": "Magnet fluid pickup enabled",
+    "mod": "Ativar ímã para fluidos"
+  },
+  "msg.beyonddimensions.item.xp_exchange.open": {
+    "en": "Enable XP auto-exchange, maintaining the configured level",
+    "mod": "Ativar troca automática de XP, mantendo o nível configurado"
+  },
+  "msg.beyonddimensions.item.xp_exchange.close": {
+    "en": "Disable XP auto-exchange",
+    "mod": "Desativar troca automática de XP"
+  },
+  "msg.beyonddimensions.primary_net.switch.changed": {
+    "en": "Primary network switched to #%s",
+    "mod": "Rede principal alterada para #%s"
+  },
+  "msg.beyonddimensions.primary_net.switch.cleared": {
+    "en": "Primary network cleared",
+    "mod": "Rede principal limpa"
+  },
+  "msg.beyonddimensions.primary_net.switch.none_available": {
+    "en": "No available network to switch to",
+    "mod": "Nenhuma rede disponível para alternar"
+  },
+  "msg.beyonddimensions.primary_net.switch.invalid_target": {
+    "en": "That network is unavailable or you are no longer a member",
+    "mod": "Essa rede não está disponível ou você não faz mais parte dela"
+  },
+  "msg.beyonddimensions.primary_net.switch.no_other": {
+    "en": "No other primary network is available",
+    "mod": "Nenhuma outra rede principal disponível"
+  },
+  "msg.beyonddimensions.primary_net.switch.disabled_by_client_config": {
+    "en": "Multi-network switching is disabled in this client. To enable it, change the client configuration file.",
+    "mod": "A alternância entre várias redes está desativada neste cliente. Para ativá-la, altere o arquivo de configuração do cliente."
+  }
+}

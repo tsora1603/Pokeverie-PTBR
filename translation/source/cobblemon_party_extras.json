@@ -1,24 +1,31 @@
 {
   "screen.cobblemon_party_extras.team_analyzer.button": {
-    "en": "Analyze"
+    "en": "Analyze",
+    "mod": "Analisar"
   },
   "screen.cobblemon_party_extras.team_analyzer.title": {
-    "en": "Team Analyzer"
+    "en": "Team Analyzer",
+    "mod": "Analisador de Equipe"
   },
   "screen.cobblemon_party_extras.team_analyzer.close_hint": {
-    "en": "Press ESC or click outside to close"
+    "en": "Press ESC or click outside to close",
+    "mod": "Pressione ESC ou clique fora para fechar"
   },
   "screen.cobblemon_party_extras.team_analyzer.overview.title": {
-    "en": "Team Overview"
+    "en": "Team Overview",
+    "mod": "Resumo da Equipe"
   },
   "screen.cobblemon_party_extras.team_analyzer.overview.description": {
-    "en": "Analyzes your team's types and active moves to calculate coverage, weaknesses, and resistances."
+    "en": "Analyzes your team's types and active moves to calculate coverage, weaknesses, and resistances.",
+    "mod": "Analisa os tipos da sua equipe e movimentos ativos para calcular cobertura, fraquezas e resistências."
   },
   "screen.cobblemon_party_extras.team_analyzer.overview.pokemon_count": {
-    "en": "Pokemon: %s/6"
+    "en": "Pokemon: %s/6",
+    "mod": "Pokémon: %s/6"
   },
   "screen.cobblemon_party_extras.team_analyzer.overview.types": {
-    "en": "Types:"
+    "en": "Types:",
+    "mod": "Tipos:"
   },
   "screen.cobblemon_party_extras.team_analyzer.pokemon.title": {
     "en": "Pokemon Roles & Coverage"
@@ -54,97 +61,128 @@
     "en": "Balanced"
   },
   "screen.cobblemon_party_extras.team_analyzer.coverage.title": {
-    "en": "Offensive Coverage"
+    "en": "Offensive Coverage",
+    "mod": "Cobertura Ofensiva"
   },
   "screen.cobblemon_party_extras.team_analyzer.coverage.none": {
-    "en": "No super-effective coverage"
+    "en": "No super-effective coverage",
+    "mod": "Sem cobertura super efetiva"
   },
   "screen.cobblemon_party_extras.team_analyzer.coverage.hits_se": {
-    "en": "Hits SE:"
+    "en": "Hits SE:",
+    "mod": "Acerta SE:"
   },
   "screen.cobblemon_party_extras.team_analyzer.coverage.missing": {
-    "en": "No SE vs:"
+    "en": "No SE vs:",
+    "mod": "Sem SE contra:"
   },
   "screen.cobblemon_party_extras.team_analyzer.weaknesses.title": {
-    "en": "Team Weaknesses"
+    "en": "Team Weaknesses",
+    "mod": "Fraquezas da Equipe"
   },
   "screen.cobblemon_party_extras.team_analyzer.weaknesses.hover": {
-    "en": "(hover for details)"
+    "en": "(hover for details)",
+    "mod": "(passe o mouse para detalhes)"
   },
   "screen.cobblemon_party_extras.team_analyzer.weaknesses.none": {
-    "en": "No major shared weaknesses!"
+    "en": "No major shared weaknesses!",
+    "mod": "Sem fraquezas compartilhadas importantes!"
   },
   "screen.cobblemon_party_extras.team_analyzer.weaknesses.count": {
-    "en": "%s (%s weak)"
+    "en": "%s (%s weak)",
+    "mod": "%s (%s fracos)"
   },
   "screen.cobblemon_party_extras.team_analyzer.weaknesses.weak_label": {
-    "en": "weak"
+    "en": "weak",
+    "mod": "fraco"
   },
   "screen.cobblemon_party_extras.team_analyzer.weaknesses.tooltip.title": {
-    "en": "Weak to %s:"
+    "en": "Weak to %s:",
+    "mod": "Fraco contra %s:"
   },
   "screen.cobblemon_party_extras.team_analyzer.resistances.title": {
-    "en": "Team Resistances & Immunities"
+    "en": "Team Resistances & Immunities",
+    "mod": "Resistências e Imunidades da Equipe"
   },
   "screen.cobblemon_party_extras.team_analyzer.resistances.immune": {
-    "en": "✦ Immune:"
+    "en": "✦ Immune:",
+    "mod": "✦ Imune:"
   },
   "screen.cobblemon_party_extras.team_analyzer.resistances.resist": {
-    "en": "▸ Resists:"
+    "en": "▸ Resists:",
+    "mod": "▸ Resistente:"
   },
   "screen.cobblemon_party_extras.team_analyzer.resistances.none": {
-    "en": "No notable resistances"
+    "en": "No notable resistances",
+    "mod": "Sem resistências notáveis"
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.title": {
-    "en": "Suggestions"
+    "en": "Suggestions",
+    "mod": "Sugestões"
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.balanced": {
-    "en": "Your team looks well-balanced!"
+    "en": "Your team looks well-balanced!",
+    "mod": "Sua equipe parece bem equilibrada!"
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.critical_weakness": {
-    "en": "Critical: %s Pokemon weak to %s!"
+    "en": "Critical: %s Pokemon weak to %s!",
+    "mod": "Crítico: %s Pokémon fracos contra %s!"
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.add_resist_type": {
-    "en": "→ Add a %s type to resist %s attacks."
+    "en": "→ Add a %s type to resist %s attacks.",
+    "mod": "→ Adicione um tipo %s para resistir a ataques de %s."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.warning_weakness": {
-    "en": "Warning: %s Pokemon weak to %s."
+    "en": "Warning: %s Pokemon weak to %s.",
+    "mod": "Aviso: %s Pokémon fracos contra %s."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.add_move_type": {
-    "en": "→ Teach a %s move for better coverage."
+    "en": "→ Teach a %s move for better coverage.",
+    "mod": "→ Ensine um movimento de tipo %s para melhor cobertura."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.add_type_for_resist": {
-    "en": "→ Add a %s type Pokemon to resist %s."
+    "en": "→ Add a %s type Pokemon to resist %s.",
+    "mod": "→ Adicione um Pokémon tipo %s para resistir a %s."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.missing_coverage": {
-    "en": "Your team lacks coverage against many types."
+    "en": "Your team lacks coverage against many types.",
+    "mod": "Sua equipe não tem cobertura contra muitos tipos. Considere diversificar os tipos de movimentos."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.no_immunities": {
-    "en": "Team has no type immunities."
+    "en": "Team has no type immunities.",
+    "mod": "A equipe não tem imunidades de tipo."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.add_flying_ground": {
-    "en": "→ Add Flying (immune to Ground) or Ground (immune to Electric)."
+    "en": "→ Add Flying (immune to Ground) or Ground (immune to Electric).",
+    "mod": "→ Adicione Voador (imune a Terrestre) ou Terrestre (imune a Elétrico)."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.add_ghost_dark": {
-    "en": "→ Add Ghost (immune to Normal/Fighting) or Dark (immune to Psychic)."
+    "en": "→ Add Ghost (immune to Normal/Fighting) or Dark (immune to Psychic).",
+    "mod": "→ Adicione Fantasma (imune a Normal/Lutador) ou Sombrio (imune a Psíquico)."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.team_size": {
-    "en": "Team has only %s Pokemon."
+    "en": "Team has only %s Pokemon.",
+    "mod": "A equipe tem apenas %s Pokémon. Considere preencher os espaços restantes."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.low_diversity": {
-    "en": "Low type diversity on team."
+    "en": "Low type diversity on team.",
+    "mod": "Baixa diversidade de tipos na equipe."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.type_overlap": {
-    "en": "Many Pokemon share the same types."
+    "en": "Many Pokemon share the same types.",
+    "mod": "Muitos Pokémon compartilham os mesmos tipos."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.add_dual_type": {
-    "en": "→ Consider adding a %s/%s type to cover weaknesses."
+    "en": "→ Consider adding a %s/%s type to cover weaknesses.",
+    "mod": "→ Considere adicionar um tipo %s/%s para cobrir fraquezas."
   },
   "screen.cobblemon_party_extras.team_analyzer.suggestions.no_pokemon": {
-    "en": "No Pokemon in party!"
+    "en": "No Pokemon in party!",
+    "mod": "Nenhum Pokémon na equipe!"
   },
   "tooltip.cobblemon_party_extras.type_matchups.title": {
-    "en": "Type Matchups"
+    "en": "Type Matchups",
+    "mod": "Efetividade de Tipo"
   },
   "tooltip.cobblemon_party_extras.type_matchups.x4_weak": {
     "en": "x4"
@@ -162,70 +200,345 @@
     "en": "x0"
   },
   "tooltip.cobblemon_party_extras.ability.hidden": {
-    "en": "Hidden Ability:"
+    "en": "Hidden Ability:",
+    "mod": "Habilidade Oculta:"
   },
   "tooltip.cobblemon_party_extras.ability.regular": {
-    "en": "Regular Abilities:"
+    "en": "Regular Abilities:",
+    "mod": "Habilidades Normais:"
   },
   "tooltip.cobblemon_party_extras.move.power": {
-    "en": "⚔ Power:"
+    "en": "⚔ Power:",
+    "mod": "⚔ Poder:"
   },
   "tooltip.cobblemon_party_extras.move.accuracy": {
-    "en": "◎ Accuracy:"
+    "en": "◎ Accuracy:",
+    "mod": "◎ Precisão:"
   },
   "tooltip.cobblemon_party_extras.move.effect": {
-    "en": "✦ Effect:"
+    "en": "✦ Effect:",
+    "mod": "✦ Efeito:"
   },
   "tooltip.cobblemon_party_extras.species.legendary": {
-    "en": "Legendary Pokémon"
+    "en": "Legendary Pokémon",
+    "mod": "Pokémon Lendário"
   },
   "tooltip.cobblemon_party_extras.species.mythical": {
-    "en": "Mythical Pokémon"
+    "en": "Mythical Pokémon",
+    "mod": "Pokémon Mítico"
   },
   "tooltip.cobblemon_party_extras.species.ultra_beast": {
-    "en": "Ultra Beast"
+    "en": "Ultra Beast",
+    "mod": "Ultracriatura"
   },
   "tooltip.cobblemon_party_extras.species.paradox": {
-    "en": "Paradox Pokémon"
+    "en": "Paradox Pokémon",
+    "mod": "Pokémon Paradoxo"
   },
   "tooltip.cobblemon_party_extras.species.pseudo_legendary": {
-    "en": "Pseudo-Legendary"
+    "en": "Pseudo-Legendary",
+    "mod": "Pseudo-Lendário"
   },
   "tooltip.cobblemon_party_extras.species.fossil": {
-    "en": "Fossil Pokémon"
+    "en": "Fossil Pokémon",
+    "mod": "Pokémon Fóssil"
   },
   "tooltip.cobblemon_party_extras.species.baby": {
-    "en": "Baby Pokémon"
+    "en": "Baby Pokémon",
+    "mod": "Pokémon Bebê"
   },
   "tooltip.cobblemon_party_extras.species.alolan_form": {
-    "en": "Alolan Form"
+    "en": "Alolan Form",
+    "mod": "Forma de Alola"
   },
   "tooltip.cobblemon_party_extras.species.galarian_form": {
-    "en": "Galarian Form"
+    "en": "Galarian Form",
+    "mod": "Forma de Galar"
   },
   "tooltip.cobblemon_party_extras.species.hisuian_form": {
-    "en": "Hisuian Form"
+    "en": "Hisuian Form",
+    "mod": "Forma de Hisui"
   },
   "tooltip.cobblemon_party_extras.species.paldean_form": {
-    "en": "Paldean Form"
+    "en": "Paldean Form",
+    "mod": "Forma de Paldea"
   },
   "tooltip.cobblemon_party_extras.species.mega": {
-    "en": "Mega Evolution"
+    "en": "Mega Evolution",
+    "mod": "Megaevolução"
   },
   "tooltip.cobblemon_party_extras.species.primal": {
-    "en": "Primal Reversion"
+    "en": "Primal Reversion",
+    "mod": "Reversão Primordial"
   },
   "tooltip.cobblemon_party_extras.species.gmax": {
-    "en": "Gigantamax Form"
+    "en": "Gigantamax Form",
+    "mod": "Forma Gigamax"
   },
   "tooltip.cobblemon_party_extras.species.generation": {
-    "en": "Generation %s"
+    "en": "Generation %s",
+    "mod": "Geração %s"
   },
   "tooltip.cobblemon_party_extras.species.generation_legends": {
-    "en": "Generation %s (Legends)"
+    "en": "Generation %s (Legends)",
+    "mod": "Geração %s (Lendas)"
   },
   "tooltip.cobblemon_party_extras.species.generation_lets_go": {
-    "en": "Generation %s (Let's Go)"
+    "en": "Generation %s (Let's Go)",
+    "mod": "Geração %s (Let's Go)"
+  },
+  "screen.cobblemon_party_extras.config.title": {
+    "en": "Party Extras"
+  },
+  "screen.cobblemon_party_extras.config.section.general": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "screen.cobblemon_party_extras.config.show_level_up_moves": {
+    "en": "Show level-up moves",
+    "mod": "Mostrar golpes por nível"
+  },
+  "screen.cobblemon_party_extras.config.show_level_up_moves.tooltip": {
+    "en": "Show future level-up moves in the move swap screen.",
+    "mod": "Mostrar futuros golpes por nível na tela de troca de golpes."
+  },
+  "screen.cobblemon_party_extras.config.show_egg_moves": {
+    "en": "Show egg moves",
+    "mod": "Mostrar golpes de ovo"
+  },
+  "screen.cobblemon_party_extras.config.show_egg_moves.tooltip": {
+    "en": "Show egg moves in the move swap screen.",
+    "mod": "Mostrar golpes de ovo na tela de troca de golpes."
+  },
+  "screen.cobblemon_party_extras.config.show_tm_moves": {
+    "en": "Show TM moves",
+    "mod": "Mostrar golpes de MT"
+  },
+  "screen.cobblemon_party_extras.config.show_tm_moves.tooltip": {
+    "en": "Show TM moves in the move swap screen.",
+    "mod": "Mostrar golpes de MT na tela de troca de golpes."
+  },
+  "screen.cobblemon_party_extras.config.show_party_type_icons": {
+    "en": "Show party type icons",
+    "mod": "Mostrar ícones de tipo da equipe"
+  },
+  "screen.cobblemon_party_extras.config.show_party_type_icons.tooltip": {
+    "en": "Display each Pokemon's type(s) on the party overlay.",
+    "mod": "Exibir os tipos de cada Pokémon na sobreposição da equipe."
+  },
+  "screen.cobblemon_party_extras.config.show_base_stats": {
+    "en": "Show base stats overlay"
+  },
+  "screen.cobblemon_party_extras.config.show_base_stats.tooltip": {
+    "en": "Display base stats (HP, Attack, Defense, etc.) on the summary screen portrait."
+  },
+  "screen.cobblemon_party_extras.config.show_ivs": {
+    "en": "Show IV overlay"
+  },
+  "screen.cobblemon_party_extras.config.show_ivs.tooltip": {
+    "en": "Display Individual Values (IVs) on the summary screen portrait."
+  },
+  "screen.cobblemon_party_extras.config.show_weakness_icons": {
+    "en": "Show weakness icons"
+  },
+  "screen.cobblemon_party_extras.config.show_weakness_icons.tooltip": {
+    "en": "Display type weakness icons (x2 and x4) on the summary screen."
+  },
+  "screen.cobblemon_party_extras.config.show_mega_icon": {
+    "en": "Show mega evolution icon"
+  },
+  "screen.cobblemon_party_extras.config.show_mega_icon.tooltip": {
+    "en": "Display a small icon if the Pokemon can mega evolve."
+  },
+  "screen.cobblemon_party_extras.config.show_egg_group_happiness": {
+    "en": "Show egg group & happiness"
+  },
+  "screen.cobblemon_party_extras.config.show_egg_group_happiness.tooltip": {
+    "en": "Display egg groups and friendship level in the info widget."
+  },
+  "screen.cobblemon_party_extras.config.stats_display_mode": {
+    "en": "Stats display mode"
+  },
+  "screen.cobblemon_party_extras.config.stats_display_mode.tooltip": {
+    "en": "OFF: Hidden | Default: Portrait overlay | Alternate: Species tooltip"
+  },
+  "screen.cobblemon_party_extras.config.section.text_coloring": {
+    "en": "Text coloring",
+    "mod": "Coloração de texto"
+  },
+  "screen.cobblemon_party_extras.config.color_ability_text": {
+    "en": "Color ability text",
+    "mod": "Colorir texto de habilidade"
+  },
+  "screen.cobblemon_party_extras.config.color_ability_text.tooltip": {
+    "en": "Color ability names (regular vs hidden).",
+    "mod": "Colorir nomes de habilidades (normal vs oculta)."
+  },
+  "screen.cobblemon_party_extras.config.color_nature_text": {
+    "en": "Color nature text",
+    "mod": "Colorir texto de natureza"
+  },
+  "screen.cobblemon_party_extras.config.color_nature_text.tooltip": {
+    "en": "Color nature names.",
+    "mod": "Colorir nomes de naturezas."
+  },
+  "screen.cobblemon_party_extras.config.color_ot_text": {
+    "en": "Color OT text",
+    "mod": "Colorir texto de TO"
+  },
+  "screen.cobblemon_party_extras.config.color_ot_text.tooltip": {
+    "en": "Color Original Trainer names.",
+    "mod": "Colorir nomes de Treinador Original."
+  },
+  "screen.cobblemon_party_extras.config.color_species_text": {
+    "en": "Color species text",
+    "mod": "Colorir texto de espécie"
+  },
+  "screen.cobblemon_party_extras.config.color_species_text.tooltip": {
+    "en": "Color species names using their primary type.",
+    "mod": "Colorir nomes de espécies usando seu tipo primário."
+  },
+  "screen.cobblemon_party_extras.config.color_dex_text": {
+    "en": "Color dex number",
+    "mod": "Colorir número da dex"
+  },
+  "screen.cobblemon_party_extras.config.color_dex_text.tooltip": {
+    "en": "Color Pokédex numbers.",
+    "mod": "Colorir números da Pokédex."
+  },
+  "screen.cobblemon_party_extras.config.color_type_text": {
+    "en": "Color type text",
+    "mod": "Colorir texto de tipo"
+  },
+  "screen.cobblemon_party_extras.config.color_type_text.tooltip": {
+    "en": "Color type names in the info widget.",
+    "mod": "Colorir nomes de tipos no widget de informações."
+  },
+  "screen.cobblemon_party_extras.config.section.custom_colors": {
+    "en": "Custom colors",
+    "mod": "Cores personalizadas"
+  },
+  "screen.cobblemon_party_extras.config.color.ability": {
+    "en": "Ability",
+    "mod": "Habilidade"
+  },
+  "screen.cobblemon_party_extras.config.color.ability.tooltip": {
+    "en": "Override the regular ability text color.",
+    "mod": "Substituir a cor do texto da habilidade normal."
+  },
+  "screen.cobblemon_party_extras.config.color.hidden_ability": {
+    "en": "Hidden Ability",
+    "mod": "Habilidade Oculta"
+  },
+  "screen.cobblemon_party_extras.config.color.hidden_ability.tooltip": {
+    "en": "Override the hidden ability text color.",
+    "mod": "Substituir a cor do texto da habilidade oculta."
+  },
+  "screen.cobblemon_party_extras.config.color.nature": {
+    "en": "Nature",
+    "mod": "Natureza"
+  },
+  "screen.cobblemon_party_extras.config.color.nature.tooltip": {
+    "en": "Override the nature text color.",
+    "mod": "Substituir a cor do texto da natureza."
+  },
+  "screen.cobblemon_party_extras.config.color.ot": {
+    "en": "OT",
+    "mod": "TO"
+  },
+  "screen.cobblemon_party_extras.config.color.ot.tooltip": {
+    "en": "Override the Original Trainer text color.",
+    "mod": "Substituir a cor do texto do Treinador Original."
+  },
+  "screen.cobblemon_party_extras.config.color.species": {
+    "en": "Species",
+    "mod": "Espécie"
+  },
+  "screen.cobblemon_party_extras.config.color.species.tooltip": {
+    "en": "Override the species text color.",
+    "mod": "Substituir a cor do texto da espécie."
+  },
+  "screen.cobblemon_party_extras.config.color.dex": {
+    "en": "Dex Number",
+    "mod": "Número Dex"
+  },
+  "screen.cobblemon_party_extras.config.color.dex.tooltip": {
+    "en": "Override the Pokédex number color.",
+    "mod": "Substituir a cor do número da Pokédex."
+  },
+  "screen.cobblemon_party_extras.config.color.type": {
+    "en": "Type",
+    "mod": "Tipo"
+  },
+  "screen.cobblemon_party_extras.config.color.type.tooltip": {
+    "en": "Override the type text color.",
+    "mod": "Substituir a cor do texto do tipo."
+  },
+  "screen.cobblemon_party_extras.config.preview.title": {
+    "en": "Preview",
+    "mod": "Visualização"
+  },
+  "screen.cobblemon_party_extras.config.preview.ability": {
+    "en": "Ability:",
+    "mod": "Habilidade:"
+  },
+  "screen.cobblemon_party_extras.config.preview.ability_example": {
+    "en": "Overgrow",
+    "mod": "Supercrescimento"
+  },
+  "screen.cobblemon_party_extras.config.preview.ability_example_alt": {
+    "en": "/ Chlorophyll",
+    "mod": "/ Clorofila"
+  },
+  "screen.cobblemon_party_extras.config.preview.nature": {
+    "en": "Nature:",
+    "mod": "Natureza:"
+  },
+  "screen.cobblemon_party_extras.config.preview.nature_example": {
+    "en": "Jolly",
+    "mod": "Alegre"
+  },
+  "screen.cobblemon_party_extras.config.preview.ot": {
+    "en": "OT:",
+    "mod": "TO:"
+  },
+  "screen.cobblemon_party_extras.config.preview.ot_example": {
+    "en": "PlayerName",
+    "mod": "NomeJogador"
+  },
+  "screen.cobblemon_party_extras.config.preview.dex": {
+    "en": "Dex:"
+  },
+  "screen.cobblemon_party_extras.config.preview.species_example": {
+    "en": "Pikachu"
+  },
+  "screen.cobblemon_party_extras.config.preview.type_example": {
+    "en": "Electric",
+    "mod": "Elétrico"
+  },
+  "screen.cobblemon_party_extras.config.toggle.on": {
+    "en": "ON",
+    "mod": "LIGADO"
+  },
+  "screen.cobblemon_party_extras.config.toggle.off": {
+    "en": "OFF",
+    "mod": "DESLIGADO"
+  },
+  "screen.cobblemon_party_extras.config.custom_toggle": {
+    "en": "Custom: %s",
+    "mod": "Personalizado: %s"
+  },
+  "screen.cobblemon_party_extras.config.rgb.a": {
+    "en": "A"
+  },
+  "screen.cobblemon_party_extras.config.rgb.r": {
+    "en": "R"
+  },
+  "screen.cobblemon_party_extras.config.rgb.g": {
+    "en": "G"
+  },
+  "screen.cobblemon_party_extras.config.rgb.b": {
+    "en": "B"
   },
   "screen.cobblemon_party_extras.presets.title": {
     "en": "Party Preset"

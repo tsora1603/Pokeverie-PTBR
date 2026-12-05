@@ -1,0 +1,10 @@
+{
+  "jer.dim.minecraft:overworld": "Superfície",
+  "jer.dim.minecraft:the_nether": "O Nether",
+  "jer.dim.minecraft:the_end": "O End",
+  "jer.stacks": "%s pilhas",
+  "jer.dungeon.abandonedMineshaftChest": "Mina abandonada",
+  "jer.worldgen.drops": "Drops",
+  "jer.worldgen.base": "Normal",
+  "jer.mob.title": "Drops de criaturas"
+}

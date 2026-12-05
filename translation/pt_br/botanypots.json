@@ -1,0 +1,7 @@
+{
+  "container.botanypots.botany_pot": "Vaso botânico",
+  "itemGroup.botanypots.tab": "Botany Pots",
+  "tooltip.botanypots.loot.chance": "Chance: %s",
+  "tooltip.botanypots.percent": "x%d%%",
+  "tooltip.botanypots.yield.source.base": "Base: %d%%"
+}

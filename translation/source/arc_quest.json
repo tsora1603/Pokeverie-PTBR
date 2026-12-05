@@ -2960,6 +2960,18 @@
   "guide_category.arc_quest.trade": {
     "en": "Trade"
   },
+  "key.arc_quest.open_guide_list": {
+    "en": "Open Guide List"
+  },
+  "key.arc_quest.open_journal": {
+    "en": "Open Quest Screen"
+  },
+  "key.arc_quest.open_tracking_menu": {
+    "en": "Open Quest Tracking Menu"
+  },
+  "key.categories.arc_quest": {
+    "en": "Arc Quest"
+  },
   "screen.dialogue.title": {
     "en": "Dialogue"
   },

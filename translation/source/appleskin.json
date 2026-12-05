@@ -1,0 +1,85 @@
+{
+  "appleskin.configuration.client": {
+    "en": "AppleSkin"
+  },
+  "appleskin.configuration.showFoodValuesInTooltip": {
+    "en": "Show food values in tooltip",
+    "mod": "Mostrar valores de comida na dica de ferramenta"
+  },
+  "appleskin.configuration.showFoodValuesInTooltip.tooltip": {
+    "en": "If true, shows the hunger and saturation values of food in its tooltip while holding SHIFT",
+    "mod": "Quando ativado, exibe quanto de fome e saturação a comida dá na dica de ferramenta, mas só se você segurar SHIFT."
+  },
+  "appleskin.configuration.showFoodValuesInTooltipAlways": {
+    "en": "Always show food values in tooltip",
+    "mod": "Sempre mostrar valores de comida na dica de ferramenta"
+  },
+  "appleskin.configuration.showFoodValuesInTooltipAlways.tooltip": {
+    "en": "If true, shows the hunger and saturation values of food in its tooltip automatically (without needing to hold SHIFT)",
+    "mod": "Se ligado, mostra automaticamente quanto de fome e saturação a comida dá na dica de ferramenta, sem precisar segurar SHIFT."
+  },
+  "appleskin.configuration.showFoodValuesHudOverlay": {
+    "en": "Show hunger restored from held food",
+    "mod": "Mostrar fome restaurada pela comida segurada"
+  },
+  "appleskin.configuration.showFoodValuesHudOverlay.tooltip": {
+    "en": "If true, shows the hunger (and saturation if showSaturationHudOverlay is true) that would be restored by food you are currently holding",
+    "mod": "Quando ativado, mostra na tela quanto de fome (e saturação, se a opção de saturação estiver ligada) a comida que você está segurando vai restaurar."
+  },
+  "appleskin.configuration.showFoodValuesHudOverlayWhenOffhand": {
+    "en": "Show overlays for food in off-hand",
+    "mod": "Mostrar sobreposições para comida na mão secundária"
+  },
+  "appleskin.configuration.showFoodValuesHudOverlayWhenOffhand.tooltip": {
+    "en": "If true, enables the hunger/saturation/health overlays for food in your off-hand",
+    "mod": "Se ligado, ativa as sobreposições de fome, saturação e vida para a comida que estiver na sua mão secundária."
+  },
+  "appleskin.configuration.showFoodHealthHudOverlay": {
+    "en": "Show estimated health overlay",
+    "mod": "Mostrar sobreposição de vida estimada"
+  },
+  "appleskin.configuration.showFoodHealthHudOverlay.tooltip": {
+    "en": "If true, shows estimated health restored by food on the health bar",
+    "mod": "Quando ativado, mostra na barra de vida uma estimativa de quanta vida a comida vai recuperar."
+  },
+  "appleskin.configuration.showFoodExhaustionHudUnderlay": {
+    "en": "Show exhaustion underlay",
+    "mod": "Mostrar subcamada de exaustão"
+  },
+  "appleskin.configuration.showFoodExhaustionHudUnderlay.tooltip": {
+    "en": "If true, shows your food exhaustion as a progress bar behind the hunger bar",
+    "mod": "Se ligado, exibe uma barra de progresso atrás da barra de fome indicando o nível de exaustão da sua comida."
+  },
+  "appleskin.configuration.showSaturationHudOverlay": {
+    "en": "Show saturation overlay",
+    "mod": "Mostrar sobreposição de saturação"
+  },
+  "appleskin.configuration.showSaturationHudOverlay.tooltip": {
+    "en": "If true, shows your current saturation level overlayed on the hunger bar",
+    "mod": "Quando ativado, mostra na barra de fome o seu nível atual de saturação."
+  },
+  "appleskin.configuration.showFoodStatsInDebugOverlay": {
+    "en": "Show food values in Debug Screen",
+    "mod": "Mostrar valores de comida na tela de depuração"
+  },
+  "appleskin.configuration.showFoodStatsInDebugOverlay.tooltip": {
+    "en": "If true, shows your hunger, saturation, and exhaustion level in Debug Screen",
+    "mod": "Se ligado, adiciona seus níveis de fome, saturação e exaustão na tela de depuração (F3)."
+  },
+  "appleskin.configuration.showVanillaAnimationsOverlay": {
+    "en": "Animate HUD icons to match Minecraft",
+    "mod": "Animar ícones do HUD como no Minecraft"
+  },
+  "appleskin.configuration.showVanillaAnimationsOverlay.tooltip": {
+    "en": "If true, health/hunger overlay will shake to match Minecraft's icon animations",
+    "mod": "Quando ativado, faz as sobreposições de vida e fome tremerem igual às animações dos ícones padrões do Minecraft."
+  },
+  "appleskin.configuration.maxHudOverlayFlashAlpha": {
+    "en": "Max alpha of flashing HUD icons",
+    "mod": "Alfa máximo dos ícones do HUD piscantes"
+  },
+  "appleskin.configuration.maxHudOverlayFlashAlpha.tooltip": {
+    "en": "Alpha value of the flashing icons at their most visible point (1.0 = fully opaque, 0.0 = fully transparent)",
+    "mod": "Define o quão visíveis os ícones piscantes ficam no pico (1.0 é totalmente visível, 0.0 é completamente transparente)."
+  }
+}

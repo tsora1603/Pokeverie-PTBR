@@ -1,0 +1,62 @@
+{
+  "item.hoverboards.hoverboard": {
+    "en": "Hoverboard"
+  },
+  "item.hoverboards.hoverboard_white": {
+    "en": "White Hoverboard"
+  },
+  "item.hoverboards.hoverboard_orange": {
+    "en": "Orange Hoverboard"
+  },
+  "item.hoverboards.hoverboard_magenta": {
+    "en": "Magenta Hoverboard"
+  },
+  "item.hoverboards.hoverboard_light_blue": {
+    "en": "Light Blue Hoverboard"
+  },
+  "item.hoverboards.hoverboard_yellow": {
+    "en": "Yellow Hoverboard"
+  },
+  "item.hoverboards.hoverboard_lime": {
+    "en": "Lime Hoverboard"
+  },
+  "item.hoverboards.hoverboard_pink": {
+    "en": "Pink Hoverboard"
+  },
+  "item.hoverboards.hoverboard_gray": {
+    "en": "Gray Hoverboard"
+  },
+  "item.hoverboards.hoverboard_light_gray": {
+    "en": "Light Gray Hoverboard"
+  },
+  "item.hoverboards.hoverboard_cyan": {
+    "en": "Cyan Hoverboard"
+  },
+  "item.hoverboards.hoverboard_purple": {
+    "en": "Purple Hoverboard"
+  },
+  "item.hoverboards.hoverboard_blue": {
+    "en": "Blue Hoverboard"
+  },
+  "item.hoverboards.hoverboard_brown": {
+    "en": "Brown Hoverboard"
+  },
+  "item.hoverboards.hoverboard_green": {
+    "en": "Green Hoverboard"
+  },
+  "item.hoverboards.hoverboard_red": {
+    "en": "Red Hoverboard"
+  },
+  "item.hoverboards.hoverboard_black": {
+    "en": "Black Hoverboard"
+  },
+  "subtitles.hoverboards.hoverboard_mount": {
+    "en": "Hoverboard starts"
+  },
+  "subtitles.hoverboards.hoverboard_dismount": {
+    "en": "Hoverboard stops"
+  },
+  "subtitles.hoverboards.hoverboard_idle": {
+    "en": "Hoverboard hums"
+  }
+}

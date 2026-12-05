@@ -1,0 +1,32 @@
+{
+  "accessories.slot.pocket": {
+    "en": "Pocket"
+  },
+  "text.config.accessories_compat.title": {
+    "en": "Accessories Compat Config"
+  },
+  "text.config.accessories_compat.option.slotIdRedirects": {
+    "en": "Slot Id Redirects"
+  },
+  "text.config.accessories_compat.option.slotIdRedirects.tooltip": {
+    "en": "Useful when needing to redirect a trinket slot to a conventional accessories slot type"
+  },
+  "text.config.accessories_compat.option.dumpDataWhenNullEntries": {
+    "en": "Dump Data when Null Entries"
+  },
+  "text.config.accessories_compat.option.dumpDataWhenNullEntries.tooltip": {
+    "en": "Useful when an error within trinkets occurs due to null value and such behavior leads to crashing"
+  },
+  "text.config.accessories_compat.option.addPocketSlot": {
+    "en": "Add Pocket Slot"
+  },
+  "text.config.accessories_compat.option.addPocketSlot.tooltip": {
+    "en": "Adds a Pocket slot which emulates the Curio Slot"
+  },
+  "text.config.accessories_compat.option.showPocketSlotInTooltip": {
+    "en": "Show Pocket Slot In Tooltip"
+  },
+  "text.config.accessories_compat.option.showPocketSlotInTooltip.tooltip": {
+    "en": "Shows the pocket slot in the tooltip if not implicitly valid for the slot"
+  }
+}

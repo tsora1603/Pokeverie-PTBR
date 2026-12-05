@@ -1,0 +1,18 @@
+{
+  "item.tiab.time_in_a_bottle": {
+    "en": "Time in a Bottle",
+    "mod": "Tempo na Garrafa"
+  },
+  "item.tiab.time_in_a_bottle.tooltip.stored_time": {
+    "en": "Stored time %s:%s:%s",
+    "mod": "Tempo armazenado %s:%s:%s"
+  },
+  "item.tiab.time_in_a_bottle.tooltip.total_accumulated_time": {
+    "en": "Total accumulated time %s:%s:%s",
+    "mod": "Tempo total acumulado %s:%s:%s"
+  },
+  "emi.category.tiab.test": {
+    "en": "TIAB Blacklisted Blocks",
+    "mod": "Blocos na Lista Negra do TIAB"
+  }
+}

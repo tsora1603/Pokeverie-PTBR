@@ -1,0 +1,317 @@
+{
+  "key.categories.fsweep": {
+    "en": "F-Sweep"
+  },
+  "key.fsweep.store_all": {
+    "en": "Store All (Mode Cycle)"
+  },
+  "button.fsweep.store_all.default": {
+    "en": "Store: Default"
+  },
+  "button.fsweep.store_all.custom": {
+    "en": "Store: Custom"
+  },
+  "button.fsweep.store_all.beyond": {
+    "en": "Store: Beyond"
+  },
+  "button.fsweep.store_all.rs2": {
+    "en": "Store: RS2"
+  },
+  "button.fsweep.store_all.ae2": {
+    "en": "Store: AE2"
+  },
+  "button.fsweep.store_all.toms": {
+    "en": "Store: Tom's Storage"
+  },
+  "button.fsweep.store_all.sb": {
+    "en": "Store: Sophisticated Backpack"
+  },
+  "button.fsweep.store_all.fxnt": {
+    "en": "Store: Create Backpack"
+  },
+  "tooltip.fsweep.store_all.default": {
+    "en": "Left click or press F: store by the default order. Right click: switch mode. Default order: Beyond -> AE2 -> RS2 -> Tom's Storage -> Sophisticated Backpack -> Create Backpack."
+  },
+  "tooltip.fsweep.store_all.custom": {
+    "en": "Left click or press F: store by custom order (editable via /fset). Right click: switch mode."
+  },
+  "tooltip.fsweep.store_all.beyond": {
+    "en": "Left click or press F: store to Beyond only. Right click: switch mode."
+  },
+  "tooltip.fsweep.store_all.rs2": {
+    "en": "Left click or press F: store to RS2 only. Right click: switch mode."
+  },
+  "tooltip.fsweep.store_all.ae2": {
+    "en": "Left click or press F: store to AE2 only. Right click: switch mode."
+  },
+  "tooltip.fsweep.store_all.toms": {
+    "en": "Left click or press F: store to Tom's Storage only. Right click: switch mode."
+  },
+  "tooltip.fsweep.store_all.sb": {
+    "en": "Left click or press F: store to Sophisticated Backpack only. Right click: switch mode."
+  },
+  "tooltip.fsweep.store_all.fxnt": {
+    "en": "Left click or press F: store to Create Backpack only. Right click: switch mode."
+  },
+  "mode.fsweep.default": {
+    "en": "Default Mode"
+  },
+  "mode.fsweep.custom": {
+    "en": "Custom Mode"
+  },
+  "mode.fsweep.beyond": {
+    "en": "Beyond Mode"
+  },
+  "mode.fsweep.rs2": {
+    "en": "RS2 Mode"
+  },
+  "mode.fsweep.ae2": {
+    "en": "AE2 Mode"
+  },
+  "mode.fsweep.toms": {
+    "en": "Tom's Storage Mode"
+  },
+  "mode.fsweep.sb": {
+    "en": "Sophisticated Backpack Mode"
+  },
+  "mode.fsweep.fxnt": {
+    "en": "Create Backpack Mode"
+  },
+  "target.fsweep.network": {
+    "en": "Beyond"
+  },
+  "target.fsweep.rs2": {
+    "en": "RS2"
+  },
+  "target.fsweep.ae2": {
+    "en": "AE2"
+  },
+  "target.fsweep.toms": {
+    "en": "Tom's Storage"
+  },
+  "target.fsweep.sb": {
+    "en": "Sophisticated Backpack"
+  },
+  "target.fsweep.fxnt": {
+    "en": "Create Backpack"
+  },
+  "target.fsweep.unknown": {
+    "en": "Unknown Target"
+  },
+  "message.fsweep.mode_switched": {
+    "en": "Switched to %s."
+  },
+  "message.fsweep.prefix.default": {
+    "en": "[Default]"
+  },
+  "message.fsweep.prefix.custom": {
+    "en": "[Custom]"
+  },
+  "message.fsweep.prefix.beyond": {
+    "en": "[Beyond]"
+  },
+  "message.fsweep.prefix.rs2": {
+    "en": "[RS2]"
+  },
+  "message.fsweep.prefix.ae2": {
+    "en": "[AE2]"
+  },
+  "message.fsweep.prefix.toms": {
+    "en": "[Tom's]"
+  },
+  "message.fsweep.prefix.sb": {
+    "en": "[Sophisticated Backpack]"
+  },
+  "message.fsweep.prefix.fxnt": {
+    "en": "[Create Backpack]"
+  },
+  "message.fsweep.api_unavailable": {
+    "en": "Beyond Dimensions integration is unavailable."
+  },
+  "message.fsweep.no_sb_backpack": {
+    "en": "No usable Sophisticated Backpack found."
+  },
+  "message.fsweep.no_fxnt_backpack": {
+    "en": "No usable Create Backpack found."
+  },
+  "message.fsweep.no_ae2_terminal": {
+    "en": "No usable AE2 wireless terminal found."
+  },
+  "message.fsweep.no_ae2_network": {
+    "en": "No reachable AE2 network found."
+  },
+  "message.fsweep.no_rs2_terminal": {
+    "en": "No usable RS2 wireless terminal found."
+  },
+  "message.fsweep.no_rs2_network": {
+    "en": "No reachable RS2 network found."
+  },
+  "message.fsweep.no_toms_terminal": {
+    "en": "No usable Tom's advanced wireless terminal found."
+  },
+  "message.fsweep.no_toms_network": {
+    "en": "No reachable Tom's Storage network found."
+  },
+  "message.fsweep.no_network": {
+    "en": "No usable Beyond network found. Create and bind one first."
+  },
+  "message.fsweep.no_target": {
+    "en": "No usable storage target found."
+  },
+  "message.fsweep.ae2_full": {
+    "en": "AE2 network has no free space."
+  },
+  "message.fsweep.rs2_full": {
+    "en": "RS2 network has no free space."
+  },
+  "message.fsweep.toms_full": {
+    "en": "Tom's Storage network has no free space."
+  },
+  "message.fsweep.sb_full": {
+    "en": "Sophisticated Backpack has no free space."
+  },
+  "message.fsweep.fxnt_full": {
+    "en": "Create Backpack has no free space."
+  },
+  "message.fsweep.default_all_failed_unavailable": {
+    "en": "Default mode: all targets are currently unavailable. Check your networks, terminals, or backpacks."
+  },
+  "message.fsweep.default_all_failed_insert": {
+    "en": "Default mode: all targets were tried, but no items were stored."
+  },
+  "message.fsweep.custom_all_failed_unavailable": {
+    "en": "Custom mode: all targets in the current order are unavailable. Check your networks, terminals, or backpacks."
+  },
+  "message.fsweep.custom_all_failed_insert": {
+    "en": "Custom mode: the current order was tried, but no items were stored."
+  },
+  "message.fsweep.stored": {
+    "en": "Stored %s items from %s stacks."
+  },
+  "message.fsweep.nothing_to_store": {
+    "en": "No storable items found in this container."
+  },
+  "command.fsweep.usage": {
+    "en": "Usage: /fset <list|set|swap|reset>"
+  },
+  "command.fsweep.usage.list": {
+    "en": "- /fset list: show the default order and current custom order."
+  },
+  "command.fsweep.usage.set": {
+    "en": "- /fset set <id,id,id...>: set custom order (example: /fset set network,ae2,rs2,toms,sb,fxnt)."
+  },
+  "command.fsweep.usage.swap": {
+    "en": "- /fset swap <id1> <id2>: swap the positions of two targets."
+  },
+  "command.fsweep.usage.reset": {
+    "en": "- /fset reset: reset the custom order to the default order."
+  },
+  "command.fsweep.list.header": {
+    "en": "F-Sweep mode info"
+  },
+  "command.fsweep.list.cycle": {
+    "en": "- Mode cycle order: %s"
+  },
+  "command.fsweep.list.default_order": {
+    "en": "- Default mode order:"
+  },
+  "command.fsweep.list.custom_order": {
+    "en": "- Current custom order:"
+  },
+  "command.fsweep.list.order_entry": {
+    "en": "  %s. %s (%s)"
+  },
+  "command.fsweep.list.hint": {
+    "en": "- Available target IDs: %s"
+  },
+  "command.fsweep.list.priority_hint": {
+    "en": "- Hint: Custom mode follows this list from top to bottom; earlier targets are tried first, and settings are saved per player."
+  },
+  "command.fsweep.player_only": {
+    "en": "This command can only be used by an in-game player."
+  },
+  "command.fsweep.set.empty": {
+    "en": "Provide a target order, for example: /fset set network,ae2,rs2,toms,sb,fxnt"
+  },
+  "command.fsweep.set.unknown": {
+    "en": "Unknown target ID(s): %s"
+  },
+  "command.fsweep.set.deduped": {
+    "en": "Duplicate targets were found and kept only by first appearance."
+  },
+  "command.fsweep.set.success": {
+    "en": "Custom order updated: %s"
+  },
+  "command.fsweep.set.auto_append": {
+    "en": "Missing targets were automatically added to the end."
+  },
+  "command.fsweep.swap.same": {
+    "en": "Swap failed: the two targets must be different."
+  },
+  "command.fsweep.swap.success": {
+    "en": "Swap complete. Current custom order: %s"
+  },
+  "command.fsweep.reset.success": {
+    "en": "Custom order reset: %s"
+  },
+  "value.fsweep.enabled": {
+    "en": "Enabled"
+  },
+  "value.fsweep.disabled": {
+    "en": "Disabled"
+  },
+  "value.fbutton.whitelist": {
+    "en": "Whitelist"
+  },
+  "value.fbutton.blacklist": {
+    "en": "Blacklist"
+  },
+  "command.fbutton.status.header": {
+    "en": "F-Sweep button control"
+  },
+  "command.fbutton.status.system": {
+    "en": "- Button control system: %s"
+  },
+  "command.fbutton.status.button": {
+    "en": "- Global button: %s"
+  },
+  "command.fbutton.status.hotkey": {
+    "en": "- Global F hotkey: %s"
+  },
+  "command.fbutton.status.mode": {
+    "en": "- Rule mode: %s"
+  },
+  "command.fbutton.status.safe_guard": {
+    "en": "- High-risk menu guard: %s"
+  },
+  "command.fbutton.status.custom_rules": {
+    "en": "- Custom rule file: %s"
+  },
+  "command.fbutton.status.rule_count": {
+    "en": "- Loaded rule count: %s"
+  },
+  "command.fbutton.status.hint": {
+    "en": "- Usage: /fbutton reload, /fbutton on, /fbutton off, /fbutton button <on|off>, /fbutton hotkey <on|off>, /fbutton mode <whitelist|blacklist>"
+  },
+  "command.fbutton.reload.success": {
+    "en": "Reloaded button control config and synced it to online players."
+  },
+  "command.fbutton.on.success": {
+    "en": "Globally enabled both the button and the F hotkey."
+  },
+  "command.fbutton.off.success": {
+    "en": "Globally disabled both the button and the F hotkey."
+  },
+  "command.fbutton.button.success": {
+    "en": "Global button state set to: %s"
+  },
+  "command.fbutton.hotkey.success": {
+    "en": "Global F hotkey state set to: %s"
+  },
+  "command.fbutton.mode.success": {
+    "en": "Rule mode switched to: %s"
+  },
+  "command.fbutton.mode.unknown": {
+    "en": "Unknown rule mode. Use whitelist or blacklist."
+  }
+}

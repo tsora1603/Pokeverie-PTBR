@@ -1,0 +1,11 @@
+{
+  "itemGroup.examplemod": {
+    "en": "Example Mod Tab"
+  },
+  "block.examplemod.example_block": {
+    "en": "Example Block"
+  },
+  "item.examplemod.example_item": {
+    "en": "Example Item"
+  }
+}

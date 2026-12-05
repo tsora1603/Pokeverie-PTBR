@@ -20,10 +20,10 @@ O catálogo em `translation/source/` está coberto. A tradução combina lotes m
 
 ### Prism Launcher
 
-1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.6-ptbr.zip`.
+1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.7-ptbr.zip`.
 2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.2.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
-4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.6-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
+4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.7-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
 
 Para atualizar uma instância anterior à 1.0.6, feche o jogo e abra **Editar → Mods** no Prism. Remova o `pokeverie-ptbr-1.0.x.jar` antigo e use **Adicionar arquivo** para instalar `pokeverie-ptbr-1.0.2.jar` da release. Depois substitua `minecraft/global_packs/resourcepacks/Pokeverie-PTBR.zip` pelo anexo **Pokeverie-PTBR.zip**.
 
@@ -77,7 +77,7 @@ python3 tools/ptbr.py build --resource-only
 
 O `build` completo e o `export` usam o catálogo e os JARs em `.cache/` para reconstruir o datapack de treinadores. Em um checkout novo, rode `fetch` e `catalog` antes desses comandos. Use `sources` ao atualizar o catálogo de textos do modpack.
 
-`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.6-ptbr.zip`. O comando confere a estrutura dos guias com o manuscrito original no Pokéverie Core. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge e compilar o complemento incluído no ZIP.
+`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.7-ptbr.zip`. O comando confere a estrutura dos guias com o manuscrito original no Pokéverie Core. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge e compilar o complemento incluído no ZIP.
 
 Uma versão que só altera textos pode ser publicada pelo GitHub Actions, sem baixar os mods. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva as notas em `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Depois abra **Actions → Publicar release → Run workflow** e informe a tag da release anterior. O workflow parte do ZIP de instalação dessa release e troca só o `manifest.json` e o resource pack de tradução. Se `ADDON_VERSION` em `tools/build_launcher_addon.py` subir (por exemplo, quando os guias mudam), também gera o novo complemento com as classes compiladas do anterior; para isso, o código Java não pode ter mudado. `tools/release_zip.py` recusa a montagem se qualquer outro arquivo do ZIP tiver mudado. Nesse caso, gere o ZIP com `export`.
 

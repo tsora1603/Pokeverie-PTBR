@@ -1,0 +1,12 @@
+{
+  "accessories.slot.pocket": "Bolso",
+  "text.config.accessories_compat.title": "Configuração do Accessories Compat",
+  "text.config.accessories_compat.option.slotIdRedirects": "Redirecionamentos de ID de espaço",
+  "text.config.accessories_compat.option.slotIdRedirects.tooltip": "Útil quando é preciso redirecionar um espaço de trinket para um tipo de espaço convencional do Accessories",
+  "text.config.accessories_compat.option.dumpDataWhenNullEntries": "Despejar dados em entradas nulas",
+  "text.config.accessories_compat.option.dumpDataWhenNullEntries.tooltip": "Útil quando ocorre um erro no Trinkets por um valor nulo e esse comportamento leva a um travamento",
+  "text.config.accessories_compat.option.addPocketSlot": "Adicionar espaço de bolso",
+  "text.config.accessories_compat.option.addPocketSlot.tooltip": "Adiciona um espaço de bolso que emula o espaço do Curios",
+  "text.config.accessories_compat.option.showPocketSlotInTooltip": "Mostrar espaço de bolso na dica",
+  "text.config.accessories_compat.option.showPocketSlotInTooltip.tooltip": "Mostra o espaço de bolso na dica se ele não for implicitamente válido para o espaço"
+}

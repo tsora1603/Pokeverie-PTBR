@@ -1,0 +1,11 @@
+{
+  "itemGroup.acceleratedRecoiling": {
+    "en": "Example Mod Tab"
+  },
+  "block.acceleratedRecoiling.example_block": {
+    "en": "Example Block"
+  },
+  "item.acceleratedRecoiling.example_item": {
+    "en": "Example Item"
+  }
+}

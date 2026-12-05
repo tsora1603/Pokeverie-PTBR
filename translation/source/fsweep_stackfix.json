@@ -1,0 +1,5 @@
+{
+  "fsweep_stackfix.message.transfer_failed": {
+    "en": "FSweep: transfer stopped after an error. Ownership of some items is uncertain. Keep the logs and contact an administrator; do not automatically reimburse items."
+  }
+}

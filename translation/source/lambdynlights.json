@@ -1,0 +1,229 @@
+{
+  "lambdynlights": {
+    "en": "LambDynamicLights"
+  },
+  "lambdynlights.key.toggle_fps_dynamic_lighting": {
+    "en": "Toggle First-Person Lighting"
+  },
+  "lambdynlights.key.toggle_fps_dynamic_lighting.info": {
+    "en": "First-Person Dynamic Lighting: %s"
+  },
+  "lambdynlights.menu.canvas.1": {
+    "en": "Disabling entities dynamic lighting is recommended with Canvas!",
+    "mod": "Recomenda-se desativar a iluminação dinâmica de entidades ao usar o mod Canvas!"
+  },
+  "lambdynlights.menu.canvas.2": {
+    "en": "Dynamic lighting with Canvas is currently performance heavy!",
+    "mod": "O uso de iluminação dinâmica com o Canvas pode impactar o desempenho!"
+  },
+  "lambdynlights.menu.light_sources": {
+    "en": "Dynamic Light Sources",
+    "mod": "Fontes de luz Dinâmicas"
+  },
+  "lambdynlights.menu.light_sources.special": {
+    "en": "Special Dynamic Light Sources",
+    "mod": "Fontes de luz Dinâmicas Especiais"
+  },
+  "lambdynlights.menu.search": {
+    "en": "Search:",
+    "mod": "Buscar:"
+  },
+  "lambdynlights.menu.sodium.tab": {
+    "en": "%s"
+  },
+  "lambdynlights.menu.support_me": {
+    "en": "Support Me!"
+  },
+  "lambdynlights.menu.support_me.tooltip": {
+    "en": "Like the mod? You can support me so I can continue to deliver high-quality mods!"
+  },
+  "lambdynlights.menu.tabs.advanced": {
+    "en": "Advanced",
+    "mod": "Avançado"
+  },
+  "lambdynlights.menu.tabs.debug": {
+    "en": "Debugging",
+    "mod": "Depuração"
+  },
+  "lambdynlights.menu.tabs.debug.description": {
+    "en": "For modders, in case of tricky bugs.",
+    "mod": "Para modders, em caso de erros."
+  },
+  "lambdynlights.menu.tabs.dynamic_lights.entity.explanation": {
+    "en": "Below, you can disable light produced by any entity. You may find entities that wouldn't normally produce lights with only %s installed - they are here in case another mod or resource pack adds dynamic lighting to them. You may safely ignore them."
+  },
+  "lambdynlights.menu.tabs.dynamic_lights.entity.search.tooltip": {
+    "en": "Search for an entity.\nYou can search by namespace by prefixing with %s (such as %s).\nYou can search which entities have lighting enabled or disabled by using the keywords %s and %s."
+  },
+  "lambdynlights.menu.tabs.dynamic_lights.special": {
+    "en": "Specials"
+  },
+  "lambdynlights.menu.tabs.general": {
+    "en": "General",
+    "mod": "Geral"
+  },
+  "lambdynlights.menu.tabs.performance": {
+    "en": "Performance"
+  },
+  "lambdynlights.menu.title": {
+    "en": "%s Settings",
+    "mod": "Configurações do %s"
+  },
+  "lambdynlights.option.adaptive_ticking.slow": {
+    "en": "Adaptive Ticking Threshold (in chunks)"
+  },
+  "lambdynlights.option.adaptive_ticking.slow.tooltip": {
+    "en": "Light sources at least that many chunks away from the camera will be refreshed less often. We recommend to set it to about 5 chunks."
+  },
+  "lambdynlights.option.adaptive_ticking.slower": {
+    "en": "Far Adaptive Ticking Threshold (in chunks)"
+  },
+  "lambdynlights.option.adaptive_ticking.slower.tooltip": {
+    "en": "Light sources at least that many chunks away from the camera will be refreshed even less often. We recommend to set it to about 8 chunks."
+  },
+  "lambdynlights.option.adaptive_ticking.background_sleep": {
+    "en": "Adaptive Ticking for Light Sources Behind"
+  },
+  "lambdynlights.option.adaptive_ticking.background_sleep.tooltip": {
+    "en": "Makes light sources behind the camera refresh less often (recommended)."
+  },
+  "lambdynlights.option.chunk_rebuild_scheduler": {
+    "en": "Chunk Rebuild Strategy"
+  },
+  "lambdynlights.option.chunk_rebuild_scheduler.tooltip": {
+    "en": "Defines how the mod rebuilds chunks.\n• %s (recommended): Chunks are rebuilt only when deemed necessary. May cause extremely rare visual glitches.\n• %s: Chunks are rebuilt as soon as dynamic lights are updated. May cause worse performances.\nChanges to this setting will only take effect after saving and quitting."
+  },
+  "lambdynlights.option.chunk_rebuild_scheduler.mode.immediate": {
+    "en": "Immediate"
+  },
+  "lambdynlights.option.chunk_rebuild_scheduler.mode.culling": {
+    "en": "Optimized"
+  },
+  "lambdynlights.option.debug.active_dynamic_lighting_cells": {
+    "en": "Show Active Dynamic Lighting Cells",
+    "mod": "Exibir Células de Iluminação Dinâmica Ativas"
+  },
+  "lambdynlights.option.debug.active_dynamic_lighting_cells.tooltip": {
+    "en": "Show in the world every currently active cells in the dynamic lighting engine.",
+    "mod": "Exibe, no mundo, todas as células ativas no motor de iluminação dinâmica."
+  },
+  "lambdynlights.option.debug.cell_display_radius": {
+    "en": "Display Radius of Dynamic Lighting Cells",
+    "mod": "Raio de Visualização das Células de Iluminação Dinâmica"
+  },
+  "lambdynlights.option.debug.display_behavior_bounding_box": {
+    "en": "Display Dynamic Light Behavior Bounding Box",
+    "mod": "Exibir Caixa Delimitadora do Comportamento da luz Dinâmica"
+  },
+  "lambdynlights.option.debug.display_behavior_bounding_box.tooltip": {
+    "en": "Show in the world the bounding box of dynamic light behaviors.",
+    "mod": "Exibe, no mundo, a caixa delimitadora do comportamento da luz dinâmica."
+  },
+  "lambdynlights.option.debug.display_dynamic_lighting_chunk_rebuild": {
+    "en": "Display Dynamic Lighting Chunk Rebuilds",
+    "mod": "Exibir Reconstruções de Chunks por Iluminação Dinâmica"
+  },
+  "lambdynlights.option.debug.display_dynamic_lighting_chunk_rebuild.tooltip": {
+    "en": "Show in the world every chunk rebuilds caused by dynamic lighting updates.",
+    "mod": "Exibe, no mundo, todas as reconstruções de chunks causadas por atualizações da iluminação dinâmica."
+  },
+  "lambdynlights.option.debug.light_level_radius": {
+    "en": "Display Radius of Dynamic Light Level",
+    "mod": "Raio de Visualização do Nivel de Luz Dinâmica"
+  },
+  "lambdynlights.option.light_sources.beam": {
+    "en": "Beacon Beams",
+    "mod": "Luz do Sinalizador"
+  },
+  "lambdynlights.option.light_sources.beam.tooltip": {
+    "en": "Enables the dynamic lighting of Beacon or End Gateway beams. They should rarely update.",
+    "mod": "Ativa a iluminação dinâmica no Sinalizador ou Portal do Fim. Devem raramente atualizar."
+  },
+  "lambdynlights.option.light_sources.block_entities": {
+    "en": "Block Entities",
+    "mod": "Entidades de Blocos"
+  },
+  "lambdynlights.option.light_sources.entities": {
+    "en": "Entities",
+    "mod": "Entidades"
+  },
+  "lambdynlights.option.light_sources.firefly": {
+    "en": "Fireflies",
+    "mod": "Vaga-lumes"
+  },
+  "lambdynlights.option.light_sources.firefly.tooltip": {
+    "en": "Enables the dynamic lighting of firefly particles emitted by Firefly Bushes.",
+    "mod": "Ativa a iluminação dinâmica das partículas emitidas pelos arbustos de vaga-lumes."
+  },
+  "lambdynlights.option.light_sources.glowing_effect": {
+    "en": "Glowing Effect"
+  },
+  "lambdynlights.option.light_sources.glowing_effect.tooltip": {
+    "en": "Enables the dynamic lighting of entities that have the Glowing effect."
+  },
+  "lambdynlights.option.light_sources.guardian_laser": {
+    "en": "Guardian Lasers",
+    "mod": "Laser do Guardião"
+  },
+  "lambdynlights.option.light_sources.guardian_laser.tooltip": {
+    "en": "Enables the dynamic lighting of the lasers shot by Guardians.",
+    "mod": "Ativa a iluminação dinâmica dos lasers disparados por Guardiões."
+  },
+  "lambdynlights.option.light_sources.self": {
+    "en": "First-Person",
+    "mod": "Primeira Pessoa"
+  },
+  "lambdynlights.option.light_sources.sonic_boom": {
+    "en": "Warden Sonic Boom"
+  },
+  "lambdynlights.option.light_sources.sonic_boom.tooltip": {
+    "en": "Enables the dynamic lighting of the Warden's sonic boom attack particles."
+  },
+  "lambdynlights.option.light_sources.water_sensitive_check": {
+    "en": "Water Sensitivity Check",
+    "mod": "Submersos na água"
+  },
+  "lambdynlights.option.mode": {
+    "en": "Dynamic Lights",
+    "mod": "Luzes dinâmicas"
+  },
+  "lambdynlights.tooltip.block_entities": {
+    "en": "Enables block entities dynamic lighting.",
+    "mod": "Habilita a iluminação dinâmica em entidades de blocos."
+  },
+  "lambdynlights.tooltip.creeper_lighting": {
+    "en": "Sets the dynamic lighting mode for Creepers.\n• %s disables Creeper dynamic lighting.\n• %s sets a constant luminance.\n• %s sets a dynamic luminance.",
+    "mod": "Define o modo de iluminação dinâmica do Creeper.\n- %s desativa a iluminação dinâmica do Creeper.\n- %s aplica uma luminância constante.\n- %s aplica uma luminância dinâmica."
+  },
+  "lambdynlights.tooltip.entities": {
+    "en": "Enables entities dynamic lighting. Note: it's always active for players.",
+    "mod": "Habilita a iluminação dinâmica de entidades. Nota: sempre está ativada para jogadores."
+  },
+  "lambdynlights.tooltip.mode.1": {
+    "en": "Enables dynamic lights. For example, if enabled, a torch held by a player will light up the area.",
+    "mod": "Habilita a iluminação dinâmica. Se ativo, um jogador segurando uma tocha irá iluminar a área, por exemplo."
+  },
+  "lambdynlights.tooltip.mode.2": {
+    "en": "%s and %s will lag a bit behind but minimizes light updates.",
+    "mod": "%s e %s não acompanham bem o movimento, mas minimizam atualizações de luz."
+  },
+  "lambdynlights.tooltip.mode.3": {
+    "en": "%s is smooth dynamic lighting.",
+    "mod": "%s é a iluminação dinâmica suave."
+  },
+  "lambdynlights.tooltip.self_light_source": {
+    "en": "Enables first-person dynamic lighting. It's recommended to disable this if you're using shaders that has their own dynamic lighting.",
+    "mod": "Permite iluminação dinâmica em primeira pessoa. É recomendável desativar isso se você estiver usando sombreadores com iluminação dinâmica própria."
+  },
+  "lambdynlights.tooltip.tnt_lighting": {
+    "en": "Sets the dynamic lighting mode for TNT.\n• %s disables TNT dynamic lighting.\n• %s sets a constant luminance.\n• %s sets a dynamic luminance.",
+    "mod": "Define o modo da iluminação dinâmica da Dinamite. \n- %s desativa a iluminação dinâmica da Dinamite.\n- %s aplica uma luminância constante.\n- %s aplica uma luminância dinâmica."
+  },
+  "lambdynlights.tooltip.water_sensitive": {
+    "en": "Enables the check for water-sensitive light sources. This means that some items will not emit light while being submerged in water.",
+    "mod": "Habilita a verificação de fontes de luz sensíveis à água. Isso significa que alguns itens não irão emitir luz enquanto estiverem submersos em água."
+  },
+  "modmenu.bluesky": {
+    "en": "Bluesky"
+  }
+}
