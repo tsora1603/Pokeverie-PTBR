@@ -20945,6 +20945,834 @@
   "itemGroup.chipped.main": {
     "en": "Chipped"
   },
+  "tag.item.chipped.acacia_door": {
+    "en": "Acacia Doors"
+  },
+  "tag.item.chipped.acacia_leaves": {
+    "en": "Acacia Leaves"
+  },
+  "tag.item.chipped.acacia_log": {
+    "en": "Acacia Logs"
+  },
+  "tag.item.chipped.acacia_planks": {
+    "en": "Acacia Planks"
+  },
+  "tag.item.chipped.acacia_trapdoor": {
+    "en": "Acacia Trapdoors"
+  },
+  "tag.item.chipped.amethyst_block": {
+    "en": "Amethyst Blocks"
+  },
+  "tag.item.chipped.ancient_debris": {
+    "en": "Ancient Debris"
+  },
+  "tag.item.chipped.andesite": {
+    "en": "Andesite"
+  },
+  "tag.item.chipped.bamboo_door": {
+    "en": "Bamboo Doors"
+  },
+  "tag.item.chipped.bamboo_planks": {
+    "en": "Bamboo Planks"
+  },
+  "tag.item.chipped.bamboo_trapdoor": {
+    "en": "Bamboo Trapdoors"
+  },
+  "tag.item.chipped.barrel": {
+    "en": "Barrels"
+  },
+  "tag.item.chipped.basalt": {
+    "en": "Basalt"
+  },
+  "tag.item.chipped.birch_door": {
+    "en": "Birch Doors"
+  },
+  "tag.item.chipped.birch_leaves": {
+    "en": "Birch Leaves"
+  },
+  "tag.item.chipped.birch_log": {
+    "en": "Birch Logs"
+  },
+  "tag.item.chipped.birch_planks": {
+    "en": "Birch Planks"
+  },
+  "tag.item.chipped.birch_trapdoor": {
+    "en": "Birch Trapdoors"
+  },
+  "tag.item.chipped.black_carpet": {
+    "en": "Black Carpets"
+  },
+  "tag.item.chipped.black_concrete": {
+    "en": "Black Concrete"
+  },
+  "tag.item.chipped.black_glazed_terracotta": {
+    "en": "Black Glazed Terracotta"
+  },
+  "tag.item.chipped.black_stained_glass": {
+    "en": "Black Stained Glass"
+  },
+  "tag.item.chipped.black_stained_glass_pane": {
+    "en": "Black Stained Glass Panes"
+  },
+  "tag.item.chipped.black_terracotta": {
+    "en": "Black Terracotta"
+  },
+  "tag.item.chipped.black_wool": {
+    "en": "Black Wool"
+  },
+  "tag.item.chipped.blackstone": {
+    "en": "Blackstone"
+  },
+  "tag.item.chipped.blue_carpet": {
+    "en": "Blue Carpets"
+  },
+  "tag.item.chipped.blue_concrete": {
+    "en": "Blue Concrete"
+  },
+  "tag.item.chipped.blue_glazed_terracotta": {
+    "en": "Blue Glazed Terracotta"
+  },
+  "tag.item.chipped.blue_ice": {
+    "en": "Blue Ice"
+  },
+  "tag.item.chipped.blue_stained_glass": {
+    "en": "Blue Stained Glass"
+  },
+  "tag.item.chipped.blue_stained_glass_pane": {
+    "en": "Blue Stained Glass Panes"
+  },
+  "tag.item.chipped.blue_terracotta": {
+    "en": "Blue Terracotta"
+  },
+  "tag.item.chipped.blue_wool": {
+    "en": "Blue Wool"
+  },
+  "tag.item.chipped.bone_block": {
+    "en": "Bone Blocks"
+  },
+  "tag.item.chipped.bookshelf": {
+    "en": "Bookshelves"
+  },
+  "tag.item.chipped.borderless_bricks": {
+    "en": "Borderless Bricks"
+  },
+  "tag.item.chipped.bricks": {
+    "en": "Bricks"
+  },
+  "tag.item.chipped.brown_carpet": {
+    "en": "Brown Carpets"
+  },
+  "tag.item.chipped.brown_concrete": {
+    "en": "Brown Concrete"
+  },
+  "tag.item.chipped.brown_glazed_terracotta": {
+    "en": "Brown Glazed Terracotta"
+  },
+  "tag.item.chipped.brown_mushroom": {
+    "en": "Brown Mushrooms"
+  },
+  "tag.item.chipped.brown_mushroom_block": {
+    "en": "Brown Mushroom Blocks"
+  },
+  "tag.item.chipped.brown_stained_glass": {
+    "en": "Brown Stained Glass"
+  },
+  "tag.item.chipped.brown_stained_glass_pane": {
+    "en": "Brown Stained Glass Panes"
+  },
+  "tag.item.chipped.brown_terracotta": {
+    "en": "Brown Terracotta"
+  },
+  "tag.item.chipped.brown_wool": {
+    "en": "Brown Wool"
+  },
+  "tag.item.chipped.calcite": {
+    "en": "Calcite"
+  },
+  "tag.item.chipped.carved_pumpkin": {
+    "en": "Carved Pumpkins"
+  },
+  "tag.item.chipped.cherry_door": {
+    "en": "Cherry Doors"
+  },
+  "tag.item.chipped.cherry_log": {
+    "en": "Cherry Logs"
+  },
+  "tag.item.chipped.cherry_planks": {
+    "en": "Cherry Planks"
+  },
+  "tag.item.chipped.cherry_trapdoor": {
+    "en": "Cherry Trapdoors"
+  },
+  "tag.item.chipped.clay": {
+    "en": "Clay"
+  },
+  "tag.item.chipped.coal_block": {
+    "en": "Coal Blocks"
+  },
+  "tag.item.chipped.cobblestone": {
+    "en": "Cobblestone"
+  },
+  "tag.item.chipped.cobweb": {
+    "en": "Cobwebs"
+  },
+  "tag.item.chipped.crimson_door": {
+    "en": "Crimson Doors"
+  },
+  "tag.item.chipped.crimson_fungus": {
+    "en": "Crimson Fungus"
+  },
+  "tag.item.chipped.crimson_planks": {
+    "en": "Crimson Planks"
+  },
+  "tag.item.chipped.crimson_roots": {
+    "en": "Crimson Roots"
+  },
+  "tag.item.chipped.crimson_stem": {
+    "en": "Crimson Stems"
+  },
+  "tag.item.chipped.crimson_trapdoor": {
+    "en": "Crimson Trapdoors"
+  },
+  "tag.item.chipped.crying_obsidian": {
+    "en": "Crying Obsidian"
+  },
+  "tag.item.chipped.cyan_carpet": {
+    "en": "Cyan Carpets"
+  },
+  "tag.item.chipped.cyan_concrete": {
+    "en": "Cyan Concrete"
+  },
+  "tag.item.chipped.cyan_glazed_terracotta": {
+    "en": "Cyan Glazed Terracotta"
+  },
+  "tag.item.chipped.cyan_stained_glass": {
+    "en": "Cyan Stained Glass"
+  },
+  "tag.item.chipped.cyan_stained_glass_pane": {
+    "en": "Cyan Stained Glass Panes"
+  },
+  "tag.item.chipped.cyan_terracotta": {
+    "en": "Cyan Terracotta"
+  },
+  "tag.item.chipped.cyan_wool": {
+    "en": "Cyan Wool"
+  },
+  "tag.item.chipped.dark_oak_door": {
+    "en": "Dark Oak Doors"
+  },
+  "tag.item.chipped.dark_oak_leaves": {
+    "en": "Dark Oak Leaves"
+  },
+  "tag.item.chipped.dark_oak_log": {
+    "en": "Dark Oak Logs"
+  },
+  "tag.item.chipped.dark_oak_planks": {
+    "en": "Dark Oak Planks"
+  },
+  "tag.item.chipped.dark_oak_trapdoor": {
+    "en": "Dark Oak Trapdoors"
+  },
+  "tag.item.chipped.dark_prismarine": {
+    "en": "Dark Prismarine"
+  },
+  "tag.item.chipped.deepslate": {
+    "en": "Deepslate"
+  },
+  "tag.item.chipped.diamond_block": {
+    "en": "Diamond Blocks"
+  },
+  "tag.item.chipped.diorite": {
+    "en": "Diorite"
+  },
+  "tag.item.chipped.dirt": {
+    "en": "Dirt"
+  },
+  "tag.item.chipped.dried_kelp_block": {
+    "en": "Dried Kelp Blocks"
+  },
+  "tag.item.chipped.dripstone_block": {
+    "en": "Dripstone Block"
+  },
+  "tag.item.chipped.emerald_block": {
+    "en": "Emerald Blocks"
+  },
+  "tag.item.chipped.end_stone": {
+    "en": "End Stone"
+  },
+  "tag.item.chipped.gilded_blackstone": {
+    "en": "Gilded Blackstone"
+  },
+  "tag.item.chipped.glass_pane": {
+    "en": "Glass Panes"
+  },
+  "tag.item.chipped.glowstone": {
+    "en": "Glowstone"
+  },
+  "tag.item.chipped.gold_block": {
+    "en": "Gold Blocks"
+  },
+  "tag.item.chipped.granite": {
+    "en": "Granite"
+  },
+  "tag.item.chipped.gravel": {
+    "en": "Gravel"
+  },
+  "tag.item.chipped.gray_carpet": {
+    "en": "Gray Carpets"
+  },
+  "tag.item.chipped.gray_concrete": {
+    "en": "Gray Concrete"
+  },
+  "tag.item.chipped.gray_glazed_terracotta": {
+    "en": "Gray Glazed Terracotta"
+  },
+  "tag.item.chipped.gray_stained_glass": {
+    "en": "Gray Stained Glass"
+  },
+  "tag.item.chipped.gray_stained_glass_pane": {
+    "en": "Gray Stained Glass Panes"
+  },
+  "tag.item.chipped.gray_terracotta": {
+    "en": "Gray Terracotta"
+  },
+  "tag.item.chipped.gray_wool": {
+    "en": "Gray Wool"
+  },
+  "tag.item.chipped.green_carpet": {
+    "en": "Green Carpets"
+  },
+  "tag.item.chipped.green_concrete": {
+    "en": "Green Concrete"
+  },
+  "tag.item.chipped.green_glazed_terracotta": {
+    "en": "Green Glazed Terracotta"
+  },
+  "tag.item.chipped.green_stained_glass": {
+    "en": "Green Stained Glass"
+  },
+  "tag.item.chipped.green_stained_glass_pane": {
+    "en": "Green Stained Glass Panes"
+  },
+  "tag.item.chipped.green_terracotta": {
+    "en": "Green Terracotta"
+  },
+  "tag.item.chipped.green_wool": {
+    "en": "Green Wool"
+  },
+  "tag.item.chipped.hay_block": {
+    "en": "Hay Blocks"
+  },
+  "tag.item.chipped.ice": {
+    "en": "Ice"
+  },
+  "tag.item.chipped.iron_bars": {
+    "en": "Iron Bars"
+  },
+  "tag.item.chipped.iron_block": {
+    "en": "Iron Blocks"
+  },
+  "tag.item.chipped.jack_o_lantern": {
+    "en": "Jack o' Lanterns"
+  },
+  "tag.item.chipped.jungle_door": {
+    "en": "Jungle Doors"
+  },
+  "tag.item.chipped.jungle_leaves": {
+    "en": "Jungle Leaves"
+  },
+  "tag.item.chipped.jungle_log": {
+    "en": "Jungle Logs"
+  },
+  "tag.item.chipped.jungle_planks": {
+    "en": "Jungle Planks"
+  },
+  "tag.item.chipped.jungle_trapdoor": {
+    "en": "Jungle Trapdoors"
+  },
+  "tag.item.chipped.ladder": {
+    "en": "Ladders"
+  },
+  "tag.item.chipped.lantern": {
+    "en": "Lanterns"
+  },
+  "tag.item.chipped.lapis_block": {
+    "en": "Lapis Blocks"
+  },
+  "tag.item.chipped.light_blue_carpet": {
+    "en": "Light Blue Carpets"
+  },
+  "tag.item.chipped.light_blue_concrete": {
+    "en": "Light Blue Concrete"
+  },
+  "tag.item.chipped.light_blue_glazed_terracotta": {
+    "en": "Light Blue Glazed Terracotta"
+  },
+  "tag.item.chipped.light_blue_stained_glass": {
+    "en": "Light Blue Stained Glass"
+  },
+  "tag.item.chipped.light_blue_stained_glass_pane": {
+    "en": "Light Blue Stained Glass Panes"
+  },
+  "tag.item.chipped.light_blue_terracotta": {
+    "en": "Light Blue Terracotta"
+  },
+  "tag.item.chipped.light_blue_wool": {
+    "en": "Light Blue Wool"
+  },
+  "tag.item.chipped.light_gray_carpet": {
+    "en": "Light Gray Carpets"
+  },
+  "tag.item.chipped.light_gray_concrete": {
+    "en": "Light Gray Concrete"
+  },
+  "tag.item.chipped.light_gray_glazed_terracotta": {
+    "en": "Light Gray Glazed Terracotta"
+  },
+  "tag.item.chipped.light_gray_stained_glass": {
+    "en": "Light Gray Stained Glass"
+  },
+  "tag.item.chipped.light_gray_stained_glass_pane": {
+    "en": "Light Gray Stained Glass Panes"
+  },
+  "tag.item.chipped.light_gray_terracotta": {
+    "en": "Light Gray Terracotta"
+  },
+  "tag.item.chipped.light_gray_wool": {
+    "en": "Light Gray Wool"
+  },
+  "tag.item.chipped.lily_pad": {
+    "en": "Lily Pads"
+  },
+  "tag.item.chipped.lime_carpet": {
+    "en": "Lime Carpets"
+  },
+  "tag.item.chipped.lime_concrete": {
+    "en": "Lime Concrete"
+  },
+  "tag.item.chipped.lime_glazed_terracotta": {
+    "en": "Lime Glazed Terracotta"
+  },
+  "tag.item.chipped.lime_stained_glass": {
+    "en": "Lime Stained Glass"
+  },
+  "tag.item.chipped.lime_stained_glass_pane": {
+    "en": "Lime Stained Glass Panes"
+  },
+  "tag.item.chipped.lime_terracotta": {
+    "en": "Lime Terracotta"
+  },
+  "tag.item.chipped.lime_wool": {
+    "en": "Lime Wool"
+  },
+  "tag.item.chipped.lodestone": {
+    "en": "Lodestone"
+  },
+  "tag.item.chipped.magenta_carpet": {
+    "en": "Magenta Carpets"
+  },
+  "tag.item.chipped.magenta_concrete": {
+    "en": "Magenta Concrete"
+  },
+  "tag.item.chipped.magenta_glazed_terracotta": {
+    "en": "Magenta Glazed Terracotta"
+  },
+  "tag.item.chipped.magenta_stained_glass": {
+    "en": "Magenta Stained Glass"
+  },
+  "tag.item.chipped.magenta_stained_glass_pane": {
+    "en": "Magenta Stained Glass Panes"
+  },
+  "tag.item.chipped.magenta_terracotta": {
+    "en": "Magenta Terracotta"
+  },
+  "tag.item.chipped.magenta_wool": {
+    "en": "Magenta Wool"
+  },
+  "tag.item.chipped.magma_block": {
+    "en": "Magma Blocks"
+  },
+  "tag.item.chipped.mangrove_door": {
+    "en": "Mangrove Doors"
+  },
+  "tag.item.chipped.mangrove_log": {
+    "en": "Mangrove Logs"
+  },
+  "tag.item.chipped.mangrove_planks": {
+    "en": "Mangrove Planks"
+  },
+  "tag.item.chipped.mangrove_roots": {
+    "en": "Mangrove Roots"
+  },
+  "tag.item.chipped.mangrove_trapdoor": {
+    "en": "Mangrove Trapdoors"
+  },
+  "tag.item.chipped.melon": {
+    "en": "Melons"
+  },
+  "tag.item.chipped.moss_block": {
+    "en": "Moss Blocks"
+  },
+  "tag.item.chipped.mossy_cobblestone": {
+    "en": "Mossy Cobblestone"
+  },
+  "tag.item.chipped.mossy_stone_bricks": {
+    "en": "Mossy Stone Bricks"
+  },
+  "tag.item.chipped.mud": {
+    "en": "Mud"
+  },
+  "tag.item.chipped.mud_bricks": {
+    "en": "Mud Bricks"
+  },
+  "tag.item.chipped.mushroom_stem": {
+    "en": "Mushroom Stems"
+  },
+  "tag.item.chipped.nether_bricks": {
+    "en": "Nether Bricks"
+  },
+  "tag.item.chipped.nether_sprouts": {
+    "en": "Nether Sprouts"
+  },
+  "tag.item.chipped.nether_wart_block": {
+    "en": "Nether Wart Blocks"
+  },
+  "tag.item.chipped.netherite_block": {
+    "en": "Netherite Blocks"
+  },
+  "tag.item.chipped.netherrack": {
+    "en": "Netherrack"
+  },
+  "tag.item.chipped.oak_door": {
+    "en": "Oak Doors"
+  },
+  "tag.item.chipped.oak_leaves": {
+    "en": "Oak Leaves"
+  },
+  "tag.item.chipped.oak_log": {
+    "en": "Oak Logs"
+  },
+  "tag.item.chipped.oak_planks": {
+    "en": "Oak Planks"
+  },
+  "tag.item.chipped.oak_trapdoor": {
+    "en": "Oak Trapdoors"
+  },
+  "tag.item.chipped.obsidian": {
+    "en": "Obsidian"
+  },
+  "tag.item.chipped.ochre_froglight": {
+    "en": "Ochre Froglights"
+  },
+  "tag.item.chipped.orange_carpet": {
+    "en": "Orange Carpets"
+  },
+  "tag.item.chipped.orange_concrete": {
+    "en": "Orange Concrete"
+  },
+  "tag.item.chipped.orange_glazed_terracotta": {
+    "en": "Orange Glazed Terracotta"
+  },
+  "tag.item.chipped.orange_stained_glass": {
+    "en": "Orange Stained Glass"
+  },
+  "tag.item.chipped.orange_stained_glass_pane": {
+    "en": "Orange Stained Glass Panes"
+  },
+  "tag.item.chipped.orange_terracotta": {
+    "en": "Orange Terracotta"
+  },
+  "tag.item.chipped.orange_wool": {
+    "en": "Orange Wool"
+  },
+  "tag.item.chipped.packed_ice": {
+    "en": "Packed Ice"
+  },
+  "tag.item.chipped.packed_mud": {
+    "en": "Packed Mud"
+  },
+  "tag.item.chipped.pearlescent_froglight": {
+    "en": "Pearlescent Froglights"
+  },
+  "tag.item.chipped.pink_carpet": {
+    "en": "Pink Carpets"
+  },
+  "tag.item.chipped.pink_concrete": {
+    "en": "Pink Concrete"
+  },
+  "tag.item.chipped.pink_glazed_terracotta": {
+    "en": "Pink Glazed Terracotta"
+  },
+  "tag.item.chipped.pink_stained_glass": {
+    "en": "Pink Stained Glass"
+  },
+  "tag.item.chipped.pink_stained_glass_pane": {
+    "en": "Pink Stained Glass Panes"
+  },
+  "tag.item.chipped.pink_terracotta": {
+    "en": "Pink Terracotta"
+  },
+  "tag.item.chipped.pink_wool": {
+    "en": "Pink Wool"
+  },
+  "tag.item.chipped.pointed_dripstone": {
+    "en": "Pointed Dripstone"
+  },
+  "tag.item.chipped.prismarine": {
+    "en": "Prismarine"
+  },
+  "tag.item.chipped.pumpkin": {
+    "en": "Pumpkins"
+  },
+  "tag.item.chipped.purple_carpet": {
+    "en": "Purple Carpets"
+  },
+  "tag.item.chipped.purple_concrete": {
+    "en": "Purple Concrete"
+  },
+  "tag.item.chipped.purple_glazed_terracotta": {
+    "en": "Purple Glazed Terracotta"
+  },
+  "tag.item.chipped.purple_stained_glass": {
+    "en": "Purple Stained Glass"
+  },
+  "tag.item.chipped.purple_stained_glass_pane": {
+    "en": "Purple Stained Glass Panes"
+  },
+  "tag.item.chipped.purple_terracotta": {
+    "en": "Purple Terracotta"
+  },
+  "tag.item.chipped.purple_wool": {
+    "en": "Purple Wool"
+  },
+  "tag.item.chipped.purpur_block": {
+    "en": "Purpur Blocks"
+  },
+  "tag.item.chipped.quartz_block": {
+    "en": "Quartz Blocks"
+  },
+  "tag.item.chipped.raw_copper_block": {
+    "en": "Raw Copper Blocks"
+  },
+  "tag.item.chipped.raw_gold_block": {
+    "en": "Raw Gold Blocks"
+  },
+  "tag.item.chipped.raw_iron_block": {
+    "en": "Raw Iron Blocks"
+  },
+  "tag.item.chipped.red_carpet": {
+    "en": "Red Carpets"
+  },
+  "tag.item.chipped.red_concrete": {
+    "en": "Red Concrete"
+  },
+  "tag.item.chipped.red_glazed_terracotta": {
+    "en": "Red Glazed Terracotta"
+  },
+  "tag.item.chipped.red_mushroom": {
+    "en": "Red Mushrooms"
+  },
+  "tag.item.chipped.red_mushroom_block": {
+    "en": "Red Mushroom Blocks"
+  },
+  "tag.item.chipped.red_nether_bricks": {
+    "en": "Red Nether Bricks"
+  },
+  "tag.item.chipped.red_sandstone": {
+    "en": "Red Sandstone"
+  },
+  "tag.item.chipped.red_stained_glass": {
+    "en": "Red Stained Glass"
+  },
+  "tag.item.chipped.red_stained_glass_pane": {
+    "en": "Red Stained Glass Panes"
+  },
+  "tag.item.chipped.red_terracotta": {
+    "en": "Red Terracotta"
+  },
+  "tag.item.chipped.red_wool": {
+    "en": "Red Wool"
+  },
+  "tag.item.chipped.redstone_block": {
+    "en": "Redstone Blocks"
+  },
+  "tag.item.chipped.redstone_lamp": {
+    "en": "Redstone Lamps"
+  },
+  "tag.item.chipped.redstone_torch": {
+    "en": "Redstone Torches"
+  },
+  "tag.item.chipped.sand": {
+    "en": "Sand"
+  },
+  "tag.item.chipped.sandstone": {
+    "en": "Sandstone"
+  },
+  "tag.item.chipped.sea_lantern": {
+    "en": "Sea Lanterns"
+  },
+  "tag.item.chipped.shroomlight": {
+    "en": "Shroomlights"
+  },
+  "tag.item.chipped.smooth_stone": {
+    "en": "Smooth Stone"
+  },
+  "tag.item.chipped.snow_block": {
+    "en": "Snow Blocks"
+  },
+  "tag.item.chipped.soul_lantern": {
+    "en": "Soul Lanterns"
+  },
+  "tag.item.chipped.soul_sand": {
+    "en": "Soul Sand"
+  },
+  "tag.item.chipped.special_lantern": {
+    "en": "Special Lanterns"
+  },
+  "tag.item.chipped.special_soul_lantern": {
+    "en": "Special Soul Lanterns"
+  },
+  "tag.item.chipped.sponge": {
+    "en": "Sponges"
+  },
+  "tag.item.chipped.spruce_door": {
+    "en": "Spruce Doors"
+  },
+  "tag.item.chipped.spruce_leaves": {
+    "en": "Spruce Leaves"
+  },
+  "tag.item.chipped.spruce_log": {
+    "en": "Spruce Logs"
+  },
+  "tag.item.chipped.spruce_planks": {
+    "en": "Spruce Planks"
+  },
+  "tag.item.chipped.spruce_trapdoor": {
+    "en": "Spruce Trapdoors"
+  },
+  "tag.item.chipped.stone": {
+    "en": "Stone"
+  },
+  "tag.item.chipped.stripped_acacia_log": {
+    "en": "Stripped Acacia Logs"
+  },
+  "tag.item.chipped.stripped_birch_log": {
+    "en": "Stripped Birch Logs"
+  },
+  "tag.item.chipped.stripped_cherry_log": {
+    "en": "Stripped Cherry Logs"
+  },
+  "tag.item.chipped.stripped_crimson_stem": {
+    "en": "Stripped Crimson Stems"
+  },
+  "tag.item.chipped.stripped_dark_oak_log": {
+    "en": "Stripped Dark Oak Logs"
+  },
+  "tag.item.chipped.stripped_jungle_log": {
+    "en": "Stripped Jungle Logs"
+  },
+  "tag.item.chipped.stripped_mangrove_log": {
+    "en": "Stripped Mangrove Logs"
+  },
+  "tag.item.chipped.stripped_oak_log": {
+    "en": "Stripped Oak Logs"
+  },
+  "tag.item.chipped.stripped_spruce_log": {
+    "en": "Stripped Spruce Logs"
+  },
+  "tag.item.chipped.stripped_warped_stem": {
+    "en": "Stripped Warped Stems"
+  },
+  "tag.item.chipped.terracotta": {
+    "en": "Terracotta"
+  },
+  "tag.item.chipped.torch": {
+    "en": "Torches"
+  },
+  "tag.item.chipped.tuff": {
+    "en": "Tuff"
+  },
+  "tag.item.chipped.verdant_froglight": {
+    "en": "Verdant Froglights"
+  },
+  "tag.item.chipped.vine": {
+    "en": "Vines"
+  },
+  "tag.item.chipped.warped_door": {
+    "en": "Warped Doors"
+  },
+  "tag.item.chipped.warped_fungus": {
+    "en": "Warped Fungus"
+  },
+  "tag.item.chipped.warped_planks": {
+    "en": "Warped Planks"
+  },
+  "tag.item.chipped.warped_roots": {
+    "en": "Warped Roots"
+  },
+  "tag.item.chipped.warped_stem": {
+    "en": "Warped Stems"
+  },
+  "tag.item.chipped.warped_trapdoor": {
+    "en": "Warped Trapdoors"
+  },
+  "tag.item.chipped.warped_wart_block": {
+    "en": "Warped Wart Blocks"
+  },
+  "tag.item.chipped.waxed_copper_block": {
+    "en": "Waxed Copper Block"
+  },
+  "tag.item.chipped.waxed_exposed_copper_block": {
+    "en": "Waxed Exposed Copper Block"
+  },
+  "tag.item.chipped.waxed_oxidized_copper": {
+    "en": "Waxed Oxidized Copper"
+  },
+  "tag.item.chipped.waxed_weathered_copper": {
+    "en": "Waxed Weathered Copper"
+  },
+  "tag.item.chipped.white_carpet": {
+    "en": "White Carpets"
+  },
+  "tag.item.chipped.white_concrete": {
+    "en": "White Concrete"
+  },
+  "tag.item.chipped.white_glazed_terracotta": {
+    "en": "White Glazed Terracotta"
+  },
+  "tag.item.chipped.white_stained_glass": {
+    "en": "White Stained Glass"
+  },
+  "tag.item.chipped.white_stained_glass_pane": {
+    "en": "White Stained Glass Panes"
+  },
+  "tag.item.chipped.white_terracotta": {
+    "en": "White Terracotta"
+  },
+  "tag.item.chipped.white_wool": {
+    "en": "White Wool"
+  },
+  "tag.item.chipped.yellow_carpet": {
+    "en": "Yellow Carpets"
+  },
+  "tag.item.chipped.yellow_concrete": {
+    "en": "Yellow Concrete"
+  },
+  "tag.item.chipped.yellow_glazed_terracotta": {
+    "en": "Yellow Glazed Terracotta"
+  },
+  "tag.item.chipped.yellow_stained_glass": {
+    "en": "Yellow Stained Glass"
+  },
+  "tag.item.chipped.yellow_stained_glass_pane": {
+    "en": "Yellow Stained Glass Panes"
+  },
+  "tag.item.chipped.yellow_terracotta": {
+    "en": "Yellow Terracotta"
+  },
+  "tag.item.chipped.yellow_wool": {
+    "en": "Yellow Wool"
+  },
   "text.chipped.craft": {
     "en": "Craft"
   },

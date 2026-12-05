@@ -1,7 +1,4 @@
 {
-  "____comment": {
-    "en": "Colors are in #RRGGBB format"
-  },
   "quark.gui.button.sort": {
     "en": "Sort",
     "mod": "Organizar"
@@ -5598,6 +5595,202 @@
   "biome.quark.glimmering_weald": {
     "en": "Glimmering Weald",
     "mod": "Bosque Brilhante"
+  },
+  "tag.item.c.storage_blocks.apple": {
+    "en": "Apple Storage Blocks",
+    "mod": "Blocos de armazenamento de Maçãs"
+  },
+  "tag.item.c.storage_blocks.bamboo": {
+    "en": "Bamboo Storage Blocks",
+    "mod": "Blocos de armazenamento de Bambu"
+  },
+  "tag.item.c.storage_blocks.beetroot": {
+    "en": "Beetroot Storage Blocks",
+    "mod": "Blocos de armazenamento de Beterrabas"
+  },
+  "tag.item.c.storage_blocks.blaze_rod": {
+    "en": "Blaze Rod Storage Blocks",
+    "mod": "Blocos de armazenamento de Varas de Blaze"
+  },
+  "tag.item.c.storage_blocks.cactus": {
+    "en": "Cactus Storage Blocks",
+    "mod": "Blocos de armazenamento de Cacto"
+  },
+  "tag.item.c.storage_blocks.carrot": {
+    "en": "Carrot Storage Blocks",
+    "mod": "Blocos de armazenamento de Cenouras"
+  },
+  "tag.item.c.storage_blocks.charcoal": {
+    "en": "Charcoal Storage Blocks",
+    "mod": "Blocos de armazenamento de Carvão"
+  },
+  "tag.item.c.storage_blocks.chorus_fruit": {
+    "en": "Chorus Fruit Storage Blocks",
+    "mod": "Blocos de armazenamento de Frutas do Coro"
+  },
+  "tag.item.c.storage_blocks.cocoa_beans": {
+    "en": "Cocoa Storage Blocks",
+    "mod": "Blocos de armazenamento de Sementes de Cacau"
+  },
+  "tag.item.c.storage_blocks.glow_berries": {
+    "en": "Glow Berry Storage Blocks",
+    "mod": "Blocos de armazenamento de Bagas Brilhantes"
+  },
+  "tag.item.c.storage_blocks.golden_apple": {
+    "en": "Golden Apple Storage Blocks",
+    "mod": "Blocos de armazenamento de Maçãs Douradas"
+  },
+  "tag.item.c.storage_blocks.golden_carrot": {
+    "en": "Golden Carrot Storage Blocks",
+    "mod": "Blocos de armazenamento de Cenouras Douradas"
+  },
+  "tag.item.c.storage_blocks.gunpowder": {
+    "en": "Gunpowder Storage Blocks",
+    "mod": "Blocos de armazenamento de Pólvora"
+  },
+  "tag.item.c.storage_blocks.leather": {
+    "en": "Leather Storage Blocks",
+    "mod": "Blocos de armazenamento de Couro"
+  },
+  "tag.item.c.storage_blocks.nether_wart": {
+    "en": "Nether Wart Storage Blocks",
+    "mod": "Blocos de armazenamento de Fungos do Nether"
+  },
+  "tag.item.c.storage_blocks.potato": {
+    "en": "Potato Storage Blocks",
+    "mod": "Blocos de armazenamento de Batatas"
+  },
+  "tag.item.c.storage_blocks.rabbit_hide": {
+    "en": "Rabbit Hide Storage Blocks",
+    "mod": "Blocos de armazenamento de Peles de Coelho"
+  },
+  "tag.item.c.storage_blocks.stick": {
+    "en": "Stick Storage Blocks",
+    "mod": "Blocos de armazenamento de Gravetos"
+  },
+  "tag.item.c.storage_blocks.sugar_cane": {
+    "en": "Sugar Cane Storage Blocks",
+    "mod": "Blocos de armazenamento de Cana-de-Açúcar"
+  },
+  "tag.item.c.storage_blocks.sweet_berries": {
+    "en": "Sweet Berry Storage Blocks",
+    "mod": "Blocos de armazenamento de Bagas Doces"
+  },
+  "tag.item.quark.ancient_logs": {
+    "en": "Ashen Logs",
+    "mod": "Troncos de Grisácea"
+  },
+  "tag.item.quark.azalea_logs": {
+    "en": "Azalea Logs",
+    "mod": "Troncos de Azaleia"
+  },
+  "tag.item.quark.bamboo_logs": {
+    "en": "Bamboo Logs",
+    "mod": "Troncos de Bambu"
+  },
+  "tag.item.quark.big_harvesting_hoes": {
+    "en": "Wide-Harvesting Hoes",
+    "mod": "Enxadas de colheita ampla"
+  },
+  "tag.item.quark.blossom_logs": {
+    "en": "Trumpet Logs",
+    "mod": "Troncos de Ipê"
+  },
+  "tag.item.quark.corundum": {
+    "en": "Corundum",
+    "mod": "Corindo"
+  },
+  "tag.item.quark.crab_tempt_items": {
+    "en": "Crab Food",
+    "mod": "Comidas de Caranguejo"
+  },
+  "tag.item.quark.crystal_lamp": {
+    "en": "Crystal Lamps",
+    "mod": "Lâmpadas de Cristal"
+  },
+  "tag.item.quark.cosmetic_anvil_items": {
+    "en": "Cosmetic-Only Anvil Upgrades",
+    "mod": "Melhorias apenas cosméticas na Bigorna"
+  },
+  "tag.item.quark.framed_glass_panes": {
+    "en": "Framed Glass Panes",
+    "mod": "Vidraças Emolduradas"
+  },
+  "tag.item.quark.framed_glasses": {
+    "en": "Framed Glasses",
+    "mod": "Vidros Emoldurados"
+  },
+  "tag.item.quark.glow_shroom_feedables": {
+    "en": "Glow Shroom Stoneling Food",
+    "mod": "Comidas de Cogumelo Brilhante para Pedritas"
+  },
+  "tag.item.quark.hedges": {
+    "en": "Hedges",
+    "mod": "Cercas-Vivas"
+  },
+  "tag.item.quark.hollow_logs": {
+    "en": "Hollow Logs",
+    "mod": "Troncos Ocos"
+  },
+  "tag.item.quark.ladders": {
+    "en": "Ladders",
+    "mod": "Escadas de Mão"
+  },
+  "tag.item.quark.parrot_feed": {
+    "en": "Parrot Feed",
+    "mod": "Comidas de Papagaio"
+  },
+  "tag.item.quark.pipes": {
+    "en": "Pipes",
+    "mod": "Tubos"
+  },
+  "tag.item.quark.posts": {
+    "en": "Posts",
+    "mod": "Postes"
+  },
+  "tag.item.quark.revertable_chests": {
+    "en": "Chests Convertable Into Vanilla Chests",
+    "mod": "Baús convertíveis em Baús do vanilla"
+  },
+  "tag.item.quark.revertable_trapped_chests": {
+    "en": "Chests Convertable Into Vanilla Trapped Chests",
+    "mod": "Baús com Armadilha convertíveis em Baús com Armadilha do vanilla"
+  },
+  "tag.item.quark.seed_pouch_holdable": {
+    "en": "Seed Pouch Contents",
+    "mod": "Conteúdo da Bolsa de Sementes"
+  },
+  "tag.item.quark.seed_pouch_fertilizers": {
+    "en": "Seed Pouch Fertilizers",
+    "mod": "Fertilizantes da Bolsa de Sementes"
+  },
+  "tag.item.quark.shards": {
+    "en": "Glass Shards",
+    "mod": "Cacos de Vidro"
+  },
+  "tag.item.quark.stained_framed_glass_panes": {
+    "en": "Stained Framed Glass Panes",
+    "mod": "Vidraças Emolduradas tingidas"
+  },
+  "tag.item.quark.stained_framed_glasses": {
+    "en": "Stained Framed Glasses",
+    "mod": "Vidros Emoldurados tingidos"
+  },
+  "tag.item.quark.stone_tool_materials": {
+    "en": "Stone Tool Materials",
+    "mod": "Materiais para ferramentas de Pedra"
+  },
+  "tag.item.quark.stools": {
+    "en": "Stools",
+    "mod": "Banquinhos"
+  },
+  "tag.item.quark.vertical_slabs": {
+    "en": "Vertical Slabs",
+    "mod": "Lajes Verticais"
+  },
+  "tag.item.quark.wooden_vertical_slabs": {
+    "en": "Wooden Vertical Slabs",
+    "mod": "Lajes Verticais de Madeira"
   },
   "advancements.quark.influence.title": {
     "en": "Influencer",

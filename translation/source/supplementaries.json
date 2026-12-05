@@ -2374,6 +2374,430 @@
     "en": "Virtual Resourcepack",
     "mod": "Pacote de Recursos Virtual"
   },
+  "tag.block.supplementaries.awnings": {
+    "en": "Awnings"
+  },
+  "tag.block.supplementaries.bamboo_spikes": {
+    "en": "Bamboo Spikes"
+  },
+  "tag.block.supplementaries.column_shape_10x10": {
+    "en": "10x10 Column Shape"
+  },
+  "tag.block.supplementaries.bellows_tickable": {
+    "en": "Bellows Tickable"
+  },
+  "tag.block.supplementaries.bomb_breakable": {
+    "en": "Bomb Breakable"
+  },
+  "tag.block.supplementaries.bouncy_blocks": {
+    "en": "Deflects Bombs"
+  },
+  "tag.block.supplementaries.brick_breakable": {
+    "en": "Brick Breakable"
+  },
+  "tag.block.supplementaries.brick_breakable_recursive": {
+    "en": "Brick Breakable Recursive"
+  },
+  "tag.block.supplementaries.candle_holders": {
+    "en": "Candle Holders"
+  },
+  "tag.block.supplementaries.fast_fall_climbable": {
+    "en": "Climbable No Fall Slowdown"
+  },
+  "tag.block.supplementaries.faucet_connection_blacklist": {
+    "en": "Faucet Connection Blacklist"
+  },
+  "tag.block.supplementaries.faucet_connection_whitelist": {
+    "en": "Faucet Connection Whitelist"
+  },
+  "tag.block.supplementaries.flags": {
+    "en": "Flags"
+  },
+  "tag.block.supplementaries.flint_metals": {
+    "en": "Sparks Flint Block"
+  },
+  "tag.block.supplementaries.frame_block_blacklist": {
+    "en": "Frame Block Blacklist"
+  },
+  "tag.block.supplementaries.gravel_bricks": {
+    "en": "Gravel Bricks"
+  },
+  "tag.block.supplementaries.hang_from_ropes": {
+    "en": "Hang From Ropes"
+  },
+  "tag.block.supplementaries.item_shelves": {
+    "en": "Item Shelves"
+  },
+  "tag.block.supplementaries.lightable_by_gunpowder": {
+    "en": "Lightable By Gunpowder"
+  },
+  "tag.block.supplementaries.lights_gunpowder": {
+    "en": "Lights Gunpowder"
+  },
+  "tag.block.supplementaries.map_tint_blacklist": {
+    "en": "Map Tint Blacklist"
+  },
+  "tag.block.supplementaries.map_tint_foliage_color": {
+    "en": "Map Tint Foliage Color"
+  },
+  "tag.block.supplementaries.map_tint_generic": {
+    "en": "Map Tint Generic"
+  },
+  "tag.block.supplementaries.map_tint_grass_color": {
+    "en": "Map Tint Grass Color"
+  },
+  "tag.block.supplementaries.map_tint_water_color": {
+    "en": "Map Tint Water Color"
+  },
+  "tag.block.supplementaries.column_shape_6x6": {
+    "en": "6x6 Column Shape"
+  },
+  "tag.block.supplementaries.column_shape_4x4": {
+    "en": "4x4 Column Shape"
+  },
+  "tag.block.supplementaries.presents": {
+    "en": "Presents"
+  },
+  "tag.block.supplementaries.prevents_offset_above": {
+    "en": "Prevents Offset Above"
+  },
+  "tag.block.supplementaries.rope_support": {
+    "en": "Rope Support"
+  },
+  "tag.block.supplementaries.sconces": {
+    "en": "Sconces"
+  },
+  "tag.block.supplementaries.timber_frames": {
+    "en": "Timber Frames"
+  },
+  "tag.block.supplementaries.trapped_presents": {
+    "en": "Trapped Presents"
+  },
+  "tag.block.supplementaries.turn_table_cant_shuffle": {
+    "en": "Turn Table Cant Shuffle Content"
+  },
+  "tag.block.supplementaries.un_rotatable": {
+    "en": "Un-Rotatable"
+  },
+  "tag.block.supplementaries.vine_support": {
+    "en": "Vine Support"
+  },
+  "tag.block.supplementaries.wall_lanterns_blacklist": {
+    "en": "Wall Lanterns Blacklist"
+  },
+  "tag.block.supplementaries.wall_lanterns_whitelist": {
+    "en": "Wall Lanterns Whitelist"
+  },
+  "tag.block.supplementaries.column_shape_8x8": {
+    "en": "8x8 Column Shape"
+  },
+  "tag.block.supplementaries.water_holder": {
+    "en": "Water Holder From Rope"
+  },
+  "tag.block.supplementaries.wattle_and_daubs": {
+    "en": "Wattle And Daubs"
+  },
+  "tag.block.supplementaries.ignores_planter_offset": {
+    "en": "Ignores Planter Offset"
+  },
+  "tag.enchantment.supplementaries.slingshot_exclusive_set": {
+    "en": "Slingshot Exclusive Set"
+  },
+  "tag.enchantment.supplementaries.prevents_bubble_pop": {
+    "en": "Prevents Bubble Block Pop"
+  },
+  "tag.entity_type.supplementaries.ash_blacklist": {
+    "en": "Can't Turn To Ash"
+  },
+  "tag.entity_type.supplementaries.cage_baby_catchable": {
+    "en": "Cage Baby Catchable"
+  },
+  "tag.entity_type.supplementaries.cage_catchable": {
+    "en": "Cage Catchable"
+  },
+  "tag.entity_type.supplementaries.cant_bounce_off_awnings": {
+    "en": "Cant Bounce off Awnings"
+  },
+  "tag.entity_type.supplementaries.capture_blacklist": {
+    "en": "Cage Capture Blacklist"
+  },
+  "tag.entity_type.supplementaries.eats_fodder": {
+    "en": "Eats Fodder"
+  },
+  "tag.entity_type.supplementaries.flute_pet": {
+    "en": "Flute Pet"
+  },
+  "tag.entity_type.supplementaries.jar_baby_catchable": {
+    "en": "Jar Baby Catchable"
+  },
+  "tag.entity_type.supplementaries.jar_catchable": {
+    "en": "Jar Catchable"
+  },
+  "tag.entity_type.supplementaries.non_angerable": {
+    "en": "Non Cage Angerable"
+  },
+  "tag.entity_type.supplementaries.rotatable": {
+    "en": "Wrench Rotatable"
+  },
+  "tag.entity_type.supplementaries.tickable_when_captured": {
+    "en": "Tickable When Captured"
+  },
+  "tag.entity_type.supplementaries.urn_spawn": {
+    "en": "Urn Spawns"
+  },
+  "tag.item.supplementaries.altimeters": {
+    "en": "Altimeters",
+    "mod": "Altímetros"
+  },
+  "tag.item.supplementaries.awnings": {
+    "en": "Awnings",
+    "mod": "Toldos"
+  },
+  "tag.item.supplementaries.bamboo_spikes": {
+    "en": "Bamboo Spikes"
+  },
+  "tag.item.supplementaries.blackboard_black": {
+    "en": "Blackboard Black",
+    "mod": "Quadros-Negros Pretos"
+  },
+  "tag.item.supplementaries.blackboard_blue": {
+    "en": "Blackboard Blue",
+    "mod": "Quadros-Negros Azuis"
+  },
+  "tag.item.supplementaries.blackboard_brown": {
+    "en": "Blackboard Brown",
+    "mod": "Quadros-Negros Marrons"
+  },
+  "tag.item.supplementaries.blackboard_cyan": {
+    "en": "Blackboard Cyan",
+    "mod": "Quadros-Negros Cianos"
+  },
+  "tag.item.supplementaries.blackboard_gray": {
+    "en": "Blackboard Gray",
+    "mod": "Quadros-Negros Cinzas"
+  },
+  "tag.item.supplementaries.blackboard_green": {
+    "en": "Blackboard Green",
+    "mod": "Quadros-Negros Verdes"
+  },
+  "tag.item.supplementaries.blackboard_light_blue": {
+    "en": "Blackboard Light Blue",
+    "mod": "Quadros-Negros Azul-Claros"
+  },
+  "tag.item.supplementaries.blackboard_light_gray": {
+    "en": "Blackboard Light Gray",
+    "mod": "Quadros-Negros Cinza-Claros"
+  },
+  "tag.item.supplementaries.blackboard_lime": {
+    "en": "Blackboard Lime",
+    "mod": "Quadros-Negros Verdes-Limão"
+  },
+  "tag.item.supplementaries.blackboard_magenta": {
+    "en": "Blackboard Magenta",
+    "mod": "Quadros-Negros Magenta"
+  },
+  "tag.item.supplementaries.blackboard_orange": {
+    "en": "Blackboard Orange",
+    "mod": "Quadros-Negros Laranja"
+  },
+  "tag.item.supplementaries.blackboard_pink": {
+    "en": "Blackboard Pink",
+    "mod": "Quadros-Negros Rosas"
+  },
+  "tag.item.supplementaries.blackboard_purple": {
+    "en": "Blackboard Purple",
+    "mod": "Quadros-Negros Roxos"
+  },
+  "tag.item.supplementaries.blackboard_red": {
+    "en": "Blackboard Red",
+    "mod": "Quadros-Negros Vermelhos"
+  },
+  "tag.item.supplementaries.blackboard_white": {
+    "en": "Blackboard White",
+    "mod": "Quadros-Negros Brancos"
+  },
+  "tag.item.supplementaries.blackboard_yellow": {
+    "en": "Blackboard Yellow",
+    "mod": "Quadros-Negros Amarelos"
+  },
+  "tag.item.supplementaries.buntings": {
+    "en": "Buntings"
+  },
+  "tag.item.supplementaries.candle_holders": {
+    "en": "Candle Holders",
+    "mod": "Suportes de Vela"
+  },
+  "tag.item.supplementaries.cannon_boats": {
+    "en": "Cannon Boats"
+  },
+  "tag.item.supplementaries.causes_lightning_when_held": {
+    "en": "Causes Lightning When Held"
+  },
+  "tag.item.supplementaries.chains": {
+    "en": "Chains",
+    "mod": "Correntes"
+  },
+  "tag.item.supplementaries.chocolate_bars": {
+    "en": "Chocolate Bars"
+  },
+  "tag.item.supplementaries.cookies": {
+    "en": "Cookies",
+    "mod": "Biscoitos"
+  },
+  "tag.item.supplementaries.enchantable.stasis": {
+    "en": "Stasis",
+    "mod": "Encantável com Estática"
+  },
+  "tag.item.supplementaries.enchantable.selectable_container": {
+    "en": "Selectable Containers"
+  },
+  "tag.item.supplementaries.fire_sources": {
+    "en": "Fire Sources",
+    "mod": "Fontes de Fogo"
+  },
+  "tag.item.supplementaries.flags": {
+    "en": "Flags",
+    "mod": "Bandeiras"
+  },
+  "tag.item.supplementaries.flower_box_plantable": {
+    "en": "Flower Box Plantable",
+    "mod": "Plantáveis em Floreira"
+  },
+  "tag.item.supplementaries.flower_box_tall_plantable": {
+    "en": "Tall Flowers Plantable in Flower Box"
+  },
+  "tag.item.supplementaries.globes": {
+    "en": "Globes"
+  },
+  "tag.item.supplementaries.hourglass_dusts": {
+    "en": "Hourglass Dusts",
+    "mod": "Pós para Ampulheta"
+  },
+  "tag.item.supplementaries.hourglass_sands": {
+    "en": "Hourglass Sands",
+    "mod": "Areias para Ampulheta"
+  },
+  "tag.item.supplementaries.ignite_flint_blocks": {
+    "en": "Ignite Flint Blocks",
+    "mod": "Acende Blocos de Sílex"
+  },
+  "tag.item.supplementaries.item_shelves": {
+    "en": "Item Shelves"
+  },
+  "tag.item.supplementaries.jar_cookies": {
+    "en": "Jar Cookies"
+  },
+  "tag.item.supplementaries.keys": {
+    "en": "Keys",
+    "mod": "Chaves"
+  },
+  "tag.item.supplementaries.lunch_basket_blacklist": {
+    "en": "Lunch Basket Blacklist",
+    "mod": "Lista Negra da Lancheira"
+  },
+  "tag.item.supplementaries.overencumbering": {
+    "en": "Overencumbering",
+    "mod": "Sobrecarregante"
+  },
+  "tag.item.supplementaries.pancake_syrup": {
+    "en": "Pancake Syrup"
+  },
+  "tag.item.supplementaries.pedestal_downright": {
+    "en": "Pedestal Downright",
+    "mod": "Para Baixo no Pedestal"
+  },
+  "tag.item.supplementaries.pedestal_upright": {
+    "en": "Pedestal Upright",
+    "mod": "Para Cima no Pedestal"
+  },
+  "tag.item.supplementaries.placeable_books": {
+    "en": "Placeable Books",
+    "mod": "Livros Colocáveis"
+  },
+  "tag.item.supplementaries.presents": {
+    "en": "Presents",
+    "mod": "Presentes"
+  },
+  "tag.item.supplementaries.quiver_blacklist": {
+    "en": "Quiver Blacklist"
+  },
+  "tag.item.supplementaries.ropes": {
+    "en": "Ropes",
+    "mod": "Cordas"
+  },
+  "tag.item.supplementaries.sconces": {
+    "en": "Sconces",
+    "mod": "Arandelas"
+  },
+  "tag.item.supplementaries.shulker_blacklist": {
+    "en": "Shulker Blacklist",
+    "mod": "Lista Negra de Shulkers"
+  },
+  "tag.item.supplementaries.slingshot_blacklist": {
+    "en": "Slingshot Blacklist"
+  },
+  "tag.item.supplementaries.cannon_blacklist": {
+    "en": "Cannon Blacklist"
+  },
+  "tag.item.supplementaries.slingshot_damageable": {
+    "en": "Slingshot Damageable"
+  },
+  "tag.item.supplementaries.statue_swords": {
+    "en": "Statue Swords",
+    "mod": "Espadas para Estátua"
+  },
+  "tag.item.supplementaries.statue_tools": {
+    "en": "Statue Tools",
+    "mod": "Ferramentas para Estátua"
+  },
+  "tag.item.supplementaries.straw": {
+    "en": "Straw",
+    "mod": "Palha"
+  },
+  "tag.item.supplementaries.throwable_bricks": {
+    "en": "Throwable Bricks",
+    "mod": "Tijolos Arremessáveis"
+  },
+  "tag.item.supplementaries.throwable_slimeballs": {
+    "en": "Throwable Slimeballs"
+  },
+  "tag.item.supplementaries.timber_frames": {
+    "en": "Timber Frames"
+  },
+  "tag.item.supplementaries.trapped_presents": {
+    "en": "Trapped Presents",
+    "mod": "Presentes com Armadilha"
+  },
+  "tag.item.supplementaries.wattle_and_daubs": {
+    "en": "Wattle And Daubs"
+  },
+  "tag.item.supplementaries.way_signs": {
+    "en": "Way Signs"
+  },
+  "tag.potion.supplementaries.quiver_blacklist": {
+    "en": "Quiver Blacklist"
+  },
+  "tag.potion.supplementaries.tipped_spikes_blacklist": {
+    "en": "Tipped Spikes Blacklist"
+  },
+  "tag.worldgen.supplementaries.biome.has_basalt_ash": {
+    "en": "Has Basalt Ash"
+  },
+  "tag.worldgen.supplementaries.biome.has_cave_urns": {
+    "en": "Has Cave Urns"
+  },
+  "tag.worldgen.supplementaries.biome.has_road_signs": {
+    "en": "Has Road Signs"
+  },
+  "tag.worldgen.supplementaries.biome.has_wild_flax": {
+    "en": "Has Wild Flax"
+  },
+  "tag.worldgen.supplementaries.structure.adventure_map_destinations": {
+    "en": "Adventure Map Destinations"
+  },
+  "tag.worldgen.supplementaries.structure.road_sign_destinations": {
+    "en": "Way Sign Destinations"
+  },
   "trinkets.slot.chest.quiver": {
     "en": "Quiver",
     "mod": "Aljava"
@@ -2409,5 +2833,73 @@
   "wood_type.twilightforest.trans": {
     "en": "Transwood",
     "mod": "Transmadeira"
+  },
+  "tag.banner_pattern.supplementaries.pattern_item.dragon": {
+    "en": "Dragon"
+  },
+  "tag.block.supplementaries.barnacles_blacklist": {
+    "en": "Barnacles Blacklist"
+  },
+  "tag.block.supplementaries.buntings": {
+    "en": "Buntings"
+  },
+  "tag.block.supplementaries.cannon_tnts": {
+    "en": "Cannon Tnts"
+  },
+  "tag.block.supplementaries.faucet_cant_interact": {
+    "en": "Faucet Cant Interact"
+  },
+  "tag.block.supplementaries.fine_wood": {
+    "en": "Fine Wood"
+  },
+  "tag.block.supplementaries.globes": {
+    "en": "Globes"
+  },
+  "tag.block.supplementaries.ignited_by_explosion": {
+    "en": "Ignited By Explosion"
+  },
+  "tag.block.supplementaries.rotateable_in_creative": {
+    "en": "Rotateable In Creative"
+  },
+  "tag.block.supplementaries.sacks": {
+    "en": "Sacks"
+  },
+  "tag.block.supplementaries.un_moveable_by_ropes": {
+    "en": "Un Moveable By Ropes"
+  },
+  "tag.enchantment.supplementaries.galleon_treasure": {
+    "en": "Galleon Treasure"
+  },
+  "tag.entity_type.supplementaries.can_dismount_boats": {
+    "en": "Can Dismount Boats"
+  },
+  "tag.entity_type.supplementaries.can_entity_dismount_from": {
+    "en": "Can Entity Dismount From"
+  },
+  "tag.entity_type.supplementaries.can_slime": {
+    "en": "Can Slime"
+  },
+  "tag.entity_type.supplementaries.can_steer_boats": {
+    "en": "Can Steer Boats"
+  },
+  "tag.entity_type.supplementaries.can_use_cannon_boats": {
+    "en": "Can Use Cannon Boats"
+  },
+  "tag.item.supplementaries.quiver_whitelist": {
+    "en": "Quiver Whitelist"
+  },
+  "tag.item.supplementaries.sacks": {
+    "en": "Sacks",
+    "mod": "Sacos"
+  },
+  "tag.item.supplementaries.weapon_projectile_overlay_blacklist": {
+    "en": "Weapon Projectile Overlay Blacklist",
+    "mod": "Lista Negra de Sobreposição de Projéteis de Armas"
+  },
+  "tag.potion.supplementaries.tipped_spikes_finite_blacklist": {
+    "en": "Tipped Spikes Finite Blacklist"
+  },
+  "tag.worldgen.supplementaries.biome.has_way_signs": {
+    "en": "Has Way Signs"
   }
 }

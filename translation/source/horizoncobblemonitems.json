@@ -478,5 +478,74 @@
   },
   "itemGroup.horizoncobblemonitems.riding": {
     "en": "Riding Items"
+  },
+  "tag.item.horizoncobblemonitems.basket_balls": {
+    "en": "Baskét Balls"
+  },
+  "tag.item.horizoncobblemonitems.berries": {
+    "en": "Berries"
+  },
+  "tag.item.horizoncobblemonitems.bottle_caps": {
+    "en": "Bottle Caps"
+  },
+  "tag.item.horizoncobblemonitems.candies": {
+    "en": "Candies"
+  },
+  "tag.item.horizoncobblemonitems.carats": {
+    "en": "Carats"
+  },
+  "tag.item.horizoncobblemonitems.color_carats": {
+    "en": "Color Carats"
+  },
+  "tag.item.horizoncobblemonitems.distorted_berries": {
+    "en": "Distorted Berries"
+  },
+  "tag.item.horizoncobblemonitems.ev_items": {
+    "en": "EV Items"
+  },
+  "tag.item.horizoncobblemonitems.feathers": {
+    "en": "Feathers"
+  },
+  "tag.item.horizoncobblemonitems.flavor_mac_and_cheese": {
+    "en": "Flavor Mac and Cheese"
+  },
+  "tag.item.horizoncobblemonitems.hidden_machines": {
+    "en": "Hidden Machines"
+  },
+  "tag.item.horizoncobblemonitems.iv_items": {
+    "en": "IV Items"
+  },
+  "tag.item.horizoncobblemonitems.mac_and_cheese": {
+    "en": "Mac and Cheese"
+  },
+  "tag.item.horizoncobblemonitems.obsidian_bottle_caps": {
+    "en": "Obsidian Bottle Caps"
+  },
+  "tag.item.horizoncobblemonitems.phoenix_feathers": {
+    "en": "Phoenix Feathers"
+  },
+  "tag.item.horizoncobblemonitems.poke_treats": {
+    "en": "Poké Treats"
+  },
+  "tag.item.horizoncobblemonitems.pokemon_items": {
+    "en": "Pokémon Items"
+  },
+  "tag.item.horizoncobblemonitems.poryphones": {
+    "en": "Poryphones"
+  },
+  "tag.item.horizoncobblemonitems.set_hidden_machines": {
+    "en": "Set Hidden Machines"
+  },
+  "tag.item.horizoncobblemonitems.shadow_feathers": {
+    "en": "Shadow Feathers"
+  },
+  "tag.item.horizoncobblemonitems.silver_bottle_caps": {
+    "en": "Silver Bottle Caps"
+  },
+  "tag.item.horizoncobblemonitems.specific_obsidian_bottle_caps": {
+    "en": "Specific Obsidian Bottle Caps"
+  },
+  "tag.item.horizoncobblemonitems.specific_silver_bottle_caps": {
+    "en": "Specific Silver Bottle Caps"
   }
 }

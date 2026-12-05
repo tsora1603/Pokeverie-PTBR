@@ -2981,6 +2981,600 @@
   "screen.phase_choice.title": {
     "en": "Phase Choice"
   },
+  "tag.item.c.bones": {
+    "en": "Bones"
+  },
+  "tag.item.c.cobblestone": {
+    "en": "Cobblestone"
+  },
+  "tag.item.c.crops": {
+    "en": "Crops"
+  },
+  "tag.item.c.dirt": {
+    "en": "Dirt"
+  },
+  "tag.item.c.dusts": {
+    "en": "Dusts"
+  },
+  "tag.item.c.dusts.redstone": {
+    "en": "Redstone Dust"
+  },
+  "tag.item.c.dyes": {
+    "en": "Dyes"
+  },
+  "tag.item.c.feathers": {
+    "en": "Feathers"
+  },
+  "tag.item.c.foods": {
+    "en": "Food"
+  },
+  "tag.item.c.forge": {
+    "en": "c"
+  },
+  "tag.item.c.gems": {
+    "en": "Gems"
+  },
+  "tag.item.c.gems.diamond": {
+    "en": "Diamonds"
+  },
+  "tag.item.c.gems.emerald": {
+    "en": "Emeralds"
+  },
+  "tag.item.c.gems.lapis": {
+    "en": "Lapis Lazuli"
+  },
+  "tag.item.c.glass": {
+    "en": "Glass"
+  },
+  "tag.item.c.glass_panes": {
+    "en": "Glass Panes"
+  },
+  "tag.item.c.gravel": {
+    "en": "Gravel"
+  },
+  "tag.item.c.gunpowder": {
+    "en": "Gunpowder"
+  },
+  "tag.item.c.ingots": {
+    "en": "Ingots"
+  },
+  "tag.item.c.ingots.copper": {
+    "en": "Copper Ingots"
+  },
+  "tag.item.c.ingots.gold": {
+    "en": "Gold Ingots"
+  },
+  "tag.item.c.ingots.iron": {
+    "en": "Iron Ingots"
+  },
+  "tag.item.c.ingots.netherite": {
+    "en": "Netherite Ingots"
+  },
+  "tag.item.c.leather": {
+    "en": "Leather"
+  },
+  "tag.item.c.logs": {
+    "en": "Logs"
+  },
+  "tag.item.c.logs_that_burn": {
+    "en": "Burnable Logs"
+  },
+  "tag.item.c.mushrooms": {
+    "en": "Mushrooms"
+  },
+  "tag.item.c.nuggets": {
+    "en": "Nuggets"
+  },
+  "tag.item.c.nuggets.gold": {
+    "en": "Gold Nuggets"
+  },
+  "tag.item.c.nuggets.iron": {
+    "en": "Iron Nuggets"
+  },
+  "tag.item.c.ores": {
+    "en": "Ores"
+  },
+  "tag.item.c.ores.coal": {
+    "en": "Coal Ores"
+  },
+  "tag.item.c.ores.copper": {
+    "en": "Copper Ores"
+  },
+  "tag.item.c.ores.diamond": {
+    "en": "Diamond Ores"
+  },
+  "tag.item.c.ores.emerald": {
+    "en": "Emerald Ores"
+  },
+  "tag.item.c.ores.gold": {
+    "en": "Gold Ores"
+  },
+  "tag.item.c.ores.iron": {
+    "en": "Iron Ores"
+  },
+  "tag.item.c.planks": {
+    "en": "Planks"
+  },
+  "tag.item.c.rods": {
+    "en": "Rods"
+  },
+  "tag.item.c.rods.wooden": {
+    "en": "Wooden Rods"
+  },
+  "tag.item.c.sand": {
+    "en": "Sand"
+  },
+  "tag.item.c.seeds": {
+    "en": "Seeds"
+  },
+  "tag.item.c.stone": {
+    "en": "Stone"
+  },
+  "tag.item.c.storage_blocks": {
+    "en": "Storage Blocks"
+  },
+  "tag.item.c.storage_blocks.copper": {
+    "en": "Copper Blocks"
+  },
+  "tag.item.c.storage_blocks.gold": {
+    "en": "Gold Blocks"
+  },
+  "tag.item.c.storage_blocks.iron": {
+    "en": "Iron Blocks"
+  },
+  "tag.item.c.string": {
+    "en": "String"
+  },
+  "tag.item.c.tools": {
+    "en": "Tools"
+  },
+  "tag.item.c.wool": {
+    "en": "Wool"
+  },
+  "tag.item.forge.bones": {
+    "en": "Bones"
+  },
+  "tag.item.forge.cobblestone": {
+    "en": "Cobblestone"
+  },
+  "tag.item.forge.crops": {
+    "en": "Crops"
+  },
+  "tag.item.forge.dirt": {
+    "en": "Dirt"
+  },
+  "tag.item.forge.dusts": {
+    "en": "Dusts"
+  },
+  "tag.item.forge.dusts.redstone": {
+    "en": "Redstone Dust"
+  },
+  "tag.item.forge.dyes": {
+    "en": "Dyes"
+  },
+  "tag.item.forge.feathers": {
+    "en": "Feathers"
+  },
+  "tag.item.forge.foods": {
+    "en": "Food"
+  },
+  "tag.item.forge.forge": {
+    "en": "c"
+  },
+  "tag.item.forge.gems": {
+    "en": "Gems"
+  },
+  "tag.item.forge.gems.diamond": {
+    "en": "Diamonds"
+  },
+  "tag.item.forge.gems.emerald": {
+    "en": "Emeralds"
+  },
+  "tag.item.forge.gems.lapis": {
+    "en": "Lapis Lazuli"
+  },
+  "tag.item.forge.glass": {
+    "en": "Glass"
+  },
+  "tag.item.forge.glass_panes": {
+    "en": "Glass Panes"
+  },
+  "tag.item.forge.gravel": {
+    "en": "Gravel"
+  },
+  "tag.item.forge.gunpowder": {
+    "en": "Gunpowder"
+  },
+  "tag.item.forge.ingots": {
+    "en": "Ingots"
+  },
+  "tag.item.forge.ingots.copper": {
+    "en": "Copper Ingots"
+  },
+  "tag.item.forge.ingots.gold": {
+    "en": "Gold Ingots"
+  },
+  "tag.item.forge.ingots.iron": {
+    "en": "Iron Ingots"
+  },
+  "tag.item.forge.ingots.netherite": {
+    "en": "Netherite Ingots"
+  },
+  "tag.item.forge.leather": {
+    "en": "Leather"
+  },
+  "tag.item.forge.logs": {
+    "en": "Logs"
+  },
+  "tag.item.forge.logs_that_burn": {
+    "en": "Burnable Logs"
+  },
+  "tag.item.forge.mushrooms": {
+    "en": "Mushrooms"
+  },
+  "tag.item.forge.nuggets": {
+    "en": "Nuggets"
+  },
+  "tag.item.forge.nuggets.gold": {
+    "en": "Gold Nuggets"
+  },
+  "tag.item.forge.nuggets.iron": {
+    "en": "Iron Nuggets"
+  },
+  "tag.item.forge.ores": {
+    "en": "Ores"
+  },
+  "tag.item.forge.ores.coal": {
+    "en": "Coal Ores"
+  },
+  "tag.item.forge.ores.copper": {
+    "en": "Copper Ores"
+  },
+  "tag.item.forge.ores.diamond": {
+    "en": "Diamond Ores"
+  },
+  "tag.item.forge.ores.emerald": {
+    "en": "Emerald Ores"
+  },
+  "tag.item.forge.ores.gold": {
+    "en": "Gold Ores"
+  },
+  "tag.item.forge.ores.iron": {
+    "en": "Iron Ores"
+  },
+  "tag.item.forge.planks": {
+    "en": "Planks"
+  },
+  "tag.item.forge.rods": {
+    "en": "Rods"
+  },
+  "tag.item.forge.rods.wooden": {
+    "en": "Wooden Rods"
+  },
+  "tag.item.forge.sand": {
+    "en": "Sand"
+  },
+  "tag.item.forge.seeds": {
+    "en": "Seeds"
+  },
+  "tag.item.forge.stone": {
+    "en": "Stone"
+  },
+  "tag.item.forge.storage_blocks": {
+    "en": "Storage Blocks"
+  },
+  "tag.item.forge.storage_blocks.copper": {
+    "en": "Copper Blocks"
+  },
+  "tag.item.forge.storage_blocks.gold": {
+    "en": "Gold Blocks"
+  },
+  "tag.item.forge.storage_blocks.iron": {
+    "en": "Iron Blocks"
+  },
+  "tag.item.forge.string": {
+    "en": "String"
+  },
+  "tag.item.forge.tools": {
+    "en": "Tools"
+  },
+  "tag.item.forge.wool": {
+    "en": "Wool"
+  },
+  "tag.item.minecraft.acacia_logs": {
+    "en": "Acacia Logs"
+  },
+  "tag.item.minecraft.anvil": {
+    "en": "Anvil"
+  },
+  "tag.item.minecraft.arrows": {
+    "en": "Arrows"
+  },
+  "tag.item.minecraft.axes": {
+    "en": "Axes"
+  },
+  "tag.item.minecraft.axolotl_tempt_items": {
+    "en": "Axolotl Tempt Items"
+  },
+  "tag.item.minecraft.bamboo_blocks": {
+    "en": "Bamboo Blocks"
+  },
+  "tag.item.minecraft.banners": {
+    "en": "Banners"
+  },
+  "tag.item.minecraft.beacon_payment_items": {
+    "en": "Beacon Payment Items"
+  },
+  "tag.item.minecraft.beds": {
+    "en": "Beds"
+  },
+  "tag.item.minecraft.birch_logs": {
+    "en": "Birch Logs"
+  },
+  "tag.item.minecraft.boats": {
+    "en": "Boats"
+  },
+  "tag.item.minecraft.books": {
+    "en": "Books"
+  },
+  "tag.item.minecraft.bookshelf_books": {
+    "en": "Bookshelf Books"
+  },
+  "tag.item.minecraft.breaks_decorated_pots": {
+    "en": "Breaks Decorated Pots"
+  },
+  "tag.item.minecraft.buttons": {
+    "en": "Buttons"
+  },
+  "tag.item.minecraft.candles": {
+    "en": "Candles"
+  },
+  "tag.item.minecraft.cherry_logs": {
+    "en": "Cherry Logs"
+  },
+  "tag.item.minecraft.chest_boats": {
+    "en": "Boats with Chest"
+  },
+  "tag.item.minecraft.cluster_max_harvestables": {
+    "en": "Cluster Max Harvestables"
+  },
+  "tag.item.minecraft.coal_ores": {
+    "en": "Coal Ores"
+  },
+  "tag.item.minecraft.coals": {
+    "en": "Coals"
+  },
+  "tag.item.minecraft.compasses": {
+    "en": "Compasses"
+  },
+  "tag.item.minecraft.completes_find_tree_tutorial": {
+    "en": "Completes Find Tree Tutorial"
+  },
+  "tag.item.minecraft.copper_ores": {
+    "en": "Copper Ores"
+  },
+  "tag.item.minecraft.creeper_drop_music_discs": {
+    "en": "Creeper Drop Music Discs"
+  },
+  "tag.item.minecraft.creeper_igniters": {
+    "en": "Creeper Igniters"
+  },
+  "tag.item.minecraft.crimson_stems": {
+    "en": "Crimson Stems"
+  },
+  "tag.item.minecraft.dampens_vibrations": {
+    "en": "Dampens Vibrations"
+  },
+  "tag.item.minecraft.dark_oak_logs": {
+    "en": "Dark Oak Logs"
+  },
+  "tag.item.minecraft.decorated_pot_ingredients": {
+    "en": "Decorated Pot Ingredients"
+  },
+  "tag.item.minecraft.decorated_pot_sherds": {
+    "en": "Decorated Pot Sherds"
+  },
+  "tag.item.minecraft.diamond_ores": {
+    "en": "Diamond Ores"
+  },
+  "tag.item.minecraft.dirt": {
+    "en": "Dirt"
+  },
+  "tag.item.minecraft.doors": {
+    "en": "Doors"
+  },
+  "tag.item.minecraft.emerald_ores": {
+    "en": "Emerald Ores"
+  },
+  "tag.item.minecraft.fence_gates": {
+    "en": "Fence Gates"
+  },
+  "tag.item.minecraft.fences": {
+    "en": "Fences"
+  },
+  "tag.item.minecraft.fishes": {
+    "en": "Fishes"
+  },
+  "tag.item.minecraft.flowers": {
+    "en": "Flowers"
+  },
+  "tag.item.minecraft.fox_food": {
+    "en": "Fox Food"
+  },
+  "tag.item.minecraft.freeze_immune_wearables": {
+    "en": "Freeze Immune Wearables"
+  },
+  "tag.item.minecraft.gold_ores": {
+    "en": "Gold Ores"
+  },
+  "tag.item.minecraft.hanging_signs": {
+    "en": "Hanging Signs"
+  },
+  "tag.item.minecraft.hoes": {
+    "en": "Hoes"
+  },
+  "tag.item.minecraft.iron_ores": {
+    "en": "Iron Ores"
+  },
+  "tag.item.minecraft.jungle_logs": {
+    "en": "Jungle Logs"
+  },
+  "tag.item.minecraft.lapis_ores": {
+    "en": "Lapis Lazuli Ores"
+  },
+  "tag.item.minecraft.leaves": {
+    "en": "Leaves"
+  },
+  "tag.item.minecraft.lectern_books": {
+    "en": "Lectern Books"
+  },
+  "tag.item.minecraft.logs": {
+    "en": "Logs"
+  },
+  "tag.item.minecraft.logs_that_burn": {
+    "en": "Burnable Logs"
+  },
+  "tag.item.minecraft.mangrove_logs": {
+    "en": "Mangrove Logs"
+  },
+  "tag.item.minecraft.music_discs": {
+    "en": "Music Discs"
+  },
+  "tag.item.minecraft.non_flammable_wood": {
+    "en": "Non-Flammable Wood"
+  },
+  "tag.item.minecraft.noteblock_top_instruments": {
+    "en": "Noteblock Top Instruments"
+  },
+  "tag.item.minecraft.oak_logs": {
+    "en": "Oak Logs"
+  },
+  "tag.item.minecraft.pickaxes": {
+    "en": "Pickaxes"
+  },
+  "tag.item.minecraft.piglin_loved": {
+    "en": "Piglin Loved Items"
+  },
+  "tag.item.minecraft.piglin_repellents": {
+    "en": "Piglin Repellents"
+  },
+  "tag.item.minecraft.planks": {
+    "en": "Planks"
+  },
+  "tag.item.minecraft.rails": {
+    "en": "Rails"
+  },
+  "tag.item.minecraft.redstone_ores": {
+    "en": "Redstone Ores"
+  },
+  "tag.item.minecraft.sand": {
+    "en": "Sand"
+  },
+  "tag.item.minecraft.saplings": {
+    "en": "Saplings"
+  },
+  "tag.item.minecraft.shovels": {
+    "en": "Shovels"
+  },
+  "tag.item.minecraft.signs": {
+    "en": "Signs"
+  },
+  "tag.item.minecraft.slabs": {
+    "en": "Slabs"
+  },
+  "tag.item.minecraft.small_flowers": {
+    "en": "Small Flowers"
+  },
+  "tag.item.minecraft.smelts_to_glass": {
+    "en": "Smelts to Glass"
+  },
+  "tag.item.minecraft.sniffer_food": {
+    "en": "Sniffer Food"
+  },
+  "tag.item.minecraft.soul_fire_base_blocks": {
+    "en": "Soul Fire Base Blocks"
+  },
+  "tag.item.minecraft.spruce_logs": {
+    "en": "Spruce Logs"
+  },
+  "tag.item.minecraft.stairs": {
+    "en": "Stairs"
+  },
+  "tag.item.minecraft.stone_bricks": {
+    "en": "Stone Bricks"
+  },
+  "tag.item.minecraft.stone_buttons": {
+    "en": "Stone Buttons"
+  },
+  "tag.item.minecraft.stone_crafting_materials": {
+    "en": "Stone Crafting Materials"
+  },
+  "tag.item.minecraft.stone_tool_materials": {
+    "en": "Stone Tool Materials"
+  },
+  "tag.item.minecraft.swords": {
+    "en": "Swords"
+  },
+  "tag.item.minecraft.tall_flowers": {
+    "en": "Tall Flowers"
+  },
+  "tag.item.minecraft.terracotta": {
+    "en": "Terracotta"
+  },
+  "tag.item.minecraft.tools": {
+    "en": "Tools"
+  },
+  "tag.item.minecraft.trapdoors": {
+    "en": "Trapdoors"
+  },
+  "tag.item.minecraft.trim_materials": {
+    "en": "Armor Trim Materials"
+  },
+  "tag.item.minecraft.trim_templates": {
+    "en": "Armor Trim Templates"
+  },
+  "tag.item.minecraft.trimmable_armor": {
+    "en": "Trimmable Armor"
+  },
+  "tag.item.minecraft.villager_plantable_seeds": {
+    "en": "Villager Plantable Seeds"
+  },
+  "tag.item.minecraft.walls": {
+    "en": "Walls"
+  },
+  "tag.item.minecraft.warped_stems": {
+    "en": "Warped Stems"
+  },
+  "tag.item.minecraft.wart_blocks": {
+    "en": "Wart Blocks"
+  },
+  "tag.item.minecraft.wooden_buttons": {
+    "en": "Wooden Buttons"
+  },
+  "tag.item.minecraft.wooden_doors": {
+    "en": "Wooden Doors"
+  },
+  "tag.item.minecraft.wooden_fences": {
+    "en": "Wooden Fences"
+  },
+  "tag.item.minecraft.wooden_pressure_plates": {
+    "en": "Wooden Pressure Plates"
+  },
+  "tag.item.minecraft.wooden_slabs": {
+    "en": "Wooden Slabs"
+  },
+  "tag.item.minecraft.wooden_stairs": {
+    "en": "Wooden Stairs"
+  },
+  "tag.item.minecraft.wooden_trapdoors": {
+    "en": "Wooden Trapdoors"
+  },
+  "tag.item.minecraft.wool": {
+    "en": "Wool"
+  },
+  "tag.item.minecraft.wool_carpets": {
+    "en": "Wool Carpets"
+  },
   "arc_quest.collection.demo.entry.zombie.name": {
     "en": "Zombie"
   },

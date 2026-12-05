@@ -68,6 +68,12 @@
   "item_group.badgebox.badge_box_tab": {
     "en": "Badges"
   },
+  "tag.item.badgebox.badges": {
+    "en": "Badges"
+  },
+  "tag.item.badgebox.ribbons": {
+    "en": "Ribbons"
+  },
   "item.badgebox.ribbon.tooltip": {
     "en": "A testament to your unrivaled might among legends"
   },

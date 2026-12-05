@@ -186,6 +186,16 @@
     "en": "Old PokéNav",
     "mod": "PokéNav Antiga"
   },
+  "tag.item.cobblenav.pokenav": {
+    "en": "PokéNav"
+  },
+  "tag.item.cobblenav.dyed_pokenav": {
+    "en": "Dyed PokéNav",
+    "mod": "PokéNav Tingida"
+  },
+  "tag.item.cobblenav.pokefinder": {
+    "en": "PokéFinder"
+  },
   "gui.cobblenav.menu.location.screen": {
     "en": "The location screen displays all possible Pokémon that can spawn in your area, separated by buckets. Tooltips that appear when you hover over a Pokémon display more detailed information, as well as the conditions that affected the chance of spawning in your particular case."
   },

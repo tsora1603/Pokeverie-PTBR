@@ -535,6 +535,150 @@
     "en": "Containers and entities looted",
     "mod": "Contêineres e entidades saqueados"
   },
+  "tag.block.lootr.barrels": {
+    "en": "Lootr Barrels",
+    "mod": "Barris de Lootr"
+  },
+  "tag.block.lootr.cats_can_block": {
+    "en": "Blocks Cats Can Sit On",
+    "mod": "Blocos em que Gatos Podem Sentar"
+  },
+  "tag.block.lootr.chests": {
+    "en": "Lootr Chests",
+    "mod": "Baús de Lootr"
+  },
+  "tag.block.lootr.containers": {
+    "en": "Lootr Containers",
+    "mod": "Contêineres de Lootr"
+  },
+  "tag.block.lootr.convert.barrels": {
+    "en": "Blocks that Convert to Lootr Barrels",
+    "mod": "Blocos que se Convertem em Barris Lootr"
+  },
+  "tag.block.lootr.convert.blacklist": {
+    "en": "Blocks that are blocked from being converted to Lootr Containers",
+    "mod": "Blocos que estão bloqueados de serem convertidos em Contêineres Lootr"
+  },
+  "tag.block.lootr.convert.blocks": {
+    "en": "All Blocks that Convert to Lootr Containers",
+    "mod": "Todos os Blocos que se Convertem em Contêineres Lootr"
+  },
+  "tag.block.lootr.convert.chests": {
+    "en": "Blocks that Convert to Lootr Chests",
+    "mod": "Blocos que se Convertem em Baús Lootr"
+  },
+  "tag.block.lootr.convert.custom_eligible": {
+    "en": "Custom Inventory Eligible Target Blocks",
+    "mod": "Blocos Alvo Elegíveis para Inventário Personalizado"
+  },
+  "tag.block.lootr.convert.gravels": {
+    "en": "Blocks that Convert to Suspicious Lootr Gravels",
+    "mod": "Blocos que se Convertem em Cascalhos Suspeitos Lootr"
+  },
+  "tag.block.lootr.convert.pots": {
+    "en": "Blocks that Convert to Lootr Pots",
+    "mod": "Blocos que se Convertem em Vasos Lootr"
+  },
+  "tag.block.lootr.convert.sands": {
+    "en": "Blocks that Convert to Suspicious Lootr Sands",
+    "mod": "Blocos que se Convertem em Areias Suspeitas Lootr"
+  },
+  "tag.block.lootr.convert.shulkers": {
+    "en": "Blocks that Convert to Lootr Shulkers",
+    "mod": "Blocos que se Convertem em Shulkers Lootr"
+  },
+  "tag.block.lootr.convert.trapped_chests": {
+    "en": "Blocks that Convert to Trapped Lootr Chests",
+    "mod": "Blocos que se Convertem em Baús com Armadilha Lootr"
+  },
+  "tag.block.lootr.gravels": {
+    "en": "Suspicious Lootr Gravels",
+    "mod": "Cascalho Suspeito do Lootr"
+  },
+  "tag.block.lootr.interact_whitelist_blocks": {
+    "en": "Blocks That Bypass Spawn Protection Interaction Disabling",
+    "mod": "Blocos que Ignoram a Desativação de Interação da Proteção de Spawn"
+  },
+  "tag.block.lootr.non_blocking": {
+    "en": "Blocks That Do Not Prevent Opening Chests",
+    "mod": "Blocos que Não Impedem a Abertura de Baús"
+  },
+  "tag.block.lootr.pots": {
+    "en": "Lootr Pots",
+    "mod": "Vasos Lootr"
+  },
+  "tag.block.lootr.sands": {
+    "en": "Suspicious Lootr Sands",
+    "mod": "Areia Suspeita do Lootr"
+  },
+  "tag.block.lootr.shulkers": {
+    "en": "Lootr Shulkers",
+    "mod": "Shulkers de Lootr"
+  },
+  "tag.block.lootr.trapped_chests": {
+    "en": "Trapped Lootr Chests",
+    "mod": "Baús de Lootr Presos"
+  },
+  "tag.entity_type.lootr.blacklist": {
+    "en": "Entities that Do Not Convert to Lootr Containers",
+    "mod": "Entidades que Não se Convertem em Contêineres Lootr"
+  },
+  "tag.entity_type.lootr.containers": {
+    "en": "Lootr Containers",
+    "mod": "Contêineres de Lootr"
+  },
+  "tag.entity_type.lootr.convert.entities": {
+    "en": "Entities that Convert to Lootr Containers",
+    "mod": "Entidades que se Convertem em Contêineres Lootr"
+  },
+  "tag.entity_type.lootr.convert.minecarts": {
+    "en": "Minecarts that can convert to Lootr carts",
+    "mod": "Carrinhos que Podem se Converter em Carrinhos Lootr"
+  },
+  "tag.entity_type.lootr.item_frames": {
+    "en": "Lootr Item Frames",
+    "mod": "Molduras Lootr"
+  },
+  "tag.entity_type.lootr.minecarts": {
+    "en": "Lootr Minecarts",
+    "mod": "Carrinhos Lootr"
+  },
+  "tag.item.lootr.barrels": {
+    "en": "Lootr Barrels",
+    "mod": "Barris de Lootr"
+  },
+  "tag.item.lootr.chests": {
+    "en": "Lootr Chests",
+    "mod": "Baús de Lootr"
+  },
+  "tag.item.lootr.containers": {
+    "en": "Lootr Containers",
+    "mod": "Contêineres de Lootr"
+  },
+  "tag.item.lootr.convert.item_frame_blacklist": {
+    "en": "Item Frame Item Blacklist",
+    "mod": "Lista Negra de Itens de Moldura"
+  },
+  "tag.item.lootr.gravels": {
+    "en": "Suspicious Lootr Gravels",
+    "mod": "Cascalho Suspeito do Lootr"
+  },
+  "tag.item.lootr.pots": {
+    "en": "Lootr Pots",
+    "mod": "Vasos Lootr"
+  },
+  "tag.item.lootr.sands": {
+    "en": "Suspicious Lootr Sands",
+    "mod": "Areia Suspeita do Lootr"
+  },
+  "tag.item.lootr.shulkers": {
+    "en": "Lootr Shulkers",
+    "mod": "Shulkers de Lootr"
+  },
+  "tag.item.lootr.trapped_chests": {
+    "en": "Trapped Lootr Chests",
+    "mod": "Baús de Lootr Presos"
+  },
   "text.autoconfig.lootr.option.breaking": {
     "en": "Breaking",
     "mod": "Quebrando"

@@ -1724,5 +1724,59 @@
   "player.villager_reputation": {
     "en": "Villager Reputation",
     "mod": "Reputação com aldeão"
+  },
+  "tag.block.artifacts.campsite_chests": {
+    "en": "Campsite Chests",
+    "mod": "Baús de Acampamento"
+  },
+  "tag.block.artifacts.mineable.digging_claws": {
+    "en": "Mineable With Digging Claws",
+    "mod": "Minerável com Garras de Escavação"
+  },
+  "tag.block.artifacts.rooted_boots_grass": {
+    "en": "Rooted Boots Grass",
+    "mod": "Grama das Botas Enraizadas"
+  },
+  "tag.block.artifacts.snow_layers": {
+    "en": "Snow Layers",
+    "mod": "Camadas de Neve"
+  },
+  "tag.entity_type.artifacts.creepers": {
+    "en": "Creepers"
+  },
+  "tag.item.artifacts.artifacts": {
+    "en": "Artifacts"
+  },
+  "tag.item.artifacts.slot.all": {
+    "en": "Any Slot Equipable Artifacts",
+    "mod": "Artefatos Equipáveis em Qualquer Espaço"
+  },
+  "tag.item.artifacts.slot.belt": {
+    "en": "Belt Slot Equipable Artifacts",
+    "mod": "Artefatos Equipáveis no Espaço de Cinto"
+  },
+  "tag.item.artifacts.slot.face": {
+    "en": "Face Slot Equipable Artifacts",
+    "mod": "Artefatos Equipáveis no Espaço de Rosto"
+  },
+  "tag.item.artifacts.slot.feet": {
+    "en": "Feet Slot Equipable Artifacts",
+    "mod": "Artefatos Equipáveis no Espaço de Pés"
+  },
+  "tag.item.artifacts.slot.hands": {
+    "en": "Hands Slot Equipable Artifacts",
+    "mod": "Artefatos Equipáveis no Espaço de Mãos"
+  },
+  "tag.item.artifacts.slot.head": {
+    "en": "Head Slot Equipable Artifacts",
+    "mod": "Artefatos Equipáveis no Espaço de Cabeça"
+  },
+  "tag.item.artifacts.slot.necklace": {
+    "en": "Necklace Slot Equipable Artifacts",
+    "mod": "Artefatos Equipáveis no Espaço de Colar"
+  },
+  "tag.mob_effect.artifacts.antidote_vessel_cancellable": {
+    "en": "Antidote Vessel Cancellable",
+    "mod": "Cancelável pelo Receptáculo de Antídoto"
   }
 }

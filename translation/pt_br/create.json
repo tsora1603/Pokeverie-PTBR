@@ -39,5 +39,7 @@
   "create.train_map.train_at_station": " >| %1$s",
   "create.train_map.train_moving_to_station": " >> %1$s (%2$sm)",
   "fluid.create.chocolate": "Chocolate",
-  "itemGroup.create.base": "Create"
+  "itemGroup.create.base": "Create",
+  "tag.fluid.c.chocolate": "Chocolate",
+  "tag.item.c.foods.dough.wheat": "Massas de trigo"
 }

@@ -305,6 +305,50 @@
   "__Tags": {
     "en": "Tag Names for Recipe Viewers"
   },
+  "tag.item.bookshelf.creative_tab.minecraft.colored_blocks": {
+    "en": "Colored Blocks Tab",
+    "mod": "Aba de Blocos Coloridos"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.food_and_drinks": {
+    "en": "Food and Drinks Tab",
+    "mod": "Aba de Comidas e Bebidas"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.spawn_eggs": {
+    "en": "Spawn Eggs Tab",
+    "mod": "Aba de Ovos de Invocação"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.redstone_blocks": {
+    "en": "Redstone Tab",
+    "mod": "Aba de Redstone"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.op_blocks": {
+    "en": "OP/Admin Tab",
+    "mod": "Aba de OP/Admin"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.combat": {
+    "en": "Combat Tab",
+    "mod": "Aba de Combate"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.building_blocks": {
+    "en": "Building Blocks Tab",
+    "mod": "Aba de Blocos de Construção"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.tools_and_utilities": {
+    "en": "Tools & Utilities Tab",
+    "mod": "Aba de Ferramentas e Utilidades"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.natural_blocks": {
+    "en": "Natural Blocks Tab",
+    "mod": "Aba de Blocos Naturais"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.functional_blocks": {
+    "en": "Functional Blocks Tab",
+    "mod": "Aba de Blocos Funcionais"
+  },
+  "tag.item.bookshelf.creative_tab.minecraft.ingredients": {
+    "en": "Ingredients Tab",
+    "mod": "Aba de Ingredientes"
+  },
   "tooltips.bookshelf.loot.unknown": {
     "en": "Unknown Drop",
     "mod": "Drop Desconhecido"

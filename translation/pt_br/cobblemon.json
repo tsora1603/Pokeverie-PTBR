@@ -5698,6 +5698,8 @@
   "painting.cobblemon.premonition.title": "Premonição",
   "painting.cobblemon.slumber.author": "PKMNCC",
   "painting.cobblemon.slumber.title": "Sono Profundo",
+  "tag.item.cobblemon.mochis": "Mochis",
+  "tag.item.cobblemon.pokedex": "Pokédexes",
   "tooltip.cobblemon.poke_puff.friendship_decrease": "-%1$s Amizade para outras Naturezas",
   "tooltip.cobblemon.poke_puff.friendship_increase": "+%1$s Amizade para Naturezas %2$s",
   "tooltip.cobblemon.poke_puff.nature.neutral": "Neutro",

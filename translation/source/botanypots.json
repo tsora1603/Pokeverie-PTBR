@@ -90,6 +90,78 @@
     "en": "The item becomes effectively useless when used by players. Negates durability damage when used in a Botany Pot.",
     "mod": "O item se torna efetivamente inútil quando usado por jogadores. Nega o dano de durabilidade quando usado em um Vaso de Botânica."
   },
+  "tag.item.botanypots.soil.mushroom": {
+    "en": "Mushroom Soil",
+    "mod": "Solo de Cogumelo"
+  },
+  "tag.item.botanypots.soil.snow": {
+    "en": "Snowy Soil",
+    "mod": "Solo Nevado"
+  },
+  "tag.item.botanypots.soil.jungle_log": {
+    "en": "Jungle Wood Soil",
+    "mod": "Solo de Madeira da Selva"
+  },
+  "tag.item.botanypots.soil.water": {
+    "en": "Watery Soil",
+    "mod": "Solo Aquoso"
+  },
+  "tag.item.botanypots.botany_pots": {
+    "en": "All Botany Pots",
+    "mod": "Todos os Vasos de Botânica"
+  },
+  "tag.item.botanypots.soil.moss": {
+    "en": "Mossy Soil",
+    "mod": "Solo Musgoso"
+  },
+  "tag.item.botanypots.soil.end": {
+    "en": "Ender Soil",
+    "mod": "Solo do End"
+  },
+  "tag.item.botanypots.soil.nether": {
+    "en": "Nether Soil",
+    "mod": "Solo do Nether"
+  },
+  "tag.item.botanypots.soil.soul_sand": {
+    "en": "Soul Soil",
+    "mod": "Solo de Areia de Almas"
+  },
+  "tag.item.botanypots.soil.sand": {
+    "en": "Sandy Soil",
+    "mod": "Solo Arenoso"
+  },
+  "tag.item.botanypots.soil.dirt": {
+    "en": "Dirt Soil",
+    "mod": "Solo de Terra"
+  },
+  "tag.item.botanypots.harvest_items": {
+    "en": "Valid Harvest Tools",
+    "mod": "Ferramentas de Colheita Válidas"
+  },
+  "tag.item.botanypots.soil.lava": {
+    "en": "Lava Soil",
+    "mod": "Solo de Lava"
+  },
+  "tag.item.botanypots.crop_generator_ignores": {
+    "en": "Ignored Crop Candidates",
+    "mod": "Candidatos a Cultivo Ignorados"
+  },
+  "tag.item.botanypots.soil_generator_ignores": {
+    "en": "Ignored Soil Candidates",
+    "mod": "Candidatos a Solo Ignorados"
+  },
+  "tag.enchantment.botanypots.negate_harvest_damage": {
+    "en": "Negates Harvest Damage",
+    "mod": "Nega Dano de Colheita"
+  },
+  "tag.enchantment.botanypots.increase_pot_growth": {
+    "en": "Increase Growth Rate",
+    "mod": "Aumenta a Taxa de Crescimento"
+  },
+  "tag.block.botanypots.botany_pots": {
+    "en": "All Botany Pots",
+    "mod": "Todos os Vasos de Botânica"
+  },
   "block.botanypots.terracotta_botany_pot": {
     "en": "Botany Pot",
     "mod": "Vaso de Botânica"

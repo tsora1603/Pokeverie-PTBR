@@ -1,4 +1,128 @@
 {
+  "tag.item.c.dyes.black": {
+    "en": "Black Dyes",
+    "mod": "Corantes Pretos"
+  },
+  "tag.item.c.dyes.blue": {
+    "en": "Blue Dyes",
+    "mod": "Corantes Azuis"
+  },
+  "tag.item.c.dyes.brown": {
+    "en": "Brown Dyes",
+    "mod": "Corantes Marrons"
+  },
+  "tag.item.c.dyes.cyan": {
+    "en": "Cyan Dyes",
+    "mod": "Corantes Ciano"
+  },
+  "tag.item.c.dyes.gray": {
+    "en": "Gray Dyes",
+    "mod": "Corantes Cinza"
+  },
+  "tag.item.c.dyes.green": {
+    "en": "Green Dyes",
+    "mod": "Corantes Verdes"
+  },
+  "tag.item.c.dyes.light_blue": {
+    "en": "Light Blue Dyes",
+    "mod": "Corantes Azul-claros"
+  },
+  "tag.item.c.dyes.light_gray": {
+    "en": "Light Gray Dyes",
+    "mod": "Corantes Cinza-claros"
+  },
+  "tag.item.c.dyes.lime": {
+    "en": "Lime Dyes",
+    "mod": "Corantes Lima"
+  },
+  "tag.item.c.dyes.magenta": {
+    "en": "Magenta Dyes",
+    "mod": "Corantes Magenta"
+  },
+  "tag.item.c.dyes.orange": {
+    "en": "Orange Dyes",
+    "mod": "Corantes Laranja"
+  },
+  "tag.item.c.dyes.pink": {
+    "en": "Pink Dyes",
+    "mod": "Corantes Rosa"
+  },
+  "tag.item.c.dyes.purple": {
+    "en": "Purple Dyes",
+    "mod": "Corantes Roxos"
+  },
+  "tag.item.c.dyes.red": {
+    "en": "Red Dyes",
+    "mod": "Corantes Vermelhos"
+  },
+  "tag.item.c.dyes.white": {
+    "en": "White Dyes",
+    "mod": "Corantes Brancos"
+  },
+  "tag.item.c.dyes.yellow": {
+    "en": "Yellow Dyes",
+    "mod": "Corantes Amarelos"
+  },
+  "tag.item.c.cooking_oil": {
+    "en": "Cooking Oil",
+    "mod": "Óleo de Cozinha"
+  },
+  "tag.item.c.gems.diamond": {
+    "en": "Diamonds",
+    "mod": "Diamantes"
+  },
+  "tag.item.c.dyes": {
+    "en": "Dyes",
+    "mod": "Corantes"
+  },
+  "tag.item.c.eggs": {
+    "en": "Eggs",
+    "mod": "Ovos"
+  },
+  "tag.item.c.gems.emerald": {
+    "en": "Emeralds",
+    "mod": "Esmeraldas"
+  },
+  "tag.item.c.gems": {
+    "en": "Gems",
+    "mod": "Gemas"
+  },
+  "tag.item.c.nuggets.gold": {
+    "en": "Gold Nuggets",
+    "mod": "Pepitas de Ouro"
+  },
+  "tag.item.c.ingots": {
+    "en": "Ingots",
+    "mod": "Lingotes"
+  },
+  "tag.item.c.ingots.iron": {
+    "en": "Iron Ingots",
+    "mod": "Lingotes de Ferro"
+  },
+  "tag.item.c.nuggets.iron": {
+    "en": "Iron Nuggets",
+    "mod": "Pepitas de Ferro"
+  },
+  "tag.item.c.nuggets": {
+    "en": "Nuggets",
+    "mod": "Pepitas"
+  },
+  "tag.item.c.ores": {
+    "en": "Ores",
+    "mod": "Minérios"
+  },
+  "tag.item.c.stones": {
+    "en": "Stones",
+    "mod": "Pedras"
+  },
+  "tag.item.c.chests.chests": {
+    "en": "Wooden Chests",
+    "mod": "Baús de Madeira"
+  },
+  "tag.item.c.rods.wooden": {
+    "en": "Wooden Rods",
+    "mod": "Varetas de Madeira"
+  },
   "disconnect.balm.mod_missing_on_server": {
     "en": "The server does not have %s installed. Please remove the mod from your game or install it on the server as well.",
     "mod": "O servidor não possui o %s instalado. Por favor, remova o mod do seu jogo ou instale-o no servidor também."

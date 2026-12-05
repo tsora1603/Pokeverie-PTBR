@@ -34,5 +34,11 @@
   },
   "message.cobblemonexpall.ev_sharing.disabled": {
     "en": "EV sharing disabled"
+  },
+  "tag.item.accessories.exp_all": {
+    "en": "Exp All Slot Items"
+  },
+  "tag.item.curios.exp_all": {
+    "en": "Exp All Slot Items"
   }
 }

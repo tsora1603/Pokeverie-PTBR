@@ -38,7 +38,7 @@
   "battle.cobblemonraiddens.raid_energy": "Uma explosão de energia foi liberada de %1$s!",
   "battle.cobblemonraiddens.reset.boss": "%1$s limpou seus próprios efeitos negativos!",
   "battle.cobblemonraiddens.reset.player": "%1$s anulou as melhorias de stats da sua equipe!",
-  "block.cobblemonraiddens.deepslate_raidite_ore": "Minério de Raidita de Ardósia Abissal",
+  "block.cobblemonraiddens.deepslate_raidite_ore": "Minério de Raidita de Ardósia",
   "block.cobblemonraiddens.raidite_ore": "Minério de Raidita",
   "category.cobblemonraiddens.raid_dens": "Tocas de Raid",
   "cobblemon.battle.heal.bagitemcheerheal": "%1$s recuperou PV com o Apoio de Cura!",
@@ -152,6 +152,7 @@
   "stat.cobblemonraiddens.tier_six_completed": "Invasões de nível seis concluídas",
   "stat.cobblemonraiddens.tier_seven_completed": "Invasões de nível sete concluídas",
   "stat.cobblemonraiddens.adventure_completed": "Aventuras de Raid concluídas",
+  "tag.item.cobblemonraiddens.raidite_ores": "Minérios de Raidita",
   "text.autoconfig.cobblemonraiddens/client.option.beam_strength_adventure": "Sinalizador de Aventura de Raid",
   "xei.cobblemonraiddens.raid_shard": "Conclua Invasões com este item no inventário para acumular energia de Invasão aos poucos. Quando o Fragmento de Invasão estiver cheio, clique com o botão direito para transformá-lo em um Cristal da Toca de Invasão, que pode ser colocado no mundo."
 }

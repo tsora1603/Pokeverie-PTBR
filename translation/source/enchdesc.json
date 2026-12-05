@@ -171,10 +171,6 @@
     "en": "Hold shift to view enchantment descriptions.",
     "mod": "Segure Shift para ver as descrições dos encantamentos."
   },
-  "__comment_jei": {
-    "en": "JEI Compat",
-    "mod": "Compatibilidade com JEI"
-  },
   "enchdesc.jei.compatible_items.title": {
     "en": "Compatible Items",
     "mod": "Itens Compatíveis"

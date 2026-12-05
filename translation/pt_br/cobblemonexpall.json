@@ -10,5 +10,7 @@
   "message.cobblemonexpall.exp_sharing.enabled": "Compartilhamento de EXP ativado",
   "message.cobblemonexpall.exp_sharing.disabled": "Compartilhamento de EXP desativado",
   "message.cobblemonexpall.ev_sharing.enabled": "Compartilhamento de EVs ativado",
-  "message.cobblemonexpall.ev_sharing.disabled": "Compartilhamento de EVs desativado"
+  "message.cobblemonexpall.ev_sharing.disabled": "Compartilhamento de EVs desativado",
+  "tag.item.accessories.exp_all": "Itens do espaço do Exp. All",
+  "tag.item.curios.exp_all": "Itens do espaço do Exp. All"
 }

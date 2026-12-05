@@ -1,7 +1,6 @@
 {
   "_doc": "O jogo roda em Português (Brasil). O pack gera assets/<ns>/lang/pt_br.json. Uma chave entra na fonte quando o mod não traz pt_br para ela (ou traz o texto igual ao inglês); se o mod já traz pt_br, ele vale até que translation/pt_br/<ns>.json o substitua. keep_english força o texto em inglês (nomes de golpes e de Pokémon).",
   "global_exclude": [
-    "^tag\\.",
     "(^|\\.)config(\\.|$)",
     "^text\\.autoconfig",
     "\\.configuration\\.",
@@ -21,7 +20,6 @@
     "resourcefulconfig",
     "euphoria_patcher",
     "owo",
-    "sodium",
     "fabric-convention-tags-v2",
     "c",
     "entity_model_features",

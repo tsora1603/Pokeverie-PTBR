@@ -672,6 +672,13 @@
   "stat.cobblemonraiddens.adventure_completed": {
     "en": "Raid Adventures Completed"
   },
+  "tag.item.cobblemonraiddens.raid_den_keys": {
+    "en": "Raid Den Key",
+    "mod": "Chave da Toca de Invasão"
+  },
+  "tag.item.cobblemonraiddens.raidite_ores": {
+    "en": "Raidite Ores"
+  },
   "text.autoconfig.cobblemonraiddens/client.title": {
     "en": "Cobblemon Raid Dens Config",
     "mod": "Configurações do Cobblemon Raid Dens"

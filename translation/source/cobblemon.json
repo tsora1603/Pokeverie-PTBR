@@ -38765,6 +38765,688 @@
     "en": "Pokémon Traded",
     "mod": "Pokémon Trocados"
   },
+  "tag.item.cobblemon.ability_changers": {
+    "en": "Ability Changers",
+    "mod": "Alteradores de Habilidade"
+  },
+  "tag.item.cobblemon.additive_iv_candies": {
+    "en": "Additive Hyper Training Candies",
+    "mod": "Doces de Hiper Treinamento Aditivos"
+  },
+  "tag.item.cobblemon.ancient_poke_balls": {
+    "en": "Ancient Poké Balls",
+    "mod": "Pokébolas Antigas"
+  },
+  "tag.item.cobblemon.apples": {
+    "en": "Apples",
+    "mod": "Maçãs"
+  },
+  "tag.item.cobblemon.apricorn_logs": {
+    "en": "Apricorn Logs",
+    "mod": "Troncos de Azinheira"
+  },
+  "tag.item.cobblemon.apricorn_poke_balls": {
+    "en": "Apricorn Poké Balls",
+    "mod": "Pokébolas de Bolota"
+  },
+  "tag.item.cobblemon.apricorn_sprouts": {
+    "en": "Apricorn Sprouts",
+    "mod": "Brotos de Azinheira"
+  },
+  "tag.item.cobblemon.apricorns": {
+    "en": "Apricorns",
+    "mod": "Bolotas"
+  },
+  "tag.item.cobblemon.aprijuices": {
+    "en": "Aprijuices",
+    "mod": "Azisucos"
+  },
+  "tag.item.cobblemon.azalea_tree": {
+    "en": "Azalea Trees",
+    "mod": "Árvores de Azaleia"
+  },
+  "tag.item.cobblemon.battle_items": {
+    "en": "Battle Items",
+    "mod": "Itens de Batalha"
+  },
+  "tag.item.cobblemon.berries": {
+    "en": "Berries",
+    "mod": "Bagas"
+  },
+  "tag.item.cobblemon.berries.colour.blue": {
+    "en": "Blue Berries",
+    "mod": "Bagas Azuis"
+  },
+  "tag.item.cobblemon.berries.colour.brown": {
+    "en": "Brown Berries",
+    "mod": "Bagas Marrom"
+  },
+  "tag.item.cobblemon.berries.colour.cyan": {
+    "en": "Cyan Berries",
+    "mod": "Bagas Cianas"
+  },
+  "tag.item.cobblemon.berries.colour.green": {
+    "en": "Green Berries",
+    "mod": "Bagas Verdes"
+  },
+  "tag.item.cobblemon.berries.colour.light_blue": {
+    "en": "Light Blue Berries",
+    "mod": "Bagas Azuis-claros"
+  },
+  "tag.item.cobblemon.berries.colour.lime": {
+    "en": "Lime Berries",
+    "mod": "Bagas Verdes-limão"
+  },
+  "tag.item.cobblemon.berries.colour.magenta": {
+    "en": "Magenta Berries",
+    "mod": "Bagas Magenta"
+  },
+  "tag.item.cobblemon.berries.colour.orange": {
+    "en": "Orange Berries",
+    "mod": "Bagas Laranjas"
+  },
+  "tag.item.cobblemon.berries.colour.pink": {
+    "en": "Pink Berries",
+    "mod": "Bagas Rosas"
+  },
+  "tag.item.cobblemon.berries.colour.purple": {
+    "en": "Purple Berries",
+    "mod": "Bagas Roxas"
+  },
+  "tag.item.cobblemon.berries.colour.red": {
+    "en": "Red Berries",
+    "mod": "Bagas Vermelhas"
+  },
+  "tag.item.cobblemon.berries.colour.white": {
+    "en": "White Berries",
+    "mod": "Bagas Brancas"
+  },
+  "tag.item.cobblemon.berries.colour.yellow": {
+    "en": "Yellow Berries",
+    "mod": "Bagas Amarela"
+  },
+  "tag.item.cobblemon.berries.damage_reduction": {
+    "en": "Damage Reducing Berries",
+    "mod": "Bagas de Redução de Dano"
+  },
+  "tag.item.cobblemon.berries.damaging": {
+    "en": "Retaliation Damage Berries",
+    "mod": "Bagas de Retaliação a Dano"
+  },
+  "tag.item.cobblemon.berries.filling": {
+    "en": "Filling Berries",
+    "mod": "Bagas Filling"
+  },
+  "tag.item.cobblemon.berries.friendship": {
+    "en": "Friendship Raising Berries",
+    "mod": "Bagas de Aumento de Felicidade"
+  },
+  "tag.item.cobblemon.berries.hp_recovery": {
+    "en": "Health Recovery Berries",
+    "mod": "Bagas de Recuperação de Vida"
+  },
+  "tag.item.cobblemon.berries.mutation_result": {
+    "en": "Mutation Berries",
+    "mod": "Bagas de Mutação"
+  },
+  "tag.item.cobblemon.berries.nature_recovery": {
+    "en": "Strong Recovery Berries",
+    "mod": "Bagas de Recuperação Forte"
+  },
+  "tag.item.cobblemon.berries.non_battle": {
+    "en": "Non-Held Item Berries",
+    "mod": "Bagas Não-Seguradas"
+  },
+  "tag.item.cobblemon.berries.pp_recovery": {
+    "en": "PP Recovery Berries",
+    "mod": "Bagas de Recuperação de PP"
+  },
+  "tag.item.cobblemon.berries.stat_buff": {
+    "en": "Battle Berries",
+    "mod": "Bagas de Batalha"
+  },
+  "tag.item.cobblemon.berries.status_recovery": {
+    "en": "Status Recovery Berries",
+    "mod": "Bagas de Recuperação de Estado"
+  },
+  "tag.item.cobblemon.black_tumblestone_bricks": {
+    "en": "Black Tumblestone Bricks",
+    "mod": "Tijolos de Jaspe Preto"
+  },
+  "tag.item.cobblemon.black_tumblestones": {
+    "en": "Black Tumblestones",
+    "mod": "Jaspes Pretos"
+  },
+  "tag.item.cobblemon.boats": {
+    "en": "Boats",
+    "mod": "Barcos"
+  },
+  "tag.item.cobblemon.campfire_pots": {
+    "en": "Campfire Pots",
+    "mod": "Panelas de Fogueira"
+  },
+  "tag.item.cobblemon.candies": {
+    "en": "Candies",
+    "mod": "Doces"
+  },
+  "tag.item.cobblemon.chest_boats": {
+    "en": "Chest Boats",
+    "mod": "Botes com Baú"
+  },
+  "tag.item.cobblemon.dawn_stone_ores": {
+    "en": "Dawn Stone Ores",
+    "mod": "Minérios de Pedra da Alvorada"
+  },
+  "tag.item.cobblemon.decorated_pot_sherds": {
+    "en": "Decorated Pot Sherds",
+    "mod": "Óstracos Decorados"
+  },
+  "tag.item.cobblemon.deep_seas": {
+    "en": "Deep Sea Items",
+    "mod": "Itens do Mar Profundo"
+  },
+  "tag.item.cobblemon.dusk_stone_ores": {
+    "en": "Dusk Stone Ores",
+    "mod": "Minérios de Pedra do Crepúsculo"
+  },
+  "tag.item.cobblemon.ethers": {
+    "en": "Ethers and Elixirs",
+    "mod": "Éteres e Elixires"
+  },
+  "tag.item.cobblemon.evolution_items": {
+    "en": "Evolution Items",
+    "mod": "Itens de Evolução"
+  },
+  "tag.item.cobblemon.evolution_stone_blocks": {
+    "en": "Evolution Stone Blocks",
+    "mod": "Blocos de Pedras Evolutivas"
+  },
+  "tag.item.cobblemon.evolution_stones": {
+    "en": "Evolution Stones",
+    "mod": "Pedras de Evolução"
+  },
+  "tag.item.cobblemon.experience_candies": {
+    "en": "Experience Candies",
+    "mod": "Doces de Experiência"
+  },
+  "tag.item.cobblemon.feathers": {
+    "en": "Feathers",
+    "mod": "Penas"
+  },
+  "tag.item.cobblemon.fire_stone_ores": {
+    "en": "Fire Stone Ores",
+    "mod": "Minérios de Pedra do Fogo"
+  },
+  "tag.item.cobblemon.fossil_machine_parts": {
+    "en": "Fossil Machine Parts",
+    "mod": "Peças da Máquina de Fósseis"
+  },
+  "tag.item.cobblemon.fossils": {
+    "en": "Fossils",
+    "mod": "Fósseis"
+  },
+  "tag.item.cobblemon.full_heal_bottles": {
+    "en": "Full Heal Bottles",
+    "mod": "Garrafas de Cura Total"
+  },
+  "tag.item.cobblemon.full_heal_ingredients": {
+    "en": "Full Heal Ingredients",
+    "mod": "Ingredientes de Cura Total"
+  },
+  "tag.item.cobblemon.gilded_chests": {
+    "en": "Gilded Chests",
+    "mod": "Baús Dourados"
+  },
+  "tag.item.cobblemon.hanging_signs": {
+    "en": "Hanging Signs",
+    "mod": "Placas Suspensas"
+  },
+  "tag.item.cobblemon.held.blacklisted_items_to_hold": {
+    "en": "Blacklisted Held Items",
+    "mod": "Itens Segurados da Lista Negra"
+  },
+  "tag.item.cobblemon.held.consumed_in_npc_battle": {
+    "en": "Held Items consumed in NPC Battles",
+    "mod": "Itens Segurados consumidos em batalhas de NPCs"
+  },
+  "tag.item.cobblemon.held.consumed_in_pvp_battle": {
+    "en": "Held Items consumed in PvP Battles",
+    "mod": "Itens Segurados consumidos em batalhas de PvP"
+  },
+  "tag.item.cobblemon.held.consumed_in_wild_battle": {
+    "en": "Held Items consumed in Wild Battles",
+    "mod": "Itens Segurados consumidos em Batalhas Selvagens"
+  },
+  "tag.item.cobblemon.held.container_held_items": {
+    "en": "Containers",
+    "mod": "Recipientes"
+  },
+  "tag.item.cobblemon.held.destiny_knot": {
+    "en": "Destiny Knots",
+    "mod": "Fios do Destino"
+  },
+  "tag.item.cobblemon.held.everstone": {
+    "en": "Everstones",
+    "mod": "Pedras Eternas"
+  },
+  "tag.item.cobblemon.held.experience_share": {
+    "en": "Experience Shares",
+    "mod": "Compartilhador de Experiência"
+  },
+  "tag.item.cobblemon.held.is_friendship_booster": {
+    "en": "Friendship Boosters",
+    "mod": "Potencializadores de Amizade"
+  },
+  "tag.item.cobblemon.held.is_held_item": {
+    "en": "Held Items",
+    "mod": "Item Segurado"
+  },
+  "tag.item.cobblemon.held.leaves_leftovers": {
+    "en": "Leftover Foods",
+    "mod": "Sobras de Comida"
+  },
+  "tag.item.cobblemon.held.lucky_egg": {
+    "en": "Lucky Eggs",
+    "mod": "Ovos da Sorte"
+  },
+  "tag.item.cobblemon.held.power_anklet": {
+    "en": "Power Anklets",
+    "mod": "Tornozeleira do Poder"
+  },
+  "tag.item.cobblemon.held.power_band": {
+    "en": "Power Bands",
+    "mod": "Faixas do Poder"
+  },
+  "tag.item.cobblemon.held.power_belt": {
+    "en": "Power Belts",
+    "mod": "Cintos do Poder"
+  },
+  "tag.item.cobblemon.held.power_bracer": {
+    "en": "Power Bracers",
+    "mod": "Braçadeiras do Poder"
+  },
+  "tag.item.cobblemon.held.power_lens": {
+    "en": "Power Lenses",
+    "mod": "Lentes Poderosas"
+  },
+  "tag.item.cobblemon.held.power_weight": {
+    "en": "Power Weights",
+    "mod": "Pesos Poderosos"
+  },
+  "tag.item.cobblemon.held.terrain_seeds": {
+    "en": "Terrain Seeds",
+    "mod": "Sementes de Terreno"
+  },
+  "tag.item.cobblemon.held.visibility.face": {
+    "en": "Face Displayed Held Items",
+    "mod": "Itens Segurados para o Rosto"
+  },
+  "tag.item.cobblemon.held.visibility.hat": {
+    "en": "Hat Displayed Held Items",
+    "mod": "Itens Segurados para a Cabeça"
+  },
+  "tag.item.cobblemon.held.visibility.hidden": {
+    "en": "Non-Displayed Held Items",
+    "mod": "Itens Segurados não Mostrados"
+  },
+  "tag.item.cobblemon.held.whitelisted_items_to_hold": {
+    "en": "Whitelisted Held Items",
+    "mod": "Itens Segurados da Lista Branca"
+  },
+  "tag.item.cobblemon.herbs": {
+    "en": "Herbs",
+    "mod": "Ervas"
+  },
+  "tag.item.cobblemon.ice_stone_ores": {
+    "en": "Ice Stone Ores",
+    "mod": "Minérios de Pedra do Gelo"
+  },
+  "tag.item.cobblemon.item_blocks": {
+    "en": "Decorative Items",
+    "mod": "Itens Decorativos"
+  },
+  "tag.item.cobblemon.iv_candies": {
+    "en": "Hyper Training Candies",
+    "mod": "Doces de Hiper Treinamento"
+  },
+  "tag.item.cobblemon.leaf_stone_ores": {
+    "en": "Leaf Stone Ores",
+    "mod": "Minérios de Pedra da Folha"
+  },
+  "tag.item.cobblemon.machines": {
+    "en": "Machines",
+    "mod": "Máquinas"
+  },
+  "tag.item.cobblemon.mint_leaves": {
+    "en": "Mint Leaves",
+    "mod": "Folhas de Hortelã"
+  },
+  "tag.item.cobblemon.mint_seeds": {
+    "en": "Mint Seeds",
+    "mod": "Sementes de Hortelã"
+  },
+  "tag.item.cobblemon.mints": {
+    "en": "Mints",
+    "mod": "Hortelãs"
+  },
+  "tag.item.cobblemon.mochis": {
+    "en": "Mochis"
+  },
+  "tag.item.cobblemon.moon_stone_ores": {
+    "en": "Moon Stone Ores",
+    "mod": "Minérios de Pedra da Lua"
+  },
+  "tag.item.cobblemon.oricorio_flowers": {
+    "en": "Nectar Flowers",
+    "mod": "Flores de Néctar"
+  },
+  "tag.item.cobblemon.plants": {
+    "en": "Plants",
+    "mod": "Plantas"
+  },
+  "tag.item.cobblemon.plaques": {
+    "en": "Plaques",
+    "mod": "Condecorações"
+  },
+  "tag.item.cobblemon.poke_balls": {
+    "en": "Poké Balls",
+    "mod": "Pokébolas"
+  },
+  "tag.item.cobblemon.poke_food": {
+    "en": "Poké Foods",
+    "mod": "Comidas Pokémon"
+  },
+  "tag.item.cobblemon.poke_rods": {
+    "en": "Poké Rods",
+    "mod": "Pokévaras"
+  },
+  "tag.item.cobblemon.pokedex": {
+    "en": "Pokédexes"
+  },
+  "tag.item.cobblemon.pokedex_screen": {
+    "en": "Pokédex Screens",
+    "mod": "Telas do Pokédex"
+  },
+  "tag.item.cobblemon.potions": {
+    "en": "Potions",
+    "mod": "Poções"
+  },
+  "tag.item.cobblemon.recipe_filters.bait_seasoning": {
+    "en": "Baits",
+    "mod": "Iscas"
+  },
+  "tag.item.cobblemon.recipe_filters.colour_seasoning": {
+    "en": "Colour Seasoning Items",
+    "mod": "Itens de Tempero para Coloração"
+  },
+  "tag.item.cobblemon.recipe_filters.effect_seasoning": {
+    "en": "Effect Seasoning Items",
+    "mod": "Itens de Tempero para Efeitos"
+  },
+  "tag.item.cobblemon.recipe_filters.flavour_seasoning": {
+    "en": "Flavour Seasoning Items",
+    "mod": "Itens de Tempero para Sabor"
+  },
+  "tag.item.cobblemon.recipe_filters.nutrition_seasoning": {
+    "en": "Nutrition Seasoning Items",
+    "mod": "Itens de tempero nutricional"
+  },
+  "tag.item.cobblemon.recipe_filters.poke_puff_seasoning": {
+    "en": "Poké Puff Seasoning Items",
+    "mod": "Condimentos de Pokélinas"
+  },
+  "tag.item.cobblemon.recipe_filters.tea_seasoning": {
+    "en": "Tea Seasoning Items",
+    "mod": "Condimentos de Chás"
+  },
+  "tag.item.cobblemon.red_tumblestone_bricks": {
+    "en": "Tumblestone Bricks",
+    "mod": "Tijolos de Jaspe Vermelho"
+  },
+  "tag.item.cobblemon.red_tumblestones": {
+    "en": "Tumblestones",
+    "mod": "Jaspes Vermelhos"
+  },
+  "tag.item.cobblemon.regional_delicacies": {
+    "en": "Regional Delicacies",
+    "mod": "Delícias Regionais"
+  },
+  "tag.item.cobblemon.remedies": {
+    "en": "Remedies",
+    "mod": "Remédios"
+  },
+  "tag.item.cobblemon.remedy_berries": {
+    "en": "Remedy Berries",
+    "mod": "Frutas Medicinais"
+  },
+  "tag.item.cobblemon.restores": {
+    "en": "Restores",
+    "mod": "Restaurações"
+  },
+  "tag.item.cobblemon.revives": {
+    "en": "Revives",
+    "mod": "Reanimações"
+  },
+  "tag.item.cobblemon.saccharine_logs": {
+    "en": "Saccharine Logs",
+    "mod": "Troncos de Sacarina"
+  },
+  "tag.item.cobblemon.sandwich_veggies": {
+    "en": "Sandwich Vegetables",
+    "mod": "Sanduíches de Legumes"
+  },
+  "tag.item.cobblemon.seeds": {
+    "en": "Seeds",
+    "mod": "Sementes"
+  },
+  "tag.item.cobblemon.shiny_stone_ores": {
+    "en": "Shiny Stone Ores",
+    "mod": "Minérios de Pedra do Brilho"
+  },
+  "tag.item.cobblemon.signs": {
+    "en": "Signs",
+    "mod": "Placas"
+  },
+  "tag.item.cobblemon.sky_tumblestone_bricks": {
+    "en": "Sky Tumblestone Bricks",
+    "mod": "Tijolos de Jaspe Celeste"
+  },
+  "tag.item.cobblemon.sky_tumblestones": {
+    "en": "Sky Tumblestones",
+    "mod": "Jaspes Celestes"
+  },
+  "tag.item.cobblemon.small_flowers": {
+    "en": "Small Flowers",
+    "mod": "Flores Pequenas"
+  },
+  "tag.item.cobblemon.subtractive_iv_candies": {
+    "en": "Subtractive Hyper Training Candies",
+    "mod": "Doces de Hiper Treinamento Subtrativos"
+  },
+  "tag.item.cobblemon.sun_stone_ores": {
+    "en": "Sun Stone Ores",
+    "mod": "Minérios de Pedra do Sol"
+  },
+  "tag.item.cobblemon.super_potion_ingredients": {
+    "en": "Super Potion Ingredients",
+    "mod": "Ingredientes de Super Poção"
+  },
+  "tag.item.cobblemon.sweets": {
+    "en": "Sweets",
+    "mod": "Doces"
+  },
+  "tag.item.cobblemon.tall_flowers": {
+    "en": "Tall Flowers",
+    "mod": "Flores Altas"
+  },
+  "tag.item.cobblemon.teacups": {
+    "en": "Teacups",
+    "mod": "Xícaras"
+  },
+  "tag.item.cobblemon.teapots": {
+    "en": "Teapots",
+    "mod": "Chaleiras"
+  },
+  "tag.item.cobblemon.terrain_plants": {
+    "en": "Terrain Plants",
+    "mod": "Plantas de Terreno"
+  },
+  "tag.item.cobblemon.thunder_stone_ores": {
+    "en": "Thunder Stone Ores",
+    "mod": "Minérios de Pedra do Trovão"
+  },
+  "tag.item.cobblemon.tier_1_poke_ball_materials": {
+    "en": "Copper Tier Poké Ball Materials",
+    "mod": "Materiais de Pokébola de Nível Cobre"
+  },
+  "tag.item.cobblemon.tier_1_poke_balls": {
+    "en": "Copper Tier Poké Balls",
+    "mod": "Pokébolas de Nível Cobre"
+  },
+  "tag.item.cobblemon.tier_2_poke_ball_materials": {
+    "en": "Iron Tier Poké Ball Materials",
+    "mod": "Materiais de Pokébola de Nível Ferro"
+  },
+  "tag.item.cobblemon.tier_2_poke_balls": {
+    "en": "Iron Tier Poké Balls",
+    "mod": "Pokébolas de Nível Ferro"
+  },
+  "tag.item.cobblemon.tier_3_poke_ball_materials": {
+    "en": "Gold Tier Poké Ball Materials",
+    "mod": "Materiais de Pokébola de Nível Ouro"
+  },
+  "tag.item.cobblemon.tier_3_poke_balls": {
+    "en": "Gold Tier Poké Balls",
+    "mod": "Pokébolas de Nível Ouro"
+  },
+  "tag.item.cobblemon.tier_4_poke_ball_materials": {
+    "en": "Diamond Tier Poké Ball Materials",
+    "mod": "Materiais de Pokébola de Nível Diamante"
+  },
+  "tag.item.cobblemon.tier_4_poke_balls": {
+    "en": "Diamond Tier Poké Balls",
+    "mod": "Pokébolas de Nível Diamante"
+  },
+  "tag.item.cobblemon.tier_5_poke_balls": {
+    "en": "Nether Star Tier Poké Balls",
+    "mod": "Pokébolas de Nível Estrela do Nether"
+  },
+  "tag.item.cobblemon.tumblestone_bricks": {
+    "en": "Tumblestone Bricks",
+    "mod": "Tijolos de Jaspe"
+  },
+  "tag.item.cobblemon.tumblestones": {
+    "en": "Tumblestones",
+    "mod": "Jaspes"
+  },
+  "tag.item.cobblemon.type_gems": {
+    "en": "Type Gems",
+    "mod": "Gemas de Tipos"
+  },
+  "tag.item.cobblemon.vitamins": {
+    "en": "Vitamins",
+    "mod": "Vitaminas"
+  },
+  "tag.item.cobblemon.water_stone_ores": {
+    "en": "Water Stone Ores",
+    "mod": "Minérios de Pedra d'Água"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.bergmite_hisuibiome": {
+    "en": "Hisuian",
+    "mod": "Hisuiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.bergmite_kalosbiome": {
+    "en": "Kalosian",
+    "mod": "Kalosiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.cubone_alolabiome": {
+    "en": "Alolan",
+    "mod": "Alolano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.cubone_kantobiome": {
+    "en": "Kantonian",
+    "mod": "Kantoniano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.dartrix_alolabiome": {
+    "en": "Alolan",
+    "mod": "Alolano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.dartrix_hisuibiome": {
+    "en": "Hisuian",
+    "mod": "Hisuiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.dewott_hisuibiome": {
+    "en": "Hisuian",
+    "mod": "Hisuiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.dewott_unovabiome": {
+    "en": "Unovan",
+    "mod": "Unovano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.exeggcute_alolabiome": {
+    "en": "Alolan",
+    "mod": "Alolano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.exeggcute_kantobiome": {
+    "en": "Kantonian",
+    "mod": "Kantoniano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.goomy_hisuibiome": {
+    "en": "Hisuian",
+    "mod": "Hisuiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.goomy_kalosbiome": {
+    "en": "Kalosian",
+    "mod": "Kalosiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.koffing_galarbiome": {
+    "en": "Galarian",
+    "mod": "Galariano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.koffing_kantobiome": {
+    "en": "Kantonian",
+    "mod": "Kantoniano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.mimejr_galarbiome": {
+    "en": "Galarian",
+    "mod": "Galariano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.mimejr_sinnohbiome": {
+    "en": "Sinnohan",
+    "mod": "Sinnohano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.petilil_hisuibiome": {
+    "en": "Hisuian",
+    "mod": "Hisuiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.petilil_unovabiome": {
+    "en": "Unovan",
+    "mod": "Unovano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.pikachu_alolabiome": {
+    "en": "Alolan",
+    "mod": "Alolano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.pikachu_kantobiome": {
+    "en": "Kantonian",
+    "mod": "Kantoniano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.quilava_hisuibiome": {
+    "en": "Hisuian",
+    "mod": "Hisuiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.quilava_johtobiome": {
+    "en": "Johtonian",
+    "mod": "Johtoniano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.rufflet_hisuibiome": {
+    "en": "Hisuian",
+    "mod": "Hisuiano"
+  },
+  "tag.worldgen.biome.cobblemon.evolution.regional.rufflet_unovabiome": {
+    "en": "Unovan",
+    "mod": "Unovano"
+  },
   "tooltip.cobblemon.poke_puff.friendship_decrease": {
     "en": "-%1$s Friendship for other natures",
     "mod": "-%1$s Amizade para outras Naturezas"

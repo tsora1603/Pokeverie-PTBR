@@ -13389,5 +13389,1023 @@
   "itemGroup.create.palettes": {
     "en": "Create's Building Blocks",
     "mod": "Blocos de Construção do Create"
+  },
+  "tag.block.c.ores.aluminum": {
+    "en": "Aluminum Ores",
+    "mod": "Minérios de Alumínio"
+  },
+  "tag.block.c.ores.copper": {
+    "en": "Copper Ores",
+    "mod": "Minérios de Cobre"
+  },
+  "tag.block.c.ores.gold": {
+    "en": "Gold Ores",
+    "mod": "Minérios de Ouro"
+  },
+  "tag.block.c.ores.iron": {
+    "en": "Iron Ores",
+    "mod": "Minérios de Ferro"
+  },
+  "tag.block.c.ores.lead": {
+    "en": "Lead Ores",
+    "mod": "Minérios de Chumbo"
+  },
+  "tag.block.c.ores.nickel": {
+    "en": "Nickel Ores",
+    "mod": "Minérios de Níquel"
+  },
+  "tag.block.c.ores.osmium": {
+    "en": "Osmium Ores",
+    "mod": "Minérios de Ósmio"
+  },
+  "tag.block.c.ores.platinum": {
+    "en": "Platinum Ores",
+    "mod": "Minérios de Platina"
+  },
+  "tag.block.c.ores.quicksilver": {
+    "en": "Quicksilver Ores",
+    "mod": "Minérios de Mercúrio"
+  },
+  "tag.block.c.ores.silver": {
+    "en": "Silver Ores",
+    "mod": "Minérios de Prata"
+  },
+  "tag.block.c.ores.tin": {
+    "en": "Tin Ores",
+    "mod": "Minérios de Estanho"
+  },
+  "tag.block.c.ores.uranium": {
+    "en": "Uranium Ores",
+    "mod": "Minérios de Urânio"
+  },
+  "tag.block.c.ores.zinc": {
+    "en": "Zinc Ores",
+    "mod": "Minérios de Zinco"
+  },
+  "tag.block.c.storage_blocks.aluminum": {
+    "en": "Aluminum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Alumínio"
+  },
+  "tag.block.c.storage_blocks.andesite_alloy": {
+    "en": "Andesite Alloy Storage Blocks",
+    "mod": "Blocos de Armazenamento de Liga de Andesito"
+  },
+  "tag.block.c.storage_blocks.brass": {
+    "en": "Brass Storage Blocks",
+    "mod": "Blocos de Armazenamento de Latão"
+  },
+  "tag.block.c.storage_blocks.cardboard": {
+    "en": "Cardboard Storage Blocks",
+    "mod": "Blocos de Armazenamento de Papelão"
+  },
+  "tag.block.c.storage_blocks.constantan": {
+    "en": "Constantan Storage Blocks",
+    "mod": "Blocos de Armazenamento de Constantan"
+  },
+  "tag.block.c.storage_blocks.copper": {
+    "en": "Copper Storage Blocks",
+    "mod": "Blocos de Armazenamento de Cobre"
+  },
+  "tag.block.c.storage_blocks.electrum": {
+    "en": "Electrum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Eletro"
+  },
+  "tag.block.c.storage_blocks.gold": {
+    "en": "Gold Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ouro"
+  },
+  "tag.block.c.storage_blocks.iron": {
+    "en": "Iron Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ferro"
+  },
+  "tag.block.c.storage_blocks.lead": {
+    "en": "Lead Storage Blocks",
+    "mod": "Blocos de Armazenamento de Chumbo"
+  },
+  "tag.block.c.storage_blocks.nickel": {
+    "en": "Nickel Storage Blocks",
+    "mod": "Blocos de Armazenamento de Níquel"
+  },
+  "tag.block.c.storage_blocks.osmium": {
+    "en": "Osmium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ósmio"
+  },
+  "tag.block.c.storage_blocks.platinum": {
+    "en": "Platinum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Platina"
+  },
+  "tag.block.c.storage_blocks.quicksilver": {
+    "en": "Quicksilver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Mercúrio"
+  },
+  "tag.block.c.storage_blocks.raw_aluminum": {
+    "en": "Raw Aluminum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Alumínio Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_copper": {
+    "en": "Raw Copper Storage Blocks",
+    "mod": "Blocos de Armazenamento de Cobre Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_gold": {
+    "en": "Raw Gold Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ouro Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_iron": {
+    "en": "Raw Iron Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ferro Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_lead": {
+    "en": "Raw Lead Storage Blocks",
+    "mod": "Blocos de Armazenamento de Chumbo Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_nickel": {
+    "en": "Raw Nickel Storage Blocks",
+    "mod": "Blocos de Armazenamento de Níquel Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_osmium": {
+    "en": "Raw Osmium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ósmio Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_platinum": {
+    "en": "Raw Platinum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Platina Bruta"
+  },
+  "tag.block.c.storage_blocks.raw_quicksilver": {
+    "en": "Raw Quicksilver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Mercúrio Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_silver": {
+    "en": "Raw Silver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Prata Bruta"
+  },
+  "tag.block.c.storage_blocks.raw_tin": {
+    "en": "Raw Tin Storage Blocks",
+    "mod": "Blocos de Armazenamento de Estanho Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_uranium": {
+    "en": "Raw Uranium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Urânio Bruto"
+  },
+  "tag.block.c.storage_blocks.raw_zinc": {
+    "en": "Raw Zinc Storage Blocks",
+    "mod": "Blocos de Armazenamento de Zinco Bruto"
+  },
+  "tag.block.c.storage_blocks.silver": {
+    "en": "Silver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Prata"
+  },
+  "tag.block.c.storage_blocks.steel": {
+    "en": "Steel Storage Blocks",
+    "mod": "Blocos de Armazenamento de Aço"
+  },
+  "tag.block.c.storage_blocks.tin": {
+    "en": "Tin Storage Blocks",
+    "mod": "Blocos de Armazenamento de Estanho"
+  },
+  "tag.block.c.storage_blocks.uranium": {
+    "en": "Uranium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Urânio"
+  },
+  "tag.block.c.storage_blocks.zinc": {
+    "en": "Zinc Storage Blocks",
+    "mod": "Blocos de Armazenamento de Zinco"
+  },
+  "tag.block.create.brittle": {
+    "en": "Brittle",
+    "mod": "Frágil"
+  },
+  "tag.block.create.casing": {
+    "en": "Casings",
+    "mod": "Revestimentos"
+  },
+  "tag.block.create.chest_mounted_storage": {
+    "en": "Mounted Chests",
+    "mod": "Baús Montados"
+  },
+  "tag.block.create.copycat_allow": {
+    "en": "Copycat Copyable",
+    "mod": "Imitável pelos Imitadores"
+  },
+  "tag.block.create.copycat_deny": {
+    "en": "Not Copycat Copyable",
+    "mod": "Não Imitável pelos Imitadores"
+  },
+  "tag.block.create.corals": {
+    "en": "Corals",
+    "mod": "Corais"
+  },
+  "tag.block.create.fallback_mounted_storage_blacklist": {
+    "en": "Non-mountable Storages",
+    "mod": "Armazenamentos Não-Montáveis"
+  },
+  "tag.block.create.fan_processing_catalysts.blasting": {
+    "en": "Blasting Catalysts",
+    "mod": "Catalisadores Explosivos"
+  },
+  "tag.block.create.fan_processing_catalysts.haunting": {
+    "en": "Haunting Catalysts",
+    "mod": "Catalisadores Assombrados"
+  },
+  "tag.block.create.fan_processing_catalysts.smoking": {
+    "en": "Smoking Catalysts",
+    "mod": "Catalisadores de Defumação"
+  },
+  "tag.block.create.fan_processing_catalysts.splashing": {
+    "en": "Splashing Catalysts",
+    "mod": "Catalisadores de Lavagem"
+  },
+  "tag.block.create.fan_transparent": {
+    "en": "Fan Transparent",
+    "mod": "Transparente no Ventilador"
+  },
+  "tag.block.create.girdable_tracks": {
+    "en": "Girdable Tracks",
+    "mod": "Trilhos que podem ter Vigas"
+  },
+  "tag.block.create.movable_empty_collider": {
+    "en": "Movable Empty Colliders",
+    "mod": "Colisores Vazios Movimentáveis"
+  },
+  "tag.block.create.non_breakable": {
+    "en": "Non-breakable",
+    "mod": "Não-quebrável"
+  },
+  "tag.block.create.non_harvestable": {
+    "en": "Non-harvestable",
+    "mod": "Não-coletável"
+  },
+  "tag.block.create.non_movable": {
+    "en": "Non-movable",
+    "mod": "Não-movível"
+  },
+  "tag.block.create.passive_boiler_heaters": {
+    "en": "Passive Boiler Heaters",
+    "mod": "Aquecedores de Caldeira Passivos"
+  },
+  "tag.block.create.postboxes": {
+    "en": "Postboxes",
+    "mod": "Caixas de Correio"
+  },
+  "tag.block.create.roots": {
+    "en": "Roots",
+    "mod": "Raízes"
+  },
+  "tag.block.create.safe_nbt": {
+    "en": "Safe NBT",
+    "mod": "NBT do Cofre"
+  },
+  "tag.block.create.seats": {
+    "en": "Seats",
+    "mod": "Assentos"
+  },
+  "tag.block.create.simple_mounted_storage": {
+    "en": "Simple Mounted Storages",
+    "mod": "Estoques Simples Montados"
+  },
+  "tag.block.create.single_block_inventories": {
+    "en": "Single-block Inventories",
+    "mod": "Inventários de Bloco Único"
+  },
+  "tag.block.create.sugar_cane_variants": {
+    "en": "Sugarcane-like",
+    "mod": "Parecido com Cana de Açúcar"
+  },
+  "tag.block.create.table_cloths": {
+    "en": "Table Cloths",
+    "mod": "Toalhas de Mesa"
+  },
+  "tag.block.create.toolboxes": {
+    "en": "Toolboxes",
+    "mod": "Caixas de Ferramentas"
+  },
+  "tag.block.create.tracks": {
+    "en": "Tracks",
+    "mod": "Trilhos"
+  },
+  "tag.block.create.tree_attachments": {
+    "en": "Tree Attachments",
+    "mod": "Anexos de Árvore"
+  },
+  "tag.block.create.valve_handles": {
+    "en": "Valve Handles",
+    "mod": "Válvulas"
+  },
+  "tag.block.create.windmill_sails": {
+    "en": "Windmill Sails",
+    "mod": "Velas de Moinho"
+  },
+  "tag.block.create.wrench_pickup": {
+    "en": "Wrench-pickupable",
+    "mod": "Pegável por Chave-Inglesa"
+  },
+  "tag.create.contraption_type.create.opens_controls": {
+    "en": "Opens Contraption Controls",
+    "mod": "Abre Controles de Engenhoca"
+  },
+  "tag.create.contraption_type.create.requires_vehicle_for_render": {
+    "en": "Requires a Vehicle to Render",
+    "mod": "Precisa de um Veículo pra Renderizar"
+  },
+  "tag.create.mounted_item_storage_type.create.fuel_blacklist": {
+    "en": "Doesn't Provide Fuel",
+    "mod": "Não Fornece Combustível"
+  },
+  "tag.create.mounted_item_storage_type.create.internal": {
+    "en": "Internal",
+    "mod": "Interno"
+  },
+  "tag.fluid.c.chocolate": {
+    "en": "Chocolate"
+  },
+  "tag.fluid.c.creosote": {
+    "en": "Creosote",
+    "mod": "Creosoto"
+  },
+  "tag.fluid.c.tea": {
+    "en": "Teas",
+    "mod": "Chás"
+  },
+  "tag.fluid.create.bottomless.allow": {
+    "en": "Potentially Bottomless Fluids",
+    "mod": "Fluidos Potencialmente Sem-Fundo"
+  },
+  "tag.fluid.create.bottomless.deny": {
+    "en": "Non-bottomless Fluids",
+    "mod": "Fluidos que não podem ser Sem-Fundo"
+  },
+  "tag.fluid.create.fan_processing_catalysts.blasting": {
+    "en": "Blasting Catalysts",
+    "mod": "Catalisadores de Fundição"
+  },
+  "tag.fluid.create.fan_processing_catalysts.haunting": {
+    "en": "Haunting Catalysts",
+    "mod": "Catalisadores de Assombração"
+  },
+  "tag.fluid.create.fan_processing_catalysts.smoking": {
+    "en": "Smoking Catalysts",
+    "mod": "Catalisadores de Defumação"
+  },
+  "tag.fluid.create.fan_processing_catalysts.splashing": {
+    "en": "Splashing Catalysts",
+    "mod": "Catalisadores de Lavagem"
+  },
+  "tag.item.c.buckets.honey": {
+    "en": "Honey Buckets",
+    "mod": "Baldes de Mel"
+  },
+  "tag.item.c.dusts.obsidian": {
+    "en": "Obsidian Dust",
+    "mod": "Pós de Obsidiana"
+  },
+  "tag.item.c.flours": {
+    "en": "Flours",
+    "mod": "Farinhas"
+  },
+  "tag.item.c.flours.wheat": {
+    "en": "Wheat Flours",
+    "mod": "Farinhas de Trigo"
+  },
+  "tag.item.c.foods.dough.wheat": {
+    "en": "Wheat Doughs"
+  },
+  "tag.item.c.gems.certus_quartz": {
+    "en": "Certus Quartz",
+    "mod": "Quartzo Cértico"
+  },
+  "tag.item.c.ingots.aluminum": {
+    "en": "Aluminum Ingots",
+    "mod": "Lingotes de Alumínio"
+  },
+  "tag.item.c.ingots.brass": {
+    "en": "Brass Ingots",
+    "mod": "Lingotes de Latão"
+  },
+  "tag.item.c.ingots.constantan": {
+    "en": "Constantan Ingots",
+    "mod": "Lingotes de Constantan"
+  },
+  "tag.item.c.ingots.copper": {
+    "en": "Copper Ingots",
+    "mod": "Lingotes de Cobre"
+  },
+  "tag.item.c.ingots.electrum": {
+    "en": "Electrum Ingots",
+    "mod": "Lingotes de Eletro"
+  },
+  "tag.item.c.ingots.gold": {
+    "en": "Gold Ingots",
+    "mod": "Lingotes de Ouro"
+  },
+  "tag.item.c.ingots.iron": {
+    "en": "Iron Ingots",
+    "mod": "Lingotes de Ferro"
+  },
+  "tag.item.c.ingots.lead": {
+    "en": "Lead Ingots",
+    "mod": "Lingotes de Chumbo"
+  },
+  "tag.item.c.ingots.nickel": {
+    "en": "Nickel Ingots",
+    "mod": "Lingotes de Níquel"
+  },
+  "tag.item.c.ingots.osmium": {
+    "en": "Osmium Ingots",
+    "mod": "Lingotes de Ósmio"
+  },
+  "tag.item.c.ingots.platinum": {
+    "en": "Platinum Ingots",
+    "mod": "Lingotes de Platina"
+  },
+  "tag.item.c.ingots.quicksilver": {
+    "en": "Quicksilver Ingots",
+    "mod": "Lingotes de Mercúrio"
+  },
+  "tag.item.c.ingots.silver": {
+    "en": "Silver Ingots",
+    "mod": "Lingotes de Prata"
+  },
+  "tag.item.c.ingots.steel": {
+    "en": "Steel Ingots",
+    "mod": "Lingotes de Aço"
+  },
+  "tag.item.c.ingots.tin": {
+    "en": "Tin Ingots",
+    "mod": "Lingotes de Estanho"
+  },
+  "tag.item.c.ingots.uranium": {
+    "en": "Uranium Ingots",
+    "mod": "Lingotes de Urânio"
+  },
+  "tag.item.c.ingots.zinc": {
+    "en": "Zinc Ingots",
+    "mod": "Lingotes de Zinco"
+  },
+  "tag.item.c.nuggets.aluminum": {
+    "en": "Aluminum Nuggets",
+    "mod": "Pepitas de Alumínio"
+  },
+  "tag.item.c.nuggets.brass": {
+    "en": "Brass Nuggets",
+    "mod": "Pepitas de Latão"
+  },
+  "tag.item.c.nuggets.constantan": {
+    "en": "Constantan Nuggets",
+    "mod": "Pepitas de Constantan"
+  },
+  "tag.item.c.nuggets.copper": {
+    "en": "Copper Nuggets",
+    "mod": "Pepitas de Cobre"
+  },
+  "tag.item.c.nuggets.electrum": {
+    "en": "Electrum Nuggets",
+    "mod": "Pepitas de Eletro"
+  },
+  "tag.item.c.nuggets.gold": {
+    "en": "Gold Nuggets",
+    "mod": "Pepitas de Ouro"
+  },
+  "tag.item.c.nuggets.iron": {
+    "en": "Iron Nuggets",
+    "mod": "Pepitas de Ferro"
+  },
+  "tag.item.c.nuggets.lead": {
+    "en": "Lead Nuggets",
+    "mod": "Pepitas de Chumbo"
+  },
+  "tag.item.c.nuggets.nickel": {
+    "en": "Nickel Nuggets",
+    "mod": "Pepitas de Níquel"
+  },
+  "tag.item.c.nuggets.osmium": {
+    "en": "Osmium Nuggets",
+    "mod": "Pepitas de Ósmio"
+  },
+  "tag.item.c.nuggets.platinum": {
+    "en": "Platinum Nuggets",
+    "mod": "Pepitas de Platina"
+  },
+  "tag.item.c.nuggets.quicksilver": {
+    "en": "Quicksilver Nuggets",
+    "mod": "Pepitas de Mercúrio"
+  },
+  "tag.item.c.nuggets.silver": {
+    "en": "Silver Nuggets",
+    "mod": "Pepitas de Prata"
+  },
+  "tag.item.c.nuggets.steel": {
+    "en": "Steel Nuggets",
+    "mod": "Pepitas de Aço"
+  },
+  "tag.item.c.nuggets.tin": {
+    "en": "Tin Nuggets",
+    "mod": "Pepitas de Zinco"
+  },
+  "tag.item.c.nuggets.uranium": {
+    "en": "Uranium Nuggets",
+    "mod": "Pepitas de Urânio"
+  },
+  "tag.item.c.nuggets.zinc": {
+    "en": "Zinc Nuggets",
+    "mod": "Pepitas de Zinco"
+  },
+  "tag.item.c.ores.aluminum": {
+    "en": "Aluminum Ores",
+    "mod": "Minérios de Alumínio"
+  },
+  "tag.item.c.ores.ametrine": {
+    "en": "Ametrine Ores",
+    "mod": "Minérios de Ametrino"
+  },
+  "tag.item.c.ores.anthracite": {
+    "en": "Anthracite Ores",
+    "mod": "Minérios de Antracito"
+  },
+  "tag.item.c.ores.copper": {
+    "en": "Copper Ores",
+    "mod": "Minérios de Cobre"
+  },
+  "tag.item.c.ores.emeraldite": {
+    "en": "Emeraldite Ores",
+    "mod": "Minérios de Esmeraldita"
+  },
+  "tag.item.c.ores.gold": {
+    "en": "Gold Ores",
+    "mod": "Minérios de Ouro"
+  },
+  "tag.item.c.ores.iron": {
+    "en": "Iron Ores",
+    "mod": "Minérios de Ferro"
+  },
+  "tag.item.c.ores.lead": {
+    "en": "Lead Ores",
+    "mod": "Minérios de Chumbo"
+  },
+  "tag.item.c.ores.lignite": {
+    "en": "Lignite Ores",
+    "mod": "Minérios de Lignito"
+  },
+  "tag.item.c.ores.nickel": {
+    "en": "Nickel Ores",
+    "mod": "Minérios de Níquel"
+  },
+  "tag.item.c.ores.osmium": {
+    "en": "Osmium Ores",
+    "mod": "Minérios de Ósmio"
+  },
+  "tag.item.c.ores.platinum": {
+    "en": "Platinum Ores",
+    "mod": "Minérios de Platina"
+  },
+  "tag.item.c.ores.quicksilver": {
+    "en": "Quicksilver Ores",
+    "mod": "Minérios de Mercúrio"
+  },
+  "tag.item.c.ores.silver": {
+    "en": "Silver Ores",
+    "mod": "Minérios de Prata"
+  },
+  "tag.item.c.ores.tin": {
+    "en": "Tin Ores",
+    "mod": "Minérios de Estanho"
+  },
+  "tag.item.c.ores.uranium": {
+    "en": "Uranium Ores",
+    "mod": "Minérios de Urânio"
+  },
+  "tag.item.c.ores.zinc": {
+    "en": "Zinc Ores",
+    "mod": "Minérios de Zinco"
+  },
+  "tag.item.c.plates": {
+    "en": "Plates",
+    "mod": "Chapas"
+  },
+  "tag.item.c.plates.aluminum": {
+    "en": "Aluminum Plates",
+    "mod": "Chapas de Alumínio"
+  },
+  "tag.item.c.plates.brass": {
+    "en": "Brass Plates",
+    "mod": "Chapas de Latão"
+  },
+  "tag.item.c.plates.cardboard": {
+    "en": "Cardboard Plates",
+    "mod": "Chapas de Papelão"
+  },
+  "tag.item.c.plates.constantan": {
+    "en": "Constantan Plates",
+    "mod": "Chapas de Constantan"
+  },
+  "tag.item.c.plates.copper": {
+    "en": "Copper Plates",
+    "mod": "Chapas de Cobre"
+  },
+  "tag.item.c.plates.electrum": {
+    "en": "Electrum Plates",
+    "mod": "Chapas de Eletro"
+  },
+  "tag.item.c.plates.gold": {
+    "en": "Gold Plates",
+    "mod": "Chapas de Ouro"
+  },
+  "tag.item.c.plates.iron": {
+    "en": "Iron Plates",
+    "mod": "Chapas de Ferro"
+  },
+  "tag.item.c.plates.lead": {
+    "en": "Lead Plates",
+    "mod": "Chapas de Chumbo"
+  },
+  "tag.item.c.plates.nickel": {
+    "en": "Nickel Plates",
+    "mod": "Chapas de Níquel"
+  },
+  "tag.item.c.plates.obsidian": {
+    "en": "Obsidian Plates",
+    "mod": "Chapas de Obsidiana"
+  },
+  "tag.item.c.plates.osmium": {
+    "en": "Osmium Plates",
+    "mod": "Chapas de Ósmio"
+  },
+  "tag.item.c.plates.platinum": {
+    "en": "Platinum Plates",
+    "mod": "Chapas de Platina"
+  },
+  "tag.item.c.plates.quicksilver": {
+    "en": "Quicksilver Plates",
+    "mod": "Chapas de Mercúrio"
+  },
+  "tag.item.c.plates.silver": {
+    "en": "Silver Plates",
+    "mod": "Chapas de Prata"
+  },
+  "tag.item.c.plates.steel": {
+    "en": "Steel Plates",
+    "mod": "Chapas de Aço"
+  },
+  "tag.item.c.plates.tin": {
+    "en": "Tin Plates",
+    "mod": "Chapas de Estanho"
+  },
+  "tag.item.c.plates.uranium": {
+    "en": "Uranium Plates",
+    "mod": "Chapas de Urânio"
+  },
+  "tag.item.c.plates.zinc": {
+    "en": "Zinc Plates",
+    "mod": "Chapas de Zinco"
+  },
+  "tag.item.c.raw_materials.aluminum": {
+    "en": "Raw Aluminum Ores",
+    "mod": "Minérios de Alumínio Bruto"
+  },
+  "tag.item.c.raw_materials.copper": {
+    "en": "Raw Copper Ores",
+    "mod": "Minérios de Cobre Bruto"
+  },
+  "tag.item.c.raw_materials.gold": {
+    "en": "Raw Gold Ores",
+    "mod": "Minérios de Ouro Bruto"
+  },
+  "tag.item.c.raw_materials.iron": {
+    "en": "Raw Iron Ores",
+    "mod": "Minérios de Ferro Bruto"
+  },
+  "tag.item.c.raw_materials.lead": {
+    "en": "Raw Lead Ores",
+    "mod": "Minérios de Chumbo Bruto"
+  },
+  "tag.item.c.raw_materials.nickel": {
+    "en": "Raw Nickel Ores",
+    "mod": "Minérios de Níquel Bruto"
+  },
+  "tag.item.c.raw_materials.osmium": {
+    "en": "Raw Osmium Ores",
+    "mod": "Minérios de Ósmio Bruto"
+  },
+  "tag.item.c.raw_materials.platinum": {
+    "en": "Raw Platinum Ores",
+    "mod": "Minérios de Platina Bruta"
+  },
+  "tag.item.c.raw_materials.quicksilver": {
+    "en": "Raw Quicksilver Ores",
+    "mod": "Minérios de Mercúrio Bruto"
+  },
+  "tag.item.c.raw_materials.silver": {
+    "en": "Raw Silver Ores",
+    "mod": "Minérios de Prata Bruta"
+  },
+  "tag.item.c.raw_materials.tin": {
+    "en": "Raw Tin Ores",
+    "mod": "Minérios de Estanho Bruto"
+  },
+  "tag.item.c.raw_materials.uranium": {
+    "en": "Raw Uranium Ores",
+    "mod": "Minérios de Urânio Bruto"
+  },
+  "tag.item.c.raw_materials.zinc": {
+    "en": "Raw Zinc Ores",
+    "mod": "Minérios de Zinco Bruto"
+  },
+  "tag.item.c.storage_blocks.aluminum": {
+    "en": "Aluminum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Alumínio"
+  },
+  "tag.item.c.storage_blocks.andesite_alloy": {
+    "en": "Andesite Alloy Storage Blocks",
+    "mod": "Blocos de Armazenamento de Liga de Andesito"
+  },
+  "tag.item.c.storage_blocks.brass": {
+    "en": "Brass Storage Blocks",
+    "mod": "Blocos de Armazenamento de Latão"
+  },
+  "tag.item.c.storage_blocks.cardboard": {
+    "en": "Cardboard Storage Blocks",
+    "mod": "Blocos de Armazenamento de Papelão"
+  },
+  "tag.item.c.storage_blocks.constantan": {
+    "en": "Constantan Storage Blocks",
+    "mod": "Blocos de Armazenamento de Constantan"
+  },
+  "tag.item.c.storage_blocks.copper": {
+    "en": "Copper Storage Blocks",
+    "mod": "Blocos de Armazenamento de Cobre"
+  },
+  "tag.item.c.storage_blocks.electrum": {
+    "en": "Electrum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Eletro"
+  },
+  "tag.item.c.storage_blocks.gold": {
+    "en": "Gold Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ouro"
+  },
+  "tag.item.c.storage_blocks.iron": {
+    "en": "Iron Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ferro"
+  },
+  "tag.item.c.storage_blocks.lead": {
+    "en": "Lead Storage Blocks",
+    "mod": "Blocos de Armazenamento de Chumbo"
+  },
+  "tag.item.c.storage_blocks.nickel": {
+    "en": "Nickel Storage Blocks",
+    "mod": "Blocos de Armazenamento de Níquel"
+  },
+  "tag.item.c.storage_blocks.osmium": {
+    "en": "Osmium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ósmio"
+  },
+  "tag.item.c.storage_blocks.platinum": {
+    "en": "Platinum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Platina"
+  },
+  "tag.item.c.storage_blocks.quicksilver": {
+    "en": "Quicksilver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Mercúrio"
+  },
+  "tag.item.c.storage_blocks.raw_aluminum": {
+    "en": "Raw Aluminum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Alumínio Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_copper": {
+    "en": "Raw Copper Storage Blocks",
+    "mod": "Blocos de Armazenamento de Cobre Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_gold": {
+    "en": "Raw Gold Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ouro Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_iron": {
+    "en": "Raw Iron Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ferro Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_lead": {
+    "en": "Raw Lead Storage Blocks",
+    "mod": "Blocos de Armazenamento de Chumbo Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_nickel": {
+    "en": "Raw Nickel Storage Blocks",
+    "mod": "Blocos de Armazenamento de Níquel Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_osmium": {
+    "en": "Raw Osmium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Ósmio Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_platinum": {
+    "en": "Raw Platinum Storage Blocks",
+    "mod": "Blocos de Armazenamento de Platina Bruta"
+  },
+  "tag.item.c.storage_blocks.raw_quicksilver": {
+    "en": "Raw Quicksilver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Mercúrio Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_silver": {
+    "en": "Raw Silver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Prata Bruta"
+  },
+  "tag.item.c.storage_blocks.raw_tin": {
+    "en": "Raw Tin Storage Blocks",
+    "mod": "Blocos de Armazenamento de Estanho Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_uranium": {
+    "en": "Raw Uranium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Urânio Bruto"
+  },
+  "tag.item.c.storage_blocks.raw_zinc": {
+    "en": "Raw Zinc Storage Blocks",
+    "mod": "Blocos de Armazenamento de Zinco Bruto"
+  },
+  "tag.item.c.storage_blocks.silver": {
+    "en": "Silver Storage Blocks",
+    "mod": "Blocos de Armazenamento de Prata"
+  },
+  "tag.item.c.storage_blocks.steel": {
+    "en": "Steel Storage Blocks",
+    "mod": "Blocos de Armazenamento de Aço"
+  },
+  "tag.item.c.storage_blocks.tin": {
+    "en": "Tin Storage Blocks",
+    "mod": "Blocos de Armazenamento de Estanho"
+  },
+  "tag.item.c.storage_blocks.uranium": {
+    "en": "Uranium Storage Blocks",
+    "mod": "Blocos de Armazenamento de Urânio"
+  },
+  "tag.item.c.storage_blocks.zinc": {
+    "en": "Zinc Storage Blocks",
+    "mod": "Blocos de Armazenamento de Zinco"
+  },
+  "tag.item.create.blaze_burner_fuel.regular": {
+    "en": "Regular Blaze Burner Fuel",
+    "mod": "Combustível Normal para Queima de Blaze"
+  },
+  "tag.item.create.blaze_burner_fuel.special": {
+    "en": "Special Blaze Burner Fuel",
+    "mod": "Combustível Especial para Queima de Blaze"
+  },
+  "tag.item.create.casing": {
+    "en": "Casings",
+    "mod": "Revestimentos"
+  },
+  "tag.item.create.chain_rideable": {
+    "en": "Can Ride Chains",
+    "mod": "Pode Andar em Correntes"
+  },
+  "tag.item.create.contraption_controlled": {
+    "en": "Contraption-controllable",
+    "mod": "Controlável na Engenhoca"
+  },
+  "tag.item.create.create_ingots": {
+    "en": "Create's Ingots",
+    "mod": "Lingotes do Create"
+  },
+  "tag.item.create.crushed_raw_materials": {
+    "en": "Crushed Raw Materials",
+    "mod": "Materiais Brutos Esmagados"
+  },
+  "tag.item.create.deployable_drink": {
+    "en": "Deployable Drink",
+    "mod": "Bebida Implantável"
+  },
+  "tag.item.create.dispense_behavior_wrap_blacklist": {
+    "en": "Dispense Behavior Wrap Blacklist",
+    "mod": "Lista-Negra de Comportamento de Ejeção em Pacote"
+  },
+  "tag.item.create.dyed_table_cloths": {
+    "en": "Dyed Table Cloths",
+    "mod": "Toalhas de Mesa Tingidas"
+  },
+  "tag.item.create.invalid_for_track_paving": {
+    "en": "Track Paving Blacklist",
+    "mod": "Lista-Negra de Pavimento de Trilhos"
+  },
+  "tag.item.create.not_upright_on_belt": {
+    "en": "Not Upright on Belts",
+    "mod": "Não fica de Pé nas Esteiras"
+  },
+  "tag.item.create.packages": {
+    "en": "Packages",
+    "mod": "Pacotes"
+  },
+  "tag.item.create.postboxes": {
+    "en": "Postboxes",
+    "mod": "Caixas de Correio"
+  },
+  "tag.item.create.pressurized_air_sources": {
+    "en": "Pressurized Air Sources",
+    "mod": "Fontes de Ar Pressurizado"
+  },
+  "tag.item.create.pulpifiable": {
+    "en": "Pulpifiable",
+    "mod": "Purificável"
+  },
+  "tag.item.create.sandpaper": {
+    "en": "Sandpaper",
+    "mod": "Lixa"
+  },
+  "tag.item.create.seats": {
+    "en": "Seats",
+    "mod": "Assentos"
+  },
+  "tag.item.create.sleepers": {
+    "en": "Sleepers",
+    "mod": "Dormentes"
+  },
+  "tag.item.create.stone_types.andesite": {
+    "en": "Andesite",
+    "mod": "Andesito"
+  },
+  "tag.item.create.stone_types.asurine": {
+    "en": "Asurine",
+    "mod": "Azurina"
+  },
+  "tag.item.create.stone_types.calcite": {
+    "en": "Calcite",
+    "mod": "Calcita"
+  },
+  "tag.item.create.stone_types.crimsite": {
+    "en": "Crimsite",
+    "mod": "Carmesita"
+  },
+  "tag.item.create.stone_types.deepslate": {
+    "en": "Deepslate",
+    "mod": "Ardosiabissal"
+  },
+  "tag.item.create.stone_types.diorite": {
+    "en": "Diorite",
+    "mod": "Diorito"
+  },
+  "tag.item.create.stone_types.dripstone": {
+    "en": "Dripstone",
+    "mod": "Espeleotema"
+  },
+  "tag.item.create.stone_types.galosphere.allurite": {
+    "en": "Allurite",
+    "mod": "Alurita"
+  },
+  "tag.item.create.stone_types.galosphere.amethyst": {
+    "en": "Amethyst",
+    "mod": "Ametista"
+  },
+  "tag.item.create.stone_types.galosphere.lumiere": {
+    "en": "Lumiere",
+    "mod": "Lumiério"
+  },
+  "tag.item.create.stone_types.granite": {
+    "en": "Granite",
+    "mod": "Granito"
+  },
+  "tag.item.create.stone_types.limestone": {
+    "en": "Limestone",
+    "mod": "Calcário"
+  },
+  "tag.item.create.stone_types.ochrum": {
+    "en": "Ochrum",
+    "mod": "Ocresita"
+  },
+  "tag.item.create.stone_types.scorchia": {
+    "en": "Scorchia",
+    "mod": "Escória-Negra"
+  },
+  "tag.item.create.stone_types.scoria": {
+    "en": "Scoria",
+    "mod": "Escória"
+  },
+  "tag.item.create.stone_types.tuff": {
+    "en": "Tuff",
+    "mod": "Tufo"
+  },
+  "tag.item.create.stone_types.veridium": {
+    "en": "Veridium",
+    "mod": "Verdenita"
+  },
+  "tag.item.create.table_cloths": {
+    "en": "Table Cloths",
+    "mod": "Toalhas de Mesa"
+  },
+  "tag.item.create.toolboxes": {
+    "en": "Toolboxes",
+    "mod": "Caixas de Ferramentas"
+  },
+  "tag.item.create.tracks": {
+    "en": "Tracks",
+    "mod": "Trilhos"
+  },
+  "tag.item.create.upgrade_aquatic.coral": {
+    "en": "Upgrade Aquatic Coral",
+    "mod": "Corais do Upgrade Aquatic"
+  },
+  "tag.item.create.upright_on_belt": {
+    "en": "Upright on Belts",
+    "mod": "De Pé nas Esteiras"
+  },
+  "tag.item.create.valve_handles": {
+    "en": "Valve Handles",
+    "mod": "Válvulas"
+  },
+  "tag.recipe_serializer.create.automation_ignore": {
+    "en": "Non-automatable",
+    "mod": "Não-automatizável"
   }
 }
