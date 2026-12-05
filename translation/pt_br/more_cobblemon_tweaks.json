@@ -2,8 +2,8 @@
   "more_cobblemon_tweaks.pc_enhancements.iv_display.hp": "HP:",
   "more_cobblemon_tweaks.pc_enhancements.iv_display.attack": "Ack:",
   "more_cobblemon_tweaks.pc_enhancements.iv_display.defence": "Def:",
-  "more_cobblemon_tweaks.pc_enhancements.iv_display.special_attack": "Ataque Especial:",
-  "more_cobblemon_tweaks.pc_enhancements.iv_display.special_defence": "Defesa Especial:",
+  "more_cobblemon_tweaks.pc_enhancements.iv_display.special_attack": "Sp. Atk:",
+  "more_cobblemon_tweaks.pc_enhancements.iv_display.special_defence": "Sp. Def:",
   "more_cobblemon_tweaks.pc_enhancements.iv_display.speed": "Speed",
   "more_cobblemon_tweaks.pc_enhancements.iv_display.average": "Média:",
   "more_cobblemon_tweaks.pc_enhancements.box_list.button.disabled": "Lista de Caixas",
@@ -35,8 +35,8 @@
   "more_cobblemon_tweaks.lore_enhancements.egg.iv.hp": "HP: ",
   "more_cobblemon_tweaks.lore_enhancements.egg.iv.attack": "Attack: ",
   "more_cobblemon_tweaks.lore_enhancements.egg.iv.defense": "Defense: ",
-  "more_cobblemon_tweaks.lore_enhancements.egg.iv.sp_attack": "Attack Especial: ",
-  "more_cobblemon_tweaks.lore_enhancements.egg.iv.sp_defense": "Defense Especial: ",
+  "more_cobblemon_tweaks.lore_enhancements.egg.iv.sp_attack": "Sp. Atk: ",
+  "more_cobblemon_tweaks.lore_enhancements.egg.iv.sp_defense": "Sp. Def: ",
   "more_cobblemon_tweaks.lore_enhancements.egg.iv.speed": "Speed: ",
   "more_cobblemon_tweaks.lore_enhancements.egg.iv.average": "Média IV: "
 }
