@@ -1,8 +1,4 @@
 {
-  "_comment": {
-    "en": "Vanilla Enchantment Descriptions",
-    "mod": "Descrições de Encantamentos do Minecraft"
-  },
   "enchantment.minecraft.protection.desc": {
     "en": "Reduces damage from most sources.",
     "mod": "Reduz o dano da maioria das fontes."

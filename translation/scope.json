@@ -8,7 +8,8 @@
     "^fml\\.",
     "^cobblemon\\.(command|commands)\\.",
     "^commands?\\.",
-    "^gamerule\\."
+    "^gamerule\\.",
+    "^_comment"
   ],
   "skip_namespaces": [
     "minecraft",

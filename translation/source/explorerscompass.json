@@ -1,18 +1,6 @@
 {
-  "_comment": {
-    "en": "Explorer's Compass - Language File"
-  },
-  "_comment.locale": {
-    "en": "UNITED STATES - ENGLISH"
-  },
-  "_comment.items": {
-    "en": "ITEMS"
-  },
   "item.explorerscompass.explorerscompass": {
     "en": "Explorer's Compass"
-  },
-  "_comment.buttons": {
-    "en": "STRINGS - BUTTONS"
   },
   "string.explorerscompass.back": {
     "en": "Back"
@@ -58,9 +46,6 @@
   },
   "string.explorerscompass.teleport": {
     "en": "Teleport"
-  },
-  "_comment.gui": {
-    "en": "STRINGS - GUI"
   },
   "string.explorerscompass.structures": {
     "en": "Structures"
@@ -137,9 +122,6 @@
   "string.explorerscompass.inactive": {
     "en": "Inactive"
   },
-  "_comment.labeledValue": {
-    "en": "What stands between a label and its value. Languages that set their colon differently, or space it differently, change it here rather than anywhere in the code."
-  },
   "string.explorerscompass.labeledValue": {
     "en": "%1$s: %2$s"
   },
@@ -199,9 +181,6 @@
   },
   "string.explorerscompass.listHint": {
     "en": "↑↓ and Enter to search · right click to star · Ctrl+click for several"
-  },
-  "_comment.preview": {
-    "en": "STRINGS - STRUCTURE PREVIEW"
   },
   "string.explorerscompass.resetView": {
     "en": "Reset View"
@@ -458,9 +437,6 @@
   "string.explorerscompass.lootJumpToSource": {
     "en": "Jump to the best source"
   },
-  "_comment.lootTables": {
-    "en": "LOOT TABLE NAMES - the game names none of these itself"
-  },
   "loot_table.minecraft.chests.abandoned_mineshaft": {
     "en": "Abandoned Mineshaft"
   },
@@ -620,9 +596,6 @@
   "loot_table.minecraft.pots.trial_chambers.corridor": {
     "en": "Trial Chambers Corridor Pot"
   },
-  "_comment.waypoints": {
-    "en": "STRINGS - WAYPOINTS"
-  },
   "string.explorerscompass.waypoints": {
     "en": "Waypoints"
   },
@@ -710,12 +683,6 @@
   "string.explorerscompass.tooltip.settings.detail": {
     "en": "Also reached from the configure button in the mod list."
   },
-  "_comment.configuration": {
-    "en": "STRINGS - SETTINGS SCREEN. Every setting is named under explorerscompass.configuration.<setting>, with what it does under .tooltip, which is where the game's own configuration screen looks too."
-  },
-  "_comment.directions": {
-    "en": "STRINGS - COMPASS POINTS"
-  },
   "string.explorerscompass.direction.north": {
     "en": "N"
   },
@@ -739,9 +706,6 @@
   },
   "string.explorerscompass.direction.northwest": {
     "en": "NW"
-  },
-  "_comment.tooltips": {
-    "en": "STRINGS - TOOLTIPS"
   },
   "string.explorerscompass.tooltip.searchTarget": {
     "en": "Switches between searching for structures and searching for biomes. Tab does the same."
@@ -815,9 +779,6 @@
   "string.explorerscompass.tooltip.holdShift": {
     "en": "Hold Shift for more"
   },
-  "_comment.dimensions": {
-    "en": "STRINGS - DIMENSIONS. The game itself names no dimension, so without these every readout of one falls back to its id."
-  },
   "dimension.minecraft.overworld": {
     "en": "Overworld"
   },
@@ -826,9 +787,6 @@
   },
   "dimension.minecraft.the_end": {
     "en": "The End"
-  },
-  "_comment.biomegroups": {
-    "en": "STRINGS - BIOME GROUPS"
   },
   "biomegroup.minecraft.is_overworld": {
     "en": "Overworld"
@@ -871,9 +829,6 @@
   },
   "biomegroup.minecraft.is_taiga": {
     "en": "Taigas"
-  },
-  "_comment.structures": {
-    "en": "STRINGS - STRUCTURES"
   },
   "structure.minecraft.ancient_city": {
     "en": "Ancient City"
