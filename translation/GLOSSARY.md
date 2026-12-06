@@ -76,7 +76,6 @@
 | Pasture / Virtual Pasture | Pastagem / Pastagem Virtual (feminino) |
 | Kitakami shrine caretaker | zelador (do santuário) |
 | Distortion World | Mundo Distorcido |
-| Hardcore (modo de jogo) | Intenso (`translation/resources/assets/minecraft/lang/pt_br.json`) |
 | HP | PV |
 | Waypoint / deathpoint | waypoint / deathpoint |
 | sub-world / world map | submundo / mapa-múndi |
