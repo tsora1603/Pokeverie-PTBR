@@ -23,7 +23,7 @@ from tempfile import TemporaryDirectory
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.cache')
 TR = os.path.join(ROOT, 'translation')
-PACK_VERSION = '1.0.17'
+PACK_VERSION = '1.0.18'
 CJK = re.compile(r'[\u3400-\u9fff]')
 
 
@@ -466,19 +466,24 @@ def cmd_build(a):
     for path, entries in language_files.items():
         files[path] = json.dumps(entries, ensure_ascii=False, indent=1)
     resources = os.path.join(TR, 'resources')
+    binary = {}
     for base, _, filenames in os.walk(resources):
         for filename in filenames:
             full = os.path.join(base, filename)
             path = os.path.relpath(full, resources).replace(os.sep, '/')
-            if path in files:
+            if path in files or path in binary:
                 raise SystemExit(f'Recurso estático conflita com arquivo gerado: {path}')
+            if filename.endswith(('.ttf', '.otf', '.png')):
+                with open(full, 'rb') as resource:
+                    binary[path] = resource.read()
+                continue
             with open(full, encoding='utf-8') as resource:
                 files[path] = resource.read()
             # manuais do Charta: o mod procura a pasta do idioma atual
             if '/lang/charta_md/en_us/' in path:
                 files[path.replace('/en_us/', '/pt_br/')] = files[path]
     out = os.path.join(ROOT, 'overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip')
-    zip_dir({k: v.encode('utf-8') for k, v in files.items()}, out)
+    zip_dir({**{k: v.encode('utf-8') for k, v in files.items()}, **binary}, out)
     print(f'resource pack: {len(emitted)} textos ({kept} mantidos em inglês) -> {os.path.relpath(out, ROOT)}')
 
     if a.resource_only:

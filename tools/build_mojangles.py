@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Gera overrides/resourcepacks/Mojangles.ttf a partir da fonte padrão do Minecraft.
+"""Gera translation/resources/assets/modernui/font/mojangles.ttf a partir da fonte padrão do Minecraft.
 
-O Modern UI só aceita fontes TrueType/OpenType em "Fonte". Este script converte os
+O Modern UI só desenha fontes TrueType/OpenType com o próprio motor. Este script converte os
 glifos em bitmap do jogo (ascii.png, accented.png e nonlatin_european.png, conforme
 assets/minecraft/font/include/default.json) em contornos vetoriais: cada pixel vira
 um quadrado, e os quadrados vizinhos são unidos num contorno só. Larguras e avanços
 seguem a regra do Minecraft: largura até a última coluna com pixel, mais 1 de espaço.
+
+O resource pack declara a fonte como provedor TrueType de minecraft:default
+(assets/minecraft/font/default.json). Assim a Mojangles vale para o texto normal do jogo,
+e a fonte "uniform", que o Cobblemon usa nos títulos, continua com a fonte escolhida em
+"Fonte" do Modern UI (a Inter), que tem letras do tamanho que esses títulos esperam.
 
 Uso: python3 tools/build_mojangles.py [client-1.21.1.jar]
 Sem argumento, baixa o client.jar da 1.21.1 dos servidores da Mojang.
@@ -23,7 +28,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'overrides' / 'resourcepacks' / 'Mojangles.ttf'
+OUT = ROOT / 'translation' / 'resources' / 'assets' / 'modernui' / 'font' / 'mojangles.ttf'
 MC_VERSION = '1.21.1'
 FAMILY = 'Mojangles'
 
