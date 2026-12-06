@@ -10,7 +10,8 @@
     "ae2Button": 3,
     "pokedexButton": 1,
     "socialPost": 30,
-    "socialMessage": 1
+    "socialMessage": 1,
+    "socialComment": 5
   },
   "features": {
     "enableHeal": true,
@@ -33,11 +34,11 @@
     "enableQuickActions": false,
     "enableSocial": true,
     "enableCalls": false,
-    "enableAppStore": true,
+    "enableRotom": true,
     "enableCalculator": true,
     "enableNotes": true,
     "enableCalendar": true,
-    "enableRotom": true
+    "enableAppStore": true
   },
   "pokeInfo": {
     "showBaseStats": true,
@@ -66,10 +67,75 @@
     "messagePageSize": 30,
     "threadPageSize": 30,
     "callRingTimeoutSeconds": 30,
+    "maxCommentsPerPost": 100,
+    "maxCommentLength": 200,
     "enableRemoteBattle": true,
     "enableRemoteTrade": true
   },
+  "calendar": {
+    "maxPersonalEvents": 50,
+    "maxServerEvents": 100,
+    "reminderLeadMinutes": 15
+  },
   "energy": {
-    "enableEnergy": false
+    "enableEnergy": false,
+    "baseCapacity": 1000,
+    "maxReceive": 100,
+    "defaultCost": 0,
+    "costs": [
+      {
+        "action": "cobblemon_smartphone:heal",
+        "cost": 250
+      },
+      {
+        "action": "cobblemon_smartphone:cloud",
+        "cost": 100
+      },
+      {
+        "action": "cobblemon_smartphone:pc",
+        "cost": 50
+      },
+      {
+        "action": "cobblemon_smartphone:gps",
+        "cost": 50
+      },
+      {
+        "action": "cobblemon_smartphone:structure_compass",
+        "cost": 100
+      }
+    ],
+    "enableElectricPokemonCharging": true,
+    "electricPokemonChargeRate": 10,
+    "electricPokemonChargeInterval": 20,
+    "requireElectricPokemonConscious": true,
+    "scaleRateWithElectricPokemonCount": false,
+    "chargeAllSmartphones": false
+  },
+  "rotom": {
+    "enableAutoScanner": true,
+    "enableManualScanPriority": true,
+    "enableSocialInteractions": true,
+    "enableSocialDataShare": true,
+    "socialDataShareChance": 0.35,
+    "allowScanAlreadyRegistered": true,
+    "registerUnregisteredToDex": true,
+    "requireLineOfSight": true,
+    "revealIvPercentage": true,
+    "revealNature": true,
+    "scanRadius": 10.0,
+    "scanDurationTicks": 50,
+    "approachTicks": 38,
+    "returnTicks": 28,
+    "rescanCooldownSeconds": 90,
+    "curiosityLanguage": "pt",
+    "infiniteEnergy": true,
+    "scanEnergyCost": 0,
+    "enableDrone": true,
+    "droneMaxRange": 32.0,
+    "droneSpeed": 0.45,
+    "droneAllowPhoto": true,
+    "droneAllowFluids": false,
+    "droneBlockedDimensions": [],
+    "droneEnergyPerSecond": 0
   }
 }
