@@ -1269,46 +1269,60 @@
     "en": "The End"
   },
   "biomegroup.minecraft.is_overworld": {
-    "en": "Overworld"
+    "en": "Overworld",
+    "keep": true
   },
   "biomegroup.minecraft.is_nether": {
-    "en": "The Nether"
+    "en": "The Nether",
+    "keep": true
   },
   "biomegroup.minecraft.is_end": {
-    "en": "The End"
+    "en": "The End",
+    "keep": true
   },
   "biomegroup.minecraft.is_badlands": {
-    "en": "Badlands"
+    "en": "Badlands",
+    "keep": true
   },
   "biomegroup.minecraft.is_beach": {
-    "en": "Beaches"
+    "en": "Beaches",
+    "keep": true
   },
   "biomegroup.minecraft.is_deep_ocean": {
-    "en": "Deep Oceans"
+    "en": "Deep Oceans",
+    "keep": true
   },
   "biomegroup.minecraft.is_forest": {
-    "en": "Forests"
+    "en": "Forests",
+    "keep": true
   },
   "biomegroup.minecraft.is_hill": {
-    "en": "Hills"
+    "en": "Hills",
+    "keep": true
   },
   "biomegroup.minecraft.is_jungle": {
-    "en": "Jungles"
+    "en": "Jungles",
+    "keep": true
   },
   "biomegroup.minecraft.is_mountain": {
-    "en": "Mountains"
+    "en": "Mountains",
+    "keep": true
   },
   "biomegroup.minecraft.is_ocean": {
-    "en": "Oceans"
+    "en": "Oceans",
+    "keep": true
   },
   "biomegroup.minecraft.is_river": {
-    "en": "Rivers"
+    "en": "Rivers",
+    "keep": true
   },
   "biomegroup.minecraft.is_savanna": {
-    "en": "Savannas"
+    "en": "Savannas",
+    "keep": true
   },
   "biomegroup.minecraft.is_taiga": {
-    "en": "Taigas"
+    "en": "Taigas",
+    "keep": true
   },
   "structure.minecraft.ancient_city": {
     "en": "Ancient City",

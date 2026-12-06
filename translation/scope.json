@@ -45,7 +45,9 @@
     "^gui\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_gold)\\.title$",
     "^biome\\.(?!cobblenav\\.)[^.]+\\.[^.]+$",
     "^structure\\.[^.]+\\.[^.]+$",
-    "^jearchaeology\\.brush\\.structure\\."
+    "^jearchaeology\\.brush\\.structure\\.",
+    "^biome\\.cobblenav\\.(?:nether/)?is_",
+    "^biomegroup\\."
   ],
   "namespaces": {
     "pokeverie": {

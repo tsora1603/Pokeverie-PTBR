@@ -635,58 +635,60 @@
     "en": "SPE"
   },
   "biome.cobblenav.is_nether": {
-    "en": "Nether"
+    "en": "Nether",
+    "keep": true
   },
   "biome.cobblenav.is_end": {
     "en": "End",
-    "mod": "O End"
+    "keep": true
   },
   "biome.cobblenav.is_deep_ocean": {
     "en": "Deep Ocean",
-    "mod": "Oceano Profundo"
+    "keep": true
   },
   "biome.cobblenav.is_ocean": {
     "en": "Ocean",
-    "mod": "Oceano"
+    "keep": true
   },
   "biome.cobblenav.is_beach": {
     "en": "Beach",
-    "mod": "Praia"
+    "keep": true
   },
   "biome.cobblenav.is_river": {
     "en": "River",
-    "mod": "Rio"
+    "keep": true
   },
   "biome.cobblenav.is_mountain": {
     "en": "Mountain",
-    "mod": "Montanha"
+    "keep": true
   },
   "biome.cobblenav.is_badlands": {
     "en": "Badlands",
-    "mod": "Terras Áridas"
+    "keep": true
   },
   "biome.cobblenav.is_hill": {
     "en": "Hill",
-    "mod": "Colina"
+    "keep": true
   },
   "biome.cobblenav.is_taiga": {
-    "en": "Taiga"
+    "en": "Taiga",
+    "keep": true
   },
   "biome.cobblenav.is_jungle": {
     "en": "Jungle",
-    "mod": "Selva"
+    "keep": true
   },
   "biome.cobblenav.is_forest": {
     "en": "Forest",
-    "mod": "Floresta"
+    "keep": true
   },
   "biome.cobblenav.is_savanna": {
     "en": "Savanna",
-    "mod": "Savana"
+    "keep": true
   },
   "biome.cobblenav.is_overworld": {
     "en": "Overworld",
-    "mod": "Mundo Superior"
+    "keep": true
   },
   "biome.cobblenav.stronghold_biased_to": {
     "en": "Stronghold Biased To",
@@ -914,220 +916,223 @@
   },
   "biome.cobblenav.is_arid": {
     "en": "Arid",
-    "mod": "Árido"
+    "keep": true
   },
   "biome.cobblenav.is_bamboo": {
     "en": "Bamboo",
-    "mod": "Bambu"
+    "keep": true
   },
   "biome.cobblenav.is_cave": {
     "en": "Cave",
-    "mod": "Caverna"
+    "keep": true
   },
   "biome.cobblenav.is_cherry_blossom": {
     "en": "Cherry Blossom",
-    "mod": "Cerejeira em Flor"
+    "keep": true
   },
   "biome.cobblenav.is_coast": {
     "en": "Coast",
-    "mod": "Costa"
+    "keep": true
   },
   "biome.cobblenav.is_cold": {
     "en": "Cold",
-    "mod": "Frio"
+    "keep": true
   },
   "biome.cobblenav.is_cold_ocean": {
     "en": "Cold Ocean",
-    "mod": "Oceano Frio"
+    "keep": true
   },
   "biome.cobblenav.is_deep_dark": {
     "en": "Deep Dark",
-    "mod": "Escuridão Profunda"
+    "keep": true
   },
   "biome.cobblenav.is_desert": {
     "en": "Desert",
-    "mod": "Deserto"
+    "keep": true
   },
   "biome.cobblenav.is_dripstone": {
     "en": "Dripstone",
-    "mod": "Pedra Gotejante"
+    "keep": true
   },
   "biome.cobblenav.is_floral": {
-    "en": "Floral"
+    "en": "Floral",
+    "keep": true
   },
   "biome.cobblenav.is_freezing": {
     "en": "Freezing",
-    "mod": "Congelante"
+    "keep": true
   },
   "biome.cobblenav.is_freshwater": {
     "en": "Freshwater",
-    "mod": "Água Doce"
+    "keep": true
   },
   "biome.cobblenav.is_frozen_ocean": {
     "en": "Frozen Ocean",
-    "mod": "Oceano Congelado"
+    "keep": true
   },
   "biome.cobblenav.is_glacial": {
-    "en": "Glacial"
+    "en": "Glacial",
+    "keep": true
   },
   "biome.cobblenav.is_grassland": {
     "en": "Grassland",
-    "mod": "Campo"
+    "keep": true
   },
   "biome.cobblenav.is_highlands": {
     "en": "Highlands",
-    "mod": "Planalto"
+    "keep": true
   },
   "biome.cobblenav.is_hills": {
     "en": "Hills",
-    "mod": "Colinas"
+    "keep": true
   },
   "biome.cobblenav.is_island": {
     "en": "Island",
-    "mod": "Ilha"
+    "keep": true
   },
   "biome.cobblenav.is_lukewarm_ocean": {
     "en": "Lukewarm Ocean",
-    "mod": "Oceano Morno"
+    "keep": true
   },
   "biome.cobblenav.is_lush": {
     "en": "Lush",
-    "mod": "Exuberante"
+    "keep": true
   },
   "biome.cobblenav.is_magical": {
     "en": "Magical",
-    "mod": "Mágico"
+    "keep": true
   },
   "biome.cobblenav.is_mushroom": {
     "en": "Mushroom",
-    "mod": "Cogumelo"
+    "keep": true
   },
   "biome.cobblenav.is_peak": {
     "en": "Peak",
-    "mod": "Pico"
+    "keep": true
   },
   "biome.cobblenav.is_plains": {
     "en": "Plains",
-    "mod": "Planície"
+    "keep": true
   },
   "biome.cobblenav.is_plateau": {
     "en": "Plateau",
-    "mod": "Platô"
+    "keep": true
   },
   "biome.cobblenav.is_sandy": {
     "en": "Sandy",
-    "mod": "Arenoso"
+    "keep": true
   },
   "biome.cobblenav.is_shrubland": {
     "en": "Shrubland",
-    "mod": "Mato"
+    "keep": true
   },
   "biome.cobblenav.is_sky": {
     "en": "Sky",
-    "mod": "Céu"
+    "keep": true
   },
   "biome.cobblenav.is_snowy": {
     "en": "Snowy",
-    "mod": "Nevado"
+    "keep": true
   },
   "biome.cobblenav.is_snowy_forest": {
     "en": "Snowy Forest",
-    "mod": "Floresta Nevada"
+    "keep": true
   },
   "biome.cobblenav.is_snowy_taiga": {
     "en": "Snowy Taiga",
-    "mod": "Taiga Nevada"
+    "keep": true
   },
   "biome.cobblenav.is_spooky": {
     "en": "Spooky",
-    "mod": "Assustador"
+    "keep": true
   },
   "biome.cobblenav.is_swamp": {
     "en": "Swamp",
-    "mod": "Pântano"
+    "keep": true
   },
   "biome.cobblenav.is_temperate": {
     "en": "Temperate",
-    "mod": "Temperado"
+    "keep": true
   },
   "biome.cobblenav.is_temperate_ocean": {
     "en": "Temperate Ocean",
-    "mod": "Oceano Temperado"
+    "keep": true
   },
   "biome.cobblenav.is_thermal": {
     "en": "Thermal",
-    "mod": "Termal"
+    "keep": true
   },
   "biome.cobblenav.is_tropical_island": {
     "en": "Tropical Island",
-    "mod": "Ilha Tropical"
+    "keep": true
   },
   "biome.cobblenav.is_tundra": {
-    "en": "Tundra"
+    "en": "Tundra",
+    "keep": true
   },
   "biome.cobblenav.is_volcanic": {
     "en": "Volcanic",
-    "mod": "Vulcânico"
+    "keep": true
   },
   "biome.cobblenav.is_warm_ocean": {
     "en": "Warm Ocean",
-    "mod": "Oceano Quente"
+    "keep": true
   },
   "biome.cobblenav.nether/is_basalt": {
     "en": "Nether Basalt",
-    "mod": "Basalto do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_crimson": {
     "en": "Nether Crimson",
-    "mod": "Carmesim do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_desert": {
     "en": "Nether Desert",
-    "mod": "Deserto do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_forest": {
     "en": "Nether Forest",
-    "mod": "Floresta do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_frozen": {
     "en": "Nether Frozen",
-    "mod": "Congelado do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_fungus": {
     "en": "Nether Fungus",
-    "mod": "Fungo do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_mountain": {
     "en": "Nether Mountain",
-    "mod": "Montanha do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_overgrowth": {
     "en": "Nether Overgrowth",
-    "mod": "Supercrescimento do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_quartz": {
     "en": "Nether Quartz",
-    "mod": "Quartzo do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_soul_fire": {
     "en": "Nether Soul Fire",
-    "mod": "Fogo de Alma do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_soul_sand": {
     "en": "Nether Soul Sand",
-    "mod": "Areia de Almas do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_toxic": {
     "en": "Nether Toxic",
-    "mod": "Tóxico do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_warped": {
     "en": "Nether Warped",
-    "mod": "Distorto do Nether"
+    "keep": true
   },
   "biome.cobblenav.nether/is_wasteland": {
     "en": "Nether Wasteland",
-    "mod": "Ermo do Nether"
+    "keep": true
   },
   "biome.cobblenav.evolution/alolan": {
     "en": "Alolan",

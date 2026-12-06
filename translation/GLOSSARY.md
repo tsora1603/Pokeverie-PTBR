@@ -78,6 +78,7 @@
 | Kitakami shrine caretaker | zelador (do santuário) |
 | Distortion World | Distortion World |
 | Nomes de biomas e estruturas (vanilla e de mods) | sempre em inglês, no rótulo e no texto: Snowy Plains, Ocean Monument, Jungle Temple, Spear Pillar, Sky Pillar, Crown Shrine… (artigo pelo gênero em PT: "no Ocean Monument", "na Burned Tower") |
+| Categorias de bioma (CobbleNav, Bússola do Explorador, Cobbledex) | também em inglês: Forest, Cold, Magical, Warm Ocean, Nether Basalt, Badlands… |
 | Nomes de dimensões (vanilla e de mods) | sempre em inglês: Bell Tower, Hyperspace Lumiose, Ultra Megalopolis, Grand Underground, Hall of Origin, Union Room, The Safari… |
 | HP | HP |
 | Waypoint / deathpoint | waypoint / deathpoint |
