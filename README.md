@@ -11,6 +11,7 @@ Desde a versão 1.0.7, o perfil usa **Português (Brasil)** no Minecraft. Ficam 
 | Textos catalogados do RPG, incluindo os 149 guias do Diário de Missões, as descrições da Pokédex e as interfaces do Arc Quest e do CobbleDex no JEI | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Resource pack carregado pelo próprio modpack |
 | Guias de Oito Maluco, Diversão, Paciência, Blackjack e Texas Hold'em | `translation/resources/assets/` | Guias do Charta incluídos no resource pack |
 | Nomes dos treinadores, rótulo da loja do restaurante, categorias das lojas, rótulos do Party Extras, painel de presets e número da Pokédex | `mods/pokeverie-ptbr-1.0.8.jar` na instância importada | Complemento ativado pelo NeoForge na inicialização |
+| Fonte Mojangles do Modern UI | `overrides/resourcepacks/Mojangles.ttf`, gerada por `tools/build_mojangles.py` a partir dos glifos do Minecraft | Registrada pelo Modern UI e escolhida em `config/ModernUI/client.toml` |
 | Idioma do jogo e ordem dos packs | `overrides/options.txt` | `lang:pt_br`, com o pack PT-BR por último (acima dos outros) |
 | Títulos das tarefas da Torre de Batalha e categorias da loja do minigame | `overrides/config/...` | Arquivos de configuração editados |
 
