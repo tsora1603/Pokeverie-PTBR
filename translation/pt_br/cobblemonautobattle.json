@@ -5,7 +5,7 @@
   "autobattle.disabled": "Batalha Automática desativada.",
   "autobattle.disabled_in_config": "A Batalha Automática está desativado na configuração.",
   "autobattle.no_usable_pokemon": "Você não tem nenhum Pokémon utilizável na equipe.",
-  "autobattle.retreat": "Batalha Automática: PV baixo, %s recuou.",
+  "autobattle.retreat": "Batalha Automática: HP baixo, %s recuou.",
   "autobattle.rare_found": "✦ Batalha Automática: %s encontrado por perto. Ele não será atacado!",
   "autobattle.rare_found_shiny": "✦ Batalha Automática: um %s SHINY foi encontrado por perto. Ele não será atacado!",
   "autobattle.hunt_no_target": "Nenhum Pokémon selvagem na sua mira.",
@@ -17,5 +17,5 @@
   "autobattle.victory": "Batalha Automática: %s derrotou %s",
   "autobattle.victory_xp": "Batalha Automática: %s derrotou %s (+%s XP)",
   "autobattle.command.reload": "Batalha Automática recarregada: ativado=%s, raio de busca=%s, margem de nível=%s",
-  "autobattle.command.info": "Batalha Automática: ativado=%s, raio de busca=%s, alcance de ataque=%s, margem de nível=%s, recuar com PV ≤ %s%%, XP=%s, EVs=%s, itens=%s"
+  "autobattle.command.info": "Batalha Automática: ativado=%s, raio de busca=%s, alcance de ataque=%s, margem de nível=%s, recuar com HP ≤ %s%%, XP=%s, EVs=%s, itens=%s"
 }

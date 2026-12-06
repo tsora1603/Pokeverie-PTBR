@@ -64,6 +64,7 @@
   "fluid.supplementaries.slime": "Slime",
   "globe.supplementaries.round": "Redondo",
   "gui.supplementaries.pedestal": "Pedestal",
+  "gui.supplementaries.safe.password": "Chave de %2$s: %1$s",
   "gui.supplementaries.speaker_block.volume": "Volume: ",
   "block.supplementaries.bunting_black": "Bandeirola Preta",
   "block.supplementaries.bunting_blue": "Bandeirola Azul",

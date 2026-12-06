@@ -7,7 +7,7 @@
 - **Fica em inglês** (só isto):
   - nomes de **Pokémon** (espécies);
   - nomes de **golpes** (moves) — a descrição do golpe é traduzida;
-  - nomes e abreviações de **stats** nas interfaces Pokémon (HP, Attack, Defense, Special Attack, Special Defense, Speed, Atk, Def, Sp.A, Sp.D e Spd);
+  - nomes e abreviações de **stats** em todos os textos Pokémon: interfaces, descrições de itens, golpes e habilidades, mensagens de batalha e guias (HP, Attack, Defense, Special Attack, Special Defense, Speed, Accuracy, Evasion, Atk, Def, Sp.A, Sp.D e Spd), com o artigo do nome em PT ("o Attack", "a Defense", "a Speed");
   - nomes de **Poké Balls**, incluindo variantes antigas e dos mods (Poké Ball, Great Ball, Ancient Ultra Ball, Prism Ball);
   - nomes próprios de personagens, de equipes (Equipe **Shadow**) e de mods;
   - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move;

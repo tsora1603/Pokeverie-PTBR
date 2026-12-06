@@ -322,6 +322,7 @@ STYLE_RULES = [
     (r'Formas? Origem', None, 'use Forma de Origem'),
     (r'\bFrutas? (?:Aguav|Apicot|Aspear|Belue|Bluk|Charti|Cheri|Chesto|Chilan|Chople|Coba|Colbur|Cornn|Custap|Figy|Ganlon|Grepa|Haban|Hondew|Hopo|Kasib|Kebia|Kee|Kelpsy|Leppa|Liechi|Mago|Micle|Nanab|Nomel|Occa|Oran|Pamtre|Payapa|Pecha|Persim|Petaya|Pinap|Pomeg|Qualot|Rabuta|Rawst|Razz|Rindo|Roseli|Rowap|Spelon|Starf|Tamato|Wacan|Watmel|Wepear|Wiki)\b', None, 'use o nome PT da fruta (translation/FRUTAS.md)'),
     (r'Berçário', r'^(?![\s\S]*Day-?Care)', 'use Creche Pokémon (Day-Care)'),
+    (r'\b(?:PV|Pontos de Vida|Ataque Especial|Defesa Especial|Atq\. ?Esp|Def\. ?Esp)\b', None, 'stat em inglês (HP, Special Attack, Special Defense)'),
     (r'\b(?:Entraste|ecrã|utilizador\w*|ficheiro\w*|Repor|Guardar e Sair|registo\w*|[Dd]eletar)\b', None, 'forma de Portugal'),
     (r'\((?:' + TYPES_EN + r')\)|\b[Tt]ipo (?:Tera )?(?:d[oe] |para )?(?:' + TYPES_EN + r')\b|\bpara (?:' + TYPES_EN + r')\.?$', None, 'tipo em inglês'),
 ]

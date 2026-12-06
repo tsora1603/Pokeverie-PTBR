@@ -1,0 +1,144 @@
+{
+  "pokeverie.configuration.freeMode": {
+    "en": "Free Mode",
+    "zh": "自由模式"
+  },
+  "pokeverie.configuration.freeMode.tooltip": {
+    "en": "Free Mode: unlocks and marks as read all Pokéverie guides, opens up permissions and levels, restores wild Legendary spawns and loads the Legendary Tera dens. Story quests still work normally; the Hall of Fame treats the run as Baby difficulty.\nRestart the game or server after changing this. Player permissions and guide progress already saved are kept.",
+    "zh": "自由模式：解锁并已读全部 Pokéverie 指南，开放操作权限和等级，恢复神兽野外刷新并加载神兽钛晶坑，可正常进行剧情任务；名人堂按宝宝模式处理。\n修改后请重启游戏或服务器。已写入的玩家权限和指南状态会保留。"
+  },
+  "pokeverie.configuration.developerMode": {
+    "en": "Developer Mode",
+    "zh": "开发者模式"
+  },
+  "pokeverie.configuration.developerMode.tooltip": {
+    "en": "Standalone toggles used during development. All options are off by default.",
+    "zh": "开发阶段使用的独立功能开关。所有选项默认关闭。"
+  },
+  "pokeverie.configuration.disableNpcPlacementOnWorldGeneration": {
+    "en": "Disable NPC Placement on World Generation"
+  },
+  "pokeverie.configuration.disableNpcPlacementOnWorldGeneration.tooltip": {
+    "en": "Do not place story NPCs automatically when the world is generated or a key dimension loads for the first time.",
+    "zh": "世界生成或关键维度首次加载时不自动摆放剧情 NPC。"
+  },
+  "pokeverie.configuration.allowKeyDimensionBlockTicks": {
+    "en": "Allow Block Updates in Protected Areas"
+  },
+  "pokeverie.configuration.allowKeyDimensionBlockTicks.tooltip": {
+    "en": "Allow random, scheduled, fluid, neighbor and shape updates in Lapilaz City and the Hall of Trials.",
+    "zh": "允许琉璃市和试炼殿堂内的随机、计划、流体、邻居及形状更新。"
+  },
+  "pokeverie.configuration.allowKeyDimensionBlockModification": {
+    "en": "Allow Block Changes in Protected Areas"
+  },
+  "pokeverie.configuration.allowKeyDimensionBlockModification.tooltip": {
+    "en": "Allow changing blocks in the Research Institute, Lapilaz City and the Hall of Trials. When off, even Creative mode is protected.",
+    "zh": "允许修改研究所、琉璃市和试炼殿堂内的方块。关闭时创造模式也受保护。"
+  },
+  "pokeverie.configuration.showHiddenNpcsOnMap": {
+    "en": "Show Hidden NPCs on Map"
+  },
+  "pokeverie.configuration.showHiddenNpcsOnMap.tooltip": {
+    "en": "Let the Xaero map radar show NPCs and scene Pokémon hidden in the current player's story.",
+    "zh": "允许 Xaero 地图雷达显示当前玩家剧情中隐藏的 NPC 和场景宝可梦。"
+  },
+  "pokeverie.configuration.allowOneHitKillNpcs": {
+    "en": "Remove NPCs in One Hit"
+  },
+  "pokeverie.configuration.allowOneHitKillNpcs.tooltip": {
+    "en": "NPCs, Cobblemon trainer NPCs and teleport anchors are removed immediately when damaged by a player.",
+    "zh": "NPC、Cobblemon 训练师 NPC 或传送锚点受到玩家伤害时立即移除。"
+  },
+  "pokeverie.configuration.disableNpcAutoReset": {
+    "en": "Disable NPC Auto Reset"
+  },
+  "pokeverie.configuration.disableNpcAutoReset.tooltip": {
+    "en": "Stop fixed NPCs from periodically returning to their WorldUtils spawn point.",
+    "zh": "取消固定 NPC 每隔一段时间自动回到 WorldUtils 出生点。"
+  },
+  "pokeverie.configuration.disableLevelCap": {
+    "en": "Disable Level Cap"
+  },
+  "pokeverie.configuration.disableLevelCap.tooltip": {
+    "en": "Remove the Pokéverie and RCT Pokémon level cap. Story battles still require a Pokémon able to battle in your party.",
+    "zh": "解除 Pokéverie 与 RCT 的宝可梦等级锁。剧情战斗仍要求队伍中有可战斗的宝可梦。"
+  },
+  "pokeverie.configuration.skipAllBattles": {
+    "en": "Skip All Battles"
+  },
+  "pokeverie.configuration.skipAllBattles.tooltip": {
+    "en": "Single-player debugging only: every Cobblemon battle ends right after it starts and counts as a normal player win.",
+    "zh": "仅限单人调试：所有 Cobblemon 战斗开始后立即按玩家胜利正常结算。"
+  },
+  "pokeverie.configuration.teleportToTrackedQuestMarker": {
+    "en": "Teleport to Tracked Quest Marker"
+  },
+  "pokeverie.configuration.teleportToTrackedQuestMarker.tooltip": {
+    "en": "Single-player debugging only: teleport to the active story marker of the currently tracked quest.",
+    "zh": "仅限单人调试：传送到当前追踪任务的有效剧情路标。"
+  },
+  "pokeverie.configuration.skipDialogueDelays": {
+    "en": "Skip Dialogue Delays"
+  },
+  "pokeverie.configuration.skipDialogueDelays.tooltip": {
+    "en": "Single-player debugging only: skip ArcQuest dialogue delays and single options until a branch that needs a choice.",
+    "zh": "仅限单人调试：跳过 ArcQuest 对话延迟和单选项，直到需要选择的分支。"
+  },
+  "pokeverie.configuration.skipAllTimeLocks": {
+    "en": "Skip All Time Locks"
+  },
+  "pokeverie.configuration.skipAllTimeLocks.tooltip": {
+    "en": "Single-player debugging only: instantly complete every quest stage that requires waiting one in-game day.",
+    "zh": "仅限单人调试：立即完成所有需要等待一个游戏日的任务阶段。"
+  },
+  "pokeverie.configuration.showNpcIds": {
+    "en": "Show NPC IDs"
+  },
+  "pokeverie.configuration.showNpcIds.tooltip": {
+    "en": "Development debugging only: force NPCs to render and show their entity ID and available NPC ID above them.",
+    "zh": "仅限开发调试：强制渲染 NPC，并在其上方显示实体 ID 和可用的 NPC ID。"
+  },
+  "pokeverie.configuration.entityControl": {
+    "en": "Entity Control"
+  },
+  "pokeverie.configuration.entityControl.tooltip": {
+    "en": "Entity spawn blocking and diagnostics settings.",
+    "zh": "实体生成禁用与诊断设置。"
+  },
+  "pokeverie.configuration.entityBlacklist": {
+    "en": "Entity Blacklist"
+  },
+  "pokeverie.configuration.entityBlacklist.tooltip": {
+    "en": "Entity blacklist. Supports the mod_id:* wildcard for every entity of that mod.",
+    "zh": "实体黑名单。支持 mod_id:* 通配符表示该 MOD 下的所有实体。"
+  },
+  "pokeverie.configuration.entityWhitelist": {
+    "en": "Entity Whitelist"
+  },
+  "pokeverie.configuration.entityWhitelist.tooltip": {
+    "en": "Entity whitelist, with priority over the blacklist. Entities on it can still spawn even if the blacklist matches them.",
+    "zh": "实体白名单，优先级高于黑名单。即使被黑名单匹配，白名单中的实体仍可生成。"
+  },
+  "pokeverie.configuration.debugJoinLevel": {
+    "en": "Debug World Join"
+  },
+  "pokeverie.configuration.debugJoinLevel.tooltip": {
+    "en": "When on, log and notify OP players whenever an entity is blocked from joining the world.",
+    "zh": "开启后，阻止实体加入世界时输出日志并通知 OP 玩家。"
+  },
+  "pokeverie.configuration.debugNaturalSpawn": {
+    "en": "Debug Natural Spawns"
+  },
+  "pokeverie.configuration.debugNaturalSpawn.tooltip": {
+    "en": "When on, log and notify OP players whenever a mob is blocked from spawning naturally.",
+    "zh": "开启后，阻止生物自然生成时输出日志并通知 OP 玩家。"
+  },
+  "pokeverie.configuration.debugPotentialSpawns": {
+    "en": "Debug Potential Spawns"
+  },
+  "pokeverie.configuration.debugPotentialSpawns.tooltip": {
+    "en": "When on, log and notify OP players whenever an entity is removed from the potential spawn list.",
+    "zh": "开启后，从潜在生成列表移除实体时输出日志并通知 OP 玩家。"
+  }
+}
