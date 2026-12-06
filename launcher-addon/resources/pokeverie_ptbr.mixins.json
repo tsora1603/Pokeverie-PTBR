@@ -16,6 +16,7 @@
     "PartyExtrasDexTooltipNumberMixin",
     "SmartphoneDexNumberMixin",
     "SmartphoneRotomDexNumberMixin",
-    "PartyPresetClickMixin"
+    "PartyPresetClickMixin",
+    "PartyExtrasInfoLabelsMixin"
   ]
 }

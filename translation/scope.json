@@ -44,7 +44,7 @@
     "^block\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_(?:small|gold)|union_room_pokeball)$",
     "^gui\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_gold)\\.title$",
     "^biome\\.(?!cobblenav\\.)[^.]+\\.[^.]+$",
-    "^structure\\.[^.]+\\.[^.]+$",
+    "^structure\\.(?!pokeverie\\.)[^.]+\\.[^.]+$",
     "^jearchaeology\\.brush\\.structure\\.",
     "^biome\\.cobblenav\\.(?:nether/)?is_",
     "^biomegroup\\."

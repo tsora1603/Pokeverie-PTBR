@@ -4,5 +4,11 @@
   },
   "pokeverie_ptbr.party_extras.contact": {
     "en": "Contact:"
+  },
+  "pokeverie_ptbr.party_extras.happiness": {
+    "en": "Happiness:"
+  },
+  "pokeverie_ptbr.party_extras.egg_group": {
+    "en": "Egg Group:"
   }
 }
