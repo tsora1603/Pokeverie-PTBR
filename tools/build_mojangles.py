@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera translation/resources/assets/modernui/font/mojangles.ttf a partir da fonte padrão do Minecraft.
+"""Gera as fontes Mojangles a partir da fonte padrão do Minecraft.
 
 O Modern UI só desenha fontes TrueType/OpenType com o próprio motor. Este script converte os
 glifos em bitmap do jogo (ascii.png, accented.png e nonlatin_european.png, conforme
@@ -7,10 +7,12 @@ assets/minecraft/font/include/default.json) em contornos vetoriais: cada pixel v
 um quadrado, e os quadrados vizinhos são unidos num contorno só. Larguras e avanços
 seguem a regra do Minecraft: largura até a última coluna com pixel, mais 1 de espaço.
 
-O resource pack declara a fonte como provedor TrueType de minecraft:default
-(assets/minecraft/font/default.json). Assim a Mojangles vale para o texto normal do jogo,
-e a fonte "uniform", que o Cobblemon usa nos títulos, continua com a fonte escolhida em
-"Fonte" do Modern UI (a Inter), que tem letras do tamanho que esses títulos esperam.
+Saem duas fontes em overrides/resourcepacks/, pasta que o Modern UI registra sozinho:
+- Mojangles.ttf: pixel de 1 unidade da interface, como o texto normal do jogo. É a
+  escolhida em "Fonte" (config/ModernUI/client.toml).
+- MojanglesUniform.ttf (família "Mojangles Uniform"): pixel de 0,75. O Cobblemon e alguns addons desenham títulos com a
+  fonte minecraft:uniform, dimensionados para a Unifont, que tem letras menores; o
+  complemento (UniformFontMixin) faz o Modern UI usar esta versão nessa fonte.
 
 Uso: python3 tools/build_mojangles.py [client-1.21.1.jar]
 Sem argumento, baixa o client.jar da 1.21.1 dos servidores da Mojang.
@@ -28,13 +30,13 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'translation' / 'resources' / 'assets' / 'modernui' / 'font' / 'mojangles.ttf'
+OUT_DIR = ROOT / 'overrides' / 'resourcepacks'
 MC_VERSION = '1.21.1'
-FAMILY = 'Mojangles'
+# (família, unidades por pixel da fonte); o em tem 1024 unidades nas duas.
+VARIANTS = (('Mojangles', 128), ('Mojangles Uniform', 96))
 
-# Um pixel da fonte vale 128 unidades; 8 pixels formam o em, como o tamanho 8 do jogo.
-PX = 128
-UPM = 8 * PX
+# No tamanho 8 do jogo, o em de 1024 unidades vale 8 unidades da interface.
+UPM = 1024
 BASELINE = 7  # ascent padrão dos bitmaps de 8 px
 
 
@@ -121,6 +123,13 @@ def main():
                             width = max(width, px + 1)
                 glyphs[char] = (trace(pixels), width + 1)
 
+    for family, px in VARIANTS:
+        out = OUT_DIR / f'{family.replace(" ", "")}.ttf'
+        save_font(glyphs, family, px, out)
+        print(f'{out.relative_to(ROOT)}: {len(glyphs)} glifos')
+
+
+def save_font(glyphs, family, PX, out):
     order = ['.notdef', 'space', 'zwnj'] + [f'uni{ord(c):04X}' for c in sorted(glyphs)]
     cmap = {0x20: 'space', 0x200C: 'zwnj'}
     outlines, metrics = {}, {}
@@ -162,18 +171,17 @@ def main():
                 usWinAscent=10 * PX, usWinDescent=3 * PX,
                 sxHeight=5 * PX, sCapHeight=BASELINE * PX, fsSelection=0x40, achVendID='PVBR')
     fb.setupNameTable({
-        'familyName': FAMILY,
+        'familyName': family,
         'styleName': 'Regular',
-        'uniqueFontIdentifier': f'{FAMILY}-Regular (Pokeverie PT-BR)',
-        'fullName': FAMILY,
-        'psName': f'{FAMILY}-Regular',
+        'uniqueFontIdentifier': f'{family}-Regular (Pokeverie PT-BR)',
+        'fullName': family,
+        'psName': f'{family.replace(" ", "")}-Regular',
         'version': f'Version 1.0 (Minecraft {MC_VERSION})',
     })
     fb.setupPost()
     fb.setupHead(unitsPerEm=UPM)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    fb.save(str(OUT))
-    print(f'{OUT.relative_to(ROOT)}: {len(glyphs)} glifos')
+    out.parent.mkdir(parents=True, exist_ok=True)
+    fb.save(str(out))
 
 
 if __name__ == '__main__':

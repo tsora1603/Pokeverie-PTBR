@@ -13,6 +13,7 @@
     "PartyExtrasMoveLabelsMixin",
     "PartyPresetClickMixin",
     "PartyExtrasInfoLabelsMixin",
-    "PokedexNumberWidthMixin"
+    "PokedexNumberWidthMixin",
+    "UniformFontMixin"
   ]
 }
