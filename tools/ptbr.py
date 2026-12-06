@@ -559,7 +559,14 @@ def cmd_export(a):
     if pointers:
         raise SystemExit('Arquivos do Git LFS sem conteúdo: ' + ', '.join(pointers)
                          + '. Rode `git lfs pull` antes do export.')
-    cmd_build(a)
+    if a.packs_versionados:
+        # usa o resource pack e o pacote de dados já versionados (sem baixar os mods)
+        missing = [p for p in ('overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip',
+                               'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip') if not (root / p).is_file()]
+        if missing:
+            raise SystemExit('Faltam os packs versionados: ' + ', '.join(missing))
+    else:
+        cmd_build(a)
     cache = Path(CACHE) / 'import-and-play'
     data_pack = root / 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip'
     addon = build_files(root, cache, data_pack)
@@ -597,7 +604,10 @@ def main():
     p = sp.add_parser('build')
     p.add_argument('--resource-only', action='store_true',
                    help='gera só o resource pack com as traduções locais, sem cache de mods')
-    sp.add_parser('export').set_defaults(resource_only=False)
+    p = sp.add_parser('export')
+    p.add_argument('--packs-versionados', action='store_true',
+                   help='não reconstrói os packs; usa os do repositório (dispensa o cache de mods)')
+    p.set_defaults(resource_only=False)
     a = ap.parse_args()
     sys.exit(globals()['cmd_' + a.cmd](a) or 0)
 
