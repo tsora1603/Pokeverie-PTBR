@@ -553,8 +553,13 @@ def cmd_export(a):
     man = jload(os.path.join(ROOT, 'manifest.json'))
     if not any(loader['id'] == f'neoforge-{NEOFORGE}' for loader in man['minecraft']['modLoaders']):
         raise SystemExit('Atualize o complemento PT-BR para o NeoForge do manifest.json.')
-    cmd_build(a)
     root = Path(ROOT)
+    pointers = [f.relative_to(root).as_posix() for f in (root / 'overrides').rglob('*')
+                if f.is_file() and f.open('rb').read(43) == b'version https://git-lfs.github.com/spec/v1\n']
+    if pointers:
+        raise SystemExit('Arquivos do Git LFS sem conteúdo: ' + ', '.join(pointers)
+                         + '. Rode `git lfs pull` antes do export.')
+    cmd_build(a)
     cache = Path(CACHE) / 'import-and-play'
     data_pack = root / 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip'
     addon = build_files(root, cache, data_pack)
