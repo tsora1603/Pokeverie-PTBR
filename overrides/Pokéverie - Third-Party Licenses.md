@@ -71,7 +71,7 @@ The Run & Bun AI release JAR matches the Modrinth SHA-512. Its internal NeoForge
 | --- | --- |
 | `allthemons-x-mega-showdown-legacy-3.7.0.zip` | AllTheMons License v3.3. [Release](https://modrinth.com/datapack/allthemons-x-mega-showdown-legacy/version/v3.7.0) · [Source](https://gitlab.com/lvnatic/allthemons-x-mega-showdown). |
 | `cobblemon-additions-4.3.0.jar` | ARR per [Modrinth](https://modrinth.com/datapack/cobblemon-additions/version/4.3.0). |
-| `cobblemotion-1.5.1.zip` | ARR per [Modrinth](https://modrinth.com/datapack/cobblemotion/version/1.5.1). |
+| `cobblemotion-1.6.zip` | ARR per [Modrinth](https://modrinth.com/datapack/cobblemotion/version/1.6). |
 | `rbrctai-neoforge-1.21.1-0.16.2-beta.jar` | AGPL-3.0-or-later. See the Jar-in-Jar entry for upstream release and source. |
 
 ## Rights and attribution
