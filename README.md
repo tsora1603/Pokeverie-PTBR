@@ -20,12 +20,12 @@ O catálogo em `translation/source/` está coberto. A tradução combina lotes m
 
 ### Prism Launcher
 
-1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.12-ptbr.zip`.
+1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.13-ptbr.zip`.
 2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.5.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
-4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.12-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
+4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.13-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
 
-A 1.0.11 acompanha a base 1.0.2 do Pokéverie (Core 1.1.1), com mods atualizados e removidos. Para atualizar uma instância existente, importe a versão nova e copie os mundos, como explicam as [notas da 1.0.11](releases/1.0.11.md). Quem já está na 1.0.11 só precisa trocar o resource pack, como explicam as [notas da 1.0.12](releases/1.0.12.md). As notas anteriores estão em [`releases/`](releases/).
+A 1.0.11 acompanha a base 1.0.2 do Pokéverie (Core 1.1.1), com mods atualizados e removidos. Para atualizar uma instância existente, importe a versão nova e copie os mundos, como explicam as [notas da 1.0.11](releases/1.0.11.md). Quem já está na 1.0.11 ou mais nova só precisa trocar o resource pack, como explicam as [notas da 1.0.12](releases/1.0.12.md) e [da 1.0.13](releases/1.0.13.md). As notas anteriores estão em [`releases/`](releases/).
 
 Para adicionar o Cobblemon Cafe a uma instância da versão 1.0.0 ou 1.0.1, copie `cobble-caf-forms.dc` da release para `minecraft/config/dlc_manager/required/` com o jogo fechado. O modpack baixa o ZIP oficial para `minecraft/global_packs/both/` na próxima inicialização. Essa pasta fornece os recursos visuais e os dados do pack para os mundos da instância.
 
@@ -79,7 +79,7 @@ python3 tools/ptbr.py build --resource-only
 
 O `build` completo e o `export` usam o catálogo e os JARs em `.cache/` para reconstruir o datapack de treinadores. Em um checkout novo, rode `fetch` e `catalog` antes desses comandos. Use `sources` ao atualizar o catálogo de textos do modpack.
 
-`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.12-ptbr.zip`. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge (de maven.neoforged.net e dos servidores da Mojang) e compilar o complemento incluído no ZIP.
+`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.13-ptbr.zip`. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge (de maven.neoforged.net e dos servidores da Mojang) e compilar o complemento incluído no ZIP.
 
 Uma versão que só altera textos pode ser publicada pelo GitHub Actions, sem baixar os mods. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva as notas em `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Depois abra **Actions → Publicar release → Run workflow** e informe a tag da release anterior. O workflow parte do ZIP de instalação dessa release e troca só o `manifest.json`, o resource pack de tradução e as configs de texto listadas em `translation/configs.json`. O `manifest.json` pode ganhar mods novos (o `modlist.html` acompanha), mas os mods que já estavam nele não podem mudar. Se `ADDON_VERSION` em `tools/build_launcher_addon.py` subir (por exemplo, quando os dados dos treinadores mudam), também gera o novo complemento com as classes compiladas do anterior; para isso, o código Java não pode ter mudado desde a release anterior. `tools/release_zip.py` recusa a montagem se qualquer outro arquivo do ZIP tiver mudado. Nesse caso (mods atualizados ou código do complemento alterado), rode o workflow com **completo** marcado: ele monta o ZIP inteiro com `ptbr.py export --packs-versionados`, a partir do resource pack e do pacote de dados versionados, sem baixar os mods. Antes, gere os packs localmente com `build` e envie-os junto.
 
