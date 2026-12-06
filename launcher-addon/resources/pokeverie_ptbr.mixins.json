@@ -19,6 +19,10 @@
     "PartyExtrasMoveTileMixin",
     "MoveSwapListMixin",
     "MoveSwapSlotMixin",
-    "PartyExtrasSeparatorMixin"
+    "PartyExtrasSeparatorMixin",
+    "OreButtonTextMixin",
+    "OreShopPanelMixin",
+    "ShopScreenLayoutMixin",
+    "ShopCategoryRowMixin"
   ]
 }
