@@ -439,7 +439,8 @@ def cmd_build(a):
     for f in sorted(os.listdir(os.path.join(TR, 'pt_br'))):
         ns = f[:-5]
         dst = jload(os.path.join(TR, 'pt_br', f))
-        if ns == '_rct_trainers' or not dst:
+        # nomes dos treinadores RCT vão no datapack; textos das estruturas, no complemento
+        if ns in ('_rct_trainers', '_structure_texts') or not dst:
             continue
         target = meta.get('lang_namespace', {}).get(ns, ns.lstrip('_') if not ns.startswith('_') else 'pokeverie_ptbr')
         path = f'assets/{target}/lang/pt_br.json'

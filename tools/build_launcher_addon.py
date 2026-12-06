@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 from pathlib import Path
 import shutil
 import subprocess
@@ -104,6 +105,110 @@ def joined_split_texts(translations, groups):
             first += size
     return joined
 
+# Texts that structures carry in English (signs, written books, item names): the add-on swaps
+# them when they load (StructureTexts). Keyed by the English text, from
+# translation/source/_structure_texts.json and translation/pt_br/_structure_texts.json.
+BOOK_WIDTH = 112      # the book page is 114 px wide
+BOOK_LINES = 14       # and shows 14 lines
+NARROW = {' ': 4, 'i': 2, 'l': 3, 't': 4, 'I': 4, 'f': 5, 'k': 5, '.': 2, ',': 2, ':': 2, ';': 2,
+          "'": 2, '!': 2, '|': 2, '`': 3, '’': 2, '‘': 2, '(': 5, ')': 5, '[': 4, ']': 4,
+          '{': 5, '}': 5, '<': 5, '>': 5, '"': 5, '“': 5, '”': 5, '*': 5, '—': 9}
+
+
+def char_width(char, bold):
+    base = unicodedata.normalize('NFD', char)[0]
+    return NARROW.get(char, NARROW.get(base, 6)) + (1 if bold else 0)
+
+
+def active_codes(text):
+    """The § formatting codes still in effect at the end of text."""
+    codes = []
+    for code in re.findall(r'§(.)', text):
+        code = code.lower()
+        if code in '0123456789abcdef':
+            codes = [code]
+        elif code == 'r':
+            codes = []
+        elif code in 'klmno':
+            codes.append(code)
+    return ''.join('§' + code for code in codes)
+
+
+def line_starts(text):
+    """Character index where each line the book shows starts (wrapping at spaces, as Minecraft)."""
+    starts, width, bold, index, last_space = [0], 0, False, 0, None
+    while index < len(text):
+        char = text[index]
+        if char == '§' and index + 1 < len(text):
+            code = text[index + 1].lower()
+            bold = code == 'l' or (bold and code in 'klmno')
+            index += 2
+            continue
+        if char == '\n':
+            starts.append(index + 1)
+            width, last_space = 0, None
+        else:
+            if char == ' ':
+                last_space = index
+            width += char_width(char, bold)
+            if width > BOOK_WIDTH:
+                cut = last_space + 1 if last_space is not None and last_space + 1 > starts[-1] else index
+                starts.append(cut)
+                width = sum(char_width(c, bold) for c in text[cut:index + 1] if c != '§')
+                last_space = None
+        index += 1
+    return starts
+
+
+def paginate(page):
+    """Split a translated page that would not fit in one book page."""
+    pages = []
+    while True:
+        starts = line_starts(page.rstrip())
+        if len(starts) <= BOOK_LINES:
+            pages.append(page)
+            return pages
+        cut = starts[BOOK_LINES]
+        pages.append(page[:cut].rstrip(' '))
+        page = active_codes(page[:cut]) + page[cut:].lstrip(' ')
+
+
+def book_key(title, first_page):
+    """Title and first page with § codes and runs of white space dropped, as StructureTexts.bookKey."""
+    # strip() of the characters up to space, as Java's String.trim
+    text = re.sub(r'[ \t\n\r\f]+', ' ', re.sub('§.', '', first_page)).strip(''.join(map(chr, range(33))))
+    return f'{title}\n{text}'
+
+
+def tsv_field(text):
+    return text.replace('\\', '\\\\').replace('\t', '\\t').replace('\n', '\\n')
+
+
+def structure_texts(source, translated):
+    rows = []
+    books = {}
+    for key, item in source.items():
+        if key not in translated:
+            continue
+        english, portuguese = item['en'], translated[key]
+        if key.startswith('structure.sign.'):
+            rows.append(('S', english, portuguese))
+        elif key.startswith('structure.name.'):
+            rows.append(('N', english, portuguese))
+        elif key.startswith('structure.book.'):
+            book, _, part = key[len('structure.book.'):].partition('.')
+            entry = books.setdefault(book, {'pages': {}})
+            if part == 'title':
+                entry['title'] = (english, portuguese)
+            else:
+                entry['pages'][int(part.split('.')[1])] = (english, portuguese)
+    for entry in books.values():
+        numbers = sorted(entry['pages'])
+        pages = [text for number in numbers for text in paginate(entry['pages'][number][1])]
+        title_en, title_pt = entry['title']
+        rows.append(('B', book_key(title_en, entry['pages'][numbers[0]][0]), title_pt, *pages))
+    return ''.join('\t'.join(map(tsv_field, row)) + '\n' for row in rows).encode('utf-8')
+
 
 def build_files(root, cache, data_pack):
     source = root / 'launcher-addon'
@@ -151,6 +256,10 @@ def build_files(root, cache, data_pack):
     files['pokeverie_ptbr/dialogue_splits.tsv'] = ''.join(
         f'{base}\t{",".join(map(str, sizes))}\n'
         for base, sizes in sorted(dialogue_split_groups(translations).items())).encode('utf-8')
+
+    structure_source = json.loads(
+        (root / 'translation/source/_structure_texts.json').read_text(encoding='utf-8'))
+    files['pokeverie_ptbr/structure_texts.tsv'] = structure_texts(structure_source, translations)
 
     with ZipFile(data_pack) as archive:
         files.update({f'packs/translation_data/{entry}': archive.read(entry)

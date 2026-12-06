@@ -6,7 +6,9 @@
   "mixins": [
     "PackFindersMixin",
     "EntityNameMixin",
-    "LongDialogueSplitsMixin"
+    "LongDialogueSplitsMixin",
+    "StructureSignMixin",
+    "StructureItemMixin"
   ],
   "client": [
     "PartyPresetPanelMixin",
