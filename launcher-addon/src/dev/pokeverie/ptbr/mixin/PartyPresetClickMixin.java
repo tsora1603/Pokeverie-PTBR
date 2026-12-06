@@ -1,0 +1,18 @@
+package dev.pokeverie.ptbr.mixin;
+
+import dev.pokeverie.ptbr.PartyPresetClicks;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+// Applied after Party Extras and Move Filter (priority 1000), so it sees whichever mouseClicked was kept.
+@Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.Summary", priority = 1100, remap = false)
+abstract class PartyPresetClickMixin {
+    @Inject(method = "mouseClicked(DDI)Z", at = @At("HEAD"), cancellable = true, require = 0)
+    private void pokeveriePtBr$presetPanelClick(double x, double y, int button, CallbackInfoReturnable<Boolean> cir) {
+        if (PartyPresetClicks.handle(this, x, y, button)) {
+            cir.setReturnValue(true);
+        }
+    }
+}
