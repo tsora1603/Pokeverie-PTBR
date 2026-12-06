@@ -34768,7 +34768,7 @@
   },
   "entity.cobblemon.empty_pokeball": {
     "en": "Empty Poké Ball",
-    "mod": "Pokébola Vazia"
+    "keep": true
   },
   "entity.cobblemon.npc": {
     "en": "NPC"
@@ -34878,7 +34878,7 @@
   },
   "item.cobblemon.ancient_azure_ball": {
     "en": "Ancient Azure Ball",
-    "mod": "Bola Cerúlea Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_azure_ball.tooltip": {
     "en": "1× catch rate",
@@ -34886,7 +34886,7 @@
   },
   "item.cobblemon.ancient_citrine_ball": {
     "en": "Ancient Citrine Ball",
-    "mod": "Bola Citrina Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_citrine_ball.tooltip": {
     "en": "1× catch rate",
@@ -34894,7 +34894,7 @@
   },
   "item.cobblemon.ancient_feather_ball": {
     "en": "Ancient Feather Ball",
-    "mod": "Bola Pena Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_feather_ball.tooltip": {
     "en": "1×, flies further",
@@ -34902,7 +34902,7 @@
   },
   "item.cobblemon.ancient_gigaton_ball": {
     "en": "Ancient Gigaton Ball",
-    "mod": "Bola Titânica Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_gigaton_ball.tooltip": {
     "en": "2×, throws less far",
@@ -34910,7 +34910,7 @@
   },
   "item.cobblemon.ancient_great_ball": {
     "en": "Ancient Great Ball",
-    "mod": "Grande Bola Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_great_ball.tooltip": {
     "en": "1.5× catch rate",
@@ -34918,7 +34918,7 @@
   },
   "item.cobblemon.ancient_heavy_ball": {
     "en": "Ancient Heavy Ball",
-    "mod": "Bola Pesada Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_heavy_ball.tooltip": {
     "en": "1×, throws less far",
@@ -34926,7 +34926,7 @@
   },
   "item.cobblemon.ancient_ivory_ball": {
     "en": "Ancient Ivory Ball",
-    "mod": "Bola Marfim Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_ivory_ball.tooltip": {
     "en": "1× catch rate",
@@ -34934,7 +34934,7 @@
   },
   "item.cobblemon.ancient_jet_ball": {
     "en": "Ancient Jet Ball",
-    "mod": "Bola Jato Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_jet_ball.tooltip": {
     "en": "2×, flies further",
@@ -34942,7 +34942,7 @@
   },
   "item.cobblemon.ancient_leaden_ball": {
     "en": "Ancient Leaden Ball",
-    "mod": "Bola Massiva Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_leaden_ball.tooltip": {
     "en": "1.5×, throws less far",
@@ -34950,7 +34950,7 @@
   },
   "item.cobblemon.ancient_origin_ball": {
     "en": "Ancient Origin Ball",
-    "mod": "Bola Origem Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_origin_ball.tooltip": {
     "en": "Guaranteed capture",
@@ -34958,7 +34958,7 @@
   },
   "item.cobblemon.ancient_poke_ball": {
     "en": "Ancient Poké Ball",
-    "mod": "Pokébola Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_poke_ball.tooltip": {
     "en": "1× catch rate",
@@ -34966,7 +34966,7 @@
   },
   "item.cobblemon.ancient_roseate_ball": {
     "en": "Ancient Roseate Ball",
-    "mod": "Bola Rosada Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_roseate_ball.tooltip": {
     "en": "1× catch rate",
@@ -34974,7 +34974,7 @@
   },
   "item.cobblemon.ancient_slate_ball": {
     "en": "Ancient Slate Ball",
-    "mod": "Bola Ardósia Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_slate_ball.tooltip": {
     "en": "1× catch rate",
@@ -34982,7 +34982,7 @@
   },
   "item.cobblemon.ancient_ultra_ball": {
     "en": "Ancient Ultra Ball",
-    "mod": "Ultra Bola Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_ultra_ball.tooltip": {
     "en": "2× catch rate",
@@ -34990,7 +34990,7 @@
   },
   "item.cobblemon.ancient_verdant_ball": {
     "en": "Ancient Verdant Ball",
-    "mod": "Bola Verdejante Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_verdant_ball.tooltip": {
     "en": "1× catch rate",
@@ -34998,7 +34998,7 @@
   },
   "item.cobblemon.ancient_wing_ball": {
     "en": "Ancient Wing Ball",
-    "mod": "Bola Asa Ancestral"
+    "keep": true
   },
   "item.cobblemon.ancient_wing_ball.tooltip": {
     "en": "1.5×, flies further",
@@ -35113,7 +35113,7 @@
   },
   "item.cobblemon.azure_ball": {
     "en": "Azure Ball",
-    "mod": "Bola Cerúlea"
+    "keep": true
   },
   "item.cobblemon.azure_ball.tooltip": {
     "en": "1× catch rate",
@@ -35129,7 +35129,7 @@
   },
   "item.cobblemon.beast_ball": {
     "en": "Beast Ball",
-    "mod": "Bola Criatura"
+    "keep": true
   },
   "item.cobblemon.beast_ball.tooltip": {
     "en": "5× on Ultra Beasts, 0.1× otherwise",
@@ -35401,7 +35401,7 @@
   },
   "item.cobblemon.cherish_ball": {
     "en": "Cherish Ball",
-    "mod": "Bola Estima"
+    "keep": true
   },
   "item.cobblemon.cherish_ball.tooltip": {
     "en": "1× catch rate",
@@ -35465,7 +35465,7 @@
   },
   "item.cobblemon.citrine_ball": {
     "en": "Citrine Ball",
-    "mod": "Bola Citrina"
+    "keep": true
   },
   "item.cobblemon.citrine_ball.tooltip": {
     "en": "1× catch rate",
@@ -35677,7 +35677,7 @@
   },
   "item.cobblemon.dive_ball": {
     "en": "Dive Ball",
-    "mod": "Bola Mergulho"
+    "keep": true
   },
   "item.cobblemon.dive_ball.tooltip": {
     "en": "3.5× on Pokémon submerged in water",
@@ -35721,7 +35721,7 @@
   },
   "item.cobblemon.dream_ball": {
     "en": "Dream Ball",
-    "mod": "Bola Onírica"
+    "keep": true
   },
   "item.cobblemon.dream_ball.tooltip": {
     "en": "4× on sleeping Pokémon",
@@ -35745,7 +35745,7 @@
   },
   "item.cobblemon.dusk_ball": {
     "en": "Dusk Ball",
-    "mod": "Bola Crepúsculo"
+    "keep": true
   },
   "item.cobblemon.dusk_ball.tooltip": {
     "en": "3.5× if target is in Light Level 0, 3× if in Light Level 1-7",
@@ -35944,7 +35944,7 @@
   },
   "item.cobblemon.fast_ball": {
     "en": "Fast Ball",
-    "mod": "Bola Veloz"
+    "keep": true
   },
   "item.cobblemon.fast_ball.tooltip": {
     "en": "4× on Pokémon with 100 or more Base Speed",
@@ -36080,7 +36080,7 @@
   },
   "item.cobblemon.friend_ball": {
     "en": "Friend Ball",
-    "mod": "Bola Amizade"
+    "keep": true
   },
   "item.cobblemon.friend_ball.tooltip": {
     "en": "1×, caught Pokémon start with 150 Friendship",
@@ -36188,7 +36188,7 @@
   },
   "item.cobblemon.great_ball": {
     "en": "Great Ball",
-    "mod": "Bola Grande"
+    "keep": true
   },
   "item.cobblemon.great_ball.tooltip": {
     "en": "1.5× catch rate",
@@ -36276,7 +36276,7 @@
   },
   "item.cobblemon.heal_ball": {
     "en": "Heal Ball",
-    "mod": "Bola Cura"
+    "keep": true
   },
   "item.cobblemon.heal_ball.tooltip": {
     "en": "1×, fully restores HP, PP, and status conditions upon capture",
@@ -36328,7 +36328,7 @@
   },
   "item.cobblemon.heavy_ball": {
     "en": "Heavy Ball",
-    "mod": "Bola Pesada"
+    "keep": true
   },
   "item.cobblemon.heavy_ball.tooltip": {
     "en": "1× to 4×, increases by target's weight",
@@ -36588,7 +36588,7 @@
   },
   "item.cobblemon.level_ball": {
     "en": "Level Ball",
-    "mod": "Bola Nível"
+    "keep": true
   },
   "item.cobblemon.level_ball.tooltip": {
     "en": "1× to 4×, increases the higher the player's Pokémon level is compared to the target",
@@ -36656,7 +36656,7 @@
   },
   "item.cobblemon.love_ball": {
     "en": "Love Ball",
-    "mod": "Bola Amor"
+    "keep": true
   },
   "item.cobblemon.love_ball.tooltip": {
     "en": "2.5× if the target is the opposite gender of the player's Pokémon, 8× if also the same species",
@@ -36696,7 +36696,7 @@
   },
   "item.cobblemon.lure_ball": {
     "en": "Lure Ball",
-    "mod": "Bola Isca"
+    "keep": true
   },
   "item.cobblemon.lure_ball.tooltip": {
     "en": "4× on Pokémon reeled in with a Poké Rod",
@@ -36704,7 +36704,7 @@
   },
   "item.cobblemon.luxury_ball": {
     "en": "Luxury Ball",
-    "mod": "Bola Luxo"
+    "keep": true
   },
   "item.cobblemon.luxury_ball.tooltip": {
     "en": "1×, caught Pokémon gain Friendship twice as fast",
@@ -36760,7 +36760,7 @@
   },
   "item.cobblemon.master_ball": {
     "en": "Master Ball",
-    "mod": "Bola Mestra"
+    "keep": true
   },
   "item.cobblemon.master_ball.tooltip": {
     "en": "Guaranteed capture",
@@ -36940,7 +36940,7 @@
   },
   "item.cobblemon.moon_ball": {
     "en": "Moon Ball",
-    "mod": "Bola Lua"
+    "keep": true
   },
   "item.cobblemon.moon_ball.tooltip": {
     "en": "1× to 4×, increases at night depending on how close the moon phase is to a full moon",
@@ -37016,7 +37016,7 @@
   },
   "item.cobblemon.nest_ball": {
     "en": "Nest Ball",
-    "mod": "Bola Ninho"
+    "keep": true
   },
   "item.cobblemon.nest_ball.tooltip": {
     "en": "1× to 4×, increases the lower the target's level is from 30",
@@ -37024,7 +37024,7 @@
   },
   "item.cobblemon.net_ball": {
     "en": "Net Ball",
-    "mod": "Bola Tela"
+    "keep": true
   },
   "item.cobblemon.net_ball.tooltip": {
     "en": "3× on Water- or Bug-types",
@@ -37128,7 +37128,7 @@
   },
   "item.cobblemon.park_ball": {
     "en": "Park Ball",
-    "mod": "Bola Parque"
+    "keep": true
   },
   "item.cobblemon.park_ball.tooltip": {
     "en": "2.5× in all Forest or Plains biomes",
@@ -37244,7 +37244,7 @@
   },
   "item.cobblemon.poke_ball": {
     "en": "Poké Ball",
-    "mod": "Pokébola"
+    "keep": true
   },
   "item.cobblemon.poke_ball.tooltip": {
     "en": "1× catch rate",
@@ -37400,7 +37400,7 @@
   },
   "item.cobblemon.premier_ball": {
     "en": "Premier Ball",
-    "mod": "Bola Prêmio"
+    "keep": true
   },
   "item.cobblemon.premier_ball.tooltip": {
     "en": "1× catch rate",
@@ -37480,7 +37480,7 @@
   },
   "item.cobblemon.quick_ball": {
     "en": "Quick Ball",
-    "mod": "Bola Rápida"
+    "keep": true
   },
   "item.cobblemon.quick_ball.tooltip": {
     "en": "5× on the first turn of battle",
@@ -37644,7 +37644,7 @@
   },
   "item.cobblemon.repeat_ball": {
     "en": "Repeat Ball",
-    "mod": "Bola Repetição"
+    "keep": true
   },
   "item.cobblemon.repeat_ball.tooltip": {
     "en": "3.5× on Pokémon registered as caught in the Pokédex",
@@ -37752,7 +37752,7 @@
   },
   "item.cobblemon.roseate_ball": {
     "en": "Roseate Ball",
-    "mod": "Bola Rosada"
+    "keep": true
   },
   "item.cobblemon.roseate_ball.tooltip": {
     "en": "1× catch rate",
@@ -37796,7 +37796,7 @@
   },
   "item.cobblemon.safari_ball": {
     "en": "Safari Ball",
-    "mod": "Bola Safári"
+    "keep": true
   },
   "item.cobblemon.safari_ball.tooltip": {
     "en": "1.5× outside of battle",
@@ -37964,7 +37964,7 @@
   },
   "item.cobblemon.slate_ball": {
     "en": "Slate Ball",
-    "mod": "Bola Ardósia"
+    "keep": true
   },
   "item.cobblemon.slate_ball.tooltip": {
     "en": "1× catch rate",
@@ -38052,7 +38052,7 @@
   },
   "item.cobblemon.sport_ball": {
     "en": "Sport Ball",
-    "mod": "Bola Esporte"
+    "keep": true
   },
   "item.cobblemon.sport_ball.tooltip": {
     "en": "1.5× catch rate",
@@ -38240,7 +38240,7 @@
   },
   "item.cobblemon.timer_ball": {
     "en": "Timer Ball",
-    "mod": "Bola Tempo"
+    "keep": true
   },
   "item.cobblemon.timer_ball.tooltip": {
     "en": "1× to 4×, increases by the number of turns passed, up to 10",
@@ -38292,7 +38292,7 @@
   },
   "item.cobblemon.ultra_ball": {
     "en": "Ultra Ball",
-    "mod": "Bola Ultra"
+    "keep": true
   },
   "item.cobblemon.ultra_ball.tooltip": {
     "en": "2× catch rate",
@@ -38324,7 +38324,7 @@
   },
   "item.cobblemon.verdant_ball": {
     "en": "Verdant Ball",
-    "mod": "Bola Verdejante"
+    "keep": true
   },
   "item.cobblemon.verdant_ball.tooltip": {
     "en": "1× catch rate",

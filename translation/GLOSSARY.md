@@ -8,12 +8,13 @@
   - nomes de **Pokémon** (espécies);
   - nomes de **golpes** (moves) — a descrição do golpe é traduzida;
   - nomes de **natures** (a seta de atributos ao lado é traduzida: `Adamant §7(§c↑Atq§9↓At.Esp§7)`);
+  - nomes de **Poké Balls**, incluindo variantes antigas e dos mods (Poké Ball, Great Ball, Ancient Ultra Ball, Prism Ball);
   - nomes próprios de personagens, de equipes (Equipe **Shadow**) e de mods;
   - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move;
   - **Technical Machine (TM)**, **Technical Record (TR)** e **Hidden Machine (HM)**, com as abreviações em inglês (TM Vazia, Estojo de TR, Egg Hidden Machine).
 - **É traduzido:** todo o resto — tipos, habilidades, itens, blocos, status, atributos, interface, configurações, comandos que o jogador vê, diálogos, missões e guias.
 - **Minecraft:** use os nomes do pt_br oficial do jogo (Superfície, O Nether, O End, Ovo gerador de X, Disco musical, Supersalto, Exaustão…).
-- **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), itens (Pokébola, Bola Grande, Doce Raro) e atributos (PV, Ataque, Atq. Esp.).
+- **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), outros itens (Doce Raro) e atributos (PV, Ataque, Atq. Esp.).
 - Tipos em frases: "Pokémon do tipo **Fogo**", "Ginásio do tipo **Sombrio**".
 - Gênero: use formas neutras quando o gênero do jogador ou NPC for desconhecido (prefira reescrever a frase).
 - **Preserve exatamente:** `%s`, `%1$s`, `%d`, `§a` (cores), `{{key:...}}`, `{nome}`, `<tags>`, `\n`. O estilo dos placeholders (`%s` ou `%1$s`) deve ser o mesmo do inglês.

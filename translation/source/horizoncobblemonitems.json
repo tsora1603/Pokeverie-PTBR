@@ -75,7 +75,8 @@
     "en": "Transforms a Pokémon's effective IV Speed stat into their actual IV Speed stat"
   },
   "item.horizoncobblemonitems.dawn_ball": {
-    "en": "Dawn Ball"
+    "en": "Dawn Ball",
+    "keep": true
   },
   "item.horizoncobblemonitems.dawn_ball.empty": {
     "en": "Seems like this %s is empty..."
