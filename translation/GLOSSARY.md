@@ -80,7 +80,7 @@
 | Nomes de biomas e estruturas (vanilla e de mods) | sempre em inglês, no rótulo e no texto: Snowy Plains, Ocean Monument, Jungle Temple, Spear Pillar, Sky Pillar, Crown Shrine… (artigo pelo gênero em PT: "no Ocean Monument", "na Burned Tower") |
 | Accuracy / Priority / Contact (atributos do golpe) | Precisão / Prioridade / Contato (a precisão de um golpe não é o stat Accuracy) |
 | Lugares exclusivos do Pokéverie (estruturas do próprio Core ou nomes que só existem na história) | em PT-BR: Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa, Salão de Kitakami, Santuário de Ilex, Esconderijo da Equipe Shadow, Ilha da Liberdade, Ilha Distante, Covil Temido, Mina de Mega Pedras, Mosteiro do Mestre Tongbi, Ultrafloresta, Ultrarruína. Estruturas de outros mods com o mesmo nome do mod (Legendary Monuments, Path to Legends, Mowzie's Mobs, The Lost Castle, Mega Showdown…) seguem em inglês |
-| Happiness / Egg Group (resumo do Party Extras) | Felicidade / Grupo de Ovo |
+| Happiness / Egg Group (resumo do Party Extras) | Felicidade / Grupo Ovo (rótulo curto, para caber na caixa) |
 | Categorias de bioma (CobbleNav, Bússola do Explorador, Cobbledex) | também em inglês: Forest, Cold, Magical, Warm Ocean, Nether Basalt, Badlands… |
 | Nomes de dimensões (vanilla e de mods) | sempre em inglês, exceto as dimensões do próprio Pokéverie (acima): Bell Tower, Hyperspace Lumiose, Ultra Megalopolis, Grand Underground, Hall of Origin, Union Room, The Safari… |
 | HP | HP |
