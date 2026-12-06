@@ -3,6 +3,18 @@
   "minVersion": "0.8.7",
   "package": "dev.pokeverie.ptbr.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["PackFindersMixin"],
-  "client": ["PartyPresetPanelMixin", "SummaryNatureWidthMixin", "ShopCategoryNameMixin"]
+  "mixins": [
+    "PackFindersMixin"
+  ],
+  "client": [
+    "PartyPresetPanelMixin",
+    "SummaryNatureWidthMixin",
+    "ShopCategoryNameMixin",
+    "PartyExtrasMoveLabelsMixin",
+    "CobblemonDexNumberMixin",
+    "PartyExtrasDexNumberMixin",
+    "PartyExtrasDexTooltipNumberMixin",
+    "SmartphoneDexNumberMixin",
+    "SmartphoneRotomDexNumberMixin"
+  ]
 }
