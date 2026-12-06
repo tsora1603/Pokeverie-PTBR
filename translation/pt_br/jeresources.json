@@ -1,7 +1,7 @@
 {
-  "jer.dim.minecraft:overworld": "Superfície",
-  "jer.dim.minecraft:the_nether": "O Nether",
-  "jer.dim.minecraft:the_end": "O End",
+  "jer.dim.minecraft:overworld": "Overworld",
+  "jer.dim.minecraft:the_nether": "The Nether",
+  "jer.dim.minecraft:the_end": "The End",
   "jer.stacks": "%s pilhas",
   "jer.dungeon.abandonedMineshaftChest": "Mina abandonada",
   "jer.dungeon.village_fletcher": "Flecheiro da vila",

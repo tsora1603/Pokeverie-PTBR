@@ -13,7 +13,7 @@
   - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move;
   - **Technical Machine (TM)**, **Technical Record (TR)** e **Hidden Machine (HM)**, com as abreviações em inglês (TM Vazia, Estojo de TR, Egg Hidden Machine).
 - **É traduzido:** todo o resto — tipos, habilidades, itens, blocos, status, atributos, interface, configurações, comandos que o jogador vê, diálogos, missões e guias.
-- **Minecraft:** use os nomes do pt_br oficial do jogo (Superfície, O Nether, O End, Ovo gerador de X, Disco musical, Supersalto, Exaustão…).
+- **Minecraft:** use os nomes do pt_br oficial do jogo (Ovo gerador de X, Disco musical, Supersalto, Exaustão…).
 - **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), outros itens (Doce Raro) e naturezas (Rígida, Alegre, Ingênua). Nas naturezas, mantenha as setas e cores dos stats, como em `Ingênua §7(§c↑Spd§9↓Sp.D§7)§r`.
 - Tipos em frases: "Pokémon do tipo **Fogo**", "Ginásio do tipo **Sombrio**".
 - Gênero: use formas neutras quando o gênero do jogador ou NPC for desconhecido (prefira reescrever a frase).
@@ -30,7 +30,7 @@
 | Champion | Campeão / Campeã |
 | League / League Host | Liga / Apresentador da Liga |
 | Hall of Fame | Hall da Fama |
-| Hall of Trials | Salão das Provações |
+| Hall of Trials | Hall of Trials (nome de dimensão, fica em inglês) |
 | Pokémon Center | Centro Pokémon |
 | Nurse Joy | Enfermeira Joy |
 | Day-Care / Hatchery | Creche Pokémon / Berçário (o berçário de ovos selvagens do Pokéverie) |
@@ -48,16 +48,16 @@
 | Guide | Guia |
 | Reward | Recompensa |
 | Professor / Prof. | Professor / Prof. |
-| Research Institute / Laboratory | Instituto de Pesquisa / Laboratório |
+| Research Institute / Laboratory | Research Institute (dimensão) / Laboratório |
 | Trainer Association | Associação de Treinadores |
 | Trainer's Home | Lar dos Treinadores |
 | Receptionist | Recepcionista |
 | Merchant / Shopkeeper / Vendor | Mercador / Lojista / Vendedor |
 | Black Market | Mercado Negro |
 | Battle Tower / Battle Frontier | Torre de Batalha / Fronteira de Batalha |
-| Safari Zone | Zona Safári |
+| Safari Zone | Zona Safari |
 | Arcade | Fliperama |
-| Lapilaz City | Cidade de Lapilaz |
+| Lapilaz City | Lapilaz City (dimensão; "em Lapilaz City", "de Lapilaz City") |
 | Silverpine Inn | Pousada Silverpine |
 | Wyrm's Rest | Wyrm's Rest (nome próprio) |
 | Team Shadow / Grunt / Admin / Elite / Sage | Equipe Shadow / Recruta / Administrador(a) / Elite / Sábio |
@@ -71,12 +71,13 @@
 | Waystone | Obelisco (termo do próprio mod) |
 | Warp Stone / Warp Plate / Twinbound Feather | Pedra de Teletransporte / Placa de Teletransporte / Pena Gêmea |
 | Mega Evolution / Mega Evolve | Megaevolução / megaevoluir ("Permite que Absol megaevolua em Mega Absol") |
-| Ultra Beast / Ultra Space | Ultracriatura / Ultraespaço |
+| Ultra Beast / Ultra Space | Ultracriatura / Ultra Space |
 | Plate (Arceus) / Legend Plate | Placa / Placa da Lenda |
 | Coin Case / Arcade Coins | Porta-moedas (masculino) / Fichas do Fliperama |
 | Pasture / Virtual Pasture | Pastagem / Pastagem Virtual (feminino) |
 | Kitakami shrine caretaker | zelador (do santuário) |
-| Distortion World | Mundo Distorcido |
+| Distortion World | Distortion World |
+| Nomes de dimensões (vanilla e de mods) | sempre em inglês: Bell Tower, Hyperspace Lumiose, Ultra Megalopolis, Grand Underground, Hall of Origin, Union Room, The Safari… |
 | HP | HP |
 | Waypoint / deathpoint | waypoint / deathpoint |
 | sub-world / world map | submundo / mapa-múndi |
@@ -84,7 +85,7 @@
 | loot table | tabela de saque |
 | preset | predefinição |
 | stamina | vigor |
-| Overworld / The Nether / The End | Superfície / O Nether / O End |
+| Overworld / The Nether / The End | Overworld / The Nether / The End (no texto: "no Overworld", "no Nether", "no End") |
 | Trial Chambers / Trial Spawner / Ominous | Câmaras do Desafio / Gerador de Desafios / sombrio |
 | bookmark (JEI) / cheat mode | favorito / modo trapaça |
 | Stock Keeper (Create) | Administrador de Estoque |
@@ -103,6 +104,7 @@
 | Genesect Drives / Ogerpon Masks | Disco Incendiante, Congelante, Hídrico, Elétrico / Máscara da Lareira, da Nascente, do Alicerce |
 | Deepslate | Ardósia (Tijolos de ardósia, Minério de ferro de ardósia) |
 | End City / Ancient City | Cidade do End / Cidade ancestral |
+| Compass / Explorer's Compass / Nature's Compass | Bússola / Bússola do Explorador / Bússola da Natureza |
 | Boat with Chest | Bote com baú |
 | Moon phases | Lua cheia, Gibosa minguante, Quarto minguante, Lua minguante, Lua nova, Lua crescente, Quarto crescente, Gibosa crescente |
 | Shader / Shader Pack | shader / pacote de shaders |

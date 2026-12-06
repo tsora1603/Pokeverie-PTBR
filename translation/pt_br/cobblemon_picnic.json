@@ -55,7 +55,7 @@
   "message.cobblemon_picnic.no_fuel": "Acabou o pão! Esta mesa precisa de %s por novo sorteio.",
   "message.cobblemon_picnic.needs_clear_3x3": "Não há espaço suficiente para a mesa de piquenique (necessita de uma área 3x3 clara).",
   "message.cobblemon_picnic.no_water": "Não posso colocar isto debaixo de água.",
-  "message.cobblemon_picnic.drifted": "O Fim não vai manter um piquenique parado. A sua mesa está noutro lugar.",
+  "message.cobblemon_picnic.drifted": "O End não deixa um piquenique parado. Sua mesa foi parar em outro lugar.",
   "message.cobblemon_picnic.reroll_nowhere": "%s Pokémon selvagens sumiram, mas não havia lugar por perto para novos aparecerem.",
   "message.cobblemon_picnic.reroll_unnatural_ground": "%s Pokémon selvagens foram removidos, mas nada aparece em chão construído. Pokémon selvagens precisam de uma superfície natural: grama, terra, pedra ou areia.",
   "gui.cobblemon_picnic.wash": "Lavar",

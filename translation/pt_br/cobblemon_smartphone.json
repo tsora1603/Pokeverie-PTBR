@@ -36,7 +36,7 @@
   "cobblemon_smartphone.app_store.empty.all": "Nenhum app disponível",
   "cobblemon_smartphone.app_store.empty.installed": "Nenhum app instalado",
   "cobblemon_smartphone.app_store.empty.ready": "Nenhum Cartão SD pronto para uso",
-  "cobblemon_smartphone.app_store.empty.ready_hint": "Leve um Smartphone e o Cartão SD do app à loja de celulares da Cidade de Lapilaz para instalar o app.",
+  "cobblemon_smartphone.app_store.empty.ready_hint": "Leve um Smartphone e o Cartão SD do app à loja de celulares de Lapilaz City para instalar o app.",
   "cobblemon_smartphone.app_store.status.installed": "Instalado",
   "cobblemon_smartphone.app_store.status.sd_ready": "Cartão SD pronto para entregar na loja",
   "cobblemon_smartphone.app_store.status.sd_required": "Requer o Cartão SD correspondente",
@@ -888,5 +888,5 @@
   "upgrade.cobblemon_smartphone.upgrade_structure_compass": "Upgrade: Bússola de estruturas",
   "upgrade.cobblemon_smartphone.upgrade_toms_storage": "Upgrade: Tom's Storage",
   "upgrade.cobblemon_smartphone.upgrade_waystone": "Upgrade: Obelisco",
-  "message.pokeverie.smartphone.install_at_shop": "Peça ao atendente da loja de celulares da Cidade de Lapilaz para instalar este app."
+  "message.pokeverie.smartphone.install_at_shop": "Peça ao atendente da loja de celulares de Lapilaz City para instalar este app."
 }

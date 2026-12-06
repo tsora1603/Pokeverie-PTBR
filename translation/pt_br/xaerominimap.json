@@ -417,7 +417,7 @@
   "gui.xaero_infodisplay_real_time": "Hora real",
   "gui.xaero_cave_mode_toggle_timer": "Intervalo do modo caverna",
   "gui.xaero_box_cave_mode_toggle_timer": "O tempo mínimo de espera entre alternâncias do modo caverna, para evitar piscadas ao alternar rápido entre estar ou não debaixo de blocos. A versão mais recente do mod de mapa-múndi também tem uma opção separada para isso.",
-  "gui.xaero_infodisplay_overworld_coords": "Coordenadas da Superfície",
+  "gui.xaero_infodisplay_overworld_coords": "Coordenadas do Overworld",
   "gui.xaero_legible_cave_maps": "Mapas de cavernas legíveis",
   "gui.xaero_box_legible_cave_maps": "Usa iluminação baseada na profundidade no modo caverna em vez da iluminação real dos blocos, facilitando separar mentalmente as diferentes camadas de cavernas.",
   "gui.xaero_uses_worldmap_screen_value": "O valor desta opção vem da tela do mapa-múndi!",
