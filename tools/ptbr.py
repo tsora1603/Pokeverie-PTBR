@@ -319,6 +319,7 @@ STYLE_RULES = [
     (r'\bLv\.', None, 'use Nv.'),
     (r'Invas(?:ão|ões)', r'(?i)invasi|invade', 'use Raid'),
     (r'Elite Quatro|Elite 4\b', None, 'use Elite dos Quatro'),
+    (r'Formas? Origem', None, 'use Forma de Origem'),
     (r'Berçário', r'^(?![\s\S]*Day-?Care)', 'use Creche Pokémon (Day-Care)'),
     (r'\b(?:Entraste|ecrã|utilizador\w*|ficheiro\w*|Repor|Guardar e Sair|registo\w*|[Dd]eletar)\b', None, 'forma de Portugal'),
     (r'\((?:' + TYPES_EN + r')\)|\b[Tt]ipo (?:Tera )?(?:d[oe] |para )?(?:' + TYPES_EN + r')\b|\bpara (?:' + TYPES_EN + r')\.?$', None, 'tipo em inglês'),
