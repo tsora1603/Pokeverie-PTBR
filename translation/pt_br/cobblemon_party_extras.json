@@ -84,7 +84,7 @@
   "screen.cobblemon_party_extras.config.show_weakness_icons.tooltip": "Mostra ícones de fraqueza de tipo (x2 e x4) na tela de resumo.",
   "screen.cobblemon_party_extras.config.show_mega_icon": "Mostrar ícone de megaevolução",
   "screen.cobblemon_party_extras.config.show_mega_icon.tooltip": "Mostra um pequeno ícone se o Pokémon puder megaevoluir.",
-  "screen.cobblemon_party_extras.config.show_egg_group_happiness": "Mostrar grupo de ovo e felicidade",
+  "screen.cobblemon_party_extras.config.show_egg_group_happiness": "Mostrar grupo de ovo e amizade",
   "screen.cobblemon_party_extras.config.show_egg_group_happiness.tooltip": "Mostra os grupos de ovo e o nível de amizade no widget de informações.",
   "screen.cobblemon_party_extras.config.stats_display_mode": "Modo de exibição dos status",
   "screen.cobblemon_party_extras.config.stats_display_mode.tooltip": "OFF: oculto | Default: sobreposição no retrato | Alternate: dica da espécie",
