@@ -79,7 +79,6 @@
 | Distortion World | Distortion World |
 | Nomes de biomas e estruturas (vanilla e de mods) | sempre em inglês, no rótulo e no texto: Snowy Plains, Ocean Monument, Jungle Temple, Spear Pillar, Sky Pillar, Crown Shrine… (artigo pelo gênero em PT: "no Ocean Monument", "na Burned Tower") |
 | Accuracy / Priority / Contact (atributos do golpe) | Precisão / Prioridade / Contato (a precisão de um golpe não é o stat Accuracy) |
-| Número da Pokédex | sem zeros à esquerda: Nº 25, #25 |
 | Lugares exclusivos do Pokéverie (estruturas do próprio Core ou nomes que só existem na história) | em PT-BR: Santuário de Ilex, Esconderijo da Equipe Shadow, Ilha da Liberdade, Ilha Distante, Covil Temido, Mina de Mega Pedras, Mosteiro do Mestre Tongbi, Ultrafloresta, Ultrarruína. Estruturas de outros mods com o mesmo nome do mod (Legendary Monuments, Path to Legends, Mowzie's Mobs, The Lost Castle, Mega Showdown…) seguem em inglês |
 | Happiness / Egg Group (resumo do Party Extras) | Felicidade / Grupo de Ovo |
 | Categorias de bioma (CobbleNav, Bússola do Explorador, Cobbledex) | também em inglês: Forest, Cold, Magical, Warm Ocean, Nether Basalt, Badlands… |

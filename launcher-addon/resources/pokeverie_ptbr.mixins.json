@@ -11,12 +11,8 @@
     "SummaryNatureWidthMixin",
     "ShopCategoryNameMixin",
     "PartyExtrasMoveLabelsMixin",
-    "CobblemonDexNumberMixin",
-    "PartyExtrasDexNumberMixin",
-    "PartyExtrasDexTooltipNumberMixin",
-    "SmartphoneDexNumberMixin",
-    "SmartphoneRotomDexNumberMixin",
     "PartyPresetClickMixin",
-    "PartyExtrasInfoLabelsMixin"
+    "PartyExtrasInfoLabelsMixin",
+    "PokedexNumberWidthMixin"
   ]
 }
