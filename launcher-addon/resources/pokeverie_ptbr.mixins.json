@@ -15,6 +15,7 @@
     "PartyExtrasInfoLabelsMixin",
     "PokedexNumberWidthMixin",
     "UniformFontMixin",
-    "GuideListIconMixin"
+    "GuideListIconMixin",
+    "PartyExtrasMoveTileMixin"
   ]
 }
