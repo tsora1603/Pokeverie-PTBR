@@ -29,7 +29,7 @@
   "tooltip.cobblemon_incubator.breeding_scanner.nature": "A Natureza altera o crescimento dos atributos. Sem Pedra Eterna, a Natureza do ovo é aleatória.",
   "tooltip.cobblemon_incubator.breeding_scanner.everstone": "Se um dos pais segurar uma Pedra Eterna, o Cobbreeding pode herdar a Natureza dele.",
   "tooltip.cobblemon_incubator.breeding_scanner.ability": "A Habilidade vem da mãe, ou do pai que não for Ditto. Habilidades normais têm 80% de chance de herança; a Habilidade Oculta, 60%.",
-  "tooltip.cobblemon_incubator.breeding_scanner.ball": "O ovo costuma herdar a Pokébola da mãe. Pais da mesma espécie podem passar qualquer uma das duas; em pares com Ditto, vale o pai que não é Ditto.",
+  "tooltip.cobblemon_incubator.breeding_scanner.ball": "O ovo costuma herdar a Poké Ball da mãe. Pais da mesma espécie podem passar qualquer uma das duas; em pares com Ditto, vale o pai que não é Ditto.",
   "tooltip.cobblemon_incubator.breeding_scanner.egg_moves": "Golpes com que o filhote pode nascer, se um dos pais os conhecer ou puder aprendê-los.",
   "tooltip.cobblemon_incubator.nature": "Natureza: %s",
   "tooltip.cobblemon_incubator.ability": "Habilidade: %s",

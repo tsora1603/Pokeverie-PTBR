@@ -1,5 +1,5 @@
 {
-  "_doc": "O jogo roda em Português (Brasil). O pack gera assets/<ns>/lang/pt_br.json. Uma chave entra na fonte quando o mod não traz pt_br para ela (ou traz o texto igual ao inglês); se o mod já traz pt_br, ele vale até que translation/pt_br/<ns>.json o substitua. keep_english força o texto em inglês (nomes de golpes e de Pokémon).",
+  "_doc": "O jogo roda em Português (Brasil). O pack gera assets/<ns>/lang/pt_br.json. Uma chave entra na fonte quando o mod não traz pt_br para ela (ou traz o texto igual ao inglês); se o mod já traz pt_br, ele vale até que translation/pt_br/<ns>.json o substitua. keep_english força os nomes de golpes, Pokémon e Poké Balls em inglês.",
   "global_exclude": [
     "(^|\\.)config(\\.|$)",
     "^text\\.autoconfig",
@@ -33,7 +33,16 @@
   ],
   "keep_english": [
     "^cobblemon\\.move\\.[^.]+$",
-    "^cobblemon\\.species\\.[^.]+\\.name$"
+    "^cobblemon\\.species\\.[^.]+\\.name$",
+    "^item\\.cobblemon\\.(?!(?:iron|light|smoke)_ball$)[a-z_]+_ball$",
+    "^entity\\.cobblemon\\.empty_pokeball$",
+    "^item\\.cobblemon_dreamweaving_prism_ball\\.(?:dreamweaving_)?prism_ball$",
+    "^item\\.horizoncobblemonitems\\.dawn_ball$",
+    "^item\\.legendarymonuments\\.gs_ball$",
+    "^item\\.lost_lore\\.(?:mewtwo|typing)_ball$",
+    "^item\\.pokeverie\\.(?:half_)?love_ball$",
+    "^block\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_(?:small|gold)|union_room_pokeball)$",
+    "^gui\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_gold)\\.title$"
   ],
   "namespaces": {
     "pokeverie": {
@@ -300,7 +309,7 @@
     "cobbledex-rei-emi-jei": {
       "priority": 2,
       "exclude": [
-        "^cobbledex-rei-emi-jei\\.(?:cmd|nature|egg_group|structure)\\.",
+        "^cobbledex-rei-emi-jei\\.(?:cmd|egg_group|structure)\\.",
         "^cobbledex-rei-emi-jei\\.biome\\.(?!altar_only$)"
       ]
     },

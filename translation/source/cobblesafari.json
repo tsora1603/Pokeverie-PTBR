@@ -681,13 +681,16 @@
     "en": "Lost Item"
   },
   "block.cobblesafari.auspicious_pokeball": {
-    "en": "Auspicious Pokéball"
+    "en": "Auspicious Pokéball",
+    "keep": true
   },
   "block.cobblesafari.auspiciouspokeball_small": {
-    "en": "Small Auspicious Pokéball"
+    "en": "Small Auspicious Pokéball",
+    "keep": true
   },
   "block.cobblesafari.auspiciouspokeball_gold": {
-    "en": "Golden Auspicious Pokeball"
+    "en": "Golden Auspicious Pokeball",
+    "keep": true
   },
   "block.cobblesafari.distortion_portal": {
     "en": "Distortion Portal"
@@ -708,7 +711,8 @@
     "en": "Union Room Crowd"
   },
   "block.cobblesafari.union_room_pokeball": {
-    "en": "Union Room Pokéball"
+    "en": "Union Room Pokéball",
+    "keep": true
   },
   "block.cobblesafari.union_room_spot": {
     "en": "Union Room Spot"
@@ -2586,7 +2590,8 @@
     "en": "This template is empty. Sneak + right-click a lost item to save its configuration."
   },
   "gui.cobblesafari.auspicious_pokeball.title": {
-    "en": "Auspicious Pokéball"
+    "en": "Auspicious Pokéball",
+    "keep": true
   },
   "gui.cobblesafari.auspicious_pokeball.reset": {
     "en": "Reset"
@@ -2655,7 +2660,8 @@
     "en": "cobblesafari:auspiciouspokeball/treasure_small"
   },
   "gui.cobblesafari.auspiciouspokeball_gold.title": {
-    "en": "Golden Auspicious Pokeball"
+    "en": "Golden Auspicious Pokeball",
+    "keep": true
   },
   "gui.cobblesafari.auspiciouspokeball_gold.earnable_label": {
     "en": "Earnable mode (whitelist)"

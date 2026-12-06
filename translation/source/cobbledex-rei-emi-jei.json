@@ -1481,5 +1481,80 @@
   },
   "cobbledex-rei-emi-jei.spawn.mult.in_sky_light": {
     "en": "in sky light %s"
+  },
+  "cobbledex-rei-emi-jei.nature.adamant": {
+    "en": "Adamant"
+  },
+  "cobbledex-rei-emi-jei.nature.bashful": {
+    "en": "Bashful"
+  },
+  "cobbledex-rei-emi-jei.nature.bold": {
+    "en": "Bold"
+  },
+  "cobbledex-rei-emi-jei.nature.brave": {
+    "en": "Brave"
+  },
+  "cobbledex-rei-emi-jei.nature.calm": {
+    "en": "Calm"
+  },
+  "cobbledex-rei-emi-jei.nature.careful": {
+    "en": "Careful"
+  },
+  "cobbledex-rei-emi-jei.nature.docile": {
+    "en": "Docile"
+  },
+  "cobbledex-rei-emi-jei.nature.gentle": {
+    "en": "Gentle"
+  },
+  "cobbledex-rei-emi-jei.nature.hardy": {
+    "en": "Hardy"
+  },
+  "cobbledex-rei-emi-jei.nature.hasty": {
+    "en": "Hasty"
+  },
+  "cobbledex-rei-emi-jei.nature.impish": {
+    "en": "Impish"
+  },
+  "cobbledex-rei-emi-jei.nature.jolly": {
+    "en": "Jolly"
+  },
+  "cobbledex-rei-emi-jei.nature.lax": {
+    "en": "Lax"
+  },
+  "cobbledex-rei-emi-jei.nature.lonely": {
+    "en": "Lonely"
+  },
+  "cobbledex-rei-emi-jei.nature.mild": {
+    "en": "Mild"
+  },
+  "cobbledex-rei-emi-jei.nature.modest": {
+    "en": "Modest"
+  },
+  "cobbledex-rei-emi-jei.nature.naive": {
+    "en": "Naive"
+  },
+  "cobbledex-rei-emi-jei.nature.naughty": {
+    "en": "Naughty"
+  },
+  "cobbledex-rei-emi-jei.nature.quiet": {
+    "en": "Quiet"
+  },
+  "cobbledex-rei-emi-jei.nature.quirky": {
+    "en": "Quirky"
+  },
+  "cobbledex-rei-emi-jei.nature.rash": {
+    "en": "Rash"
+  },
+  "cobbledex-rei-emi-jei.nature.relaxed": {
+    "en": "Relaxed"
+  },
+  "cobbledex-rei-emi-jei.nature.sassy": {
+    "en": "Sassy"
+  },
+  "cobbledex-rei-emi-jei.nature.serious": {
+    "en": "Serious"
+  },
+  "cobbledex-rei-emi-jei.nature.timid": {
+    "en": "Timid"
   }
 }

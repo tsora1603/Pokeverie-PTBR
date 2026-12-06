@@ -48,7 +48,8 @@
     "en": "§dMagical Music Sheet§r"
   },
   "item.lost_lore.mewtwo_ball": {
-    "en": "§dMewtwo Ball§r"
+    "en": "§dMewtwo Ball§r",
+    "keep": true
   },
   "item.lost_lore.mewtwonite_a": {
     "en": "Mewtwonite A"
@@ -87,7 +88,8 @@
     "en": "§dTime Gear§r"
   },
   "item.lost_lore.typing_ball": {
-    "en": "Typing Ball"
+    "en": "Typing Ball",
+    "keep": true
   },
   "item.lost_lore.water_shuriken": {
     "en": "§dWater Shuriken§r"

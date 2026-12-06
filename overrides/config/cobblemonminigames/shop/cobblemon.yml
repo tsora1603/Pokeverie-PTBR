@@ -5,7 +5,7 @@ requires-mods:
 categories:
   - id: pokeballs
     enabled: true
-    name: "Pokébolas"
+    name: "Poké Balls"
     icon: "cobblemon:poke_ball"
     subcategories:
       - name: "Bolas Comuns"

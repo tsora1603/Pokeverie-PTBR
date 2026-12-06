@@ -96,7 +96,7 @@
   "screen.cobblemon_party_extras.config.rgb.b": "B",
   "screen.cobblemon_party_extras.presets.title": "Predefinição de equipe",
   "screen.cobblemon_party_extras.presets.save": "Salvar",
-  "screen.cobblemon_party_extras.presets.load": "Carregar",
+  "screen.cobblemon_party_extras.presets.load": "Abrir",
   "message.cobblemon_party_extras.preset.saved": "Predefinição %s salva.",
   "message.cobblemon_party_extras.preset.missing": "Não há dados salvos na predefinição %s.",
   "message.cobblemon_party_extras.preset.loaded": "Predefinição %s carregada.",
@@ -105,5 +105,12 @@
   "message.cobblemon_party_extras.preset.pc_full": "Não há espaço suficiente no PC para mover sua equipe atual (faltam %s espaços).",
   "message.cobblemon_party_extras.preset.load_failed": "Não foi possível carregar a predefinição de equipe.",
   "screen.cobblemon_party_extras.config.show_tm_moves": "Mostrar golpes de TM",
-  "screen.cobblemon_party_extras.config.show_tm_moves.tooltip": "Mostrar golpes de TM na tela de troca de golpes."
+  "screen.cobblemon_party_extras.config.show_tm_moves.tooltip": "Mostrar golpes de TM na tela de troca de golpes.",
+  "screen.cobblemon_party_extras.config.preview.nature_example": "Alegre",
+  "screen.cobblemon_party_extras.presets.default_name": "Time %s",
+  "screen.cobblemon_party_extras.presets.slot": "Posição %s: %s",
+  "screen.cobblemon_party_extras.presets.empty": "Predefinição vazia",
+  "screen.cobblemon_party_extras.presets.saved_team": "Time salvo",
+  "screen.cobblemon_party_extras.presets.select_slot": "Clique para selecionar a posição e salvar ou abrir o time",
+  "screen.cobblemon_party_extras.presets.level": "Nv.%s"
 }

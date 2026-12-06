@@ -21150,7 +21150,7 @@
   },
   "item.pokeverie.half_love_ball": {
     "en": "Half Love Ball",
-    "mod": "Meio Bola Amor"
+    "keep": true
   },
   "item.pokeverie.half_love_ball.description": {
     "en": "A gift from Yoyo after defeating Ditto. Keep it safe!",
@@ -21182,7 +21182,7 @@
   },
   "item.pokeverie.love_ball": {
     "en": "Love Ball",
-    "mod": "Bola Amor"
+    "keep": true
   },
   "item.pokeverie.love_ball.description": {
     "en": "A special Poké Ball carrying heartfelt affection",

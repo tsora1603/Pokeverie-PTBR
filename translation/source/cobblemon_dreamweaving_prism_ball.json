@@ -1,12 +1,14 @@
 {
   "item.cobblemon_dreamweaving_prism_ball.prism_ball": {
-    "en": "Prism Ball"
+    "en": "Prism Ball",
+    "keep": true
   },
   "item.cobblemon_dreamweaving_prism_ball.prism_ball.tooltip": {
     "en": "A Poke Ball that always catches wild Pokemon, a mass of flowing stardust seems frozen within, and Pokemon caught with a Prism Ball become shiny."
   },
   "item.cobblemon_dreamweaving_prism_ball.dreamweaving_prism_ball": {
-    "en": "Dreamweaving Prism Ball"
+    "en": "Dreamweaving Prism Ball",
+    "keep": true
   },
   "item.cobblemon_dreamweaving_prism_ball.dreamweaving_prism_ball.tooltip": {
     "en": "A Poke Ball that always catches wild Pokemon, countless worlds refract within the prism, and Pokemon caught with a Dreamweaving Prism Ball become shiny with all six IVs maxed."

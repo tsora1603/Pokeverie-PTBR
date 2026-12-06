@@ -1,7 +1,7 @@
 {
   "_comentario": "Textos fixos em arquivos de configuração. Aplicar com: python3 tools/apply_configs.py (troca exata de valores; reaplicável).",
   "overrides/config/cobblemonminigames/shop/cobblemon.yml": {
-    "精灵球": "Pokébolas",
+    "精灵球": "Poké Balls",
     "标准球": "Bolas Comuns",
     "特殊球": "Bolas Especiais",
     "柑果球": "Bolas de Bolota",
@@ -25,8 +25,7 @@
     "PP与特性": "PP e Habilidades",
     "薄荷": "Mentas",
     "Apricorn Balls": "Bolas de Bolota",
-    "Exp. Candies": "Doces de Exp.",
-    "Poké Balls": "Pokébolas"
+    "Exp. Candies": "Doces de Exp."
   },
   "overrides/config/cobblemonminigames/shop/mega_showdown.yml": {
     "Mega对决": "Mega Showdown",

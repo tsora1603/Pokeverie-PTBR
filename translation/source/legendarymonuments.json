@@ -457,7 +457,7 @@
   },
   "item.legendarymonuments.gs_ball": {
     "en": "GS Ball",
-    "mod": "Bola GS"
+    "keep": true
   },
   "item.legendarymonuments.dream_string.drop": {
     "en": "You found a Dream String in the darkness!",
