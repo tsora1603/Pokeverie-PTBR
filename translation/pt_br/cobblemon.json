@@ -1938,7 +1938,7 @@
   "cobblemon.healingmachine.inbattle": "Você não pode usar uma Máquina de Cura durante a batalha!",
   "cobblemon.healingmachine.nopokemon": "Você não tem Pokémon na sua equipe para curar!",
   "cobblemon.healingmachine.notenoughcharge": "Esta máquina precisa de mais %s de carga para curar sua equipe!",
-  "cobblemon.held_item": "Item Segurado",
+  "cobblemon.held_item": "Item",
   "cobblemon.held_item.already_holding": "%1$s já está segurando %2$s!",
   "cobblemon.held_item.forbidden": "Você não pode dar %1$s para %2$s segurar.",
   "cobblemon.held_item.give": "%1$s recebeu %2$s.",
