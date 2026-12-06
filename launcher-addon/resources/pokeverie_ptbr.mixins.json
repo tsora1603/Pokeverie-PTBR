@@ -15,20 +15,9 @@
     "SummaryNatureWidthMixin",
     "ShopCategoryNameMixin",
     "PartyExtrasMoveLabelsMixin",
-    "PartyPresetClickMixin",
     "PartyExtrasInfoLabelsMixin",
-    "PokedexNumberWidthMixin",
-    "UniformFontMixin",
-    "GuideListIconMixin",
-    "PartyExtrasMoveTileMixin",
-    "MoveSwapListMixin",
-    "MoveSwapSlotMixin",
     "PartyExtrasSeparatorMixin",
     "OreButtonTextMixin",
-    "OreShopPanelMixin",
-    "ShopScreenLayoutMixin",
-    "ShopCategoryRowMixin",
-    "ShopOfferRowMixin",
     "MineChatContactNameMixin"
   ]
 }

@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr;
+package dev.pokeverie.ajustes;
 
 import java.io.IOException;
 import java.nio.file.Files;

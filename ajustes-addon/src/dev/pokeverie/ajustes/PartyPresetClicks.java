@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr;
+package dev.pokeverie.ajustes;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;

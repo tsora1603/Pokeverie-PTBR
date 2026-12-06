@@ -1,4 +1,9 @@
-"""Compile the small NeoForge add-on included in the launcher export."""
+"""Compile the two NeoForge add-ons included in the launcher export.
+
+pokeverie-ptbr (launcher-addon/): the translation, the texts the resource pack cannot reach and the
+layout for the longer Portuguese labels. pokeverie-ajustes (ajustes-addon/): interface fixes and
+gameplay tweaks that would apply in any language.
+"""
 
 import hashlib
 import json
@@ -16,6 +21,8 @@ from zipfile import ZipFile
 NEOFORGE = '21.1.268'
 ADDON_VERSION = '1.0.14'
 ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
+AJUSTES_VERSION = '1.0.0'
+AJUSTES_NAME = f'pokeverie-ajustes-{AJUSTES_VERSION}.jar'
 NEOFORGE_COORDINATE = f'net/neoforged/neoforge/{NEOFORGE}/neoforge-{NEOFORGE}'
 INSTALLER_URL = f'https://maven.neoforged.net/releases/{NEOFORGE_COORDINATE}-installer.jar'
 INSTALLER_SHA256 = '6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb5a80086c8ff'
@@ -29,6 +36,8 @@ COMPILE_LIBRARIES = (
     'net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar',
     'net/neoforged/bus/8.0.5/bus-8.0.5.jar',
     'net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar',
+    'it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar',
+    'com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar',
 )
 
 
@@ -210,8 +219,8 @@ def structure_texts(source, translated):
     return ''.join('\t'.join(map(tsv_field, row)) + '\n' for row in rows).encode('utf-8')
 
 
-def build_files(root, cache, data_pack):
-    source = root / 'launcher-addon'
+def compile_addon(source, cache):
+    """Resources and compiled classes of the add-on in source (launcher-addon/ or ajustes-addon/)."""
     cache.mkdir(parents=True, exist_ok=True)
     compiler = cache / 'ecj.jar'
     verified_download(compiler, COMPILER_URL, COMPILER_SHA256)
@@ -244,6 +253,15 @@ def build_files(root, cache, data_pack):
         )
         files.update({path.relative_to(classes).as_posix(): path.read_bytes()
                       for path in classes.rglob('*.class')})
+    return files
+
+
+def build_ajustes_files(root, cache):
+    return compile_addon(root / 'ajustes-addon', cache)
+
+
+def build_files(root, cache, data_pack):
+    files = compile_addon(root / 'launcher-addon', cache)
 
     # English name -> Portuguese name, for the NPCs that structures name in English (EntityNames)
     names = json.loads((root / 'translation/pt_br/_entity_names.json').read_text(encoding='utf-8'))

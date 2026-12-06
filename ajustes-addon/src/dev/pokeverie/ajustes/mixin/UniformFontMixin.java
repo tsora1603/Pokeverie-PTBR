@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
 import java.lang.reflect.Array;
 import java.lang.reflect.Field;
@@ -23,7 +23,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(targets = "icyllis.modernui.mc.text.TextLayoutEngine", remap = false)
 abstract class UniformFontMixin {
     @Unique
-    private static final System.Logger LOGGER = System.getLogger("pokeverie_ptbr");
+    private static final System.Logger LOGGER = System.getLogger("pokeverie_ajustes");
     @Unique
     private static final ResourceLocation UNIFORM_FONT = ResourceLocation.withDefaultNamespace("uniform");
     // Modern UI registers each font family from resourcepacks/ as modernui:<lowercase-hyphenated name>.
@@ -40,7 +40,7 @@ abstract class UniformFontMixin {
     private int mResLevel;
 
     @Inject(method = "internalReload(I)V", at = @At("TAIL"), require = 0)
-    private void pokeveriePtBr$useSmallerUniformFont(int scale, CallbackInfo callback) {
+    private void pokeverieAjustes$useSmallerUniformFont(int scale, CallbackInfo callback) {
         Object uniformFamily = mFontCollections.get(UNIFORM_FAMILY);
         if (uniformFamily == null) {
             return;

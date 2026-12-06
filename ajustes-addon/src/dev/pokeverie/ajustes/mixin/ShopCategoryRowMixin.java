@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 @Mixin(targets = "fr.harmex.cobbledollars.common.client.gui.screen.widget.CategoryListWidget$CategoryEntry", remap = false)
 abstract class ShopCategoryRowMixin {
     @ModifyVariable(method = "render", at = @At("HEAD"), argsOnly = true, ordinal = 1, require = 0)
-    private int pokeveriePtBr$textTop(int top) {
+    private int pokeverieAjustes$textTop(int top) {
         return top - 2;
     }
 }

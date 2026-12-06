@@ -13,18 +13,19 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 | Parte | Onde fica |
 |---|---|
 | Resource pack de tradução (textos dos mods, guias do Charta, livros do Patchouli) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` |
-| Complemento: nomes dos treinadores, nomes, falas, placas e livros das estruturas (Enfermeira Joy, lojistas, desafio do Hoopa), textos que alguns mods escrevem fixos no código (lojas, Party Extras), layout da loja do CobbleDollars, ajustes no resumo do Pokémon (cartões dos golpes do Cobblemon no lugar dos do Party Extras, também na troca de golpes), na Pokédex e na lista de guias, fonte dos títulos do Cobblemon | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
+| Complemento de tradução: nomes dos treinadores, nomes, falas, placas e livros das estruturas (Enfermeira Joy, lojistas, desafio do Hoopa), textos que alguns mods escrevem fixos no código (lojas, Party Extras, contatos do MineChat), rótulos que precisam de mais espaço em português | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
+| Complemento de ajustes, que valem em qualquer idioma: mais treinadores perto das vilas, layout da loja do CobbleDollars, cartões dos golpes do Cobblemon no lugar dos do Party Extras (resumo e troca de golpes), cliques nas equipes salvas do Party Extras, número da Pokédex, ícones da lista de guias, fonte dos títulos do Cobblemon | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) |
 | Fontes Mojangles e Mojangles Uniform | `overrides/resourcepacks/` |
-| Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, registro de batalha, Torre de Batalha, lojas do minigame) | `overrides/options.txt` e `overrides/config/` |
+| Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, minimapa, registro de batalha, Torre de Batalha, lojas do minigame, frequência dos treinadores) | `overrides/options.txt` e `overrides/config/` |
 
 ## Instalação
 
 1. No Prism Launcher, abra **Adicionar instância → Importar** e selecione o ZIP `Pokeverie-PTBR-<versão>-ptbr.zip` da [release mais recente](https://github.com/tsora1603/Pokeverie-PTBR/releases/latest).
-2. O Prism avisa sobre a origem de `mods/pokeverie-ptbr-<versão>.jar`, o complemento deste projeto. Confira o nome e confirme.
+2. O Prism avisa sobre a origem de `mods/pokeverie-ptbr-<versão>.jar` e `mods/pokeverie-ajustes-<versão>.jar`, os complementos deste projeto. Confira os nomes e confirme.
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing**, salve os arquivos na pasta de downloads (ou adicione a pasta em **Watched Folders**) e a importação continua.
 4. Inicie a instância. O perfil já vem em Português (Brasil), com o resource pack ativo.
 
-No app do CurseForge, o mesmo ZIP entra por **Create Custom Profile → Import**. Para atualizar uma instância existente, siga as notas da versão em [`releases/`](releases/). Em servidor dedicado, instale o complemento também no servidor, para os nomes dos treinadores e das lojas.
+No app do CurseForge, o mesmo ZIP entra por **Create Custom Profile → Import**. Para atualizar uma instância existente, siga as notas da versão em [`releases/`](releases/). Em servidor dedicado, instale os dois complementos também no servidor, para os nomes dos treinadores e das lojas e para os treinadores das vilas.
 
 ## Limitações conhecidas
 

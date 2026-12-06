@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "pokeverie_ajustes"
+version = "1.0.0"
+displayName = "Pokéverie Ajustes"
+description = 'Interface fixes and gameplay tweaks for the Pokéverie PT-BR modpack, in any language.'
+
+[[mixins]]
+config = "pokeverie_ajustes.mixins.json"
+
+[[dependencies.pokeverie_ajustes]]
+modId = "pokeverie"
+type = "required"
+versionRange = "[1.1.1]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pokeverie_ajustes]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.268]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pokeverie_ajustes]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

@@ -2,15 +2,17 @@ name: Publicar release
 
 # Publica uma versão que só altera textos: parte do ZIP de instalação da
 # release anterior e troca o manifest.json (que pode ganhar mods novos, com o
-# modlist.html), o resource pack de tradução e, quando ADDON_VERSION sobe, o complemento (com as mesmas classes compiladas).
+# modlist.html), o resource pack de tradução e, quando ADDON_VERSION sobe, o complemento de
+# tradução (com as mesmas classes compiladas). O complemento de ajustes passa igual.
 # tools/release_zip.py recusa a montagem se mudou qualquer arquivo além desses e das
 # configs de texto listadas em translation/configs.json.
 #
 # Com "completo" marcado (quando mods que já estavam no manifest mudam ou o
-# código do complemento muda), monta o ZIP inteiro com
+# código de um dos complementos muda), monta o ZIP inteiro com
 # `ptbr.py export --packs-versionados`: usa o resource pack e o pacote de dados
-# do repositório, baixa a trilha sonora do Git LFS e compila o complemento com
+# do repositório, baixa a trilha sonora do Git LFS e compila os complementos com
 # Java 21. Da release anterior, só aproveita o cobble-caf-forms.dc.
+# Os dois complementos (pokeverie-ptbr e pokeverie-ajustes) vão anexos à release.
 on:
   workflow_dispatch:
     inputs:
@@ -19,7 +21,7 @@ on:
         required: true
         default: v1.0.23-ptbr
       completo:
-        description: Montar o ZIP inteiro (mods atualizados ou código do complemento alterado)
+        description: Montar o ZIP inteiro (mods atualizados ou código de um complemento alterado)
         type: boolean
         default: false
 
@@ -47,10 +49,11 @@ jobs:
 
       - name: Confere versão e notas
         run: |
-          read -r VERSION ADDON < <(python3 -c "import sys; sys.path.insert(0, 'tools'); import ptbr, build_launcher_addon as b; print(ptbr.PACK_VERSION, b.ADDON_NAME)")
+          read -r VERSION ADDON AJUSTES < <(python3 -c "import sys; sys.path.insert(0, 'tools'); import ptbr, build_launcher_addon as b; print(ptbr.PACK_VERSION, b.ADDON_NAME, b.AJUSTES_NAME)")
           TAG="v$VERSION-ptbr"
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           echo "ADDON=$ADDON" >> "$GITHUB_ENV"
+          echo "AJUSTES=$AJUSTES" >> "$GITHUB_ENV"
           echo "TAG=$TAG" >> "$GITHUB_ENV"
           test -f "releases/$VERSION.md" || { echo "::error::Falta releases/$VERSION.md"; exit 1; }
           if gh release view "$TAG" > /dev/null 2>&1; then
@@ -77,6 +80,7 @@ jobs:
           else
             python3 tools/release_zip.py base/Pokeverie-PTBR-*-ptbr.zip "$ZIP" "$ADDON"
           fi
+          unzip -j "$ZIP" "overrides/mods/$AJUSTES" -d .
           echo "ZIP=$ZIP" >> "$GITHUB_ENV"
 
       - name: Publica
@@ -87,4 +91,4 @@ jobs:
             printf '\n**SHA-256 do ZIP**  \n`%s`\n' "$(sha256sum "$ZIP" | cut -d' ' -f1)"
           } > notes.md
           gh release create "$TAG" --target "$GITHUB_SHA" --title "Pokéverie PT-BR $VERSION" \
-            --notes-file notes.md "$ZIP" Pokeverie-PTBR.zip "$ADDON" base/cobble-caf-forms.dc
+            --notes-file notes.md "$ZIP" Pokeverie-PTBR.zip "$ADDON" "$AJUSTES" base/cobble-caf-forms.dc

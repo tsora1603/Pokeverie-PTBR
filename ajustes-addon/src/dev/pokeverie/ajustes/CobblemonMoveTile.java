@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr;
+package dev.pokeverie.ajustes;
 
 /**
  * Thrown at the start of Cobblemon Party Extras' summary move tile so that Cobblemon's own tile is

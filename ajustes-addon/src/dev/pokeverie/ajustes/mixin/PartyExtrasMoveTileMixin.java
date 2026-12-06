@@ -1,6 +1,6 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
-import dev.pokeverie.ptbr.CobblemonMoveTile;
+import dev.pokeverie.ajustes.CobblemonMoveTile;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(targets = "party.extras.cobblemon.client.SummaryMoveTileRenderer", remap = false)
 abstract class PartyExtrasMoveTileMixin {
     @Inject(method = "renderSummaryTile", at = @At("HEAD"), require = 0)
-    private static void pokeveriePtBr$useCobblemonTile(CallbackInfo callback) {
+    private static void pokeverieAjustes$useCobblemonTile(CallbackInfo callback) {
         throw CobblemonMoveTile.INSTANCE;
     }
 }

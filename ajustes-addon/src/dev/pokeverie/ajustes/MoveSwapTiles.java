@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr;
+package dev.pokeverie.ajustes;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -20,7 +20,7 @@ import net.minecraft.network.chat.FormattedText;
  * everything is reached by reflection. Any failure turns the feature off and leaves the slot as is.
  */
 public final class MoveSwapTiles {
-    private static final System.Logger LOGGER = System.getLogger("pokeverie_ptbr");
+    private static final System.Logger LOGGER = System.getLogger("pokeverie_ajustes");
     private static final String SCREEN = "com.cobblemon.mod.common.client.gui.summary.widgets.screens.moves.MoveSwapScreen";
     private static final String SLOT = SCREEN + "$MoveSlot";
     private static final String TRACKER = "party.extras.cobblemon.client.MoveSwapCategoryTracker";

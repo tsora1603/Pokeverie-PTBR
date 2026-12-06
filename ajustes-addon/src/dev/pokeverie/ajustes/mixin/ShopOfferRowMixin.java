@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -11,13 +11,13 @@ import org.spongepowered.asm.mixin.injection.ModifyArg;
 abstract class ShopOfferRowMixin {
     @ModifyArg(method = "render", index = 2, require = 0, at = @At(value = "INVOKE",
         target = "Lnet/minecraft/client/gui/GuiGraphics;renderItem(Lnet/minecraft/world/item/ItemStack;II)V"))
-    private int pokeveriePtBr$iconY(int y) {
+    private int pokeverieAjustes$iconY(int y) {
         return y - 1;
     }
 
     @ModifyArg(method = "render", index = 3, require = 0, at = @At(value = "INVOKE",
         target = "Lnet/minecraft/client/gui/GuiGraphics;renderItemDecorations(Lnet/minecraft/client/gui/Font;Lnet/minecraft/world/item/ItemStack;II)V"))
-    private int pokeveriePtBr$countY(int y) {
+    private int pokeverieAjustes$countY(int y) {
         return y - 1;
     }
 }

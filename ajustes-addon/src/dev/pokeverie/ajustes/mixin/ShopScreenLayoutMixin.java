@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -15,13 +15,13 @@ abstract class ShopScreenLayoutMixin {
     // init() builds six EditBoxes; the sixth is the amount to buy.
     @ModifyArg(method = "init", index = 1, require = 0, at = @At(value = "INVOKE", ordinal = 5,
         target = "Lnet/minecraft/client/gui/components/EditBox;<init>(Lnet/minecraft/client/gui/Font;IIIILnet/minecraft/network/chat/Component;)V"))
-    private int pokeveriePtBr$amountBoxX(int x) {
+    private int pokeverieAjustes$amountBoxX(int x) {
         return x + AMOUNT_SHIFT;
     }
 
     @ModifyArg(method = "init", index = 0, require = 0, at = @At(value = "INVOKE",
         target = "Lfr/harmex/cobbledollars/common/client/gui/screen/widget/AmountButton;<init>(IIZLnet/minecraft/client/gui/components/Button$OnPress;)V"))
-    private int pokeveriePtBr$amountArrowX(int x) {
+    private int pokeverieAjustes$amountArrowX(int x) {
         return x + AMOUNT_SHIFT;
     }
 }

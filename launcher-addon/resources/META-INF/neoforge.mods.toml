@@ -6,7 +6,7 @@ license = "All Rights Reserved"
 modId = "pokeverie_ptbr"
 version = "1.0.14"
 displayName = "Pokéverie PT-BR"
-description = 'Loads the Pokéverie localization resources on startup.'
+description = 'Brazilian Portuguese translation of Pokéverie: texts the resource pack cannot reach and layout for the longer Portuguese labels.'
 
 [[mixins]]
 config = "pokeverie_ptbr.mixins.json"

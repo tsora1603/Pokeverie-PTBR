@@ -1,14 +1,8 @@
 package dev.pokeverie.ptbr;
 
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.loading.FMLEnvironment;
-import net.neoforged.fml.loading.FMLPaths;
 
+/** The translation works through the embedded data pack and the mixins of pokeverie_ptbr.mixins.json. */
 @Mod("pokeverie_ptbr")
 public final class PokeveriePtBr {
-    public PokeveriePtBr() {
-        if (FMLEnvironment.dist.isClient()) {
-            LauncherPacks.placeDownloadedPacks(FMLPaths.GAMEDIR.get());
-        }
-    }
 }

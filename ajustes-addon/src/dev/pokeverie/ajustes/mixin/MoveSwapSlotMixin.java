@@ -1,6 +1,6 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
-import dev.pokeverie.ptbr.MoveSwapTiles;
+import dev.pokeverie.ajustes.MoveSwapTiles;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
@@ -17,12 +17,12 @@ abstract class MoveSwapSlotMixin {
 
     @Inject(method = RENDER, require = 0, at = @At(value = "FIELD", opcode = 180, ordinal = 0,
         target = "Lcom/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/MoveSwapScreen$MoveSlot;move:Lcom/cobblemon/mod/common/api/moves/MoveTemplate;"))
-    private void pokeveriePtBr$restoreMove(CallbackInfo callback) {
+    private void pokeverieAjustes$restoreMove(CallbackInfo callback) {
         MoveSwapTiles.restore();
     }
 
     @Inject(method = RENDER, at = @At("RETURN"), require = 0)
-    private void pokeveriePtBr$partyExtras(@Coerce Object graphics, int index, int top, int left, int width, int height,
+    private void pokeverieAjustes$partyExtras(@Coerce Object graphics, int index, int top, int left, int width, int height,
                                            int mouseX, int mouseY, boolean hovered, float partialTick, CallbackInfo callback) {
         MoveSwapTiles.afterSlot(this, graphics, index, top, left, width, mouseX, mouseY, hovered);
     }

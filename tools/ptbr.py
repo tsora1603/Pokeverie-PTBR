@@ -563,11 +563,11 @@ def export_manifest(root):
 
 
 def cmd_export(a):
-    """Gera o ZIP de instalação, com o complemento carregado pelo NeoForge."""
+    """Gera o ZIP de instalação, com os dois complementos carregados pelo NeoForge."""
     if __package__:
-        from .build_launcher_addon import ADDON_NAME, NEOFORGE, build_files
+        from .build_launcher_addon import ADDON_NAME, AJUSTES_NAME, NEOFORGE, build_ajustes_files, build_files
     else:
-        from build_launcher_addon import ADDON_NAME, NEOFORGE, build_files
+        from build_launcher_addon import ADDON_NAME, AJUSTES_NAME, NEOFORGE, build_ajustes_files, build_files
 
     man = jload(os.path.join(ROOT, 'manifest.json'))
     if not any(loader['id'] == f'neoforge-{NEOFORGE}' for loader in man['minecraft']['modLoaders']):
@@ -588,13 +588,14 @@ def cmd_export(a):
         cmd_build(a)
     cache = Path(CACHE) / 'import-and-play'
     data_pack = root / 'overrides/pokeverie-ptbr/Pokeverie-PTBR-Dados.zip'
-    addon = build_files(root, cache, data_pack)
+    addons = {ADDON_NAME: build_files(root, cache, data_pack),
+              AJUSTES_NAME: build_ajustes_files(root, cache)}
     man = export_manifest(root)
     out = root / 'dist' / f"Pokeverie-PTBR-{man['version']}.zip"
     out.parent.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=out.parent) as temporary:
-        addon_jar = Path(temporary) / ADDON_NAME
-        zip_dir(addon, addon_jar)
+        for name, files in addons.items():
+            zip_dir(files, Path(temporary) / name)
         pending = Path(temporary) / out.name
         with zipfile.ZipFile(pending, 'w', zipfile.ZIP_DEFLATED) as z:
             z.writestr('manifest.json', json.dumps(man, ensure_ascii=False, indent=2))
@@ -603,7 +604,8 @@ def cmd_export(a):
             for full in sorted((root / 'overrides').rglob('*')):
                 if full.is_file() and full != data_pack:
                     z.write(full, full.relative_to(root).as_posix())
-            z.write(addon_jar, f'overrides/mods/{ADDON_NAME}')
+            for name in addons:
+                z.write(Path(temporary) / name, f'overrides/mods/{name}')
         pending.replace(out)
     print(f'modpack: {os.path.relpath(out, ROOT)} ({os.path.getsize(out) // 1048576} MB)')
 

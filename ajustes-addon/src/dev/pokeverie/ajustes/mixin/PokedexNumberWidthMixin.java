@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -16,7 +16,7 @@ abstract class PokedexNumberWidthMixin {
 
     @ModifyArgs(method = "renderWidget", require = 0, at = @At(value = "INVOKE", ordinal = 0,
         target = "Lcom/cobblemon/mod/common/client/render/RenderHelperKt;drawScaledText$default(Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/network/chat/MutableComponent;Ljava/lang/Number;Ljava/lang/Number;FLjava/lang/Number;IIZZLjava/lang/Integer;Ljava/lang/Integer;ILjava/lang/Object;)V"))
-    private void pokeveriePtBr$fitNumber(Args args) {
+    private void pokeverieAjustes$fitNumber(Args args) {
         args.set(7, NUMBER_WIDTH);
         // The Kotlin default-argument mask would otherwise discard maxCharacterWidth.
         args.set(13, ((int) args.get(13)) & ~(1 << 7));

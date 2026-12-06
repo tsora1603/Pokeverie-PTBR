@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
 import java.lang.reflect.Method;
 import org.spongepowered.asm.mixin.Mixin;
@@ -17,39 +17,39 @@ abstract class GuideListIconMixin {
     @Unique
     private static final int ICON_SHIFT = 2;
     @Unique
-    private static Method pokeveriePtBr$isOre;
+    private static Method pokeverieAjustes$isOre;
     @Unique
-    private static boolean pokeveriePtBr$lookedUp;
+    private static boolean pokeverieAjustes$lookedUp;
 
     @ModifyArg(method = "renderGuideRow", require = 0, index = 3, at = @At(value = "INVOKE",
         target = "Lorg/arcadia/arc_quest/client/hud/guide/GuideIconRenderer;draw(Lnet/minecraft/client/gui/GuiGraphics;Lorg/arcadia/arc_quest/guide/api/GuideVisualConfig;II)V"))
-    private int pokeveriePtBr$iconY(int y) {
-        return pokeveriePtBr$ore() ? y : y - ICON_SHIFT;
+    private int pokeverieAjustes$iconY(int y) {
+        return pokeverieAjustes$ore() ? y : y - ICON_SHIFT;
     }
 
     // Keeps JEI's hover area for the icon where the icon is drawn.
     @ModifyArg(method = "renderGuideRow", require = 0, index = 6, at = @At(value = "INVOKE",
         target = "Lorg/arcadia/arc_quest/client/compat/jei/screen/JeiScreenIngredients;guideIcon(Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/client/gui/GuiGraphics;Lorg/arcadia/arc_quest/guide/api/GuideDefinition;ILnet/minecraft/world/item/ItemStack;DDDD)V"))
-    private double pokeveriePtBr$jeiIconY(double y) {
-        return pokeveriePtBr$ore() ? y : y - ICON_SHIFT;
+    private double pokeverieAjustes$jeiIconY(double y) {
+        return pokeverieAjustes$ore() ? y : y - ICON_SHIFT;
     }
 
     @Unique
-    private static boolean pokeveriePtBr$ore() {
-        if (!pokeveriePtBr$lookedUp) {
-            pokeveriePtBr$lookedUp = true;
+    private static boolean pokeverieAjustes$ore() {
+        if (!pokeverieAjustes$lookedUp) {
+            pokeverieAjustes$lookedUp = true;
             try {
-                pokeveriePtBr$isOre = Class.forName("org.arcadia.arc_quest.client.hud.style.HudDraw", false,
+                pokeverieAjustes$isOre = Class.forName("org.arcadia.arc_quest.client.hud.style.HudDraw", false,
                     GuideListIconMixin.class.getClassLoader()).getMethod("isOre");
             } catch (ReflectiveOperationException | RuntimeException e) {
-                pokeveriePtBr$isOre = null;
+                pokeverieAjustes$isOre = null;
             }
         }
-        if (pokeveriePtBr$isOre == null) {
+        if (pokeverieAjustes$isOre == null) {
             return false;
         }
         try {
-            return (boolean) pokeveriePtBr$isOre.invoke(null);
+            return (boolean) pokeverieAjustes$isOre.invoke(null);
         } catch (ReflectiveOperationException | RuntimeException e) {
             return false;
         }

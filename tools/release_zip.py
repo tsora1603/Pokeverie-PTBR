@@ -3,7 +3,8 @@
 Parte do ZIP de instalação da release anterior e troca apenas o manifest.json
 (que pode ganhar mods novos, junto com o modlist.html), o resource pack de
 tradução, as configs com texto listadas em translation/configs.json e, se a
-versão do complemento subiu, o complemento.
+versão do complemento de tradução subiu, esse complemento. O complemento de ajustes
+passa igual: se o código dele mudou, use `ptbr.py export`.
 Antes, confere que todo o resto do ZIP anterior continua igual ao repositório;
 se algo mais mudou, use `ptbr.py export`.
 
@@ -29,7 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ptbr  # noqa: E402
-from build_launcher_addon import ADDON_NAME, ADDON_VERSION  # noqa: E402
+from build_launcher_addon import ADDON_NAME, ADDON_VERSION, AJUSTES_NAME  # noqa: E402
 import re  # noqa: E402
 
 ROOT = Path(ptbr.ROOT)
@@ -55,6 +56,7 @@ def lfs_oid(data):
 
 
 ADDON_ENTRY = re.compile(r'overrides/mods/pokeverie-ptbr-([0-9.]+)\.jar')
+AJUSTES_ENTRY = f'overrides/mods/{AJUSTES_NAME}'
 
 
 def addon_files():
@@ -73,7 +75,7 @@ def code_unchanged_since(tag):
     # script de compilação não mudaram desde a release de origem (tag);
     # a linha ADDON_VERSION pode mudar.
     changed = subprocess.run(
-        ['git', 'diff', '--quiet', tag, 'HEAD', '--', 'launcher-addon/src'],
+        ['git', 'diff', '--quiet', tag, 'HEAD', '--', 'launcher-addon/src', 'ajustes-addon'],
         cwd=ROOT,
     ).returncode
 
@@ -129,8 +131,10 @@ def main(base_path, out_path, addon_out=None):
         old_entry, old_version = old_addons[0]
         old_manifest = json.loads(base.read('manifest.json'))
         addon = build_addon(base.read(old_entry), old_version, f"v{old_manifest['version']}")
+        if AJUSTES_ENTRY not in names:
+            fail(f'o ZIP anterior não tem o {AJUSTES_NAME}; gere o ZIP com ptbr.py export')
 
-        expected = {'manifest.json', 'modlist.html', old_entry}
+        expected = {'manifest.json', 'modlist.html', old_entry, AJUSTES_ENTRY}
         for full in (ROOT / 'overrides').rglob('*'):
             rel = full.relative_to(ROOT).as_posix()
             if full.is_file() and rel != DATA_PACK:

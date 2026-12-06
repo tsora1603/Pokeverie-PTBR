@@ -1,4 +1,4 @@
-package dev.pokeverie.ptbr.mixin;
+package dev.pokeverie.ajustes.mixin;
 
 import net.minecraft.network.chat.Component;
 import org.spongepowered.asm.mixin.Mixin;
@@ -19,13 +19,13 @@ abstract class OreShopPanelMixin {
 
     @ModifyArg(method = "shop", index = 1, require = 0, at = @At(value = "INVOKE", ordinal = 5,
         target = "Lcom/p1nero/pokeverie/client/ui/ore/OreTheme;well(Lnet/minecraft/client/gui/GuiGraphics;IIII)V"))
-    private static int pokeveriePtBr$amountFrameX(int x) {
+    private static int pokeverieAjustes$amountFrameX(int x) {
         return x + AMOUNT_SHIFT;
     }
 
     @ModifyArg(method = "shop", index = 1, require = 0, at = @At(value = "INVOKE", ordinal = 1,
         target = "Lnet/minecraft/client/gui/GuiGraphics;drawString(Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;IIIZ)I"))
-    private static Component pokeveriePtBr$hideInventoryLabel(Component label) {
+    private static Component pokeverieAjustes$hideInventoryLabel(Component label) {
         return Component.empty();
     }
 }

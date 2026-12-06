@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.pokeverie.ajustes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "VillageTrainerSpawnMixin"
+  ],
+  "client": [
+    "PartyPresetClickMixin",
+    "PokedexNumberWidthMixin",
+    "UniformFontMixin",
+    "GuideListIconMixin",
+    "PartyExtrasMoveTileMixin",
+    "MoveSwapListMixin",
+    "MoveSwapSlotMixin",
+    "OreShopPanelMixin",
+    "ShopScreenLayoutMixin",
+    "ShopCategoryRowMixin",
+    "ShopOfferRowMixin"
+  ]
+}
