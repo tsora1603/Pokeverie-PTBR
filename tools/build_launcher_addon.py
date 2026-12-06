@@ -3,6 +3,7 @@
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -62,6 +63,48 @@ def java_proxy_options():
     return options
 
 
+# Pokéverie Core cuts long story lines into parts where the Chinese text has a comma
+# (assets/pokeverie/story/dialogue_splits.tsv), so in Portuguese a sentence can come in
+# pieces. Parts are joined until one ends a sentence: the add-on gives the Core fewer parts
+# (DialogueSplits) and the resource pack puts the joined text in their keys.
+SPLIT_KEY = re.compile(r'(.+)\.split_(\d+)$')
+SENTENCE_END = re.compile(r'[.!?…)"”»]\s*$')
+
+
+def dialogue_split_groups(translations):
+    """{base key: [part count of each joined part]} for the lines whose parts get joined."""
+    parts = {}
+    for key, text in translations.items():
+        match = SPLIT_KEY.match(key)
+        if match:
+            parts.setdefault(match.group(1), {})[int(match.group(2))] = text
+    groups = {}
+    for base, texts in parts.items():
+        if sorted(texts) != list(range(1, len(texts) + 1)):
+            continue
+        sizes, size = [], 0
+        for number in range(1, len(texts) + 1):
+            size += 1
+            if SENTENCE_END.search(texts[number]) or number == len(texts):
+                sizes.append(size)
+                size = 0
+        if len(sizes) < len(texts):
+            groups[base] = sizes
+    return groups
+
+
+def joined_split_texts(translations, groups):
+    """The text of each joined part, keyed split_1, split_2... in order."""
+    joined = {}
+    for base, sizes in groups.items():
+        first = 1
+        for number, size in enumerate(sizes, 1):
+            joined[f'{base}.split_{number}'] = ' '.join(
+                translations[f'{base}.split_{part}'] for part in range(first, first + size))
+            first += size
+    return joined
+
+
 def build_files(root, cache, data_pack):
     source = root / 'launcher-addon'
     cache.mkdir(parents=True, exist_ok=True)
@@ -101,6 +144,13 @@ def build_files(root, cache, data_pack):
     names = json.loads((root / 'translation/pt_br/_entity_names.json').read_text(encoding='utf-8'))
     files['pokeverie_ptbr/entity_names.tsv'] = ''.join(
         f'{english}\t{portuguese}\n' for english, portuguese in names.items()).encode('utf-8')
+
+    translations = {}
+    for path in sorted((root / 'translation/pt_br').glob('*.json')):
+        translations.update(json.loads(path.read_text(encoding='utf-8')))
+    files['pokeverie_ptbr/dialogue_splits.tsv'] = ''.join(
+        f'{base}\t{",".join(map(str, sizes))}\n'
+        for base, sizes in sorted(dialogue_split_groups(translations).items())).encode('utf-8')
 
     with ZipFile(data_pack) as archive:
         files.update({f'packs/translation_data/{entry}': archive.read(entry)

@@ -463,6 +463,17 @@ def cmd_build(a):
                 emitted[key] = (ns, item['en'])
                 language_files[f'assets/{target}/lang/pt_br.json'][key] = item['en']
                 kept += 1
+    # falas que o Core corta nas vírgulas do chinês: os pedaços de uma frase vão juntos (o
+    # complemento reduz o número de partes na mesma proporção)
+    if __package__:
+        from .build_launcher_addon import dialogue_split_groups, joined_split_texts
+    else:
+        from build_launcher_addon import dialogue_split_groups, joined_split_texts
+    translated = {key: value for key, (_, value) in emitted.items()}
+    for key, text in joined_split_texts(translated, dialogue_split_groups(translated)).items():
+        for entries in language_files.values():
+            if key in entries:
+                entries[key] = text
     for path, entries in language_files.items():
         files[path] = json.dumps(entries, ensure_ascii=False, indent=1)
     resources = os.path.join(TR, 'resources')
