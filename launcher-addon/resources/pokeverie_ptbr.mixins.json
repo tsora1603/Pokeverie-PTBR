@@ -23,6 +23,7 @@
     "OreButtonTextMixin",
     "OreShopPanelMixin",
     "ShopScreenLayoutMixin",
-    "ShopCategoryRowMixin"
+    "ShopCategoryRowMixin",
+    "ShopOfferRowMixin"
   ]
 }
