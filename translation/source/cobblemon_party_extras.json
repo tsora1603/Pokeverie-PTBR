@@ -569,5 +569,23 @@
   },
   "message.cobblemon_party_extras.preset.load_failed": {
     "en": "Failed to load party preset."
+  },
+  "screen.cobblemon_party_extras.presets.default_name": {
+    "en": "Team %s"
+  },
+  "screen.cobblemon_party_extras.presets.slot": {
+    "en": "Slot %s: %s"
+  },
+  "screen.cobblemon_party_extras.presets.empty": {
+    "en": "Empty preset"
+  },
+  "screen.cobblemon_party_extras.presets.saved_team": {
+    "en": "Saved team"
+  },
+  "screen.cobblemon_party_extras.presets.select_slot": {
+    "en": "Click to select this slot for SAVE/LOAD"
+  },
+  "screen.cobblemon_party_extras.presets.level": {
+    "en": "Lv.%s"
   }
 }

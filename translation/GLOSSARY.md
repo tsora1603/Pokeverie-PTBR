@@ -7,14 +7,14 @@
 - **Fica em inglês** (só isto):
   - nomes de **Pokémon** (espécies);
   - nomes de **golpes** (moves) — a descrição do golpe é traduzida;
-  - nomes de **natures** (a seta de atributos ao lado é traduzida: `Adamant §7(§c↑Atq§9↓At.Esp§7)`);
+  - nomes e abreviações de **stats** nas interfaces Pokémon (HP, Attack, Defense, Special Attack, Special Defense, Speed, Atk, Def, Sp.A, Sp.D e Spd);
   - nomes de **Poké Balls**, incluindo variantes antigas e dos mods (Poké Ball, Great Ball, Ancient Ultra Ball, Prism Ball);
   - nomes próprios de personagens, de equipes (Equipe **Shadow**) e de mods;
   - nomes canônicos de mecânicas sem forma oficial em PT: Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move;
   - **Technical Machine (TM)**, **Technical Record (TR)** e **Hidden Machine (HM)**, com as abreviações em inglês (TM Vazia, Estojo de TR, Egg Hidden Machine).
 - **É traduzido:** todo o resto — tipos, habilidades, itens, blocos, status, atributos, interface, configurações, comandos que o jogador vê, diálogos, missões e guias.
 - **Minecraft:** use os nomes do pt_br oficial do jogo (Superfície, O Nether, O End, Ovo gerador de X, Disco musical, Supersalto, Exaustão…).
-- **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), outros itens (Doce Raro) e atributos (PV, Ataque, Atq. Esp.).
+- **Cobblemon:** use os nomes do pt_br do Cobblemon para tipos (Fogo, Sombrio, Lutador…), outros itens (Doce Raro) e naturezas (Rígida, Alegre, Ingênua). Nas naturezas, mantenha as setas e cores dos stats, como em `Ingênua §7(§c↑Spd§9↓Sp.D§7)§r`.
 - Tipos em frases: "Pokémon do tipo **Fogo**", "Ginásio do tipo **Sombrio**".
 - Gênero: use formas neutras quando o gênero do jogador ou NPC for desconhecido (prefira reescrever a frase).
 - **Preserve exatamente:** `%s`, `%1$s`, `%d`, `§a` (cores), `{{key:...}}`, `{nome}`, `<tags>`, `\n`. O estilo dos placeholders (`%s` ou `%1$s`) deve ser o mesmo do inglês.
@@ -77,7 +77,7 @@
 | Pasture / Virtual Pasture | Pastagem / Pastagem Virtual (feminino) |
 | Kitakami shrine caretaker | zelador (do santuário) |
 | Distortion World | Mundo Distorcido |
-| HP | PV |
+| HP | HP |
 | Waypoint / deathpoint | waypoint / deathpoint |
 | sub-world / world map | submundo / mapa-múndi |
 | claim (Xaero) | território / reivindicar |
@@ -89,11 +89,11 @@
 | bookmark (JEI) / cheat mode | favorito / modo trapaça |
 | Stock Keeper (Create) | Administrador de Estoque |
 | Apricorn (madeira) / Saccharine | Azinheira / Sacarina |
-| Mint | Menta (Menta Adamant, Mentas) |
+| Mint | Menta (Menta Rígida, Mentas) |
 | Revive / Max Revive | Reviver / Reviver Máximo |
 | Technical Machine / Hidden Machine (TM / HM) | mantidos em inglês |
 | stats / stat | atributos / atributo (Atributos base, "os atributos não podem ser reduzidos") |
-| Sp. Atk / Sp. Def | Atq. Esp. / Def. Esp. (sem ponto duplo no fim da frase) |
+| Special Attack / Special Defense | Special Attack / Special Defense, ou Sp.A / Sp.D em espaços reduzidos |
 | Z-Move / Z-Crystal / Z-Ring / Z-Power Ring | Z-Move / Cristal Z / Pulseira Z / Super Pulseira Z |
 | Raid / Raid Den / Raid Shard | Raid / Toca de Raid / Fragmento de Raid |
 | Tera Type / Tera Shard / Stellar | Tipo Tera / Fragmento Tera / Estelar |
