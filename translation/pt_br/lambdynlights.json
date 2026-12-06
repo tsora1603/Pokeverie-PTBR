@@ -24,5 +24,6 @@
   "lambdynlights.option.light_sources.glowing_effect.tooltip": "Ativa a iluminação dinâmica de entidades com o efeito Brilho.",
   "lambdynlights.option.light_sources.sonic_boom": "Estrondo sônico do Warden",
   "lambdynlights.option.light_sources.sonic_boom.tooltip": "Ativa a iluminação dinâmica das partículas do ataque de estrondo sônico do Warden.",
+  "lambdynlights.tooltip.self_light_source": "Permite iluminação dinâmica em primeira pessoa. É recomendável desativar isso se você estiver usando shaders com iluminação dinâmica própria.",
   "modmenu.bluesky": "Bluesky"
 }

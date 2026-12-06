@@ -314,6 +314,7 @@ STYLE_RULES = [
     (r'Mega[ -]Evol', None, 'use Megaevolução / megaevoluir'),
     (r'Z-Crystal', None, 'use Cristal Z'),
     (r'Golpes? Z\b', None, 'use Z-Move'),
+    (r'(?i)sombreador', None, 'use shaders'),
     (r'(?<![<\w])stats?\b', None, 'use atributos (stats)'),
     (r'\bLv\.', None, 'use Nv.'),
     (r'Invas(?:ão|ões)', r'(?i)invasi|invade', 'use Raid'),

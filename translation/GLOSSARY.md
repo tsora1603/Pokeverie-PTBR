@@ -99,6 +99,7 @@
 | End City / Ancient City | Cidade do End / Cidade ancestral |
 | Boat with Chest | Bote com baú |
 | Moon phases | Lua cheia, Gibosa minguante, Quarto minguante, Lua minguante, Lua nova, Lua crescente, Quarto crescente, Gibosa crescente |
+| Shader / Shader Pack | shader / pacote de shaders |
 | Delete / Reset | Excluir / Redefinir (não "Deletar", "Repor") |
 | Berry | Fruta (Fruta Oran, Frutas Vermelhas…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
 | Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
@@ -114,4 +115,4 @@ Definidas em `translation/pt_br/_rct_classes.json`. Classes exclusivamente femin
 
 ## Checagem automática
 
-`python3 tools/ptbr.py validate --strict` aplica as regras de `STYLE_RULES` em `tools/ptbr.py` às nossas traduções: ponto duplo, espaço duplo, palavra repetida, tipos em inglês e termos recusados por este glossário (Comerciante, Hortelã, Baga, Reanimar, Máquina Técnica/Oculta, MT/DT, Mega Evolução, Z-Crystal, Golpe Z, stats, Lv., Invasão, Elite Quatro e formas de Portugal). Ao mudar um termo aqui, atualize também essas regras.
+`python3 tools/ptbr.py validate --strict` aplica as regras de `STYLE_RULES` em `tools/ptbr.py` às nossas traduções: ponto duplo, espaço duplo, palavra repetida, tipos em inglês e termos recusados por este glossário (Comerciante, Hortelã, Baga, Reanimar, Máquina Técnica/Oculta, MT/DT, Mega Evolução, Z-Crystal, Golpe Z, stats, Lv., Invasão, Elite Quatro, sombreador e formas de Portugal). Ao mudar um termo aqui, atualize também essas regras.
