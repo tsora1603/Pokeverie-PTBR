@@ -3,5 +3,9 @@
   "pokeverie_ptbr.party_extras.contact": "Contato:",
   "pokeverie_ptbr.party_extras.happiness": "Felicidade:",
   "pokeverie_ptbr.party_extras.egg_group": "Grupo Ovo:",
-  "pokeverie_ptbr.party_extras.future_level": "Nv. %s"
+  "pokeverie_ptbr.party_extras.future_level": "Nv. %s",
+  "pokeverie_ptbr.party_extras.level_up_moves": "Golpes por nível",
+  "pokeverie_ptbr.party_extras.egg_moves": "Golpes de ovo",
+  "pokeverie_ptbr.party_extras.tm_moves": "Golpes de TM",
+  "pokeverie_ptbr.party_extras.tutor_moves": "Golpes de tutor"
 }

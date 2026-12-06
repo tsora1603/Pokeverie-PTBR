@@ -18,6 +18,7 @@
     "GuideListIconMixin",
     "PartyExtrasMoveTileMixin",
     "MoveSwapListMixin",
-    "MoveSwapSlotMixin"
+    "MoveSwapSlotMixin",
+    "PartyExtrasSeparatorMixin"
   ]
 }

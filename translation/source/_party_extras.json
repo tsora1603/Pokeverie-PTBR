@@ -13,5 +13,17 @@
   },
   "pokeverie_ptbr.party_extras.future_level": {
     "en": "Lv. %s"
+  },
+  "pokeverie_ptbr.party_extras.level_up_moves": {
+    "en": "Level-Up Moves"
+  },
+  "pokeverie_ptbr.party_extras.egg_moves": {
+    "en": "Egg Moves"
+  },
+  "pokeverie_ptbr.party_extras.tm_moves": {
+    "en": "TM Moves"
+  },
+  "pokeverie_ptbr.party_extras.tutor_moves": {
+    "en": "Tutor Moves"
   }
 }
