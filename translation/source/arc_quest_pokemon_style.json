@@ -1,26 +1,34 @@
 {
   "gui.arc_quest_pokemon_style.hud_style.pokemon_day": {
-    "en": "Pokémon Day"
+    "en": "Pokémon Day",
+    "mod": "Pokémon · Claro"
   },
   "gui.arc_quest_pokemon_style.hud_style.pokemon_night": {
-    "en": "Pokémon Night"
+    "en": "Pokémon Night",
+    "mod": "Pokémon · Escuro"
   },
   "arc_quest_pokemon_style.configuration.title": {
-    "en": "Arc Quest: Pokémon Style Config"
+    "en": "Arc Quest: Pokémon Style Config",
+    "mod": "Arc Quest: Configuração de estilo Pokémon"
   },
   "arc_quest_pokemon_style.configuration.section.arc.quest.pokemon.style.client.toml": {
-    "en": "Client Settings"
+    "en": "Client Settings",
+    "mod": "Configurações do cliente"
   },
   "arc_quest_pokemon_style.configuration.section.arc.quest.pokemon.style.client.toml.title": {
-    "en": "Pokémon Style Settings"
+    "en": "Pokémon Style Settings",
+    "mod": "Configurações de estilo Pokémon"
   },
   "arc_quest_pokemon_style.configuration.style_visibility": {
-    "en": "Style Visibility"
+    "en": "Style Visibility",
+    "mod": "Visibilidade de estilo"
   },
   "arc_quest_pokemon_style.configuration.hide_other_styles": {
-    "en": "Hide Other HUD Styles"
+    "en": "Hide Other HUD Styles",
+    "mod": "Ocultar outros estilos HUD"
   },
   "arc_quest_pokemon_style.configuration.hide_other_styles.tooltip": {
-    "en": "When enabled, Arc Quest settings only show Pokémon Day and Pokémon Night."
+    "en": "When enabled, Arc Quest settings only show Pokémon Day and Pokémon Night.",
+    "mod": "Ao ativar esta opção, apenas os estilos Claro e Escuro deste complemento ficam disponíveis no Arc Quest."
   }
 }

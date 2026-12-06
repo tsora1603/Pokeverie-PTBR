@@ -149,7 +149,7 @@
 #Enable/disable holiday events.
 [holiday-events]
 	#Setting to true will disable all holiday events. What's wrong with you!
-	disableAllHolidayEvents = false
+	disableAllHolidayEvents = true
 
 #Change (memory use/IO access) ratio by category setting in this category.
 [cache]

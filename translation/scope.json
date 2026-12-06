@@ -165,9 +165,6 @@
         "\\.configuration\\."
       ]
     },
-    "raidcinematic": {
-      "priority": 2
-    },
     "cobblemontrialsedition": {
       "priority": 2
     },
@@ -226,9 +223,6 @@
       "priority": 2
     },
     "lost_lore": {
-      "priority": 2
-    },
-    "simpletms": {
       "priority": 2
     },
     "more_cobblemon_tweaks": {

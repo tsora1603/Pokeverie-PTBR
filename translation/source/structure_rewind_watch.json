@@ -24,16 +24,16 @@
     "en": "This structure exceeds the configured size limit."
   },
   "effect.structure_rewind_watch.title": {
-    "en": "T I M E   R E W I N D S"
+    "en": "Time Rewinds"
   },
   "effect.structure_rewind_watch.restoring": {
-    "en": "Restoring the structure…"
+    "en": "Reshaping the Past"
   },
   "effect.structure_rewind_watch.complete": {
-    "en": "AS IT ONCE WAS"
+    "en": "As It Once Was"
   },
   "effect.structure_rewind_watch.failed": {
-    "en": "The passage of time resumes"
+    "en": "Time Flows Again"
   },
   "block.structure_rewind_watch.rewind_inhibitor": {
     "en": "Rewind Inhibitor"
@@ -55,5 +55,47 @@
   },
   "message.structure_rewind_watch.inhibitor_owner_only": {
     "en": "Only the placer or a server operator can break this inhibitor."
+  },
+  "effect.structure_rewind_watch.age": {
+    "en": "Age of the Structure"
+  },
+  "effect.structure_rewind_watch.world_age": {
+    "en": "Age of the World"
+  },
+  "effect.structure_rewind_watch.days": {
+    "en": "%s days"
+  },
+  "effect.structure_rewind_watch.origin": {
+    "en": "At the Beginning"
+  },
+  "effect.structure_rewind_watch.speed": {
+    "en": "◀◀  ×%s"
+  },
+  "subtitles.structure_rewind_watch.wind": {
+    "en": "Watch crown clicks and hums"
+  },
+  "subtitles.structure_rewind_watch.reverse": {
+    "en": "Ticks reverse"
+  },
+  "subtitles.structure_rewind_watch.intake": {
+    "en": "Iris sweeps shut"
+  },
+  "subtitles.structure_rewind_watch.tick": {
+    "en": "Clockwork ticks"
+  },
+  "subtitles.structure_rewind_watch.lock": {
+    "en": "Hands lock into place"
+  },
+  "subtitles.structure_rewind_watch.jam": {
+    "en": "Gears jam and glass cracks"
+  },
+  "subtitles.structure_rewind_watch.chime": {
+    "en": "Bells chime"
+  },
+  "subtitles.structure_rewind_watch.release": {
+    "en": "Low note fades"
+  },
+  "effect.structure_rewind_watch.first_day": {
+    "en": "Less than a day"
   }
 }
