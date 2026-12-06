@@ -1,8 +1,8 @@
 {
-  "accessories.slot.exp_all": "Exp. Compartilhada",
+  "accessories.slot.exp_all": "Exp. All",
   "item.cobblemonexpall.exp_all": "Exp. All",
-  "item.cobblemonexpall.exp_all.desc": "Quando equipedo pelo treinador, compartilha a experiência de batalha e os valores de esforço com membros do partido elegíveis.",
-  "curios.identifier.exp_all": "Exp. Compartilhada",
+  "item.cobblemonexpall.exp_all.desc": "Quando equipado pelo treinador, compartilha a experiência e os EVs das batalhas com os membros elegíveis da equipe.",
+  "curios.identifier.exp_all": "Exp. All",
   "itemGroup.cobblemonexpall": "Cobblemon Exp All",
   "key.categories.cobblemonexpall": "Cobblemon Exp All",
   "key.cobblemonexpall.toggle_exp_share": "Alternar compartilhamento de EXP",

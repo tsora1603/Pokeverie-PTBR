@@ -77,7 +77,7 @@
   "tooltip.cobblemon_party_extras.species.generation_lets_go": "Geração %s (Let's Go)",
   "screen.cobblemon_party_extras.config.title": "Party Extras",
   "screen.cobblemon_party_extras.config.show_base_stats": "Mostrar sobreposição de status base",
-  "screen.cobblemon_party_extras.config.show_base_stats.tooltip": "Mostra os status base (PV, Ataque, Defesa etc.) no retrato da tela de resumo.",
+  "screen.cobblemon_party_extras.config.show_base_stats.tooltip": "Mostra os status base (HP, Attack, Defense etc.) no retrato da tela de resumo.",
   "screen.cobblemon_party_extras.config.show_ivs": "Mostrar sobreposição de IVs",
   "screen.cobblemon_party_extras.config.show_ivs.tooltip": "Mostra os valores individuais (IVs) no retrato da tela de resumo.",
   "screen.cobblemon_party_extras.config.show_weakness_icons": "Mostrar ícones de fraqueza",
