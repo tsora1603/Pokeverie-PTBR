@@ -1,0 +1,1965 @@
+{
+  "distanthorizons.title": {
+    "en": "Distant Horizons"
+  },
+  "distanthorizons.general.true": {
+    "en": "True",
+    "mod": "Verdadeiro"
+  },
+  "distanthorizons.general.false": {
+    "en": "False",
+    "mod": "Falso"
+  },
+  "distanthorizons.general.yes": {
+    "en": "Yes",
+    "mod": "Sim"
+  },
+  "distanthorizons.general.no": {
+    "en": "No",
+    "mod": "Não"
+  },
+  "distanthorizons.general.back": {
+    "en": "Back",
+    "mod": "Voltar"
+  },
+  "distanthorizons.general.next": {
+    "en": "Next",
+    "mod": "Próximo"
+  },
+  "distanthorizons.general.done": {
+    "en": "Done",
+    "mod": "Concluído"
+  },
+  "distanthorizons.general.cancel": {
+    "en": "Cancel",
+    "mod": "Cancelar"
+  },
+  "distanthorizons.general.reset": {
+    "en": "Reset",
+    "mod": "Redefinir"
+  },
+  "distanthorizons.general.apiOverride": {
+    "en": "API LOCK",
+    "mod": "BLOQUEIO DA API"
+  },
+  "distanthorizons.general.disabledByApi.@tooltip": {
+    "en": "This option is controlled by another mod via DH's API \nso it cannot be changed via the UI or config file. \nCurrently controlled by:\n",
+    "mod": "Esta opção é controlada por outro mod via API do DH\nentão não pode ser alterada via interface ou arquivo de configurações.\nAtualmente controlado por:\n"
+  },
+  "distanthorizons.general.unsupportedMcVersion": {
+    "en": "VER LOCK",
+    "mod": "Versão do Minecraft incompatível"
+  },
+  "distanthorizons.general.unsupportedMcVersion.@tooltip": {
+    "en": "DH doesn't support changing this option on this version of Minecraft. \nAny config file or API set values will be ignored.",
+    "mod": "DH não suporta alterar esta opção nesta versão do Minecraft. \nValores definidos por API ou arquivos de configuração serão ignorados."
+  },
+  "distanthorizons.updater.title": {
+    "en": "Distant Horizons auto updater",
+    "mod": "Atualizador automático do Distant Horizons"
+  },
+  "distanthorizons.updater.updateAvailable": {
+    "en": "§lNew update available!",
+    "mod": "§lNova atualização disponível!"
+  },
+  "distanthorizons.updater.updateConfirmation": {
+    "en": "§fDo you want to update from %s§f to %s§f?",
+    "mod": "§fVocê quer atualizar de %s§f para %s§f?"
+  },
+  "distanthorizons.updater.later": {
+    "en": "Not now",
+    "mod": "Agora não"
+  },
+  "distanthorizons.updater.never": {
+    "en": "Don't show again",
+    "mod": "Não mostrar novamente"
+  },
+  "distanthorizons.updater.update": {
+    "en": "Update",
+    "mod": "Atualizar"
+  },
+  "distanthorizons.updater.update.@tooltip": {
+    "en": "Updates the mod this one time\n(Updates when game is closed)",
+    "mod": "Atualiza o mod apenas desta vez\n(Atualiza assim que o jogo é fechado)"
+  },
+  "distanthorizons.updater.silent": {
+    "en": "Always silent update",
+    "mod": "Atualizar em segundo plano"
+  },
+  "distanthorizons.updater.silent.@tooltip": {
+    "en": "Every time an update is available, it would update\n(§6WARNING§r: This wont prompt you when updating)",
+    "mod": "Atualizar sempre que uma versão nova estiver disponível\n(§6AVISO§r: Você NÃO será notificado quando isso acontecer)"
+  },
+  "distanthorizons.updater.waitingForClose": {
+    "en": "Distant Horizons will finish updating once the game restarts",
+    "mod": "Distant Horizons terminará a atualização assim que o jogo for reiniciado"
+  },
+  "distanthorizons.config.title": {
+    "en": "Distant Horizons config",
+    "mod": "Configurações do Distant Horizons"
+  },
+  "distanthorizons.config.client": {
+    "en": "Client",
+    "mod": "Cliente"
+  },
+  "distanthorizons.config.client.quickEnableRendering": {
+    "en": "Enable Rendering",
+    "mod": "Habilitar Renderização"
+  },
+  "distanthorizons.config.client.quickEnableRendering.@tooltip": {
+    "en": "If true, Distant Horizons will render LODs beyond the vanilla render distance.",
+    "mod": "Se marcada, Distant Horizons renderizará LODs além da distância de renderização do jogo base."
+  },
+  "distanthorizons.config.client.quickShowWorldGenProgress": {
+    "en": "Show LOD Gen/Import Progress",
+    "mod": "Mostrar progresso da Geração/Importação dos LODs"
+  },
+  "distanthorizons.config.client.quickShowWorldGenProgress.@tooltip": {
+    "en": "If true then the world gen/importing progress will be displayed on the screen when running.",
+    "mod": "Se marcada, o progresso da geração/importação do mundo será exibido na tela durante a execução."
+  },
+  "distanthorizons.config.client.qualityPresetSetting": {
+    "en": "Quality Preset",
+    "mod": "Predefinição de Qualidade"
+  },
+  "distanthorizons.config.client.qualityPresetSetting.@tooltip": {
+    "en": "Modifies a number of graphical settings to quickly change Distant Horizons' rendering quality. \n\nLower this setting if your GPU is at max usage or you are having framerate issues.",
+    "mod": "Modifica várias configurações gráficas para alterar rapidamente a qualidade de renderização do Distant Horizons. \n\nReduza esta configuração se o uso da sua GPU estiver no máximo ou se você estiver tendo problemas com a taxa de quadros."
+  },
+  "distanthorizons.config.client.threadPresetSetting": {
+    "en": "CPU Load",
+    "mod": "Carga da CPU"
+  },
+  "distanthorizons.config.client.threadPresetSetting.@tooltip": {
+    "en": "Modifies how many threads Distant Horizons' will use. \n\nIncreasing this setting will increase the Distant Generator's speed and LOD loading speed, \nbut will also increase CPU/memory usage and may introduce stuttering. \n\nNote: This is a CPU relative setting. \nIt should put an equal amount of strain on a 2 core CPU as a 64 core CPU.",
+    "mod": "Modifica o número de threads que o Distant Horizons utilizará.\n\nAumentar este valor melhorará a velocidade da geração de chunks distantes e a velocidade de carregamento dos LODs,\nmas também aumentará o uso da CPU/memória e poderá causar congelamentos.\n\nNota: Esta é uma configuração relativa à CPU.\nEla deve aplicar um nível de estresse igual em CPU de 2 núcleos ou uma CPU de 64 núcleos."
+  },
+  "distanthorizons.config.client.optionsButton": {
+    "en": "Show The Options Button",
+    "mod": "Mostrar o botão de Opções"
+  },
+  "distanthorizons.config.client.optionsButton.@tooltip": {
+    "en": "Show the config button to the left of the fov button",
+    "mod": "Mostrar o botão de configuração à esquerda do botão do Campo de Visão"
+  },
+  "distanthorizons.config.client.advanced": {
+    "en": "Advanced options",
+    "mod": "Opções avançadas"
+  },
+  "distanthorizons.config.client.advanced.graphics": {
+    "en": "Graphics",
+    "mod": "Gráficos"
+  },
+  "distanthorizons.config.client.advanced.worldGenerator": {
+    "en": "World Generator",
+    "mod": "Gerador de Mundo"
+  },
+  "distanthorizons.config.client.advanced.server": {
+    "en": "Server",
+    "mod": "Servidor"
+  },
+  "distanthorizons.config.client.advanced.lodBuilding": {
+    "en": "LOD Building",
+    "mod": "Construção de LODs"
+  },
+  "distanthorizons.config.client.advanced.multiThreading": {
+    "en": "Multi-Threading"
+  },
+  "distanthorizons.config.client.advanced.logging": {
+    "en": "Logging",
+    "mod": "Registros"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality": {
+    "en": "Quality",
+    "mod": "Qualidade"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.lodChunkRenderDistanceRadius": {
+    "en": "LOD Chunk Render Distance Radius",
+    "mod": "Raio da distância de renderização dos chunks de LODs"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.lodChunkRenderDistanceRadius.@tooltip": {
+    "en": "Distant Horizons' render distance, measured in chunks. \n\nNote: this is a best effort number. \nThe actual render distance may be above or below this number \ndepending on your other graphic settings.",
+    "mod": "Distância de renderização do Distant Horizons, medida em chunks. \n\nNota: esta é uma estimativa. \nA distância de renderização real pode ser maior ou menor \ndependendo das suas outras configurações gráficas."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.horizontalQuality": {
+    "en": "LOD Dropoff Distance",
+    "mod": "Distância de Atenuação dos LODs"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.horizontalQuality.@tooltip": {
+    "en": "This indicates how far apart drops in LOD quality are.\n\nHigher settings will increase the distance between drops\nbut will increase memory and GPU usage.",
+    "mod": "Indica o quão distantes as quedas de qualidade de LODs estão.\n\nConfigurações mais altas aumentam a distância entre as atenuações, \nmas aumentará o uso de memória e de GPU."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.maxHorizontalResolution": {
+    "en": "Max Horizontal Resolution",
+    "mod": "Resolução Horizontal Máxima"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.maxHorizontalResolution.@tooltip": {
+    "en": "The maximum detail LODs can render at.\n\n§6Fastest:§r Chunk\n§6Fanciest:§r Block",
+    "mod": "O nível de detalhes máximo que LODs podem renderizar.\n\n§6Performance:§r Chunk\n§6Qualidade:§r Bloco"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.verticalQuality": {
+    "en": "Vertical Quality",
+    "mod": "Qualidade Vertical"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.verticalQuality.@tooltip": {
+    "en": "How well LODs represent overhangs, caves, cliffsides, etc.\n\nHigher options will increase memory and GPU usage.",
+    "mod": "Quão bem os LODs representam saliências, cavernas, penhascos, etc.\n\nOpções de maior qualidade aumentarão o uso de memória e GPU."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.useCameraPositionForQualityDropOff": {
+    "en": "Use Camera Pos for Quality Drop-Off",
+    "mod": "Usar a posição da câmera para determinar a qualidade dos chunks distantes"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.useCameraPositionForQualityDropOff.@tooltip": {
+    "en": "If true DH will try to use the camera position when \ndetermining LOD quality drop-off. \nIf false DH will use the player's position. \n\nEnabling helps free-cam mods render correctly. \nDisabling helps multi-camera mods render correctly (ie Immersive Portals or camera mods).",
+    "mod": "Se Verdadeiro, o DH tentará usar a posição da câmera como referência quando for determinar a qualidade de um LOD. \nSe Falso, DH usará a posição do jogador. \n\nAtivar ajuda mods de câmera livre a renderizar os LODs corretamente. \nDesativar ajuda ao mods com múltiplas perspectivas de câmera (ex.: Immersive Portals ou mods de câmera)."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.increaseQualityWhenZoomedIn": {
+    "en": "Increase Quality When Zoomed In",
+    "mod": "Aumentar qualidade ao ampliar o zoom"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.increaseQualityWhenZoomedIn.@tooltip": {
+    "en": "If true LOD quality will increase when the camera is zoomed in, \nIE when using a spyglass or zoom mod. \n\nOnly LODs visible through the camera view are affected. \n\nWhen zoomed in LODs will load to the same detail level \nthey would have if you were close to them.",
+    "mod": "Se Verdadeiro, a qualidade do LOD vai aumentar quando o zoom da câmera estiver ampliado, \npor exemplo, ao usar uma luneta ou mod de zoom.\n\nApenas os LODs visíveis através da visão com zoom são afetados.\n\nCom o zoom aproximado, os LODs vão carregar no mesmo nível de detalhe\nque teriam se você estivesse perto deles."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.maxZoomQualityIncrease": {
+    "en": "Max Zoom Quality Increase",
+    "mod": "Aumento da Qualidade Máxima do Zoom"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.maxZoomQualityIncrease.@tooltip": {
+    "en": "How many detail levels zooming in can increase LOD quality by. \nHigher numbers allow stronger zooms to render crisper terrain, \nbut will increase memory and GPU usage while zoomed in. \n\nA vanilla spyglass needs 4 detail levels to reach its full quality.",
+    "mod": "Quantos níveis de detalhe dos LODs aumentar o zoom pode melhorar. \nNúmeros maiores permitem que zooms maiores renderizem terrenos mais detalhados, \nmas aumentarão o uso de memória e GPU durante o zoom. \n\nUma luneta precisa de 4 níveis de detalhes para alcançar sua qualidade máxima."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.horizontalScale": {
+    "en": "Horizontal Scale",
+    "mod": "Escala Horizontal"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.horizontalScale.@tooltip": {
+    "en": "How quickly LODs drop off in quality.\n\nLarger numbers will improve how distant terrain looks\nbut will increase memory and GPU usage.",
+    "mod": "Quão rapidamente os LODs perdem qualidade.\n\nNúmeros maiores melhoram a aparência de terrenos distantes\nmas aumentam o uso da memória e da GPU."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.transparency": {
+    "en": "Transparency",
+    "mod": "Transparência"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.lodShading": {
+    "en": "LOD Shading",
+    "mod": "Sombreamento dos LODs"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.lodShading.@tooltip": {
+    "en": "Defines how LODs should be shaded. \nCan be used to improve shader compatibility.",
+    "mod": "Define como os LODs devem ser sombreados. \nPode ser usado para melhorar a compatibilidade de Shaders."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.grassSideRendering": {
+    "en": "Grass Side Rendering",
+    "mod": "Renderização Lateral da Grama"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.grassSideRendering.@tooltip": {
+    "en": "How should the sides and bottom of grass block LODs render?",
+    "mod": "Como devem ser renderizados os lados e a parte inferior dos LODs dos blocos de grama?"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.ditherDhFade": {
+    "en": "Fade Nearby DH LODs",
+    "mod": "Desvanecer DH LODs próximos"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.ditherDhFade.@tooltip": {
+    "en": "If true LODs will fade away as you get closer to them. \nIf false LODs will cut off abruptly at a set distance from the camera. \nThis setting is affected by the vanilla overdraw prevention config.",
+    "mod": "Se verdadeiro, os LODs desaparecerão à medida que você se aproximar deles. \nSe falso, os LODs serão interrompidos abruptamente a uma distância definida da câmera. \nEsta configuração é afetada pela configuração de prevenção de renderização redundante do Minecraft Vanilla."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.vanillaFadeMode": {
+    "en": "Vanilla Fade Mode",
+    "mod": "Modo de Desvanecimento do Vanilla"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.vanillaFadeMode.@tooltip": {
+    "en": "How should vanilla Minecraft fade into Distant Horizons LODs? \n\nNONE: Fastest, there will be a pronounced border between DH and MC rendering. \nSINGLE_PASS: Fades after MC's transparent pass, opaque blocks underwater won't be faded. \nDOUBLE_PASS: Slowest, fades after both MC's opaque and transparent passes, provides the smoothest transition.",
+    "mod": "Como o Minecraft Vanilla deve se integrar aos LODs do Distant Horizons? \n\nNONE: Mais rápida, haverá uma diferença acentuada entre a renderização DH e MC. \nSINGLE_PASS: Desaparece após a passagem transparente do MC, blocos opacos debaixo d'água não desaparecem. \nDOUBLE_PASS: Mais lento, desaparece após as passagens opacas e transparentes de ambos do MC, proporcionando a transição mais suave."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.dhFadeFarClipPlane": {
+    "en": "Fade Before Far Clip Plane",
+    "mod": "Desvaneça Antes do Plano Distante"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.dhFadeFarClipPlane.@tooltip": {
+    "en": "Should DH fade out before reaching the far clip plane? \nThis is helpful to prevent DH clouds from cutting off in the distance.",
+    "mod": "DH deve esmaecer antes de alcançar o plano de recorte distante? \nIsso é útil para evitar que nuvens do DH sejam cortadas ao longe."
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.brightnessMultiplier": {
+    "en": "Brightness Multiplier",
+    "mod": "Multiplicador de Brilho"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.brightnessMultiplier.@tooltip": {
+    "en": "How bright LOD colors are.\n\n0 = black \n1 = normal \n2 = near white",
+    "mod": "Quão claras são as cores do LOD.\n\n0 = preto \n1 = normal \n2 = quase branco"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.saturationMultiplier": {
+    "en": "Saturation Multiplier",
+    "mod": "Multiplicador de Saturação"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.saturationMultiplier.@tooltip": {
+    "en": "How saturated LOD colors are.\n\n0 = black and white \n1 = normal \n2 = vibrant",
+    "mod": "Quão saturadas são as cores do LOD.\n\n0 = preto e branco \n1 = normal \n2 = vibrante"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.lodBiomeBlending": {
+    "en": "Biome Blending",
+    "mod": "Mistura de Biomas"
+  },
+  "distanthorizons.config.client.advanced.graphics.quality.lodBiomeBlending.@tooltip": {
+    "en": "This is the same as vanilla Biome Blending settings for LOD area. \n\nNote: anything above '0' will slow down LOD loading time.\n\n'0' equals to Vanilla Biome Blending of '1x1', \n'1' equals to Vanilla Biome Blending of '3x3', \n'2' equals to Vanilla Biome Blending of '5x5'... \n",
+    "mod": "É o mesmo que as configurações padrão de Mistura de Biomas para a área de LOD. \n\nObserve que qualquer valor diferente de “0” afetará significativamente o tempo de construção do LOD.\n\n'0' igual à Mistura Vanilla de Biomas de '1x1', \n'1' igual à Mistura Vanilla de Biomas de '3x3', \n'2' igual à Mistura Vanilla de Biomas de '5x5'... "
+  },
+  "distanthorizons.config.client.advanced.graphics.enableSsao": {
+    "en": "Enable Ambient Occlusion",
+    "mod": "Habilita Oclusão Ambiental"
+  },
+  "distanthorizons.config.client.advanced.graphics.enableSsao.@tooltip": {
+    "en": "Ambient Occlusion adds depth to the lighting of blocks.",
+    "mod": "Oclusão Ambiental adiciona profundidade à iluminação de blocos."
+  },
+  "distanthorizons.config.client.advanced.graphics.enableAntiAliasing": {
+    "en": "Enable Anti-Aliasing",
+    "mod": "Ativar anti-serrilhado"
+  },
+  "distanthorizons.config.client.advanced.graphics.enableAntiAliasing.@tooltip": {
+    "en": "Enabling Anti-Aliasing smooths edges and reduces flickering when moving.",
+    "mod": "Ativar anti-serrilhado suaviza curvas e reduz oscilação durante movimento."
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering": {
+    "en": "Generic Object Rendering",
+    "mod": "Renderização Genérica de Objetos"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableGenericRendering": {
+    "en": "Enable Generic Rendering",
+    "mod": "Habilitar Renderização Genérica"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableGenericRendering.@tooltip": {
+    "en": "If true non terrain objects will be rendered by DH. \ni.e. beacon beams and clouds.",
+    "mod": "Se verdadeiro, objetos que não pertencem ao terreno serão renderizados no terreno do DH. \nIsso inclui feixes de sinalizador e nuvens."
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableBeaconRendering": {
+    "en": "Enable Beacon Rendering",
+    "mod": "Ativar Renderização de Sinalizador"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.beaconRenderHeight": {
+    "en": "Beacon render height",
+    "mod": "Altura de Renderização do Sinalizador"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.beaconRenderHeight.@tooltip": {
+    "en": "Sets the maximum height beacons will render up to. Requires a world re-load to take affect.",
+    "mod": "Define a altura máxima em que os sinalizadores serão renderizados. \nIsso afetará apenas os novos sinalizadores que entrarem na distância de renderização do LOD. \nSinalizadores atualmente visíveis nos blocos LOD não serão afetados."
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.expandDistantBeacons": {
+    "en": "Expand Distant Beacons",
+    "mod": "Expandir distância de beacons"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.expandDistantBeacons.@tooltip": {
+    "en": "If true LOD beacon beams will be rendered wider at extreme distances, \nmaking them easier to see. \nIf false all LOD beacon beams will only ever be 1 block wide.",
+    "mod": "Se for verdadeiro os feixes dos sinalizadores de LOD serão renderizados com largura maior em distâncias extremas,\ntornando-os mais fáceis de ver.\nSe for falso todos os feixes dos sinalizadores de LOD terão sempre apenas 1 bloco de largura."
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableBeaconRendering.@tooltip": {
+    "en": "If true LOD beacon beams will be rendered.",
+    "mod": "Se verdadeiro, os feixes do sinalizador do LOD serão renderizados."
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableCloudRendering": {
+    "en": "Enable Cloud Rendering",
+    "mod": "Ativar Renderização de Nuvens"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableCloudRendering.@tooltip": {
+    "en": "If true LOD clouds will be rendered.",
+    "mod": "Se verdadeiro, as nuvens do LOD serão renderizadas."
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.dimensionEnabledCloudRenderingCsv": {
+    "en": "Cloud Enabled Dimension CSV List",
+    "mod": "Lista CSV de Dimensão de Nuvem Ativada"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.dimensionEnabledCloudRenderingCsv.@tooltip": {
+    "en": "A comma separated separated list of dimension resource locations where DH clouds will render. \n\nExample: \"minecraft:overworld,minecraft:the_end\" \n\nChanges require a world re-load.",
+    "mod": "Uma lista separada por vírgulas de locais de recursos de dimensões onde as nuvens DH serão renderizadas. \n\nExemplo: \"minecraft:overworld,minecraft:the_end\" \n\nAs alterações requerem uma recarregamento no mundo."
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableMultiLayerClouds": {
+    "en": "Enable Multi-layer clouds",
+    "mod": "Ativar Nuvens de multi-camadas"
+  },
+  "distanthorizons.config.client.advanced.graphics.genericRendering.enableMultiLayerClouds.@tooltip": {
+    "en": "False = DH will render a single layer of clouds, like vanilla Minecraft. \nTrue = DH will render 3 layers of clouds at different heights.",
+    "mod": "Falso = DH irá renderizar uma única camada de nuvens, como o Minecraft vanilla. \nVerdadeiro = DH irá renderizar 3 camadas de nuvens em alturas diferentes."
+  },
+  "distanthorizons.config.client.advanced.graphics.fog": {
+    "en": "Fog",
+    "mod": "Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.enableDhFog": {
+    "en": "Enable Distant Horizons Fog",
+    "mod": "Ativar Névoa do Distant Horizons"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.enableDhFog.@tooltip": {
+    "en": "Determines if fog is drawn on DH LODs.",
+    "mod": "Determina se a neblina é desenhada nos LODs do DH."
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.colorMode": {
+    "en": "Fog Color Mode",
+    "mod": "Modo de Cor da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.colorMode.@tooltip": {
+    "en": "The color of the fog on LODs.",
+    "mod": "A cor da neblina nos LODs."
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.enableVanillaFog": {
+    "en": "Enable Vanilla Fog",
+    "mod": "Ativar Neblina Vanilla"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.enableVanillaFog.@tooltip": {
+    "en": "§6True:§r Minecraft renders fog like normal.\n§6False:§r disables Minecraft's fog on vanilla chunks.\n\nMay cause issues with other mods that edit fog.",
+    "mod": "§6Verdadeiro:§r O Minecraft renderiza a neblina normalmente.\n§6Falso:§r Desativa a neblina do Minecraft em chunks vanilla.\n\nPode causar problemas com outros mods que editam a neblina."
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.advancedFog": {
+    "en": "Advanced Fog Options",
+    "mod": "Opções Avançadas de Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogStart": {
+    "en": "Fog Start",
+    "mod": "Início da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogStart.@tooltip": {
+    "en": "Where should the fog start? \n\n  '0.0': Fog start at player's position.\n  '1.0': The fog-start's circle fit just in the lod render distance square.\n'1.414': The lod render distance square fit just in the fog-start's circle.\n",
+    "mod": "Onde deve começar a neblina? \n\n  '0.0': A neblina começa na posição do jogador.\n  '1.0': O círculo onde a neblina começa exatamente no quadrado correspondente à distância de renderização dos LODs.\n'1.414': O quadrado correspondente à distância de renderização dos LODs e encaixa exatamente dentro do círculo onde a neblina começa."
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogEnd": {
+    "en": "Fog End",
+    "mod": "Fim da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogEnd.@tooltip": {
+    "en": "Where should the fog end? \n\n  '0.0': Fog end at player's position.\n  '1.0': The fog-end's circle fit just in the lod render distance square.\n'1.414': The lod render distance square fit just in the fog-end's circle.\n",
+    "mod": "Onde deve terminar a neblina? \n\n  '0.0': A neblina termina exatamente na posição do jogador.\n  '1.0': O círculo que  marca o fim da neblina se encaixa exatamente no quadrado correspondente a distância de renderização dos LODs.\n'1.414': O quadrado correspondente à distância de renderização dos LODs se encaixa exatamente dentro do círculo que marca o fim da neblina. "
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogMin": {
+    "en": "Fog Min",
+    "mod": "Mínimo de Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogMin.@tooltip": {
+    "en": "What is the minimum fog thickness? \n\n  '0.0': No fog at all.\n  '1.0': Fully fog color.\n",
+    "mod": "Qual é a densidade mínima da neblina? \n\n  '0.0': Sem neblina alguma.\n  '1.0': Completamente encoberto pela neblina.\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogMax": {
+    "en": "Fog Max",
+    "mod": "Máximo de Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogMax.@tooltip": {
+    "en": "What is the maximum fog thickness? \n\n  '0.0': No fog at all.\n  '1.0': Fully fog color.\n",
+    "mod": "Qual é a densidade máxima da neblina? \n\n  '0.0': Sem neblina alguma.\n  '1.0': Completamente encoberto pela neblina.\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogFalloff": {
+    "en": "Fog Falloff",
+    "mod": "Diminuição da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogFalloff.@tooltip": {
+    "en": "How should the fog thickness should be calculated? \n\nLINEAR: Linear based on distance (will ignore 'density')\nEXPONENTIAL: 1/(e^(distance*density)) \nEXPONENTIAL_SQUARED: 1/(e^((distance*density)^2)) \n",
+    "mod": "Como deve ser calculada a densidade da neblina? \n\nLINEAR: Linear com base na distância (irá ignorar 'density')\nEXPONENTIAL: 1/(e^(distance*density)) \nEXPONENTIAL_SQUARED: 1/(e^((distance*density)^2))\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogDensity": {
+    "en": "Fog Density",
+    "mod": "Densidade da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.farFogDensity.@tooltip": {
+    "en": "What is the fog's density? ",
+    "mod": "Qual é a densidade da neblina? "
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog": {
+    "en": "Height Fog Options",
+    "mod": "Opções de Altura da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogMixMode": {
+    "en": "Height Fog Mix Mode",
+    "mod": "Modo de Mistura da Neblina de Altura"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogMixMode.@tooltip": {
+    "en": "Defines how height effects fog. \nWhen in doubt start with SPHERICAL, ADDITION, or MAX. \n\nSPHERICAL: Fog is calculated based on camera distance. \nCYLINDRICAL: Ignore height, fog is calculated based on horizontal distance. \nMAX: max(heightFog, farFog) \nADDITION: heightFog + farFog \nMULTIPLY: heightFog * farFog \nINVERSE_MULTIPLY: 1 - (1-heightFog) * (1-farFog) \nLIMITED_ADDITION: farFog + max(farFog, heightFog) \nMULTIPLY_ADDITION: farFog + farFog * heightFog \nINVERSE_MULTIPLY_ADDITION: farFog + 1 - (1-heightFog) * (1-farFog) \nAVERAGE: farFog*0.5 + heightFog*0.5",
+    "mod": "Define como a altura afeta a neblina. \nEm caso de dúvida, comece com SPHERICAL, ADDITION, or MAX. \n\nSPHERICAL: A neblina é calculada com base na distância da câmera. \nCYLINDRICAL: Ignore a altura, a neblina é calculada com base na distância horizontal. \nMAX: max(heightFog, farFog) \nADDITION: heightFog + farFog \nMULTIPLY: heightFog * farFog \nINVERSE_MULTIPLY: 1 - (1-heightFog) * (1-farFog) \nLIMITED_ADDITION: farFog + max(farFog, heightFog) \nMULTIPLY_ADDITION: farFog + farFog * heightFog \nINVERSE_MULTIPLY_ADDITION: farFog + 1 - (1-heightFog) * (1-farFog) \nAVERAGE: farFog*0.5 + heightFog*0.5"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogDirection": {
+    "en": "Height Fog Direction",
+    "mod": "Direção da Altura da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogDirection.@tooltip": {
+    "en": "Where should the height fog be located? \n\nABOVE_CAMERA: Height fog starts from camera to the sky \nBELOW_CAMERA: Height fog starts from camera to the void \nABOVE_AND_BELOW_CAMERA: Height fog starts from camera to both the sky and the void \nABOVE_SET_HEIGHT: Height fog starts from a set height to the sky \nBELOW_SET_HEIGHT: Height fog starts from a set height to the void \nABOVE_AND_BELOW_SET_HEIGHT: Height fog starts from a set height to both the sky and the void \n",
+    "mod": "Onde deve ser colocada a neblina alta? \n\nABOVE_CAMERA: Início da neblina em altura, da câmera até o céu. \nBELOW_CAMERA: A neblina começa a partir da câmera até o void. \nABOVE_AND_BELOW_CAMERA: A neblina começa a partir da câmera, tanto no céu quanto no void. \nABOVE_SET_HEIGHT: A neblina de altura começa a partir de uma altura definida até ao céu. \nBELOW_SET_HEIGHT: A neblina de altura começa a partir de uma altura definida até ao void. \nABOVE_AND_BELOW_SET_HEIGHT: A neblina de altura começa a partir de uma altura definida tanto para o céu quanto para o void\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogBaseHeight": {
+    "en": "Height Fog Base Height",
+    "mod": "Base da Altura da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogBaseHeight.@tooltip": {
+    "en": "If the height fog is calculated around a set height, what is that height position? ",
+    "mod": "Se a altura da neblina é calculada em torno de uma altura definida, qual é essa posição de altura? "
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogStart": {
+    "en": "Height Fog Start",
+    "mod": "Início da Altura da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogStart.@tooltip": {
+    "en": "How far the start of height fog should offset? \n\n  '0.0': Fog start with no offset.\n  '1.0': Fog start with offset of the entire world's height. (Include depth)\n",
+    "mod": "Até que ponto o início da altura da neblina deve ser compensado? \n\n  '0.0': Início da neblina sem deslocamento.\n  '1.0': Início da neblina com deslocamento da altura total do mundo. (Incluir profundidade)\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogEnd": {
+    "en": "Height Fog End",
+    "mod": "Fim da Altura da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogEnd.@tooltip": {
+    "en": "How far the end of height fog should offset? \n\n  '0.0': Fog end with no offset.\n  '1.0': Fog end with offset of the entire world's height. (Include depth)\n",
+    "mod": "Quanto o fim da neblina de altura deve ser deslocado? \n\n  '0.0': Fim da neblina sem deslocamento.\n  '1.0': Fim da neblina deslocado em toda a altura do mundo. (Incluindo profundidade)\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogMin": {
+    "en": "Height Fog Min",
+    "mod": "Altura Mínima da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogMin.@tooltip": {
+    "en": "What is the minimum fog thickness? \n\n  '0.0': No fog at all.\n  '1.0': Fully fog color.\n",
+    "mod": "Qual é a densidade mínima da neblina? \n\n  '0.0': Sem neblina alguma.\n  '1.0': Completamente encoberto pela neblina.\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogMax": {
+    "en": "Height Fog Max",
+    "mod": "Altura Máxima da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogMax.@tooltip": {
+    "en": "What is the maximum fog thickness? \n\n  '0.0': No fog at all.\n  '1.0': Fully fog color.\n",
+    "mod": "Qual é a densidade máxima da neblina? \n\n  '0.0': Sem neblina alguma.\n  '1.0': Completamente encoberto pela neblina.\n"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogFalloff": {
+    "en": "Height Fog Falloff",
+    "mod": "Diminuição da Altura da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogFalloff.@tooltip": {
+    "en": "How should the height fog thickness should be calculated? \n\nLINEAR: Linear based on height (will ignore 'density')\nEXPONENTIAL: 1/(e^(height*density)) \nEXPONENTIAL_SQUARED: 1/(e^((height*density)^2)) \n",
+    "mod": "Como deve ser calculada a densidade da altura da neblina? \n\nLINEAR: Linear com base na altura (irá ignorar 'density')\nEXPONENTIAL: 1/(e^(height*density)) \nEXPONENTIAL_SQUARED: 1/(e^((height*density)^2) "
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogDensity": {
+    "en": "Height Fog Density",
+    "mod": "Densidade da Altura da Neblina"
+  },
+  "distanthorizons.config.client.advanced.graphics.fog.heightFog.heightFogDensity.@tooltip": {
+    "en": "What is the height fog's density? ",
+    "mod": "Qual é a densidade da altura da neblina? "
+  },
+  "distanthorizons.config.client.advanced.graphics.texture": {
+    "en": "LOD Textures",
+    "mod": "LOD de Texturas"
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.enableTexturedLods": {
+    "en": "Enable LOD Textures",
+    "mod": "Ativar LOD de Texturas"
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.enableTexturedLods.@tooltip": {
+    "en": "If true nearby and zoomed-in LODs will render with their block's \nactual texture and silhouette instead of a single flat color. \n\nOnly applies to high detail LODs where the texture is actually visible, \ndistant LODs always use flat colors. \nHas no effect while a shader pack is active, since shader packs \nrender LODs with their own programs.",
+    "mod": "Se verdadeiro, LODs próximos e vistos de forma ampliada terão seus blocos \nrenderizados com sua própria textura e silhueta ao invés de uma única cor base. \n\nSó se aplica à LODs com alto nível de detalhe em que a textura é efetivamente visível, \nLODs distantes sempre usarão cores bases. \nNão possui efeitos enquanto um pacote de shader está ativado, já que pacotes de shader \nrenderizam LODs com seus próprios programas."
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.maxTexturedLodDetailLevel": {
+    "en": "Max Textured Detail Level",
+    "mod": "Nível Máximo de Detalhes de Texturas"
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.maxTexturedLodDetailLevel.@tooltip": {
+    "en": "The highest detail level number that can render with block textures. \nAt higher detail levels each LOD covers multiple blocks, \nmaking textures smaller than a pixel and therefore invisible. \n\nLarger numbers texture more distant LODs \nbut increase memory usage.",
+    "mod": "O maior número do nível de detalhe que pode ser renderizado com texturas de bloco. \nEm níveis de detalhe maiores, cada LOD cobre vários blocos, \ndeixando suas texturas menores que um pixel, ou seja, invisíveis. \n\nNúmeros maiores texturizam LODs mais distantes, mas aumentam o uso de memória."
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blocksDontRenderTextureCsv": {
+    "en": "Blocks Don't Render Texture",
+    "mod": "Blocos Não Renderizam Textura"
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blocksDontRenderTextureCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations\n that DH won't render textures on.\n Partial matches/incomplete resource locations will also match.\n\n Example: \"minecraft:grass_block,nylium\"\n\n Changes require a restart.",
+    "mod": "Uma lista separada por vírgulas de locais de recursos de bloco\n que o DH não renderizará texturas.\n Correspondências parciais/localização incompleta de recursos também corresponderão.\n\n Exemplo: \"minecraft:grass_block,nylium\"\n\n Alterações requerem reinicialização."
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blocksDontUseSideTextureCsv": {
+    "en": "Blocks Don't Use Side Texture",
+    "mod": "Blocos Não Usam Textura Lateral"
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blocksDontUseSideTextureCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations\n that DH will render their sides using the bottom texture. \nPartial matches/incomplete resource locations will also match. \n\nExample: \"minecraft:grass_block,nylium\" \n\nChanges require a restart.",
+    "mod": "Uma lista separada por vírgulas de locais de recursos de bloco\n que DH irá renderizar seus lados usando a textura inferior. \nParciais correspondências/locais dos recursos incompletos também corresponderão. \n\nExemplo: \"minecraft:grass_block,nylium\" \n\nAlterações requerem reinicialização."
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blockTagsDontUseSideTextureCsv": {
+    "en": "Block Tags Don't Use Side Texture",
+    "mod": "Tags de Blocos Não Usam Textura Lateral"
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blockTagsDontUseSideTextureCsv.@tooltip": {
+    "en": "A comma separated list of tag names\n that DH will render their sides using the bottom texture. \n\nExample: \"grass_blocks,nylium\" \n\nChanges require a restart.",
+    "mod": "Uma lista separada por vírgula de nomes de tags \nque terão seus lados renderizados usando a sua textura inferior. \n\nExemplo: \"grass_blocks,nylium\" \n\nAlterações requerem reinicialização."
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blocksAlwaysRasterizeTextureCsv": {
+    "en": "Blocks Always Rasterize Texture",
+    "mod": "Blocos Sempre Rasterizar Textura"
+  },
+  "distanthorizons.config.client.advanced.graphics.texture.blocksAlwaysRasterizeTextureCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations \nthat DH will use rasterization to determine \nthe face textures.\n\nCan be used to fix issues with mods/blocks where \na side uses just part of a modeled block's texture. \n\nExample: \"minecraft:beacon\" \n\nChanges require a restart.",
+    "mod": "Uma lista separada por vírgulas de locais de recursos de bloco \nque o DH usará rasterização para determinar \nas texturas das faces.\n\nPode ser usado para corrigir problemas com mods/blocos onde \num lado usa parte de uma textura de um bloco modelado. \n\nExemplo: \"minecraft:beacon\" \n\nAlterações requerem reinicialização."
+  },
+  "distanthorizons.config.client.advanced.graphics.model": {
+    "en": "LOD Models"
+  },
+  "distanthorizons.config.client.advanced.graphics.model.enableBlockModels": {
+    "en": "Enable LOD Models"
+  },
+  "distanthorizons.config.client.advanced.graphics.model.enableBlockModels.@tooltip": {
+    "en": "If true nearby LODs will render blocks with their real shape \ninstead of full cubes. \nIf false all LODs render as full cubes. \n\nOnly applies to the highest detail LODs."
+  },
+  "distanthorizons.config.client.advanced.graphics.model.enableNonCollidingBlockModels": {
+    "en": "Render Models Without Collision"
+  },
+  "distanthorizons.config.client.advanced.graphics.model.enableNonCollidingBlockModels.@tooltip": {
+    "en": "If true blocks without collision (plants, flowers) \nalso render with their block model. \n\nTurned off when LOD block models are turned off."
+  },
+  "distanthorizons.config.client.advanced.graphics.model.blocksDontRenderModelCsv": {
+    "en": "Blocks Don't Render Models"
+  },
+  "distanthorizons.config.client.advanced.graphics.model.blocksDontRenderModelCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations \nthat DH won't render with their model. \nPartial matches/incomplete resource locations will also match. \n\nExample: \"minecraft:oak_fence,stairs\" \n\nChanges require a restart."
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture": {
+    "en": "Noise Texture",
+    "mod": "Textura de Ruído"
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.enableNoiseTexture": {
+    "en": "Enable Noise Texture",
+    "mod": "Ativar Textura de Ruído"
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.enableNoiseTexture.@tooltip": {
+    "en": "If enabled a noise texture will be applied to LODs to simulate textures.",
+    "mod": "Se ativado, uma textura de ruído será aplicada aos LODs para simular texturas."
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.noiseSteps": {
+    "en": "Noise Steps",
+    "mod": "Etapas de Ruído"
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.noiseSteps.@tooltip": {
+    "en": "Determines how many steps of noise should be applied to the LODs.",
+    "mod": "Determina quantas etapas de ruído devem ser aplicadas aos LODs."
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.noiseIntensity": {
+    "en": "Noise Intensity",
+    "mod": "Intensidade do Ruído"
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.noiseIntensity.@tooltip": {
+    "en": "Determines how intense the noise texture is.",
+    "mod": "Determina a intensidade da textura do ruído."
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.noiseDropoff": {
+    "en": "Noise Dropoff",
+    "mod": "Redução do Ruído"
+  },
+  "distanthorizons.config.client.advanced.graphics.noiseTexture.noiseDropoff.@tooltip": {
+    "en": "Defines how far should the noise texture render before it fades away. (in blocks). \nSet to 0 to disable noise from fading away.",
+    "mod": "Define até onde a textura do ruído deve ser renderizada antes de desaparecer. (em blocos) \nDefina como 0 para desativar o ruído de desvanecimento."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling": {
+    "en": "Culling",
+    "mod": "Descarte"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.overdrawPrevention": {
+    "en": "Overdraw Prevention",
+    "mod": "Prevenção de Sobreposição"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.overdrawPrevention.@tooltip": {
+    "en": "Determines how far from the camera Distant Horizons will start rendering. \nMeasured as a percentage of the vanilla render distance.\n-1 = Auto, overdraw will change based on the vanilla render distance.\n\nHigher values will prevent LODs from rendering behind vanilla blocks at a higher distance,\nbut may cause holes to appear in the LODs. \nHoles are most likely to appear when flying through unloaded terrain. \n\nIncreasing the vanilla render distance increases the effectiveness of this setting.",
+    "mod": "Determina a distância da câmera a partir da qual o Distant Horizons começará a renderizar. \nMedido como uma porcentagem da distância de renderização padrão.\n-1 = Auto, a sobreposição mudará com base na distância de renderização padrão.\n\nValores mais altos impedirão que os LODs sejam renderizados atrás de blocos vanilla a uma distância maior,\nmas pode causar o aparecimento de buracos nos LODs. \nÉ mais provável que os buracos apareçam ao voar sobre terrenos não carregados. \n\nAumentar a distância de renderização padrão aumenta a eficácia dessa configuração."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.reduceOverdrawWithFastMovement": {
+    "en": "Reduce Overdraw With Fast Movement",
+    "mod": "Reduzir Overdraw Com Movimentos Rápidos"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.reduceOverdrawWithFastMovement.@tooltip": {
+    "en": "If set to true the overdraw prevention radius will get closer \nto the camera when flying/moving quickly. \n\nThis helps reduce issues where Minecraft can't load or \ngenerate chunks fast enough to keep up with DH.",
+    "mod": "Se definido como verdadeiro o raio de prevenção de overdraw aproximará \nda câmera quando voar/se mover rapidamente. \n\nIsso ajuda a reduzir problemas onde o Minecraft não consegue carregar ou \ngerar chunks rápido o suficiente para acompanhar o DH."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.enableCaveCulling": {
+    "en": "Enable Cave Culling",
+    "mod": "Descarte de Cavernas"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.enableCaveCulling.@tooltip": {
+    "en": "If enabled caves will be culled \n\nAdditional Info: Currently this cull all faces \n with skylight value of 0 under the cave culling height in dimensions that \n do not have a ceiling. \n",
+    "mod": "Se ativado as cavernas serão descartados \n\nInformações adicionais: Atualmente isso descarta todas as faces \n com valor da luz natural de 0, abaixo da altura de descarte da caverna nas dimensões que \n não têm limite máximo. "
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.caveCullingHeight": {
+    "en": "Cave Culling Height",
+    "mod": "Descarte da Altura da Caverna"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.caveCullingHeight.@tooltip": {
+    "en": "At what Y value should cave culling start?",
+    "mod": "Em que nível deve começar a descarte das cavernas?"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.disableBeaconDistanceCulling": {
+    "en": "Enable Beacon Distance Culling",
+    "mod": "Ativar Descarte de Distância do Sinalizador"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.disableBeaconDistanceCulling.@tooltip": {
+    "en": "If true beacons near the camera won't be drawn to prevent vanilla overdraw. \nIf false all beacons will be rendered.",
+    "mod": "Se for verdadeiro, os sinalizadores próximos à câmera não serão desenhados para evitar o sobreposição padrão. \nSe falso, todos os sinalizadores serão renderizados."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.disableFrustumCulling": {
+    "en": "Disable Frustum Culling",
+    "mod": "Desativar Descarte de Frustum"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.disableFrustumCulling.@tooltip": {
+    "en": "If false LODs outside the player's camera \naren't drawn, increasing GPU performance. \n\nIf true all LODs are drawn, even those behind \nthe player's camera, decreasing GPU performance. \n\nDisable this if you see LODs disappearing at the corners of your vision.",
+    "mod": "Se LODs falsos fora da câmera do jogador \nnão serão desenhados, aumentando o desempenho da GPU. \n\nSe for verdadeiro todos os LODs são desenhados, mesmo aqueles que estão atrás \nda câmera do jogador, diminuindo o desempenho da GPU. \n\nDesative esta opção se perceber que os LODs estão desaparecendo nos cantos do seu campo de visão."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.disableShadowPassFrustumCulling": {
+    "en": "Disable Shadow Pass Frustum Culling",
+    "mod": "Desativar Descarte por Etapas de Frustum para Sombra"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.disableShadowPassFrustumCulling.@tooltip": {
+    "en": "Identical to the other frustum culling option except that it is \nonly used when a shader mod is present using the DH API \nand the shadow pass is being rendered. \n\nDisable this if shadows render incorrectly.",
+    "mod": "Idêntico à outra opção de Descarte de Frustum exceto que é \nusado apenas quando um mod de Shaders está presente usando a API DH \ne a sombra está sendo renderizada. \n\nDesative esta opção se as sombras forem renderizadas incorretamente."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.ignoredRenderBlockCsv": {
+    "en": "Ignored Block CSV",
+    "mod": "CSV de Blocos Ignorados"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.ignoredRenderBlockCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations that won't be rendered by DH. \nAir is always included in this list. \n\nNote: \nIf you see gaps, or holes you may have to change \nworldCompression to [MERGE_SAME_BLOCKS] and re-generate the LODs.",
+    "mod": "Uma lista separada por vírgulas dos locais dos recursos de bloco que não serão renderizados pelo DH. \nNota: o ar está sempre incluído nesta lista."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.ignoredRenderCaveBlockCsv": {
+    "en": "Ignored Cave Block CSV",
+    "mod": "CSV de Blocos Ignorados de Caverna"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.ignoredRenderCaveBlockCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations that shouldn't be rendered \nif they are in a 0 sky light underground area. \nAir is always included in this list. \n\nDefaults to an empty list since most cave blocks will be automatically ignored due to being: \ntransparent, non-solid, or liquids, but new blocks can be added here if needed.",
+    "mod": "Uma lista separada por vírgulas dos locais dos recursos de bloco que não devem ser renderizados \nse estiverem em uma área subterrânea com iluminação natural nula. \nNota: o ar está sempre incluído nesta lista."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.waterSubSurfaceBlockReplacementCsv": {
+    "en": "Water Sub-Surface Replacement",
+    "mod": "Substituição da Sub-Superfície da Água"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.waterSubSurfaceBlockReplacementCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations that will be replaced by water \nif they're visible on the water's surface.",
+    "mod": "Uma lista separada por vírgulas de locais de recursos de bloco que serão substituídos por água \nse estiverem visíveis na superfície da água."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.waterSurfaceBlockReplacementCsv": {
+    "en": "Water Surface Replacement",
+    "mod": "Substituição da Superfície da Água"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.waterSurfaceBlockReplacementCsv.@tooltip": {
+    "en": "A comma separated list of block resource locations that will be removed \nwhen on top of water. \nBlocks drawn with their block model aren't removed.",
+    "mod": "Uma lista separada por vírgulas de locais de recursos de blocos que serão removidos \nquando em cima da água."
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.blocksToIgnore": {
+    "en": "Blocks To Ignore",
+    "mod": "Blocos Para Ignorar"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.blocksToIgnore.@tooltip": {
+    "en": "Defines what blocks should be rendered as LODs. \n\n§6NONE:§r Include all blocks in the LODs\n§6NON_COLLIDING:§r Only render solid blocks in the LODs (tall grass, torches, etc. will be ignored)\n\nBlocks drawn with their block model aren't ignored, \nplants drawn as models are set by \"Render Models Without Collision\".",
+    "mod": "Defines what blocks should be rendered as LODs. \n\n§6NONE:§r Include all blocks in the LODs\n§6NON_COLLIDING:§r Only render solid blocks in the LODs (tall grass, torches, etc. will be ignored)"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.tintWithAvoidedBlocks": {
+    "en": "Tint With Avoided Blocks",
+    "mod": "Tintar Com Blocos Evitados"
+  },
+  "distanthorizons.config.client.advanced.graphics.culling.tintWithAvoidedBlocks.@tooltip": {
+    "en": "§4Note: makes snow, carpet, and trapdoors look really bad§r\nShould the blocks underneath avoided blocks gain the color of the avoided block?\n§6True:§r a red flower on grass will tint the grass below it red\n§6False:§r skipped blocks will not change color of surface below them",
+    "mod": "§4Nota: faz neve, tapete e alçapão parecerem realmente ruim§r\nOs blocos abaixo dos blocos evitados ganham a cor do bloco evitado?\n§6Verdadeiro:§r uma flor vermelha na grama irá colorir a grama abaixo dela vermelha\n§6Falso:§r blocos ignorados não irão alterar a cor da superfície abaixo deles"
+  },
+  "distanthorizons.config.client.advanced.graphics.overrideVanillaGraphicsSettings": {
+    "en": "Override Vanilla Settings",
+    "mod": "Substituir as Configurações Vanilla"
+  },
+  "distanthorizons.config.client.advanced.graphics.overrideVanillaGraphicsSettings.@tooltip": {
+    "en": "If true some vanilla graphics settings will be automatically changed \nduring DH setup to provide a better experience. \n\nIE disabling vanilla clouds (which render on top of DH LODs), \nand chunk fading (DH already fades MC chunks).",
+    "mod": "Se for verdadeiro algumas configurações gráficas vanilla serão alteradas automaticamente\ndurante a configuração do DH para proporcionar uma experiência melhor.\n\nPor exemplo, a desativação das nuvens vanilla (que são renderizadas sobre os LODs do DH),\ne o esmaecer de chunks (DH já esmaece os chunks do MC)."
+  },
+  "distanthorizons.config.client.advanced.graphics.experimental": {
+    "en": "Experimental"
+  },
+  "distanthorizons.config.client.advanced.graphics.experimental.earthCurveRatio": {
+    "en": "Earth Curve Ratio",
+    "mod": "Relação Curva da Terra §6(EXPERIMENTAL)§r"
+  },
+  "distanthorizons.config.client.advanced.graphics.experimental.earthCurveRatio.@tooltip": {
+    "en": "A value of 1 is equivalent to the curvature of Earth in real life. \nThe minimum accepted value is 50 and the maximum value is 5000. \nEverything between 1 and 49 will be rounded up to 50.",
+    "mod": "Um valor de 1 é equivalente à curvatura da Terra na vida real. \nO valor mínimo aceito é 50 e o valor máximo é 5000. \nTudo entre 1 e 49 será arredondado para 50."
+  },
+  "distanthorizons.config.client.advanced.graphics.experimental.ignoredDimensionCsv": {
+    "en": "Ignored Dimension CSV",
+    "mod": "CSV de Dimensão Ignorada"
+  },
+  "distanthorizons.config.client.advanced.graphics.experimental.ignoredDimensionCsv.@tooltip": {
+    "en": "A comma separated list of dimension resource locations where DH won't render. Example: \"minecraft:the_nether,minecraft:the_end\" \n\nFor Minecraft 1.12.2 and older:\nOpen the F3 screen and copy the dimension_name:ID shown in yellow. Example: \"overworld:0\" \n\nNote: \nSome DH settings will be disabled and/or changed to improve \nvisuals when DH rendering is disabled.",
+    "mod": "Uma lista separada por vírgulas de locais dos recursos de dimensões onde DH não irá renderizar. Exemplo: \"minecraft:the_nether,minecraft:the_end\" \n\nPara o Minecraft 1.12.2 e mais antigo:\nAbra a tela F3 e copie o dimension_name:ID mostrado no amarelo. Exemplo: \"overworld:0\" \n\nNota: \nAlgumas configurações de DH serão desativadas e/ou alteradas para melhorar \nvisuais quando a renderização do DH estiver desativado."
+  },
+  "distanthorizons.config.client.advanced.graphics.experimental.renderingEngine": {
+    "en": "Rendering Engine",
+    "mod": "Motor de Renderização"
+  },
+  "distanthorizons.config.client.advanced.graphics.experimental.renderingEngine.@tooltip": {
+    "en": "Requires a restart to change.",
+    "mod": "É necessário reiniciar para alterar."
+  },
+  "distanthorizons.config.client.advanced.autoUpdater": {
+    "en": "Auto Updater",
+    "mod": "Atualizador Automático"
+  },
+  "distanthorizons.config.client.advanced.autoUpdater.enableAutoUpdater": {
+    "en": "Enable automatic updates",
+    "mod": "Ativar Atualizações Automáticas"
+  },
+  "distanthorizons.config.client.advanced.autoUpdater.enableSilentUpdates": {
+    "en": "Enable Silent Updates",
+    "mod": "Ativar Atualizações Silenciosas"
+  },
+  "distanthorizons.config.client.advanced.autoUpdater.enableSilentUpdates.@tooltip": {
+    "en": "Automatically updates the mod when an update is available",
+    "mod": "Atualiza automaticamente o mod quando uma atualização está disponível"
+  },
+  "distanthorizons.config.client.advanced.autoUpdater.updateBranch": {
+    "en": "Update Branch",
+    "mod": "Atualizar Ramificação"
+  },
+  "distanthorizons.config.client.advanced.autoUpdater.updateBranch.@tooltip": {
+    "en": "Where to download the latest update from. \n\nAuto: Downloads either stable or nightly builds based on the current jar. \nStable: Stable builds from Modrinth. \nNightly: Nightly builds from Gitlab.",
+    "mod": "Onde baixar a atualização mais recente. \n\nAuto: Baixe versões estáveis ou instáveis com base no .jar atual. \nEstável: Compilações estáveis da Modrinth. \nInstável: Compilações instáveis do Gitlab."
+  },
+  "distanthorizons.config.client.advanced.multiplayer": {
+    "en": "Multiplayer",
+    "mod": "Multijogador"
+  },
+  "distanthorizons.config.client.advanced.multiplayer.serverFolderNameMode": {
+    "en": "Server Folder Mode",
+    "mod": "Modo Pasta do Servidor"
+  },
+  "distanthorizons.config.client.advanced.multiplayer.serverFolderNameMode.@tooltip": {
+    "en": "Determines the folder format for local multiplayer data.\n\n§6Name Only:§r\nUses the server browser name. Ex: \"Minecraft Server\"\n§6IP Only:§r\n\"192.168.1.40\"\n§6Name IP:§r\n\"Minecraft Server, IP 192.168.1.40\"\n§6Name, IP, Port:§r\n\"Minecraft Server, IP 192.168.1.40:25565\"\n§6Name, IP, Port, MC Version:§r\n\"Minecraft Server, IP 192.168.1.40:25565, GameVersion 1.18.1\"\n\n§c§lCaution:§r changing while connected to a multiplayer server may cause glitches.",
+    "mod": "Determina o formato da pasta para dados multijogador locais.\n\n§6Apenas Nome:§r\nUsa o nome do navegador do servidor. Ex: \"Minecraft Server\"\n§6Apenas IP:§r\n\"192.168.1.40\"\n§6Nome IP:§r\n\"Minecraft Server, IP 192.168.1.40\"\n§6Nome, IP, Porta:§r\n\"Minecraft Server, IP 192.168.1.40:25565\"\n§6Nome, IP, Porta, Versão do MC:§r\n\"Minecraft Server, IP 192.168.1.40:25565, GameVersion 1.18.1\"\n\n§c§lCuidado:§r Alterar enquanto estiver conectado a um servidor multijogador pode causar falhas."
+  },
+  "distanthorizons.config.client.advanced.debugging": {
+    "en": "Debug",
+    "mod": "Depuração"
+  },
+  "distanthorizons.config.client.advanced.debugging.rendererMode": {
+    "en": "Renderer Mode",
+    "mod": "Modo de Renderização"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugRenderingColors": {
+    "en": "Debug Rendering Colors",
+    "mod": "Depurar Renderização de Cores"
+  },
+  "distanthorizons.config.client.advanced.debugging.lodOnlyMode": {
+    "en": "Only Render LODs",
+    "mod": "Apenas Renderização de LODs"
+  },
+  "distanthorizons.config.client.advanced.debugging.lodOnlyMode.@tooltip": {
+    "en": "If enabled this will disable (most) vanilla Minecraft rendering. \n\nNOTE: Do not report any issues when this mode is on! \nThis setting is only for fun and debugging. \nMod compatibility is not guaranteed.",
+    "mod": "Se ativado, isso desativará (a maior parte) da renderização padrão do Minecraft. \n\nNOTA: Não relate nenhum problema quando este modo estiver ativado! \nEsta configuração é apenas para diversão e depuração. \nA compatibilidade com mods não é garantida."
+  },
+  "distanthorizons.config.client.advanced.debugging.renderWireframe": {
+    "en": "Render Wireframe",
+    "mod": "Renderização Wireframe"
+  },
+  "distanthorizons.config.client.advanced.debugging.renderWireframe.@tooltip": {
+    "en": "If enabled the LODs will render as wireframe.",
+    "mod": "Se ativado, os LODs serão renderizados como wireframe."
+  },
+  "distanthorizons.config.client.advanced.debugging.enableDebugKeybindings": {
+    "en": "Enable debug keybindings",
+    "mod": "Ativar Teclas de Atalho de Depuração"
+  },
+  "distanthorizons.config.client.advanced.debugging.enableDebugKeybindings.@tooltip": {
+    "en": "If true several keys can be used to toggle debug states. \nF6 - enable/disable LOD rendering \nF7 - enable/disable LOD only rendering \nF8 - cycle through the different debug rendering modes",
+    "mod": "§6Verdadeiro:§r As teclas de depuração podem ser usadas para alterar o modo de depuração no jogo."
+  },
+  "distanthorizons.config.client.advanced.debugging.enableWhiteWorld": {
+    "en": "Enable white world",
+    "mod": "Habilitar Mundo Branco"
+  },
+  "distanthorizons.config.client.advanced.debugging.enableWhiteWorld.@tooltip": {
+    "en": "If enabled, vertex color will not be passed.\nUseful for debugging shaders.",
+    "mod": "Se ativado, a cor da vértice não será passada.\nÚtil para depurar shaders."
+  },
+  "distanthorizons.config.client.advanced.debugging.showOverlappingQuadErrors": {
+    "en": "Show overlapping quad errors",
+    "mod": "Mostrar Erros de Quadriláteros Sobrepostos"
+  },
+  "distanthorizons.config.client.advanced.debugging.showOverlappingQuadErrors.@tooltip": {
+    "en": "If true overlapping quads will be rendered as bright red for easy identification. \nIf false the quads will be rendered normally.",
+    "mod": "Se verdadeiro, os quadriláteros sobrepostos serão renderizados em vermelho brilhante para facilitar a identificação. \nSe for falso, os quadriláteros serão renderizados normalmente."
+  },
+  "distanthorizons.config.client.advanced.debugging.logBufferGarbageCollection": {
+    "en": "Log Buffer Garbage Collection",
+    "mod": "Log da Coleta de Lixo do Buffer"
+  },
+  "distanthorizons.config.client.advanced.debugging.logBufferGarbageCollection.@tooltip": {
+    "en": "If true OpenGL Buffer garbage collection will be logged \nthis also includes the number of live buffers. ",
+    "mod": "Se verdadeiro, a coleta de lixo do buffer OpenGL será registrada. \nisso também inclui o número de buffers ativos."
+  },
+  "distanthorizons.config.client.advanced.debugging.allowUnsafeValues": {
+    "en": "Allow Unsafe UI Values",
+    "mod": "Permitir Valores Não Seguros de UI"
+  },
+  "distanthorizons.config.client.advanced.debugging.allowUnsafeValues.@tooltip": {
+    "en": "If enabled, very limited config input validation will be performed. \n\nWarning: enabling this can cause instability or crashing, use at your own risk. \nNote: this option isn't saved between sessions.",
+    "mod": "Se ativado, será realizada uma validação muito limitada das entradas de configuração. \n\nAviso: Ativar esta opção pode causar instabilidade ou falhas no sistema. Use por sua própria conta e risco. \nNota: Esta opção não é salva entre sessões."
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe": {
+    "en": "Debug Wireframe",
+    "mod": "Wireframe de Depuração"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.enableRendering": {
+    "en": "Enable Debug Wireframe Rendering",
+    "mod": "Ativar Renderização de Wireframe de Depuração"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.enableRendering.@tooltip": {
+    "en": "If enabled, various wireframes for debugging internal functions will be drawn.",
+    "mod": "Se ativado, vários wireframes para depuração de funções internas serão desenhados."
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.showWorldGenQueue": {
+    "en": "Show World Gen Queue",
+    "mod": "Mostrar Fila da Geração de Mundo"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.showNetworkSyncOnLoadQueue": {
+    "en": "Show Network Sync On Load Queue",
+    "mod": "Mostrar Sincronização de Rede na Fila de Carregamento"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.showRenderSectionStatus": {
+    "en": "Show Render Section Status",
+    "mod": "Mostrar Status da Seção de Renderização"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.showRenderSectionToggling": {
+    "en": "Show Render Section Toggling",
+    "mod": "Mostrar Alternância da Seção de Renderização"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.showQuadTreeRenderStatus": {
+    "en": "Show Quad Tree Render Status",
+    "mod": "Mostrar Status de Renderização da Árvore Quadrada"
+  },
+  "distanthorizons.config.client.advanced.debugging.debugWireframe.showFullDataUpdateStatus": {
+    "en": "Show Full Data Update Status",
+    "mod": "Mostrar Status Completo da Atualização dos Dados"
+  },
+  "distanthorizons.config.client.advanced.debugging.openGl": {
+    "en": "Open GL",
+    "mod": "OpenGL"
+  },
+  "distanthorizons.config.client.advanced.debugging.openGl.overrideVanillaGLLogger": {
+    "en": "Override Vanilla GL Logger",
+    "mod": "Substituir o Registrador GL Padrão"
+  },
+  "distanthorizons.config.client.advanced.debugging.openGl.overrideVanillaGLLogger.@tooltip": {
+    "en": "Defines how OpenGL errors are handled. \nRequires rebooting Minecraft to change. \nWill catch OpenGL errors thrown by other mods.",
+    "mod": "Define como os erros OpenGL são tratados. \nÉ necessário reiniciar o Minecraft para alterar. \nCaptura erros OpenGL lançados por outros mods."
+  },
+  "distanthorizons.config.client.advanced.debugging.openGl.onlyLogGlErrorsOnce": {
+    "en": "Only Log GL Errors Once",
+    "mod": "Registrar erros GL apenas uma vez"
+  },
+  "distanthorizons.config.client.advanced.debugging.openGl.onlyLogGlErrorsOnce.@tooltip": {
+    "en": "If true each Open GL error will only be logged once. \nTEnabling this may cause some error logs to be missed. \nDoes nothing if overrideVanillaGLLogger is set to false. \n\nGenerally this can be kept as 'true' to prevent log spam. \nHowever, Please set this to 'false' if a developer needs your log to debug a GL issue. \n",
+    "mod": "Se ativado, cada erro do OpenGL será registrado apenas uma vez.\nAtivar esta opção pode fazer com que alguns erros não sejam registrados no log.\nNão tem efeito se overrideVanillaGLLogger estiver definido como false.\n\nGeralmente, esta opção pode ser mantida como true para evitar excesso de mensagens no log.\nNo entanto, por favor, defina como false caso um desenvolvedor precise do seu log para depurar um problema relacionado ao OpenGL."
+  },
+  "distanthorizons.config.client.advanced.debugging.openGl.glErrorHandlingMode": {
+    "en": "OpenGL Error Handling Mode",
+    "mod": "Modo de Tratamento de Erros OpenGL"
+  },
+  "distanthorizons.config.client.advanced.debugging.openGl.glErrorHandlingMode.@tooltip": {
+    "en": "Defines how OpenGL errors are handled. \n Requires rebooting Minecraft to apply. \nMay incorrectly catch OpenGL errors thrown by other mods.",
+    "mod": "Define como os erros do OpenGL são tratados.\nRequer reiniciar o Minecraft para aplicar.\nPode capturar incorretamente erros do OpenGL gerados por outros mods."
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging": {
+    "en": "Render Column Builder",
+    "mod": "Renderizar o Construtor de Colunas"
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging.columnBuilderDebugEnable": {
+    "en": "Enable Column Builder Limiting",
+    "mod": "Ativar Limitação do Criador de Colunas"
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging.columnBuilderDebugDetailLevel": {
+    "en": "Column Builder Limit - Detail Level",
+    "mod": "Limite do Construtor de Colunas - Nível de Detalhe"
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging.columnBuilderDebugXPos": {
+    "en": "Column Builder Limit - X Pos",
+    "mod": "Limite do Construtor de Colunas - Pos X"
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging.columnBuilderDebugZPos": {
+    "en": "Column Builder Limit - Z Pos",
+    "mod": "Limite do Construtor de Colunas - Pos Z"
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging.columnBuilderDebugXRow": {
+    "en": "Column Builder Limit - X Row",
+    "mod": "Limite do Construtor de Colunas - Linha X"
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging.columnBuilderDebugZRow": {
+    "en": "Column Builder Limit - Z Row",
+    "mod": "Limite do Construtor de Colunas - Linha Z"
+  },
+  "distanthorizons.config.client.advanced.debugging.columnBuilderDebugging.columnBuilderDebugColumnIndex": {
+    "en": "Column Builder Limit - Col Index",
+    "mod": "Limite do Construtor de Colunas - Índice de Coluna"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging": {
+    "en": "Position Finder",
+    "mod": "Localizador de Posição"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging.positionFinderEnable": {
+    "en": "Enable Position Finder",
+    "mod": "Ativar Localizador de Posição"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging.positionFinderDetailLevel": {
+    "en": "Absolute Detail Level",
+    "mod": "Nível de Detalhe Absoluto"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging.positionFinderXPos": {
+    "en": "Pos X"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging.positionFinderZPos": {
+    "en": "Pos Z"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging.positionFinderMinBlockY": {
+    "en": "Min Block Y",
+    "mod": "Bloco Min Y"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging.positionFinderMaxBlockY": {
+    "en": "Max Block Y",
+    "mod": "Bloco Max Y"
+  },
+  "distanthorizons.config.client.advanced.debugging.positionFinderDebugging.positionFinderMarginPercent": {
+    "en": "Margin %",
+    "mod": "Margem %"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen": {
+    "en": "F3 Screen",
+    "mod": "Tela de F3"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showPlayerPos": {
+    "en": "Show Player Pos",
+    "mod": "Mostrar Posição do Jogador"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.playerPosSectionDetailLevel": {
+    "en": "Player Section Pos Detail Level",
+    "mod": "Nível de Detalhe da Posição da Seção do Jogador"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showThreadPools": {
+    "en": "Show Thread Pools",
+    "mod": "Mostrar Pools de Threads"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showRenderThreadTasks": {
+    "en": "Show Render Thread Tasks",
+    "mod": "Mostrar Tarefas de Render Thread"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showCombinedObjectPools": {
+    "en": "Show Combined Object Pools",
+    "mod": "Mostrar Pools de Objetos Combinados"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showSeparatedObjectPools": {
+    "en": "Show Separated Object Pools",
+    "mod": "Exibir Pools de Objetos Separados"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showQueuedChunkUpdateCount": {
+    "en": "Show Queued Chunk Update Count",
+    "mod": "Mostrar Contagem de Atualizações de Chunk em Fila"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showLevelStatus": {
+    "en": "Show Level Status",
+    "mod": "Mostrar Status do Nível"
+  },
+  "distanthorizons.config.client.advanced.debugging.f3Screen.onlyShowRenderingLevels": {
+    "en": "Only Show Rendering Levels",
+    "mod": "Mostrar Apenas Níveis de Renderização"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen": {
+    "en": "Debug Config Screen",
+    "mod": "Tela de Configuração de Depuração"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.debugConfigScreenNote": {
+    "en": "This screen is to debug features of the config screen",
+    "mod": "Esta tela serve para depurar recursos da tela de configuração"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.boolTest": {
+    "en": "Boolean test",
+    "mod": "Teste de Booleano"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.byteTest": {
+    "en": "Byte test",
+    "mod": "Teste de Byte"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.intTest": {
+    "en": "Integer test",
+    "mod": "Teste de Inteiro"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.doubleTest": {
+    "en": "Double test",
+    "mod": "Teste de Ponto Flutuante (Duplo)"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.shortTest": {
+    "en": "Short test",
+    "mod": "Teste de Curto"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.longTest": {
+    "en": "Long test",
+    "mod": "Teste de Longo"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.floatTest": {
+    "en": "Float test",
+    "mod": "Teste de Ponto Flutuante"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.stringTest": {
+    "en": "String test",
+    "mod": "Teste de Texto"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.uiButtonTest": {
+    "en": "UI Button test",
+    "mod": "Teste de Botão da Interface"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.listTest": {
+    "en": "List (ArrayList) test",
+    "mod": "Teste de Lista (ArrayList)"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.mapTest": {
+    "en": "Map (HashMap) test",
+    "mod": "Teste de Mapa (HashMap)"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.categoryTest": {
+    "en": "Category test",
+    "mod": "Teste de Categoria"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.linkableTest": {
+    "en": "Linkable test",
+    "mod": "Teste de Elemento Vinculável"
+  },
+  "distanthorizons.config.client.advanced.debugging.exampleConfigScreen.linkableTest.@tooltip": {
+    "en": "The value of this should be the same as in Category Test",
+    "mod": "O valor deve ser o mesmo que na categoria Teste."
+  },
+  "distanthorizons.config.common": {
+    "en": "Common",
+    "mod": "Comum"
+  },
+  "distanthorizons.config.common.worldGenerator": {
+    "en": "World Generator",
+    "mod": "Gerador de Mundo"
+  },
+  "distanthorizons.config.common.worldGenerator.enableDistantGeneration": {
+    "en": "Enable Distant Generation",
+    "mod": "Habilitar Geração Distante"
+  },
+  "distanthorizons.config.common.worldGenerator.enableDistantGeneration.@tooltip": {
+    "en": "§6True:§r in single player LODs will be created outside the vanilla render distance.\nDepending on the Generator Mode pre-existing chunks will be important and/o\nmissing chunks will be generated.\nNote: this can use a large amount of CPU.\n\n§6False:§r LODs will only generate within the vanilla render distance.",
+    "mod": "§6Verdadeiro:§r No modo singleplayer, LODs serão criados fora da distância de renderização padrão do Minecraft.\nDependendo do modo de geração, chunks já existentes serão importantes e/ou chunks ausentes serão gerados.\nObservação: isso pode usar uma grande quantidade de CPU.\n\n§6Falso:§r LODs serão gerados apenas dentro da distância de renderização padrão do Minecraft."
+  },
+  "distanthorizons.config.common.worldGenerator.generatorPlan": {
+    "en": "Distant Generator Plan",
+    "mod": "Plano de Gerador Distante"
+  },
+  "distanthorizons.config.common.worldGenerator.generatorPlan.@tooltip": {
+    "en": "Defines how LODs will be generated \noutside the vanilla render distance \nin singleplayer. \n\nSome options may be unavailable depending on MC version. \n\n§6SURFACE_THEN_CHUNKS§r \nRecommended for modded or vanilla worlds. \n\n§6SURFACE_ONLY§r \nRecommended for computers that don't have \nenough CPU power or RAM space to handle \nchunk generation. \n\n§6CHUNKS_ONLY§r \nRecommended for custom worlds \nwhere the surface generator would \ngenerate incorrect terrain. \n\n§6DISABLED§r\nRecommended if you experience lag.",
+    "mod": "Define como os LODs serão gerados fora da renderização padrão no modo de um jogador.\n\n\n\nAlgumas opções podem estar indisponíveis dependendo da versão do Minecraft.\n\n§6SUPERFÍCIE_E_DEPOIS_CHUNKS§\nRecomendado para mundos com modificações ou padrões.\n\n§6SOMENTE_SUPERFÍCIE§r \nRecomendado para computadores que não possuem poder de processamento ou memória RAM suficientes para aguentar a geração de chunk.\n\n§6SOMENTE_CHUNKS§r\nRecomendado para mundos customizados onde a geração de superfície resultaria em um terreno incorreto.\n\n\n\n\n§6DESATIVADO§r\nRecomendado se você experiencia travamentos."
+  },
+  "distanthorizons.config.common.worldGenerator.chunkGeneratorMode": {
+    "en": "Chunk Generator Mode",
+    "mod": "Modo de Geração de Chunk"
+  },
+  "distanthorizons.config.common.worldGenerator.chunkGeneratorMode.@tooltip": {
+    "en": "How complicated the generation should be when generating LODs outside the vanilla render distance.",
+    "mod": "Quão complicada a geração deve ser quando gerar LODs fora da distância renderização do jogo."
+  },
+  "distanthorizons.config.common.worldGenerator.enableFastSurfaceGenerator": {
+    "en": "Enable Fast Surface Gen",
+    "mod": "Ativar Geração Rápida de Superfície"
+  },
+  "distanthorizons.config.common.worldGenerator.enableFastSurfaceGenerator.@tooltip": {
+    "en": "Requires a world restart to change. \n\nIf enabled Distant Horizons will very quickly generate a \nrough estimate of the terrain surface to \nfill out the render distance. \n\nAfter the surface has been generated Distant Horizons \nwill then generate the individual chunks as defined \nby your \"distantGeneratorMode\" config to get \ntrees and structures. \n\nIt is recommended to disable this option \nif you have a completely custom world, \nto prevent seeing normal terrain.",
+    "mod": "É necessário reiniciar o mundo para que a alteração tenha efeito. \n\nSe ativado, o Distant Horizons gerará muito rapidamente uma \nestimativa aproximada da superfície do terreno para \npreencher a distância de renderização. \n\nApós a geração da superfície, o Distant Horizons \ngerará os blocos individuais conforme definido \npela sua configuração “distantGeneratorMode” para obter \nárvores e estruturas. \n\nRecomenda-se desativar essa opção \nse você tiver um mundo totalmente personalizado, \npara evitar que o terreno normal seja exibido."
+  },
+  "distanthorizons.config.common.worldGenerator.showGenerationProgress": {
+    "en": "Show Generation Progress",
+    "mod": "Mostrar Progresso de Geração"
+  },
+  "distanthorizons.config.common.worldGenerator.showGenerationProgress.@tooltip": {
+    "en": "Determines how should distant generator progress be displayed.",
+    "mod": "Determina como o progresso do gerador distante deve ser exibido."
+  },
+  "distanthorizons.config.common.worldGenerator.generationProgressDisplayIntervalInSeconds": {
+    "en": "Progress Display Interval In Seconds",
+    "mod": "Intervalo de Exibição do Progresso em Segundos"
+  },
+  "distanthorizons.config.common.worldGenerator.generationProgressDisplayIntervalInSeconds.@tooltip": {
+    "en": "Determines how long between progress update displays.",
+    "mod": "Determina o intervalo entre as atualizações da exibição de progresso."
+  },
+  "distanthorizons.config.common.worldGenerator.generationProgressDisableMessageDisplayTimeInSeconds": {
+    "en": "Seconds To Show Progress Hiding Instructions",
+    "mod": "Segundos para Mostrar as Instruções de Ocultar o Progresso"
+  },
+  "distanthorizons.config.common.worldGenerator.generationProgressDisableMessageDisplayTimeInSeconds.@tooltip": {
+    "en": "For how many seconds should instructions for disabling the distant generator progress be displayed? \nSetting this to 0 hides the instructional message so the world gen progress is shown immediately when it starts.",
+    "mod": "Por quantos segundos as instruções para desativar o progresso do gerador distante devem ser exibidas?\nDefinir como 0 oculta a mensagem de instrução, fazendo com que o progresso da geração do mundo seja mostrado imediatamente ao começar."
+  },
+  "distanthorizons.config.common.worldGenerator.generationProgressIncludeChunksPerSecond": {
+    "en": "Show Generation Speed in Chunks/Second",
+    "mod": "Mostrar Velocidade de Geração em Chunks/Segundo"
+  },
+  "distanthorizons.config.common.worldGenerator.generationProgressIncludeChunksPerSecond.@tooltip": {
+    "en": "When logging generation progress also include the rate at which chunks \nare being generated. \nThis can be useful for troubleshooting performance.",
+    "mod": "O progresso da geração de logs também inclui a taxa na qual os chunks\nestão sendo gerados. \nIsso pode ser útil na resolução de problemas de desempenho."
+  },
+  "distanthorizons.config.common.worldGenerator.limitIfServerUnhealthy": {
+    "en": "Limit if Server Unhealthy",
+    "mod": "Limitar se o servidor não estiver saudável"
+  },
+  "distanthorizons.config.common.worldGenerator.limitIfServerUnhealthy.@tooltip": {
+    "en": "If the Minecraft server thread is taking too long \nDistant Horizons will pause world gen to reduce server stuttering/lag.",
+    "mod": "Se a thread do servidor do Minecraft estiver demorando o Distant Horizons irá pausar a geração de mundo para reduzir lag/stuttering do servidor."
+  },
+  "distanthorizons.config.common.worldGenerator.pauseIfMovingQuickly": {
+    "en": "Pause If Moving Quickly",
+    "mod": "Pausar caso haja movimento rápido"
+  },
+  "distanthorizons.config.common.worldGenerator.pauseIfMovingQuickly.@tooltip": {
+    "en": "If the player/camera are moving quickly \nDistant Horizons will pause world gen to improve loading speed \nand reduce lag.",
+    "mod": "Se o jogador/câmera estiver movimento rapidamente, o Distant Horizons vai pausar a geração de terreno para melhorar a velocidade de carregamento e reduzir o lag."
+  },
+  "distanthorizons.config.common.worldGenerator.surfaceRegenMaxDistancePercent": {
+    "en": "Surface Regen Max Distance Percent",
+    "mod": "Percentual de Regeneração Máxima de Superfície"
+  },
+  "distanthorizons.config.common.worldGenerator.surfaceRegenMaxDistancePercent.@tooltip": {
+    "en": "The percentage of the full LOD render distance\nthat the second pass of the fast surface generator will\nfill with chunks generated as defined by your\n\"distantGeneratorMode\".",
+    "mod": "A porcentagem da distância total de renderização de LOD que a segunda passagem do gerador de superfícies rápidas preencherá com chunks gerados conforme definido pelo seu \"distantGeneratorMode\"."
+  },
+  "distanthorizons.config.common.lodBuilding": {
+    "en": "Lod Building",
+    "mod": "Construção de LOD"
+  },
+  "distanthorizons.config.common.lodBuilding.disableUnchangedChunkCheck": {
+    "en": "Disable Unchanged Chunk Check",
+    "mod": "Desativar Verificação de Chunk Inalterado"
+  },
+  "distanthorizons.config.common.lodBuilding.disableUnchangedChunkCheck.@tooltip": {
+    "en": "Disabling this check may fix issues where LODs aren't updated after\nblocks have been changed.\n",
+    "mod": "Desativar essa verificação pode corrigir problemas em que os LODs não são atualizados após alterações nos blocos."
+  },
+  "distanthorizons.config.common.lodBuilding.dataCompression": {
+    "en": "Data Compression",
+    "mod": "Compressão de Dados"
+  },
+  "distanthorizons.config.common.lodBuilding.dataCompression.@tooltip": {
+    "en": "What algorithm should be used to compress new LOD data? \nThis setting will only affect new or updated LOD data, \nany data already generated when this setting is changed will be \nunaffected until it needs to be re-written to the database. \n\nFastest: LZ4 \nHighest Compression: LZMA2",
+    "mod": "Qual algoritmo deve ser usado para comprimir os novos dados de LOD?\nEsta configuração afetará apenas dados novos ou atualizados de LOD,\nqualquer dado já gerado antes da mudança não será\nafetado até que precise ser reescrito no banco de dados.\n\nMais rápido: LZ4\nMaior compressão: LZMA2"
+  },
+  "distanthorizons.config.common.lodBuilding.worldCompression": {
+    "en": "Lossy World Compression",
+    "mod": "Compressão com Perda do Mundo"
+  },
+  "distanthorizons.config.common.lodBuilding.worldCompression.@tooltip": {
+    "en": "How should block data be compressed when creating LOD data? \nThis setting will only affect new or updated LOD data, \nany data already generated when this setting is changed will be \nunaffected until it is modified or re-loaded. \n\nMost Accurate: Merge Same Blocks \nHighest Compression: Visually Equal",
+    "mod": "Como os dados dos blocos devem ser comprimidos ao criar dados de LOD?\nEsta configuração afetará apenas dados novos ou atualizados de LOD,\nqualquer dado já gerado antes da mudança não será\nafetado até ser modificado ou recarregado.\n\nMais preciso: Mesclar Blocos Iguais\nMaior compressão: Visualmente Iguais"
+  },
+  "distanthorizons.config.common.lodBuilding.databaseSyncMode": {
+    "en": "Database Sync Mode",
+    "mod": "Modo de Sincronização de Base de Dados"
+  },
+  "distanthorizons.config.common.lodBuilding.databaseSyncMode.@tooltip": {
+    "en": "Requires a level restart to apply. \n\nSetting this to a less strict mode increases DB read/write \nspeed at the cost of potential data loss/corruption if \nthe computer looses power \n(unexpected program shutdown should be safe for all options). \n\n§6FULL§r \nACID - data will never be lost or corrupted \nSlow \n\n§6NORMAL§r \nSome data may be lost on power loss, but database shouldn't be corrupted. \nFast \n\n§6OFF§r \nDatabase may be corrupted during power loss \nFaster",
+    "mod": "Requer uma reinicialização de mundo para aplicar.\n\nDefinir esta opção para um modo menos rigoroso aumenta a velocidade de leitura/gravação do banco de dados, ao custo de uma possível perda ou corrupção de dados caso o computador perca energia (um encerramento inesperado do programa deve ser seguro em todas as opções).\n\n§6COMPLETO§r\nÁCIDO — os dados nunca serão perdidos ou corrompidos\nLento\n\n§6NORMAL§r\nAlguns dados podem ser perdidos caso haja queda de energia, mas o banco de dados não deverá ser corrompido.\nRápido\n\n§6DESATIVADO§r\nO banco de dados pode ser corrompido em caso de queda de energia\nMais rápido"
+  },
+  "distanthorizons.config.common.lodBuilding.experimental": {
+    "en": "Experimental"
+  },
+  "distanthorizons.config.common.lodBuilding.experimental.upsampleLowerDetailLodsToFillHoles": {
+    "en": "Upsample Lower Detail LODs To Fill Holes",
+    "mod": "Aumentar a resolução dos LODs de menor detalhe para preencher buracos"
+  },
+  "distanthorizons.config.common.lodBuilding.experimental.upsampleLowerDetailLodsToFillHoles.@tooltip": {
+    "en": "When active DH will attempt to fill missing LOD data \nwith any data that is present in the tree, preventing holes when moving \nwhen a N-sized generator (or server) is active. \n\n§6EXPERIMENTAL§r Will increase harddrive use and may cause rendering issues. \nSee the config file for more details.",
+    "mod": "Quando ativado, o DH tentará preencher os dados de LOD ausentes\ncom qualquer informação disponível na árvore, evitando buracos ao se mover\ncom um gerador (ou servidor) de tamanho N ativo.\n\n§6EXPERIMENTAL§r Aumentará o uso do disco rígido e pode causar problemas de renderização.\nConsulte o arquivo de configuração para mais detalhes."
+  },
+  "distanthorizons.config.common.multiThreading": {
+    "en": "Multi-Threading"
+  },
+  "distanthorizons.config.common.multiThreading.numberOfThreads": {
+    "en": "NO. of threads",
+    "mod": "N. de Threads"
+  },
+  "distanthorizons.config.common.multiThreading.numberOfThreads.@tooltip": {
+    "en": "How many threads DH will use.",
+    "mod": "Quantos threads o DH utilizará."
+  },
+  "distanthorizons.config.common.multiThreading.threadRunTimeRatio": {
+    "en": "Runtime % for threads",
+    "mod": "% de tempo de execução para threads"
+  },
+  "distanthorizons.config.common.multiThreading.threadPriority": {
+    "en": "Thread Priority",
+    "mod": "Prioridade de Thread"
+  },
+  "distanthorizons.config.common.multiThreading.threadPriority.@tooltip": {
+    "en": "What Java thread priority should DH's primary thread pools run with?\n\nYou probably don't need to change this unless you are also \nrunning C2ME and are seeing thread starvation in either C2ME or DH.",
+    "mod": "Qual a prioridade de thread do Java que os pools de threads principais do DH devem ser executar?\n\nVocê provavelmente não precisa mudar isso, ao menos que também \nesteja executando C2ME e percebe esgotamento de threads no C2ME ou no DH."
+  },
+  "distanthorizons.config.common.multiThreading.useC2meThreadCount": {
+    "en": "Use C2ME Thread Count"
+  },
+  "distanthorizons.config.common.multiThreading.useC2meThreadCount.@tooltip": {
+    "en": "If C2ME is present, set DH's thread count to match C2ME. \n\nThis is necessary to prevent thread starvation issues when C2ME is present.",
+    "mod": "Se o C2ME está presente, defina a contagem de thread do DH para corresponder ao C2ME. \n\nIsso é necessário para prevenir problemas de esgotamento de threads quando o C2ME estiver presente."
+  },
+  "distanthorizons.config.common.logging": {
+    "en": "Logging",
+    "mod": "Registrando"
+  },
+  "distanthorizons.config.common.logging.@tooltip": {
+    "en": "Controls how logging should be handled.",
+    "mod": "Controla como o registro deve ser tratado."
+  },
+  "distanthorizons.config.common.logging.globalFileMaxLevel": {
+    "en": "Global File Max",
+    "mod": "Máximo de Arquivo Global"
+  },
+  "distanthorizons.config.common.logging.globalChatMaxLevel": {
+    "en": "Global Chat Max",
+    "mod": "Máximo de Chat Global"
+  },
+  "distanthorizons.config.common.logging.logWorldGenEventToFile": {
+    "en": "World Gen Events - File",
+    "mod": "Eventos de Geração de Mundo - Arquivo"
+  },
+  "distanthorizons.config.common.logging.logWorldGenChunkLoadEventToFile": {
+    "en": "World Gen Load Events - File",
+    "mod": "Carregamento de Eventos de Geração de Mundo - Arquivo"
+  },
+  "distanthorizons.config.common.logging.logRendererEventToFile": {
+    "en": "Renderer Events - File",
+    "mod": "Eventos de Renderização - Arquivo"
+  },
+  "distanthorizons.config.common.logging.logRendererGLEventToFile": {
+    "en": "OpenGL Events - File",
+    "mod": "Eventos do OpenGL - Arquivo"
+  },
+  "distanthorizons.config.common.logging.logRendererGLEventToChat": {
+    "en": "OpenGL Events - Chat",
+    "mod": "Eventos do OpenGL - Chat"
+  },
+  "distanthorizons.config.common.logging.logNetworkEventToFile": {
+    "en": "Network Events - File",
+    "mod": "Eventos de Rede - Arquivo"
+  },
+  "distanthorizons.config.common.logging.logConnectionConfigChangesToFile": {
+    "en": "Network Connection Config Changes - File",
+    "mod": "Alterações na Configuração da Conexão de Rede - Arquivo"
+  },
+  "distanthorizons.config.common.logging.warning": {
+    "en": "Warnings",
+    "mod": "Avisos"
+  },
+  "distanthorizons.config.common.logging.warning.showLowMemoryWarningOnStartup": {
+    "en": "Show Low Memory Warning On Startup",
+    "mod": "Mostrar Aviso de Memória Insuficiente na Inicialização"
+  },
+  "distanthorizons.config.common.logging.warning.showPoolInsufficientMemoryWarning": {
+    "en": "Show Pool Insufficient Memory Warning",
+    "mod": "Exibir Aviso de Memória Insuficiente do Pool"
+  },
+  "distanthorizons.config.common.logging.warning.showPoolInsufficientMemoryWarning.@tooltip": {
+    "en": "If DH detects that pooled objects are being garbage collected this will send a chat warning.",
+    "mod": "Se o DH detectar que objetos agrupados estão sendo coletados como lixo, será enviado um aviso por chat."
+  },
+  "distanthorizons.config.common.logging.warning.showHighVanillaRenderDistanceWarning": {
+    "en": "Show High Vanilla Render Distance Warning",
+    "mod": "Mostrar Aviso de Distância de Renderização Alta Vanilla"
+  },
+  "distanthorizons.config.common.logging.warning.showReplayWarningOnStartup": {
+    "en": "Show Replay Warning",
+    "mod": "Mostrar Aviso de Repetição"
+  },
+  "distanthorizons.config.common.logging.warning.showUpdateQueueOverloadedChatWarning": {
+    "en": "Show Update Queue Overloaded Warning",
+    "mod": "Mostrar Aviso de Fila de Atualizações Sobrecarregada"
+  },
+  "distanthorizons.config.common.logging.warning.showSlowWorldGenSettingWarnings": {
+    "en": "Show Slow World Gen Warnings",
+    "mod": "Mostrar Avisos de Geração Lenta do Mundo"
+  },
+  "distanthorizons.config.common.logging.warning.showModCompatibilityWarningsOnStartup": {
+    "en": "Show Mod Compatibility Warnings",
+    "mod": "Mostrar Avisos de Compatibilidade de Mods"
+  },
+  "distanthorizons.config.common.logging.warning.showDeprecatedRendererWarningOnStartup": {
+    "en": "Show Deprecated Renderer Warnings",
+    "mod": "Mostrar Avisos de Renderização Obsoleto"
+  },
+  "distanthorizons.config.common.logging.warning.logGarbageCollectorWarning": {
+    "en": "Log Garbage Collector Warning",
+    "mod": "Aviso de Registro do Coletor de Lixo"
+  },
+  "distanthorizons.config.common.logging.warning.showGarbageCollectorWarning": {
+    "en": "Show Garbage Collector Warning",
+    "mod": "Mostrar Aviso do Coletor de Lixo"
+  },
+  "distanthorizons.config.common.logging.warning.logExplicitGcDisabledWarning": {
+    "en": "Log Explicit GC Disabled Warning",
+    "mod": "Registar Aviso de Desativação do GC Explícito"
+  },
+  "distanthorizons.config.common.logging.warning.showExplicitGcDisabledWarning": {
+    "en": "Show Explicit GC Disabled Warning",
+    "mod": "Mostrar Aviso de Desativação do GC Explícito"
+  },
+  "distanthorizons.config.server": {
+    "en": "Server",
+    "mod": "Servidor"
+  },
+  "distanthorizons.config.server.sendLevelKeys": {
+    "en": "Send Level Keys",
+    "mod": "Enviar Chaves de Nível"
+  },
+  "distanthorizons.config.server.sendLevelKeys.@tooltip": {
+    "en": "Makes the server send level keys for each world.\nDisable this if you use alternative ways to send level keys.",
+    "mod": "Faz com que o servidor envie chaves de nível para cada mundo.\nDesative esta opção se você usar métodos alternativos para enviar as chaves de nível."
+  },
+  "distanthorizons.config.server.levelKeyPrefix": {
+    "en": "Level Key Prefix",
+    "mod": "Prefixo da Chave de Nível"
+  },
+  "distanthorizons.config.server.levelKeyPrefix.@tooltip": {
+    "en": "Prefix of the level keys sent to the clients.\nIf the mod is running behind a proxy, each backend should use a unique value.\nIf this value is empty, level key will be based on the server's seed hash.",
+    "mod": "Prefixo das chaves de nível enviadas aos clientes.\nSe o mod estiver sendo executado por trás de um proxy, cada servidor backend deve usar um valor único.\nSe esse valor estiver vazio, a chave de nível será baseada no hash da seed do servidor."
+  },
+  "distanthorizons.config.server.generationRequestRateLimit": {
+    "en": "Rate Limit for Generation Requests",
+    "mod": "Limite de Taxa para Solicitações de Geração"
+  },
+  "distanthorizons.config.server.generationRequestRateLimit.@tooltip": {
+    "en": "How many LOD generation requests per second should a client send?\nAlso limits the number of client requests allowed to stay in the server's queue.",
+    "mod": "Quantos pedidos de geração de LOD por segundo um cliente deve enviar?\nTambém limita o número de solicitações de clientes permitidas na fila do servidor."
+  },
+  "distanthorizons.config.server.maxGenerationRequestDistance": {
+    "en": "Max Generation Request Distance",
+    "mod": "Distância Máxima de Solicitação de Geração"
+  },
+  "distanthorizons.config.server.maxGenerationRequestDistance.@tooltip": {
+    "en": "Defines the distance allowed to generate around the player.",
+    "mod": "Define a distância permitida para gerar ao redor do jogador."
+  },
+  "distanthorizons.config.server.enableRealTimeUpdates": {
+    "en": "Enable Real-time Updates",
+    "mod": "Ativar Atualizações em Tempo Real"
+  },
+  "distanthorizons.config.server.enableRealTimeUpdates.@tooltip": {
+    "en": "If true, clients will receive real-time LOD updates for chunks outside the client's render distance.",
+    "mod": "Se verdadeiro, os clientes receberão atualizações LOD em tempo real para chunks fora da distância de renderização do cliente."
+  },
+  "distanthorizons.config.server.realTimeUpdateDistanceRadiusInChunks": {
+    "en": "Real-time Update Radius in Chunks",
+    "mod": "Raio de Atualização em Tempo Real em Chunks"
+  },
+  "distanthorizons.config.server.realTimeUpdateDistanceRadiusInChunks.@tooltip": {
+    "en": "Defines the distance the player will receive updates around.",
+    "mod": "Define a distância em torno da qual o jogador receberá atualizações."
+  },
+  "distanthorizons.config.server.synchronizeOnLoad": {
+    "en": "Synchronize LODs on Load",
+    "mod": "Sincronizar LODs ao carregar"
+  },
+  "distanthorizons.config.server.synchronizeOnLoad.@tooltip": {
+    "en": "If true, clients will receive updated LODs when joining or loading new LODs.",
+    "mod": "Se verdadeiro, os clientes receberão LODs atualizados ao conectar-se ou carregar novos LODs."
+  },
+  "distanthorizons.config.server.syncOnLoadRateLimit": {
+    "en": "Rate Limit for Sync on Load",
+    "mod": "Limite de Taxa para Sincronização no Carregamento"
+  },
+  "distanthorizons.config.server.syncOnLoadRateLimit.@tooltip": {
+    "en": "How many LOD sync requests per second should a client send?\nAlso limits the number of client's requests allowed to stay in the server's queue.",
+    "mod": "Quantos pedidos de sincronização LOD por segundo um cliente deve enviar?\nTambém limita o número de solicitações do cliente que podem permanecer na fila do servidor."
+  },
+  "distanthorizons.config.server.maxSyncOnLoadRequestDistance": {
+    "en": "Max Sync on Load Request Distance",
+    "mod": "Sincronização Máxima na Distância de Solicitação de Carga"
+  },
+  "distanthorizons.config.server.maxSyncOnLoadRequestDistance.@tooltip": {
+    "en": "Defines the distance allowed to be synchronized around the player.\nShould be the same or larger than maxGenerationRequestDistance in most cases.",
+    "mod": "Define a distância permitida para sincronização ao redor do player.\nDeve ser igual ou maior que maxGenerationRequestDistance na maioria dos casos."
+  },
+  "distanthorizons.config.server.playerBandwidthLimit": {
+    "en": "Per-player Bandwidth Limit, KB/s",
+    "mod": "Limite Por Jogador da Largura de Banda, KB/s"
+  },
+  "distanthorizons.config.server.playerBandwidthLimit.@tooltip": {
+    "en": "Maximum per-player speed for uploading LODs to the clients, in KB/s.\nValue of 0 disables the limit.",
+    "mod": "Velocidade máxima por jogador para o upload de LODs para os clientes, em KB/s.\nValor 0 desativa o limite."
+  },
+  "distanthorizons.config.server.globalBandwidthLimit": {
+    "en": "Global Bandwidth Limit, KB/s",
+    "mod": "Limite Global da Largura de Banda, KB/s"
+  },
+  "distanthorizons.config.server.globalBandwidthLimit.@tooltip": {
+    "en": "Maximum global speed for uploading LODs to the clients, in KB/s.\nValue of 0 disables the limit.",
+    "mod": "Velocidade global máxima para o upload de LODs para os clientes, em KB/s.\nValor 0 desativa o limite."
+  },
+  "distanthorizons.config.server.enableAdaptiveTransferSpeed": {
+    "en": "Enable Adaptive Transfer Speed",
+    "mod": "Ativar Velocidade de Transferência Adaptável"
+  },
+  "distanthorizons.config.server.enableAdaptiveTransferSpeed.@tooltip": {
+    "en": "Enables adaptive transfer speed based on client performance.\nIf true, DH will automatically adjust transfer rate to minimize connection lag.\nIf false, transfer speed will remain fixed.",
+    "mod": "Ativa a velocidade de transferência adaptativa com base no desempenho do cliente.\nSe verdadeiro, o DH ajustará automaticamente a taxa de transferência para minimizar o lag na conexão.\nSe falso, a velocidade de transferência permanecerá fixa."
+  },
+  "distanthorizons.config.enum.EDhApiQualityPreset.CUSTOM": {
+    "en": "Custom",
+    "mod": "Personalizado"
+  },
+  "distanthorizons.config.enum.EDhApiQualityPreset.MINIMUM": {
+    "en": "1. Minimum",
+    "mod": "1. Mínimo"
+  },
+  "distanthorizons.config.enum.EDhApiQualityPreset.LOW": {
+    "en": "2. Low",
+    "mod": "2. Baixo"
+  },
+  "distanthorizons.config.enum.EDhApiQualityPreset.MEDIUM": {
+    "en": "3. Medium",
+    "mod": "3. Médio"
+  },
+  "distanthorizons.config.enum.EDhApiQualityPreset.HIGH": {
+    "en": "4. High",
+    "mod": "4. Alto"
+  },
+  "distanthorizons.config.enum.EDhApiQualityPreset.EXTREME": {
+    "en": "5. Extreme",
+    "mod": "5. Extremo"
+  },
+  "distanthorizons.config.enum.EDhApiThreadPreset.CUSTOM": {
+    "en": "Custom",
+    "mod": "Personalizado"
+  },
+  "distanthorizons.config.enum.EDhApiThreadPreset.MINIMAL_IMPACT": {
+    "en": "1. Minimal Impact",
+    "mod": "1. Impacto Mínimo"
+  },
+  "distanthorizons.config.enum.EDhApiThreadPreset.LOW_IMPACT": {
+    "en": "2. Low Impact",
+    "mod": "2. Baixo Impacto"
+  },
+  "distanthorizons.config.enum.EDhApiThreadPreset.BALANCED": {
+    "en": "3. Balanced",
+    "mod": "3. Equilibrado"
+  },
+  "distanthorizons.config.enum.EDhApiThreadPreset.AGGRESSIVE": {
+    "en": "4. Aggressive",
+    "mod": "4. Agressivo"
+  },
+  "distanthorizons.config.enum.EDhApiThreadPreset.I_PAID_FOR_THE_WHOLE_CPU": {
+    "en": "5. I Paid For The Whole CPU",
+    "mod": "5. Eu Paguei Pela CPU Inteira"
+  },
+  "distanthorizons.config.enum.EDhApiMaxHorizontalResolution.BLOCK": {
+    "en": "1. Block",
+    "mod": "1. Bloco"
+  },
+  "distanthorizons.config.enum.EDhApiMaxHorizontalResolution.TWO_BLOCKS": {
+    "en": "2. 2 blocks",
+    "mod": "2. 2 blocos"
+  },
+  "distanthorizons.config.enum.EDhApiMaxHorizontalResolution.FOUR_BLOCKS": {
+    "en": "3. 4 blocks",
+    "mod": "3. 4 blocos"
+  },
+  "distanthorizons.config.enum.EDhApiMaxHorizontalResolution.HALF_CHUNK": {
+    "en": "4. Half a chunk",
+    "mod": "4. Metade do Chunk"
+  },
+  "distanthorizons.config.enum.EDhApiMaxHorizontalResolution.CHUNK": {
+    "en": "5. Chunk"
+  },
+  "distanthorizons.config.enum.EDhApiMcRenderingFadeMode.NONE": {
+    "en": "None",
+    "mod": "Nenhum"
+  },
+  "distanthorizons.config.enum.EDhApiMcRenderingFadeMode.SINGLE_PASS": {
+    "en": "Single Pass",
+    "mod": "Passagem Única"
+  },
+  "distanthorizons.config.enum.EDhApiMcRenderingFadeMode.DOUBLE_PASS": {
+    "en": "Double Pass",
+    "mod": "Passagem Dupla"
+  },
+  "distanthorizons.config.enum.EDhApiVerticalQuality.HEIGHT_MAP": {
+    "en": "1. Height Map",
+    "mod": "1. Mapa de Altura"
+  },
+  "distanthorizons.config.enum.EDhApiVerticalQuality.LOW": {
+    "en": "2. Low",
+    "mod": "2. Baixo"
+  },
+  "distanthorizons.config.enum.EDhApiVerticalQuality.MEDIUM": {
+    "en": "3. Medium",
+    "mod": "3. Médio"
+  },
+  "distanthorizons.config.enum.EDhApiVerticalQuality.HIGH": {
+    "en": "4. High",
+    "mod": "4. Alto"
+  },
+  "distanthorizons.config.enum.EDhApiVerticalQuality.VERY_HIGH": {
+    "en": "5. Very High",
+    "mod": "5. Muito Alto"
+  },
+  "distanthorizons.config.enum.EDhApiVerticalQuality.EXTREME": {
+    "en": "6. Extreme",
+    "mod": "6. Extremo"
+  },
+  "distanthorizons.config.enum.EDhApiVerticalQuality.PIXEL_ART": {
+    "en": "7. Pixel Art"
+  },
+  "distanthorizons.config.enum.EDhApiHorizontalQuality.LOWEST": {
+    "en": "Lowest",
+    "mod": "Mínimo"
+  },
+  "distanthorizons.config.enum.EDhApiHorizontalQuality.LOW": {
+    "en": "Low",
+    "mod": "Baixo"
+  },
+  "distanthorizons.config.enum.EDhApiHorizontalQuality.MEDIUM": {
+    "en": "Medium",
+    "mod": "Médio"
+  },
+  "distanthorizons.config.enum.EDhApiHorizontalQuality.HIGH": {
+    "en": "High",
+    "mod": "Alto"
+  },
+  "distanthorizons.config.enum.EDhApiHorizontalQuality.EXTREME": {
+    "en": "Extreme",
+    "mod": "Extremo"
+  },
+  "distanthorizons.config.enum.EDhApiTransparency.DISABLED": {
+    "en": "Disabled",
+    "mod": "Desativado"
+  },
+  "distanthorizons.config.enum.EDhApiTransparency.COMPLETE": {
+    "en": "Complete",
+    "mod": "Completo"
+  },
+  "distanthorizons.config.enum.EDhApiFogColorMode.USE_WORLD_FOG_COLOR": {
+    "en": "Use world fog",
+    "mod": "Usar a neblina do mundo"
+  },
+  "distanthorizons.config.enum.EDhApiFogColorMode.USE_SKY_COLOR": {
+    "en": "Use sky color",
+    "mod": "Usar a cor do céu"
+  },
+  "distanthorizons.config.enum.EDhApiFogFalloff.LINEAR": {
+    "en": "Linear"
+  },
+  "distanthorizons.config.enum.EDhApiFogFalloff.EXPONENTIAL": {
+    "en": "Exponential",
+    "mod": "Exponencial"
+  },
+  "distanthorizons.config.enum.EDhApiFogFalloff.EXPONENTIAL_SQUARED": {
+    "en": "Exponential squared",
+    "mod": "Exponencial ao quadrado"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.SPHERICAL": {
+    "en": "Spherical",
+    "mod": "Esférico"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.CYLINDRICAL": {
+    "en": "Cylindrical",
+    "mod": "Cilíndrico"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.ADDITION": {
+    "en": "Addition",
+    "mod": "Adição"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.MAX": {
+    "en": "Max",
+    "mod": "Máximo"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.MULTIPLY": {
+    "en": "Multiply",
+    "mod": "Multiplicar"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.INVERSE_MULTIPLY": {
+    "en": "Inverse Multiply",
+    "mod": "Multiplicar inverso"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.LIMITED_ADDITION": {
+    "en": "Limited Addition",
+    "mod": "Adição Limitada"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.MULTIPLY_ADDITION": {
+    "en": "Multiply Addition",
+    "mod": "Multiplicar Adição"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.INVERSE_MULTIPLY_ADDITION": {
+    "en": "Inverse Multiply Addition",
+    "mod": "Multiplicar adição inversa"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogMixMode.AVERAGE": {
+    "en": "Average",
+    "mod": "Média"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogDirection.ABOVE_CAMERA": {
+    "en": "Above Camera",
+    "mod": "Acima da Câmera"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogDirection.BELOW_CAMERA": {
+    "en": "Below Camera",
+    "mod": "Abaixo da Câmera"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogDirection.ABOVE_AND_BELOW_CAMERA": {
+    "en": "Above And Below Camera",
+    "mod": "Acima e Abaixo da Câmera"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogDirection.ABOVE_SET_HEIGHT": {
+    "en": "Above Set Height",
+    "mod": "Acima da Altura Definida"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogDirection.BELOW_SET_HEIGHT": {
+    "en": "Below Set Height",
+    "mod": "Abaixo da Altura Definida"
+  },
+  "distanthorizons.config.enum.EDhApiHeightFogDirection.ABOVE_AND_BELOW_SET_HEIGHT": {
+    "en": "Above And Below Set Height",
+    "mod": "Acima e Abaixo da Altura Definida"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorMode.NONE": {
+    "en": "Existing Only",
+    "mod": "Apenas Existente"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorMode.PRE_EXISTING_ONLY": {
+    "en": "Pre-Existing Chunks only",
+    "mod": "Apenas Chunks Pré-existentes"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorMode.BIOME_ONLY": {
+    "en": "Biome only",
+    "mod": "Apenas Bioma"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorMode.BIOME_ONLY_SIMULATE_HEIGHT": {
+    "en": "Biome only simulate height",
+    "mod": "Bioma Apenas Simula Altura"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorMode.SURFACE": {
+    "en": "Surface",
+    "mod": "Superfície"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorMode.FEATURES": {
+    "en": "Features",
+    "mod": "Recursos"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorMode.INTERNAL_SERVER": {
+    "en": "Full - Save Chunks",
+    "mod": "Completo - Salvar Chunks"
+  },
+  "distanthorizons.config.enum.EDhApiGeneratorPlan.SURFACE_THEN_CHUNKS": {
+    "en": "§aSurface Then Chunks§r",
+    "mod": "§aSuperfície, depois Chunks§r"
+  },
+  "distanthorizons.config.enum.EDhApiGeneratorPlan.SURFACE_ONLY": {
+    "en": "§aSurface Only§r",
+    "mod": "§aSomente Superfície§r"
+  },
+  "distanthorizons.config.enum.EDhApiGeneratorPlan.CHUNKS_ONLY": {
+    "en": "§aChunks Only§r",
+    "mod": "§aSomente Chunks§r"
+  },
+  "distanthorizons.config.enum.EDhApiGeneratorPlan.DISABLED": {
+    "en": "§cDisabled§r",
+    "mod": "§cDesativado§r"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorProgressDisplayLocation.OVERLAY": {
+    "en": "Overlay",
+    "mod": "Sobreposição"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorProgressDisplayLocation.CHAT": {
+    "en": "Chat"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorProgressDisplayLocation.LOG": {
+    "en": "Log",
+    "mod": "Registro"
+  },
+  "distanthorizons.config.enum.EDhApiDistantGeneratorProgressDisplayLocation.DISABLED": {
+    "en": "Disabled",
+    "mod": "Desativado"
+  },
+  "distanthorizons.config.enum.EDhApiDataCompressionMode.UNCOMPRESSED": {
+    "en": "Uncompressed",
+    "mod": "Não Compactado"
+  },
+  "distanthorizons.config.enum.EDhApiDataCompressionMode.LZ4": {
+    "en": "Fastest/Big - LZ4",
+    "mod": "Mais Rápido/Grande - LZ4"
+  },
+  "distanthorizons.config.enum.EDhApiDataCompressionMode.Z_STD_BLOCK": {
+    "en": "Fastest/Small - Z_STD - Block",
+    "mod": "Mais Rápido/Pequeno - Z_STD - Bloco"
+  },
+  "distanthorizons.config.enum.EDhApiDataCompressionMode.Z_STD_STREAM": {
+    "en": "Fast/Small - Z_STD - Stream",
+    "mod": "Rápido/Pequeno - Z_STD - Stream"
+  },
+  "distanthorizons.config.enum.EDhApiDataCompressionMode.LZMA2": {
+    "en": "Slow/Smallest - LZMA2",
+    "mod": "Lento/Menor - LZMA2"
+  },
+  "distanthorizons.config.enum.EDhApiWorldCompressionMode.MERGE_SAME_BLOCKS": {
+    "en": "1. Merge Same Blocks",
+    "mod": "1. Mesclar Blocos Iguais"
+  },
+  "distanthorizons.config.enum.EDhApiWorldCompressionMode.VISUALLY_EQUAL": {
+    "en": "2. Visually Equal",
+    "mod": "2. Visualmente Igual"
+  },
+  "distanthorizons.config.enum.EDhApiBlocksToAvoid.NONE": {
+    "en": "None",
+    "mod": "Nenhum"
+  },
+  "distanthorizons.config.enum.EDhApiBlocksToAvoid.NON_COLLIDING": {
+    "en": "Non-Colliding",
+    "mod": "Sem Colisão"
+  },
+  "distanthorizons.config.enum.EDhApiDatabaseSyncMode.FULL": {
+    "en": "Full",
+    "mod": "Completo"
+  },
+  "distanthorizons.config.enum.EDhApiDatabaseSyncMode.NORMAL": {
+    "en": "Normal"
+  },
+  "distanthorizons.config.enum.EDhApiDatabaseSyncMode.OFF": {
+    "en": "Off",
+    "mod": "Desligado"
+  },
+  "distanthorizons.config.enum.EDhApiServerFolderNameMode.NAME_ONLY": {
+    "en": "Name Only",
+    "mod": "Apenas Nome"
+  },
+  "distanthorizons.config.enum.EDhApiServerFolderNameMode.IP_ONLY": {
+    "en": "IP Only",
+    "mod": "Apenas IP"
+  },
+  "distanthorizons.config.enum.EDhApiServerFolderNameMode.NAME_IP": {
+    "en": "Name and IP",
+    "mod": "Nome e IP"
+  },
+  "distanthorizons.config.enum.EDhApiServerFolderNameMode.NAME_IP_PORT": {
+    "en": "Name, IP, Port",
+    "mod": "Nome, IP, Porta"
+  },
+  "distanthorizons.config.enum.EDhApiServerFolderNameMode.NAME_IP_PORT_MC_VERSION": {
+    "en": "Name, IP, Port, MC version",
+    "mod": "Nome, IP, Porta, Versão do MC"
+  },
+  "distanthorizons.config.enum.EDhApiRendererMode.DEFAULT": {
+    "en": "Default",
+    "mod": "Padrão"
+  },
+  "distanthorizons.config.enum.EDhApiRendererMode.DEBUG_TRIANGLE": {
+    "en": "Debug Triangle",
+    "mod": "Triângulo de Depuração"
+  },
+  "distanthorizons.config.enum.EDhApiRendererMode.DISABLED": {
+    "en": "Disabled",
+    "mod": "Desativado"
+  },
+  "distanthorizons.config.enum.EDhApiDebugRendering.OFF": {
+    "en": "Off",
+    "mod": "Desligado"
+  },
+  "distanthorizons.config.enum.EDhApiDebugRendering.SHOW_DETAIL": {
+    "en": "Show detail",
+    "mod": "Mostrar Detalhes"
+  },
+  "distanthorizons.config.enum.EDhApiDebugRendering.SHOW_GENMODE": {
+    "en": "Show generation mode",
+    "mod": "Mostrar Modo de Geração"
+  },
+  "distanthorizons.config.enum.EDhApiDebugRendering.SHOW_BLOCK_MATERIAL": {
+    "en": "Show Material",
+    "mod": "Mostrar Material"
+  },
+  "distanthorizons.config.enum.EDhApiDebugRendering.SHOW_OVERLAPPING_QUADS": {
+    "en": "Show overlapping quads",
+    "mod": "Mostrar Quads Sobrepostos"
+  },
+  "distanthorizons.config.enum.EDhApiDebugRendering.SHOW_RENDER_SOURCE_FLAG": {
+    "en": "Show render source flag",
+    "mod": "Mostrar Sinalizador de Fonte de Renderização"
+  },
+  "distanthorizons.config.enum.EDhApiGLErrorHandlingMode.IGNORE": {
+    "en": "Ignore",
+    "mod": "Ignorar"
+  },
+  "distanthorizons.config.enum.EDhApiGLErrorHandlingMode.LOG": {
+    "en": "Log",
+    "mod": "Registro"
+  },
+  "distanthorizons.config.enum.EDhApiGLErrorHandlingMode.LOG_THROW": {
+    "en": "Log-Throw",
+    "mod": "Gerar Registro"
+  },
+  "distanthorizons.config.enum.EDhApiLoggerLevel.ALL": {
+    "en": "1. All",
+    "mod": "1. Todos"
+  },
+  "distanthorizons.config.enum.EDhApiLoggerLevel.DEBUG": {
+    "en": "2. Debug",
+    "mod": "2. Depuração"
+  },
+  "distanthorizons.config.enum.EDhApiLoggerLevel.INFO": {
+    "en": "3. Info",
+    "mod": "3. Informação"
+  },
+  "distanthorizons.config.enum.EDhApiLoggerLevel.WARN": {
+    "en": "4. Warn",
+    "mod": "4. Avisar"
+  },
+  "distanthorizons.config.enum.EDhApiLoggerLevel.ERROR": {
+    "en": "5. Error",
+    "mod": "5. Erro"
+  },
+  "distanthorizons.config.enum.EDhApiLoggerLevel.DISABLED": {
+    "en": "6. Disabled",
+    "mod": "6. Desativado"
+  },
+  "distanthorizons.config.enum.EDhApiLodShading.AUTO": {
+    "en": "Auto",
+    "mod": "Automático"
+  },
+  "distanthorizons.config.enum.EDhApiLodShading.ENABLED": {
+    "en": "Enabled",
+    "mod": "Ativado"
+  },
+  "distanthorizons.config.enum.EDhApiLodShading.DISABLED": {
+    "en": "Disabled",
+    "mod": "Desativado"
+  },
+  "distanthorizons.config.enum.EDhApiUpdateBranch.STABLE": {
+    "en": "Stable",
+    "mod": "Estável"
+  },
+  "distanthorizons.config.enum.EDhApiUpdateBranch.NIGHTLY": {
+    "en": "Nightly"
+  },
+  "distanthorizons.config.enum.EDhApiUpdateBranch.AUTO": {
+    "en": "Auto",
+    "mod": "Automático"
+  },
+  "distanthorizons.config.enum.EDhApiGrassSideRendering.AS_GRASS": {
+    "en": "As Grass",
+    "mod": "Como Grama"
+  },
+  "distanthorizons.config.enum.EDhApiGrassSideRendering.FADE_TO_DIRT": {
+    "en": "Fade To Dirt",
+    "mod": "Desvanecer para Terra"
+  },
+  "distanthorizons.config.enum.EDhApiGrassSideRendering.AS_DIRT": {
+    "en": "As Dirt",
+    "mod": "Como Terra"
+  },
+  "distanthorizons.config.enum.EDhApiGrassSideRendering.GRASS_TOP_BLOCK": {
+    "en": "Grass Top Block"
+  },
+  "distanthorizons.config.enum.EDhApiRenderingEngine.AUTO": {
+    "en": "Auto",
+    "mod": "Automático"
+  },
+  "distanthorizons.config.enum.EDhApiRenderingEngine.OPEN_GL": {
+    "en": "OpenGL"
+  },
+  "distanthorizons.config.enum.EDhApiRenderingEngine.BLAZE_3D": {
+    "en": "Blaze3D"
+  },
+  "distanthorizons.config.enum.EDhApiRenderingEngine.API": {
+    "en": "API"
+  }
+}

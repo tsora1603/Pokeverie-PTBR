@@ -20,14 +20,16 @@ O catálogo em `translation/source/` está coberto. A tradução combina lotes m
 
 ### Prism Launcher
 
-1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.9-ptbr.zip`.
+1. Abra **Adicionar instância → Importar** e selecione `Pokeverie-PTBR-1.0.10-ptbr.zip`.
 2. O Prism 12 exibe um aviso de origem para `mods/pokeverie-ptbr-1.0.4.jar`, o complemento compilado deste projeto. Confira o nome no aviso antes de confirmar.
 3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing** para abrir as páginas oficiais. Salve os arquivos na pasta de downloads ou selecione a pasta onde os salvou em **Watched Folders → Add Download Folder**. O Prism confere os arquivos e retoma a importação.
-4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.9-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
+4. Ao terminar a importação, inicie a instância **Pokeverie-PTBR-1.0.10-ptbr**. O Cobblemon Cafe é baixado com as outras DLCs na primeira inicialização.
 
-Para atualizar uma instância existente, siga os passos para trocar o complemento, atualizar os packs e configurar o idioma. [Notas da versão 1.0.7](releases/1.0.7.md), [da 1.0.8](releases/1.0.8.md) e [da 1.0.9](releases/1.0.9.md); as anteriores estão em [`releases/`](releases/).
+Para atualizar uma instância existente, siga os passos para trocar o complemento, atualizar os packs e configurar o idioma. [Notas da versão 1.0.8](releases/1.0.8.md), [da 1.0.9](releases/1.0.9.md) e [da 1.0.10](releases/1.0.10.md); as anteriores estão em [`releases/`](releases/).
 
 Para adicionar o Cobblemon Cafe a uma instância da versão 1.0.0 ou 1.0.1, copie `cobble-caf-forms.dc` da release para `minecraft/config/dlc_manager/required/` com o jogo fechado. O modpack baixa o ZIP oficial para `minecraft/global_packs/both/` na próxima inicialização. Essa pasta fornece os recursos visuais e os dados do pack para os mundos da instância.
+
+Desde a 1.0.10, o modpack traz o **Distant Horizons** e o **Turbo for Distant Horizons**. Eles mostram o terreno além da distância de renderização normal em versão simplificada (LOD). As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se a máquina pesar, baixe a **Carga da CPU** e a distância de renderização do DH. Com shaders, use um pacote compatível com o Distant Horizons.
 
 O perfil já inclui **Português (Brasil)** e o resource pack ativo. O complemento carrega os guias e os dados traduzidos automaticamente. Em um servidor dedicado, os textos dos treinadores e da loja dependem do complemento instalado também no servidor.
 
@@ -77,9 +79,9 @@ python3 tools/ptbr.py build --resource-only
 
 O `build` completo e o `export` usam o catálogo e os JARs em `.cache/` para reconstruir o datapack de treinadores. Em um checkout novo, rode `fetch` e `catalog` antes desses comandos. Use `sources` ao atualizar o catálogo de textos do modpack.
 
-`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.9-ptbr.zip`. O comando confere a estrutura dos guias com o manuscrito original no Pokéverie Core. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge e compilar o complemento incluído no ZIP.
+`python3 tools/ptbr.py export` gera `dist/Pokeverie-PTBR-1.0.10-ptbr.zip`. O comando confere a estrutura dos guias com o manuscrito original no Pokéverie Core. Na primeira execução, usa Java 21 para preparar as bibliotecas do NeoForge e compilar o complemento incluído no ZIP.
 
-Uma versão que só altera textos pode ser publicada pelo GitHub Actions, sem baixar os mods. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva as notas em `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Depois abra **Actions → Publicar release → Run workflow** e informe a tag da release anterior. O workflow parte do ZIP de instalação dessa release e troca só o `manifest.json`, o resource pack de tradução e as configs de texto listadas em `translation/configs.json`. Se `ADDON_VERSION` em `tools/build_launcher_addon.py` subir (por exemplo, quando os guias mudam), também gera o novo complemento com as classes compiladas do anterior; para isso, o código Java não pode ter mudado. `tools/release_zip.py` recusa a montagem se qualquer outro arquivo do ZIP tiver mudado. Nesse caso, gere o ZIP com `export`.
+Uma versão que só altera textos pode ser publicada pelo GitHub Actions, sem baixar os mods. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva as notas em `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Depois abra **Actions → Publicar release → Run workflow** e informe a tag da release anterior. O workflow parte do ZIP de instalação dessa release e troca só o `manifest.json`, o resource pack de tradução e as configs de texto listadas em `translation/configs.json`. O `manifest.json` pode ganhar mods novos (o `modlist.html` acompanha), mas os mods que já estavam nele não podem mudar. Se `ADDON_VERSION` em `tools/build_launcher_addon.py` subir (por exemplo, quando os guias mudam), também gera o novo complemento com as classes compiladas do anterior; para isso, o código Java não pode ter mudado. `tools/release_zip.py` recusa a montagem se qualquer outro arquivo do ZIP tiver mudado. Nesse caso, gere o ZIP com `export`.
 
 Use `validate --strict --complete` para verificar a cobertura antes de exportar. Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivos de tradução. O build grava uma única entrada para essa chave.
 

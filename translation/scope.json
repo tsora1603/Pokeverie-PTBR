@@ -482,6 +482,22 @@
         "^text\\.autoconfig",
         "\\.configuration\\."
       ]
+    },
+    "distanthorizons": {
+      "priority": 3,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
+    },
+    "dhturbo": {
+      "priority": 3,
+      "allow": [
+        "(^|\\.)config(\\.|$)",
+        "^text\\.autoconfig",
+        "\\.configuration\\."
+      ]
     }
   },
   "lang_namespace": {

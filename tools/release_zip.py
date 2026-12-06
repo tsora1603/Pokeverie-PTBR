@@ -1,8 +1,9 @@
 """Monta o ZIP de instalação de uma versão que só altera textos.
 
-Parte do ZIP de instalação da release anterior e troca apenas o manifest.json,
-o resource pack de tradução, as configs com texto listadas em
-translation/configs.json e, se a versão do complemento subiu, o complemento.
+Parte do ZIP de instalação da release anterior e troca apenas o manifest.json
+(que pode ganhar mods novos, junto com o modlist.html), o resource pack de
+tradução, as configs com texto listadas em translation/configs.json e, se a
+versão do complemento subiu, o complemento.
 Antes, confere que todo o resto do ZIP anterior continua igual ao repositório;
 se algo mais mudou, use `ptbr.py export`.
 
@@ -139,10 +140,15 @@ def main(base_path, out_path, addon_out=None):
             fail(f'lista de arquivos diferente da release anterior: {sorted(names ^ expected)[:10]}')
 
         old_manifest = json.loads(base.read('manifest.json'))
-        if {**old_manifest, 'version': manifest['version']} != manifest:
-            fail('manifest.json mudou além da versão; gere o ZIP com ptbr.py export')
-        if base.read('modlist.html') != (ROOT / 'modlist.html').read_bytes():
-            fail('modlist.html mudou; gere o ZIP com ptbr.py export')
+        old_ids = {f['projectID'] for f in old_manifest['files']}
+        kept = [f for f in manifest['files'] if f['projectID'] in old_ids]
+        added = [f for f in manifest['files'] if f['projectID'] not in old_ids]
+        if {**old_manifest, 'version': manifest['version'], 'files': kept} != {**manifest, 'files': kept} \
+                or kept != old_manifest['files']:
+            fail('manifest.json mudou além da versão e de mods novos; gere o ZIP com ptbr.py export')
+        modlist = (ROOT / 'modlist.html').read_bytes()
+        if base.read('modlist.html') != modlist and not added:
+            fail('modlist.html mudou sem mod novo no manifest; gere o ZIP com ptbr.py export')
 
         changed = []
         for info in entries:
@@ -169,6 +175,8 @@ def main(base_path, out_path, addon_out=None):
                 name = info.filename
                 if name == 'manifest.json':
                     out.writestr(info, json.dumps(manifest, ensure_ascii=False, indent=2))
+                elif name == 'modlist.html':
+                    out.writestr(info, modlist)
                 elif name == RESOURCE_PACK:
                     out.writestr(info, resource_pack)
                 elif name in changed:
@@ -188,6 +196,7 @@ def main(base_path, out_path, addon_out=None):
     if addon_out:
         Path(addon_out).write_bytes(addon)
     print(f'{out_path}: versão {manifest["version"]}, alterados: manifest.json'
+          + (f' (+{len(added)} mods: {", ".join(str(f["projectID"]) for f in added)}), modlist.html' if added else '')
           + ''.join(f', {c}' for c in changed)
           + (f', {old_entry} → {ADDON_NAME}' if old_version != ADDON_VERSION else ''))
 

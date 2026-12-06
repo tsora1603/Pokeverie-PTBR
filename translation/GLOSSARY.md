@@ -100,6 +100,8 @@
 | Boat with Chest | Bote com baú |
 | Moon phases | Lua cheia, Gibosa minguante, Quarto minguante, Lua minguante, Lua nova, Lua crescente, Quarto crescente, Gibosa crescente |
 | Shader / Shader Pack | shader / pacote de shaders |
+| LOD, Chunk, Thread | LOD, chunk, thread (Distant Horizons e Turbo) |
+| Seed (do mundo) | semente |
 | Delete / Reset | Excluir / Redefinir (não "Deletar", "Repor") |
 | Berry | Fruta (Fruta Oran, Frutas Vermelhas…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
 | Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
