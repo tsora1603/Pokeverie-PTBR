@@ -5,7 +5,7 @@
   "enableNotification": true,
   "spawnRadiusMin": 32,
   "spawnRadiusMax": 80,
-  "enabled": true,
+  "enabled": false,
   "spawnChance": 1.0,
   "allowedDimensions": [
     "minecraft:overworld"
