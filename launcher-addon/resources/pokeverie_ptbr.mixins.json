@@ -28,6 +28,7 @@
     "OreShopPanelMixin",
     "ShopScreenLayoutMixin",
     "ShopCategoryRowMixin",
-    "ShopOfferRowMixin"
+    "ShopOfferRowMixin",
+    "MineChatContactNameMixin"
   ]
 }

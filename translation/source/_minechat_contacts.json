@@ -1,0 +1,32 @@
+{
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.electric_gym_leader": {
+    "en": "Electric Gym Leader: Roli"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.rock_gym_leader": {
+    "en": "Rock-type Gym Leader: ZiMin"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.grass_gym_leader": {
+    "en": "Grass Gym Leader: Kusama"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.prof_p1nero": {
+    "en": "Professor P1nero"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.prof_jingli": {
+    "en": "Prof. Crystal"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.nurse_joy": {
+    "en": "Nurse Joy"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.prof_assistant": {
+    "en": "Professor P1nero's Assistant"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.hoopa_merchant": {
+    "en": "Hoopa Merchant"
+  },
+  "pokeverie_ptbr.minechat_contact.entity.pokeverie.trainer_association_receptionist": {
+    "en": "Trainer Association Receptionist"
+  },
+  "pokeverie_ptbr.minechat_contact.minechat.pokeverie.sender.pokemon_league": {
+    "en": "Pokémon League"
+  }
+}
