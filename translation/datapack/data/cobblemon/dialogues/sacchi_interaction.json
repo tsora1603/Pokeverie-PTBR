@@ -1,0 +1,100 @@
+{
+  "initializationAction": [
+    "c.npc.set_chatting();",
+    "v.healer = c.npc.find_nearby_block('cobblemon:healing_machine');",
+    "v.has_healer = v.healer != 0;",
+    "v.full_health = c.player.is_party_at_full_health();",
+    "v.has_charge = v.has_healer == true && v.full_health == false && q.player.can_heal_at_healer(v.healer) == true;",
+    "v.landing_page = !v.has_healer ? 'no_healer' : (v.full_health ? 'full_health' : (v.has_charge ? 'has_charge' : 'no_charge'));"
+  ],
+  "pages": [
+    {
+      "clientActions": [
+        "q.face.play_animation('win');"
+      ],
+      "id": "greeting",
+      "input": "q.dialogue.set_page(v.landing_page);",
+      "lines": [
+        "Olá! Pode me chamar de Professora Sacchi, ou só de \"professora\", como muita gente faz!"
+      ],
+      "speaker": "npc"
+    },
+    {
+      "id": "no_healer",
+      "input": "q.dialogue.close();",
+      "lines": [
+        "Eu me ofereceria para curar seus Pokémon, mas não consigo achar minha máquina de cura...",
+        "Sinto muito!"
+      ],
+      "speaker": "npc"
+    },
+    {
+      "id": "full_health",
+      "input": "q.dialogue.close();",
+      "lines": [
+        "Eu me ofereceria para curar seus Pokémon, mas eles estão completamente saudáveis!"
+      ],
+      "speaker": "npc"
+    },
+    {
+      "id": "no_charge",
+      "input": "q.dialogue.close();",
+      "lines": [
+        "Eu gostaria de curar seus Pokémon, mas minha máquina está ocupada! Volte mais tarde!"
+      ],
+      "speaker": "npc"
+    },
+    {
+      "id": "has_charge",
+      "input": {
+        "options": [
+          {
+            "action": [
+              "v.callback_dialogue = 'sacchi_healed';",
+              "c.npc.run_action_effect('npc_heal_player_pokemon');",
+              "q.dialogue.close();"
+            ],
+            "text": "Sim",
+            "value": "yes"
+          },
+          {
+            "action": "q.dialogue.set_page('okbye');",
+            "text": "Não",
+            "value": "no"
+          }
+        ],
+        "type": "option",
+        "vertical": false
+      },
+      "lines": [
+        "Quer que eu cure seus Pokémon?"
+      ],
+      "speaker": "npc"
+    },
+    {
+      "id": "okbye",
+      "input": "q.dialogue.close();",
+      "lines": [
+        "Tudo bem, até mais!"
+      ],
+      "speaker": "npc"
+    }
+  ],
+  "speakers": {
+    "npc": {
+      "face": "q.npc.face();",
+      "gibber": {},
+      "name": {
+        "expression": "q.npc.name",
+        "type": "expression"
+      }
+    },
+    "player": {
+      "face": "q.player.face();",
+      "name": {
+        "expression": "q.player.username",
+        "type": "expression"
+      }
+    }
+  }
+}

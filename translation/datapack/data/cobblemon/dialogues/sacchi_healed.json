@@ -1,0 +1,23 @@
+{
+  "initializationAction": "c.npc.set_chatting();",
+  "pages": [
+    {
+      "id": "greeting",
+      "input": "q.dialogue.close();",
+      "lines": [
+        "Seus Pokémon parecem estar em plena forma!",
+        "Até a próxima!"
+      ],
+      "speaker": "npc"
+    }
+  ],
+  "speakers": {
+    "npc": {
+      "face": "q.npc.face();",
+      "name": {
+        "expression": "q.npc.name",
+        "type": "expression"
+      }
+    }
+  }
+}

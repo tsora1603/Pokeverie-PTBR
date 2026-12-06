@@ -13,7 +13,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 | Parte | Onde fica |
 |---|---|
 | Resource pack de tradução (textos dos mods, guias do Charta, livros do Patchouli) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` |
-| Complemento: nomes dos treinadores, textos que alguns mods escrevem fixos no código (lojas, Party Extras), layout da loja do CobbleDollars, ajustes no resumo do Pokémon (cartões dos golpes do Cobblemon no lugar dos do Party Extras, também na troca de golpes), na Pokédex e na lista de guias, fonte dos títulos do Cobblemon | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
+| Complemento: nomes dos treinadores, nomes e falas dos NPCs das estruturas (Enfermeira Joy, lojistas), textos que alguns mods escrevem fixos no código (lojas, Party Extras), layout da loja do CobbleDollars, ajustes no resumo do Pokémon (cartões dos golpes do Cobblemon no lugar dos do Party Extras, também na troca de golpes), na Pokédex e na lista de guias, fonte dos títulos do Cobblemon | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
 | Fontes Mojangles e Mojangles Uniform | `overrides/resourcepacks/` |
 | Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, registro de batalha, Torre de Batalha, lojas do minigame) | `overrides/options.txt` e `overrides/config/` |
 

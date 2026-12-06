@@ -1,6 +1,7 @@
 """Compile the small NeoForge add-on included in the launcher export."""
 
 import hashlib
+import json
 import os
 from pathlib import Path
 import shutil
@@ -11,7 +12,7 @@ from urllib.request import getproxies, urlopen
 from zipfile import ZipFile
 
 NEOFORGE = '21.1.268'
-ADDON_VERSION = '1.0.13'
+ADDON_VERSION = '1.0.14'
 ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
 NEOFORGE_COORDINATE = f'net/neoforged/neoforge/{NEOFORGE}/neoforge-{NEOFORGE}'
 INSTALLER_URL = f'https://maven.neoforged.net/releases/{NEOFORGE_COORDINATE}-installer.jar'
@@ -95,6 +96,11 @@ def build_files(root, cache, data_pack):
         )
         files.update({path.relative_to(classes).as_posix(): path.read_bytes()
                       for path in classes.rglob('*.class')})
+
+    # English name -> Portuguese name, for the NPCs that structures name in English (EntityNames)
+    names = json.loads((root / 'translation/pt_br/_entity_names.json').read_text(encoding='utf-8'))
+    files['pokeverie_ptbr/entity_names.tsv'] = ''.join(
+        f'{english}\t{portuguese}\n' for english, portuguese in names.items()).encode('utf-8')
 
     with ZipFile(data_pack) as archive:
         files.update({f'packs/translation_data/{entry}': archive.read(entry)

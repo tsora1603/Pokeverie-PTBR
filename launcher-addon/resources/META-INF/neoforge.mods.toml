@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "pokeverie_ptbr"
-version = "1.0.13"
+version = "1.0.14"
 displayName = "Pokéverie PT-BR"
 description = 'Loads the Pokéverie localization resources on startup.'
 

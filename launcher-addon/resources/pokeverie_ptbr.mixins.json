@@ -4,7 +4,8 @@
   "package": "dev.pokeverie.ptbr.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "PackFindersMixin"
+    "PackFindersMixin",
+    "EntityNameMixin"
   ],
   "client": [
     "PartyPresetPanelMixin",
