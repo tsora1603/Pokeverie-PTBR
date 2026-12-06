@@ -30,7 +30,7 @@
 | Champion | Campeão / Campeã |
 | League / League Host | Liga / Apresentador da Liga |
 | Hall of Fame | Hall da Fama |
-| Hall of Trials | Hall of Trials (nome de dimensão, fica em inglês) |
+| Hall of Trials | Salão das Provações (dimensão do Pokéverie; rótulo curto no menu de teleporte: Provações) |
 | Pokémon Center | Centro Pokémon |
 | Nurse Joy | Enfermeira Joy |
 | Day-Care / Hatchery | Creche Pokémon / Berçário (o berçário de ovos selvagens do Pokéverie) |
@@ -48,7 +48,7 @@
 | Guide | Guia |
 | Reward | Recompensa |
 | Professor / Prof. | Professor / Prof. |
-| Research Institute / Laboratory | Research Institute (dimensão) / Laboratório |
+| Research Institute / Laboratory | Instituto de Pesquisa (dimensão do Pokéverie; completo: Instituto de Pesquisa do Professor P1nero) / Laboratório |
 | Trainer Association | Associação de Treinadores |
 | Trainer's Home | Lar dos Treinadores |
 | Receptionist | Recepcionista |
@@ -57,7 +57,7 @@
 | Battle Tower / Battle Frontier | Torre de Batalha / Fronteira de Batalha |
 | Safari Zone | Zona Safari |
 | Arcade | Fliperama |
-| Lapilaz City | Lapilaz City (dimensão; "em Lapilaz City", "de Lapilaz City") |
+| Lapilaz City | Cidade de Lapilaz nos rótulos (títulos, Waystones, âncora de teletransporte); Lapilaz no texto ("em Lapilaz", "Centro Pokémon de Lapilaz", "de volta a Lapilaz") |
 | Silverpine Inn | Pousada Silverpine |
 | Wyrm's Rest | Wyrm's Rest (nome próprio) |
 | Team Shadow / Grunt / Admin / Elite / Sage | Equipe Shadow / Recruta / Administrador(a) / Elite / Sábio |
@@ -79,10 +79,10 @@
 | Distortion World | Distortion World |
 | Nomes de biomas e estruturas (vanilla e de mods) | sempre em inglês, no rótulo e no texto: Snowy Plains, Ocean Monument, Jungle Temple, Spear Pillar, Sky Pillar, Crown Shrine… (artigo pelo gênero em PT: "no Ocean Monument", "na Burned Tower") |
 | Accuracy / Priority / Contact (atributos do golpe) | Precisão / Prioridade / Contato (a precisão de um golpe não é o stat Accuracy) |
-| Lugares exclusivos do Pokéverie (estruturas do próprio Core ou nomes que só existem na história) | em PT-BR: Santuário de Ilex, Esconderijo da Equipe Shadow, Ilha da Liberdade, Ilha Distante, Covil Temido, Mina de Mega Pedras, Mosteiro do Mestre Tongbi, Ultrafloresta, Ultrarruína. Estruturas de outros mods com o mesmo nome do mod (Legendary Monuments, Path to Legends, Mowzie's Mobs, The Lost Castle, Mega Showdown…) seguem em inglês |
+| Lugares exclusivos do Pokéverie (estruturas do próprio Core ou nomes que só existem na história) | em PT-BR: Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa, Salão de Kitakami, Santuário de Ilex, Esconderijo da Equipe Shadow, Ilha da Liberdade, Ilha Distante, Covil Temido, Mina de Mega Pedras, Mosteiro do Mestre Tongbi, Ultrafloresta, Ultrarruína. Estruturas de outros mods com o mesmo nome do mod (Legendary Monuments, Path to Legends, Mowzie's Mobs, The Lost Castle, Mega Showdown…) seguem em inglês |
 | Happiness / Egg Group (resumo do Party Extras) | Felicidade / Grupo de Ovo |
 | Categorias de bioma (CobbleNav, Bússola do Explorador, Cobbledex) | também em inglês: Forest, Cold, Magical, Warm Ocean, Nether Basalt, Badlands… |
-| Nomes de dimensões (vanilla e de mods) | sempre em inglês: Bell Tower, Hyperspace Lumiose, Ultra Megalopolis, Grand Underground, Hall of Origin, Union Room, The Safari… |
+| Nomes de dimensões (vanilla e de mods) | sempre em inglês, exceto as dimensões do próprio Pokéverie (acima): Bell Tower, Hyperspace Lumiose, Ultra Megalopolis, Grand Underground, Hall of Origin, Union Room, The Safari… |
 | HP | HP |
 | Waypoint / deathpoint | waypoint / deathpoint |
 | sub-world / world map | submundo / mapa-múndi |
