@@ -1,4 +1,5 @@
 {
+  "menu.title.beyonddimensions.dimensionnetmenu": "Rede",
   "menu.title.beyonddimensions.restocker_menu": "Reabastecedor da rede",
   "menu.label.beyonddimensions.restock_slots": "Espaços de reabastecimento",
   "tooltip.beyonddimensions.network_open_key": "Pressione [%s] para abrir a rede dimensional",
