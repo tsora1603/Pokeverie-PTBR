@@ -68,7 +68,7 @@
 | New Game+ | Novo Jogo+ |
 | Free Mode | Modo Livre |
 | Difficulty: Baby / Easy / Normal / Hard / All-Hard | Bebê / Fácil / Normal / Difícil / Tudo Difícil |
-| Waystone | Obelisco (termo do próprio mod) |
+| Waystone / Portstone / Sharestone | Waystone / Portstone / Sharestone, femininos ("a Waystone", "Sharestone Vermelha", "uma Waystone ativada") |
 | Warp Stone / Warp Plate / Twinbound Feather | Pedra de Teletransporte / Placa de Teletransporte / Pena Gêmea |
 | Mega Evolution / Mega Evolve | Megaevolução / megaevoluir ("Permite que Absol megaevolua em Mega Absol") |
 | Ultra Beast / Ultra Space | Ultracriatura / Ultra Space |
@@ -118,7 +118,7 @@
 | Delete / Reset | Excluir / Redefinir (não "Deletar", "Repor") |
 | Berry | Fruta, com o nome adaptado de [`FRUTAS.md`](FRUTAS.md) (Fruta Laran, Fruta Pêsso, Frutas Saciantes…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
 | Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
-| Smartphone / App | Smartphone / App |
+| Smartphone / Phone / App | celular / app ("Celular Vermelho", "Abrir Celular", "loja de celulares"); Rotom Phone fica em inglês |
 
 ## Personagens (nomes mantidos)
 
