@@ -108,7 +108,7 @@
 | LOD, Chunk, Thread | LOD, chunk, thread (Distant Horizons e Turbo) |
 | Seed (do mundo) | semente |
 | Delete / Reset | Excluir / Redefinir (não "Deletar", "Repor") |
-| Berry | Fruta (Fruta Oran, Frutas Vermelhas…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
+| Berry | Fruta, com o nome adaptado de [`FRUTAS.md`](FRUTAS.md) (Fruta Laran, Fruta Pêsso, Frutas Saciantes…); as bagas do Minecraft mantêm o nome oficial (Bagas doces, Bagas brilhantes) |
 | Charta: Spades / Hearts / Clubs / Diamonds | Espadas / Copas / Paus / Ouros |
 | Smartphone / App | Smartphone / App |
 
