@@ -22,263 +22,280 @@
     "en": "Biomes O' Plenty"
   },
   "biome.biomesoplenty.aspen_glade": {
-    "en": "Aspen Glade"
+    "en": "Aspen Glade",
+    "keep": true
   },
   "biome.biomesoplenty.auroral_garden": {
-    "en": "Auroral Garden"
+    "en": "Auroral Garden",
+    "keep": true
   },
   "biome.biomesoplenty.bayou": {
-    "en": "Bayou"
+    "en": "Bayou",
+    "keep": true
   },
   "biome.biomesoplenty.bog": {
     "en": "Bog",
-    "mod": "Brejo"
+    "keep": true
   },
   "biome.biomesoplenty.cold_desert": {
     "en": "Cold Desert",
-    "mod": "Deserto frio"
+    "keep": true
   },
   "biome.biomesoplenty.coniferous_forest": {
     "en": "Coniferous Forest",
-    "mod": "Floresta de coníferas"
+    "keep": true
   },
   "biome.biomesoplenty.crag": {
     "en": "Crag",
-    "mod": "Penhasco"
+    "keep": true
   },
   "biome.biomesoplenty.crystalline_chasm": {
     "en": "Crystalline Chasm",
-    "mod": "Abismo cristalino"
+    "keep": true
   },
   "biome.biomesoplenty.dead_forest": {
     "en": "Dead Forest",
-    "mod": "Floresta morta"
+    "keep": true
   },
   "biome.biomesoplenty.dryland": {
     "en": "Dryland",
-    "mod": "Terra seca"
+    "keep": true
   },
   "biome.biomesoplenty.dune_beach": {
     "en": "Dune Beach",
-    "mod": "Praia de duna"
+    "keep": true
   },
   "biome.biomesoplenty.end_corruption": {
-    "en": "End Corruption"
+    "en": "End Corruption",
+    "keep": true
   },
   "biome.biomesoplenty.end_reef": {
-    "en": "End Reef"
+    "en": "End Reef",
+    "keep": true
   },
   "biome.biomesoplenty.end_wilds": {
-    "en": "End Wilds"
+    "en": "End Wilds",
+    "keep": true
   },
   "biome.biomesoplenty.erupting_inferno": {
     "en": "Erupting Inferno",
-    "mod": "Erupção"
+    "keep": true
   },
   "biome.biomesoplenty.field": {
     "en": "Field",
-    "mod": "Campo"
+    "keep": true
   },
   "biome.biomesoplenty.fir_clearing": {
     "en": "Fir Clearing",
-    "mod": "Clareira de abetos"
+    "keep": true
   },
   "biome.biomesoplenty.floodplain": {
     "en": "Floodplain",
-    "mod": "Várzea"
+    "keep": true
   },
   "biome.biomesoplenty.forested_field": {
     "en": "Forested Field",
-    "mod": "Campo florestado"
+    "keep": true
   },
   "biome.biomesoplenty.fungal_jungle": {
     "en": "Fungal Jungle",
-    "mod": "Selva fúngica"
+    "keep": true
   },
   "biome.biomesoplenty.glowing_grotto": {
     "en": "Glowing Grotto",
-    "mod": "Gruta brilhante"
+    "keep": true
   },
   "biome.biomesoplenty.grassland": {
     "en": "Grassland",
-    "mod": "Campina"
+    "keep": true
   },
   "biome.biomesoplenty.gravel_beach": {
-    "en": "Gravel Beach"
+    "en": "Gravel Beach",
+    "keep": true
   },
   "biome.biomesoplenty.highland": {
     "en": "Highland",
-    "mod": "Planalto"
+    "keep": true
   },
   "biome.biomesoplenty.hot_springs": {
-    "en": "Hot Springs"
+    "en": "Hot Springs",
+    "keep": true
   },
   "biome.biomesoplenty.jacaranda_glade": {
-    "en": "Jacaranda Glade"
+    "en": "Jacaranda Glade",
+    "keep": true
   },
   "biome.biomesoplenty.jade_cliffs": {
     "en": "Jade Cliffs",
-    "mod": "Penhascos de jade"
+    "keep": true
   },
   "biome.biomesoplenty.lavender_field": {
     "en": "Lavender Field",
-    "mod": "Campo de lavandas"
+    "keep": true
   },
   "biome.biomesoplenty.lush_desert": {
     "en": "Lush Desert",
-    "mod": "Deserto exuberante"
+    "keep": true
   },
   "biome.biomesoplenty.lush_savanna": {
     "en": "Lush Savanna",
-    "mod": "Savana exuberante"
+    "keep": true
   },
   "biome.biomesoplenty.maple_woods": {
     "en": "Maple Woods",
-    "mod": "Floresta de bordos"
+    "keep": true
   },
   "biome.biomesoplenty.marsh": {
     "en": "Marsh",
-    "mod": "Pantanal"
+    "keep": true
   },
   "biome.biomesoplenty.mediterranean_forest": {
     "en": "Mediterranean Forest",
-    "mod": "Floresta mediterrânea"
+    "keep": true
   },
   "biome.biomesoplenty.moor": {
-    "en": "Moor"
+    "en": "Moor",
+    "keep": true
   },
   "biome.biomesoplenty.muskeg": {
     "en": "Muskeg",
-    "mod": "Lodaçal"
+    "keep": true
   },
   "biome.biomesoplenty.mystic_grove": {
     "en": "Mystic Grove",
-    "mod": "Bosque místico"
+    "keep": true
   },
   "biome.biomesoplenty.old_growth_dead_forest": {
     "en": "Old Growth Dead Forest",
-    "mod": "Floresta morta gigante"
+    "keep": true
   },
   "biome.biomesoplenty.old_growth_woodland": {
     "en": "Old Growth Woodland",
-    "mod": "Floresta antiga gigante"
+    "keep": true
   },
   "biome.biomesoplenty.ominous_woods": {
     "en": "Ominous Woods",
-    "mod": "Mata sinistra"
+    "keep": true
   },
   "biome.biomesoplenty.orchard": {
     "en": "Orchard",
-    "mod": "Pomar"
+    "keep": true
   },
   "biome.biomesoplenty.origin_valley": {
     "en": "Origin Valley",
-    "mod": "Vales originários"
+    "keep": true
   },
   "biome.biomesoplenty.overgrown_greens": {
-    "en": "Overgrown Greens"
+    "en": "Overgrown Greens",
+    "keep": true
   },
   "biome.biomesoplenty.pasture": {
     "en": "Pasture",
-    "mod": "Pasto"
+    "keep": true
   },
   "biome.biomesoplenty.prairie": {
     "en": "Prairie",
-    "mod": "Pradaria"
+    "keep": true
   },
   "biome.biomesoplenty.pumpkin_patch": {
     "en": "Pumpkin Patch",
-    "mod": "Canteiro de abóboras"
+    "keep": true
   },
   "biome.biomesoplenty.rainforest": {
     "en": "Rainforest",
-    "mod": "Floresta tropical"
+    "keep": true
   },
   "biome.biomesoplenty.redwood_forest": {
     "en": "Redwood Forest",
-    "mod": "Floresta vermelha"
+    "keep": true
   },
   "biome.biomesoplenty.rocky_rainforest": {
-    "en": "Rocky Rainforest"
+    "en": "Rocky Rainforest",
+    "keep": true
   },
   "biome.biomesoplenty.rocky_shrubland": {
     "en": "Rocky Shrubland",
-    "mod": "Arbustivo rochoso"
+    "keep": true
   },
   "biome.biomesoplenty.scrubland": {
     "en": "Scrubland",
-    "mod": "Cerrado"
+    "keep": true
   },
   "biome.biomesoplenty.seasonal_forest": {
     "en": "Seasonal Forest",
-    "mod": "Floresta sazonal"
+    "keep": true
   },
   "biome.biomesoplenty.shrubland": {
     "en": "Shrubland",
-    "mod": "Arbustivo"
+    "keep": true
   },
   "biome.biomesoplenty.snowblossom_grove": {
-    "en": "Snowblossom Grove"
+    "en": "Snowblossom Grove",
+    "keep": true
   },
   "biome.biomesoplenty.snowy_coniferous_forest": {
     "en": "Snowy Coniferous Forest",
-    "mod": "Floresta de coníferas nevada"
+    "keep": true
   },
   "biome.biomesoplenty.snowy_fir_clearing": {
     "en": "Snowy Fir Clearing",
-    "mod": "Clareira de abeto nevada"
+    "keep": true
   },
   "biome.biomesoplenty.snowy_maple_woods": {
     "en": "Snowy Maple Woods",
-    "mod": "Floresta de bordos nevada"
+    "keep": true
   },
   "biome.biomesoplenty.spider_nest": {
     "en": "Spider Nest",
-    "mod": "Ninho de aranhas"
+    "keep": true
   },
   "biome.biomesoplenty.tropics": {
     "en": "Tropics",
-    "mod": "Trópicos"
+    "keep": true
   },
   "biome.biomesoplenty.tundra": {
-    "en": "Tundra"
+    "en": "Tundra",
+    "keep": true
   },
   "biome.biomesoplenty.undergrowth": {
     "en": "Undergrowth",
-    "mod": "Subfloresta"
+    "keep": true
   },
   "biome.biomesoplenty.visceral_heap": {
     "en": "Visceral Heap",
-    "mod": "Vale visceral"
+    "keep": true
   },
   "biome.biomesoplenty.volcanic_plains": {
     "en": "Volcanic Plains",
-    "mod": "Planícies vulcânicas"
+    "keep": true
   },
   "biome.biomesoplenty.volcano": {
     "en": "Volcano",
-    "mod": "Vulcão"
+    "keep": true
   },
   "biome.biomesoplenty.wasteland": {
-    "en": "Wasteland"
+    "en": "Wasteland",
+    "keep": true
   },
   "biome.biomesoplenty.wasteland_steppe": {
-    "en": "Wasteland Steppe"
+    "en": "Wasteland Steppe",
+    "keep": true
   },
   "biome.biomesoplenty.wetland": {
     "en": "Wetland",
-    "mod": "Terra inculta"
+    "keep": true
   },
   "biome.biomesoplenty.wintry_origin_valley": {
-    "en": "Wintry Origin Valley"
+    "en": "Wintry Origin Valley",
+    "keep": true
   },
   "biome.biomesoplenty.withered_abyss": {
     "en": "Withered Abyss",
-    "mod": "Abismo decomposto"
+    "keep": true
   },
   "biome.biomesoplenty.woodland": {
     "en": "Woodland",
-    "mod": "Floresta antiga"
+    "keep": true
   },
   "item.biomesoplenty.blood_bucket": {
     "en": "Blood Bucket",

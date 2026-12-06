@@ -1344,15 +1344,15 @@
   },
   "biome.legendarymonuments.distortion_world_biome": {
     "en": "Distortion World",
-    "mod": "Mundo Distorcido"
+    "keep": true
   },
   "biome.legendarymonuments.dyna_plains": {
     "en": "Dyna Plains",
-    "mod": "Planícies Dyna"
+    "keep": true
   },
   "biome.legendarymonuments.plains_of_death": {
     "en": "Plains of Death",
-    "mod": "Planícies da Morte"
+    "keep": true
   },
   "tooltip.legendarymonuments.clear_bell": {
     "en": "Can be used to track the Pagoda with the Arc Phone",

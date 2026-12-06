@@ -42,7 +42,10 @@
     "^item\\.lost_lore\\.(?:mewtwo|typing)_ball$",
     "^item\\.pokeverie\\.(?:half_)?love_ball$",
     "^block\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_(?:small|gold)|union_room_pokeball)$",
-    "^gui\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_gold)\\.title$"
+    "^gui\\.cobblesafari\\.(?:auspicious_pokeball|auspiciouspokeball_gold)\\.title$",
+    "^biome\\.(?!cobblenav\\.)[^.]+\\.[^.]+$",
+    "^structure\\.[^.]+\\.[^.]+$",
+    "^jearchaeology\\.brush\\.structure\\."
   ],
   "namespaces": {
     "pokeverie": {

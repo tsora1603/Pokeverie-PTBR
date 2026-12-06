@@ -5594,7 +5594,7 @@
   },
   "biome.quark.glimmering_weald": {
     "en": "Glimmering Weald",
-    "mod": "Bosque Brilhante"
+    "keep": true
   },
   "tag.item.c.storage_blocks.apple": {
     "en": "Apple Storage Blocks",

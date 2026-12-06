@@ -77,6 +77,7 @@
 | Pasture / Virtual Pasture | Pastagem / Pastagem Virtual (feminino) |
 | Kitakami shrine caretaker | zelador (do santuário) |
 | Distortion World | Distortion World |
+| Nomes de biomas e estruturas (vanilla e de mods) | sempre em inglês, no rótulo e no texto: Snowy Plains, Ocean Monument, Jungle Temple, Spear Pillar, Sky Pillar, Crown Shrine… (artigo pelo gênero em PT: "no Ocean Monument", "na Burned Tower") |
 | Nomes de dimensões (vanilla e de mods) | sempre em inglês: Bell Tower, Hyperspace Lumiose, Ultra Megalopolis, Grand Underground, Hall of Origin, Union Room, The Safari… |
 | HP | HP |
 | Waypoint / deathpoint | waypoint / deathpoint |
@@ -103,7 +104,7 @@
 | Origin Forme | Forma de Origem |
 | Genesect Drives / Ogerpon Masks | Disco Incendiante, Congelante, Hídrico, Elétrico / Máscara da Lareira, da Nascente, do Alicerce |
 | Deepslate | Ardósia (Tijolos de ardósia, Minério de ferro de ardósia) |
-| End City / Ancient City | Cidade do End / Cidade ancestral |
+| End City / Ancient City | End City / Ancient City |
 | Compass / Explorer's Compass / Nature's Compass | Bússola / Bússola do Explorador / Bússola da Natureza |
 | Boat with Chest | Bote com baú |
 | Moon phases | Lua cheia, Gibosa minguante, Quarto minguante, Lua minguante, Lua nova, Lua crescente, Quarto crescente, Gibosa crescente |

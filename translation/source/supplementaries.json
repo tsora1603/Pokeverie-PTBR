@@ -2015,110 +2015,144 @@
     "en": "Jar"
   },
   "structure.minecraft.ancient_city": {
-    "en": "Ancient City"
+    "en": "Ancient City",
+    "keep": true
   },
   "structure.minecraft.bastion_remnant": {
-    "en": "Bastion Remnant"
+    "en": "Bastion Remnant",
+    "keep": true
   },
   "structure.minecraft.buried_treasure": {
-    "en": "Buried Treasure"
+    "en": "Buried Treasure",
+    "keep": true
   },
   "structure.minecraft.desert_pyramid": {
-    "en": "Desert Pyramid"
+    "en": "Desert Pyramid",
+    "keep": true
   },
   "structure.minecraft.end_city": {
-    "en": "End City"
+    "en": "End City",
+    "keep": true
   },
   "structure.minecraft.fortress": {
-    "en": "Nether Fortress"
+    "en": "Nether Fortress",
+    "keep": true
   },
   "structure.minecraft.igloo": {
-    "en": "Igloo"
+    "en": "Igloo",
+    "keep": true
   },
   "structure.minecraft.jungle_pyramid": {
-    "en": "Jungle Temple"
+    "en": "Jungle Temple",
+    "keep": true
   },
   "structure.minecraft.mansion": {
-    "en": "Woodland Mansion"
+    "en": "Woodland Mansion",
+    "keep": true
   },
   "structure.minecraft.mineshaft": {
-    "en": "Mineshaft"
+    "en": "Mineshaft",
+    "keep": true
   },
   "structure.minecraft.mineshaft_mesa": {
-    "en": "Badlands Mineshaft"
+    "en": "Badlands Mineshaft",
+    "keep": true
   },
   "structure.minecraft.monument": {
-    "en": "Ocean Monument"
+    "en": "Ocean Monument",
+    "keep": true
   },
   "structure.minecraft.nether_fossil": {
-    "en": "Nether Fossil"
+    "en": "Nether Fossil",
+    "keep": true
   },
   "structure.minecraft.ocean_ruin_cold": {
-    "en": "Cold Ocean Ruins"
+    "en": "Cold Ocean Ruins",
+    "keep": true
   },
   "structure.minecraft.ocean_ruin_warm": {
-    "en": "Warm Ocean Ruins"
+    "en": "Warm Ocean Ruins",
+    "keep": true
   },
   "structure.minecraft.pillager_outpost": {
-    "en": "Pillager Outpost"
+    "en": "Pillager Outpost",
+    "keep": true
   },
   "structure.minecraft.ruined_portal": {
-    "en": "Ruined Portal"
+    "en": "Ruined Portal",
+    "keep": true
   },
   "structure.minecraft.ruined_portal_desert": {
-    "en": "Desert Ruined Portal"
+    "en": "Desert Ruined Portal",
+    "keep": true
   },
   "structure.minecraft.ruined_portal_jungle": {
-    "en": "Jungle Ruined Portal"
+    "en": "Jungle Ruined Portal",
+    "keep": true
   },
   "structure.minecraft.ruined_portal_mountain": {
-    "en": "Mountain Ruined Portal"
+    "en": "Mountain Ruined Portal",
+    "keep": true
   },
   "structure.minecraft.ruined_portal_nether": {
-    "en": "Nether Ruined Portal"
+    "en": "Nether Ruined Portal",
+    "keep": true
   },
   "structure.minecraft.ruined_portal_ocean": {
-    "en": "Ocean Ruined Portal"
+    "en": "Ocean Ruined Portal",
+    "keep": true
   },
   "structure.minecraft.ruined_portal_swamp": {
-    "en": "Swamp Ruined Portal"
+    "en": "Swamp Ruined Portal",
+    "keep": true
   },
   "structure.minecraft.shipwreck": {
-    "en": "Shipwreck"
+    "en": "Shipwreck",
+    "keep": true
   },
   "structure.minecraft.shipwreck_beached": {
-    "en": "Beached Shipwreck"
+    "en": "Beached Shipwreck",
+    "keep": true
   },
   "structure.minecraft.stronghold": {
-    "en": "Stronghold"
+    "en": "Stronghold",
+    "keep": true
   },
   "structure.minecraft.swamp_hut": {
-    "en": "Swamp Hut"
+    "en": "Swamp Hut",
+    "keep": true
   },
   "structure.minecraft.trail_ruins": {
-    "en": "Trail Ruins"
+    "en": "Trail Ruins",
+    "keep": true
   },
   "structure.minecraft.trial_chambers": {
-    "en": "Trial Chambers"
+    "en": "Trial Chambers",
+    "keep": true
   },
   "structure.minecraft.village_desert": {
-    "en": "Desert Village"
+    "en": "Desert Village",
+    "keep": true
   },
   "structure.minecraft.village_plains": {
-    "en": "Plains Village"
+    "en": "Plains Village",
+    "keep": true
   },
   "structure.minecraft.village_savanna": {
-    "en": "Savanna Village"
+    "en": "Savanna Village",
+    "keep": true
   },
   "structure.minecraft.village_snowy": {
-    "en": "Snowy Village"
+    "en": "Snowy Village",
+    "keep": true
   },
   "structure.minecraft.village_taiga": {
-    "en": "Taiga Village"
+    "en": "Taiga Village",
+    "keep": true
   },
   "structure.supplementaries.way_sign": {
     "en": "Way Sign",
-    "mod": "Placa de Sinalização"
+    "keep": true
   },
   "subtitles.supplementaries.bellows.blow": {
     "en": "Bellows blows",

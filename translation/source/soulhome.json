@@ -27,7 +27,8 @@
     "en": "Obtained SoulKey"
   },
   "biome.soulhome.soulhome": {
-    "en": "SoulHome"
+    "en": "SoulHome",
+    "keep": true
   },
   "category.basics": {
     "en": "Basics"

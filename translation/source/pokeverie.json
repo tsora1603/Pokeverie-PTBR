@@ -30222,7 +30222,7 @@
   },
   "structure.pokeverie.ilex_shrine": {
     "en": "Ilex Shrine",
-    "mod": "Santuário de Ilex"
+    "keep": true
   },
   "title.pokeverie.discord": {
     "en": "Discord"

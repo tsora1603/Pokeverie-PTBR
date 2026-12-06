@@ -1246,876 +1246,878 @@
   },
   "biome.the_bumblezone.the_bumblezone": {
     "en": "The Bumblezone",
-    "mod": "A Bumblezone"
+    "keep": true
   },
   "biome.terralith.alpha_islands": {
     "en": "Alpha Islands",
-    "mod": "Ilhas Alfa"
+    "keep": true
   },
   "biome.terralith.alpha_islands_winter": {
     "en": "Alpha Islands (Winter)",
-    "mod": "Ilhas Alfa (Inverno)"
+    "keep": true
   },
   "biome.terralith.alpine_grove": {
     "en": "Alpine Grove",
-    "mod": "Bosque Alpino"
+    "keep": true
   },
   "biome.terralith.alpine_highlands": {
     "en": "Alpine Highlands",
-    "mod": "Planalto Alpino"
+    "keep": true
   },
   "biome.terralith.amethyst_canyon": {
     "en": "Amethyst Canyon",
-    "mod": "Cânion de Ametista"
+    "keep": true
   },
   "biome.terralith.amethyst_rainforest": {
     "en": "Amethyst Rainforest",
-    "mod": "Floresta Tropical de Ametista"
+    "keep": true
   },
   "biome.terralith.ancient_sands": {
     "en": "Ancient Sands",
-    "mod": "Areias Antigas"
+    "keep": true
   },
   "biome.terralith.arid_highlands": {
     "en": "Arid Highlands",
-    "mod": "Planalto Árido"
+    "keep": true
   },
   "biome.terralith.ashen_savanna": {
     "en": "Ashen Savanna",
-    "mod": "Savana Cinzenta"
+    "keep": true
   },
   "biome.terralith.basalt_cliffs": {
     "en": "Basalt Cliffs",
-    "mod": "Penhascos de Basalto"
+    "keep": true
   },
   "biome.terralith.birch_taiga": {
     "en": "Birch Taiga",
-    "mod": "Taiga de Bétula"
+    "keep": true
   },
   "biome.terralith.blooming_plateau": {
     "en": "Blooming Plateau",
-    "mod": "Platô Florido"
+    "keep": true
   },
   "biome.terralith.blooming_valley": {
     "en": "Blooming Valley",
-    "mod": "Vale Florido"
+    "keep": true
   },
   "biome.terralith.brushland": {
     "en": "Brushland",
-    "mod": "Mato"
+    "keep": true
   },
   "biome.terralith.bryce_canyon": {
     "en": "Bryce Canyon",
-    "mod": "Cânion Bryce"
+    "keep": true
   },
   "biome.terralith.caldera": {
     "en": "Caldera",
-    "mod": "Caldeira"
+    "keep": true
   },
   "biome.terralith.cloud_forest": {
     "en": "Cloud Forest",
-    "mod": "Floresta de Nuvens"
+    "keep": true
   },
   "biome.terralith.cold_shrubland": {
     "en": "Cold Shrubland",
-    "mod": "Mato Frio"
+    "keep": true
   },
   "biome.terralith.desert_canyon": {
     "en": "Desert Canyon",
-    "mod": "Cânion do Deserto"
+    "keep": true
   },
   "biome.terralith.desert_oasis": {
     "en": "Desert Oasis",
-    "mod": "Oásis do Deserto"
+    "keep": true
   },
   "biome.terralith.desert_spires": {
     "en": "Desert Spires",
-    "mod": "Pináculos do Deserto"
+    "keep": true
   },
   "biome.terralith.emerald_peaks": {
     "en": "Emerald Peaks",
-    "mod": "Picos Esmeralda"
+    "keep": true
   },
   "biome.terralith.forested_highlands": {
     "en": "Forested Highlands",
-    "mod": "Planalto Florestado"
+    "keep": true
   },
   "biome.terralith.fractured_savanna": {
     "en": "Fractured Savanna",
-    "mod": "Savana Fraturada"
+    "keep": true
   },
   "biome.terralith.frozen_cliffs": {
     "en": "Frozen Cliffs",
-    "mod": "Penhascos Congelados"
+    "keep": true
   },
   "biome.terralith.glacial_chasm": {
     "en": "Glacial Chasm",
-    "mod": "Abismo Glacial"
+    "keep": true
   },
   "biome.terralith.granite_cliffs": {
     "en": "Granite Cliffs",
-    "mod": "Penhascos de Granito"
+    "keep": true
   },
   "biome.terralith.gravel_beach": {
     "en": "Gravel Beach",
-    "mod": "Praia de Cascalho"
+    "keep": true
   },
   "biome.terralith.gravel_desert": {
     "en": "Gravel Desert",
-    "mod": "Deserto de Cascalho"
+    "keep": true
   },
   "biome.terralith.haze_mountain": {
     "en": "Haze Mountain",
-    "mod": "Montanha de Névoa"
+    "keep": true
   },
   "biome.terralith.highlands": {
     "en": "Highlands",
-    "mod": "Planalto"
+    "keep": true
   },
   "biome.terralith.hot_shrubland": {
     "en": "Hot Shrubland",
-    "mod": "Mato Quente"
+    "keep": true
   },
   "biome.terralith.ice_marsh": {
     "en": "Ice Marsh",
-    "mod": "Pântano de Gelo"
+    "keep": true
   },
   "biome.terralith.jungle_mountains": {
     "en": "Jungle Mountains",
-    "mod": "Montanhas da Selva"
+    "keep": true
   },
   "biome.terralith.lavender_forest": {
     "en": "Lavender Forest",
-    "mod": "Floresta de Lavanda"
+    "keep": true
   },
   "biome.terralith.lavender_valley": {
     "en": "Lavender Valley",
-    "mod": "Vale de Lavanda"
+    "keep": true
   },
   "biome.terralith.lush_desert": {
     "en": "Lush Desert",
-    "mod": "Deserto Exuberante"
+    "keep": true
   },
   "biome.terralith.lush_valley": {
     "en": "Lush Valley",
-    "mod": "Vale Exuberante"
+    "keep": true
   },
   "biome.terralith.mirage_isles": {
     "en": "Mirage Isles",
-    "mod": "Ilhas Miragem"
+    "keep": true
   },
   "biome.terralith.moonlight_grove": {
     "en": "Moonlight Grove",
-    "mod": "Bosque de Luar"
+    "keep": true
   },
   "biome.terralith.moonlight_valley": {
     "en": "Moonlight Valley",
-    "mod": "Vale de Luar"
+    "keep": true
   },
   "biome.terralith.mountain_steppe": {
     "en": "Mountain Steppe",
-    "mod": "Estepe da Montanha"
+    "keep": true
   },
   "biome.terralith.orchid_swamp": {
     "en": "Orchid Swamp",
-    "mod": "Pântano de Orquídeas"
+    "keep": true
   },
   "biome.terralith.painted_mountains": {
     "en": "Painted Mountains",
-    "mod": "Montanhas Pintadas"
+    "keep": true
   },
   "biome.terralith.red_oasis": {
     "en": "Red Oasis",
-    "mod": "Oásis Vermelho"
+    "keep": true
   },
   "biome.terralith.rocky_jungle": {
     "en": "Rocky Jungle",
-    "mod": "Selva Rochosa"
+    "keep": true
   },
   "biome.terralith.rocky_mountains": {
     "en": "Rocky Mountains",
-    "mod": "Montanhas Rochosas"
+    "keep": true
   },
   "biome.terralith.rocky_shrubland": {
     "en": "Rocky Shrubland",
-    "mod": "Mato Rochoso"
+    "keep": true
   },
   "biome.terralith.sakura_grove": {
     "en": "Sakura Grove",
-    "mod": "Bosque de Sakura"
+    "keep": true
   },
   "biome.terralith.sakura_valley": {
     "en": "Sakura Valley",
-    "mod": "Vale de Sakura"
+    "keep": true
   },
   "biome.terralith.sandstone_valley": {
     "en": "Sandstone Valley",
-    "mod": "Vale de Arenito"
+    "keep": true
   },
   "biome.terralith.savanna_badlands": {
     "en": "Savanna Badlands",
-    "mod": "Terras Áridas da Savana"
+    "keep": true
   },
   "biome.terralith.savanna_slopes": {
     "en": "Savanna Slopes",
-    "mod": "Declives da Savana"
+    "keep": true
   },
   "biome.terralith.scarlet_mountains": {
     "en": "Scarlet Mountains",
-    "mod": "Montanhas Escarlate"
+    "keep": true
   },
   "biome.terralith.shield_clearing": {
     "en": "Shield Clearing",
-    "mod": "Clareira do Escudo"
+    "keep": true
   },
   "biome.terralith.shield": {
     "en": "Shield",
-    "mod": "Escudo"
+    "keep": true
   },
   "biome.terralith.shrubland": {
     "en": "Shrubland",
-    "mod": "Mato"
+    "keep": true
   },
   "biome.terralith.siberian_grove": {
     "en": "Siberian Grove",
-    "mod": "Bosque Siberiano"
+    "keep": true
   },
   "biome.terralith.siberian_taiga": {
     "en": "Siberian Taiga",
-    "mod": "Taiga Siberiana"
+    "keep": true
   },
   "biome.terralith.skylands": {
     "en": "Skylands",
-    "mod": "Ilhas do Céu"
+    "keep": true
   },
   "biome.terralith.skylands_autumn": {
     "en": "Skylands (Autumn)",
-    "mod": "Ilhas do Céu (Outono)"
+    "keep": true
   },
   "biome.terralith.skylands_spring": {
     "en": "Skylands (Spring)",
-    "mod": "Ilhas do Céu (Primavera)"
+    "keep": true
   },
   "biome.terralith.skylands_summer": {
     "en": "Skylands (Summer)",
-    "mod": "Ilhas do Céu (Verão)"
+    "keep": true
   },
   "biome.terralith.skylands_winter": {
     "en": "Skylands (Winter)",
-    "mod": "Ilhas do Céu (Inverno)"
+    "keep": true
   },
   "biome.terralith.snowy_badlands": {
     "en": "Snowy Badlands",
-    "mod": "Terras Áridas Nevadas"
+    "keep": true
   },
   "biome.terralith.snowy_cherry_grove": {
     "en": "Snowy Cherry Grove",
-    "mod": "Bosque de Cerejeiras Nevado"
+    "keep": true
   },
   "biome.terralith.snowy_maple_forest": {
     "en": "Snowy Maple Forest",
-    "mod": "Floresta de Bordo Nevada"
+    "keep": true
   },
   "biome.terralith.snowy_shield": {
     "en": "Snowy Shield",
-    "mod": "Escudo Nevado"
+    "keep": true
   },
   "biome.terralith.steppe": {
     "en": "Steppe",
-    "mod": "Estepe"
+    "keep": true
   },
   "biome.terralith.stony_spires": {
     "en": "Stony Spires",
-    "mod": "Pináculos Rochosos"
+    "keep": true
   },
   "biome.terralith.temperate_highlands": {
     "en": "Temperate Highlands",
-    "mod": "Planalto Temperado"
+    "keep": true
   },
   "biome.terralith.tropical_jungle": {
     "en": "Tropical Jungle",
-    "mod": "Selva Tropical"
+    "keep": true
   },
   "biome.terralith.valley_clearing": {
     "en": "Valley Clearing",
-    "mod": "Clareira do Vale"
+    "keep": true
   },
   "biome.terralith.volcanic_crater": {
     "en": "Volcanic Crater",
-    "mod": "Cratera Vulcânica"
+    "keep": true
   },
   "biome.terralith.volcanic_peaks": {
     "en": "Volcanic Peaks",
-    "mod": "Picos Vulcânicos"
+    "keep": true
   },
   "biome.terralith.warm_river": {
     "en": "Warm River",
-    "mod": "Rio Quente"
+    "keep": true
   },
   "biome.terralith.warped_mesa": {
     "en": "Warped Mesa",
-    "mod": "Mesa Distorcida"
+    "keep": true
   },
   "biome.terralith.white_cliffs": {
     "en": "White Cliffs",
-    "mod": "Penhascos Brancos"
+    "keep": true
   },
   "biome.terralith.white_mesa": {
     "en": "White Mesa",
-    "mod": "Mesa Branca"
+    "keep": true
   },
   "biome.terralith.windswept_spires": {
     "en": "Windswept Spires",
-    "mod": "Pináculos Varridos pelo Vento"
+    "keep": true
   },
   "biome.terralith.wintry_forest": {
     "en": "Wintry Forest",
-    "mod": "Floresta Invernal"
+    "keep": true
   },
   "biome.terralith.wintry_lowlands": {
     "en": "Wintry Lowlands",
-    "mod": "Terras Baixas Invernais"
+    "keep": true
   },
   "biome.terralith.yellowstone": {
-    "en": "Yellowstone"
+    "en": "Yellowstone",
+    "keep": true
   },
   "biome.terralith.yosemite_cliffs": {
     "en": "Yosemite Cliffs",
-    "mod": "Penhascos de Yosemite"
+    "keep": true
   },
   "biome.terralith.yosemite_lowlands": {
     "en": "Yosemite Lowlands",
-    "mod": "Terras Baixas de Yosemite"
+    "keep": true
   },
   "biome.terralith.cave/andesite_caves": {
     "en": "Andesite Caves",
-    "mod": "Cavernas de Andesito"
+    "keep": true
   },
   "biome.terralith.cave/desert_caves": {
     "en": "Desert Caves",
-    "mod": "Cavernas do Deserto"
+    "keep": true
   },
   "biome.terralith.cave/diorite_caves": {
     "en": "Diorite Caves",
-    "mod": "Cavernas de Diorito"
+    "keep": true
   },
   "biome.terralith.cave/fungal_caves": {
     "en": "Fungal Caves",
-    "mod": "Cavernas Fúngicas"
+    "keep": true
   },
   "biome.terralith.cave/granite_caves": {
     "en": "Granite Caves",
-    "mod": "Cavernas de Granito"
+    "keep": true
   },
   "biome.terralith.cave/ice_caves": {
     "en": "Ice Caves",
-    "mod": "Cavernas de Gelo"
+    "keep": true
   },
   "biome.terralith.cave/infested_caves": {
     "en": "Infested Caves",
-    "mod": "Cavernas Infestadas"
+    "keep": true
   },
   "biome.terralith.cave/thermal_caves": {
     "en": "Thermal Caves",
-    "mod": "Cavernas Termais"
+    "keep": true
   },
   "biome.terralith.cave/underground_jungle": {
     "en": "Underground Jungle",
-    "mod": "Selva Subterrânea"
+    "keep": true
   },
   "biome.terralith.cave/crystal_caves": {
     "en": "Crystal Caves",
-    "mod": "Cavernas de Cristal"
+    "keep": true
   },
   "biome.terralith.cave/deep_caves": {
     "en": "Deep Caves",
-    "mod": "Cavernas Profundas"
+    "keep": true
   },
   "biome.terralith.cave/frostfire_caves": {
     "en": "Frostfire Caves",
-    "mod": "Cavernas de Fogo de Gelo"
+    "keep": true
   },
   "biome.terralith.cave/mantle_caves": {
     "en": "Mantle Caves",
-    "mod": "Cavernas do Manto"
+    "keep": true
   },
   "biome.terralith.cave/tuff_caves": {
     "en": "Tuff Caves",
-    "mod": "Cavernas de Tufo"
+    "keep": true
   },
   "biome.incendium.ash_barrens": {
     "en": "Ash Barrens",
-    "mod": "Ermos de Cinzas"
+    "keep": true
   },
   "biome.incendium.infernal_dunes": {
     "en": "Infernal Dunes",
-    "mod": "Dunas Infernais"
+    "keep": true
   },
   "biome.incendium.inverted_forest": {
     "en": "Inverted Forest",
-    "mod": "Floresta Invertida"
+    "keep": true
   },
   "biome.incendium.quartz_flats": {
     "en": "Quartz Flats",
-    "mod": "Planícies de Quartzo"
+    "keep": true
   },
   "biome.incendium.toxic_heap": {
     "en": "Toxic Heap",
-    "mod": "Monte Tóxico"
+    "keep": true
   },
   "biome.incendium.volcanic_deltas": {
     "en": "Volcanic Deltas",
-    "mod": "Deltas Vulcânicos"
+    "keep": true
   },
   "biome.incendium.weeping_valley": {
     "en": "Weeping Valley",
-    "mod": "Vale Choroso"
+    "keep": true
   },
   "biome.incendium.withered_forest": {
     "en": "Withered Forest",
-    "mod": "Floresta Murcha"
+    "keep": true
   },
   "biome.galosphere.crystal_canyons": {
     "en": "Crystal Canyons",
-    "mod": "Cânions de Cristal"
+    "keep": true
   },
   "biome.galosphere.lichen_caves": {
     "en": "Lichen Caves",
-    "mod": "Cavernas de Líquen"
+    "keep": true
   },
   "biome.galosphere.pink_salt_caves": {
     "en": "Pink Salt Caves",
-    "mod": "Cavernas de Sal Rosa"
+    "keep": true
   },
   "biome.nullscape.crystal_peaks": {
     "en": "Crystal Peaks",
-    "mod": "Picos de Cristal"
+    "keep": true
   },
   "biome.nullscape.shadowlands": {
     "en": "Shadowlands",
-    "mod": "Terras Sombrias"
+    "keep": true
   },
   "biome.nullscape.void_barrens": {
     "en": "Void Barrens",
-    "mod": "Ermos do Vazio"
+    "keep": true
   },
   "structure.cobblenav.ancient_city": {
     "en": "Ancient City",
-    "mod": "Cidade Antiga"
+    "keep": true
   },
   "structure.cobblenav.bastion_remnant": {
     "en": "Bastion Remnant",
-    "mod": "Resquício de Bastion"
+    "keep": true
   },
   "structure.cobblenav.buried_treasure": {
     "en": "Buried Treasure",
-    "mod": "Tesouro Enterrado"
+    "keep": true
   },
   "structure.cobblenav.end_city": {
     "en": "End City",
-    "mod": "Cidade do End"
+    "keep": true
   },
   "structure.cobblenav.fortress": {
     "en": "Nether Fortress",
-    "mod": "Fortaleza do Nether"
+    "keep": true
   },
   "structure.cobblenav.mansion": {
     "en": "Woodland Mansion",
-    "mod": "Mansão da Floresta"
+    "keep": true
   },
   "structure.cobblenav.mineshaft_mesa": {
     "en": "Mesa Mineshaft",
-    "mod": "Mina Abandonada da Mesa"
+    "keep": true
   },
   "structure.cobblenav.monument": {
     "en": "Ocean Monument",
-    "mod": "Monumento Oceânico"
+    "keep": true
   },
   "structure.cobblenav.nether_fossil": {
     "en": "Nether Fossil",
-    "mod": "Fóssil do Nether"
+    "keep": true
   },
   "structure.cobblenav.ocean_ruin_cold": {
     "en": "Cold Ocean Ruin",
-    "mod": "Ruína Oceânica Fria"
+    "keep": true
   },
   "structure.cobblenav.ocean_ruin_warm": {
     "en": "Warm Ocean Ruin",
-    "mod": "Ruína Oceânica Quente"
+    "keep": true
   },
   "structure.cobblenav.pillager_outpost": {
     "en": "Pillager Outpost",
-    "mod": "Posto Avanaçado de Saqueador"
+    "keep": true
   },
   "structure.cobblenav.ruined_portal_desert": {
     "en": "Ruined Portal in Desert",
-    "mod": "Portal em Ruínas no Deserto"
+    "keep": true
   },
   "structure.cobblenav.ruined_portal_jungle": {
     "en": "Ruined Portal in Jungle",
-    "mod": "Portal em Ruínas na Selva"
+    "keep": true
   },
   "structure.cobblenav.ruined_portal_mountain": {
     "en": "Ruined Portal in Mountain",
-    "mod": "Portal em Ruínas na Montanha"
+    "keep": true
   },
   "structure.cobblenav.ruined_portal_nether": {
     "en": "Ruined Portal in Nether",
-    "mod": "Portal em Ruínas no Nether"
+    "keep": true
   },
   "structure.cobblenav.ruined_portal_ocean": {
     "en": "Ruined Portal in Ocean",
-    "mod": "Portal em Ruínas no Oceano"
+    "keep": true
   },
   "structure.cobblenav.ruined_portal_swamp": {
     "en": "Ruined Portal in Swamp",
-    "mod": "Portal em Ruínas no Pântano"
+    "keep": true
   },
   "structure.cobblenav.shipwreck_beached": {
     "en": "Beached Shipwreck",
-    "mod": "Naufrágio Encalhado"
+    "keep": true
   },
   "structure.cobblenav.stronghold": {
     "en": "Stronghold",
-    "mod": "Fortaleza"
+    "keep": true
   },
   "structure.cobblenav.desert_pyramid": {
     "en": "Desert Pyramid",
-    "mod": "Pirâmide do Deserto"
+    "keep": true
   },
   "structure.cobblenav.igloo": {
     "en": "Igloo",
-    "mod": "Iglu"
+    "keep": true
   },
   "structure.cobblenav.jungle_pyramid": {
     "en": "Jungle Pyramid",
-    "mod": "Pirâmide da Selva"
+    "keep": true
   },
   "structure.cobblenav.swamp_hut": {
     "en": "Swamp Hut",
-    "mod": "Cabana do Pântano"
+    "keep": true
   },
   "structure.cobblenav.trail_ruins": {
     "en": "Trail Ruins",
-    "mod": "Ruínas da Trilha"
+    "keep": true
   },
   "structure.cobblenav.village_desert": {
     "en": "Desert Village",
-    "mod": "Vila do Deserto"
+    "keep": true
   },
   "structure.cobblenav.village_plains": {
     "en": "Plains Village",
-    "mod": "Vila das Planícies"
+    "keep": true
   },
   "structure.cobblenav.village_savanna": {
     "en": "Savanna Village",
-    "mod": "Vila da Savana"
+    "keep": true
   },
   "structure.cobblenav.village_snowy": {
     "en": "Snowy Village",
-    "mod": "Vila Nevada"
+    "keep": true
   },
   "structure.cobblenav.village_taiga": {
     "en": "Taiga Village",
-    "mod": "Vila da Taiga"
+    "keep": true
   },
   "structure.cobblenav.cats_spawn_as_black": {
     "en": "Cats Spawn as Black",
-    "mod": "Gatos Geram como Pretos"
+    "keep": true
   },
   "structure.cobblenav.cats_spawn_in": {
     "en": "Cats Spawn In",
-    "mod": "Gatos Geram em"
+    "keep": true
   },
   "structure.cobblenav.dolphin_located": {
     "en": "Dolphin Located",
-    "mod": "Golfinho Localizado"
+    "keep": true
   },
   "structure.cobblenav.eye_of_ender_located": {
     "en": "Eye of Ender Located",
-    "mod": "Olho do Ender Localizado"
+    "keep": true
   },
   "structure.cobblenav.mineshaft": {
     "en": "Mineshaft",
-    "mod": "Mina Abandonada"
+    "keep": true
   },
   "structure.cobblenav.ocean_ruin": {
     "en": "Ocean Ruin",
-    "mod": "Ruína Oceânica"
+    "keep": true
   },
   "structure.cobblenav.on_ocean_explorer_maps": {
     "en": "On Ocean Explorer Maps",
-    "mod": "Em Mapas de Explorador do Oceano"
+    "keep": true
   },
   "structure.cobblenav.on_treasure_maps": {
     "en": "On Treasure Maps",
-    "mod": "Em Mapas de Tesouro"
+    "keep": true
   },
   "structure.cobblenav.on_woodland_explorer_maps": {
     "en": "On Woodland Explorer Maps",
-    "mod": "Em Mapas de Explorador da Floresta"
+    "keep": true
   },
   "structure.cobblenav.ruined_portal": {
     "en": "Ruined Portal",
-    "mod": "Portal em Ruínas"
+    "keep": true
   },
   "structure.cobblenav.shipwreck": {
     "en": "Shipwreck",
-    "mod": "Naufrágio"
+    "keep": true
   },
   "structure.cobblenav.village": {
     "en": "Village",
-    "mod": "Vila"
+    "keep": true
   },
   "structure.cobblenav.fishing_boat": {
     "en": "Fishing Boat",
-    "mod": "Barco de Pesca"
+    "keep": true
   },
   "structure.cobblenav.fossil": {
     "en": "Fossil",
-    "mod": "Fóssil"
+    "keep": true
   },
   "structure.cobblenav.gimmi_tower": {
     "en": "Gimmi Tower",
-    "mod": "Torre Gimmi"
+    "keep": true
   },
   "structure.cobblenav.ruin": {
     "en": "Ruin",
-    "mod": "Ruína"
+    "keep": true
   },
   "structure.cobblenav.shipwreck_cove": {
     "en": "Shipwreck Cove",
-    "mod": "Enseada de Naufrágio"
+    "keep": true
   },
   "structure.cobblenav.fossils/den": {
     "en": "Den",
-    "mod": "Toca"
+    "keep": true
   },
   "structure.cobblenav.fossils/misc": {
     "en": "Miscellaneous",
-    "mod": "Diversos"
+    "keep": true
   },
   "structure.cobblenav.fossils/pit": {
     "en": "Pit",
-    "mod": "Fosso"
+    "keep": true
   },
   "structure.cobblenav.fossils/pond": {
     "en": "Pond",
-    "mod": "Lagoa"
+    "keep": true
   },
   "structure.cobblenav.fossils/tree": {
     "en": "Tree",
-    "mod": "Árvore"
+    "keep": true
   },
   "structure.cobblenav.fossils/vent": {
     "en": "Vent",
-    "mod": "Ventilação"
+    "keep": true
   },
   "structure.cobblenav.ruins/arch": {
     "en": "Arch",
-    "mod": "Arco"
+    "keep": true
   },
   "structure.cobblenav.ruins/misc": {
     "en": "Miscellaneous",
-    "mod": "Diversos"
+    "keep": true
   },
   "structure.cobblenav.ruins/henges": {
-    "en": "Henges"
+    "en": "Henges",
+    "keep": true
   },
   "structure.cobblenav.ruins/tower": {
     "en": "Tower",
-    "mod": "Torre"
+    "keep": true
   },
   "structure.cobblenav.fishing_boat/warm_ocean": {
     "en": "Fishing Boat in Warm Ocean",
-    "mod": "Barco de Pesca no Oceano Quente"
+    "keep": true
   },
   "structure.cobblenav.fishing_boat/beach": {
     "en": "Fishing Boat on Beach",
-    "mod": "Barco de Pesca na Praia"
+    "keep": true
   },
   "structure.cobblenav.fishing_boat/deep_ocean": {
     "en": "Fishing Boat in Deep Ocean",
-    "mod": "Barco de Pesca no Oceano Profundo"
+    "keep": true
   },
   "structure.cobblenav.shipwreck_coves/submerged_shipwreck_cove": {
     "en": "Submerged Shipwreck Cove",
-    "mod": "Enseada de Naufrágio Submersa"
+    "keep": true
   },
   "structure.cobblenav.shipwreck_coves/lush_shipwreck_cove": {
     "en": "Lush Shipwreck Cove",
-    "mod": "Enseada de Naufrágio Exuberante"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_birch_tree": {
     "en": "Prehistoric Birch Tree",
-    "mod": "Árvore de Bétula Pré-histórica"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_dripstone_oasis": {
     "en": "Prehistoric Dripstone Oasis",
-    "mod": "Oásis de Pedra Gotejante Pré-histórico"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_enhydro_agate": {
     "en": "Prehistoric Enhydro Agate",
-    "mod": "Ágata Enhydro Pré-histórica"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_eroded_pillar": {
     "en": "Prehistoric Eroded Pillar",
-    "mod": "Pilar Erodido Pré-histórico"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_frozen_pond": {
     "en": "Prehistoric Frozen Pond",
-    "mod": "Lagoa Congelada Pré-histórica"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_frozen_spike": {
     "en": "Prehistoric Frozen Spike",
-    "mod": "Espigão Congelado Pré-histórico"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_hydrothermal_vents": {
     "en": "Prehistoric Hydrothermal Vents",
-    "mod": "Vents Hidrotermais Pré-históricos"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_lush_den": {
     "en": "Prehistoric Lush Den",
-    "mod": "Toca Exuberante Pré-histórica"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_mossy_pond": {
     "en": "Prehistoric Mossy Pond",
-    "mod": "Lagoa Musgosa Pré-histórica"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_mud_pit": {
     "en": "Prehistoric Mud Pit",
-    "mod": "Fosso de Lama Pré-histórico"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_oak_tree": {
     "en": "Prehistoric Oak Tree",
-    "mod": "Árvore de Carvalho Pré-histórica"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_powdered_deposit": {
     "en": "Prehistoric Powdered Deposit",
-    "mod": "Depósito Pulverizado Pré-histórico"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_preserved_skeleton": {
     "en": "Preserved Skeleton",
-    "mod": "Esqueleto Preservado"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_rooted_pit": {
     "en": "Rooted Pit",
-    "mod": "Fosso Enraizado"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_sandy_den": {
     "en": "Sandy Den",
-    "mod": "Toca Arenosa"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_spruce_tree": {
     "en": "Prehistoric Spruce Tree",
-    "mod": "Árvore de Abeto Pré-histórica"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_submerged_impact": {
     "en": "Submerged Impact",
-    "mod": "Impacto Submerso"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_submerged_spike": {
     "en": "Submerged Spike",
-    "mod": "Espigão Submerso"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_sunscorched_den": {
     "en": "Sunscorched Den",
-    "mod": "Toca Queimada pelo Sol"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_sunscorched_remains": {
     "en": "Sunscorched Remains",
-    "mod": "Restos Queimados pelo Sol"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_suspicious_mound": {
     "en": "Suspicious Mound",
-    "mod": "Mound Suspeito"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_underwater_fissure": {
     "en": "Underwater Fissure",
-    "mod": "Fissura Subaquática"
+    "keep": true
   },
   "structure.cobblenav.fossils/prehistoric_vibrant_hydrothermal_vents": {
     "en": "Vibrant Hydrothermal Vents",
-    "mod": "Vents Hidrotermais Vibrantes"
+    "keep": true
   },
   "structure.cobblenav.ruins/crumbling_arch_ruins": {
     "en": "Crumbling Arch",
-    "mod": "Arco Desmoronando"
+    "keep": true
   },
   "structure.cobblenav.ruins/decaying_crypt_ruins": {
     "en": "Decaying Crypt",
-    "mod": "Cripta em Decomposição"
+    "keep": true
   },
   "structure.cobblenav.ruins/deserted_gimmi_tower": {
     "en": "Deserted Gimmi Tower",
-    "mod": "Torre Gimmi Abandonada"
+    "keep": true
   },
   "structure.cobblenav.ruins/deserted_house_ruins": {
     "en": "Deserted House",
-    "mod": "Casa Abandonada"
+    "keep": true
   },
   "structure.cobblenav.ruins/deserted_tower_ruins": {
     "en": "Deserted Tower",
-    "mod": "Torre Abandonada"
+    "keep": true
   },
   "structure.cobblenav.ruins/deserted_town_center_ruins": {
     "en": "Deserted Town Center",
-    "mod": "Centro da Cidade Abandonada"
+    "keep": true
   },
   "structure.cobblenav.ruins/fallen_statue_ruins": {
     "en": "Fallen Statue",
-    "mod": "Estátua Caída"
+    "keep": true
   },
   "structure.cobblenav.ruins/frozen_gimmi_tower": {
     "en": "Frozen Gimmi Tower",
-    "mod": "Torre Gimmi Congelada"
+    "keep": true
   },
   "structure.cobblenav.ruins/hidden_bunker_ruins": {
     "en": "Hidden Bunker",
-    "mod": "Bunker Escondido"
+    "keep": true
   },
   "structure.cobblenav.ruins/lunatone_henge_ruins": {
     "en": "Lunatone Henge",
-    "mod": "Henge de Lunatone"
+    "keep": true
   },
   "structure.cobblenav.ruins/lush_gimmi_tower": {
     "en": "Lush Gimmi Tower",
-    "mod": "Torre Gimmi Exuberante"
+    "keep": true
   },
   "structure.cobblenav.ruins/mossy_oubliette_ruins": {
     "en": "Mossy Oubliette",
-    "mod": "Oubliette Musgoso"
+    "keep": true
   },
   "structure.cobblenav.ruins/rooted_arch_ruins": {
     "en": "Rooted Arch",
-    "mod": "Arco Enraizado"
+    "keep": true
   },
   "structure.cobblenav.ruins/rooted_gimmi_tower": {
     "en": "Rooted Gimmi Tower",
-    "mod": "Torre Gimmi Enraizada"
+    "keep": true
   },
   "structure.cobblenav.ruins/solrock_henge_ruins": {
     "en": "Solrock Henge",
-    "mod": "Henge de Solrock"
+    "keep": true
   },
   "structure.cobblenav.ruins/stonjourner_henge_ruins": {
     "en": "Stonjourner Henge",
-    "mod": "Henge de Stonjourner"
+    "keep": true
   },
   "structure.cobblenav.ruins/sunscorched_gimmi_tower": {
     "en": "Sunscorched Gimmi Tower",
-    "mod": "Torre Gimmi Queimada pelo Sol"
+    "keep": true
   },
   "structure.cobblenav.ruins/temperate_gimmi_tower": {
     "en": "Temperate Gimmi Tower",
-    "mod": "Torre Gimmi Temperada"
+    "keep": true
   },
   "structure.cobblenav.ruins/toppled_pillars_ruins": {
     "en": "Toppled Pillars",
-    "mod": "Pilares Derrubados"
+    "keep": true
   },
   "structure.cobblenav.ruins/unstable_cave_ruins": {
     "en": "Unstable Cave",
-    "mod": "Caverna Instável"
+    "keep": true
   }
 }

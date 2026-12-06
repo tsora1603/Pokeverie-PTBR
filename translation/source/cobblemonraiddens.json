@@ -154,7 +154,7 @@
   },
   "biome.cobblemonraiddens.raid_den": {
     "en": "Crystal Cavern",
-    "mod": "Caverna de Cristal"
+    "keep": true
   },
   "block.cobblemonraiddens.deepslate_raidite_ore": {
     "en": "Deepslate Raidite Ore"

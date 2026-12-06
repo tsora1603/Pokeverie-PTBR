@@ -1,0 +1,258 @@
+{
+  "biome.minecraft.badlands": {
+    "en": "Badlands",
+    "keep": true
+  },
+  "biome.minecraft.bamboo_jungle": {
+    "en": "Bamboo Jungle",
+    "keep": true
+  },
+  "biome.minecraft.basalt_deltas": {
+    "en": "Basalt Deltas",
+    "keep": true
+  },
+  "biome.minecraft.beach": {
+    "en": "Beach",
+    "keep": true
+  },
+  "biome.minecraft.birch_forest": {
+    "en": "Birch Forest",
+    "keep": true
+  },
+  "biome.minecraft.cherry_grove": {
+    "en": "Cherry Grove",
+    "keep": true
+  },
+  "biome.minecraft.cold_ocean": {
+    "en": "Cold Ocean",
+    "keep": true
+  },
+  "biome.minecraft.crimson_forest": {
+    "en": "Crimson Forest",
+    "keep": true
+  },
+  "biome.minecraft.dark_forest": {
+    "en": "Dark Forest",
+    "keep": true
+  },
+  "biome.minecraft.deep_cold_ocean": {
+    "en": "Deep Cold Ocean",
+    "keep": true
+  },
+  "biome.minecraft.deep_dark": {
+    "en": "Deep Dark",
+    "keep": true
+  },
+  "biome.minecraft.deep_frozen_ocean": {
+    "en": "Deep Frozen Ocean",
+    "keep": true
+  },
+  "biome.minecraft.deep_lukewarm_ocean": {
+    "en": "Deep Lukewarm Ocean",
+    "keep": true
+  },
+  "biome.minecraft.deep_ocean": {
+    "en": "Deep Ocean",
+    "keep": true
+  },
+  "biome.minecraft.desert": {
+    "en": "Desert",
+    "keep": true
+  },
+  "biome.minecraft.dripstone_caves": {
+    "en": "Dripstone Caves",
+    "keep": true
+  },
+  "biome.minecraft.end_barrens": {
+    "en": "End Barrens",
+    "keep": true
+  },
+  "biome.minecraft.end_highlands": {
+    "en": "End Highlands",
+    "keep": true
+  },
+  "biome.minecraft.end_midlands": {
+    "en": "End Midlands",
+    "keep": true
+  },
+  "biome.minecraft.eroded_badlands": {
+    "en": "Eroded Badlands",
+    "keep": true
+  },
+  "biome.minecraft.flower_forest": {
+    "en": "Flower Forest",
+    "keep": true
+  },
+  "biome.minecraft.forest": {
+    "en": "Forest",
+    "keep": true
+  },
+  "biome.minecraft.frozen_ocean": {
+    "en": "Frozen Ocean",
+    "keep": true
+  },
+  "biome.minecraft.frozen_peaks": {
+    "en": "Frozen Peaks",
+    "keep": true
+  },
+  "biome.minecraft.frozen_river": {
+    "en": "Frozen River",
+    "keep": true
+  },
+  "biome.minecraft.grove": {
+    "en": "Grove",
+    "keep": true
+  },
+  "biome.minecraft.ice_spikes": {
+    "en": "Ice Spikes",
+    "keep": true
+  },
+  "biome.minecraft.jagged_peaks": {
+    "en": "Jagged Peaks",
+    "keep": true
+  },
+  "biome.minecraft.jungle": {
+    "en": "Jungle",
+    "keep": true
+  },
+  "biome.minecraft.lukewarm_ocean": {
+    "en": "Lukewarm Ocean",
+    "keep": true
+  },
+  "biome.minecraft.lush_caves": {
+    "en": "Lush Caves",
+    "keep": true
+  },
+  "biome.minecraft.mangrove_swamp": {
+    "en": "Mangrove Swamp",
+    "keep": true
+  },
+  "biome.minecraft.meadow": {
+    "en": "Meadow",
+    "keep": true
+  },
+  "biome.minecraft.mushroom_fields": {
+    "en": "Mushroom Fields",
+    "keep": true
+  },
+  "biome.minecraft.nether_wastes": {
+    "en": "Nether Wastes",
+    "keep": true
+  },
+  "biome.minecraft.ocean": {
+    "en": "Ocean",
+    "keep": true
+  },
+  "biome.minecraft.old_growth_birch_forest": {
+    "en": "Old Growth Birch Forest",
+    "keep": true
+  },
+  "biome.minecraft.old_growth_pine_taiga": {
+    "en": "Old Growth Pine Taiga",
+    "keep": true
+  },
+  "biome.minecraft.old_growth_spruce_taiga": {
+    "en": "Old Growth Spruce Taiga",
+    "keep": true
+  },
+  "biome.minecraft.plains": {
+    "en": "Plains",
+    "keep": true
+  },
+  "biome.minecraft.river": {
+    "en": "River",
+    "keep": true
+  },
+  "biome.minecraft.savanna": {
+    "en": "Savanna",
+    "keep": true
+  },
+  "biome.minecraft.savanna_plateau": {
+    "en": "Savanna Plateau",
+    "keep": true
+  },
+  "biome.minecraft.small_end_islands": {
+    "en": "Small End Islands",
+    "keep": true
+  },
+  "biome.minecraft.snowy_beach": {
+    "en": "Snowy Beach",
+    "keep": true
+  },
+  "biome.minecraft.snowy_plains": {
+    "en": "Snowy Plains",
+    "keep": true
+  },
+  "biome.minecraft.snowy_slopes": {
+    "en": "Snowy Slopes",
+    "keep": true
+  },
+  "biome.minecraft.snowy_taiga": {
+    "en": "Snowy Taiga",
+    "keep": true
+  },
+  "biome.minecraft.soul_sand_valley": {
+    "en": "Soul Sand Valley",
+    "keep": true
+  },
+  "biome.minecraft.sparse_jungle": {
+    "en": "Sparse Jungle",
+    "keep": true
+  },
+  "biome.minecraft.stony_peaks": {
+    "en": "Stony Peaks",
+    "keep": true
+  },
+  "biome.minecraft.stony_shore": {
+    "en": "Stony Shore",
+    "keep": true
+  },
+  "biome.minecraft.sunflower_plains": {
+    "en": "Sunflower Plains",
+    "keep": true
+  },
+  "biome.minecraft.swamp": {
+    "en": "Swamp",
+    "keep": true
+  },
+  "biome.minecraft.taiga": {
+    "en": "Taiga",
+    "keep": true
+  },
+  "biome.minecraft.the_end": {
+    "en": "The End",
+    "keep": true
+  },
+  "biome.minecraft.the_void": {
+    "en": "The Void",
+    "keep": true
+  },
+  "biome.minecraft.warm_ocean": {
+    "en": "Warm Ocean",
+    "keep": true
+  },
+  "biome.minecraft.warped_forest": {
+    "en": "Warped Forest",
+    "keep": true
+  },
+  "biome.minecraft.windswept_forest": {
+    "en": "Windswept Forest",
+    "keep": true
+  },
+  "biome.minecraft.windswept_gravelly_hills": {
+    "en": "Windswept Gravelly Hills",
+    "keep": true
+  },
+  "biome.minecraft.windswept_hills": {
+    "en": "Windswept Hills",
+    "keep": true
+  },
+  "biome.minecraft.windswept_savanna": {
+    "en": "Windswept Savanna",
+    "keep": true
+  },
+  "biome.minecraft.wooded_badlands": {
+    "en": "Wooded Badlands",
+    "keep": true
+  }
+}

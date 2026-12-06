@@ -6450,70 +6450,92 @@
     "en": "Ultra Crater"
   },
   "biome.cobblesafari.dungeon_underground": {
-    "en": "Underground"
+    "en": "Underground",
+    "keep": true
   },
   "biome.cobblesafari.dungeon_distortion_biome": {
-    "en": "Distortion World"
+    "en": "Distortion World",
+    "keep": true
   },
   "biome.cobblesafari.dungeon_jump": {
-    "en": "Bell Tower"
+    "en": "Bell Tower",
+    "keep": true
   },
   "biome.cobblesafari.dungeon_paris": {
-    "en": "Hyperspace Lumiose"
+    "en": "Hyperspace Lumiose",
+    "keep": true
   },
   "biome.cobblesafari.bug": {
-    "en": "Bug Area"
+    "en": "Bug Area",
+    "keep": true
   },
   "biome.cobblesafari.fairy": {
-    "en": "Fairy Area"
+    "en": "Fairy Area",
+    "keep": true
   },
   "biome.cobblesafari.grass": {
-    "en": "Grass Area"
+    "en": "Grass Area",
+    "keep": true
   },
   "biome.cobblesafari.normal": {
-    "en": "Normal Area"
+    "en": "Normal Area",
+    "keep": true
   },
   "biome.cobblesafari.poison": {
-    "en": "Poison Area"
+    "en": "Poison Area",
+    "keep": true
   },
   "biome.cobblesafari.fire": {
-    "en": "Fire Area"
+    "en": "Fire Area",
+    "keep": true
   },
   "biome.cobblesafari.water": {
-    "en": "Water Area"
+    "en": "Water Area",
+    "keep": true
   },
   "biome.cobblesafari.electric": {
-    "en": "Electric Area"
+    "en": "Electric Area",
+    "keep": true
   },
   "biome.cobblesafari.ghost": {
-    "en": "Ghost Area"
+    "en": "Ghost Area",
+    "keep": true
   },
   "biome.cobblesafari.psychic": {
-    "en": "Psychic Area"
+    "en": "Psychic Area",
+    "keep": true
   },
   "biome.cobblesafari.rock": {
-    "en": "Rock Area"
+    "en": "Rock Area",
+    "keep": true
   },
   "biome.cobblesafari.steel": {
-    "en": "Steel Area"
+    "en": "Steel Area",
+    "keep": true
   },
   "biome.cobblesafari.ice": {
-    "en": "Ice Area"
+    "en": "Ice Area",
+    "keep": true
   },
   "biome.cobblesafari.dragon": {
-    "en": "Dragon Area"
+    "en": "Dragon Area",
+    "keep": true
   },
   "biome.cobblesafari.flying": {
-    "en": "Flying Area"
+    "en": "Flying Area",
+    "keep": true
   },
   "biome.cobblesafari.ground": {
-    "en": "Ground Area"
+    "en": "Ground Area",
+    "keep": true
   },
   "biome.cobblesafari.dark": {
-    "en": "Dark Area"
+    "en": "Dark Area",
+    "keep": true
   },
   "biome.cobblesafari.fighting": {
-    "en": "Fighting Area"
+    "en": "Fighting Area",
+    "keep": true
   },
   "subtitles.entity.generic.incense_spray": {
     "en": "Incense sprays"
