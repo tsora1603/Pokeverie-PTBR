@@ -10,5 +10,8 @@
   },
   "pokeverie_ptbr.party_extras.egg_group": {
     "en": "Egg Group:"
+  },
+  "pokeverie_ptbr.party_extras.future_level": {
+    "en": "Lv. %s"
   }
 }

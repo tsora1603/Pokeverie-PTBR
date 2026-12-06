@@ -8,12 +8,12 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - **Termos como nos jogos de Pokémon:** nomes de Pokémon, golpes, natures, stats, TM/TR/HM e mecânicas como Dynamax, Shiny, Raid e Z-Move ficam em inglês. Biomas, estruturas e dimensões de outros mods também ficam em inglês. Os lugares do próprio Pokéverie ficam em português (Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa…). As regras completas estão no [glossário](translation/GLOSSARY.md).
 - **Fonte do Minecraft no Modern UI:** a Mojangles, convertida para o motor de texto do Modern UI, com uma versão menor nos títulos do Cobblemon.
 - **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
-- **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
+- **Cobblemon Cafe** e **Cobbreeding 2.4.1** (no lugar da 2.2.2 que vem no Core), baixados com as outras DLCs na primeira inicialização.
 
 | Parte | Onde fica |
 |---|---|
 | Resource pack de tradução (textos dos mods, guias do Charta, livros do Patchouli) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` |
-| Complemento: nomes dos treinadores, textos que alguns mods escrevem fixos no código (lojas, Party Extras), ajustes no resumo do Pokémon (cartões dos golpes do Cobblemon no lugar dos do Party Extras, botão de ovo do Cobbreeding ao lado do retrato), na Pokédex e na lista de guias, fonte dos títulos do Cobblemon | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
+| Complemento: nomes dos treinadores, textos que alguns mods escrevem fixos no código (lojas, Party Extras), ajustes no resumo do Pokémon (cartões dos golpes do Cobblemon no lugar dos do Party Extras, também na troca de golpes), na Pokédex e na lista de guias, fonte dos títulos do Cobblemon | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
 | Fontes Mojangles e Mojangles Uniform | `overrides/resourcepacks/` |
 | Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, registro de batalha, Torre de Batalha, lojas do minigame) | `overrides/options.txt` e `overrides/config/` |
 

@@ -1183,5 +1183,17 @@
   },
   "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations.tip": {
     "en": "Toggles the compatibility patch on or off."
+  },
+  "cobbreeding.config_screen.core.alpha_chances": {
+    "en": "Alpha chances"
+  },
+  "cobbreeding.config_screen.core.alpha_chances.tip": {
+    "en": "Odds for a Pokémon to hatch as an Alpha. (From 0 to 1)"
+  },
+  "cobbreeding.config_screen.core.inherit_alpha": {
+    "en": "Inherit Alpha"
+  },
+  "cobbreeding.config_screen.core.inherit_alpha.tip": {
+    "en": "Eggs will always inherit the Alpha trait from their mother."
   }
 }

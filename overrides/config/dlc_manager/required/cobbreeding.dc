@@ -1,0 +1,13 @@
+[download]
+modrinth_projectid = "ItmVb4zY"
+modrinth_versionid = "jzxflH2c"
+directUrl = ["https://cdn.modrinth.com/data/ItmVb4zY/versions/jzxflH2c/Cobbreeding-neoforge-2.4.1.jar"]
+priority = ["modrinth", "directUrl"]
+
+[basic]
+identifier = "cobbreeding"
+source = "Cobbreeding-neoforge-2.4.1.jar"
+target = "mods"
+file_name = "Cobbreeding-neoforge-2.4.1.jar"
+appliedTarget = "mods"
+RedirectUrl = "https://modrinth.com/mod/cobbreeding/version/jzxflH2c"

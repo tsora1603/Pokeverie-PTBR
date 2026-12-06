@@ -17,8 +17,7 @@
     "UniformFontMixin",
     "GuideListIconMixin",
     "PartyExtrasMoveTileMixin",
-    "CobbreedingNeuterButtonMixin",
-    "CobbreedingInfoWidgetMixin",
-    "CobbreedingSummaryMixin"
+    "MoveSwapListMixin",
+    "MoveSwapSlotMixin"
   ]
 }

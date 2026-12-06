@@ -393,5 +393,9 @@
   "cobbreeding.config_screen.extra.ditto_ditto.allow_undiscovered.tip": "Permite que ovos aleatórios choquem Pokémon do grupo de ovos Desconhecido (que não sejam lendários/míticos, Paradoxo ou Ultracriaturas).",
   "cobbreeding.config_screen.extra.compat": "Configurações de correções de compatibilidade",
   "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations": "Cobblemon Size Variations",
-  "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations.tip": "Ativa ou desativa a correção de compatibilidade."
+  "cobbreeding.config_screen.extra.compat.cobblemonSizeVariations.tip": "Ativa ou desativa a correção de compatibilidade.",
+  "cobbreeding.config_screen.core.alpha_chances": "Chance de Alpha",
+  "cobbreeding.config_screen.core.alpha_chances.tip": "Chance de um Pokémon nascer Alpha (de 0 a 1).",
+  "cobbreeding.config_screen.core.inherit_alpha": "Herdar Alpha",
+  "cobbreeding.config_screen.core.inherit_alpha.tip": "Os ovos sempre herdam o traço Alpha da mãe."
 }
