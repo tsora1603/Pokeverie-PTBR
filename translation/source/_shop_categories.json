@@ -78,5 +78,170 @@
   "pokeverie_ptbr.shop_category.街机代币": {
     "en": "Arcade Tokens",
     "zh": "街机代币"
+  },
+  "pokeverie_ptbr.shop_category.Default": {
+    "en": "Default"
+  },
+  "pokeverie_ptbr.shop_category.Baked Goods": {
+    "en": "Baked Goods"
+  },
+  "pokeverie_ptbr.shop_category.BBQed Meats": {
+    "en": "BBQed Meats"
+  },
+  "pokeverie_ptbr.shop_category.Meals": {
+    "en": "Meals"
+  },
+  "pokeverie_ptbr.shop_category.Drinks": {
+    "en": "Drinks"
+  },
+  "pokeverie_ptbr.shop_category.Food": {
+    "en": "Food"
+  },
+  "pokeverie_ptbr.shop_category.Ingredients": {
+    "en": "Ingredients"
+  },
+  "pokeverie_ptbr.shop_category.Potions": {
+    "en": "Potions"
+  },
+  "pokeverie_ptbr.shop_category.Common Fish": {
+    "en": "Common Fish"
+  },
+  "pokeverie_ptbr.shop_category.Exotic Fish": {
+    "en": "Exotic Fish"
+  },
+  "pokeverie_ptbr.shop_category.Fruit": {
+    "en": "Fruit"
+  },
+  "pokeverie_ptbr.shop_category.Berries": {
+    "en": "Berries"
+  },
+  "pokeverie_ptbr.shop_category.Herbs": {
+    "en": "Herbs"
+  },
+  "pokeverie_ptbr.shop_category.Livestock": {
+    "en": "Livestock"
+  },
+  "pokeverie_ptbr.shop_category.Pasture Meats": {
+    "en": "Pasture Meats"
+  },
+  "pokeverie_ptbr.shop_category.Small Game": {
+    "en": "Small Game"
+  },
+  "pokeverie_ptbr.shop_category.Saplings": {
+    "en": "Saplings"
+  },
+  "pokeverie_ptbr.shop_category.Seeds": {
+    "en": "Seeds"
+  },
+  "pokeverie_ptbr.shop_category.Vegetables": {
+    "en": "Vegetables"
+  },
+  "pokeverie_ptbr.shop_category.Wheat": {
+    "en": "Wheat"
+  },
+  "pokeverie_ptbr.shop_category.Mulch": {
+    "en": "Mulch"
+  },
+  "pokeverie_ptbr.shop_category.Apricorns": {
+    "en": "Apricorns"
+  },
+  "pokeverie_ptbr.shop_category.Pokeballs": {
+    "en": "Pokeballs"
+  },
+  "pokeverie_ptbr.shop_category.Pokéballs": {
+    "en": "Pokéballs"
+  },
+  "pokeverie_ptbr.shop_category.Poké Balls": {
+    "en": "Poké Balls"
+  },
+  "pokeverie_ptbr.shop_category.Healing": {
+    "en": "Healing"
+  },
+  "pokeverie_ptbr.shop_category.Heal": {
+    "en": "Heal"
+  },
+  "pokeverie_ptbr.shop_category.Medicine": {
+    "en": "Medicine"
+  },
+  "pokeverie_ptbr.shop_category.Remedies": {
+    "en": "Remedies"
+  },
+  "pokeverie_ptbr.shop_category.Treatments": {
+    "en": "Treatments"
+  },
+  "pokeverie_ptbr.shop_category.Repels": {
+    "en": "Repels"
+  },
+  "pokeverie_ptbr.shop_category.Combat": {
+    "en": "Combat"
+  },
+  "pokeverie_ptbr.shop_category.Boosts": {
+    "en": "Boosts"
+  },
+  "pokeverie_ptbr.shop_category.X Items": {
+    "en": "X Items"
+  },
+  "pokeverie_ptbr.shop_category.Supplements": {
+    "en": "Supplements"
+  },
+  "pokeverie_ptbr.shop_category.Vitamins": {
+    "en": "Vitamins"
+  },
+  "pokeverie_ptbr.shop_category.Security": {
+    "en": "Security"
+  },
+  "pokeverie_ptbr.shop_category.Held Items": {
+    "en": "Held Items"
+  },
+  "pokeverie_ptbr.shop_category.Common": {
+    "en": "Common"
+  },
+  "pokeverie_ptbr.shop_category.Uncommon": {
+    "en": "Uncommon"
+  },
+  "pokeverie_ptbr.shop_category.Rare": {
+    "en": "Rare"
+  },
+  "pokeverie_ptbr.shop_category.Epic": {
+    "en": "Epic"
+  },
+  "pokeverie_ptbr.shop_category.Legendary": {
+    "en": "Legendary"
+  },
+  "pokeverie_ptbr.shop_category.Evolution": {
+    "en": "Evolution"
+  },
+  "pokeverie_ptbr.shop_category.Evo Items": {
+    "en": "Evo Items"
+  },
+  "pokeverie_ptbr.shop_category.Evolution Items": {
+    "en": "Evolution Items"
+  },
+  "pokeverie_ptbr.shop_category.Evolution Stones": {
+    "en": "Evolution Stones"
+  },
+  "pokeverie_ptbr.shop_category.Experience": {
+    "en": "Experience"
+  },
+  "pokeverie_ptbr.shop_category.TMs (Offense)": {
+    "en": "TMs (Offense)"
+  },
+  "pokeverie_ptbr.shop_category.TMs (Utility)": {
+    "en": "TMs (Utility)"
+  },
+  "pokeverie_ptbr.shop_category.Pokédex": {
+    "en": "Pokédex"
+  },
+  "pokeverie_ptbr.shop_category.PokéNav": {
+    "en": "PokéNav"
+  },
+  "pokeverie_ptbr.shop_category.PokeFinder": {
+    "en": "PokeFinder"
+  },
+  "pokeverie_ptbr.shop_category.Minecraft": {
+    "en": "Minecraft"
+  },
+  "pokeverie_ptbr.shop_category.Relic Coins": {
+    "en": "Relic Coins"
   }
 }
