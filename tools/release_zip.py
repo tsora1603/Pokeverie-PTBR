@@ -59,21 +59,19 @@ ADDON_ENTRY = re.compile(r'overrides/mods/pokeverie-ptbr-([0-9.]+)\.jar')
 
 def addon_files():
     """Arquivos do complemento que não são classes, como o export os geraria hoje."""
-    expected = {'assets/pokeverie_ptbr/guide/gameplay_guides.md':
-                (ROOT / 'translation/embedded/gameplay_guides.md').read_bytes()}
     resources = ROOT / 'launcher-addon/resources'
-    expected.update({p.relative_to(resources).as_posix(): p.read_bytes()
-                     for p in resources.rglob('*') if p.is_file()})
+    expected = {p.relative_to(resources).as_posix(): p.read_bytes()
+                for p in resources.rglob('*') if p.is_file()}
     with zipfile.ZipFile(ROOT / DATA_PACK) as data:
         expected.update({f'packs/translation_data/{n}': data.read(n)
                          for n in data.namelist() if not n.endswith('/')})
     return expected
 
 
-def code_unchanged_since(version):
+def code_unchanged_since(tag):
     # As classes do complemento anterior só servem se o código Java e o
-    # script de compilação não mudaram; a linha ADDON_VERSION pode mudar.
-    tag = f'v{version}-ptbr'
+    # script de compilação não mudaram desde a release de origem (tag);
+    # a linha ADDON_VERSION pode mudar.
     changed = subprocess.run(
         ['git', 'diff', '--quiet', tag, 'HEAD', '--', 'launcher-addon/src'],
         cwd=ROOT,
@@ -90,9 +88,9 @@ def code_unchanged_since(version):
         fail(f'o código do complemento mudou desde {tag}; gere o ZIP com ptbr.py export')
 
 
-def build_addon(old_jar, old_version):
+def build_addon(old_jar, old_version, base_tag):
     """Complemento desta versão: classes do anterior, textos do repositório."""
-    code_unchanged_since(old_version)
+    code_unchanged_since(base_tag)
     with zipfile.ZipFile(io.BytesIO(old_jar)) as jar:
         files = {n: jar.read(n) for n in jar.namelist() if n.endswith('.class')}
         names = {n for n in jar.namelist() if not n.endswith('/') and not n.endswith('.class')}
@@ -129,7 +127,8 @@ def main(base_path, out_path, addon_out=None):
         if len(old_addons) != 1:
             fail(f'o ZIP anterior deveria ter um complemento em overrides/mods: {old_addons}')
         old_entry, old_version = old_addons[0]
-        addon = build_addon(base.read(old_entry), old_version)
+        old_manifest = json.loads(base.read('manifest.json'))
+        addon = build_addon(base.read(old_entry), old_version, f"v{old_manifest['version']}")
 
         expected = {'manifest.json', 'modlist.html', old_entry}
         for full in (ROOT / 'overrides').rglob('*'):
@@ -139,7 +138,6 @@ def main(base_path, out_path, addon_out=None):
         if names != expected:
             fail(f'lista de arquivos diferente da release anterior: {sorted(names ^ expected)[:10]}')
 
-        old_manifest = json.loads(base.read('manifest.json'))
         old_ids = {f['projectID'] for f in old_manifest['files']}
         kept = [f for f in manifest['files'] if f['projectID'] in old_ids]
         added = [f for f in manifest['files'] if f['projectID'] not in old_ids]

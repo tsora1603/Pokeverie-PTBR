@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "pokeverie_ptbr"
-version = "1.0.4"
+version = "1.0.5"
 displayName = "Pokéverie PT-BR"
 description = 'Loads the Pokéverie localization resources on startup.'
 
@@ -14,7 +14,7 @@ config = "pokeverie_ptbr.mixins.json"
 [[dependencies.pokeverie_ptbr]]
 modId = "pokeverie"
 type = "required"
-versionRange = "[1.0.0]"
+versionRange = "[1.1.1]"
 ordering = "AFTER"
 side = "BOTH"
 

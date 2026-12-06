@@ -3,5 +3,5 @@
   "minVersion": "0.8.7",
   "package": "dev.pokeverie.ptbr.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["GameplayGuidesMixin", "PackFindersMixin"]
+  "mixins": ["PackFindersMixin"]
 }

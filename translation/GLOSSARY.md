@@ -71,6 +71,11 @@
 | Warp Stone / Warp Plate / Twinbound Feather | Pedra de Teletransporte / Placa de Teletransporte / Pena Gêmea |
 | Mega Evolution / Mega Evolve | Megaevolução / megaevoluir ("Permite que Absol megaevolua em Mega Absol") |
 | Ultra Beast / Ultra Space | Ultracriatura / Ultraespaço |
+| Plate (Arceus) / Legend Plate | Placa / Placa da Lenda |
+| Coin Case / Arcade Coins | Porta-moedas (masculino) / Fichas do Fliperama |
+| Pasture / Virtual Pasture | Pastagem / Pastagem Virtual (feminino) |
+| Kitakami shrine caretaker | zelador (do santuário) |
+| Distortion World | Mundo Distorcido |
 | HP | PV |
 | Waypoint / deathpoint | waypoint / deathpoint |
 | sub-world / world map | submundo / mapa-múndi |
