@@ -10,7 +10,7 @@ Os scripts usam Python 3; compilar os complementos (`export` ou release completa
 |---|---|---|
 | Resource pack de tradução | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Textos dos mods, guias do Charta, livros do Patchouli, nomes das formas na Pokédex, gritos dos visuais do Ultimate Unleashed |
 | Complemento de tradução | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) | Textos fixos no código dos mods e rótulos que precisam de mais espaço em português |
-| Complemento de ajustes | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) | Sprites, batalha, quadro de missões, correções de interface e treinadores das vilas; vale em qualquer idioma |
+| Complemento de ajustes | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) | Sprites, batalha, quadro de missões, correções de interface, treinadores das vilas e XP com sincronização de nível; vale em qualquer idioma |
 | Fontes | `overrides/resourcepacks/` | Mojangles e Mojangles Uniform |
 | Opções e configs | `overrides/options.txt` e `overrides/config/` | Idioma, ordem dos packs, Modern UI, HUD, minimapa, cursor, batalha, Torre de Batalha, lojas do minigame, frequência dos treinadores |
 
