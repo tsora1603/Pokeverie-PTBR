@@ -29,7 +29,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
 - 30% menos Pokémon selvagens que no Pokéverie original.
 - Pokémon que você ainda não viu em batalha ficam com o nome oculto ("???") no mundo, no minimapa e no Pokénav, onde também aparecem como silhueta preta.
-- O dobro de cristais de reide do Cobblemon Raid Dens.
+- O dobro de cristais de reide do Cobblemon Raid Dens, com as estrelas escolhidas pelo grupo online (número de jogadores e limite de nível de cada um). Nas reides, os Pokémon acima do limite lutam no limite, sem mudar de nível ([detalhes](docs/reides.md)).
 - Treinadores aparecem com mais frequência: até 12 nas vilas e até 4 ao redor de cada jogador fora delas, quantas pessoas estiverem juntas.
 - Mais ruínas, torres de Gimmighoul, habitats e Shipwreck Coves do Cobblemon, sítios arqueológicos e observatórios do Mega Showdown, ruínas de trilha e oceânicas e templos do deserto.
 - Com a sincronização de nível ligada, as batalhas contra treinadores do RCT funcionam como as dos ginásios: só os seus Pokémon acima do limite de nível lutam no limite, e o adversário fica como é. Esses Pokémon ganham EVs, mas não XP, e terminam a batalha com o HP e os PP que gastaram.

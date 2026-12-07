@@ -10,6 +10,14 @@ public class Pokemon {
         return null;
     }
 
+    public final net.minecraft.nbt.CompoundTag getPersistentData() {
+        return null;
+    }
+
+    public final com.cobblemon.mod.common.entity.pokemon.PokemonEntity getEntity() {
+        return null;
+    }
+
     public final int getLevel() {
         return 0;
     }
