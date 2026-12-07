@@ -14,7 +14,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 /**
  * Lista do time no resumo: com sprites 2D, o Pokémon ganha atrás de si o mesmo
  * quadro escuro do retrato da barra lateral do time. O quadro entra logo depois
- * da moldura do espaço, embaixo da Poké Ball, do status e do sprite.
+ * da moldura do espaço, embaixo da Poké Ball, do status e do sprite, que é
+ * encaixado no quadro (PokemonSprites.prepare).
  */
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.widgets.PartySlotWidget", remap = false)
 abstract class SummaryPartySlotMixin {
@@ -25,6 +26,16 @@ abstract class SummaryPartySlotMixin {
 
     @Unique
     private boolean pokeverieAjustes$occupied;
+
+    @Inject(method = "renderWidget", require = 0, at = @At("HEAD"))
+    private void pokeverieAjustes$enter(GuiGraphics context, int mouseX, int mouseY, float delta, CallbackInfo callback) {
+        PokemonSprites.enterSummarySlot();
+    }
+
+    @Inject(method = "renderWidget", require = 0, at = @At("RETURN"))
+    private void pokeverieAjustes$exit(GuiGraphics context, int mouseX, int mouseY, float delta, CallbackInfo callback) {
+        PokemonSprites.exitSummarySlot();
+    }
 
     // A primeira textura desenhada é a moldura do espaço: a "empty" quando não há Pokémon
     @ModifyArg(method = "renderWidget", require = 0, index = 1,

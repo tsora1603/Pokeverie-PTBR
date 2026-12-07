@@ -3,6 +3,8 @@ package dev.pokeverie.ajustes;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.mojang.blaze3d.platform.NativeImage;
+import java.io.InputStream;
 import java.io.Reader;
 import java.util.HashMap;
 import java.util.Map;
@@ -30,11 +32,27 @@ public final class PokemonSprites {
     private static final String SPRITE_PREFIX = "normal_sprite:";
     private static final ResourceLocation NONE = ResourceLocation.fromNamespaceAndPath("pokeverie_ajustes", "none");
 
-    // Os ícones do E19 ficam no meio de uma tela de 64x64 com muita borda vazia (o
-    // maior ocupa uns 43 px); nos menus só a janela central de 44x44 é desenhada.
-    private static final float CROP_U = 10F / 64F;
-    private static final float CROP_V = 11F / 64F;
-    private static final float CROP_SIZE = 44F / 64F;
+    // Os ícones do E19 ocupam o meio de uma tela de 64x64 com muita borda vazia; nos
+    // menus só uma janela de 44x44 (ou maior, se o Pokémon não couber) é desenhada,
+    // centrada no desenho de cada ícone.
+    private static final int WINDOW = 44;
+    // Lista do time no resumo: o sprite fica dentro do quadro escuro de 19x14 px,
+    // com 1 px de folga. Ali o Cobblemon desenha o sprite em 11,25 px por unidade,
+    // com o centro do quadro 1,156 unidade abaixo do topo do sprite.
+    private static final float SLOT_PX_PER_UNIT = 2.5F * 4.5F;
+    private static final float SLOT_MAX_WIDTH = 17F / SLOT_PX_PER_UNIT;
+    private static final float SLOT_MAX_HEIGHT = 12F / SLOT_PX_PER_UNIT;
+    private static final float SLOT_CENTER_Y = 13F / SLOT_PX_PER_UNIT;
+    // Retratos (time da lateral, batalha): o Cobblemon corta o desenho num quadro de
+    // uns 80% do sprite; o desenho fica dentro de 75% do sprite, centrado.
+    private static final float PORTRAIT_MAX = 1.5F;
+    private static final float[] DEFAULT_WINDOW = {10F / 64F, 11F / 64F, 44F / 64F, 1F, 1F};
+
+    private static volatile ResourceManager resourceManager;
+    private static final Map<ResourceLocation, float[]> windows = new ConcurrentHashMap<>();
+    private static float[] window = DEFAULT_WINDOW;
+    private static boolean summarySlot;
+    private static int portraits;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
     private static final Map<ResourceLocation, ResourceLocation> resolved = new ConcurrentHashMap<>();
@@ -47,6 +65,8 @@ public final class PokemonSprites {
 
     public static void reload(ResourceManager resources) {
         resolved.clear();
+        windows.clear();
+        resourceManager = resources;
         if (resources.getResource(MODELS_3D).isPresent()) {
             sprites = Map.of();
             return;
@@ -105,12 +125,96 @@ public final class PokemonSprites {
             && texture.getPath().startsWith("entity/icon/sprite/");
     }
 
+    /**
+     * Escolhe a janela do ícone para o próximo desenho. Na lista do time do resumo e
+     * nos retratos, onde o espaço é menor que o sprite, devolve o encolhimento
+     * (1 = tamanho normal) e a altura do centro do desenho; nos outros, null.
+     */
+    public static float[] prepare(ResourceLocation sprite) {
+        float[] chosen = windows.computeIfAbsent(sprite, PokemonSprites::measure);
+        window = chosen;
+        float width = chosen[3] * 2F;
+        float height = chosen[4] * 2F;
+        if (summarySlot) {
+            return new float[] {fit(SLOT_MAX_WIDTH / width, SLOT_MAX_HEIGHT / height), SLOT_CENTER_Y};
+        }
+        if (portraits > 0) {
+            return new float[] {fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F};
+        }
+        return null;
+    }
+
+    private static float fit(float byWidth, float byHeight) {
+        return Math.min(1F, Math.min(byWidth, byHeight));
+    }
+
+    public static void enterPortrait() {
+        portraits++;
+    }
+
+    public static void exitPortrait() {
+        portraits = Math.max(0, portraits - 1);
+    }
+
+    public static void finish() {
+        window = DEFAULT_WINDOW;
+    }
+
     public static float cropU(float u) {
-        return CROP_U + u * CROP_SIZE;
+        return window[0] + u * window[2];
     }
 
     public static float cropV(float v) {
-        return CROP_V + v * CROP_SIZE;
+        return window[1] + v * window[2];
+    }
+
+    public static void enterSummarySlot() {
+        summarySlot = true;
+    }
+
+    public static void exitSummarySlot() {
+        summarySlot = false;
+    }
+
+    /** {u0, v0, lado, largura do desenho, altura do desenho}, em frações do ícone e da janela. */
+    private static float[] measure(ResourceLocation sprite) {
+        ResourceManager resources = resourceManager;
+        Resource resource = resources == null ? null : resources.getResource(sprite).orElse(null);
+        if (resource == null) {
+            return DEFAULT_WINDOW;
+        }
+        try (InputStream input = resource.open(); NativeImage image = NativeImage.read(input)) {
+            int width = image.getWidth();
+            int height = image.getHeight();
+            int minX = width;
+            int minY = height;
+            int maxX = -1;
+            int maxY = -1;
+            for (int y = 0; y < height; y++) {
+                for (int x = 0; x < width; x++) {
+                    if ((image.getPixelRGBA(x, y) >>> 24) != 0) {
+                        minX = Math.min(minX, x);
+                        minY = Math.min(minY, y);
+                        maxX = Math.max(maxX, x);
+                        maxY = Math.max(maxY, y);
+                    }
+                }
+            }
+            if (maxX < 0 || width != height) {
+                return DEFAULT_WINDOW;
+            }
+            int drawnWidth = maxX - minX + 1;
+            int drawnHeight = maxY - minY + 1;
+            int side = Math.min(width, Math.max(WINDOW * width / 64, Math.max(drawnWidth, drawnHeight) + 2));
+            float centerX = (minX + maxX + 1) / 2F;
+            float centerY = (minY + maxY + 1) / 2F;
+            float u0 = Math.max(0F, Math.min(width - side, centerX - side / 2F));
+            float v0 = Math.max(0F, Math.min(height - side, centerY - side / 2F));
+            return new float[] {u0 / width, v0 / height, (float) side / width,
+                (float) drawnWidth / side, (float) drawnHeight / side};
+        } catch (Exception exception) {
+            return DEFAULT_WINDOW;
+        }
     }
 
     /** Sprites 2D em uso: tabela do E19 carregada e pacote "Pokémon em 3D nos menus" desligado. */
