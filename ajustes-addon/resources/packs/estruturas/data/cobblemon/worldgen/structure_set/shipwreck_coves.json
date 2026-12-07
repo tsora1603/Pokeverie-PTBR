@@ -1,0 +1,27 @@
+{
+  "placement": {
+    "exclusion_zone": {
+      "chunk_count": 8,
+      "other_set": "minecraft:strongholds"
+    },
+    "salt": 94251327,
+    "separation": 35,
+    "spacing": 70,
+    "spread_type": "triangular",
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "cobblemon:shipwreck_coves/submerged_shipwreck_cove",
+      "weight": 1
+    },
+    {
+      "structure": "cobblemon:shipwreck_coves/lush_shipwreck_cove",
+      "weight": 1
+    },
+    {
+      "structure": "cobblemon:shipwreck_coves/magma_shipwreck_cove",
+      "weight": 1
+    }
+  ]
+}

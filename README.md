@@ -28,7 +28,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 
 - **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
 - Treinadores aparecem com mais frequência: até 12 nas vilas e até 4 ao redor de cada jogador fora delas, quantas pessoas estiverem juntas.
-- Mais ruínas e torres de Gimmighoul do Cobblemon, sítios arqueológicos e observatórios do Mega Showdown, ruínas de trilha e oceânicas e templos do deserto.
+- Mais ruínas, torres de Gimmighoul, habitats e Shipwreck Coves do Cobblemon, sítios arqueológicos e observatórios do Mega Showdown, ruínas de trilha e oceânicas e templos do deserto.
 - Com a sincronização de nível ligada, as batalhas contra treinadores ficam no Nv. 50, mas o XP, os EVs e a evolução vão para o Pokémon de verdade, com o XP calculado pelos níveis reais.
 - **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
 
