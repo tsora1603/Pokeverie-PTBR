@@ -22,7 +22,6 @@ final class LauncherPacks {
         Map.entry("Cobblemon Interface Modded v1.9.4.zip", "Cobblemon Interface Modded v1.9.4.zip"),
         Map.entry("Cobblemon Grass Classic PC.zip", "Cobblemon Grass Classic PC.zip"),
         Map.entry("Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip", "Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip"),
-        Map.entry("CobblemonAdvancementPlaques-[1.0.2].zip", "CobblemonAdvancementPlaques-[1.0.2].zip"),
         Map.entry("Cobblemon Cursor.zip", "Cobblemon Cursor.zip")
     );
     private static final List<String> SHADERS = List.of(
