@@ -113,6 +113,11 @@ public final class PokemonSprites {
         return CROP_V + v * CROP_SIZE;
     }
 
+    /** Sprites 2D em uso: tabela do E19 carregada e pacote "Pokémon em 3D nos menus" desligado. */
+    public static boolean active() {
+        return !sprites.isEmpty();
+    }
+
     public static void enterLargeView() {
         largeViews++;
     }

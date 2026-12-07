@@ -23,6 +23,7 @@
     "PokemonSpriteCropMixin",
     "LargeModelViewMixin",
     "SummaryModelViewMixin",
-    "PcOverlayMixin"
+    "PcOverlayMixin",
+    "SummaryPartySlotMixin"
   ]
 }
