@@ -5238,8 +5238,8 @@
     "mod": "Entendo, então é a Bola Criatura recém-desenvolvida pela Associação de Treinadores... Ultimamente temos recebido vários relatos de Pokémon estranhos aparecendo por toda parte, e eu estava justamente organizando esses dados."
   },
   "dialogue.pokeverie.fire_gym.doctor_captured": {
-    "en": "Incredible! You really caught the Pokémon that emerged from the spatial portal with a Beast Ball! It's radiating a truly unique extra-dimensional energy.",
-    "mod": "Incrível! Você realmente capturou com uma Bola Criatura esse Pokémon que surgiu do portal espacial! Ele emana uma energia interdimensional muito singular."
+    "en": "Incredible! The Poipole that came through the wormhole wants to travel with you! It’s giving off a unique kind of energy from another dimension.",
+    "mod": "Incrível! O Poipole que saiu da Ultrafenda quer viajar com você! Ele está emitindo uma energia muito peculiar de outra dimensão."
   },
   "dialogue.pokeverie.fire_gym.doctor_clues_default": {
     "en": "Reports of strange Pokémon sightings have been pouring in from all over lately. If you find any new clues or gear, come talk to me anytime.",
@@ -25971,16 +25971,16 @@
     "mod": "Entre no Salão das Provações"
   },
   "quest.pokeverie.fire_gym.f2c2e9c6f5cc": {
-    "en": "Go to the lab balcony and defeat Poipole. Afterward, talk to it with a Beast Ball in your bag to invite it to join your team.",
-    "mod": "Vá até a varanda do laboratório e derrote Poipole. Após a batalha, fale com ele levando uma Bola Criatura para convidá-lo a entrar na sua equipe."
+    "en": "Challenge Poipole on the lab balcony. Win the battle and Poipole will join your team.",
+    "mod": "Desafie Poipole na varanda do laboratório. Se vencer a batalha, ele vai entrar para a sua equipe."
   },
   "quest.pokeverie.fire_gym.f6b14aea0e21": {
     "en": "Collect an energy sample",
     "mod": "Colete uma amostra de energia"
   },
   "quest.pokeverie.fire_gym.fd5cca5942e6": {
-    "en": "Battle Poipole and catch it with a Beast Ball",
-    "mod": "Batalhe contra Poipole e capture-o com uma Bola Criatura"
+    "en": "Defeat Poipole and have it join your team",
+    "mod": "Derrote Poipole para que ele entre para sua equipe"
   },
   "quest.pokeverie.fire_gym.return_to_lapilaz.description": {
     "en": "Kaslana can use the Gym's warp system to send you back to Lapilaz City.",
@@ -30246,6 +30246,18 @@
   "title.pokeverie.multiplayer": {
     "en": "Multiplayer",
     "mod": "Multijogador"
+  },
+  "title.pokeverie.memory.heading": {
+    "en": "Low memory allocation",
+    "mod": "Pouca memória alocada"
+  },
+  "title.pokeverie.memory.description": {
+    "en": "Minecraft has %s GiB allocated. Set at least %s GiB in your launcher to reduce frequent stutters while playing.",
+    "mod": "O Minecraft tem %s GiB alocados. Para reduzir as travadas durante o jogo, aloque pelo menos %s GiB no inicializador."
+  },
+  "title.pokeverie.memory.suppress": {
+    "en": "Do not show again",
+    "mod": "Não mostrar novamente"
   },
   "title.pokeverie.settings": {
     "en": "Settings",

@@ -13,7 +13,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Pokéverie",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -355,7 +355,7 @@
     },
     {
       "projectID": 1841225,
-      "fileID": 10047787,
+      "fileID": 10107605,
       "required": true,
       "isLocked": false
     },
@@ -398,6 +398,12 @@
     {
       "projectID": 238222,
       "fileID": 9205121,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1815873,
+      "fileID": 9694596,
       "required": true,
       "isLocked": false
     },
@@ -1033,7 +1039,7 @@
     },
     {
       "projectID": 1431734,
-      "fileID": 8782261,
+      "fileID": 10075405,
       "required": true,
       "isLocked": false
     },
@@ -1141,7 +1147,7 @@
     },
     {
       "projectID": 1847820,
-      "fileID": 10019297,
+      "fileID": 10048431,
       "required": true,
       "isLocked": false
     },

@@ -1,6 +1,6 @@
 # Pokéverie em Português Brasileiro
 
-Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), na base 1.0.2 do Pokéverie (Core 1.1.1).
+Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), na base 1.0.3 do Pokéverie (Core 1.1.5).
 
 ## O que tem no pack
 
@@ -10,7 +10,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
 - **Sprites 2D dos Pokémon** no time da lateral, nos espaços do PC, na lista do resumo e na Pokédex. O resumo e a prévia do PC continuam com o modelo 3D, e o pacote **Pokémon em 3D nos menus** (em **Opções → Pacotes de recursos**) volta ao 3D em tudo.
 - **Visual Cobblemon:** grama clássica no mundo e no fundo do PC, placas de conquista e cursor no estilo Cobblemon (Cursors Extended, em escala 1,5).
-- **Cobblemon Cafe** e **Cobbreeding 2.4.1** (no lugar da 2.2.2 que vem no Core), baixados com as outras DLCs na primeira inicialização.
+- **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
 
 | Parte | Onde fica |
 |---|---|

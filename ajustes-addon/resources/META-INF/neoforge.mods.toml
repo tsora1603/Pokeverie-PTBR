@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "pokeverie_ajustes"
-version = "1.0.3"
+version = "1.0.4"
 displayName = "Pokéverie Ajustes"
 description = 'Interface fixes and gameplay tweaks for the Pokéverie PT-BR modpack, in any language.'
 
@@ -14,7 +14,7 @@ config = "pokeverie_ajustes.mixins.json"
 [[dependencies.pokeverie_ajustes]]
 modId = "pokeverie"
 type = "required"
-versionRange = "[1.1.1]"
+versionRange = "[1.1.5]"
 ordering = "AFTER"
 side = "BOTH"
 

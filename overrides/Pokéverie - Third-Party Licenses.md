@@ -13,14 +13,14 @@ This notice covers third-party files that the production CurseForge export bundl
 | Cobblemon Intros | `META-INF/licenses/cobblemon-intros.txt` | MIT. NeoForge port of bravely_beep's [Cobblemon Intros](https://github.com/bravely-beep/cobblemon_intros). |
 | Cobblemon Black & White Battle Music | `META-INF/licenses/blackwhite-battle-music.txt` | MIT. Battle music and species additions by calliestinks. [Project](https://modrinth.com/datapack/blackwhite-battle-music). |
 | Legendary Monuments CN (传说遗迹汉化补丁) | `META-INF/licenses/lmcn.txt` | All Rights Reserved (ARR). 下次一定能出货 authorized the inclusion of the integrated translations. |
-| 炽白专用骑乘添加以及修复 | `packs/ride_fix_data/LICENSE.txt` and `packs/ride_fix_resource/LICENSE.txt` | ARR. 下次一定能出货 authorized inclusion of the original riding patches and modifications. |
+| 炽白专用骑乘添加以及修复 | `packs/ride_fix_data/` and `packs/ride_fix_resource/` | ARR. 下次一定能出货 authorized inclusion of the original riding patches and modifications. |
 | 阿尔宙斯特效包整合 | `packs/custom_arceus_legendary/LICENSE.txt` | ARR. Pack by 烛守 for 方可梦：炽白真形. See the embedded notice for the scope. |
 
 ### Jar-in-Jar mods and libraries
 
 | File under `META-INF/jarjar/` | License and credits |
 | --- | --- |
-| `Cobbreeding-neoforge-2.2.2.jar` | MIT. Fuzuki and ludichat31. [Source](https://gitlab.com/ludichat/Cobbreeding). |
+| `Cobbreeding-neoforge-2.4.1.jar` | MIT. Fuzuki and ludichat31. [Source](https://gitlab.com/ludichat/Cobbreeding). |
 | `VirtualLoot-neoforge-0.4.1.jar` | MIT. LunazStudios. See the nested JAR’s `LICENSE.txt`. |
 | `XaeroClaims-1.3.0.jar` | ARR. 下次一定能出货 authorized inclusion. |
 | `charta-neoforge-1.21.1-1.3.0.jar` | MPL-2.0. D4rkness_King and P1nero. Includes commonmark-java 0.24.0 under BSD-2-Clause. [commonmark-java source](https://github.com/commonmark/commonmark-java/tree/commonmark-parent-0.24.0). |
@@ -38,9 +38,9 @@ The Run & Bun AI release JAR matches the Modrinth SHA-512. Its internal NeoForge
 
 ## Standalone mods
 
-| File | License and credits |
-| --- | --- |
-| `mods/cobblesafari-neoforge-1.21.1-0.4.1.jar` | CC-BY-NC-SA-4.0. Maxigregrze. [Project](https://modrinth.com/mod/cobblesafari) · [Source](https://github.com/maxigregrze/CobbleSafari). |
+| File | License and credits                                                                                                                                                                                                                                                                          |
+| --- |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `mods/cobblesafari-neoforge-1.21.1-0.4.1.jar` | CC-BY-NC-SA-4.0. Maxigregrze. [Project](https://modrinth.com/mod/cobblesafari) · [Source](https://github.com/maxigregrze/CobbleSafari) · [Approved Non-CurseForge Mods](https://docs.google.com/spreadsheets/d/176Wv-PZUo9hFxy6oC6N8tWdquBLPRtSuLbNK-r0_byM/edit?gid=23949688#gid=23949688). |
 
 ## Global resource packs
 
@@ -69,10 +69,7 @@ The Run & Bun AI release JAR matches the Modrinth SHA-512. Its internal NeoForge
 
 | File under `config/dlc_manager/required/` | License and credits |
 | --- | --- |
-| `allthemons-x-mega-showdown-legacy-3.7.0.zip` | AllTheMons License v3.3. [Release](https://modrinth.com/datapack/allthemons-x-mega-showdown-legacy/version/v3.7.0) · [Source](https://gitlab.com/lvnatic/allthemons-x-mega-showdown). |
 | `cobblemon-additions-4.3.0.jar` | ARR per [Modrinth](https://modrinth.com/datapack/cobblemon-additions/version/4.3.0). |
-| `cobblemotion-1.6.zip` | ARR per [Modrinth](https://modrinth.com/datapack/cobblemotion/version/1.6). |
-| `rbrctai-neoforge-1.21.1-0.16.2-beta.jar` | AGPL-3.0-or-later. See the Jar-in-Jar entry for upstream release and source. |
 
 ## Rights and attribution
 
