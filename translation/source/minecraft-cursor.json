@@ -1,0 +1,237 @@
+{
+  "modmenu.descriptionTranslation.minecraft-cursor": {
+    "en": "Configurable cursor for Minecraft."
+  },
+  "minecraft-cursor.options": {
+    "en": "Cursor Settings",
+    "mod": "Configurações do Cursor"
+  },
+  "minecraft-cursor.options.enabled": {
+    "en": "Enabled",
+    "mod": "Ativado"
+  },
+  "minecraft-cursor.options.scale": {
+    "en": "Scale",
+    "mod": "Escala"
+  },
+  "minecraft-cursor.options.scale.gui": {
+    "en": "Use GUI Scale"
+  },
+  "minecraft-cursor.options.xhot": {
+    "en": "Offset X",
+    "mod": "Deslocamento X"
+  },
+  "minecraft-cursor.options.yhot": {
+    "en": "Offset Y",
+    "mod": "Deslocamento Y"
+  },
+  "minecraft-cursor.options.hotspot-suffix": {
+    "en": "px"
+  },
+  "minecraft-cursor.options.hotspot-guide": {
+    "en": "Show Guide"
+  },
+  "minecraft-cursor.options.animate": {
+    "en": "Animate"
+  },
+  "minecraft-cursor.options.animate-reset": {
+    "en": "Restart Animation"
+  },
+  "minecraft-cursor.options.reset-defaults": {
+    "en": "Reset to Defaults"
+  },
+  "minecraft-cursor.options.preview": {
+    "en": "Preview"
+  },
+  "minecraft-cursor.options.search": {
+    "en": "Search"
+  },
+  "minecraft-cursor.options.search.clear": {
+    "en": "Clear Search"
+  },
+  "minecraft-cursor.options.refresh.info": {
+    "en": "Refresh cursors from resource packs."
+  },
+  "minecraft-cursor.options.cursor-types": {
+    "en": "Cursors"
+  },
+  "minecraft-cursor.options.cursor-type": {
+    "en": "%1$s Cursor"
+  },
+  "minecraft-cursor.options.cursor-type.default": {
+    "en": "Default",
+    "mod": "Padrão"
+  },
+  "minecraft-cursor.options.cursor-type.pointer": {
+    "en": "Pointer",
+    "mod": "Ponteiro"
+  },
+  "minecraft-cursor.options.cursor-type.grabbing": {
+    "en": "Grabbing",
+    "mod": "Agarro"
+  },
+  "minecraft-cursor.options.cursor-type.text": {
+    "en": "Text",
+    "mod": "Texto"
+  },
+  "minecraft-cursor.options.cursor-type.shift": {
+    "en": "Shift",
+    "mod": "Deslocamento"
+  },
+  "minecraft-cursor.options.cursor-type.busy": {
+    "en": "Busy"
+  },
+  "minecraft-cursor.options.cursor-type.crosshair": {
+    "en": "Crosshair"
+  },
+  "minecraft-cursor.options.cursor-type.resize_ew": {
+    "en": "Resize EW"
+  },
+  "minecraft-cursor.options.cursor-type.resize_ns": {
+    "en": "Resize NS"
+  },
+  "minecraft-cursor.options.cursor-type.resize_nwse": {
+    "en": "Resize NWSE"
+  },
+  "minecraft-cursor.options.cursor-type.resize_nesw": {
+    "en": "Resize NESW"
+  },
+  "minecraft-cursor.options.cursor-type.not_allowed": {
+    "en": "Not Allowed"
+  },
+  "minecraft-cursor.options.global": {
+    "en": "Global"
+  },
+  "minecraft-cursor.options.global.title": {
+    "en": "Global Cursor Settings"
+  },
+  "minecraft-cursor.options.global.tooltip": {
+    "en": "Overrides the %1$s setting on all cursors. Does not update the cursor's %1$s setting."
+  },
+  "minecraft-cursor.options.global.inactive.tooltip": {
+    "en": "%1$s overridden by global cursor settings."
+  },
+  "minecraft-cursor.options.global.animation": {
+    "en": "Cursor Animations"
+  },
+  "minecraft-cursor.options.global.animation.tooltip": {
+    "en": "Simply updates the animated setting on all animated cursors."
+  },
+  "cursors_extended.options.global.deferred_loading.fail": {
+    "en": "Failed to load cursor '%1$s'"
+  },
+  "minecraft-cursor.options.adapt": {
+    "en": "Adaptive Cursor",
+    "mod": "Cursor Adaptável"
+  },
+  "minecraft-cursor.options.adapt.tooltip": {
+    "en": "Simply updates the enabled setting on all cursors except for the Default cursor.",
+    "mod": "Atualiza a configuração ativada para todos os cursores, exceto o cursor Padrão."
+  },
+  "minecraft-cursor.options.adapt.item_slot": {
+    "en": "Inventory Item Slot",
+    "mod": "Espaço de Item do Inventário"
+  },
+  "minecraft-cursor.options.adapt.item_grab": {
+    "en": "Inventory Item Grab",
+    "mod": "Pegar Item no Inventário"
+  },
+  "minecraft-cursor.options.adapt.creative_tabs": {
+    "en": "Creative Inventory Tabs",
+    "mod": "Aba do Inventário Criativo"
+  },
+  "minecraft-cursor.options.adapt.enchantments": {
+    "en": "Enchantment Buttons",
+    "mod": "Botões de Encantamento"
+  },
+  "minecraft-cursor.options.adapt.stonecutter": {
+    "en": "Stonecutter Recipe Buttons",
+    "mod": "Botões de Receita da Cortadora de Pedra"
+  },
+  "minecraft-cursor.options.adapt.book_edit": {
+    "en": "Book and Quill Book",
+    "mod": "Livro e Pena"
+  },
+  "minecraft-cursor.options.adapt.loom": {
+    "en": "Loom Screen Pattern Buttons",
+    "mod": "Botões do Tear"
+  },
+  "minecraft-cursor.options.adapt.advancements": {
+    "en": "Advancements Tabs",
+    "mod": "Aba de Progressos"
+  },
+  "minecraft-cursor.options.adapt.world": {
+    "en": "World Icon Play Button",
+    "mod": "Botão de Jogar no Mundo"
+  },
+  "minecraft-cursor.options.adapt.server": {
+    "en": "Server Icon Play Button",
+    "mod": "Botão de Jogar no Servidor"
+  },
+  "minecraft-cursor.options.adapt.inactive_widgets": {
+    "en": "Disabled Widgets"
+  },
+  "minecraft-cursor.options.resource_pack.reset": {
+    "en": "Reset Cursor Settings"
+  },
+  "minecraft-cursor.options.resource_pack.reset.tooltip": {
+    "en": "Resets personal cursor settings to match the settings provided by resource packs (or the built-in default)."
+  },
+  "minecraft-cursor.options.restart_to_apply": {
+    "en": "Requires restart to apply"
+  },
+  "minecraft-cursor.options.compat": {
+    "en": "Mod Compatibility"
+  },
+  "minecraft-cursor.options.compat.remap_cursors": {
+    "en": "Remap System Cursors (GLFW)"
+  },
+  "minecraft-cursor.options.compat.remap_cursors.info": {
+    "en": "Remaps system cursors to the equivalent Minecraft Cursor.\n\nWARNING: Disabling may cause compatibility issues with certain mods."
+  },
+  "minecraft-cursor.options.compat.remap_cursors.info_unavailable": {
+    "en": "Remapping system cursors is unsupported if GLFW is loaded early."
+  },
+  "minecraft-cursor.options.compat.remap_cursors.empty": {
+    "en": "No detected cursors to remap."
+  },
+  "minecraft-cursor.options.compat.aggressive_cursor": {
+    "en": "Aggressive cursor updates"
+  },
+  "minecraft-cursor.options.compat.aggressive_cursor.info": {
+    "en": "Aggressively updates the cursor instead of only when it changes.\n\nDisabled by default."
+  },
+  "minecraft-cursor.options.compat.virtual_mode": {
+    "en": "Virtual Mode"
+  },
+  "minecraft-cursor.options.compat.virtual_mode.info": {
+    "en": "Renders the cursor manually instead of using GLFW.\n\nWARNING: May fix some issues but also cause others."
+  },
+  "minecraft-cursor.options.compat.mod_loaded": {
+    "en": "%1$s is loaded"
+  },
+  "minecraft-cursor.options.compat.mod_not_loaded": {
+    "en": "%1$s is not loaded"
+  },
+  "minecraft-cursor.options.compat.imgui.disable_cursor_changes": {
+    "en": "Disable ImGui cursor changes"
+  },
+  "minecraft-cursor.options.compat.veil": {
+    "en": "Veil"
+  },
+  "minecraft-cursor.options.debug": {
+    "en": "Debug"
+  },
+  "minecraft-cursor.options.debug.inspect": {
+    "en": "Inspect Element"
+  },
+  "minecraft-cursor.options.debug.cache.clear": {
+    "en": "Clear Cache: %1$s"
+  },
+  "minecraft-cursor.options.debug.report_issues": {
+    "en": "Report Issues"
+  },
+  "minecraft-cursor.options.debug.open_wiki": {
+    "en": "Open Wiki"
+  }
+}

@@ -8,16 +8,22 @@ import java.util.Map;
 
 final class LauncherPacks {
     private static final System.Logger LOGGER = System.getLogger(LauncherPacks.class.getName());
-    private static final Map<String, String> RESOURCE_PACKS = Map.of(
-        "Cobblemon 3D Poké Rods 1.0.zip", "Cobblemon 3D Poké Rods 1.0.zip",
-        "Cobblemon 3D Poke\u0301 Rods 1.0.zip", "Cobblemon 3D Poké Rods 1.0.zip",
-        "E19-Cobblemon-Minimap-Icons.zip", "E19 Cobblemon Minimap Icons.zip",
-        "HumanEraVillagersIllagers[3.91.6].zip", "HumanEraVillagersIllagers[3.91.6].zip",
-        "[Chilli´s] punchy! cobblemon.zip", "[Chilli´s] punchy! cobblemon.zip",
-        "[Chilli´s] punchy- cobblemon.zip", "[Chilli´s] punchy! cobblemon.zip",
-        "CqsAnimation.zip", "CqsAnimation.zip",
-        "RCT Trainers+ [1.7] v2.2.zip", "RCT Trainers+ [1.7] v2.2.zip",
-        "curviercobblemon.zip", "curviercobblemon.zip"
+    private static final Map<String, String> RESOURCE_PACKS = Map.ofEntries(
+        Map.entry("Cobblemon 3D Poké Rods 1.0.zip", "Cobblemon 3D Poké Rods 1.0.zip"),
+        Map.entry("Cobblemon 3D Poke\u0301 Rods 1.0.zip", "Cobblemon 3D Poké Rods 1.0.zip"),
+        Map.entry("E19-Cobblemon-Minimap-Icons.zip", "E19 Cobblemon Minimap Icons.zip"),
+        Map.entry("HumanEraVillagersIllagers[3.91.6].zip", "HumanEraVillagersIllagers[3.91.6].zip"),
+        Map.entry("[Chilli´s] punchy! cobblemon.zip", "[Chilli´s] punchy! cobblemon.zip"),
+        Map.entry("[Chilli´s] punchy- cobblemon.zip", "[Chilli´s] punchy! cobblemon.zip"),
+        Map.entry("CqsAnimation.zip", "CqsAnimation.zip"),
+        Map.entry("RCT Trainers+ [1.7] v2.2.zip", "RCT Trainers+ [1.7] v2.2.zip"),
+        Map.entry("curviercobblemon.zip", "curviercobblemon.zip"),
+        Map.entry("Cobblemon Interface v1.6.0.zip", "Cobblemon Interface v1.6.0.zip"),
+        Map.entry("Cobblemon Interface Modded v1.9.4.zip", "Cobblemon Interface Modded v1.9.4.zip"),
+        Map.entry("Cobblemon Grass Classic PC.zip", "Cobblemon Grass Classic PC.zip"),
+        Map.entry("Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip", "Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip"),
+        Map.entry("CobblemonAdvancementPlaques-[1.0.2].zip", "CobblemonAdvancementPlaques-[1.0.2].zip"),
+        Map.entry("Cobblemon Cursor.zip", "Cobblemon Cursor.zip")
     );
     private static final List<String> SHADERS = List.of(
         "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",

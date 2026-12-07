@@ -29,7 +29,8 @@
     "biolith",
     "sparkweave",
     "moonlight",
-    "neoforge"
+    "neoforge",
+    "cobblemon_interface"
   ],
   "keep_english": [
     "^cobblemon\\.move\\.[^.]+$",
@@ -505,6 +506,13 @@
         "(^|\\.)config(\\.|$)",
         "^text\\.autoconfig",
         "\\.configuration\\."
+      ]
+    },
+    "minecraft-cursor": {
+      "priority": 3,
+      "allow": [
+        "^minecraft-cursor\\.options",
+        "^cursors_extended\\.options"
       ]
     }
   },
