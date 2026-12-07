@@ -4,23 +4,41 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 
 ## O que tem no pack
 
-- **O jogo inteiro em Português (Brasil):** diálogos, narração, missões, os 149 guias do Diário de Missões, descrições da Pokédex, menus, telas de configuração dos mods, itens e blocos.
-- **Termos como nos jogos de Pokémon:** nomes de Pokémon, golpes, natures, stats, TM/TR/HM e mecânicas como Dynamax, Shiny, Raid e Z-Move ficam em inglês. Biomas, estruturas e dimensões de outros mods também ficam em inglês. Os lugares do próprio Pokéverie ficam em português (Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa…). As regras completas estão no [glossário](translation/GLOSSARY.md).
+### Tradução
+
+- **O jogo inteiro em português:** diálogos, narração, missões, os 149 guias do Diário de Missões, descrições da Pokédex, menus, telas de configuração dos mods, itens e blocos.
+- **Também o que os mods escrevem fixo no código:** nomes dos treinadores, falas, placas e livros das estruturas (Enfermeira Joy, lojistas, desafio do Hoopa), lojas, Party Extras e contatos do MineChat.
+- **Termos como nos jogos de Pokémon:** nomes de Pokémon, golpes, natures, stats, TM/TR/HM e mecânicas como Dynamax, Shiny, Raid e Z-Move ficam em inglês, assim como biomas, estruturas e dimensões de outros mods. Os lugares do Pokéverie ficam em português (Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa…). Regras completas no [glossário](translation/GLOSSARY.md).
+
+### Sprites dos Pokémon
+
+- **Sprites 2D** no time da lateral, na batalha, nos espaços do PC, na lista do resumo e na Pokédex. Formas sem ícone próprio usam o ícone comum da espécie.
+- **Pulo como nos jogos de GBA:** o selecionado no time, o aberto no resumo, o seu na batalha, o aberto na Pokédex e o que está sob o mouse na Pokédex e no PC.
+- O resumo e a prévia do PC continuam com o modelo 3D. O pacote **Pokémon em 3D nos menus** (**Opções → Pacotes de recursos**) volta ao 3D em tudo.
+
+### Interface
+
+- **Batalha enxuta:** sem a coluna de Poké Balls, os painéis de Mega/Gigamax/Tera e a linha de velocidade; o registro começa recolhido e o HP aparece sem `.0`.
+- **Quadro de missões** no modo Foco, logo abaixo do minimapa, com as mensagens recentes do MineChat e o balão de fala embaixo dele.
 - **Fonte do Minecraft no Modern UI:** a Mojangles, convertida para o motor de texto do Modern UI, com uma versão menor nos títulos do Cobblemon.
-- **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
-- **Sprites 2D dos Pokémon** no time da lateral, na batalha, nos espaços do PC, na lista do resumo e na Pokédex. Como nos jogos de GBA, pulam o Pokémon selecionado no time, o aberto no resumo, o seu na batalha, o aberto na Pokédex e o que está sob o mouse na Pokédex e no PC. Formas sem ícone próprio usam o ícone comum da espécie. O resumo e a prévia do PC continuam com o modelo 3D, e o pacote **Pokémon em 3D nos menus** (em **Opções → Pacotes de recursos**) volta ao 3D em tudo.
-- **Tela de batalha enxuta:** sem a coluna de Poké Balls, os painéis de Mega/Gigamax/Tera e a linha de velocidade; o registro começa recolhido e o HP aparece sem `.0`.
-- **Quadro de missões no modo Foco**, logo abaixo do minimapa, com as mensagens recentes do MineChat e o balão de fala embaixo dele.
 - **Visual Cobblemon:** grama clássica no mundo e no fundo do PC, placas de conquista e cursor no estilo Cobblemon (Cursors Extended, em escala 1,5).
+- **Correções menores:** layout da loja do CobbleDollars, cartões de golpes do Cobblemon no Party Extras, cliques nas equipes salvas, número da Pokédex, ícones da lista de guias, setinha do PC e Loot Balls fora do minimapa.
+
+### Mundo e desempenho
+
+- **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
+- Mais treinadores perto das vilas e mais torres de Gimmighoul e sítios arqueológicos.
 - **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
 
-| Parte | Onde fica |
-|---|---|
-| Resource pack de tradução (textos dos mods, guias do Charta, livros do Patchouli, nomes das formas na Pokédex, gritos dos visuais do Ultimate Unleashed) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` |
-| Complemento de tradução: nomes dos treinadores, nomes, falas, placas e livros das estruturas (Enfermeira Joy, lojistas, desafio do Hoopa), textos que alguns mods escrevem fixos no código (lojas, Party Extras, contatos do MineChat), rótulos que precisam de mais espaço em português | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
-| Complemento de ajustes, que valem em qualquer idioma: mais treinadores perto das vilas, layout da loja do CobbleDollars, cartões dos golpes do Cobblemon no lugar dos do Party Extras (resumo e troca de golpes), cliques nas equipes salvas do Party Extras, número da Pokédex, ícones da lista de guias, fonte dos títulos do Cobblemon, frequência de torres de Gimmighoul e sítios arqueológicos, sprites 2D dos Pokémon nos menus e o pulo deles, setinha do PC alinhada aos pixels, Loot Balls fora do minimapa, HP sem `.0` no quadro de batalha, quadro de missões preso embaixo do minimapa, mensagens do MineChat abaixo do quadro de missões | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) |
-| Fontes Mojangles e Mojangles Uniform | `overrides/resourcepacks/` |
-| Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, minimapa, cursor, tela de batalha enxuta, Torre de Batalha, lojas do minigame, frequência dos treinadores) | `overrides/options.txt` e `overrides/config/` |
+### Onde fica cada parte
+
+| Parte | Arquivo | O que leva |
+|---|---|---|
+| Resource pack de tradução | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` | Textos dos mods, guias do Charta, livros do Patchouli, nomes das formas na Pokédex, gritos dos visuais do Ultimate Unleashed |
+| Complemento de tradução | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) | Textos fixos no código dos mods e rótulos que precisam de mais espaço em português |
+| Complemento de ajustes | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) | Sprites, batalha, quadro de missões, correções de interface e treinadores das vilas; vale em qualquer idioma |
+| Fontes | `overrides/resourcepacks/` | Mojangles e Mojangles Uniform |
+| Opções e configs | `overrides/options.txt` e `overrides/config/` | Idioma, ordem dos packs, Modern UI, HUD, minimapa, cursor, batalha, Torre de Batalha, lojas do minigame, frequência dos treinadores |
 
 ## Instalação
 
