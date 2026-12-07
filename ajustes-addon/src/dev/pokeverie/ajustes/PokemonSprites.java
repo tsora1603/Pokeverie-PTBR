@@ -51,6 +51,8 @@ public final class PokemonSprites {
     // para baixo, em dois passos, como os ícones do time nos jogos de GBA.
     private static final long BOB_STEP_MILLIS = 167L;
     public static final float PARTY_PX_PER_UNIT = 13F;
+    // O time da lateral põe o retrato 1 px à esquerda do centro do quadro; o sprite volta ao centro
+    private static final float PARTY_SHIFT_X = 1F / PARTY_PX_PER_UNIT;
     private static final float[] DEFAULT_WINDOW = {10F / 64F, 11F / 64F, 44F / 64F, 1F, 1F};
 
     private static volatile ResourceManager resourceManager;
@@ -59,6 +61,7 @@ public final class PokemonSprites {
     private static boolean summarySlot;
     private static int portraits;
     private static float bobPxPerUnit;
+    private static float shiftX;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
     private static final Map<ResourceLocation, ResourceLocation> resolved = new ConcurrentHashMap<>();
@@ -172,10 +175,10 @@ public final class PokemonSprites {
         float width = chosen[3] * 2F;
         float height = chosen[4] * 2F;
         if (summarySlot) {
-            return new float[] {fit(SLOT_MAX_WIDTH / width, SLOT_MAX_HEIGHT / height), SLOT_CENTER_Y, bob()};
+            return new float[] {fit(SLOT_MAX_WIDTH / width, SLOT_MAX_HEIGHT / height), SLOT_CENTER_Y, bob(), 0F};
         }
         if (portraits > 0) {
-            return new float[] {fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F, bob()};
+            return new float[] {fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F, bob(), shiftX};
         }
         return null;
     }
@@ -196,6 +199,12 @@ public final class PokemonSprites {
 
     public static void clearSelected() {
         bobPxPerUnit = 0F;
+        shiftX = 0F;
+    }
+
+    /** O próximo sprite é de um espaço do time da lateral. */
+    public static void partySlot() {
+        shiftX = PARTY_SHIFT_X;
     }
 
     private static float fit(float byWidth, float byHeight) {
@@ -210,6 +219,7 @@ public final class PokemonSprites {
         portraits = Math.max(0, portraits - 1);
         if (portraits == 0 && !summarySlot) {
             bobPxPerUnit = 0F;
+            shiftX = 0F;
         }
     }
 
