@@ -30,6 +30,6 @@
     "QuestTrackerMinimapMixin",
     "QuestTrackerBoundsMixin",
     "MineChatRecentMessagesMixin",
-    "BattleTilePortraitMixin"
+    "BattleTilePortraitMixin", "PokedexSlotBobMixin", "PokedexSelectedEntryMixin", "PcSlotBobMixin"
   ]
 }

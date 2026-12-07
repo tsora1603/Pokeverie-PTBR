@@ -64,6 +64,9 @@ public final class PokemonSprites {
     private static int portraits;
     private static float bobPxPerUnit;
     private static float shiftX;
+    // Pokédex e PC: o Pokémon sob o mouse (e o aberto na Pokédex) pula no lugar
+    private static boolean hovered;
+    private static ResourceLocation pokedexSelected;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
     // Ícone da forma comum de cada espécie (nome da espécie -> ícone), de reserva
@@ -202,7 +205,8 @@ public final class PokemonSprites {
     /**
      * Escolhe a janela do ícone para o próximo desenho. Na lista do time do resumo e
      * nos retratos, onde o espaço é menor que o sprite, devolve o encolhimento
-     * (1 = tamanho normal) e a altura do centro do desenho; nos outros, null.
+     * (1 = tamanho normal) e a altura do centro do desenho; na Pokédex e no PC, só o
+     * pulo do Pokémon sob o mouse; nos outros, null.
      */
     public static float[] prepare(ResourceLocation sprite) {
         float[] chosen = windows.computeIfAbsent(sprite, PokemonSprites::measure);
@@ -215,16 +219,37 @@ public final class PokemonSprites {
         if (portraits > 0) {
             return new float[] {fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F, bob(), shiftX};
         }
+        if (hovered) {
+            return new float[] {1F, 1F, bob(SLOT_PX_PER_UNIT), 0F};
+        }
         return null;
     }
 
     /** Deslocamento vertical do pulo, em unidades do sprite (0 se não está selecionado). */
     private static float bob() {
-        if (bobPxPerUnit == 0F) {
-            return 0F;
-        }
+        return bobPxPerUnit == 0F ? 0F : bob(bobPxPerUnit);
+    }
+
+    private static float bob(float pxPerUnit) {
         boolean up = (System.currentTimeMillis() / BOB_STEP_MILLIS) % 2L == 0L;
-        return (up ? -1F : 1F) / bobPxPerUnit;
+        return (up ? -1F : 1F) / pxPerUnit;
+    }
+
+    /**
+     * O próximo sprite da Pokédex ou do PC (desenhados a 11,25 px por unidade) é do
+     * Pokémon sob o mouse ou aberto na Pokédex.
+     */
+    public static void hovered(boolean bob) {
+        hovered = bob;
+    }
+
+    /** Espécie aberta na Pokédex. */
+    public static void pokedexSelected(ResourceLocation species) {
+        pokedexSelected = species;
+    }
+
+    public static boolean isPokedexSelected(ResourceLocation species) {
+        return species != null && species.equals(pokedexSelected);
     }
 
     /** O próximo sprite é do Pokémon selecionado, desenhado a pxPerUnit pixels por unidade. */

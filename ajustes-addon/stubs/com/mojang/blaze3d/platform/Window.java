@@ -9,4 +9,8 @@ public final class Window {
     public int getGuiScaledHeight() {
         throw new AssertionError();
     }
+
+    public double getGuiScale() {
+        throw new AssertionError();
+    }
 }
