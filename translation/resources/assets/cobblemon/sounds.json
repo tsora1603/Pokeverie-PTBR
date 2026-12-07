@@ -1,0 +1,241 @@
+{
+ "pokemon.blazikenmax.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/blazikenmax/blazikenmax_ambient"
+   }
+  ]
+ },
+ "pokemon.blazikenmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/blazikenmax/blazikenmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.calyrex_icemax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/calyrex_icemax/calyrex_icemax_cry",
+    "volume": 0.6
+   }
+  ]
+ },
+ "pokemon.calyrex_shadowmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/calyrex_shadowmax/calyrex_shadowmax_cry",
+    "volume": 0.6
+   }
+  ]
+ },
+ "pokemon.ceruledgeaxe.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/ceruledgeaxe/ceruledgeaxe_ambient"
+   }
+  ]
+ },
+ "pokemon.ceruledgeaxe.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/ceruledgeaxe/ceruledgeaxe_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.charizardxmax.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/charizardxmax/charizardxmax_ambient"
+   }
+  ]
+ },
+ "pokemon.charizardxmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/charizardxmax/charizardxmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.charizardymax.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/charizardxmax/charizardxmax_ambient"
+   }
+  ]
+ },
+ "pokemon.charizardymax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/charizardxmax/charizardxmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.dracovishmax.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/dracovishmax/dracovishmax_ambient"
+   }
+  ]
+ },
+ "pokemon.dracovishmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/dracovishmax/dracovishmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.firefrostiken.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/firefrostiken/firefrostiken_ambient"
+   }
+  ]
+ },
+ "pokemon.firefrostiken.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/firefrostiken/firefrostiken_cry",
+    "volume": 2
+   }
+  ]
+ },
+ "pokemon.gengarmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/gengarmax/gengarmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.greninjagolden.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/greninjamax/greninjamax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.greninjamax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/greninjamax/greninjamax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.groudonmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/groudonmax/groudonmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.groudonmax_primal.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/groudonmax_primal/groudonmax_primal_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.incineroarblade.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/incineroarmax/incineroarmax_ambient"
+   }
+  ]
+ },
+ "pokemon.incineroarblade.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/incineroarmax/incineroarmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.incineroarmax.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/incineroarmax/incineroarmax_ambient"
+   }
+  ]
+ },
+ "pokemon.incineroarmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/incineroarmax/incineroarmax_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.jynxmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/jynxmax/jynxmax_cry",
+    "volume": 0.6
+   }
+  ]
+ },
+ "pokemon.marshadowhades.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/marshadowmax/marshadowmax_cry",
+    "volume": 0.8
+   }
+  ]
+ },
+ "pokemon.marshadowmax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/marshadowmax/marshadowmax_cry",
+    "volume": 0.8
+   }
+  ]
+ },
+ "pokemon.mio.ambient": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/mio/mio_ambient"
+   }
+  ]
+ },
+ "pokemon.mio.battle_cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/mio/mio_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.mio.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/mio/mio_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.tyranitariron.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/tyranitariron/tyranitariron_cry",
+    "volume": 1
+   }
+  ]
+ },
+ "pokemon.zeraoramax.cry": {
+  "sounds": [
+   {
+    "name": "max_evolution:pokemon/zeraoramax/zeraoramax_cry",
+    "volume": 0.6
+   }
+  ]
+ }
+}
