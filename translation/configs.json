@@ -4,7 +4,7 @@
     "精灵球": "Poké Balls",
     "标准球": "Bolas Comuns",
     "特殊球": "Bolas Especiais",
-    "柑果球": "Bolas de Bolota",
+    "柑果球": "Apricorn Balls",
     "制作材料": "Materiais de Fabricação",
     "传说球": "Bolas Lendárias",
     "药品": "Remédios",
@@ -24,7 +24,7 @@
     "增强剂": "Vitaminas",
     "PP与特性": "PP e Habilidades",
     "薄荷": "Mentas",
-    "Apricorn Balls": "Bolas de Bolota",
+    "Apricorn Balls": "Apricorn Balls",
     "Exp. Candies": "Doces de Exp."
   },
   "overrides/config/cobblemonminigames/shop/mega_showdown.yml": {

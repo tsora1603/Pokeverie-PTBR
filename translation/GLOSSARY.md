@@ -95,7 +95,7 @@
 | Trial Chambers / Trial Spawner / Ominous | Câmaras do Desafio / Gerador de Desafios / sombrio |
 | bookmark (JEI) / cheat mode | favorito / modo trapaça |
 | Stock Keeper (Create) | Administrador de Estoque |
-| Apricorn (madeira) / Saccharine | Azinheira / Sacarina |
+| Apricorn (fruto e semente) / Apricorn (madeira) / Saccharine | Apricorn / Semente de Apricorn / Azinheira / Sacarina |
 | Mint | Menta (Menta Rígida, Mentas) |
 | Revive / Max Revive | Reviver / Reviver Máximo |
 | Technical Machine / Hidden Machine (TM / HM) | mantidos em inglês |

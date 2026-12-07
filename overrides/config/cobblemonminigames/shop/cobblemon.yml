@@ -78,7 +78,7 @@ categories:
             price: 40
             rarity: rare
 
-      - name: "Bolas de Bolota"
+      - name: "Apricorn Balls"
         items:
           - type: item
             id: "cobblemon:friend_ball"
