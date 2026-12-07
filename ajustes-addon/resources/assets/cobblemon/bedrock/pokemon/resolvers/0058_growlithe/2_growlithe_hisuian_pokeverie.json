@@ -1,0 +1,17 @@
+{
+  "species": "cobblemon:growlithe",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": ["hisuian"],
+      "poser": "cobblemon:growlithe",
+      "model": "cobblemon:growlithe_hisuian_atm.geo",
+      "texture": "cobblemon:textures/pokemon/0058_growlithe/growlithe_hisui.png",
+      "layers": []
+    },
+    {
+      "aspects": ["hisuian", "shiny"],
+      "texture": "cobblemon:textures/pokemon/0058_growlithe/growlithe_hisui_shiny.png"
+    }
+  ]
+}

@@ -1,31 +1,30 @@
 package dev.pokeverie.ajustes.mixin;
 
-import com.cobblemon.mod.common.api.pokemon.experience.ExperienceCalculator;
+import com.cobblemon.mod.common.api.battles.model.PokemonBattle;
 import com.cobblemon.mod.common.battles.pokemon.BattlePokemon;
 import com.cobblemon.mod.common.pokemon.Pokemon;
-import dev.pokeverie.ajustes.LevelSyncExperience;
+import dev.pokeverie.ajustes.LevelSyncCopies;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
- * Fim da batalha com sincronização de nível: o XP sai com os níveis reais, e o
- * progresso de evoluções por derrota e os EVs vão para o Pokémon de verdade, não
- * para a cópia da batalha.
+ * Fim da batalha com sincronização de nível: o progresso de evoluções por derrota e os EVs vão para
+ * o Pokémon de verdade, não para a cópia da batalha, e o HP e os PP gastos passam para ele.
  */
 @Mixin(targets = "com.cobblemon.mod.common.api.battles.model.PokemonBattle", remap = false)
 abstract class LevelSyncBattleEndMixin {
-    @Redirect(method = "end", require = 0, at = @At(value = "INVOKE",
-        target = "Lcom/cobblemon/mod/common/api/pokemon/experience/ExperienceCalculator;calculate(Lcom/cobblemon/mod/common/battles/pokemon/BattlePokemon;Lcom/cobblemon/mod/common/battles/pokemon/BattlePokemon;D)I"))
-    private int pokeverieAjustes$experience(ExperienceCalculator calculator, BattlePokemon victor,
-                                           BattlePokemon fainted, double multiplier) {
-        return LevelSyncExperience.experience(calculator, victor, fainted, multiplier);
-    }
-
     // Primeiro getEffectedPokemon do end: o Pokémon que ganha progresso de evolução e EVs
     @Redirect(method = "end", require = 0, at = @At(value = "INVOKE", ordinal = 0,
         target = "Lcom/cobblemon/mod/common/battles/pokemon/BattlePokemon;getEffectedPokemon()Lcom/cobblemon/mod/common/pokemon/Pokemon;"))
     private Pokemon pokeverieAjustes$receiver(BattlePokemon pokemon) {
-        return LevelSyncExperience.receiver(pokemon);
+        return LevelSyncCopies.receiver(pokemon);
+    }
+
+    @Inject(method = "end", require = 0, at = @At("TAIL"))
+    private void pokeverieAjustes$keepDamage(CallbackInfo callback) {
+        LevelSyncCopies.endBattle((PokemonBattle) (Object) this);
     }
 }

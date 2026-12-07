@@ -1,5 +1,6 @@
 package com.cobblemon.mod.common.pokemon;
 
+import com.cobblemon.mod.common.api.moves.MoveSet;
 import java.util.UUID;
 
 /** Só para compilar: assinatura do Pokemon do Cobblemon 1.8. */
@@ -20,5 +21,13 @@ public class Pokemon {
     }
 
     public final void setCurrentHealth(int health) {
+    }
+
+    public final int getMaxHealth() {
+        return 0;
+    }
+
+    public final MoveSet getMoveSet() {
+        return null;
     }
 }
