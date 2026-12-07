@@ -29,8 +29,7 @@
     "biolith",
     "sparkweave",
     "moonlight",
-    "neoforge",
-    "cobblemon_interface"
+    "neoforge"
   ],
   "keep_english": [
     "^cobblemon\\.move\\.[^.]+$",

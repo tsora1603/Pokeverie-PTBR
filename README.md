@@ -9,7 +9,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - **Fonte do Minecraft no Modern UI:** a Mojangles, convertida para o motor de texto do Modern UI, com uma versão menor nos títulos do Cobblemon.
 - **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
 - **Sprites 2D dos Pokémon** no time da lateral, nos espaços do PC, na lista do resumo e na Pokédex. O resumo e a prévia do PC continuam com o modelo 3D, e o pacote **Pokémon em 3D nos menus** (em **Opções → Pacotes de recursos**) volta ao 3D em tudo.
-- **Visual Cobblemon:** Cobblemon Interface (e a versão Modded), grama clássica no mundo e no fundo do PC, placas de conquista e cursor no estilo Cobblemon (Cursors Extended).
+- **Visual Cobblemon:** grama clássica no mundo e no fundo do PC, placas de conquista e cursor no estilo Cobblemon (Cursors Extended, em escala 1,5).
 - **Cobblemon Cafe** e **Cobbreeding 2.4.1** (no lugar da 2.2.2 que vem no Core), baixados com as outras DLCs na primeira inicialização.
 
 | Parte | Onde fica |
@@ -18,7 +18,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 | Complemento de tradução: nomes dos treinadores, nomes, falas, placas e livros das estruturas (Enfermeira Joy, lojistas, desafio do Hoopa), textos que alguns mods escrevem fixos no código (lojas, Party Extras, contatos do MineChat), rótulos que precisam de mais espaço em português | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
 | Complemento de ajustes, que valem em qualquer idioma: mais treinadores perto das vilas, layout da loja do CobbleDollars, cartões dos golpes do Cobblemon no lugar dos do Party Extras (resumo e troca de golpes), cliques nas equipes salvas do Party Extras, número da Pokédex, ícones da lista de guias, fonte dos títulos do Cobblemon, frequência de torres de Gimmighoul e sítios arqueológicos, sprites 2D dos Pokémon nos menus, Loot Balls fora do minimapa, HP sem `.0` no quadro de batalha | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) |
 | Fontes Mojangles e Mojangles Uniform | `overrides/resourcepacks/` |
-| Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, minimapa, tela de batalha enxuta, Torre de Batalha, lojas do minigame, frequência dos treinadores) | `overrides/options.txt` e `overrides/config/` |
+| Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, minimapa, cursor, tela de batalha enxuta, Torre de Batalha, lojas do minigame, frequência dos treinadores) | `overrides/options.txt` e `overrides/config/` |
 
 ## Instalação
 
