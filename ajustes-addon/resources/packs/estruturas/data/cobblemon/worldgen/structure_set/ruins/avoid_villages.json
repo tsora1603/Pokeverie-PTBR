@@ -5,8 +5,8 @@
       "other_set": "minecraft:villages"
     },
     "salt": 1695780755,
-    "separation": 11,
-    "spacing": 26,
+    "separation": 10,
+    "spacing": 22,
     "spread_type": "triangular",
     "type": "minecraft:random_spread"
   },

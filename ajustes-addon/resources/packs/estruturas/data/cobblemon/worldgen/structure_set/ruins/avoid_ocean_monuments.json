@@ -5,8 +5,8 @@
       "other_set": "minecraft:ocean_monuments"
     },
     "salt": 1615697744,
-    "separation": 26,
-    "spacing": 52,
+    "separation": 22,
+    "spacing": 45,
     "spread_type": "triangular",
     "type": "minecraft:random_spread"
   },

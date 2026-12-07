@@ -5,8 +5,8 @@
       "other_set": "minecraft:jungle_temples"
     },
     "salt": 1027497744,
-    "separation": 11,
-    "spacing": 26,
+    "separation": 10,
+    "spacing": 22,
     "spread_type": "triangular",
     "type": "minecraft:random_spread"
   },

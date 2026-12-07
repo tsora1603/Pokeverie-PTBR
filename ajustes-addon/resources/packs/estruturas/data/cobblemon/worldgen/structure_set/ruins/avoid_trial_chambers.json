@@ -6,7 +6,7 @@
     },
     "salt": 1695297744,
     "separation": 4,
-    "spacing": 13,
+    "spacing": 11,
     "spread_type": "triangular",
     "type": "minecraft:random_spread"
   },
