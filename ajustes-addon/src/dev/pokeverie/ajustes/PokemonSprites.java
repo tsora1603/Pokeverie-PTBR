@@ -70,6 +70,8 @@ public final class PokemonSprites {
     // Há outro Pokémon da grade da Pokédex sob o mouse (no quadro anterior / neste quadro)
     private static boolean pokedexOtherHoveredBefore;
     private static boolean pokedexOtherHovered;
+    // Pokénav: Pokémon do menu aberto (desenhado ampliado), que pula o tempo todo
+    private static boolean navDetail;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
     // Ícone da forma comum de cada espécie (nome da espécie -> ícone), de reserva
@@ -225,6 +227,10 @@ public final class PokemonSprites {
         if (hovered) {
             return new float[] {1F, 1F, bob(SLOT_PX_PER_UNIT), 0F};
         }
+        if (navDetail) {
+            // Ampliado, o pulo é de 1 pixel do sprite em vez de 2
+            return new float[] {1F, 1F, bob(2F * SLOT_PX_PER_UNIT), 0F};
+        }
         return null;
     }
 
@@ -244,6 +250,11 @@ public final class PokemonSprites {
      */
     public static void hovered(boolean bob) {
         hovered = bob;
+    }
+
+    /** Os próximos sprites são do Pokémon do menu aberto do Pokénav. */
+    public static void navDetail(boolean open) {
+        navDetail = open;
     }
 
     /** Espécie aberta na Pokédex. */

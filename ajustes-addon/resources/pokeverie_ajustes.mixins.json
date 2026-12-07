@@ -33,6 +33,6 @@
     "BattleTilePortraitMixin", "PokedexSlotBobMixin", "PokedexSelectedEntryMixin", "PcSlotBobMixin",
     "MoveTooltipDescriptionMixin",
     "UnknownPokemonRadarMixin", "UnknownPokemonNavMixin", "UnknownPokemonNavNameMixin", "UnknownPokemonFinderMixin", "SpriteColorMixin",
-    "MineChatXaeroWaypointMixin", "XaeroWaypointChatMixin"
+    "MineChatXaeroWaypointMixin", "XaeroWaypointChatMixin", "PokenavSlotBobMixin", "PokenavDetailBobMixin"
   ]
 }
