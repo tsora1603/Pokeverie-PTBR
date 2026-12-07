@@ -516,7 +516,8 @@
     }
   },
   "lang_namespace": {
-    "_arceus_custom": "cobblemon"
+    "_arceus_custom": "cobblemon",
+    "_pokedex_forms": "cobblemon"
   },
   "_doc_allow": "allow (por namespace): padrões que voltam ao escopo mesmo batendo em global_exclude/exclude (telas de configuração e comandos que o jogador vê)."
 }

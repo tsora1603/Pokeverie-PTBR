@@ -336,7 +336,7 @@ def check_ns(ns, src, dst, only=None):
             continue
         s = src[k]
         base = s['en'] if s['en'] and not CJK.search(s['en']) else s.get('zh', '')
-        if not t.strip():
+        if not t.strip() and base.strip():  # vazio de propósito só quando o original também é
             probs.append(f'{k}: tradução vazia')
         if CJK.search(t):
             probs.append(f'{k}: contém chinês')
