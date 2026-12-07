@@ -17,6 +17,12 @@
     "OreShopPanelMixin",
     "ShopScreenLayoutMixin",
     "ShopCategoryRowMixin",
-    "ShopOfferRowMixin"
+    "ShopOfferRowMixin",
+    "LootBallRadarMixin",
+    "PokemonSpriteMixin",
+    "PokemonSpriteCropMixin",
+    "LargeModelViewMixin",
+    "SummaryModelViewMixin",
+    "PcOverlayMixin"
   ]
 }

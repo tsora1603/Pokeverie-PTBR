@@ -5,11 +5,13 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.server.packs.repository.Pack;
 import net.minecraft.server.packs.repository.PackSource;
+import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.fml.loading.FMLPaths;
+import net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
@@ -19,18 +21,30 @@ public final class PokeverieAjustes {
     public PokeverieAjustes(IEventBus modBus) {
         if (FMLEnvironment.dist.isClient()) {
             LauncherPacks.placeDownloadedPacks(FMLPaths.GAMEDIR.get());
+            modBus.addListener(RegisterClientReloadListenersEvent.class, event ->
+                event.registerReloadListener((ResourceManagerReloadListener) resources -> {
+                    PokemonSprites.reload(resources);
+                    PcOverlay.reload(resources);
+                }));
         }
         NeoForge.EVENT_BUS.addListener(PlayerTickEvent.Post.class, VillageTrainers::onPlayerTick);
-        modBus.addListener(EventPriority.LOWEST, AddPackFindersEvent.class, PokeverieAjustes::addStructurePack);
+        modBus.addListener(EventPriority.LOWEST, AddPackFindersEvent.class, PokeverieAjustes::addPacks);
     }
 
-    // Mais torres de Gimmighoul e sítios arqueológicos (packs/estruturas), sempre ativo
-    private static void addStructurePack(AddPackFindersEvent event) {
+    private static void addPacks(AddPackFindersEvent event) {
         if (event.getPackType() == PackType.SERVER_DATA) {
+            // Mais torres de Gimmighoul e sítios arqueológicos, sempre ativo
             event.addPackFinders(
                 ResourceLocation.fromNamespaceAndPath("pokeverie_ajustes", "packs/estruturas"),
                 PackType.SERVER_DATA, Component.literal("Pokéverie Ajustes - estruturas"),
                 PackSource.BUILT_IN, true, Pack.Position.TOP
+            );
+        } else if (event.getPackType() == PackType.CLIENT_RESOURCES) {
+            // Opcional, em Pacotes de recursos: volta aos modelos 3D nos menus (PokemonSprites)
+            event.addPackFinders(
+                ResourceLocation.fromNamespaceAndPath("pokeverie_ajustes", "packs/modelos_3d"),
+                PackType.CLIENT_RESOURCES, Component.literal("Pokémon em 3D nos menus"),
+                PackSource.BUILT_IN, false, Pack.Position.TOP
             );
         }
     }

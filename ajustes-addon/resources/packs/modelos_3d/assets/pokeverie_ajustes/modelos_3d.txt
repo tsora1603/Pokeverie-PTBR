@@ -1,0 +1,1 @@
+Com este pacote ativo, o Pokéverie Ajustes deixa o Cobblemon desenhar os modelos 3D nos menus.

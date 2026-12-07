@@ -38,6 +38,8 @@ COMPILE_LIBRARIES = (
     'net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar',
     'it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar',
     'com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar',
+    'com/google/code/gson/gson/2.10.1/gson-2.10.1.jar',
+    'org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar',
 )
 
 
@@ -244,10 +246,22 @@ def compile_addon(source, cache):
     files = {path.relative_to(resources).as_posix(): path.read_bytes()
              for path in resources.rglob('*') if path.is_file()}
     with TemporaryDirectory(dir=cache) as temporary:
-        classes = Path(temporary)
+        classes = Path(temporary) / 'classes'
+        classpath = list(map(str, libraries))
+        # stubs/: assinaturas mínimas de classes de outros mods, só para compilar;
+        # não entram no jar (em jogo, valem as classes do próprio mod)
+        stubs = sorted((source / 'stubs').rglob('*.java'))
+        if stubs:
+            stub_classes = Path(temporary) / 'stubs'
+            subprocess.run(
+                ['java', '-jar', str(compiler), '-21', '-proc:none', '-encoding', 'UTF-8',
+                 '-cp', os.pathsep.join(classpath), '-d', str(stub_classes), *map(str, stubs)],
+                check=True,
+            )
+            classpath.append(str(stub_classes))
         subprocess.run(
             ['java', '-jar', str(compiler), '-21', '-proc:none', '-encoding', 'UTF-8',
-             '-cp', os.pathsep.join(map(str, libraries)), '-d', str(classes),
+             '-cp', os.pathsep.join(classpath), '-d', str(classes),
              *map(str, sorted((source / 'src').rglob('*.java')))],
             check=True,
         )
