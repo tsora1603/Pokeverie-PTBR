@@ -73,4 +73,8 @@ Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivo
 
 Para testar a montagem localmente: `python3 tools/release_zip.py Pokeverie-PTBR-ANTERIOR-ptbr.zip /tmp/teste.zip /tmp/complemento.jar`.
 
+### Versões novas do Pokéverie
+
+Toda segunda-feira o workflow **Verificar versão nova do Pokéverie** compara o arquivo mais novo do modpack no CurseForge com a `version` do `manifest.json` e abre uma issue quando sai versão nova, com o changelog do autor. Roda também à mão em **Actions**, ou localmente com `python3 tools/check_upstream.py --dry-run`.
+
 [Créditos e licenças](translation/resources/CREDITOS-TRADUCAO.txt)
