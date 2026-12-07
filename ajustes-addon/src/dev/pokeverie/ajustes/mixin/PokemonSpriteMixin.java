@@ -20,14 +20,15 @@ abstract class PokemonSpriteMixin {
         if (callback.getReturnValue() != null) {
             return;
         }
+        ResourceLocation texture = null;
         try {
-            ResourceLocation texture = ((VaryingModelRepository) (Object) this).getTexture(species, state);
-            ResourceLocation sprite = PokemonSprites.sprite(species, texture, state.getCurrentAspects());
-            if (sprite != null) {
-                callback.setReturnValue(sprite);
-            }
+            texture = ((VaryingModelRepository) (Object) this).getTexture(species, state);
         } catch (RuntimeException ignored) {
-            // sem variação para esse estado: fica o modelo 3D
+            // sem variação para esse estado: vale o ícone comum da espécie
+        }
+        ResourceLocation sprite = PokemonSprites.sprite(species, texture, state == null ? null : state.getCurrentAspects());
+        if (sprite != null) {
+            callback.setReturnValue(sprite);
         }
     }
 }

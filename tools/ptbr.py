@@ -475,6 +475,14 @@ def cmd_build(a):
         for entries in language_files.values():
             if key in entries:
                 entries[key] = text
+    # O Core procura o texto dos guias do Lost Lore em lost_lore_species.lost_lore.<espécie>,
+    # mas o traz em lost_lore_species.<espécie>; repete o texto na chave procurada
+    prefix = 'guide.pokeverie.lost_lore_species.'
+    for entries in language_files.values():
+        for key in [k for k in entries if k.startswith(prefix)]:
+            name = key[len(prefix):]
+            if name not in ('title', 'summary') and '.' not in name:
+                entries.setdefault(f'{prefix}lost_lore.{name}', entries[key])
     for path, entries in language_files.items():
         files[path] = json.dumps(entries, ensure_ascii=False, indent=1)
     resources = os.path.join(TR, 'resources')

@@ -10,6 +10,8 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.server.packs.resources.ResourceManager;
@@ -64,6 +66,9 @@ public final class PokemonSprites {
     private static float shiftX;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
+    // Ícone da forma comum de cada espécie (nome da espécie -> ícone), de reserva
+    private static volatile Map<String, ResourceLocation> bySpecies = Map.of();
+    private static final Pattern COMMON_TEXTURE = Pattern.compile("textures/pokemon/\\d+_([a-z0-9_]+)/\\1(_shiny)?\\.png");
     private static final Map<ResourceLocation, ResourceLocation> resolved = new ConcurrentHashMap<>();
 
     // Visualizações grandes (resumo, prévia do PC, Pokédex, trocas, escolha do inicial) mantêm o modelo 3D
@@ -78,6 +83,7 @@ public final class PokemonSprites {
         resourceManager = resources;
         if (resources.getResource(MODELS_3D).isPresent()) {
             sprites = Map.of();
+            bySpecies = Map.of();
             return;
         }
         Map<ResourceLocation, ResourceLocation> table = new HashMap<>();
@@ -102,28 +108,57 @@ public final class PokemonSprites {
                 LOGGER.warn("Tabela de sprites do E19 ilegível em {}", resource.sourcePackId(), exception);
             }
         }
+        Map<String, ResourceLocation> common = new HashMap<>();
+        for (Map.Entry<ResourceLocation, ResourceLocation> entry : table.entrySet()) {
+            Matcher matcher = COMMON_TEXTURE.matcher(entry.getKey().getPath());
+            if ("cobblemon".equals(entry.getKey().getNamespace()) && matcher.matches()) {
+                common.put(matcher.group(1) + (matcher.group(2) == null ? "" : "_shiny"), entry.getValue());
+            }
+        }
+        bySpecies = common;
         sprites = table;
         LOGGER.info("Sprites 2D dos Pokémon nos menus: {} texturas", table.size());
     }
 
-    /** Sprite para a textura escolhida pelo Cobblemon; sem um exato, o da forma comum da espécie. */
+    /**
+     * Sprite para a textura escolhida pelo Cobblemon. Sem um exato, o da forma comum
+     * da espécie: primeiro na mesma pasta da textura, depois o ícone comum da espécie,
+     * qualquer que seja a textura (ou sem textura, se o Cobblemon não a informou).
+     */
     public static ResourceLocation sprite(ResourceLocation species, ResourceLocation texture, Set<String> aspects) {
         Map<ResourceLocation, ResourceLocation> table = sprites;
-        if (table.isEmpty() || texture == null || largeViews > 0) {
+        if (table.isEmpty() || species == null || largeViews > 0) {
             return null;
         }
-        ResourceLocation sprite = resolved.computeIfAbsent(texture, key -> {
-            ResourceLocation exact = table.get(key);
+        boolean shiny = aspects != null && aspects.contains("shiny");
+        ResourceLocation key = texture != null ? texture
+            : ResourceLocation.tryBuild("pokeverie_ajustes", "species/" + species.getPath() + (shiny ? "_shiny" : ""));
+        if (key == null) {
+            return null;
+        }
+        ResourceLocation sprite = resolved.computeIfAbsent(key, ignored -> {
+            ResourceLocation exact = texture == null ? null : table.get(texture);
             if (exact != null) {
                 return plain(exact);
             }
-            // Cosméticos e roupas sem ícone próprio: usa o da espécie, na mesma pasta
-            String path = key.getPath();
-            int slash = path.lastIndexOf('/');
-            boolean shiny = aspects != null && aspects.contains("shiny");
-            ResourceLocation common = ResourceLocation.tryBuild(key.getNamespace(),
-                path.substring(0, slash + 1) + species.getPath() + (shiny ? "_shiny" : "") + ".png");
-            ResourceLocation fallback = common == null ? null : table.get(common);
+            ResourceLocation fallback = null;
+            if (texture != null) {
+                // Cosméticos e roupas sem ícone próprio: usa o da espécie, na mesma pasta
+                String path = texture.getPath();
+                int slash = path.lastIndexOf('/');
+                ResourceLocation common = ResourceLocation.tryBuild(texture.getNamespace(),
+                    path.substring(0, slash + 1) + species.getPath() + (shiny ? "_shiny" : "") + ".png");
+                fallback = common == null ? null : table.get(common);
+            }
+            if (fallback == null) {
+                Map<String, ResourceLocation> common = bySpecies;
+                fallback = common.get(species.getPath() + (shiny ? "_shiny" : ""));
+                if (fallback == null && shiny) {
+                    fallback = common.get(species.getPath());
+                }
+                LOGGER.info("Textura {} de {} sem ícone no E19: {}", texture, species,
+                    fallback == null ? "fica o modelo 3D" : "usa o ícone comum da espécie");
+            }
             return fallback == null ? NONE : plain(fallback);
         });
         return sprite == NONE ? null : sprite;
