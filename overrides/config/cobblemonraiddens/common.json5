@@ -1,0 +1,6 @@
+{
+	// Chance de um cristal de reide por chunk gerado, como 1 em X, por dimensão. Padrão do mod: 256.
+	"dimension_spawn_rate": {
+		"minecraft:overworld": 128
+	}
+}

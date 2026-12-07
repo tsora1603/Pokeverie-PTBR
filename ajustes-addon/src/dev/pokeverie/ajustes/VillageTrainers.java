@@ -25,7 +25,7 @@ public final class VillageTrainers {
     /** Factor on RCT's globalSpawnChance and globalSpawnChanceMinimum, capped at 1. */
     public static final double CHANCE_FACTOR = 1.5;
     /** Interval of the extra spawn attempts, besides RCT's own. */
-    static final int EXTRA_ATTEMPT_TICKS = 300;
+    static final int EXTRA_ATTEMPT_TICKS = 200;
     /**
      * Most spawned trainers around a player, counting the ones spawned for every player, however
      * many players are around: RCT's cap is per player, so players together would otherwise add up

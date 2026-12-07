@@ -12,14 +12,14 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
  * Grade da Pokédex: o sprite do Pokémon sob o mouse pula como o selecionado no
- * time, e o da espécie aberta continua pulando.
+ * time; o da espécie aberta pula enquanto o mouse não estiver sobre outro.
  */
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.pokedex.widgets.PokemonSlotWidget$Companion", remap = false)
 abstract class PokedexSlotBobMixin {
     @Inject(method = "render", require = 0, at = @At("HEAD"))
     private void pokeverieAjustes$enter(GuiGraphics context, int x, int y, boolean hovered, Species species,
             RenderablePokemon pokemon, PokedexEntryProgress progress, CallbackInfo callback) {
-        PokemonSprites.hovered(hovered || species != null && PokemonSprites.isPokedexSelected(species.getResourceIdentifier()));
+        PokemonSprites.hovered(PokemonSprites.pokedexSlotBobs(hovered, species == null ? null : species.getResourceIdentifier()));
     }
 
     @Inject(method = "render", require = 0, at = @At("RETURN"))

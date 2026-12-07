@@ -67,6 +67,9 @@ public final class PokemonSprites {
     // Pokédex e PC: o Pokémon sob o mouse (e o aberto na Pokédex) pula no lugar
     private static boolean hovered;
     private static ResourceLocation pokedexSelected;
+    // Há outro Pokémon da grade da Pokédex sob o mouse (no quadro anterior / neste quadro)
+    private static boolean pokedexOtherHoveredBefore;
+    private static boolean pokedexOtherHovered;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
     // Ícone da forma comum de cada espécie (nome da espécie -> ícone), de reserva
@@ -250,6 +253,24 @@ public final class PokemonSprites {
 
     public static boolean isPokedexSelected(ResourceLocation species) {
         return species != null && species.equals(pokedexSelected);
+    }
+
+    /** Começo de um quadro da Pokédex. */
+    public static void pokedexFrame() {
+        pokedexOtherHoveredBefore = pokedexOtherHovered;
+        pokedexOtherHovered = false;
+    }
+
+    /**
+     * Se o Pokémon de um espaço da grade da Pokédex pula: o que está sob o mouse ou, quando o mouse
+     * não está sobre outro, o da espécie aberta. Assim só um pula de cada vez.
+     */
+    public static boolean pokedexSlotBobs(boolean hovered, ResourceLocation species) {
+        boolean selected = isPokedexSelected(species);
+        if (hovered && !selected) {
+            pokedexOtherHovered = true;
+        }
+        return hovered || selected && !pokedexOtherHoveredBefore && !pokedexOtherHovered;
     }
 
     /** O próximo sprite é do Pokémon selecionado, desenhado a pxPerUnit pixels por unidade. */

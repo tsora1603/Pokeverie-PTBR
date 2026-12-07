@@ -14,7 +14,7 @@
 	#A global factor that determines if a spawn attempt for a trainer is made.
 	# Default: 0.85
 	# Range: 0.0 ~ 1.0
-	globalSpawnChance = 0.7
+	globalSpawnChance = 0.85
 	#━━━━━━━━━━
 	#The chance for a trainer to spawn will shrink towards this value based of how many
 	#trainers are already spawned in for a player. For example if a player has 0 trainers
@@ -24,12 +24,12 @@
 	#Set to any value equal to or above globalSpawnChance to disable (e.g. 1.0).
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
-	globalSpawnChanceMinimum = 0.1
+	globalSpawnChanceMinimum = 0.2
 	#━━━━━━━━━━
 	#The interval in ticks at which a spawn attempt is made per player.
 	# Default: 180
 	# Range: 1 ~ 2147483646
-	spawnIntervalTicks = 300
+	spawnIntervalTicks = 200
 	#━━━━━━━━━━
 	#The spawn interval ticks will grow towards this value based of how many trainers are already
 	#spawned in for a player. For example if a player has 0 trainers spawned for them the spawn
@@ -39,7 +39,7 @@
 	#spawnIntervalTicks to disable (e.g. 0).
 	# Default: 2400
 	# Range: 0 ~ 2147483646
-	spawnIntervalTicksMaximum = 3000
+	spawnIntervalTicksMaximum = 2000
 	#━━━━━━━━━━
 	#(Non persistent) trainers will despawn if they have no line of sight to any player for the configured amount of ticks.
 	#Set to a negative value to disable this feature (trainers may only despawn if they chunk becomes unloaded in that case).
