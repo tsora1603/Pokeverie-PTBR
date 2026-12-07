@@ -3,26 +3,41 @@ package dev.pokeverie.ajustes.mixin;
 import dev.pokeverie.ajustes.PokemonSprites;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractWidget;
+import net.minecraft.resources.ResourceLocation;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
  * Lista do time no resumo: com sprites 2D, o Pokémon ganha atrás de si o mesmo
- * quadro escuro do retrato da barra lateral do time.
+ * quadro escuro do retrato da barra lateral do time. O quadro entra logo depois
+ * da moldura do espaço, embaixo da Poké Ball, do status e do sprite.
  */
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.widgets.PartySlotWidget", remap = false)
 abstract class SummaryPartySlotMixin {
     @Unique
     private static final int pokeverieAjustes$DARK = 0xFF2F2F2F;
+    @Unique
+    private static final String pokeverieAjustes$BLITK = "Lcom/cobblemon/mod/common/api/gui/GuiUtilsKt;blitk$default(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/resources/ResourceLocation;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;Ljava/lang/Number;ZFILjava/lang/Object;)V";
 
-    // O primeiro pushPose só acontece quando o espaço tem um Pokémon, logo antes de desenhá-lo
-    @Inject(method = "renderWidget", require = 0, at = @At(value = "INVOKE", ordinal = 0,
-        target = "Lcom/mojang/blaze3d/vertex/PoseStack;pushPose()V"))
+    @Unique
+    private boolean pokeverieAjustes$occupied;
+
+    // A primeira textura desenhada é a moldura do espaço: a "empty" quando não há Pokémon
+    @ModifyArg(method = "renderWidget", require = 0, index = 1,
+        at = @At(value = "INVOKE", ordinal = 0, target = pokeverieAjustes$BLITK))
+    private ResourceLocation pokeverieAjustes$slotTexture(ResourceLocation texture) {
+        pokeverieAjustes$occupied = !texture.getPath().endsWith("_empty.png");
+        return texture;
+    }
+
+    @Inject(method = "renderWidget", require = 0,
+        at = @At(value = "INVOKE", ordinal = 0, shift = At.Shift.AFTER, target = pokeverieAjustes$BLITK))
     private void pokeverieAjustes$portrait(GuiGraphics context, int mouseX, int mouseY, float delta, CallbackInfo callback) {
-        if (!PokemonSprites.active()) {
+        if (!pokeverieAjustes$occupied || !PokemonSprites.active()) {
             return;
         }
         AbstractWidget slot = (AbstractWidget) (Object) this;
