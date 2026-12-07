@@ -16,9 +16,9 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 |---|---|
 | Resource pack de tradução (textos dos mods, guias do Charta, livros do Patchouli) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` |
 | Complemento de tradução: nomes dos treinadores, nomes, falas, placas e livros das estruturas (Enfermeira Joy, lojistas, desafio do Hoopa), textos que alguns mods escrevem fixos no código (lojas, Party Extras, contatos do MineChat), rótulos que precisam de mais espaço em português | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
-| Complemento de ajustes, que valem em qualquer idioma: mais treinadores perto das vilas, layout da loja do CobbleDollars, cartões dos golpes do Cobblemon no lugar dos do Party Extras (resumo e troca de golpes), cliques nas equipes salvas do Party Extras, número da Pokédex, ícones da lista de guias, fonte dos títulos do Cobblemon, frequência de torres de Gimmighoul e sítios arqueológicos, sprites 2D dos Pokémon nos menus, Loot Balls fora do minimapa | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) |
+| Complemento de ajustes, que valem em qualquer idioma: mais treinadores perto das vilas, layout da loja do CobbleDollars, cartões dos golpes do Cobblemon no lugar dos do Party Extras (resumo e troca de golpes), cliques nas equipes salvas do Party Extras, número da Pokédex, ícones da lista de guias, fonte dos títulos do Cobblemon, frequência de torres de Gimmighoul e sítios arqueológicos, sprites 2D dos Pokémon nos menus, Loot Balls fora do minimapa, HP sem `.0` no quadro de batalha | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) |
 | Fontes Mojangles e Mojangles Uniform | `overrides/resourcepacks/` |
-| Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, minimapa, registro de batalha, Torre de Batalha, lojas do minigame, frequência dos treinadores) | `overrides/options.txt` e `overrides/config/` |
+| Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, minimapa, tela de batalha enxuta, Torre de Batalha, lojas do minigame, frequência dos treinadores) | `overrides/options.txt` e `overrides/config/` |
 
 ## Instalação
 

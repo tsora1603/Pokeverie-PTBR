@@ -25,6 +25,7 @@
     "SummaryModelViewMixin",
     "PcOverlayMixin",
     "SummaryPartySlotMixin",
-    "PartyOverlaySelectedMixin"
+    "PartyOverlaySelectedMixin",
+    "BattleTileHpTextMixin"
   ]
 }
