@@ -8,15 +8,17 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - **Termos como nos jogos de Pokémon:** nomes de Pokémon, golpes, natures, stats, TM/TR/HM e mecânicas como Dynamax, Shiny, Raid e Z-Move ficam em inglês. Biomas, estruturas e dimensões de outros mods também ficam em inglês. Os lugares do próprio Pokéverie ficam em português (Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa…). As regras completas estão no [glossário](translation/GLOSSARY.md).
 - **Fonte do Minecraft no Modern UI:** a Mojangles, convertida para o motor de texto do Modern UI, com uma versão menor nos títulos do Cobblemon.
 - **Distant Horizons** e **Turbo for Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo** e em **Mods → Turbo for Distant Horizons → Config**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
-- **Sprites 2D dos Pokémon** no time da lateral, nos espaços do PC, na lista do resumo e na Pokédex. O resumo e a prévia do PC continuam com o modelo 3D, e o pacote **Pokémon em 3D nos menus** (em **Opções → Pacotes de recursos**) volta ao 3D em tudo.
+- **Sprites 2D dos Pokémon** no time da lateral, na batalha, nos espaços do PC, na lista do resumo e na Pokédex. Como nos jogos de GBA, pulam o Pokémon selecionado no time, o aberto no resumo, o seu na batalha, o aberto na Pokédex e o que está sob o mouse na Pokédex e no PC. Formas sem ícone próprio usam o ícone comum da espécie. O resumo e a prévia do PC continuam com o modelo 3D, e o pacote **Pokémon em 3D nos menus** (em **Opções → Pacotes de recursos**) volta ao 3D em tudo.
+- **Tela de batalha enxuta:** sem a coluna de Poké Balls, os painéis de Mega/Gigamax/Tera e a linha de velocidade; o registro começa recolhido e o HP aparece sem `.0`.
+- **Quadro de missões no modo Foco**, logo abaixo do minimapa, com as mensagens recentes do MineChat e o balão de fala embaixo dele.
 - **Visual Cobblemon:** grama clássica no mundo e no fundo do PC, placas de conquista e cursor no estilo Cobblemon (Cursors Extended, em escala 1,5).
 - **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
 
 | Parte | Onde fica |
 |---|---|
-| Resource pack de tradução (textos dos mods, guias do Charta, livros do Patchouli) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` |
+| Resource pack de tradução (textos dos mods, guias do Charta, livros do Patchouli, nomes das formas na Pokédex, gritos dos visuais do Ultimate Unleashed) | `overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip` |
 | Complemento de tradução: nomes dos treinadores, nomes, falas, placas e livros das estruturas (Enfermeira Joy, lojistas, desafio do Hoopa), textos que alguns mods escrevem fixos no código (lojas, Party Extras, contatos do MineChat), rótulos que precisam de mais espaço em português | `mods/pokeverie-ptbr-<versão>.jar` (código em `launcher-addon/`) |
-| Complemento de ajustes, que valem em qualquer idioma: mais treinadores perto das vilas, layout da loja do CobbleDollars, cartões dos golpes do Cobblemon no lugar dos do Party Extras (resumo e troca de golpes), cliques nas equipes salvas do Party Extras, número da Pokédex, ícones da lista de guias, fonte dos títulos do Cobblemon, frequência de torres de Gimmighoul e sítios arqueológicos, sprites 2D dos Pokémon nos menus, Loot Balls fora do minimapa, HP sem `.0` no quadro de batalha, quadro de missões preso embaixo do minimapa | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) |
+| Complemento de ajustes, que valem em qualquer idioma: mais treinadores perto das vilas, layout da loja do CobbleDollars, cartões dos golpes do Cobblemon no lugar dos do Party Extras (resumo e troca de golpes), cliques nas equipes salvas do Party Extras, número da Pokédex, ícones da lista de guias, fonte dos títulos do Cobblemon, frequência de torres de Gimmighoul e sítios arqueológicos, sprites 2D dos Pokémon nos menus e o pulo deles, setinha do PC alinhada aos pixels, Loot Balls fora do minimapa, HP sem `.0` no quadro de batalha, quadro de missões preso embaixo do minimapa, mensagens do MineChat abaixo do quadro de missões | `mods/pokeverie-ajustes-<versão>.jar` (código em `ajustes-addon/`) |
 | Fontes Mojangles e Mojangles Uniform | `overrides/resourcepacks/` |
 | Idioma, ordem dos packs e configs dos mods (Modern UI, HUD, minimapa, cursor, tela de batalha enxuta, Torre de Batalha, lojas do minigame, frequência dos treinadores) | `overrides/options.txt` e `overrides/config/` |
 
@@ -56,20 +58,21 @@ No app do CurseForge, o mesmo ZIP entra por **Create Custom Profile → Import**
 |---|---|
 | `translation/pt_br/<ns>.json` | As traduções (chave → texto); prevalecem sobre o pt_br do próprio mod |
 | `translation/source/<ns>.json` | Fonte gerada pelo `sources` (`en`, `zh`, `mod`, `keep`); não edite à mão |
+| `translation/pt_br/_<nome>.json` e `translation/source/_<nome>.json` | Textos sem arquivo de idioma no mod (nomes de NPCs, contatos do MineChat, formas da Pokédex…), escritos à mão; vão para o complemento ou, com `lang_namespace` no `scope.json`, para o idioma do mod |
 | `translation/scope.json` | Mods e chaves dentro e fora do escopo, e chaves que ficam em inglês |
 | `translation/GLOSSARY.md` | Termos e regras de estilo |
 | `translation/configs.json` | Textos de configs, aplicados por `tools/apply_configs.py` em `overrides/config/` |
-| `translation/resources/` | Arquivos copiados como estão para o resource pack (Patchouli, Charta, créditos) |
+| `translation/resources/` | Arquivos copiados como estão para o resource pack (Patchouli, Charta, créditos, `sounds.json` do Cobblemon) |
 | `translation/PACK_README.txt` | O `LEIA-ME.txt` que vai dentro do resource pack |
 
 Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivos; o build grava uma única entrada.
 
 ### Publicar uma versão
 
-1. Suba `PACK_VERSION` em `tools/ptbr.py` (e `ADDON_VERSION` em `tools/build_launcher_addon.py` e no `neoforge.mods.toml`, se o complemento mudou), escreva `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`.
+1. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Se um complemento mudou depois da última release, suba também a versão dele em `tools/build_launcher_addon.py` (`ADDON_VERSION` ou `AJUSTES_VERSION`) e no `neoforge.mods.toml` correspondente. Deixe o `default` de `base` em `.github/workflows/release.yml` na tag da última release.
 2. Em **Actions → Publicar release**, informe a tag da release anterior.
    - Modo normal: parte do ZIP da release anterior e troca só o `manifest.json` (mods novos podem entrar), o resource pack e as configs de `translation/configs.json`.
-   - **Completo**: necessário quando o código do complemento muda ou qualquer outro arquivo de `overrides/` muda. Monta o ZIP inteiro com `ptbr.py export --packs-versionados`, sem baixar os mods.
+   - **Completo**: necessário quando o código de um dos complementos (tradução ou ajustes) muda, quando mods que já estavam no manifest mudam ou quando qualquer outro arquivo de `overrides/` muda. Monta o ZIP inteiro com `ptbr.py export --packs-versionados`, sem baixar os mods.
 
 Para testar a montagem localmente: `python3 tools/release_zip.py Pokeverie-PTBR-ANTERIOR-ptbr.zip /tmp/teste.zip /tmp/complemento.jar`.
 
