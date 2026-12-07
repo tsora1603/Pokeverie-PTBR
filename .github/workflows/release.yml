@@ -19,7 +19,7 @@ on:
       base:
         description: Tag da release anterior (fonte do ZIP de instalação e do complemento)
         required: true
-        default: v1.0.27-ptbr
+        default: v1.0.28-ptbr
       completo:
         description: Montar o ZIP inteiro (mods atualizados ou código de um complemento alterado)
         type: boolean
