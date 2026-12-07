@@ -8,11 +8,11 @@
 	#Vertical position in the available screen area: 0 = top, 1 = bottom.
 	# Default: 0.0
 	# Range: 0.0 ~ 1.0
-	position_y = 0.55
+	position_y = 0.0
 	#Size multiplier; the tracker keeps its aspect ratio and fits within the screen.
 	# Default: 1.0
 	# Range: 0.5 ~ 2.0
 	scale = 1.0
 	#CLASSIC: detailed list; FOCUS: next unfinished goals; OVERVIEW: parallel phase progress.
 	#Allowed Values: CLASSIC, FOCUS, OVERVIEW
-	style = "CLASSIC"
+	style = "FOCUS"

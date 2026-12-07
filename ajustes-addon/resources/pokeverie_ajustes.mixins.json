@@ -26,6 +26,7 @@
     "PcOverlayMixin",
     "SummaryPartySlotMixin",
     "PartyOverlaySelectedMixin",
-    "BattleTileHpTextMixin"
+    "BattleTileHpTextMixin",
+    "QuestTrackerMinimapMixin"
   ]
 }
