@@ -39,9 +39,10 @@ abstract class PokemonSpriteCropMixin {
         }
         float[] fit = PokemonSprites.prepare(sprite);
         if (fit != null) {
-            // o quad vai de 0 a 2 na vertical; o centro dele vai para o centro do quadro
+            // o quad vai de 0 a 2 na vertical; o centro dele vai para o centro do quadro,
+            // mais o pulo do Pokémon selecionado
             float scale = fit[0];
-            pose.translate(0F, fit[1] - scale, 0F);
+            pose.translate(0F, fit[1] + fit[2] - scale, 0F);
             pose.scale(scale, scale, 1F);
         }
     }

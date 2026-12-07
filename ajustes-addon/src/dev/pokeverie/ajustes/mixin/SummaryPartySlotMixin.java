@@ -1,10 +1,15 @@
 package dev.pokeverie.ajustes.mixin;
 
 import dev.pokeverie.ajustes.PokemonSprites;
+import com.cobblemon.mod.common.client.gui.summary.Summary;
+import com.cobblemon.mod.common.pokemon.Pokemon;
+import java.util.Objects;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.resources.ResourceLocation;
+import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -15,7 +20,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * Lista do time no resumo: com sprites 2D, o Pokémon ganha atrás de si o mesmo
  * quadro escuro do retrato da barra lateral do time. O quadro entra logo depois
  * da moldura do espaço, embaixo da Poké Ball, do status e do sprite, que é
- * encaixado no quadro (PokemonSprites.prepare).
+ * encaixado no quadro (PokemonSprites.prepare). O Pokémon aberto no resumo pula
+ * como nos jogos de GBA.
  */
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.widgets.PartySlotWidget", remap = false)
 abstract class SummaryPartySlotMixin {
@@ -27,9 +33,24 @@ abstract class SummaryPartySlotMixin {
     @Unique
     private boolean pokeverieAjustes$occupied;
 
+    @Shadow
+    @Final
+    private Summary summary;
+
+    @Shadow
+    @Final
+    private Pokemon pokemon;
+
     @Inject(method = "renderWidget", require = 0, at = @At("HEAD"))
     private void pokeverieAjustes$enter(GuiGraphics context, int mouseX, int mouseY, float delta, CallbackInfo callback) {
         PokemonSprites.enterSummarySlot();
+        try {
+            Pokemon open = summary.getSelectedPokemon$common();
+            boolean selected = pokemon != null && open != null && Objects.equals(open.getUuid(), pokemon.getUuid());
+            PokemonSprites.selected(selected, PokemonSprites.SUMMARY_PX_PER_UNIT);
+        } catch (RuntimeException ignored) {
+            // sem resumo aberto: sem pulo
+        }
     }
 
     @Inject(method = "renderWidget", require = 0, at = @At("RETURN"))

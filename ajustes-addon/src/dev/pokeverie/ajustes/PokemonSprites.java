@@ -43,9 +43,14 @@ public final class PokemonSprites {
     private static final float SLOT_MAX_WIDTH = 17F / SLOT_PX_PER_UNIT;
     private static final float SLOT_MAX_HEIGHT = 12F / SLOT_PX_PER_UNIT;
     private static final float SLOT_CENTER_Y = 13F / SLOT_PX_PER_UNIT;
+    public static final float SUMMARY_PX_PER_UNIT = SLOT_PX_PER_UNIT;
     // Retratos (time da lateral, batalha): o Cobblemon corta o desenho num quadro de
     // uns 80% do sprite; o desenho fica dentro de 75% do sprite, centrado.
     private static final float PORTRAIT_MAX = 1.5F;
+    // Pokémon selecionado (time da lateral e lista do resumo): pula 1 px para cima e
+    // para baixo, em dois passos, como os ícones do time nos jogos de GBA.
+    private static final long BOB_STEP_MILLIS = 167L;
+    public static final float PARTY_PX_PER_UNIT = 13F;
     private static final float[] DEFAULT_WINDOW = {10F / 64F, 11F / 64F, 44F / 64F, 1F, 1F};
 
     private static volatile ResourceManager resourceManager;
@@ -53,6 +58,7 @@ public final class PokemonSprites {
     private static float[] window = DEFAULT_WINDOW;
     private static boolean summarySlot;
     private static int portraits;
+    private static float bobPxPerUnit;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
     private static final Map<ResourceLocation, ResourceLocation> resolved = new ConcurrentHashMap<>();
@@ -166,12 +172,30 @@ public final class PokemonSprites {
         float width = chosen[3] * 2F;
         float height = chosen[4] * 2F;
         if (summarySlot) {
-            return new float[] {fit(SLOT_MAX_WIDTH / width, SLOT_MAX_HEIGHT / height), SLOT_CENTER_Y};
+            return new float[] {fit(SLOT_MAX_WIDTH / width, SLOT_MAX_HEIGHT / height), SLOT_CENTER_Y, bob()};
         }
         if (portraits > 0) {
-            return new float[] {fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F};
+            return new float[] {fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F, bob()};
         }
         return null;
+    }
+
+    /** Deslocamento vertical do pulo, em unidades do sprite (0 se não está selecionado). */
+    private static float bob() {
+        if (bobPxPerUnit == 0F) {
+            return 0F;
+        }
+        boolean up = (System.currentTimeMillis() / BOB_STEP_MILLIS) % 2L == 0L;
+        return (up ? -1F : 1F) / bobPxPerUnit;
+    }
+
+    /** O próximo sprite é do Pokémon selecionado, desenhado a pxPerUnit pixels por unidade. */
+    public static void selected(boolean selected, float pxPerUnit) {
+        bobPxPerUnit = selected ? pxPerUnit : 0F;
+    }
+
+    public static void clearSelected() {
+        bobPxPerUnit = 0F;
     }
 
     private static float fit(float byWidth, float byHeight) {
@@ -184,6 +208,9 @@ public final class PokemonSprites {
 
     public static void exitPortrait() {
         portraits = Math.max(0, portraits - 1);
+        if (portraits == 0 && !summarySlot) {
+            bobPxPerUnit = 0F;
+        }
     }
 
     public static void finish() {
@@ -204,6 +231,7 @@ public final class PokemonSprites {
 
     public static void exitSummarySlot() {
         summarySlot = false;
+        bobPxPerUnit = 0F;
     }
 
     /** {u0, v0, lado, largura do desenho, altura do desenho}, em frações do ícone e da janela. */

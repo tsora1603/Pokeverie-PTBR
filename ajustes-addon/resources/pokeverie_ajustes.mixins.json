@@ -24,6 +24,7 @@
     "LargeModelViewMixin",
     "SummaryModelViewMixin",
     "PcOverlayMixin",
-    "SummaryPartySlotMixin"
+    "SummaryPartySlotMixin",
+    "PartyOverlaySelectedMixin"
   ]
 }
