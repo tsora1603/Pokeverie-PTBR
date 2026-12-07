@@ -4,6 +4,8 @@ import com.mojang.blaze3d.platform.Window;
 
 /** Só para compilar: assinatura do Minecraft do cliente 1.21.1. */
 public class Minecraft {
+    public net.minecraft.client.player.LocalPlayer player;
+
     public static Minecraft getInstance() {
         throw new AssertionError();
     }
