@@ -2,6 +2,7 @@ package com.cobblemon.mod.common.pokemon;
 
 import com.cobblemon.mod.common.api.moves.MoveSet;
 import java.util.UUID;
+import net.minecraft.network.chat.MutableComponent;
 
 /** Só para compilar: assinatura do Pokemon do Cobblemon 1.8. */
 public class Pokemon {
@@ -28,6 +29,14 @@ public class Pokemon {
     }
 
     public final MoveSet getMoveSet() {
+        return null;
+    }
+
+    public final Species getSpecies() {
+        return null;
+    }
+
+    public final MutableComponent getDisplayName(boolean showGender) {
         return null;
     }
 }
