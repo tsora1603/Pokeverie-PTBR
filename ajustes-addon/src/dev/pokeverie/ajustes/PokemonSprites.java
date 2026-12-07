@@ -106,7 +106,7 @@ public final class PokemonSprites {
         ResourceLocation sprite = resolved.computeIfAbsent(texture, key -> {
             ResourceLocation exact = table.get(key);
             if (exact != null) {
-                return exact;
+                return plain(exact);
             }
             // Cosméticos e roupas sem ícone próprio: usa o da espécie, na mesma pasta
             String path = key.getPath();
@@ -115,9 +115,39 @@ public final class PokemonSprites {
             ResourceLocation common = ResourceLocation.tryBuild(key.getNamespace(),
                 path.substring(0, slash + 1) + species.getPath() + (shiny ? "_shiny" : "") + ".png");
             ResourceLocation fallback = common == null ? null : table.get(common);
-            return fallback == null ? NONE : fallback;
+            return fallback == null ? NONE : plain(fallback);
         });
         return sprite == NONE ? null : sprite;
+    }
+
+    /**
+     * Versão do ícone sem os enfeites do minimapa: o E19 marca os shiny com
+     * estrelinhas, os Alpha com uma chama e algumas variantes com um "!", e traz a
+     * mesma arte sem eles nas pastas *_raw. Sem a versão limpa, fica a original.
+     */
+    private static ResourceLocation plain(ResourceLocation sprite) {
+        ResourceManager resources = resourceManager;
+        String path = sprite.getPath();
+        String prefix = "entity/icon/sprite/";
+        if (resources == null || !path.startsWith(prefix)) {
+            return sprite;
+        }
+        String rest = path.substring(prefix.length());
+        if (rest.startsWith("alpha/")) {
+            rest = rest.substring("alpha/".length());
+        }
+        // regular/X ou shiny/X, também dentro de addon/<pacote>/
+        int file = rest.lastIndexOf('/');
+        String kind = file < 0 ? "" : rest.substring(rest.lastIndexOf('/', file - 1) + 1, file);
+        if (kind.equals("regular") || kind.equals("shiny")) {
+            ResourceLocation raw = ResourceLocation.tryBuild(sprite.getNamespace(),
+                prefix + rest.substring(0, file) + "_raw" + rest.substring(file));
+            if (raw != null && resources.getResource(raw).isPresent()) {
+                return raw;
+            }
+        }
+        ResourceLocation unmarked = ResourceLocation.tryBuild(sprite.getNamespace(), prefix + rest);
+        return unmarked != null && resources.getResource(unmarked).isPresent() ? unmarked : sprite;
     }
 
     public static boolean isSprite(ResourceLocation texture) {
