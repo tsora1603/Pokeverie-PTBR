@@ -560,9 +560,10 @@ BUNDLED_PACKS = {
 
 # Argumentos de Java da instância. O Prism, ao importar um ZIP do CurseForge, usa como configurações
 # da instância nova o instance.cfg que estiver na raiz do ZIP; o app do CurseForge ignora o arquivo.
-# ZGC geracional: pausas curtas do coletor de memória; MaxGCPauseMillis só vale se alguém trocar o
-# coletor pelo G1 (padrão do Java), e aí mira pausas de até 50 ms.
-JVM_ARGS = '-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:MaxGCPauseMillis=50'
+# ZGC geracional: pausas curtas do coletor de memória. TrimNativeHeapInterval devolve ao sistema, a
+# cada 5 s, a memória nativa livre (só no Linux; nos outros sistemas o Java ignora com um aviso).
+# MaxGCPauseMillis só vale se alguém trocar o coletor pelo G1 (padrão do Java): pausas de até 50 ms.
+JVM_ARGS = '-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000 -XX:MaxGCPauseMillis=50'
 PRISM_INSTANCE_CFG = f'[General]\nOverrideJavaArgs=true\nJvmArgs={JVM_ARGS}\n'
 
 

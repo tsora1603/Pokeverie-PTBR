@@ -37,7 +37,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
 - **Menos memória:** os modelos 3D e as animações dos Pokémon são montados só quando aparecem, os modelos de blocos e itens são montados sob demanda (ModernFix, sem a varredura do More Culling que montava todos), as falas repetidas dos treinadores do RCT são compartilhadas e o AllTheLeaks corrige vazamentos de memória. More Culling e ImmediatelyFast aliviam a renderização.
 - **Menos processamento:** o spawn natural de mobs tenta a cada 4 ticks em vez de todo tick (o Pokéverie já bloqueia os mobs do Minecraft, então as tentativas eram quase todas desperdiçadas), as partículas de ambiente consultam o bioma pelo caminho rápido e o profiler em segundo plano do spark fica desligado.
-- **Java:** ao importar no Prism, a instância já vem com os argumentos `-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:MaxGCPauseMillis=50` (coletor de memória com pausas curtas).
+- **Java:** ao importar no Prism, a instância já vem com os argumentos `-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000 -XX:MaxGCPauseMillis=50` (coletor de memória com pausas curtas).
 
 ## Instalação
 
