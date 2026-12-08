@@ -4,7 +4,8 @@ Mudanças em relação ao ZIP DH:
 - manifest.json: o Distant Horizons vira opcional (o Prism pergunta na importação; desmarcado, entra
   desativado na lista de mods) e a memória recomendada cai para 4 GB;
 - instance.cfg: 4 GB de mínimo e máximo e o coletor G1 (ptbr.PRISM_INSTANCE_CFG_LITE);
-- options.txt: distância 6, simulação 5, mistura de biomas 1, mipmap 2;
+- options.txt: distância 6, simulação 5, mistura de biomas 1, mipmap 2, VSync desligado, FPS até 60
+  (os dois últimos só no ZIP; o aviso não os reaplica);
 - configs mais leves (shader, Distant Horizons, luz dinâmica, desfoque do Modern UI, regiões do
   mapa-múndi) e o aviso que o complemento de ajustes usa (PerfilLeve.java): na
   primeira abertura ele reaplica as opções de vídeo e desativa o Distant Horizons, caso ainda esteja
@@ -38,7 +39,8 @@ Depois disso ele vira perfil-leve-aplicado.txt. Para aplicar de novo, renomeie-o
 perfil-leve.txt.
 
 As configs da versão Lite desligam os shaders, o Distant Horizons, a luz dinâmica (LambDynamicLights)
-e o desfoque de fundo das telas (Modern UI). Os shaders voltam em Configurações de vídeo. O mapa-múndi da Xaero guarda até
+e o desfoque de fundo das telas (Modern UI), e vêm com o VSync desligado e o FPS limitado a 60
+(Configurações de vídeo). Os shaders voltam em Configurações de vídeo. O mapa-múndi da Xaero guarda até
 120 regiões na memória, em vez de 300, e, enquanto este aviso (ou o perfil-leve-aplicado.txt)
 existir, redesenha o mapa ao redor do jogador num ritmo menor.
 """
@@ -48,6 +50,8 @@ OPTIONS = {
     'simulationDistance': '5',
     'biomeBlendRadius': '1',
     'mipmapLevels': '2',
+    'enableVsync': 'false',
+    'maxFps': '60',
 }
 
 

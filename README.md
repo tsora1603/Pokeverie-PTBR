@@ -48,7 +48,7 @@ Escolha o ZIP da [release mais recente](https://github.com/tsora1603/Pokeverie-P
 | `Pokeverie-PTBR-<versão>-DH.zip` | PCs com 16 GB de RAM ou mais | 10 GB | ZGC (pausas curtas) |
 | `Pokeverie-PTBR-<versão>-Lite.zip` | PCs com 8 GB de RAM | 4 GB | G1, pausas de até 50 ms |
 
-A versão **Lite** vem sem o Distant Horizons, o shader, a luz dinâmica e o desfoque do Modern UI, com distância 6, distância de simulação 5, mistura de biomas 1, mipmap 2 e um mapa-múndi mais leve. O Distant Horizons fica na lista de mods, desativado.
+A versão **Lite** vem sem o Distant Horizons, o shader, a luz dinâmica e o desfoque do Modern UI, com distância 6, distância de simulação 5, mistura de biomas 1, mipmap 2, VSync desligado, FPS limitado a 60 e um mapa-múndi mais leve. O Distant Horizons fica na lista de mods, desativado.
 
 1. No Prism Launcher, abra **Adicionar instância → Importar** e selecione o ZIP.
 2. Na versão Lite, o Prism mostra o Distant Horizons como mod opcional: deixe **desmarcado**.
