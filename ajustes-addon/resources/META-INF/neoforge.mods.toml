@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "pokeverie_ajustes"
-version = "1.0.10"
+version = "1.0.11"
 displayName = "Pokéverie Ajustes"
 description = 'Interface fixes and gameplay tweaks for the Pokéverie PT-BR modpack, in any language.'
 
