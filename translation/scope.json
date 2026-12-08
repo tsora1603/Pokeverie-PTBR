@@ -499,14 +499,6 @@
         "\\.configuration\\."
       ]
     },
-    "dhturbo": {
-      "priority": 3,
-      "allow": [
-        "(^|\\.)config(\\.|$)",
-        "^text\\.autoconfig",
-        "\\.configuration\\."
-      ]
-    },
     "minecraft-cursor": {
       "priority": 3,
       "allow": [
