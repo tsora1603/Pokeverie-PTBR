@@ -32,7 +32,7 @@
     "MineChatRecentMessagesMixin",
     "BattleTilePortraitMixin", "PokedexSlotBobMixin", "PokedexSelectedEntryMixin", "PcSlotBobMixin",
     "MoveTooltipDescriptionMixin",
-    "UnknownPokemonRadarMixin", "UnknownPokemonNavMixin", "UnknownPokemonNavNameMixin", "UnknownPokemonFinderMixin", "SpriteColorMixin",
+    "UnknownPokemonRadarMixin", "UnknownPokemonNavMixin", "UnknownPokemonNavNameMixin", "UnknownPokemonNavIdMixin", "UnknownPokemonFinderMixin", "SpriteColorMixin",
     "MineChatXaeroWaypointMixin", "XaeroWaypointChatMixin", "PokenavSlotBobMixin", "PokenavDetailBobMixin", "StarterSlotCenterMixin"
   ]
 }
