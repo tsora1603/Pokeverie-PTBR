@@ -49,7 +49,7 @@ No app do CurseForge, o mesmo ZIP entra por **Create Custom Profile → Import**
 ### PC com 8 GB de RAM
 
 1. No Prism, em **Editar instância → Configurações → Java**, marque a memória e use **4096 MB** de máximo (até 4608 MB, se o resto do sistema couber). Em **Argumentos da JVM**, adicione `-XX:+UseStringDeduplication`.
-2. Extraia o anexo **Perfil-Leve-8GB.zip** da release na pasta `minecraft/` da instância. Ele desliga o shader, o Distant Horizons, a luz dinâmica e o desfoque do Modern UI e reduz os Pokémon por chunk. Na abertura seguinte, o jogo passa para distância 6, mipmap 2 e sem sombras de entidades.
+2. Extraia o anexo **Perfil-Leve-8GB.zip** da release na pasta `minecraft/` da instância. Ele desliga o shader, a luz dinâmica e o desfoque do Modern UI e reduz os Pokémon por chunk. Na abertura seguinte, o jogo passa para distância 6, mipmap 2 e sem sombras de entidades, e o Distant Horizons fica desativado na lista de mods do Prism, valendo a partir da abertura depois dessa. Se ele continuar marcado na lista, desmarque à mão em **Editar instância → Mods**.
 
 ## Limitações conhecidas
 

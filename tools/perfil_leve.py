@@ -19,13 +19,15 @@ AVISO = """Perfil leve do Pokéverie PT-BR (PCs com 8 GB de RAM).
 Este arquivo pede ao complemento de ajustes que, na próxima abertura do jogo, mude:
 - distância de renderização para 6;
 - níveis de mipmap para 2;
-- sombras de entidades para desligadas.
+- sombras de entidades para desligadas;
+- o Distant Horizons para desativado na lista de mods (o jar vira .jar.disabled; vale a partir
+  da abertura seguinte). Para religar, marque o mod de novo na lista de mods do Prism
+  e ligue a renderização no botão do DH em Configurações de vídeo.
 Depois disso ele vira perfil-leve-aplicado.txt. Para aplicar de novo, extraia o ZIP outra vez.
 
 As configs que vieram junto desligam os shaders, o Distant Horizons, a luz dinâmica
 (LambDynamicLights) e o desfoque de fundo das telas (Modern UI), e baixam os Pokémon por chunk
-de 1.05 para 1.0 (vale para quem hospeda). Shaders e Distant Horizons voltam pelos botões em
-Configurações de vídeo.
+de 1.05 para 1.0 (vale para quem hospeda). Os shaders voltam em Configurações de vídeo.
 """
 
 
