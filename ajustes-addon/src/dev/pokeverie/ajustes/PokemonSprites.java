@@ -55,6 +55,10 @@ public final class PokemonSprites {
     public static final float PARTY_PX_PER_UNIT = 13F;
     // O time da lateral põe o retrato 1 px à esquerda do centro do quadro; o sprite volta ao centro
     private static final float PARTY_SHIFT_X = 1F / PARTY_PX_PER_UNIT;
+    // Escolha do inicial: o Cobblemon desenha o sprite a 3,5 × 4,5 px por unidade, com o topo 6 px
+    // acima do quadro de 25 px; o centro do desenho vai para o centro do quadro (18,5 px abaixo do topo)
+    private static final float STARTER_PX_PER_UNIT = 3.5F * 4.5F;
+    private static final float STARTER_CENTER_Y = 18.5F / STARTER_PX_PER_UNIT;
     private static final float[] DEFAULT_WINDOW = {10F / 64F, 11F / 64F, 44F / 64F, 1F, 1F};
 
     private static volatile ResourceManager resourceManager;
@@ -72,6 +76,7 @@ public final class PokemonSprites {
     private static boolean pokedexOtherHovered;
     // Pokénav: Pokémon do menu aberto (desenhado ampliado), que pula o tempo todo
     private static boolean navDetail;
+    private static boolean starterSlot;
 
     private static volatile Map<ResourceLocation, ResourceLocation> sprites = Map.of();
     // Ícone da forma comum de cada espécie (nome da espécie -> ícone), de reserva
@@ -227,6 +232,9 @@ public final class PokemonSprites {
         if (hovered) {
             return new float[] {1F, 1F, bob(SLOT_PX_PER_UNIT), 0F};
         }
+        if (starterSlot) {
+            return new float[] {1F, STARTER_CENTER_Y, 0F, 0F};
+        }
         if (navDetail) {
             // Ampliado, o pulo é de 1 pixel do sprite em vez de 2
             return new float[] {1F, 1F, bob(2F * SLOT_PX_PER_UNIT), 0F};
@@ -255,6 +263,11 @@ public final class PokemonSprites {
     /** Os próximos sprites são do Pokémon do menu aberto do Pokénav. */
     public static void navDetail(boolean open) {
         navDetail = open;
+    }
+
+    /** Os próximos sprites são dos quadros da escolha do inicial. */
+    public static void starterSlot(boolean inside) {
+        starterSlot = inside;
     }
 
     /** Espécie aberta na Pokédex. */
