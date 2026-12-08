@@ -12,7 +12,7 @@
   "enableWeatherTerrain": true,
   "enableEntryHazards": true,
   "enableControllerNavigation": false,
-  "enableAutoExpandLog": false,
+  "enableAutoExpandLog": true,
   "battleNameplateMode": 0,
   "battleNameplateModeMigrated": true,
   "battleNameplateOpacity": 1.0,
@@ -110,7 +110,7 @@
   "battleLogScale": 1.0,
   "battleLogWidth": 177,
   "battleLogHeight": 121,
-  "battleLogExpanded": false,
+  "battleLogExpanded": true,
   "battleLogFontScale": 0.9,
   "enhancedBattleLogTheme": 0
 }
