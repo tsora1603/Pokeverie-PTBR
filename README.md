@@ -35,7 +35,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - Mais ruínas, torres de Gimmighoul, habitats e Shipwreck Coves do Cobblemon, sítios arqueológicos e observatórios do Mega Showdown, ruínas de trilha e oceânicas e templos do deserto.
 - Com a sincronização de nível ligada, as batalhas contra treinadores do RCT funcionam como as dos ginásios: só os seus Pokémon acima do limite de nível lutam no limite, e o adversário fica como é. Esses Pokémon ganham EVs, mas não XP, e terminam a batalha com o HP e os PP que gastaram.
 - **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
-- **Menos memória:** as animações dos Pokémon são lidas só quando aparecem, os modelos de blocos e itens são montados sob demanda (ModernFix) e o AllTheLeaks corrige vazamentos de memória. More Culling e ImmediatelyFast aliviam a renderização.
+- **Menos memória:** os modelos 3D e as animações dos Pokémon são montados só quando aparecem, os modelos de blocos e itens são montados sob demanda (ModernFix) e o AllTheLeaks corrige vazamentos de memória. More Culling e ImmediatelyFast aliviam a renderização.
 
 ## Instalação
 
