@@ -86,9 +86,10 @@ jobs:
       - name: Publica
         run: |
           cp overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip .
+          python3 tools/perfil_leve.py Perfil-Leve-8GB.zip
           {
             cat "releases/$VERSION.md"
             printf '\n**SHA-256 do ZIP**  \n`%s`\n' "$(sha256sum "$ZIP" | cut -d' ' -f1)"
           } > notes.md
           gh release create "$TAG" --target "$GITHUB_SHA" --title "Pokéverie PT-BR $VERSION" \
-            --notes-file notes.md "$ZIP" Pokeverie-PTBR.zip "$ADDON" "$AJUSTES" base/cobble-caf-forms.dc
+            --notes-file notes.md "$ZIP" Pokeverie-PTBR.zip "$ADDON" "$AJUSTES" Perfil-Leve-8GB.zip base/cobble-caf-forms.dc

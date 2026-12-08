@@ -21,6 +21,7 @@ public final class PokeverieAjustes {
     public PokeverieAjustes(IEventBus modBus) {
         if (FMLEnvironment.dist.isClient()) {
             LauncherPacks.placeDownloadedPacks(FMLPaths.GAMEDIR.get());
+            PerfilLeve.applyIfRequested(FMLPaths.GAMEDIR.get());
             modBus.addListener(RegisterClientReloadListenersEvent.class, event ->
                 event.registerReloadListener((ResourceManagerReloadListener) resources -> {
                     PokemonSprites.reload(resources);

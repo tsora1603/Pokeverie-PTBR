@@ -311,13 +311,6 @@
     "msd_special_move_fix": {
       "priority": 3
     },
-    "cobbledex-rei-emi-jei": {
-      "priority": 2,
-      "exclude": [
-        "^cobbledex-rei-emi-jei\\.(?:cmd|egg_group|structure)\\.",
-        "^cobbledex-rei-emi-jei\\.biome\\.(?!altar_only$)"
-      ]
-    },
     "cobblerods": {
       "priority": 2
     },

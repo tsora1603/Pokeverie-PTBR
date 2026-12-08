@@ -82,7 +82,7 @@
 | Lugares exclusivos do Pokéverie (estruturas do próprio Core ou nomes que só existem na história) | em PT-BR: Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa, Salão de Kitakami, Santuário de Ilex, Esconderijo da Equipe Shadow, Ilha da Liberdade, Ilha Distante, Covil Temido, Mina de Mega Pedras, Mosteiro do Mestre Tongbi, Ultrafloresta, Ultrarruína. Estruturas de outros mods com o mesmo nome do mod (Legendary Monuments, Path to Legends, Mowzie's Mobs, The Lost Castle, Mega Showdown…) seguem em inglês |
 | Friendship (também "Happiness" quando é a mecânica) / Comfort | Amizade / Conforto |
 | Egg Group (resumo do Party Extras) | Grupo Ovo (rótulo curto, para caber na caixa) |
-| Categorias de bioma (CobbleNav, Bússola do Explorador, Cobbledex) | também em inglês: Forest, Cold, Magical, Warm Ocean, Nether Basalt, Badlands… |
+| Categorias de bioma (CobbleNav, Bússola do Explorador) | também em inglês: Forest, Cold, Magical, Warm Ocean, Nether Basalt, Badlands… |
 | Nomes de dimensões (vanilla e de mods) | sempre em inglês, exceto as dimensões do próprio Pokéverie (acima): Bell Tower, Hyperspace Lumiose, Ultra Megalopolis, Grand Underground, Hall of Origin, Union Room, The Safari… |
 | HP | HP |
 | Waypoint / deathpoint | waypoint / deathpoint |
