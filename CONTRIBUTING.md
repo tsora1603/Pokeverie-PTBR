@@ -52,7 +52,7 @@ Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivo
 2. Em **Actions → Publicar release**, informe a tag da release anterior.
    - Modo normal: parte do ZIP da release anterior e troca só o `manifest.json` (mods novos podem entrar), o resource pack e as configs de `translation/configs.json`.
    - **Completo**: necessário quando o código de um dos complementos (tradução ou ajustes) muda, quando mods que já estavam no manifest mudam ou quando qualquer outro arquivo de `overrides/` muda. Monta o ZIP inteiro com `ptbr.py export --packs-versionados`, sem baixar os mods. Também é necessário quando muda o `instance.cfg` que vai na raiz do ZIP (memória e argumentos de Java que o Prism aplica na importação, `JVM_ARGS_DH` e `DH_MEMORY_MB` em `tools/ptbr.py`).
-   - Os dois modos geram o ZIP **DH** e, a partir dele, o **Lite** (`tools/perfil_leve.py`), com o Distant Horizons opcional, 4 GB, G1 (`JVM_ARGS_LITE`) e configs mais leves. O modo normal parte do ZIP DH da release anterior, então só funciona a partir de uma base 1.2.0 ou mais nova.
+   - Os dois modos geram o ZIP **DH** e, a partir dele, o **Lite** (`tools/perfil_leve.py`), com o Distant Horizons opcional, 4 GB, G1 (`JVM_ARGS_LITE`) e configs mais leves. O modo normal parte do ZIP DH da release anterior, então só funciona a partir de uma base 1.2.1 ou mais nova.
 
 Para testar a montagem localmente: `python3 tools/release_zip.py Pokeverie-PTBR-ANTERIOR-DH.zip /tmp/teste-DH.zip /tmp/complemento.jar` e depois `python3 tools/perfil_leve.py /tmp/teste-DH.zip /tmp/teste-Lite.zip`.
 
