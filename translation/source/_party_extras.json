@@ -25,5 +25,101 @@
   },
   "pokeverie_ptbr.party_extras.tutor_moves": {
     "en": "Tutor Moves"
+  },
+  "pokeverie_ptbr.party_extras.neutral_nature": {
+    "en": "Neutral (No stat changes)"
+  },
+  "pokeverie_ptbr.party_extras.pokemon_info": {
+    "en": "Pokemon Info"
+  },
+  "pokeverie_ptbr.party_extras.type_info": {
+    "en": "Type Info"
+  },
+  "pokeverie_ptbr.party_extras.no_description": {
+    "en": "No description available."
+  },
+  "pokeverie_ptbr.party_extras.base_stats": {
+    "en": "  Base Stats:"
+  },
+  "pokeverie_ptbr.party_extras.forms": {
+    "en": "  Forms:"
+  },
+  "pokeverie_ptbr.party_extras.effect.burn": {
+    "en": "Burn"
+  },
+  "pokeverie_ptbr.party_extras.effect.paralyze": {
+    "en": "Paralyze"
+  },
+  "pokeverie_ptbr.party_extras.effect.poison": {
+    "en": "Poison"
+  },
+  "pokeverie_ptbr.party_extras.effect.freeze": {
+    "en": "Freeze"
+  },
+  "pokeverie_ptbr.party_extras.effect.sleep": {
+    "en": "Sleep"
+  },
+  "pokeverie_ptbr.party_extras.effect.confuse": {
+    "en": "Confuse"
+  },
+  "pokeverie_ptbr.party_extras.effect.flinch": {
+    "en": "Flinch"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_atk": {
+    "en": "Lower Atk"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_def": {
+    "en": "Lower Def"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_spa": {
+    "en": "Lower SpA"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_spd": {
+    "en": "Lower SpD"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_spe": {
+    "en": "Lower Spe"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_acc": {
+    "en": "Lower Acc"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_eva": {
+    "en": "Lower Eva"
+  },
+  "pokeverie_ptbr.party_extras.effect.lower_stat": {
+    "en": "Lower Stat"
+  },
+  "pokeverie_ptbr.party_extras.effect.raise_atk": {
+    "en": "Raise Atk"
+  },
+  "pokeverie_ptbr.party_extras.effect.raise_def": {
+    "en": "Raise Def"
+  },
+  "pokeverie_ptbr.party_extras.effect.raise_spa": {
+    "en": "Raise SpA"
+  },
+  "pokeverie_ptbr.party_extras.effect.raise_spd": {
+    "en": "Raise SpD"
+  },
+  "pokeverie_ptbr.party_extras.effect.raise_spe": {
+    "en": "Raise Spe"
+  },
+  "pokeverie_ptbr.party_extras.effect.raise_stat": {
+    "en": "Raise Stat"
+  },
+  "pokeverie_ptbr.party_extras.effect.recoil": {
+    "en": "Recoil"
+  },
+  "pokeverie_ptbr.party_extras.effect.drain_hp": {
+    "en": "Drain HP"
+  },
+  "pokeverie_ptbr.party_extras.effect.high_crit": {
+    "en": "High Crit"
+  },
+  "pokeverie_ptbr.party_extras.effect.trap": {
+    "en": "Trap"
+  },
+  "pokeverie_ptbr.party_extras.effect.effect": {
+    "en": "Effect"
   }
 }
