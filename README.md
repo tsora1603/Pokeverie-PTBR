@@ -100,12 +100,14 @@ Instale também no servidor os dois complementos (`pokeverie-ptbr` e `pokeverie-
 <details>
 <summary><b>O que fica em inglês e o que fica em português</b></summary>
 
-| Em inglês, como nos jogos de Pokémon | Em português |
+| Em Inglês | Em Português |
 |---|---|
-| Nomes de Pokémon, golpes, natures e stats | Lugares do Pokéverie (Cidade de Lapilaz, Salão das Provações…) |
-| TM, TR e HM | Itens, blocos e menus |
-| Dynamax, Shiny, Raid, Z-Move | Missões, diálogos e guias |
-| Biomas, estruturas e dimensões de outros mods | |
+| Nomes de Pokémon e de golpes | Tipos, naturezas e habilidades (Fogo, Rígida…) |
+| Stats (HP, Attack, Speed…) | Itens e blocos (Doce Raro, Fruta Laran…) |
+| Poké Balls (Great Ball, Ultra Ball…) | Megaevolução, Tipo Tera e formas regionais (Aloliano…) |
+| TM, TR e HM | Lugares do Pokéverie (Cidade de Lapilaz, Salão das Provações…) |
+| Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move | Menus, missões, diálogos e guias |
+| Biomas, estruturas e dimensões do Minecraft e de outros mods | |
 
 Regras completas no [glossário](translation/GLOSSARY.md).
 
