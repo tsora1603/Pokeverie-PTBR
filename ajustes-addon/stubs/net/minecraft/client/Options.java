@@ -14,6 +14,14 @@ public class Options {
         throw new AssertionError();
     }
 
+    public OptionInstance<Integer> simulationDistance() {
+        throw new AssertionError();
+    }
+
+    public OptionInstance<Integer> biomeBlendRadius() {
+        throw new AssertionError();
+    }
+
     public void save() {
     }
 }

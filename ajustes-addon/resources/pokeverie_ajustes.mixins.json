@@ -4,7 +4,7 @@
   "package": "dev.pokeverie.ajustes.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "VillageTrainerSpawnMixin", "LevelSyncPrepareMixin", "LevelSyncBattleEndMixin", "RaidTierBalanceMixin", "MolangNumberValueMixin"
+    "VillageTrainerSpawnMixin", "LevelSyncPrepareMixin", "LevelSyncBattleEndMixin", "RaidTierBalanceMixin", "MolangNumberValueMixin", "VanillaSpawnRateMixin", "RctDialogShareMixin"
   ],
   "client": [
     "PartyPresetClickMixin",
@@ -33,6 +33,7 @@
     "BattleTilePortraitMixin", "PokedexSlotBobMixin", "PokedexSelectedEntryMixin", "PcSlotBobMixin",
     "MoveTooltipDescriptionMixin",
     "UnknownPokemonRadarMixin", "UnknownPokemonNavMixin", "UnknownPokemonNavNameMixin", "UnknownPokemonNavIdMixin", "LazyAnimationRepositoryMixin", "LazyModelRepositoryMixin", "LazyModelResolverMixin", "UnknownPokemonFinderMixin", "SpriteColorMixin",
-    "MineChatXaeroWaypointMixin", "XaeroWaypointChatMixin", "PokenavSlotBobMixin", "PokenavDetailBobMixin", "StarterSlotCenterMixin"
+    "MineChatXaeroWaypointMixin", "XaeroWaypointChatMixin", "PokenavSlotBobMixin", "PokenavDetailBobMixin", "StarterSlotCenterMixin",
+    "MoreCullingShapeScanMixin", "AmbientParticleBiomeMixin", "XaeroMapWriteRateMixin"
   ]
 }

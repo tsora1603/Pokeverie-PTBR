@@ -51,7 +51,7 @@ Quando dois mods compartilham uma chave, mantenha o mesmo texto nos dois arquivo
 1. Suba `PACK_VERSION` em `tools/ptbr.py`, escreva `releases/<versão>.md`, rode `build --resource-only` e envie para a `main`. Se um complemento mudou depois da última release, suba também a versão dele em `tools/build_launcher_addon.py` (`ADDON_VERSION` ou `AJUSTES_VERSION`) e no `neoforge.mods.toml` correspondente. Deixe o `default` de `base` em `.github/workflows/release.yml` na tag da última release.
 2. Em **Actions → Publicar release**, informe a tag da release anterior.
    - Modo normal: parte do ZIP da release anterior e troca só o `manifest.json` (mods novos podem entrar), o resource pack e as configs de `translation/configs.json`.
-   - **Completo**: necessário quando o código de um dos complementos (tradução ou ajustes) muda, quando mods que já estavam no manifest mudam ou quando qualquer outro arquivo de `overrides/` muda. Monta o ZIP inteiro com `ptbr.py export --packs-versionados`, sem baixar os mods.
+   - **Completo**: necessário quando o código de um dos complementos (tradução ou ajustes) muda, quando mods que já estavam no manifest mudam ou quando qualquer outro arquivo de `overrides/` muda. Monta o ZIP inteiro com `ptbr.py export --packs-versionados`, sem baixar os mods. Também é necessário quando muda o `instance.cfg` que vai na raiz do ZIP (argumentos de Java que o Prism aplica na importação, `JVM_ARGS` em `tools/ptbr.py`).
 
 Para testar a montagem localmente: `python3 tools/release_zip.py Pokeverie-PTBR-ANTERIOR-ptbr.zip /tmp/teste.zip /tmp/complemento.jar`.
 

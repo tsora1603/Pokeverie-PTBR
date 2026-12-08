@@ -558,6 +558,14 @@ BUNDLED_PACKS = {
 }
 
 
+# Argumentos de Java da instância. O Prism, ao importar um ZIP do CurseForge, usa como configurações
+# da instância nova o instance.cfg que estiver na raiz do ZIP; o app do CurseForge ignora o arquivo.
+# ZGC geracional: pausas curtas do coletor de memória; MaxGCPauseMillis só vale se alguém trocar o
+# coletor pelo G1 (padrão do Java), e aí mira pausas de até 50 ms.
+JVM_ARGS = '-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:MaxGCPauseMillis=50'
+PRISM_INSTANCE_CFG = f'[General]\nOverrideJavaArgs=true\nJvmArgs={JVM_ARGS}\n'
+
+
 def export_manifest(root):
     """manifest.json do ZIP de instalação: sem os packs que já vão em global_packs."""
     man = jload(os.path.join(root, 'manifest.json'))
@@ -609,6 +617,8 @@ def cmd_export(a):
             z.writestr('manifest.json', json.dumps(man, ensure_ascii=False, indent=2))
             if (root / 'modlist.html').is_file():
                 z.write(root / 'modlist.html', 'modlist.html')
+            # Depois do manifest.json: o Prism reconhece o ZIP pelo primeiro dos dois que encontrar
+            z.writestr('instance.cfg', PRISM_INSTANCE_CFG)
             for full in sorted((root / 'overrides').rglob('*')):
                 if full.is_file() and full != data_pack:
                     z.write(full, full.relative_to(root).as_posix())

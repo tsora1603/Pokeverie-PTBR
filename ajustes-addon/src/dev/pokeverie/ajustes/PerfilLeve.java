@@ -7,6 +7,8 @@ import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Options;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Perfil leve (PCs com 8 GB): o anexo Perfil-Leve-8GB.zip traz configs de mods prontas e o aviso
@@ -15,7 +17,7 @@ import net.minecraft.client.Options;
  * renomeia o aviso, para valer uma vez só.
  */
 final class PerfilLeve {
-    private static final System.Logger LOGGER = System.getLogger(PerfilLeve.class.getName());
+    private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
 
     private PerfilLeve() {
     }
@@ -30,12 +32,14 @@ final class PerfilLeve {
             set(() -> options.renderDistance().set(6));
             set(() -> options.mipmapLevels().set(2));
             set(() -> options.entityShadows().set(false));
+            set(() -> options.simulationDistance().set(5));
+            set(() -> options.biomeBlendRadius().set(1));
             options.save();
             disableDistantHorizons(game.resolve("mods"));
             Files.move(marker, marker.resolveSibling("perfil-leve-aplicado.txt"), StandardCopyOption.REPLACE_EXISTING);
-            LOGGER.log(System.Logger.Level.INFO, "Perfil leve aplicado: distância 6, mipmap 2, sem sombras de entidades, sem Distant Horizons");
+            LOGGER.info("Perfil leve aplicado: distância 6, simulação 5, mistura de biomas 1, mipmap 2, sem sombras de entidades, sem Distant Horizons");
         } catch (IOException | RuntimeException error) {
-            LOGGER.log(System.Logger.Level.WARNING, "Não deu para aplicar o perfil leve", error);
+            LOGGER.warn("Não deu para aplicar o perfil leve", error);
         }
     }
 
@@ -50,7 +54,7 @@ final class PerfilLeve {
                 Path disabled = jar.resolveSibling(jar.getFileName() + ".disabled");
                 try {
                     Files.move(jar, disabled, StandardCopyOption.REPLACE_EXISTING);
-                    LOGGER.log(System.Logger.Level.INFO, "Perfil leve: Distant Horizons desativado ({0})", disabled.getFileName());
+                    LOGGER.info("Perfil leve: Distant Horizons desativado ({})", disabled.getFileName());
                 } catch (IOException inUse) {
                     Runtime.getRuntime().addShutdownHook(new Thread(() -> {
                         try {
@@ -59,11 +63,11 @@ final class PerfilLeve {
                             // Fica ligado na lista; a config do perfil mantém o DH sem renderizar
                         }
                     }, "Perfil leve: desativa o Distant Horizons"));
-                    LOGGER.log(System.Logger.Level.INFO, "Perfil leve: o Distant Horizons será desativado ao fechar o jogo");
+                    LOGGER.info("Perfil leve: o Distant Horizons será desativado ao fechar o jogo");
                 }
             }
         } catch (IOException error) {
-            LOGGER.log(System.Logger.Level.WARNING, "Perfil leve: não deu para procurar o Distant Horizons em {0}", mods);
+            LOGGER.warn("Perfil leve: não deu para procurar o Distant Horizons em {}", mods);
         }
     }
 

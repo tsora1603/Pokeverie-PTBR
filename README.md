@@ -35,7 +35,9 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - Mais ruínas, torres de Gimmighoul, habitats e Shipwreck Coves do Cobblemon, sítios arqueológicos e observatórios do Mega Showdown, ruínas de trilha e oceânicas e templos do deserto.
 - Com a sincronização de nível ligada, as batalhas contra treinadores do RCT funcionam como as dos ginásios: só os seus Pokémon acima do limite de nível lutam no limite, e o adversário fica como é. Esses Pokémon ganham EVs, mas não XP, e terminam a batalha com o HP e os PP que gastaram.
 - **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
-- **Menos memória:** os modelos 3D e as animações dos Pokémon são montados só quando aparecem, os modelos de blocos e itens são montados sob demanda (ModernFix) e o AllTheLeaks corrige vazamentos de memória. More Culling e ImmediatelyFast aliviam a renderização.
+- **Menos memória:** os modelos 3D e as animações dos Pokémon são montados só quando aparecem, os modelos de blocos e itens são montados sob demanda (ModernFix, sem a varredura do More Culling que montava todos), as falas repetidas dos treinadores do RCT são compartilhadas e o AllTheLeaks corrige vazamentos de memória. More Culling e ImmediatelyFast aliviam a renderização.
+- **Menos processamento:** o spawn natural de mobs tenta a cada 4 ticks em vez de todo tick (o Pokéverie já bloqueia os mobs do Minecraft, então as tentativas eram quase todas desperdiçadas), as partículas de ambiente consultam o bioma pelo caminho rápido e o profiler em segundo plano do spark fica desligado.
+- **Java:** ao importar no Prism, a instância já vem com os argumentos `-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:MaxGCPauseMillis=50` (coletor de memória com pausas curtas).
 
 ## Instalação
 
@@ -48,8 +50,8 @@ No app do CurseForge, o mesmo ZIP entra por **Create Custom Profile → Import**
 
 ### PC com 8 GB de RAM
 
-1. No Prism, em **Editar instância → Configurações → Java**, marque a memória e use **4096 MB** de máximo (até 4608 MB, se o resto do sistema couber). Em **Argumentos da JVM**, adicione `-XX:+UseStringDeduplication`.
-2. Extraia o anexo **Perfil-Leve-8GB.zip** da release na pasta `minecraft/` da instância. Ele desliga o shader, a luz dinâmica e o desfoque do Modern UI e reduz os Pokémon por chunk. Na abertura seguinte, o jogo passa para distância 6, mipmap 2 e sem sombras de entidades, e o Distant Horizons fica desativado na lista de mods do Prism, valendo a partir da abertura depois dessa. Se ele continuar marcado na lista, desmarque à mão em **Editar instância → Mods**.
+1. No Prism, em **Editar instância → Configurações → Java**, marque a memória e use **4096 MB** de máximo (até 4608 MB, se o resto do sistema couber). Os argumentos da JVM já vêm do pack.
+2. Extraia o anexo **Perfil-Leve-8GB.zip** da release na pasta `minecraft/` da instância. Ele desliga o shader, a luz dinâmica e o desfoque do Modern UI e reduz os Pokémon por chunk. O mapa-múndi guarda menos regiões na memória (120 em vez de 300) e redesenha o mapa ao redor num ritmo menor. Na abertura seguinte, o jogo passa para distância 6, distância de simulação 5, mistura de biomas 1, mipmap 2 e sem sombras de entidades, e o Distant Horizons fica desativado na lista de mods do Prism, valendo a partir da abertura depois dessa. Se ele continuar marcado na lista, desmarque à mão em **Editar instância → Mods**.
 
 ## Limitações conhecidas
 

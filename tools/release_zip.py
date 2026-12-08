@@ -134,13 +134,15 @@ def main(base_path, out_path, addon_out=None):
         if AJUSTES_ENTRY not in names:
             fail(f'o ZIP anterior não tem o {AJUSTES_NAME}; gere o ZIP com ptbr.py export')
 
-        expected = {'manifest.json', 'modlist.html', old_entry, AJUSTES_ENTRY}
+        expected = {'manifest.json', 'modlist.html', 'instance.cfg', old_entry, AJUSTES_ENTRY}
         for full in (ROOT / 'overrides').rglob('*'):
             rel = full.relative_to(ROOT).as_posix()
             if full.is_file() and rel != DATA_PACK:
                 expected.add(rel)
         if names != expected:
             fail(f'lista de arquivos diferente da release anterior: {sorted(names ^ expected)[:10]}')
+        if base.read('instance.cfg').decode('utf-8') != ptbr.PRISM_INSTANCE_CFG:
+            fail('instance.cfg mudou desde a release anterior; gere o ZIP com ptbr.py export')
 
         old_ids = {f['projectID'] for f in old_manifest['files']}
         kept = [f for f in manifest['files'] if f['projectID'] in old_ids]

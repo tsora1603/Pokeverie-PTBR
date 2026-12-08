@@ -18,6 +18,8 @@ AVISO = """Perfil leve do Pokéverie PT-BR (PCs com 8 GB de RAM).
 
 Este arquivo pede ao complemento de ajustes que, na próxima abertura do jogo, mude:
 - distância de renderização para 6;
+- distância de simulação para 5;
+- mistura de biomas para 1;
 - níveis de mipmap para 2;
 - sombras de entidades para desligadas;
 - o Distant Horizons para desativado na lista de mods (o jar vira .jar.disabled; vale a partir
@@ -28,6 +30,8 @@ Depois disso ele vira perfil-leve-aplicado.txt. Para aplicar de novo, extraia o 
 As configs que vieram junto desligam os shaders, o Distant Horizons, a luz dinâmica
 (LambDynamicLights) e o desfoque de fundo das telas (Modern UI), e baixam os Pokémon por chunk
 de 1.05 para 1.0 (vale para quem hospeda). Os shaders voltam em Configurações de vídeo.
+O mapa-múndi da Xaero guarda até 120 regiões na memória, em vez de 300, e, enquanto este aviso
+(ou o perfil-leve-aplicado.txt) existir, redesenha o mapa ao redor do jogador num ritmo menor.
 """
 
 
@@ -51,6 +55,8 @@ def files():
     if json.loads(main).get('pokemonPerChunk') is None:
         sys.exit('perfil leve: cobblemon/main.json sem pokemonPerChunk')
     yield 'config/cobblemon/main.json', replace_once(main, r'("pokemonPerChunk": )[0-9.]+', r'\g<1>1.0', 'cobblemon/main.json')
+    xaero = (CONFIG / 'xaero/world-map/client.cfg').read_text(encoding='utf-8')
+    yield 'config/xaero/world-map/client.cfg', replace_once(xaero, r'^max_loaded_regions = [0-9]+$', 'max_loaded_regions = 120', 'xaero/world-map/client.cfg')
     yield 'config/pokeverie_ajustes/perfil-leve.txt', AVISO
 
 
