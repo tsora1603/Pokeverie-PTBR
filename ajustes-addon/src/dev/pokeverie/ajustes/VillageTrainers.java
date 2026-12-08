@@ -31,8 +31,8 @@ public final class VillageTrainers {
      * many players are around: RCT's cap is per player, so players together would otherwise add up
      * their caps. Inside a village, VILLAGE_AREA_LIMIT is also each player's own cap.
      */
-    public static final int AREA_LIMIT = 6;
-    public static final int VILLAGE_AREA_LIMIT = 16;
+    public static final int AREA_LIMIT = 4;
+    public static final int VILLAGE_AREA_LIMIT = 12;
     /** Horizontal and vertical reach of the area limits; RCT spawns trainers up to 70 and 30 blocks away. */
     private static final double AREA_HORIZONTAL = 80;
     private static final double AREA_VERTICAL = 40;
