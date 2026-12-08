@@ -13,13 +13,12 @@ O modpack **Pokéverie** traduzido para o português do Brasil, com sprites 2D, 
 
 ## 📥 Instalação
 
+<a name="pc-com-8-gb-de-ram"></a>
+
 Cada [release](https://github.com/tsora1603/Pokeverie-PTBR/releases/latest) tem duas versões. Escolha pela memória RAM do seu PC:
 
-```mermaid
-flowchart LR
-    pc{"RAM do PC"} -->|"16 GB ou mais"| dh["ZIP DH"]
-    pc -->|"8 GB"| lite["ZIP Lite"]
-```
+- **16 GB ou mais:** `Pokeverie-PTBR-<versão>-DH.zip`
+- **8 GB:** `Pokeverie-PTBR-<versão>-Lite.zip`
 
 | | **DH** | **Lite** |
 |---|:---:|:---:|
@@ -85,12 +84,6 @@ Os ZIPs entram por **Create Custom Profile → Import**, mas o app não lê a me
 Instale também no servidor os dois complementos (`pokeverie-ptbr` e `pokeverie-ajustes`). Eles cuidam dos nomes dos treinadores e das lojas e dos treinadores das vilas.
 
 </details>
-
-<a name="pc-com-8-gb-de-ram"></a>
-
-### 💻 PC com 8 GB de RAM
-
-Use o ZIP **Lite**.
 
 > [!TIP]
 > Para levar um mundo de outra instância, copie as pastas `minecraft/saves` e `minecraft/xaero` (mapas da Xaero) da antiga para a nova, com o jogo fechado.
