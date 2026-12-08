@@ -26,7 +26,8 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 
 ### Mundo e desempenho
 
-- **Distant Horizons:** terreno simplificado além da distância de renderização. As opções ficam no botão do DH em **Configurações de vídeo**. Se pesar, baixe a **Carga da CPU** e a distância do DH; com shaders, use um pacote compatível.
+- **Distant Horizons:** terreno simplificado além da distância de renderização, até 128 chunks. As opções ficam no botão do DH em **Configurações de vídeo**. Se pesar, baixe a **Carga da CPU** e a distância do DH.
+- **Shader:** vem ligado o Complementary Reimagined com Euphoria Patches, no perfil **Low**. Para trocar o perfil ou desligar, use **Configurações de vídeo → Pacotes de shaders**.
 - 30% menos Pokémon selvagens que no Pokéverie original.
 - Pokémon que você ainda não viu em batalha ficam com o nome oculto ("???") no mundo, no minimapa e no Pokénav, onde também aparecem como silhueta preta.
 - O dobro de cristais de reide do Cobblemon Raid Dens, com as estrelas escolhidas pelo grupo online (número de jogadores e limite de nível de cada um). Nas reides, os Pokémon acima do limite lutam no limite, sem mudar de nível ([detalhes](docs/reides.md)).

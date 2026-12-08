@@ -1,0 +1,4 @@
+_version = 6
+
+[client.advanced.graphics.quality]
+	lodChunkRenderDistanceRadius = 128
