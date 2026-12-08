@@ -31,13 +31,12 @@ final class PerfilLeve {
             Options options = Minecraft.getInstance().options;
             set(() -> options.renderDistance().set(6));
             set(() -> options.mipmapLevels().set(2));
-            set(() -> options.entityShadows().set(false));
             set(() -> options.simulationDistance().set(5));
             set(() -> options.biomeBlendRadius().set(1));
             options.save();
             disableDistantHorizons(game.resolve("mods"));
             Files.move(marker, marker.resolveSibling("perfil-leve-aplicado.txt"), StandardCopyOption.REPLACE_EXISTING);
-            LOGGER.info("Perfil leve aplicado: distância 6, simulação 5, mistura de biomas 1, mipmap 2, sem sombras de entidades, sem Distant Horizons");
+            LOGGER.info("Perfil leve aplicado: distância 6, simulação 5, mistura de biomas 1, mipmap 2, sem Distant Horizons");
         } catch (IOException | RuntimeException error) {
             LOGGER.warn("Não deu para aplicar o perfil leve", error);
         }

@@ -4,9 +4,9 @@ Mudanças em relação ao ZIP DH:
 - manifest.json: o Distant Horizons vira opcional (o Prism pergunta na importação; desmarcado, entra
   desativado na lista de mods) e a memória recomendada cai para 4 GB;
 - instance.cfg: 4 GB de mínimo e máximo e o coletor G1 (ptbr.PRISM_INSTANCE_CFG_LITE);
-- options.txt: distância 6, simulação 5, mistura de biomas 1, mipmap 2, sem sombras de entidades;
-- configs mais leves (shader, Distant Horizons, luz dinâmica, desfoque do Modern UI, Pokémon por
-  chunk, regiões do mapa-múndi) e o aviso que o complemento de ajustes usa (PerfilLeve.java): na
+- options.txt: distância 6, simulação 5, mistura de biomas 1, mipmap 2;
+- configs mais leves (shader, Distant Horizons, luz dinâmica, desfoque do Modern UI, regiões do
+  mapa-múndi) e o aviso que o complemento de ajustes usa (PerfilLeve.java): na
   primeira abertura ele reaplica as opções de vídeo e desativa o Distant Horizons, caso ainda esteja
   ligado (no app do CurseForge, por exemplo); enquanto o aviso existir, o mapa-múndi da Xaero é
   redesenhado num ritmo menor (XaeroMapWriting.java).
@@ -31,7 +31,6 @@ Este arquivo pede ao complemento de ajustes que, na próxima abertura do jogo, m
 - distância de simulação para 5;
 - mistura de biomas para 1;
 - níveis de mipmap para 2;
-- sombras de entidades para desligadas;
 - o Distant Horizons para desativado na lista de mods, se estiver ligado (o jar vira .jar.disabled;
   vale a partir da abertura seguinte). Para religar, marque o mod de novo na lista de mods do Prism
   e ligue a renderização no botão do DH em Configurações de vídeo.
@@ -39,8 +38,7 @@ Depois disso ele vira perfil-leve-aplicado.txt. Para aplicar de novo, renomeie-o
 perfil-leve.txt.
 
 As configs da versão Lite desligam os shaders, o Distant Horizons, a luz dinâmica (LambDynamicLights)
-e o desfoque de fundo das telas (Modern UI), e baixam os Pokémon por chunk de 1.05 para 1.0 (vale
-para quem hospeda). Os shaders voltam em Configurações de vídeo. O mapa-múndi da Xaero guarda até
+e o desfoque de fundo das telas (Modern UI). Os shaders voltam em Configurações de vídeo. O mapa-múndi da Xaero guarda até
 120 regiões na memória, em vez de 300, e, enquanto este aviso (ou o perfil-leve-aplicado.txt)
 existir, redesenha o mapa ao redor do jogador num ritmo menor.
 """
@@ -50,7 +48,6 @@ OPTIONS = {
     'simulationDistance': '5',
     'biomeBlendRadius': '1',
     'mipmapLevels': '2',
-    'entityShadows': 'false',
 }
 
 
@@ -71,10 +68,6 @@ def files(read):
     yield 'config/lambdynlights.toml', replace_once(lambd, r'^mode = "[a-z]+"$', 'mode = "off"', 'lambdynlights.toml')
     modern = read('config/ModernUI/client.toml')
     yield 'config/ModernUI/client.toml', replace_once(modern, r'^(\s*)blurEffect = true$', r'\1blurEffect = false', 'ModernUI/client.toml')
-    main = read('config/cobblemon/main.json')
-    if json.loads(main).get('pokemonPerChunk') is None:
-        sys.exit('versão Lite: cobblemon/main.json sem pokemonPerChunk')
-    yield 'config/cobblemon/main.json', replace_once(main, r'("pokemonPerChunk": )[0-9.]+', r'\g<1>1.0', 'cobblemon/main.json')
     xaero = read('config/xaero/world-map/client.cfg')
     yield 'config/xaero/world-map/client.cfg', replace_once(xaero, r'^max_loaded_regions = [0-9]+$', 'max_loaded_regions = 120', 'xaero/world-map/client.cfg')
     options = read('options.txt')

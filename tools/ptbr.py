@@ -559,7 +559,7 @@ BUNDLED_PACKS = {
 
 
 # Duas variantes do ZIP de instalação (perfil_leve.py monta a Lite a partir da DH):
-# - DH: Distant Horizons ligado, 8 GB, ZGC geracional (pausas curtas do coletor de memória);
+# - DH: Distant Horizons ligado, 10 GB, ZGC geracional (pausas curtas do coletor de memória);
 # - Lite: Distant Horizons desativado na lista de mods, 4 GB, G1 mirando pausas de até 50 ms,
 #   configs e opções mais leves.
 # UseStringDeduplication junta textos repetidos na memória. TrimNativeHeapInterval devolve ao sistema,
@@ -567,7 +567,7 @@ BUNDLED_PACKS = {
 # O Prism, ao importar um ZIP do CurseForge, usa como configurações da instância nova o instance.cfg
 # que estiver na raiz do ZIP (o app do CurseForge ignora o arquivo); a memória máxima também vem do
 # recommendedRam do manifest.json.
-DH_MEMORY_MB = 8192
+DH_MEMORY_MB = 10240
 LITE_MEMORY_MB = 4096
 JVM_ARGS_DH = '-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000'
 JVM_ARGS_LITE = '-XX:+UseG1GC -XX:MaxGCPauseMillis=50 -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000'

@@ -28,7 +28,7 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 
 - **Distant Horizons:** terreno simplificado além da distância de renderização, até 128 chunks. As opções ficam no botão do DH em **Configurações de vídeo**. Se pesar, baixe a **Carga da CPU** e a distância do DH.
 - **Shader:** vem ligado o Complementary Reimagined com Euphoria Patches, no perfil **Low**. Para trocar o perfil ou desligar, use **Configurações de vídeo → Pacotes de shaders**.
-- 30% menos Pokémon selvagens que no Pokéverie original.
+- Metade dos Pokémon selvagens do Pokéverie original.
 - Pokémon que você ainda não viu em batalha ficam com o nome oculto ("???") no mundo, no minimapa e no Pokénav, onde também aparecem como silhueta preta.
 - O dobro de cristais de reide do Cobblemon Raid Dens, com as estrelas escolhidas pelo grupo online (número de jogadores e limite de nível de cada um). Nas reides, os Pokémon acima do limite lutam no limite, sem mudar de nível ([detalhes](docs/reides.md)).
 - Treinadores aparecem com mais frequência: até 12 nas vilas e até 4 ao redor de cada jogador fora delas, quantas pessoas estiverem juntas.
@@ -45,10 +45,10 @@ Escolha o ZIP da [release mais recente](https://github.com/tsora1603/Pokeverie-P
 
 | ZIP | Para | Memória | Java |
 |---|---|---|---|
-| `Pokeverie-PTBR-<versão>-DH.zip` | PCs com 16 GB de RAM ou mais | 8 GB | ZGC (pausas curtas) |
+| `Pokeverie-PTBR-<versão>-DH.zip` | PCs com 16 GB de RAM ou mais | 10 GB | ZGC (pausas curtas) |
 | `Pokeverie-PTBR-<versão>-Lite.zip` | PCs com 8 GB de RAM | 4 GB | G1, pausas de até 50 ms |
 
-A versão **Lite** vem sem o Distant Horizons, o shader, a luz dinâmica e o desfoque do Modern UI, com menos Pokémon por chunk, distância 6, distância de simulação 5, mistura de biomas 1, mipmap 2, sem sombras de entidades e um mapa-múndi mais leve. O Distant Horizons fica na lista de mods, desativado.
+A versão **Lite** vem sem o Distant Horizons, o shader, a luz dinâmica e o desfoque do Modern UI, com distância 6, distância de simulação 5, mistura de biomas 1, mipmap 2 e um mapa-múndi mais leve. O Distant Horizons fica na lista de mods, desativado.
 
 1. No Prism Launcher, abra **Adicionar instância → Importar** e selecione o ZIP.
 2. Na versão Lite, o Prism mostra o Distant Horizons como mod opcional: deixe **desmarcado**.
