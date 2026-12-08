@@ -7,6 +7,7 @@ import com.metacontent.cobblenav.spawndata.resultdata.PokemonSpawnResultData;
 import com.metacontent.cobblenav.spawndata.resultdata.SpawnResultData;
 import dev.pokeverie.ajustes.UnknownPokemon;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
@@ -17,10 +18,11 @@ abstract class UnknownPokemonNavIdMixin {
     @Redirect(method = "renderWidget$lambda$2", require = 0, at = @At(value = "INVOKE",
         target = "Lcom/metacontent/cobblenav/spawndata/SpawnData;getId()Ljava/lang/String;"))
     private static String pokeverieAjustes$hiddenId(SpawnData data) {
-        return unknown(data.getResult()) ? "" : data.getId();
+        return pokeverieAjustes$unknown(data.getResult()) ? "" : data.getId();
     }
 
-    private static boolean unknown(SpawnResultData result) {
+    @Unique
+    private static boolean pokeverieAjustes$unknown(SpawnResultData result) {
         if (result instanceof PokemonSpawnResultData pokemon) {
             return pokemon.getPokemon() != null && UnknownPokemon.unknown(pokemon.getPokemon().getSpecies());
         }

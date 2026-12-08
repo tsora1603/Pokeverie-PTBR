@@ -4,9 +4,9 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
-// CobbleDollars writes a category name 3 px below the top of its 13 px row. Pokéverie Core's ORE
-// style draws the row only 10 px tall (top - 1 to top + 9), so the name runs 2 px past the bottom of
-// the box. Draw the row's contents 2 px higher.
+// Loja do CobbleDollars: o nome da categoria fica 3 px abaixo do topo da linha de 13 px, mas o estilo ORE do
+// Pokéverie Core desenha a linha com só 10 px (de top - 1 a top + 9), e o nome passava 2 px da caixa. O
+// conteúdo da linha sobe 2 px.
 @Mixin(targets = "fr.harmex.cobbledollars.common.client.gui.screen.widget.CategoryListWidget$CategoryEntry", remap = false)
 abstract class ShopCategoryRowMixin {
     @ModifyVariable(method = "render", at = @At("HEAD"), argsOnly = true, ordinal = 1, require = 0)

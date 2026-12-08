@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-/** Joins the parts of a long story line into whole sentences; see {@link DialogueSplits}. */
+/** Partes de uma fala longa da história juntadas em frases inteiras (DialogueSplits). */
 @Mixin(targets = "com.p1nero.pokeverie.quest.dialogue.PokeverieLongDialogueSplits", remap = false)
 abstract class LongDialogueSplitsMixin {
     @Inject(method = "parts(Ljava/lang/String;)Ljava/util/List;", at = @At("RETURN"), cancellable = true, require = 0)

@@ -7,6 +7,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import net.minecraft.resources.ResourceLocation;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -15,18 +17,18 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-// Modern UI draws minecraft:uniform with the typeface chosen in its "Font" option. Cobblemon and
-// several addons draw titles in that font, sized for Unifont, whose letters are smaller than
-// Mojangles. Put the smaller "Mojangles Uniform" family (resourcepacks/MojanglesUniform.ttf) first
-// in minecraft:uniform and keep the rest of the chosen typeface as fallback.
-// Modern UI is not on the add-on's compile classpath, so its classes are reached by reflection.
+// O Modern UI desenha a fonte minecraft:uniform com a família escolhida na opção "Fonte" dele. O Cobblemon
+// e vários addons escrevem títulos nessa fonte, dimensionados para a Unifont, de letras menores que a
+// Mojangles. A família menor "Mojangles Uniform" (resourcepacks/MojanglesUniform.ttf, de
+// tools/build_mojangles.py) passa a vir primeiro em minecraft:uniform, com o resto da família escolhida
+// como reserva. O Modern UI não está no classpath de compilação, então é acessado por reflexão.
 @Mixin(targets = "icyllis.modernui.mc.text.TextLayoutEngine", remap = false)
 abstract class UniformFontMixin {
     @Unique
-    private static final System.Logger LOGGER = System.getLogger("pokeverie_ajustes");
+    private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
     @Unique
     private static final ResourceLocation UNIFORM_FONT = ResourceLocation.withDefaultNamespace("uniform");
-    // Modern UI registers each font family from resourcepacks/ as modernui:<lowercase-hyphenated name>.
+    // O Modern UI registra cada família de resourcepacks/ como modernui:<nome em minúsculas com hífens>
     @Unique
     private static final ResourceLocation UNIFORM_FAMILY = ResourceLocation.fromNamespaceAndPath("modernui", "mojangles-uniform");
     @Unique
@@ -67,7 +69,7 @@ abstract class UniformFontMixin {
             Object collection = collectionClass.getConstructor(array.getClass()).newInstance(array);
             mFontCollections.put(UNIFORM_FONT, collection);
 
-            // Keep the vanilla font set of minecraft:uniform in step, for code that reads glyphs from it.
+            // O conjunto de fontes do Minecraft para minecraft:uniform acompanha, para quem lê os glifos dele
             Field managerField = Class.forName("icyllis.modernui.mc.text.TextLayoutEngine", false, loader)
                 .getDeclaredField("mVanillaFontManager");
             managerField.setAccessible(true);
@@ -82,7 +84,7 @@ abstract class UniformFontMixin {
                 fontSet.getClass().getMethod("reload", collectionClass, int.class).invoke(fontSet, collection, mResLevel);
             }
         } catch (ReflectiveOperationException | RuntimeException e) {
-            LOGGER.log(System.Logger.Level.WARNING, "Could not apply the Mojangles Uniform font", e);
+            LOGGER.warn("Não deu para aplicar a fonte Mojangles Uniform", e);
         }
     }
 }

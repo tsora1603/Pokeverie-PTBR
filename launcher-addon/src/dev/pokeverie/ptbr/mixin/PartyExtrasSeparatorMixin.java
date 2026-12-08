@@ -5,8 +5,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
-// Cobblemon Party Extras names the groups of the move swap list ("Level-Up Moves", "Egg Moves",
-// "TM Moves", "Tutor Moves") with fixed English text.
+// Lista de troca de golpes: o Cobblemon Party Extras nomeia os grupos ("Level-Up Moves", "Egg Moves",
+// "TM Moves", "Tutor Moves") em inglês fixo.
 @Mixin(targets = "party.extras.cobblemon.client.MoveSwapCategoryTracker", remap = false)
 abstract class PartyExtrasSeparatorMixin {
     @ModifyVariable(method = "addSeparator(ILjava/lang/String;I)V", at = @At("HEAD"), argsOnly = true, require = 0)

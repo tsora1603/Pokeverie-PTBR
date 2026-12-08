@@ -1,8 +1,8 @@
-"""Compile the two NeoForge add-ons included in the launcher export.
+"""Compila os dois complementos NeoForge que vão no ZIP de instalação.
 
-pokeverie-ptbr (launcher-addon/): the translation, the texts the resource pack cannot reach and the
-layout for the longer Portuguese labels. pokeverie-ajustes (ajustes-addon/): interface fixes and
-gameplay tweaks that would apply in any language.
+pokeverie-ptbr (launcher-addon/): a tradução, os textos que o resource pack não alcança e o layout para
+os rótulos mais longos em português. pokeverie-ajustes (ajustes-addon/): correções de interface e ajustes
+de jogabilidade, que valem em qualquer idioma.
 """
 
 import hashlib
@@ -19,9 +19,9 @@ from urllib.request import getproxies, urlopen
 from zipfile import ZipFile
 
 NEOFORGE = '21.1.268'
-ADDON_VERSION = '1.0.16'
+ADDON_VERSION = '1.0.17'
 ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
-AJUSTES_VERSION = '1.0.12'
+AJUSTES_VERSION = '1.0.13'
 AJUSTES_NAME = f'pokeverie-ajustes-{AJUSTES_VERSION}.jar'
 NEOFORGE_COORDINATE = f'net/neoforged/neoforge/{NEOFORGE}/neoforge-{NEOFORGE}'
 INSTALLER_URL = f'https://maven.neoforged.net/releases/{NEOFORGE_COORDINATE}-installer.jar'
@@ -75,16 +75,16 @@ def java_proxy_options():
     return options
 
 
-# Pokéverie Core cuts long story lines into parts where the Chinese text has a comma
-# (assets/pokeverie/story/dialogue_splits.tsv), so in Portuguese a sentence can come in
-# pieces. Parts are joined until one ends a sentence: the add-on gives the Core fewer parts
-# (DialogueSplits) and the resource pack puts the joined text in their keys.
+# O Pokéverie Core corta as falas longas da história nas vírgulas do texto chinês
+# (assets/pokeverie/story/dialogue_splits.tsv), e em português uma frase pode vir em pedaços. As partes
+# são juntadas até uma terminar a frase: o complemento passa menos partes ao Core (DialogueSplits) e o
+# resource pack põe o texto juntado nas chaves delas.
 SPLIT_KEY = re.compile(r'(.+)\.split_(\d+)$')
 SENTENCE_END = re.compile(r'[.!?…)"”»]\s*$')
 
 
 def dialogue_split_groups(translations):
-    """{base key: [part count of each joined part]} for the lines whose parts get joined."""
+    """{chave base: [quantas partes cada parte juntada reúne]}, para as falas que têm partes juntadas."""
     parts = {}
     for key, text in translations.items():
         match = SPLIT_KEY.match(key)
@@ -106,7 +106,7 @@ def dialogue_split_groups(translations):
 
 
 def joined_split_texts(translations, groups):
-    """The text of each joined part, keyed split_1, split_2... in order."""
+    """O texto de cada parte juntada, nas chaves split_1, split_2..., em ordem."""
     joined = {}
     for base, sizes in groups.items():
         first = 1
@@ -116,11 +116,11 @@ def joined_split_texts(translations, groups):
             first += size
     return joined
 
-# Texts that structures carry in English (signs, written books, item names): the add-on swaps
-# them when they load (StructureTexts). Keyed by the English text, from
-# translation/source/_structure_texts.json and translation/pt_br/_structure_texts.json.
-BOOK_WIDTH = 112      # the book page is 114 px wide
-BOOK_LINES = 14       # and shows 14 lines
+# Textos em inglês das estruturas (placas, livros escritos, nomes de itens): o complemento os troca ao
+# carregar (StructureTexts). A chave é o texto em inglês, de translation/source/_structure_texts.json e
+# translation/pt_br/_structure_texts.json.
+BOOK_WIDTH = 112      # a página do livro tem 114 px de largura
+BOOK_LINES = 14       # e mostra 14 linhas
 NARROW = {' ': 4, 'i': 2, 'l': 3, 't': 4, 'I': 4, 'f': 5, 'k': 5, '.': 2, ',': 2, ':': 2, ';': 2,
           "'": 2, '!': 2, '|': 2, '`': 3, '’': 2, '‘': 2, '(': 5, ')': 5, '[': 4, ']': 4,
           '{': 5, '}': 5, '<': 5, '>': 5, '"': 5, '“': 5, '”': 5, '*': 5, '—': 9}
@@ -132,7 +132,7 @@ def char_width(char, bold):
 
 
 def active_codes(text):
-    """The § formatting codes still in effect at the end of text."""
+    """Os códigos de formatação § ainda valendo no fim do texto."""
     codes = []
     for code in re.findall(r'§(.)', text):
         code = code.lower()
@@ -146,7 +146,7 @@ def active_codes(text):
 
 
 def line_starts(text):
-    """Character index where each line the book shows starts (wrapping at spaces, as Minecraft)."""
+    """Índice do caractere onde começa cada linha que o livro mostra (quebrando nos espaços, como o Minecraft)."""
     starts, width, bold, index, last_space = [0], 0, False, 0, None
     while index < len(text):
         char = text[index]
@@ -172,7 +172,7 @@ def line_starts(text):
 
 
 def paginate(page):
-    """Split a translated page that would not fit in one book page."""
+    """Divide uma página traduzida que não caberia numa página do livro."""
     pages = []
     while True:
         starts = line_starts(page.rstrip())
@@ -185,8 +185,8 @@ def paginate(page):
 
 
 def book_key(title, first_page):
-    """Title and first page with § codes and runs of white space dropped, as StructureTexts.bookKey."""
-    # strip() of the characters up to space, as Java's String.trim
+    """Título e primeira página, sem os códigos § e com os espaços em sequência juntados, como StructureTexts.bookKey."""
+    # strip() dos caracteres até o espaço, como o String.trim do Java
     text = re.sub(r'[ \t\n\r\f]+', ' ', re.sub('§.', '', first_page)).strip(''.join(map(chr, range(33))))
     return f'{title}\n{text}'
 
@@ -222,7 +222,7 @@ def structure_texts(source, translated):
 
 
 def compile_addon(source, cache):
-    """Resources and compiled classes of the add-on in source (launcher-addon/ or ajustes-addon/)."""
+    """Recursos e classes compiladas do complemento em source (launcher-addon/ ou ajustes-addon/)."""
     cache.mkdir(parents=True, exist_ok=True)
     compiler = cache / 'ecj.jar'
     verified_download(compiler, COMPILER_URL, COMPILER_SHA256)
@@ -277,7 +277,7 @@ def build_ajustes_files(root, cache):
 def build_files(root, cache, data_pack):
     files = compile_addon(root / 'launcher-addon', cache)
 
-    # English name -> Portuguese name, for the NPCs that structures name in English (EntityNames)
+    # Nome em inglês -> nome em português, para os NPCs que as estruturas nomeiam em inglês (EntityNames)
     names = json.loads((root / 'translation/pt_br/_entity_names.json').read_text(encoding='utf-8'))
     files['pokeverie_ptbr/entity_names.tsv'] = ''.join(
         f'{english}\t{portuguese}\n' for english, portuguese in names.items()).encode('utf-8')

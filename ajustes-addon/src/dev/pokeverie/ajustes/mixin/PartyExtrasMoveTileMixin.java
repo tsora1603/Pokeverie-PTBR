@@ -6,11 +6,10 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-// Cobblemon Party Extras replaces the four move cards of the summary with its own tile (flat card,
-// dark bar with power, category and PP). Keep Cobblemon's card instead: its MoveSlotWidget handler
-// calls renderSummaryTile and then cancels Cobblemon's rendering, but inside a catch (Exception)
-// that returns without cancelling. Throwing here leaves the whole card to Cobblemon. The move swap
-// list keeps Party Extras' tiles.
+// O Cobblemon Party Extras troca os quatro cartões de golpe do resumo pelo dele (cartão liso, barra escura
+// com poder, categoria e PP). Fica o cartão do Cobblemon: o Party Extras chama renderSummaryTile e depois
+// cancela o desenho do Cobblemon, mas dentro de um catch (Exception) que sai sem cancelar. A exceção
+// lançada aqui deixa o cartão inteiro para o Cobblemon. A lista de troca é tratada em MoveSwapTiles.
 @Mixin(targets = "party.extras.cobblemon.client.SummaryMoveTileRenderer", remap = false)
 abstract class PartyExtrasMoveTileMixin {
     @Inject(method = "renderSummaryTile", at = @At("HEAD"), require = 0)

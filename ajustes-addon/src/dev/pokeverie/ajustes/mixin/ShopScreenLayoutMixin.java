@@ -5,14 +5,14 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 
-// Moves the amount field of the CobbleDollars shop and its two arrows 4 px right, out of the frame
-// of the selected item that Pokéverie Core draws (see OreShopPanelMixin).
+// Loja do CobbleDollars: o campo de quantidade e as duas setas vão 4 px para a direita, para fora da
+// moldura do item selecionado que o Pokéverie Core desenha (OreShopPanelMixin).
 @Mixin(targets = "fr.harmex.cobbledollars.common.client.gui.screen.ShopScreen", remap = false)
 abstract class ShopScreenLayoutMixin {
     @Unique
     private static final int AMOUNT_SHIFT = 4;
 
-    // init() builds six EditBoxes; the sixth is the amount to buy.
+    // init() cria seis EditBox; a sexta é a quantidade a comprar
     @ModifyArg(method = "init", index = 1, require = 0, at = @At(value = "INVOKE", ordinal = 5,
         target = "Lnet/minecraft/client/gui/components/EditBox;<init>(Lnet/minecraft/client/gui/Font;IIIILnet/minecraft/network/chat/Component;)V"))
     private int pokeverieAjustes$amountBoxX(int x) {

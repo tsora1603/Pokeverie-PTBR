@@ -1,10 +1,6 @@
 package dev.pokeverie.ptbr;
 
-import java.io.BufferedReader;
 import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -17,20 +13,20 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.ItemLore;
 import net.minecraft.world.item.component.WrittenBookContent;
 import net.minecraft.world.level.block.entity.SignText;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
- * Swaps the English texts that structures carry for Portuguese ones: the lines of signs, written
- * books (title and pages) and item names and lore.
+ * Troca por português os textos em inglês das estruturas: linhas de placas, livros escritos (título e
+ * páginas) e nomes e descrições de itens.
  *
- * <p>Signs are translated when their block entity loads and items when they are read from NBT, so
- * this covers what new structures place as well as what is already in the world or in someone's
- * inventory. Only an exact match of the English text is swapped. The table is built from
- * translation/pt_br/_structure_texts.json (build_launcher_addon.structure_texts), with the book
- * pages already split to fit a book page.
+ * <p>As placas são traduzidas quando carregam e os itens quando são lidos do NBT, então vale para o que as
+ * estruturas novas colocam e para o que já está no mundo ou no inventário de alguém. Só troca o texto em
+ * inglês idêntico. A tabela vem de translation/pt_br/_structure_texts.json
+ * (build_launcher_addon.structure_texts), com as páginas dos livros já divididas para caber na página.
  */
 public final class StructureTexts {
-    private static final System.Logger LOGGER = System.getLogger("pokeverie_ptbr");
-    private static final String TABLE = "/pokeverie_ptbr/structure_texts.tsv";
+    private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ptbr");
     private static final int SIGN_LINES = 4;
 
     private static Map<String, String[]> signs;
@@ -40,7 +36,7 @@ public final class StructureTexts {
     private StructureTexts() {
     }
 
-    /** SignBlockEntity.loadAdditional RETURN. */
+    /** Fim de SignBlockEntity.loadAdditional. */
     public static SignText translateSign(SignText text) {
         if (text == null) {
             return null;
@@ -65,7 +61,7 @@ public final class StructureTexts {
         return result;
     }
 
-    /** ItemStack.parse RETURN. */
+    /** Fim de ItemStack.parse. */
     public static void translateStack(ItemStack stack) {
         WrittenBookContent book = stack.get(DataComponents.WRITTEN_BOOK_CONTENT);
         Component customName = stack.get(DataComponents.CUSTOM_NAME);
@@ -113,7 +109,7 @@ public final class StructureTexts {
         if (translated == null) {
             return null;
         }
-        // Lore is often an empty text with the styled line as its only sibling.
+        // A descrição costuma ser um texto vazio com a linha estilizada como único filho
         Style style = name.getStyle();
         if (style.isEmpty() && !name.getSiblings().isEmpty()) {
             style = name.getSiblings().get(0).getStyle();
@@ -121,7 +117,7 @@ public final class StructureTexts {
         return Component.literal(translated).setStyle(style);
     }
 
-    /** Title and first page with § codes and runs of white space dropped (build_launcher_addon.book_key). */
+    /** Título e primeira página, sem os códigos § e com os espaços em sequência juntados (build_launcher_addon.book_key). */
     static String bookKey(String title, String firstPage) {
         String text = firstPage.replaceAll("§.", "").replaceAll("[ \\t\\n\\r\\f]+", " ").trim();
         return title + "\n" + text;
@@ -134,13 +130,8 @@ public final class StructureTexts {
         Map<String, String[]> signTable = new HashMap<>();
         Map<String, String> nameTable = new HashMap<>();
         Map<String, String[]> bookTable = new HashMap<>();
-        try (InputStream input = StructureTexts.class.getResourceAsStream(TABLE)) {
-            if (input == null) {
-                throw new IOException(TABLE + " is missing");
-            }
-            BufferedReader reader = new BufferedReader(new InputStreamReader(input, StandardCharsets.UTF_8));
-            for (String line = reader.readLine(); line != null; line = reader.readLine()) {
-                String[] fields = line.split("\t", -1);
+        try {
+            for (String[] fields : Tables.read("structure_texts.tsv")) {
                 for (int i = 0; i < fields.length; i++) {
                     fields[i] = unescape(fields[i]);
                 }
@@ -157,8 +148,8 @@ public final class StructureTexts {
                     bookTable.put(fields[1], book);
                 }
             }
-        } catch (IOException | RuntimeException e) {
-            LOGGER.log(System.Logger.Level.WARNING, "Portuguese texts for structure signs and books are off", e);
+        } catch (IOException | RuntimeException error) {
+            LOGGER.warn("Textos em português de placas e livros das estruturas desligados", error);
             signTable.clear();
             nameTable.clear();
             bookTable.clear();

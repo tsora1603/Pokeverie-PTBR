@@ -2,36 +2,41 @@ package dev.pokeverie.ajustes;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.Font;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.locale.Language;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.chat.FormattedText;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
- * Draws Cobblemon's own move cards in the "swap move" list of the Pokémon summary, in place of
- * Cobblemon Party Extras' tiles.
+ * Cartões de golpe do próprio Cobblemon na lista de troca de golpes do resumo, no lugar dos do
+ * Cobblemon Party Extras.
  *
- * <p>Party Extras cancels {@code MoveSwapScreen$MoveSlot.render} at HEAD and draws its tile, unless
- * the slot's {@code move} field is null. The list hides the move right before calling the entry's
- * render, and the slot puts it back where Cobblemon first reads it, after Party Extras' handler has
- * returned. Party Extras' extras (dimmed future moves with their level, and the move tooltip) are
- * then drawn over Cobblemon's card.
+ * <p>O Party Extras cancela {@code MoveSwapScreen$MoveSlot.render} no início e desenha o cartão dele,
+ * a não ser que o campo {@code move} do espaço esteja nulo. A lista esconde o golpe logo antes de
+ * desenhar o espaço (MoveSwapListMixin), e o espaço o devolve onde o Cobblemon o lê pela primeira vez,
+ * depois que o Party Extras já passou (MoveSwapSlotMixin). Os extras do Party Extras (golpes futuros
+ * escurecidos, com o nível, e o tooltip do golpe) são desenhados por cima do cartão do Cobblemon.
  *
- * <p>Cobblemon, Party Extras and the client classes are not on the add-on's compile classpath, so
- * everything is reached by reflection. Any failure turns the feature off and leaves the slot as is.
+ * <p>O Cobblemon e o Party Extras não estão no classpath de compilação, então são acessados por
+ * reflexão. Qualquer falha desliga o recurso e deixa o espaço como está.
  */
 public final class MoveSwapTiles {
-    private static final System.Logger LOGGER = System.getLogger("pokeverie_ajustes");
+    private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
     private static final String SCREEN = "com.cobblemon.mod.common.client.gui.summary.widgets.screens.moves.MoveSwapScreen";
     private static final String SLOT = SCREEN + "$MoveSlot";
     private static final String TRACKER = "party.extras.cobblemon.client.MoveSwapCategoryTracker";
     private static final String TOOLTIP = "party.extras.cobblemon.client.tooltip.MoveTooltipHelper";
     private static final int TILE_HEIGHT = 18;
     private static final int DISABLED_COLOR = 0x90000000;
-
     private static boolean lookedUp;
     private static boolean available;
     private static Method getEntry;
     private static Field moveField;
+    private static Method moveName;
+    // Party Extras (opcional)
     private static Method isActive;
     private static Method isSeparator;
     private static Method isDisabledMove;
@@ -39,24 +44,13 @@ public final class MoveSwapTiles {
     private static Method isMouseOverDropdown;
     private static Method getCurrentPokemon;
     private static Method setHoveredMove;
-    private static Method moveName;
-    private static Method fill;
-    private static Method pose;
-    private static Method pushPose;
-    private static Method scale;
-    private static Method popPose;
-    private static Method drawString;
-    private static Method minecraft;
-    private static Field font;
-    private static Method width;
-
     private static Object hiddenSlot;
     private static Object hiddenMove;
 
     private MoveSwapTiles() {
     }
 
-    /** AbstractSelectionList.renderItem HEAD: hides the move of a swap-list slot from Party Extras. */
+    /** Início de AbstractSelectionList.renderItem: esconde do Party Extras o golpe do espaço da lista de troca. */
     public static void beforeItem(Object list, int index) {
         restore();
         if (!list.getClass().getName().equals(SCREEN) || !lookUp(list.getClass().getClassLoader())) {
@@ -74,68 +68,67 @@ public final class MoveSwapTiles {
             moveField.set(slot, null);
             hiddenSlot = slot;
             hiddenMove = move;
-        } catch (ReflectiveOperationException | RuntimeException e) {
-            disable(e);
+        } catch (ReflectiveOperationException | RuntimeException error) {
+            disable(error);
         }
     }
 
-    /** MoveSlot.render, where Cobblemon first reads the move, and renderItem RETURN. */
+    /** Devolve o golpe escondido: onde o Cobblemon o lê em MoveSlot.render e no fim de renderItem. */
     public static void restore() {
         if (hiddenSlot == null) {
             return;
         }
         try {
             moveField.set(hiddenSlot, hiddenMove);
-        } catch (ReflectiveOperationException | RuntimeException e) {
-            disable(e);
+        } catch (ReflectiveOperationException | RuntimeException error) {
+            disable(error);
         } finally {
             hiddenSlot = null;
             hiddenMove = null;
         }
     }
 
-    /** MoveSlot.render RETURN: Party Extras' dimmed future moves, level label and move tooltip. */
-    public static void afterSlot(Object slot, Object graphics, int index, int top, int left, int width,
+    /** Fim de MoveSlot.render: golpes futuros escurecidos com o nível e o tooltip do golpe, do Party Extras. */
+    public static void afterSlot(Object slot, GuiGraphics graphics, int index, int top, int left, int width,
                                  int mouseX, int mouseY, boolean hovered) {
-        if (!available || hiddenSlot != null) {
+        if (!available || hiddenSlot != null || isDisabledMove == null) {
             return;
         }
         try {
-            if (isSeparator != null && (boolean) isActive.invoke(null) && (boolean) isSeparator.invoke(null, index)) {
+            if ((boolean) isActive.invoke(null) && (boolean) isSeparator.invoke(null, index)) {
                 return;
             }
             Object move = moveField.get(slot);
-            if (move == null || isDisabledMove == null) {
+            if (move == null) {
                 return;
             }
             if ((boolean) isDisabledMove.invoke(null, move)) {
-                // The type icon sits 9 px left of the card.
-                fill.invoke(graphics, left - 9, top, left + width, top + TILE_HEIGHT, DISABLED_COLOR);
+                // O ícone do tipo fica 9 px à esquerda do cartão
+                graphics.fill(left - 9, top, left + width, top + TILE_HEIGHT, DISABLED_COLOR);
                 int level = (int) getFutureMoveLevel.invoke(null, (String) moveName.invoke(move));
                 if (level > 0) {
                     drawLevel(graphics, level, left, top);
                 }
             }
-            if (hovered && setHoveredMove != null && !(boolean) isMouseOverDropdown.invoke(null, mouseX, mouseY)) {
+            if (hovered && !(boolean) isMouseOverDropdown.invoke(null, mouseX, mouseY)) {
                 setHoveredMove.invoke(null, move, getCurrentPokemon.invoke(null), mouseX, mouseY, mouseX <= left + width / 2);
             }
-        } catch (ReflectiveOperationException | RuntimeException e) {
-            disable(e);
+        } catch (ReflectiveOperationException | RuntimeException error) {
+            disable(error);
         }
     }
 
-    // Same size and style as the move name (Cobblemon draws it at half scale with a shadow), right
-    // aligned just left of the damage category icon at left + 77.
-    private static void drawLevel(Object graphics, int level, int left, int top) throws ReflectiveOperationException {
+    // Mesmo tamanho e estilo do nome do golpe (o Cobblemon o desenha em meia escala, com sombra),
+    // alinhado à direita, logo à esquerda do ícone da categoria de dano, em left + 77
+    @SuppressWarnings("resource") // Minecraft é AutoCloseable, mas a instância é a do jogo
+    private static void drawLevel(GuiGraphics graphics, int level, int left, int top) {
         String pattern = Language.getInstance().getOrDefault("pokeverie_ptbr.party_extras.future_level", "Lv. %s");
         Component text = Component.literal(String.format(pattern, level));
-        Object gameFont = font.get(minecraft.invoke(null));
-        int textWidth = (int) width.invoke(gameFont, text);
-        Object stack = pose.invoke(graphics);
-        pushPose.invoke(stack);
-        scale.invoke(stack, 0.5F, 0.5F, 1.0F);
-        drawString.invoke(graphics, gameFont, text, (left + 75) * 2 - textWidth, top * 2 + 7, 0xFFFFFF, true);
-        popPose.invoke(stack);
+        Font font = Minecraft.getInstance().font;
+        graphics.pose().pushPose();
+        graphics.pose().scale(0.5F, 0.5F, 1.0F);
+        graphics.drawString(font, text, (left + 75) * 2 - font.width(text), top * 2 + 7, 0xFFFFFF, true);
+        graphics.pose().popPose();
     }
 
     private static boolean lookUp(ClassLoader loader) {
@@ -147,54 +140,36 @@ public final class MoveSwapTiles {
             Class<?> list = Class.forName("net.minecraft.client.gui.components.AbstractSelectionList", false, loader);
             getEntry = list.getDeclaredMethod("getEntry", int.class);
             getEntry.setAccessible(true);
-            Class<?> slot = Class.forName(SLOT, false, loader);
-            moveField = slot.getDeclaredField("move");
+            moveField = Class.forName(SLOT, false, loader).getDeclaredField("move");
             moveField.setAccessible(true);
-            Class<?> moveTemplate = moveField.getType();
-            moveName = moveTemplate.getMethod("getName");
-
-            Class<?> graphics = Class.forName("net.minecraft.client.gui.GuiGraphics", false, loader);
-            Class<?> poseStack = Class.forName("com.mojang.blaze3d.vertex.PoseStack", false, loader);
-            Class<?> fontClass = Class.forName("net.minecraft.client.gui.Font", false, loader);
-            Class<?> minecraftClass = Class.forName("net.minecraft.client.Minecraft", false, loader);
-            fill = graphics.getMethod("fill", int.class, int.class, int.class, int.class, int.class);
-            pose = graphics.getMethod("pose");
-            pushPose = poseStack.getMethod("pushPose");
-            scale = poseStack.getMethod("scale", float.class, float.class, float.class);
-            popPose = poseStack.getMethod("popPose");
-            drawString = graphics.getMethod("drawString", fontClass, Component.class, int.class, int.class, int.class, boolean.class);
-            minecraft = minecraftClass.getMethod("getInstance");
-            font = minecraftClass.getField("font");
-            width = fontClass.getMethod("width", FormattedText.class);
+            moveName = moveField.getType().getMethod("getName");
             available = true;
-        } catch (ReflectiveOperationException | RuntimeException e) {
-            LOGGER.log(System.Logger.Level.WARNING, "Cobblemon move cards in the move swap list are off", e);
+        } catch (ReflectiveOperationException | RuntimeException error) {
+            LOGGER.warn("Cartões de golpe do Cobblemon na lista de troca desligados", error);
             return false;
         }
-        // Party Extras is optional: without it the slot keeps Cobblemon's card and nothing is added.
+        // Sem o Party Extras, o espaço fica só com o cartão do Cobblemon
         try {
             Class<?> tracker = Class.forName(TRACKER, false, loader);
             Class<?> moveTemplate = moveField.getType();
             isActive = tracker.getMethod("isActive");
             isSeparator = tracker.getMethod("isSeparator", int.class);
-            isDisabledMove = tracker.getMethod("isDisabledMove", moveTemplate);
             getFutureMoveLevel = tracker.getMethod("getFutureMoveLevel", String.class);
             isMouseOverDropdown = tracker.getMethod("isMouseOverDropdown", int.class, int.class);
             getCurrentPokemon = tracker.getMethod("getCurrentPokemon");
             setHoveredMove = Class.forName(TOOLTIP, false, loader).getMethod("setHoveredMove",
                 moveTemplate, getCurrentPokemon.getReturnType(), int.class, int.class, boolean.class);
-        } catch (ReflectiveOperationException | RuntimeException e) {
-            isSeparator = null;
+            isDisabledMove = tracker.getMethod("isDisabledMove", moveTemplate);
+        } catch (ReflectiveOperationException | RuntimeException error) {
             isDisabledMove = null;
-            setHoveredMove = null;
         }
         return true;
     }
 
-    private static void disable(Throwable e) {
+    private static void disable(Throwable error) {
         if (available) {
             available = false;
-            LOGGER.log(System.Logger.Level.WARNING, "Cobblemon move cards in the move swap list are off", e);
+            LOGGER.warn("Cartões de golpe do Cobblemon na lista de troca desligados", error);
         }
     }
 }

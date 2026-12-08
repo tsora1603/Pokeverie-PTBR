@@ -10,11 +10,11 @@ Subcomandos:
   apply NS ARQ          aplica lote traduzido (linhas "id<TAB>texto")
   validate [NS] [--complete] confere formatação e, opcionalmente, cobertura
   build [--resource-only] gera resource pack e, por padrão, o datapack em overrides/
-  export                 gera o ZIP de instalação com tradução automática
+  export                 gera os ZIPs de instalação DH e Lite, com os dois complementos
 
 Os textos usam \\n literal para quebras de linha dentro dos lotes TSV.
 """
-import argparse, io, json, os, re, sys, zipfile, hashlib, subprocess, urllib.parse
+import argparse, io, json, os, re, sys, zipfile, subprocess, urllib.parse
 from collections import OrderedDict, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -23,7 +23,7 @@ from tempfile import TemporaryDirectory
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.cache')
 TR = os.path.join(ROOT, 'translation')
-PACK_VERSION = '1.2.1'
+PACK_VERSION = '1.2.2'
 CJK = re.compile(r'[\u3400-\u9fff]')
 
 
@@ -541,8 +541,8 @@ def cmd_build(a):
         print(f'datapack: {len(names)} treinadores + {nstatic} arquivos fixos -> {os.path.relpath(out2, ROOT)}')
 
 
-# These archives already load from global_packs, including the modpack's MissingMon fix.
-# Prism would request a second download for each and place it under mods/.
+# Estes pacotes já carregam de global_packs (inclusive a correção do MissingMon que vem no modpack); no
+# manifest, o Prism pediria um segundo download de cada um e o poria em mods/.
 BUNDLED_PACKS = {
     6141005: 'both/cobble_cats.zip',
     7050635: 'both/Poké Costume 3.1.1 [Overtime!].zip',
@@ -601,7 +601,7 @@ def export_manifest(root):
 
 
 def cmd_export(a):
-    """Gera o ZIP de instalação, com os dois complementos carregados pelo NeoForge."""
+    """Gera os ZIPs de instalação DH e Lite (perfil_leve.py), com os dois complementos carregados pelo NeoForge."""
     if __package__:
         from .build_launcher_addon import ADDON_NAME, AJUSTES_NAME, NEOFORGE, build_ajustes_files, build_files
     else:

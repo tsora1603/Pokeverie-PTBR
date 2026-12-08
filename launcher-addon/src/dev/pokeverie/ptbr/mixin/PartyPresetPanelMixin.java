@@ -11,7 +11,8 @@ import org.spongepowered.asm.mixin.injection.Constant;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.ModifyConstant;
 
-// Mixin requires a higher priority to inject into the method merged by Party Extras.
+// Painel de equipes salvas do Cobblemon Party Extras no resumo: botões, nomes padrão e tooltips em inglês
+// fixo. Prioridade acima da do Party Extras, para o método que ele acrescenta já existir.
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.Summary", priority = 1100, remap = false)
 abstract class PartyPresetPanelMixin {
     @Unique

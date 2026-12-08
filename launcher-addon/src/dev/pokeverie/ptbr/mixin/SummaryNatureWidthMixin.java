@@ -8,9 +8,11 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArgs;
 import org.spongepowered.asm.mixin.injection.invoke.arg.Args;
 
+// Aba de informações do resumo: a natureza em português ("Ingênua (↑Spd ↓Sp.D)") passa do painel; o texto
+// encolhe quando não cabe.
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.widgets.screens.info.InfoBlockWidget", remap = false)
 abstract class SummaryNatureWidthMixin {
-    // The info panel is 134 px wide; values start at x=53 and need a 5 px right margin.
+    // O painel tem 134 px; os valores começam em x = 53, com 5 px de margem à direita
     @Unique
     private static final int NATURE_VALUE_WIDTH = 134 - 53 - 5;
 
@@ -21,7 +23,7 @@ abstract class SummaryNatureWidthMixin {
         if (text.getContents() instanceof TranslatableContents translated
             && translated.getKey().startsWith("cobblemon.nature.")) {
             args.set(7, NATURE_VALUE_WIDTH);
-            // The Kotlin default-argument mask would otherwise discard maxCharacterWidth.
+            // Sem isso, a máscara de argumentos padrão do Kotlin descartaria o maxCharacterWidth
             args.set(13, ((int) args.get(13)) & ~(1 << 7));
         }
     }

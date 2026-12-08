@@ -1,9 +1,9 @@
 package dev.pokeverie.ajustes;
 
 /**
- * Thrown at the start of Cobblemon Party Extras' summary move tile so that Cobblemon's own tile is
- * drawn instead (see PartyExtrasMoveTileMixin). Party Extras catches it and then does not cancel
- * Cobblemon's rendering. Shared and without a stack trace, so throwing it every frame costs nothing.
+ * Lançada no início do cartão de golpe do Cobblemon Party Extras no resumo, para o cartão do próprio
+ * Cobblemon ser desenhado (PartyExtrasMoveTileMixin): o Party Extras a captura e não cancela o desenho
+ * do Cobblemon. Uma instância só, sem pilha, para não custar nada a cada quadro.
  */
 public final class CobblemonMoveTile extends RuntimeException {
     private static final long serialVersionUID = 1L;
@@ -11,6 +11,6 @@ public final class CobblemonMoveTile extends RuntimeException {
     public static final CobblemonMoveTile INSTANCE = new CobblemonMoveTile();
 
     private CobblemonMoveTile() {
-        super("Draw Cobblemon's move tile", null, false, false);
+        super("Cartão de golpe do Cobblemon", null, false, false);
     }
 }

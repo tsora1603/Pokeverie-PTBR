@@ -17,6 +17,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 abstract class XaeroWaypointChatMixin {
     @Redirect(method = "onWaypointReceived", require = 0, at = @At(value = "INVOKE",
         target = "Lnet/minecraft/client/gui/components/ChatComponent;addMessage(Lnet/minecraft/network/chat/Component;)V"))
+    @SuppressWarnings("resource") // Minecraft é AutoCloseable, mas a instância é a do jogo
     private void pokeverieAjustes$toMineChat(ChatComponent chat, Component message) {
         LocalPlayer player = Minecraft.getInstance().player;
         if (player != null) {

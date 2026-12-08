@@ -4,9 +4,9 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 
-// CobbleDollars draws an offer's 16 px icon 1 px below the top of its 18 px row. Pokéverie Core's
-// ORE style draws the row only 15 px tall (top to top + 15), so the icon sat low and ran past the
-// bottom of the box. Draw it 1 px higher, centered in the box.
+// Loja do CobbleDollars: o ícone de 16 px da oferta fica 1 px abaixo do topo da linha de 18 px, mas o estilo
+// ORE do Pokéverie Core desenha a linha com só 15 px (de top a top + 15), e o ícone ficava baixo e passava da
+// caixa. Sobe 1 px, centrado na caixa.
 @Mixin(targets = "fr.harmex.cobbledollars.common.client.gui.screen.widget.OfferListWidget$OfferEntry", remap = false)
 abstract class ShopOfferRowMixin {
     @ModifyArg(method = "render", index = 2, require = 0, at = @At(value = "INVOKE",

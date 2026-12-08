@@ -10,10 +10,9 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyConstant;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-// Cobblemon Party Extras writes the happiness and egg group lines of the summary info tab in fixed English.
-// It draws them at scale 0.6, larger than the other labels of the summary (0.5), and the Portuguese
-// labels run past the box; draw them at 0.5 as well.
-// Priority above 1000 so the methods merged by Party Extras are present.
+// Aba de informações do resumo: o Cobblemon Party Extras escreve as linhas de amizade e grupo ovo em inglês
+// fixo, em escala 0,6, maior que a dos outros rótulos do resumo (0,5); em português passavam da caixa e
+// também ficam em 0,5. Prioridade acima de 1000, para os métodos que o Party Extras acrescenta já existirem.
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.widgets.screens.info.InfoWidget", priority = 1100, remap = false)
 abstract class PartyExtrasInfoLabelsMixin {
     @Dynamic("Added to InfoWidget by Cobblemon Party Extras")

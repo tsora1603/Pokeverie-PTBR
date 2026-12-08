@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.Constant;
 import org.spongepowered.asm.mixin.injection.ModifyConstant;
 
-// Cobblemon Party Extras writes these two move tooltip labels as fixed English text.
+// Tooltip de golpe do Cobblemon Party Extras: os rótulos de prioridade e contato vêm em inglês fixo.
 @Mixin(targets = "party.extras.cobblemon.client.tooltip.MoveTooltipBuilder", remap = false)
 abstract class PartyExtrasMoveLabelsMixin {
     @ModifyConstant(method = "buildPriorityLine", require = 0, constant = @Constant(stringValue = "Priority:"))

@@ -8,7 +8,7 @@ Exige os arquivos como argumento: correções antigas reaplicadas desfariam revi
 posteriores. Depois de aplicadas, as correções ficam só em translation/pt_br.
 Chaves novas são aceitas quando existem em translation/source/<ns>.json; o arquivo
 fica na ordem da fonte."""
-import json, sys, glob, os
+import json, sys, os
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 files = sys.argv[1:]
 if not files:

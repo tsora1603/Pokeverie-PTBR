@@ -2,6 +2,8 @@ package dev.pokeverie.ajustes.mixin;
 
 import com.mojang.blaze3d.platform.Window;
 import dev.pokeverie.ajustes.QuestTrackerBounds;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.function.Supplier;
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;
@@ -32,6 +34,9 @@ abstract class MineChatRecentMessagesMixin {
     @Unique
     private static final float pokeverieAjustes$MESSAGE_HEIGHT = 35F;
 
+    /** Opções do MineChat já procuradas: o Supplier da opção, ou Boolean.FALSE se ela não existe. */
+    @Unique
+    private static final Map<String, Object> pokeverieAjustes$options = new HashMap<>();
     @Unique
     private static float pokeverieAjustes$listTop = Float.NaN;
     @Unique
@@ -133,12 +138,22 @@ abstract class MineChatRecentMessagesMixin {
         return value instanceof Number size && size.floatValue() > 0F ? size.floatValue() : 1F;
     }
 
+    /** Valor de uma opção do MineChat (campo de MineChatClientConfig, procurado uma vez só), ou null. */
     @Unique
     private static Object pokeverieAjustes$config(String name) {
+        Object option = pokeverieAjustes$options.get(name);
+        if (option == null) {
+            try {
+                option = Class.forName("net.shelmarow.mine_chat.config.MineChatClientConfig").getField(name).get(null);
+            } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
+                option = null;
+            }
+            option = option instanceof Supplier<?> ? option : Boolean.FALSE;
+            pokeverieAjustes$options.put(name, option);
+        }
         try {
-            Object field = Class.forName("net.shelmarow.mine_chat.config.MineChatClientConfig").getField(name).get(null);
-            return field instanceof Supplier<?> supplier ? supplier.get() : null;
-        } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
+            return option instanceof Supplier<?> supplier ? supplier.get() : null;
+        } catch (RuntimeException error) {
             return null;
         }
     }

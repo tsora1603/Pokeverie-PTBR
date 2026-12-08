@@ -6,7 +6,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-// Applied after Party Extras and Move Filter (priority 1000), so it sees whichever mouseClicked was kept.
+// Equipes salvas do Party Extras no resumo (PartyPresetClicks). Prioridade acima da do Party Extras e do
+// Move Filter (1000), para ver o mouseClicked que ficou.
 @Mixin(targets = "com.cobblemon.mod.common.client.gui.summary.Summary", priority = 1100, remap = false)
 abstract class PartyPresetClickMixin {
     @Inject(method = "mouseClicked(DDI)Z", at = @At("HEAD"), cancellable = true, require = 0)

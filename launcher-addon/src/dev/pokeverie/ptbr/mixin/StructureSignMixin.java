@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/** Translates the English signs of structures when they load; see {@link StructureTexts}. */
+/** Placas em inglês das estruturas, traduzidas ao carregar (StructureTexts). */
 @Mixin(value = SignBlockEntity.class, remap = false)
 abstract class StructureSignMixin {
     @Shadow

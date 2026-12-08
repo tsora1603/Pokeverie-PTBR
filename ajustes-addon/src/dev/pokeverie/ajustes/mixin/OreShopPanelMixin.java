@@ -6,14 +6,14 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 
-// Pokéverie Core's ORE background of the CobbleDollars shop:
-// - the amount field's frame starts inside the frame of the selected item (x 35 against 2 + 36),
-//   so it moves 4 px right, with the field and its arrows (ShopScreenLayoutMixin);
-// - the "Inventory" label sits at the height of the price and the buy button, which hide it,
-//   with no room left above the slots, so it is not drawn.
+// Fundo ORE do Pokéverie Core na loja do CobbleDollars:
+// - a moldura do campo de quantidade começava dentro da do item selecionado (x 35 contra 2 + 36) e vai 4 px
+//   para a direita, junto com o campo e as setas (ShopScreenLayoutMixin);
+// - o rótulo "Inventário" ficava na altura do preço e do botão de comprar, que o escondiam, sem espaço
+//   acima dos espaços do inventário, e deixa de ser desenhado.
 @Mixin(targets = "com.p1nero.pokeverie.client.ui.ore.NativePanels", remap = false)
 abstract class OreShopPanelMixin {
-    // Same shift as ShopScreenLayoutMixin.
+    // O mesmo deslocamento de ShopScreenLayoutMixin
     @Unique
     private static final int AMOUNT_SHIFT = 4;
 

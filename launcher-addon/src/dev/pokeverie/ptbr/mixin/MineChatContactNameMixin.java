@@ -6,9 +6,9 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 
-// The MineChat contact list fits about 57 px of name, so long Portuguese names ("Recepcionista da
-// Associação de Treinadores") scroll and show cut off. The list uses a short name when the
-// language files have one; the conversation header keeps the full name.
+// Lista de contatos do MineChat: cabem uns 57 px de nome, e nomes longos em português ("Recepcionista da
+// Associação de Treinadores") rolavam e apareciam cortados. A lista usa o nome curto, quando os arquivos de
+// idioma têm um; o cabeçalho da conversa continua com o nome completo.
 @Mixin(targets = "net.shelmarow.mine_chat.chat.screen.button.NPCButton", remap = false)
 abstract class MineChatContactNameMixin {
     @Unique

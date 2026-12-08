@@ -11,8 +11,8 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /**
- * Translates the English books and item names of structures when an item is read from NBT (chests,
- * lecterns, item frames, inventories); see {@link StructureTexts}.
+ * Livros e nomes de itens em inglês das estruturas, traduzidos quando o item é lido do NBT (baús, atris,
+ * molduras, inventários): StructureTexts.
  */
 @Mixin(value = ItemStack.class, remap = false)
 abstract class StructureItemMixin {

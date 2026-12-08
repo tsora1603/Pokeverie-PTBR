@@ -8,7 +8,7 @@ import net.minecraft.server.packs.resources.ResourceManager;
 
 /**
  * Grade do PC (pc_screen_overlay.png). O Cobblemon 1.8 a desenha com 174x155;
- * pacotes feitos para versões anteriores, como o Cobblemon Grass Classsic, trazem
+ * pacotes feitos para versões anteriores, como o Cobblemon Grass Classic PC, trazem
  * a textura com uma borda brilhante em volta (208x189). Nesse caso a borda fica
  * do lado de fora, em vez de a grade ser espremida e sair do lugar dos espaços.
  */

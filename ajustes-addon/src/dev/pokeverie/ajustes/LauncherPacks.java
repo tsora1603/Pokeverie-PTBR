@@ -5,9 +5,17 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
+/**
+ * Pacotes que o Prism, ao importar o ZIP do CurseForge, baixa para a pasta mods/: na primeira abertura,
+ * os pacotes de recursos vão para resourcepacks/ (alguns com o nome que o options.txt do pack espera) e os
+ * shaders para shaderpacks/. Não sobrescreve o que já estiver lá.
+ */
 final class LauncherPacks {
-    private static final System.Logger LOGGER = System.getLogger(LauncherPacks.class.getName());
+    private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
+    /** Nome do arquivo baixado -> nome em resourcepacks/. */
     private static final Map<String, String> RESOURCE_PACKS = Map.ofEntries(
         Map.entry("Cobblemon 3D Poké Rods 1.0.zip", "Cobblemon 3D Poké Rods 1.0.zip"),
         Map.entry("Cobblemon 3D Poke\u0301 Rods 1.0.zip", "Cobblemon 3D Poké Rods 1.0.zip"),
@@ -18,8 +26,6 @@ final class LauncherPacks {
         Map.entry("CqsAnimation.zip", "CqsAnimation.zip"),
         Map.entry("RCT Trainers+ [1.7] v2.2.zip", "RCT Trainers+ [1.7] v2.2.zip"),
         Map.entry("curviercobblemon.zip", "curviercobblemon.zip"),
-        Map.entry("Cobblemon Interface v1.6.0.zip", "Cobblemon Interface v1.6.0.zip"),
-        Map.entry("Cobblemon Interface Modded v1.9.4.zip", "Cobblemon Interface Modded v1.9.4.zip"),
         Map.entry("Cobblemon Grass Classic PC.zip", "Cobblemon Grass Classic PC.zip"),
         Map.entry("Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip", "Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip"),
         Map.entry("Cobblemon Cursor.zip", "Cobblemon Cursor.zip")
@@ -37,7 +43,6 @@ final class LauncherPacks {
     }
 
     static void placeDownloadedPacks(Path game) {
-        // Prism's CurseForge importer initially downloads ZIPs into mods/.
         Path mods = game.resolve("mods");
         Path resources = game.resolve("resourcepacks");
         Path shaders = game.resolve("shaderpacks");
@@ -57,7 +62,7 @@ final class LauncherPacks {
             Files.createDirectories(destination.getParent());
             Files.move(source, destination);
         } catch (IOException error) {
-            LOGGER.log(System.Logger.Level.WARNING, "Could not place " + source, error);
+            LOGGER.warn("Não deu para mover {} para {}", source, destination, error);
         }
     }
 }

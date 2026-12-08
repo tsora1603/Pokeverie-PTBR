@@ -22,6 +22,7 @@ final class PerfilLeve {
     private PerfilLeve() {
     }
 
+    @SuppressWarnings("resource") // Minecraft é AutoCloseable, mas a instância é a do jogo
     static void applyIfRequested(Path game) {
         Path marker = game.resolve("config/pokeverie_ajustes/perfil-leve.txt");
         if (!Files.isRegularFile(marker)) {

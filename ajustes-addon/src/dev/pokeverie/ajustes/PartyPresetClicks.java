@@ -2,18 +2,21 @@ package dev.pokeverie.ajustes;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.spongepowered.asm.mixin.transformer.meta.MixinMerged;
 
 /**
- * Cobblemon Party Extras and Cobblemon Move Filter both add mouseClicked to Cobblemon's Summary screen.
- * Mixin keeps only one of them, and the preset panel stops reacting when Party Extras loses. This class
- * replays the Party Extras click handling through the helpers that Party Extras still merges into Summary.
+ * Cliques no painel de equipes salvas do Cobblemon Party Extras no resumo. O Party Extras e o Cobblemon
+ * Move Filter acrescentam, os dois, um mouseClicked à tela de resumo do Cobblemon; o Mixin fica com só um,
+ * e o painel para de responder quando o do Party Extras é o descartado. Aqui os cliques do Party Extras
+ * são refeitos com os métodos auxiliares que ele continua acrescentando ao resumo.
  */
 public final class PartyPresetClicks {
     private static final String SUMMARY = "com.cobblemon.mod.common.client.gui.summary.Summary";
     private static final String PARTY_EXTRAS_MIXIN = "party.extras.mixin.SummaryTeamAnalyzerMixin";
 
-    private static final System.Logger LOGGER = System.getLogger(PartyPresetClicks.class.getName());
+    private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
 
     private static Boolean active;
     private static Method isPanelVisible, isInside, getPresetName, getRowAt, blurEditing, openAnalyzer, playClick,
@@ -24,7 +27,7 @@ public final class PartyPresetClicks {
     private PartyPresetClicks() {
     }
 
-    /** Returns true when the click was consumed by the preset panel or the team analyzer button. */
+    /** true quando o clique foi no painel de equipes ou no botão do analisador de equipe. */
     public static boolean handle(Object summary, double x, double y, int button) {
         if (!isActive(summary)) {
             return false;
@@ -66,7 +69,7 @@ public final class PartyPresetClicks {
             }
         } catch (ReflectiveOperationException | RuntimeException error) {
             active = false;
-            LOGGER.log(System.Logger.Level.WARNING, "Party Extras preset click fix disabled", error);
+            LOGGER.warn("Cliques nas equipes salvas do Party Extras desligados", error);
         }
         return false;
     }
@@ -90,7 +93,7 @@ public final class PartyPresetClicks {
             MixinMerged merged = type.getDeclaredMethod("mouseClicked", double.class, double.class, int.class)
                 .getAnnotation(MixinMerged.class);
             if (merged == null || PARTY_EXTRAS_MIXIN.equals(merged.mixin())) {
-                return false; // Party Extras handles its own clicks.
+                return false; // o mouseClicked do Party Extras ficou: ele mesmo trata os cliques
             }
             isPanelVisible = method(type, "partyExtras$isPresetPanelVisible", double.class, double.class);
             isInside = method(type, "isInside", double.class, double.class, int.class, int.class, int.class, int.class);
@@ -112,10 +115,10 @@ public final class PartyPresetClicks {
                 type.getClassLoader());
             requestSave = network.getMethod("requestSavePreset", int.class, String.class);
             requestLoad = network.getMethod("requestLoadPreset", int.class);
-            LOGGER.log(System.Logger.Level.INFO, "Restoring Party Extras preset panel clicks (mouseClicked kept by " + merged.mixin() + ")");
+            LOGGER.info("Cliques nas equipes salvas do Party Extras refeitos (mouseClicked ficou com {})", merged.mixin());
             return true;
         } catch (ReflectiveOperationException | RuntimeException error) {
-            LOGGER.log(System.Logger.Level.WARNING, "Party Extras preset click fix unavailable", error);
+            LOGGER.warn("Cliques nas equipes salvas do Party Extras indisponíveis", error);
             return false;
         }
     }

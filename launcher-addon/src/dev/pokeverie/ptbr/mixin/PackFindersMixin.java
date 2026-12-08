@@ -11,6 +11,9 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+// Data pack da tradução (textos de missões, diálogos e treinadores que ficam nos dados do jogo), sempre
+// ativo e acima dos pacotes do Pokéverie Core, que o registra no mesmo evento. require = 1: sem ele, nada
+// dos dados é traduzido.
 @Mixin(targets = "com.p1nero.pokeverie.PokeverieCoreMod", remap = false)
 abstract class PackFindersMixin {
     @Inject(method = "onAddPackFinders", at = @At("TAIL"), require = 1)

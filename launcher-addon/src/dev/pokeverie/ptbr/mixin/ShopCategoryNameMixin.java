@@ -6,8 +6,8 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 
-// Pokéverie Core names its CobbleDollars shop categories in Chinese, and CobbleDollars draws
-// the name as a literal string. Look the name up in the language files before drawing it.
+// Loja do CobbleDollars: o Pokéverie Core dá nomes em chinês às categorias, e o CobbleDollars os desenha como
+// texto literal. O nome passa pelos arquivos de idioma antes de ser desenhado.
 @Mixin(targets = "fr.harmex.cobbledollars.common.client.gui.screen.widget.CategoryListWidget$CategoryEntry", remap = false)
 abstract class ShopCategoryNameMixin {
     @Unique
