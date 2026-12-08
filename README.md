@@ -59,6 +59,9 @@ O Distant Horizons continua na lista de mods do Lite, desativado.
 > [!TIP]
 > A memória e os argumentos de Java já vêm configurados na importação. Para atualizar uma instância que já existe, siga as notas da versão em [`releases/`](releases/).
 
+> [!TIP]
+> Para levar um mundo de outra instância, copie as pastas `minecraft/saves` e `minecraft/xaero` (mapas da Xaero) da antiga para a nova, com o jogo fechado.
+
 <details>
 <summary><b>Argumentos de Java de cada versão</b></summary>
 
@@ -84,9 +87,6 @@ Os ZIPs entram por **Create Custom Profile → Import**, mas o app não lê a me
 Instale também no servidor os dois complementos (`pokeverie-ptbr` e `pokeverie-ajustes`). Eles cuidam dos nomes dos treinadores e das lojas e dos treinadores das vilas.
 
 </details>
-
-> [!TIP]
-> Para levar um mundo de outra instância, copie as pastas `minecraft/saves` e `minecraft/xaero` (mapas da Xaero) da antiga para a nova, com o jogo fechado.
 
 ---
 
