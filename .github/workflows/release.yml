@@ -1,17 +1,19 @@
 name: Publicar release
 
-# Publica uma versão que só altera textos: parte do ZIP de instalação da
-# release anterior e troca o manifest.json (que pode ganhar mods novos, com o
-# modlist.html), o resource pack de tradução e, quando ADDON_VERSION sobe, o complemento de
-# tradução (com as mesmas classes compiladas). O complemento de ajustes passa igual.
-# tools/release_zip.py recusa a montagem se mudou qualquer arquivo além desses e das
-# configs de texto listadas em translation/configs.json.
+# Cada release tem dois ZIPs de instalação: Pokeverie-PTBR-<versão>-DH.zip (Distant Horizons ligado,
+# 8 GB, ZGC) e Pokeverie-PTBR-<versão>-Lite.zip (Distant Horizons desativado, 4 GB, G1 e configs
+# leves), que tools/perfil_leve.py monta a partir do DH.
 #
-# Com "completo" marcado (quando mods que já estavam no manifest mudam ou o
-# código de um dos complementos muda), monta o ZIP inteiro com
-# `ptbr.py export --packs-versionados`: usa o resource pack e o pacote de dados
-# do repositório, baixa a trilha sonora do Git LFS e compila os complementos com
-# Java 21. Da release anterior, só aproveita o cobble-caf-forms.dc.
+# Modo normal, para versões que só alteram textos: parte do ZIP DH da release anterior e troca o
+# manifest.json (que pode ganhar mods novos, com o modlist.html), o resource pack de tradução e,
+# quando ADDON_VERSION sobe, o complemento de tradução (com as mesmas classes compiladas). O
+# complemento de ajustes passa igual. tools/release_zip.py recusa a montagem se mudou qualquer
+# arquivo além desses e das configs de texto listadas em translation/configs.json.
+#
+# Com "completo" marcado (quando mods que já estavam no manifest mudam, o código de um dos
+# complementos muda ou outro arquivo de overrides/ muda), monta o ZIP inteiro com
+# `ptbr.py export --packs-versionados`: usa o resource pack e o pacote de dados do repositório,
+# baixa a trilha sonora do Git LFS e compila os complementos com Java 21.
 # Os dois complementos (pokeverie-ptbr e pokeverie-ajustes) vão anexos à release.
 on:
   workflow_dispatch:
@@ -61,35 +63,35 @@ jobs:
           fi
 
       - name: Baixa a release anterior
+        if: ${{ !inputs.completo }}
         run: |
-          if [ "$COMPLETO" = true ]; then
-            gh release download "$BASE" -D base -p 'cobble-caf-forms.dc'
-          else
-            gh release download "$BASE" -D base -p 'Pokeverie-PTBR-*-ptbr.zip' -p 'cobble-caf-forms.dc'
-          fi
+          gh release download "$BASE" -D base -p 'Pokeverie-PTBR-*-DH.zip'
           ls -l base
 
-      - name: Monta o ZIP de instalação
+      - name: Monta os ZIPs de instalação
         run: |
-          ZIP="Pokeverie-PTBR-$VERSION-ptbr.zip"
+          DH="Pokeverie-PTBR-$VERSION-DH.zip"
+          LITE="Pokeverie-PTBR-$VERSION-Lite.zip"
           if [ "$COMPLETO" = true ]; then
             python3 tools/ptbr.py validate --strict --complete
             python3 tools/ptbr.py export --packs-versionados
-            mv "dist/$ZIP" "$ZIP"
-            unzip -j "$ZIP" "overrides/mods/$ADDON" -d .
+            mv "dist/$DH" "dist/$LITE" .
+            unzip -j "$DH" "overrides/mods/$ADDON" -d .
           else
-            python3 tools/release_zip.py base/Pokeverie-PTBR-*-ptbr.zip "$ZIP" "$ADDON"
+            python3 tools/release_zip.py base/Pokeverie-PTBR-*-DH.zip "$DH" "$ADDON"
+            python3 tools/perfil_leve.py "$DH" "$LITE"
           fi
-          unzip -j "$ZIP" "overrides/mods/$AJUSTES" -d .
-          echo "ZIP=$ZIP" >> "$GITHUB_ENV"
+          unzip -j "$DH" "overrides/mods/$AJUSTES" -d .
+          echo "DH=$DH" >> "$GITHUB_ENV"
+          echo "LITE=$LITE" >> "$GITHUB_ENV"
 
       - name: Publica
         run: |
           cp overrides/global_packs/resourcepacks/Pokeverie-PTBR.zip .
-          python3 tools/perfil_leve.py Perfil-Leve-8GB.zip
           {
             cat "releases/$VERSION.md"
-            printf '\n**SHA-256 do ZIP**  \n`%s`\n' "$(sha256sum "$ZIP" | cut -d' ' -f1)"
+            printf '\n**SHA-256**  \n`%s` %s  \n`%s` %s\n' \
+              "$(sha256sum "$DH" | cut -d' ' -f1)" "$DH" "$(sha256sum "$LITE" | cut -d' ' -f1)" "$LITE"
           } > notes.md
           gh release create "$TAG" --target "$GITHUB_SHA" --title "Pokéverie PT-BR $VERSION" \
-            --notes-file notes.md "$ZIP" Pokeverie-PTBR.zip "$ADDON" "$AJUSTES" Perfil-Leve-8GB.zip base/cobble-caf-forms.dc
+            --notes-file notes.md "$DH" "$LITE" Pokeverie-PTBR.zip "$ADDON" "$AJUSTES"

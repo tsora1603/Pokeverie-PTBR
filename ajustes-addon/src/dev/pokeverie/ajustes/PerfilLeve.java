@@ -11,7 +11,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * Perfil leve (PCs com 8 GB): o anexo Perfil-Leve-8GB.zip traz configs de mods prontas e o aviso
+ * Perfil leve (PCs com 8 GB): o ZIP Lite (tools/perfil_leve.py) traz configs de mods prontas e o aviso
  * config/pokeverie_ajustes/perfil-leve.txt. Na abertura seguinte, aplica as opções de vídeo que
  * ficam no options.txt (já lido a esta altura), desativa o Distant Horizons na lista de mods e
  * renomeia o aviso, para valer uma vez só.

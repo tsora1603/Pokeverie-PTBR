@@ -37,21 +37,34 @@ Tradução para PT-BR do modpack **Pokéverie** (Minecraft 1.21.1 / NeoForge), n
 - **Cobblemon Cafe**, baixado com as outras DLCs na primeira inicialização.
 - **Menos memória:** os modelos 3D e as animações dos Pokémon são montados só quando aparecem, os modelos de blocos e itens são montados sob demanda (ModernFix, sem a varredura do More Culling que montava todos), as falas repetidas dos treinadores do RCT são compartilhadas e o AllTheLeaks corrige vazamentos de memória. More Culling e ImmediatelyFast aliviam a renderização.
 - **Menos processamento:** o spawn natural de mobs tenta a cada 4 ticks em vez de todo tick (o Pokéverie já bloqueia os mobs do Minecraft, então as tentativas eram quase todas desperdiçadas), as partículas de ambiente consultam o bioma pelo caminho rápido e o profiler em segundo plano do spark fica desligado.
-- **Java:** ao importar no Prism, a instância já vem com os argumentos `-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000 -XX:MaxGCPauseMillis=50` (coletor de memória com pausas curtas).
+- **Duas versões por release:** **DH**, com o Distant Horizons, e **Lite**, para PCs com 8 GB de RAM. Cada uma já vem com a memória e os argumentos de Java certos ao importar no Prism.
 
 ## Instalação
 
-1. No Prism Launcher, abra **Adicionar instância → Importar** e selecione o ZIP `Pokeverie-PTBR-<versão>-ptbr.zip` da [release mais recente](https://github.com/tsora1603/Pokeverie-PTBR/releases/latest).
-2. O Prism avisa sobre a origem de `mods/pokeverie-ptbr-<versão>.jar` e `mods/pokeverie-ajustes-<versão>.jar`, os complementos deste projeto. Confira os nomes e confirme.
-3. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing**, salve os arquivos na pasta de downloads (ou adicione a pasta em **Watched Folders**) e a importação continua.
-4. Inicie a instância. O perfil já vem em Português (Brasil), com o resource pack ativo.
+Escolha o ZIP da [release mais recente](https://github.com/tsora1603/Pokeverie-PTBR/releases/latest):
 
-No app do CurseForge, o mesmo ZIP entra por **Create Custom Profile → Import**. Para atualizar uma instância existente, siga as notas da versão em [`releases/`](releases/). Em servidor dedicado, instale os dois complementos também no servidor, para os nomes dos treinadores e das lojas e para os treinadores das vilas.
+| ZIP | Para | Memória | Java |
+|---|---|---|---|
+| `Pokeverie-PTBR-<versão>-DH.zip` | PCs com 16 GB de RAM ou mais | 8 GB | ZGC (pausas curtas) |
+| `Pokeverie-PTBR-<versão>-Lite.zip` | PCs com 8 GB de RAM | 4 GB | G1, pausas de até 50 ms |
+
+A versão **Lite** vem sem o Distant Horizons, o shader, a luz dinâmica e o desfoque do Modern UI, com menos Pokémon por chunk, distância 6, distância de simulação 5, mistura de biomas 1, mipmap 2, sem sombras de entidades e um mapa-múndi mais leve. O Distant Horizons fica na lista de mods, desativado.
+
+1. No Prism Launcher, abra **Adicionar instância → Importar** e selecione o ZIP.
+2. Na versão Lite, o Prism mostra o Distant Horizons como mod opcional: deixe **desmarcado**.
+3. O Prism avisa sobre a origem de `mods/pokeverie-ptbr-<versão>.jar` e `mods/pokeverie-ajustes-<versão>.jar`, os complementos deste projeto. Confira os nomes e confirme.
+4. Se o Prism listar mods bloqueados pelo CurseForge, use **Open Missing**, salve os arquivos na pasta de downloads (ou adicione a pasta em **Watched Folders**) e a importação continua.
+5. Inicie a instância. O perfil já vem em Português (Brasil), com o resource pack ativo.
+
+Argumentos de Java que vêm em cada versão (em **Editar instância → Configurações → Java**):
+- DH: `-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000`
+- Lite: `-XX:+UseG1GC -XX:MaxGCPauseMillis=50 -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000`
+
+No app do CurseForge, os ZIPs entram por **Create Custom Profile → Import**, mas a memória e os argumentos de Java precisam ser ajustados à mão. Para atualizar uma instância existente, siga as notas da versão em [`releases/`](releases/). Em servidor dedicado, instale os dois complementos também no servidor, para os nomes dos treinadores e das lojas e para os treinadores das vilas.
 
 ### PC com 8 GB de RAM
 
-1. No Prism, em **Editar instância → Configurações → Java**, marque a memória e use **4096 MB** de máximo (até 4608 MB, se o resto do sistema couber). Os argumentos da JVM já vêm do pack.
-2. Extraia o anexo **Perfil-Leve-8GB.zip** da release na pasta `minecraft/` da instância. Ele desliga o shader, a luz dinâmica e o desfoque do Modern UI e reduz os Pokémon por chunk. O mapa-múndi guarda menos regiões na memória (120 em vez de 300) e redesenha o mapa ao redor num ritmo menor. Na abertura seguinte, o jogo passa para distância 6, distância de simulação 5, mistura de biomas 1, mipmap 2 e sem sombras de entidades, e o Distant Horizons fica desativado na lista de mods do Prism, valendo a partir da abertura depois dessa. Se ele continuar marcado na lista, desmarque à mão em **Editar instância → Mods**.
+Use o ZIP **Lite** (veja a tabela acima). Para levar um mundo de outra instância, copie as pastas `minecraft/saves` e `minecraft/xaero` (mapas da Xaero) da instância antiga para a nova, com o jogo fechado.
 
 ## Limitações conhecidas
 

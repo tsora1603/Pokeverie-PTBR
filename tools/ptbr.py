@@ -558,13 +558,33 @@ BUNDLED_PACKS = {
 }
 
 
-# Argumentos de Java da instância. O Prism, ao importar um ZIP do CurseForge, usa como configurações
-# da instância nova o instance.cfg que estiver na raiz do ZIP; o app do CurseForge ignora o arquivo.
-# ZGC geracional: pausas curtas do coletor de memória. TrimNativeHeapInterval devolve ao sistema, a
-# cada 5 s, a memória nativa livre (só no Linux; nos outros sistemas o Java ignora com um aviso).
-# MaxGCPauseMillis só vale se alguém trocar o coletor pelo G1 (padrão do Java): pausas de até 50 ms.
-JVM_ARGS = '-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000 -XX:MaxGCPauseMillis=50'
-PRISM_INSTANCE_CFG = f'[General]\nOverrideJavaArgs=true\nJvmArgs={JVM_ARGS}\n'
+# Duas variantes do ZIP de instalação (perfil_leve.py monta a Lite a partir da DH):
+# - DH: Distant Horizons ligado, 8 GB, ZGC geracional (pausas curtas do coletor de memória);
+# - Lite: Distant Horizons desativado na lista de mods, 4 GB, G1 mirando pausas de até 50 ms,
+#   configs e opções mais leves.
+# UseStringDeduplication junta textos repetidos na memória. TrimNativeHeapInterval devolve ao sistema,
+# a cada 5 s, a memória nativa livre (só no Linux; nos outros sistemas o Java ignora com um aviso).
+# O Prism, ao importar um ZIP do CurseForge, usa como configurações da instância nova o instance.cfg
+# que estiver na raiz do ZIP (o app do CurseForge ignora o arquivo); a memória máxima também vem do
+# recommendedRam do manifest.json.
+DH_MEMORY_MB = 8192
+LITE_MEMORY_MB = 4096
+JVM_ARGS_DH = '-XX:+UseZGC -XX:+ZGenerational -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000'
+JVM_ARGS_LITE = '-XX:+UseG1GC -XX:MaxGCPauseMillis=50 -XX:+UseStringDeduplication -XX:TrimNativeHeapInterval=5000'
+
+
+def prism_instance_cfg(memory_mb, jvm_args):
+    return (f'[General]\nOverrideMemory=true\nMinMemAlloc={memory_mb}\nMaxMemAlloc={memory_mb}\n'
+            f'OverrideJavaArgs=true\nJvmArgs={jvm_args}\n')
+
+
+PRISM_INSTANCE_CFG = prism_instance_cfg(DH_MEMORY_MB, JVM_ARGS_DH)
+PRISM_INSTANCE_CFG_LITE = prism_instance_cfg(LITE_MEMORY_MB, JVM_ARGS_LITE)
+
+
+def zip_name(variant):
+    """Nome do ZIP de instalação: variant é 'DH' ou 'Lite'."""
+    return f'Pokeverie-PTBR-{PACK_VERSION}-{variant}.zip'
 
 
 def export_manifest(root):
@@ -576,6 +596,7 @@ def export_manifest(root):
                     or not (global_packs / BUNDLED_PACKS[file['fileID']]).is_file()]
     man['name'] = 'Pokéverie PT-BR'
     man['version'] = f'{PACK_VERSION}-ptbr'
+    man['minecraft']['recommendedRam'] = DH_MEMORY_MB
     return man
 
 
@@ -608,7 +629,7 @@ def cmd_export(a):
     addons = {ADDON_NAME: build_files(root, cache, data_pack),
               AJUSTES_NAME: build_ajustes_files(root, cache)}
     man = export_manifest(root)
-    out = root / 'dist' / f"Pokeverie-PTBR-{man['version']}.zip"
+    out = root / 'dist' / zip_name('DH')
     out.parent.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=out.parent) as temporary:
         for name, files in addons.items():
@@ -627,6 +648,13 @@ def cmd_export(a):
                 z.write(Path(temporary) / name, f'overrides/mods/{name}')
         pending.replace(out)
     print(f'modpack: {os.path.relpath(out, ROOT)} ({os.path.getsize(out) // 1048576} MB)')
+    if __package__:
+        from .perfil_leve import make_lite
+    else:
+        from perfil_leve import make_lite
+    lite = out.with_name(zip_name('Lite'))
+    make_lite(out, lite)
+    print(f'modpack: {os.path.relpath(lite, ROOT)} ({os.path.getsize(lite) // 1048576} MB)')
 
 
 def main():
