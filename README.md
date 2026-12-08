@@ -7,7 +7,7 @@
 
 O modpack **Pokéverie** traduzido para o português do Brasil, com sprites 2D, interface mais limpa, ajustes de jogabilidade e otimizações de memória.
 
-**[📥 Instalação](#-instalação)** · **[✨ O que muda](#-o-que-muda-em-relação-ao-pokéverie-original)** · **[🧩 Mods](#-mods)** · **[🚧 Limitações](#-limitações-conhecidas)** · **[🤝 Contribuir](#-contribuir)**
+**[Instalação](#-instalação)** · **[O que muda](#-o-que-muda-em-relação-ao-pokéverie-original)** · **[Mods](#-mods)** · **[Limitações](#-limitações-conhecidas)** · **[Contribuir](#-contribuir)**
 
 ---
 
@@ -23,8 +23,8 @@ flowchart LR
 
 | | **DH** | **Lite** |
 |---|:---:|:---:|
-| Distant Horizons | ✅ | ❌ |
-| Shader | ✅ | ❌ |
+| Distant Horizons | ligado | desligado |
+| Shader | ligado | desligado |
 | Memória do Java | 10 GB | 4 GB |
 | Coletor de memória | ZGC | G1 |
 
@@ -47,7 +47,7 @@ O Distant Horizons continua na lista de mods do Lite, desativado.
 
 </details>
 
-### Passo a passo (Prism Launcher)
+### 📝 Passo a passo (Prism Launcher)
 
 1. Abra **Adicionar instância → Importar** e selecione o ZIP.
 2. O Prism avisa sobre `pokeverie-ptbr-<versão>.jar` e `pokeverie-ajustes-<versão>.jar`, os complementos deste projeto. Confira os nomes e confirme.
@@ -86,7 +86,9 @@ Instale também no servidor os dois complementos (`pokeverie-ptbr` e `pokeverie-
 
 </details>
 
-### PC com 8 GB de RAM
+<a name="pc-com-8-gb-de-ram"></a>
+
+### 💻 PC com 8 GB de RAM
 
 Use o ZIP **Lite**.
 
@@ -142,13 +144,13 @@ Regras completas no [glossário](translation/GLOSSARY.md).
 
 | | Como fica |
 |---|---|
-| 🐾 Pokémon selvagens | Metade da quantidade do original[^pokemon] |
-| ❓ Pokémon não vistos | Nome oculto (`???`) no mundo, no minimapa e no Pokénav, que também mostra uma silhueta |
-| 💎 Reides | O dobro de cristais, com as estrelas escolhidas pelo grupo online ([detalhes](docs/reides.md)) |
-| 🧢 Treinadores | Até 12 nas vilas e até 4 ao redor de cada jogador fora delas |
-| ⚖️ Sincronização de nível | Contra treinadores do RCT, só os seus Pokémon acima do limite lutam no limite, como nos ginásios[^sync] |
-| 🏛️ Estruturas | Mais ruínas, torres de Gimmighoul, habitats, Shipwreck Coves, sítios arqueológicos, observatórios e templos |
-| ☕ Cobblemon Cafe | Baixado com as outras DLCs na primeira inicialização |
+| Pokémon selvagens | Metade da quantidade do original[^pokemon] |
+| Pokémon não vistos | Nome oculto (`???`) no mundo, no minimapa e no Pokénav, que também mostra uma silhueta |
+| Reides | O dobro de cristais, com as estrelas escolhidas pelo grupo online ([detalhes](docs/reides.md)) |
+| Treinadores | Até 12 nas vilas e até 4 ao redor de cada jogador fora delas |
+| Sincronização de nível | Contra treinadores do RCT, só os seus Pokémon acima do limite lutam no limite, como nos ginásios[^sync] |
+| Estruturas | Mais ruínas, torres de Gimmighoul, habitats, Shipwreck Coves, sítios arqueológicos, observatórios e templos |
+| Cobblemon Cafe | Baixado com as outras DLCs na primeira inicialização |
 
 ### 🌄 Gráficos
 
@@ -173,7 +175,7 @@ Regras completas no [glossário](translation/GLOSSARY.md).
 
 ## 🧩 Mods
 
-| ➕ Entram | Para quê |
+| Entram | Para quê |
 |---|---|
 | Distant Horizons | Terreno distante (só na versão DH) |
 | AllTheLeaks | Corrige vazamentos de memória |
@@ -181,7 +183,7 @@ Regras completas no [glossário](translation/GLOSSARY.md).
 | Advancement Plaques | Conquistas em placas |
 | Cursors Extended | Cursor no estilo Cobblemon |
 
-| ➖ Saem |
+| Saem |
 |---|
 | Cobblemon Info for REI/EMI/JEI |
 | Just Enough Characters |
