@@ -17,6 +17,7 @@
     "PartyExtrasMoveLabelsMixin",
     "PartyExtrasInfoLabelsMixin",
     "PartyExtrasSeparatorMixin",
+    "PartyExtrasTooltipTextsMixin",
     "OreButtonTextMixin",
     "MineChatContactNameMixin"
   ]
