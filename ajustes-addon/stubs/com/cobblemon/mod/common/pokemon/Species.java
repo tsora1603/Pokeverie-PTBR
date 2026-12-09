@@ -1,5 +1,7 @@
 package com.cobblemon.mod.common.pokemon;
 
+import com.cobblemon.mod.common.api.pokemon.moves.Learnset;
+import java.util.List;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
 
@@ -10,6 +12,18 @@ public class Species {
     }
 
     public final MutableComponent getTranslatedName() {
+        return null;
+    }
+
+    public final String getName() {
+        return null;
+    }
+
+    public final List<FormData> getForms() {
+        return null;
+    }
+
+    public final Learnset getMoves() {
         return null;
     }
 }
