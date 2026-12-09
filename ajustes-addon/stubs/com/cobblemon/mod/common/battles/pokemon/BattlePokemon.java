@@ -11,4 +11,8 @@ public class BattlePokemon {
     public final Pokemon getEffectedPokemon() {
         return null;
     }
+
+    public final com.cobblemon.mod.common.api.battles.model.actor.BattleActor getActor() {
+        return null;
+    }
 }

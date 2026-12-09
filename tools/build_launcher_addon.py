@@ -19,7 +19,7 @@ from urllib.request import getproxies, urlopen
 from zipfile import ZipFile
 
 NEOFORGE = '21.1.268'
-ADDON_VERSION = '1.0.17'
+ADDON_VERSION = '1.0.18'
 ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
 AJUSTES_VERSION = '1.0.16'
 AJUSTES_NAME = f'pokeverie-ajustes-{AJUSTES_VERSION}.jar'

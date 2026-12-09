@@ -7,4 +7,8 @@ public class PokemonBattle {
     public final Iterable<BattleActor> getActors() {
         return null;
     }
+
+    public final boolean getStarted() {
+        return false;
+    }
 }

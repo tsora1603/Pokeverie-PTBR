@@ -1,8 +1,8 @@
 {
-  "minBreedingTimeInTicks": 1200,
-  "maxBreedingTimeInTicks": 3600,
-  "mirrorHerbTimeInTicks": 600,
-  "eggHatchMultiplier": 0.5,
+  "minBreedingTimeInTicks": 3600,
+  "maxBreedingTimeInTicks": 10800,
+  "mirrorHerbTimeInTicks": 1800,
+  "eggHatchMultiplier": 1.5,
   "shinyMethod": {
     "masuda": 4.0,
     "crystal": 1.0,

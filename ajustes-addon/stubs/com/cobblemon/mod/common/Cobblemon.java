@@ -9,4 +9,8 @@ public final class Cobblemon {
     public final PokemonStoreManager getStorage() {
         return null;
     }
+
+    public final com.cobblemon.mod.common.api.pokemon.experience.ExperienceCalculator getExperienceCalculator() {
+        return null;
+    }
 }

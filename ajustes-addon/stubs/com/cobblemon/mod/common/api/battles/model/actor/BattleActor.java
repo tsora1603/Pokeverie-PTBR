@@ -8,4 +8,8 @@ public abstract class BattleActor {
     public final List<BattlePokemon> getPokemonList() {
         return null;
     }
+
+    public final com.cobblemon.mod.common.api.battles.model.PokemonBattle getBattle() {
+        return null;
+    }
 }

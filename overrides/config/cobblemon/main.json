@@ -32,7 +32,7 @@
   "autoUpdateShowdown": true,
   "defaultFleeDistance": 32.0,
   "allowExperienceFromPvP": true,
-  "experienceShareMultiplier": 1.0,
+  "experienceShareMultiplier": 0.5,
   "luckyEggMultiplier": 1.5,
   "allowSpectating": true,
   "experienceMultiplier": 2.0,
@@ -46,7 +46,7 @@
     "cobblemon:sleep": "180-300",
     "cobblemon:burn": "180-300"
   },
-  "infiniteHealerCharge": true,
+  "infiniteHealerCharge": false,
   "maxHealerCharge": 6.0,
   "secondsToChargeHealingMachine": 900.0,
   "defaultFaintTimer": 300,

@@ -36,8 +36,8 @@
   "defeatCry": true,
   "hitSoundVolume": 0.35,
   "awardXp": true,
-  "xpMultiplier": 1.0,
-  "awardEvs": true,
+  "xpMultiplier": 0.5,
+  "awardEvs": false,
   "awardDrops": true,
   "announceRewards": true,
   "fireFaintEvents": true

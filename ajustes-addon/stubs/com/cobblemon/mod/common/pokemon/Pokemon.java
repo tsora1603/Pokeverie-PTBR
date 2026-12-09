@@ -70,4 +70,8 @@ public class Pokemon {
 
     public final void initializeMoveset(boolean preferLatest) {
     }
+
+    public final boolean isFainted() {
+        return false;
+    }
 }

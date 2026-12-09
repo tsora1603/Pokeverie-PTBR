@@ -424,6 +424,20 @@ def read_nested(outer, parts, cache):
     return cache[key].read(parts[-1])
 
 
+def restore_trainer_stats(obj, rct, mods, cache):
+    """IVs e EVs do RCT original no time do Pokéverie (que zera todos), Pokémon a Pokémon na mesma
+    posição. Se o Pokéverie trocou a espécie, só os IVs: os EVs do original eram da outra espécie."""
+    if not rct:
+        return
+    parts = rct['src'].split('!')
+    original = json.loads(read_nested(os.path.join(mods, parts[0]), parts[1:], cache).decode('utf-8-sig'))
+    for pokemon, base in zip(obj.get('team', []), original.get('team', [])):
+        if 'ivs' in base:
+            pokemon['ivs'] = base['ivs']
+        if 'evs' in base and pokemon.get('species') == base.get('species'):
+            pokemon['evs'] = base['evs']
+
+
 def cmd_build(a):
     meta = jload(os.path.join(TR, 'scope.json'))
     files = {}
@@ -523,7 +537,8 @@ def cmd_build(a):
             data = read_nested(os.path.join(mods, parts[0]), parts[1:], cache)
             obj = json.loads(data.decode('utf-8-sig'), object_pairs_hook=OrderedDict)
             obj['name'] = nm
-            rel = re.sub(r'^.*?(data/rctmod/trainers/)', r'\1', parts[-1])
+            restore_trainer_stats(obj, cat['trainers'][tid].get('rct'), mods, cache)
+            rel =re.sub(r'^.*?(data/rctmod/trainers/)', r'\1', parts[-1])
             dfiles[rel] = json.dumps(obj, ensure_ascii=False, indent=1).encode('utf-8')
         # arquivos de dados fixos (lojas etc.) em translation/datapack/
         static = os.path.join(TR, 'datapack')
