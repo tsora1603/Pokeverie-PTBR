@@ -55,4 +55,15 @@ public class Pokemon {
     public final com.cobblemon.mod.common.api.moves.BenchedMoves getBenchedMoves() {
         return null;
     }
+
+    public final boolean setFriendship(int amount, boolean coerce) {
+        return false;
+    }
+
+    public final String getOriginalTrainer() {
+        return null;
+    }
+
+    public final void initializeMoveset(boolean preferLatest) {
+    }
 }

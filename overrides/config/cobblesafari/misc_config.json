@@ -6,6 +6,7 @@
   "balloonLifetimeTicks": 6000,
   "balloonEnabled": true,
   "dailySystemResetHour": 0,
+  "askForOnboarding": false,
   "dimensionalObjectivesGoldScanRadius": 8,
   "giratinaCoreCooldown": 40,
   "teleportpadForwardLeeway": 5,

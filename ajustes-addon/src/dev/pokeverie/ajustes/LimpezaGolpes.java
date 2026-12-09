@@ -70,7 +70,7 @@ public final class LimpezaGolpes {
         }
     }
 
-    private static boolean clean(Pokemon pokemon) {
+    static boolean clean(Pokemon pokemon) {
         if (pokemon == null || pokemon.getForm() == null) {
             return false;
         }

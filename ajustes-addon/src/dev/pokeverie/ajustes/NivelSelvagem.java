@@ -43,14 +43,18 @@ public final class NivelSelvagem {
         if (level == null || !(cause instanceof ServerPlayer player)) {
             return level;
         }
+        return range == null ? limit(level, level, level, player) : limit(level, range.getFirst(), range.getLast(), player);
+    }
+
+    /** Nível dentro do máximo do jogador; acima dele, sorteia de novo na faixa first..last cortada no máximo. */
+    static int limit(int level, int first, int last, ServerPlayer player) {
         int max = maxWildLevel(player);
         if (level <= max) {
             return level;
         }
-        int low = range == null ? max : range.getFirst();
+        int low = first;
         if (low > max) {
-            int width = range == null ? 0 : range.getLast() - range.getFirst();
-            low = max - Math.min(width, 5);
+            low = max - Math.min(last - first, 5);
         }
         low = Math.max(1, Math.min(low, max));
         return ThreadLocalRandom.current().nextInt(low, max + 1);
