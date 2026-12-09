@@ -13,6 +13,9 @@ abstract class WildLevelCapMixin {
             target = "Lcom/cobblemon/mod/common/api/pokemon/PokemonProperties;setLevel(Ljava/lang/Integer;)V"))
     private Integer pokeverieAjustes$wildLevelCap(Integer level) {
         PokemonSpawnAction action = (PokemonSpawnAction) (Object) this;
+        if (NivelSelvagem.exempt(action.getProps().getSpecies(), action.getSpawnablePosition().getWorld())) {
+            return level;
+        }
         return NivelSelvagem.limit(level, action.getLevelRange(), action.getSpawnablePosition().getCause().getEntity());
     }
 }

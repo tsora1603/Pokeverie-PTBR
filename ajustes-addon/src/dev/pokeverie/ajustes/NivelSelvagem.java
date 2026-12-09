@@ -1,8 +1,12 @@
 package dev.pokeverie.ajustes;
 
+import com.cobblemon.mod.common.api.pokemon.PokemonSpecies;
+import com.cobblemon.mod.common.pokemon.Species;
 import java.lang.reflect.Method;
+import java.util.Locale;
 import java.util.concurrent.ThreadLocalRandom;
 import kotlin.ranges.IntRange;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
@@ -11,7 +15,8 @@ import net.minecraft.world.entity.player.Player;
  * Pokémon selvagens vêm no máximo no próximo limite de nível do jogador que os fez aparecer: com o limite
  * 16 (sem insígnias), até o nível 23; com 23, até 27; e assim por diante (tabela de
  * PokeverieLevelCapService, docs/reides.md). Na dificuldade Fácil soma-se o mesmo bônus do limite. Sem
- * limite (dificuldade Bebê, limite desligado ou campeão), nada muda. Quando o nível sorteado passa do
+ * limite (dificuldade Bebê, limite desligado ou campeão), nada muda. Lendários, míticos e os spawns das
+ * dimensões do CobbleSafari ficam de fora. Quando o nível sorteado passa do
  * máximo, sorteia de novo dentro da faixa do spawn cortada no máximo, para não juntar todos no mesmo nível.
  */
 public final class NivelSelvagem {
@@ -21,6 +26,17 @@ public final class NivelSelvagem {
     private static boolean missing;
 
     private NivelSelvagem() {
+    }
+
+    public static boolean exempt(String speciesName, ServerLevel world) {
+        if (world != null && "cobblesafari".equals(world.dimension().location().getNamespace())) {
+            return true;
+        }
+        if (speciesName == null) {
+            return false;
+        }
+        Species species = PokemonSpecies.getByName(speciesName.substring(speciesName.indexOf(':') + 1).toLowerCase(Locale.ROOT));
+        return species != null && (species.getLabels().contains("legendary") || species.getLabels().contains("mythical"));
     }
 
     public static Integer limit(Integer level, IntRange range, Entity cause) {
