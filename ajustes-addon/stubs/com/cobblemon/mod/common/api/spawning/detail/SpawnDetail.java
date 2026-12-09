@@ -8,4 +8,15 @@ public abstract class SpawnDetail {
 
     public final void setBucket(String bucket) {
     }
+
+    public final String getId() {
+        return null;
+    }
+
+    public final float getWeight() {
+        return 0;
+    }
+
+    public final void setWeight(float weight) {
+    }
 }
