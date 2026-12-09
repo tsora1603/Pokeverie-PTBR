@@ -16,4 +16,8 @@ public class Move {
     public final int getMaxPp() {
         return 0;
     }
+
+    public final MoveTemplate getTemplate() {
+        return null;
+    }
 }

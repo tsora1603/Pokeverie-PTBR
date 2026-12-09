@@ -47,4 +47,12 @@ public class Pokemon {
     public final MutableComponent getDisplayName(boolean showGender) {
         return null;
     }
+
+    public final FormData getForm() {
+        return null;
+    }
+
+    public final com.cobblemon.mod.common.api.moves.BenchedMoves getBenchedMoves() {
+        return null;
+    }
 }

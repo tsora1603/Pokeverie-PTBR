@@ -14,6 +14,7 @@ import net.neoforged.fml.loading.FMLPaths;
 import net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 @Mod("pokeverie_ajustes")
@@ -29,6 +30,7 @@ public final class PokeverieAjustes {
                 }));
         }
         NeoForge.EVENT_BUS.addListener(PlayerTickEvent.Post.class, VillageTrainers::onPlayerTick);
+        NeoForge.EVENT_BUS.addListener(PlayerEvent.PlayerLoggedInEvent.class, LimpezaGolpes::onLogin);
         modBus.addListener(EventPriority.LOWEST, AddPackFindersEvent.class, PokeverieAjustes::addPacks);
     }
 

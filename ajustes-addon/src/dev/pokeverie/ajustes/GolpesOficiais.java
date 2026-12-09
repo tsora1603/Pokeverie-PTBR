@@ -12,6 +12,8 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -25,11 +27,14 @@ import org.slf4j.LoggerFactory;
  * golpes_por_nivel.json (tools/golpes_oficiais.py) traz só os do jogo mais recente de cada espécie.
  * Roda depois das species_additions, a cada recarga de dados; TMs, tutores, golpes de ovo e de
  * evolução ficam como estão. Os Pokémon já capturados usam a tabela nova na troca de golpes, porque o
- * Cobblemon calcula os golpes por nível a partir do learnset da espécie.
+ * Cobblemon calcula os golpes por nível a partir do learnset da espécie; os golpes que eles já sabiam
+ * por causa da tabela antiga são tirados por LimpezaGolpes.
  */
 public final class GolpesOficiais {
     private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
     private static Map<String, String> table;
+    /** Golpes por nível que o Cobblemon dava antes da troca (golpe → menor nível), por learnset; usado por LimpezaGolpes. */
+    private static volatile Map<Learnset, Map<String, Integer>> previous = Map.of();
 
     private GolpesOficiais() {
     }
@@ -41,19 +46,21 @@ public final class GolpesOficiais {
             }
             int changed = 0;
             List<String> unknown = new ArrayList<>();
+            Map<Learnset, Map<String, Integer>> old = new IdentityHashMap<>();
             for (Species species : PokemonSpecies.getSpecies()) {
                 String base = id(species.getName());
                 Learnset learnset = species.getMoves();
-                if (replace(learnset, table.get(base), unknown)) {
+                if (replace(learnset, table.get(base), unknown, old)) {
                     changed++;
                 }
                 for (FormData form : species.getForms()) {
                     Learnset own = form.getMoves();
-                    if (own != null && own != learnset && replace(own, table.get(base + id(form.getName())), unknown)) {
+                    if (own != null && own != learnset && replace(own, table.get(base + id(form.getName())), unknown, old)) {
                         changed++;
                     }
                 }
             }
+            previous = old;
             LOGGER.info("Golpes por nível dos jogos oficiais em {} espécies e formas", changed);
             if (!unknown.isEmpty()) {
                 LOGGER.info("Golpes oficiais que o Cobblemon não tem (ignorados): {}", unknown);
@@ -63,7 +70,15 @@ public final class GolpesOficiais {
         }
     }
 
-    private static boolean replace(Learnset learnset, String entry, List<String> unknown) {
+    static boolean applied() {
+        return !previous.isEmpty();
+    }
+
+    static Map<String, Integer> previousLevelUpMoves(Learnset learnset) {
+        return previous.get(learnset);
+    }
+
+    private static boolean replace(Learnset learnset, String entry, List<String> unknown, Map<Learnset, Map<String, Integer>> old) {
         if (learnset == null || entry == null) {
             return false;
         }
@@ -81,6 +96,9 @@ public final class GolpesOficiais {
             levels.computeIfAbsent(Integer.parseInt(item.substring(0, colon)), level -> new ArrayList<>()).add(move);
         }
         Map<Integer, List<MoveTemplate>> current = learnset.getLevelUpMoves();
+        Map<String, Integer> names = new HashMap<>();
+        current.forEach((level, moves) -> moves.forEach(move -> names.merge(move.getName(), level, Math::min)));
+        old.put(learnset, names);
         current.clear();
         current.putAll(levels);
         return true;

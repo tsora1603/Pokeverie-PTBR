@@ -9,4 +9,16 @@ public class Learnset {
     public final Map<Integer, List<MoveTemplate>> getLevelUpMoves() {
         return null;
     }
+
+    public final java.util.Set<MoveTemplate> getLevelUpMovesUpTo(int level) {
+        return null;
+    }
+
+    public final java.util.Set<MoveTemplate> getEvolutionMoves() {
+        return null;
+    }
+
+    public final List<MoveTemplate> getEggMoves() {
+        return null;
+    }
 }

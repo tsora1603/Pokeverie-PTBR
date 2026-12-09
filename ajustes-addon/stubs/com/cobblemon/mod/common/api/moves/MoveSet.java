@@ -7,4 +7,11 @@ public class MoveSet {
     public final List<Move> getMoves() {
         return null;
     }
+
+    public final void clear() {
+    }
+
+    public final boolean add(Move move) {
+        return false;
+    }
 }
