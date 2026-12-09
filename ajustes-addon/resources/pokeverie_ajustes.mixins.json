@@ -4,7 +4,7 @@
   "package": "dev.pokeverie.ajustes.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "VillageTrainerSpawnMixin", "LevelSyncPrepareMixin", "LevelSyncBattleEndMixin", "RaidTierBalanceMixin", "MolangNumberValueMixin", "VanillaSpawnRateMixin", "RctDialogShareMixin", "SpeciesLearnsetMixin"
+    "VillageTrainerSpawnMixin", "LevelSyncPrepareMixin", "LevelSyncBattleEndMixin", "RaidTierBalanceMixin", "MolangNumberValueMixin", "VanillaSpawnRateMixin", "RctDialogShareMixin", "SpeciesLearnsetMixin", "EvolvedSpawnRarityMixin"
   ],
   "client": [
     "PartyPresetClickMixin",

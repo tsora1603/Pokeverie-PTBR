@@ -8,4 +8,8 @@ public final class PokemonSpecies {
     public static Collection<Species> getSpecies() {
         return null;
     }
+
+    public static Species getByName(String name) {
+        return null;
+    }
 }

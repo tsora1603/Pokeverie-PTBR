@@ -1,6 +1,8 @@
 package com.cobblemon.mod.common.pokemon;
 
 import com.cobblemon.mod.common.api.pokemon.moves.Learnset;
+import com.cobblemon.mod.common.api.pokemon.evolution.PreEvolution;
+import java.util.HashSet;
 import java.util.List;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
@@ -24,6 +26,14 @@ public class Species {
     }
 
     public final Learnset getMoves() {
+        return null;
+    }
+
+    public final HashSet<String> getLabels() {
+        return null;
+    }
+
+    public final PreEvolution getPreEvolution() {
         return null;
     }
 }
