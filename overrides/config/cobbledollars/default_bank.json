@@ -1,43 +1,43 @@
 [
   {
     "item": "minecraft:emerald",
-    "price": "500"
+    "price": "150"
   },
     {
       "item": "minecraft:emerald_block",
-      "price": "4500"
+      "price": "1350"
     },
     {
       "item": "minecraft:diamond",
-      "price": "4000"
+      "price": "1000"
     },
     {
       "item": "minecraft:diamond_block",
-      "price": "36000"
+      "price": "9000"
     },
     {
       "item": "minecraft:iron_ingot",
-      "price": "200"
+      "price": "40"
     },
     {
       "item": "minecraft:iron_block",
-      "price": "1800"
+      "price": "360"
     },
     {
       "item": "minecraft:gold_ingot",
-      "price": "300"
+      "price": "60"
     },
     {
       "item": "minecraft:gold_block",
-      "price": "2700"
+      "price": "540"
     },
     {
       "item": "minecraft:copper_ingot",
-      "price": "50"
+      "price": "10"
     },
     {
       "item": "minecraft:copper_block",
-      "price": "450"
+      "price": "90"
     },
     {
       "item": "cobblemon:relic_coin",
@@ -53,31 +53,31 @@
     },
     {
       "item": "minecraft:netherite_scrap",
-      "price": "8192"
+      "price": "2500"
     },
     {
       "item": "minecraft:netherite_ingot",
-      "price": "33968"
+      "price": "10240"
     },
     {
       "item": "minecraft:netherite_block",
-      "price": "305712"
+      "price": "92160"
     },
     {
       "item": "minecraft:redstone",
-      "price": "16"
+      "price": "3"
     },
     {
       "item": "minecraft:redstone_block",
-      "price": "144"
+      "price": "27"
     },
     {
       "item": "minecraft:heart_of_the_sea",
-      "price": "8192"
+      "price": "3000"
     },
     {
       "item": "minecraft:nether_star",
-      "price": "8192"
+      "price": "3000"
     },{
       "item": "cobblemon:aguav_berry",
       "price": "26"
@@ -88,11 +88,11 @@
     },
     {
       "item": "cobblemon:apricorn_boat",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:apricorn_chest_boat",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:aspear_berry",
@@ -108,31 +108,31 @@
     },
     {
       "item": "cobblemon:berry_juice",
-      "price": "128"
+      "price": "50"
     },
     {
       "item": "cobblemon:berry_sweet",
-      "price": "128"
+      "price": "40"
     },
     {
       "item": "cobblemon:black_apricorn",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:black_apricorn_seed",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:blue_apricorn",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:blue_apricorn_seed",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:blue_mint_leaf",
-      "price": "172"
+      "price": "40"
     },
     {
       "item": "cobblemon:bluk_berry",
@@ -140,7 +140,7 @@
     },
     {
       "item": "cobblemon:candied_berry",
-      "price": "128"
+      "price": "75"
     },
     {
       "item": "cobblemon:charti_berry",
@@ -180,7 +180,7 @@
     },
     {
       "item": "cobblemon:cyan_mint_leaf",
-      "price": "172"
+      "price": "40"
     },
     {
       "item": "cobblemon:durin_berry",
@@ -204,15 +204,15 @@
     },
     {
       "item": "cobblemon:green_apricorn",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:green_apricorn_seed",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:green_mint_leaf",
-      "price": "172"
+      "price": "40"
     },
     {
       "item": "cobblemon:grepa_berry",
@@ -332,15 +332,15 @@
     },
     {
       "item": "cobblemon:pink_apricorn",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:pink_apricorn_seed",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:pink_mint_leaf",
-      "price": "172"
+      "price": "40"
     },
     {
       "item": "cobblemon:pomeg_berry",
@@ -364,15 +364,15 @@
     },
     {
       "item": "cobblemon:red_apricorn",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:red_apricorn_seed",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:red_mint_leaf",
-      "price": "172"
+      "price": "40"
     },
     {
       "item": "cobblemon:rindo_berry",
@@ -408,7 +408,7 @@
     },
     {
       "item": "cobblemon:strawberry_sweet",
-      "price": "128"
+      "price": "40"
     },
     {
       "item": "cobblemon:tamato_berry",
@@ -436,15 +436,15 @@
     },
     {
       "item": "cobblemon:white_apricorn",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:white_apricorn_seed",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:white_mint_leaf",
-      "price": "172"
+      "price": "40"
     },
     {
       "item": "cobblemon:wiki_berry",
@@ -456,75 +456,75 @@
     },
     {
       "item": "cobblemon:yellow_apricorn",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:yellow_apricorn_seed",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "cobblemon:tumblestone",
-      "price": "64"
+      "price": "12"
     },
     {
       "item": "cobblemon:black_tumblestone",
-      "price": "64"
+      "price": "12"
     },
     {
       "item": "cobblemon:sky_tumblestone",
-      "price": "64"
+      "price": "12"
     },
     {
       "item": "cobblemon:sky_tumblestone_block",
-      "price": "256"
+      "price": "48"
     },
     {
       "item": "cobblemon:tumblestone_block",
-      "price": "256"
+      "price": "48"
     },
     {
       "item": "cobblemon:black_tumblestone_block",
-      "price": "256"
+      "price": "48"
     },
     {
       "item": "minecraft:amethyst_shard",
-      "price": "32"
+      "price": "6"
     },
     {
       "item": "minecraft:amethyst_block",
-      "price": "128"
+      "price": "24"
     },
     {
       "item": "minecraft:coal",
-      "price": "32"
+      "price": "6"
     },
     {
       "item": "minecraft:coal_block",
-      "price": "256"
+      "price": "54"
     },
     {
       "item": "minecraft:lapis_lazuli",
-      "price": "32"
+      "price": "6"
     },
     {
       "item": "minecraft:lapis_block",
-      "price": "256"
+      "price": "54"
     },
     {
       "item": "legendarymonuments:galar_particle",
-      "price": "64"
+      "price": "20"
     },
     {
       "item": "legendarymonuments:galar_particle_block",
-      "price": "576"
+      "price": "180"
     },
     {
       "item": "minecraft:quartz",
-      "price": "32"
+      "price": "6"
     },
     {
       "item": "minecraft:quartz_block",
-      "price": "128"
+      "price": "24"
     },
     {
       "item": "cobblesafari:redchain_fragment",
@@ -584,27 +584,27 @@
     },
     {
       "item": "create:zinc_block",
-      "price": "32"
+      "price": "360"
     },
     {
       "item": "create:zinc_ingot",
-      "price": "288"
+      "price": "40"
     },
     {
       "item": "create:brass_block",
-      "price": "32"
+      "price": "540"
     },
     {
       "item": "create:brass_ingot",
-      "price": "288"
+      "price": "60"
     },
     {
       "item": "create:experience_nugget",
-      "price": "64"
+      "price": "10"
     },
     {
       "item": "create:experience_block",
-      "price": "576"
+      "price": "90"
     },
     {
       "item": "cobblemonminigames:arcade_coin",
