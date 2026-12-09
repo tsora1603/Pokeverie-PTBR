@@ -16,6 +16,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
 @Mod("pokeverie_ajustes")
 public final class PokeverieAjustes {
@@ -32,6 +33,8 @@ public final class PokeverieAjustes {
         NeoForge.EVENT_BUS.addListener(PlayerTickEvent.Post.class, VillageTrainers::onPlayerTick);
         NeoForge.EVENT_BUS.addListener(PlayerEvent.PlayerLoggedInEvent.class, LimpezaGolpes::onLogin);
         modBus.addListener(EventPriority.LOWEST, AddPackFindersEvent.class, PokeverieAjustes::addPacks);
+        // Pesos da captura do pack para o Catch Rate Display (CapturaHud)
+        modBus.addListener(RegisterPayloadHandlersEvent.class, CapturaFatores::register);
     }
 
     private static void addPacks(AddPackFindersEvent event) {

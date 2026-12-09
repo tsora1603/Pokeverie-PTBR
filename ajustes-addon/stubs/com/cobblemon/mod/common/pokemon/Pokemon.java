@@ -18,6 +18,10 @@ public class Pokemon {
         return null;
     }
 
+    public final boolean isWild() {
+        return false;
+    }
+
     public final int getLevel() {
         return 0;
     }

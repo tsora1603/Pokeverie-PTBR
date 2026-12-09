@@ -40,6 +40,8 @@ COMPILE_LIBRARIES = (
     'com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar',
     'com/google/code/gson/gson/2.10.1/gson-2.10.1.jar',
     'org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar',
+    'io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar',
+    'io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar',
 )
 
 

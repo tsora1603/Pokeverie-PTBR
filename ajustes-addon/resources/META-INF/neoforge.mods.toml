@@ -11,6 +11,10 @@ description = 'Interface fixes and gameplay tweaks for the Pokéverie PT-BR modp
 [[mixins]]
 config = "pokeverie_ajustes.mixins.json"
 
+# Catch Rate Display (opcional): pesos de captura do pack no painel
+[[mixins]]
+config = "pokeverie_ajustes.catchrate.mixins.json"
+
 [[dependencies.pokeverie_ajustes]]
 modId = "pokeverie"
 type = "required"
