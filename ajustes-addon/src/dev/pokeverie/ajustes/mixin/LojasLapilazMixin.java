@@ -11,8 +11,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /**
  * Lojas de Lapilaz (Pokéverie Core): todos os itens custam o dobro (Economia.LOJAS_LAPILAZ). Vale para
- * os vendedores da cidade, o mercado clandestino (e a tabela de chances dele), a creche, a pousada e o
- * Centro Pokémon. A loja de Kitakami, que reaproveita as de remédios e de Poké Bolas, fica como era.
+ * os vendedores da cidade, o mercado clandestino (e a tabela de chances dele), a creche e a pousada; o
+ * Bilhete de Troca Surpresa do Centro Pokémon custa Economia.BILHETE_TROCA. A loja de Kitakami, que reaproveita as de remédios e de Poké Bolas, fica como era.
  * Fora o mercado clandestino, as lojas são montadas de novo sempre que o vendedor carrega, então os
  * preços novos valem também nos mundos que já existiam.
  */
@@ -26,10 +26,16 @@ abstract class LojasLapilazMixin {
 
     @ModifyArg(method = {"medicineShop", "pokeBallShop", "foodShop", "pokemonFoodShop", "smartphoneShop",
         "experienceShop", "safariShop", "hoopaShop", "berryShop", "blacksmithShop", "arcadeShop",
-        "trainerHomeWaystoneShop", "wonderTradeTicketShop"}, index = 1, require = 0,
+        "trainerHomeWaystoneShop"}, index = 1, require = 0,
         at = @At(value = "INVOKE", target = OFERTA_ID))
     private static int pokeverieAjustes$dobro(int preco) {
         return Economia.KITAKAMI.get() ? preco : preco * Economia.LOJAS_LAPILAZ;
+    }
+
+    /** Bilhete de Troca Surpresa do Centro Pokémon: preço fixo (era 2.000). */
+    @ModifyArg(method = "wonderTradeTicketShop", index = 1, require = 0, at = @At(value = "INVOKE", target = OFERTA_ID))
+    private static int pokeverieAjustes$bilheteTroca(int preco) {
+        return Economia.BILHETE_TROCA;
     }
 
     @ModifyArg(method = "createDaycareSizeShop", index = 1, require = 0, at = @At(value = "INVOKE", target = OFERTA_ITEM))

@@ -20,6 +20,8 @@ public final class Economia {
 
     /** Fator sobre os preços das lojas de Lapilaz (LojasLapilazMixin). */
     public static final int LOJAS_LAPILAZ = 2;
+    /** Preço do Bilhete de Troca Surpresa do Centro Pokémon de Lapilaz (LojasLapilazMixin). */
+    public static final int BILHETE_TROCA = 5000;
     /** Verdadeiro enquanto a loja de Kitakami, que fica fora de Lapilaz, está sendo montada. */
     public static final ThreadLocal<Boolean> KITAKAMI = ThreadLocal.withInitial(() -> false);
 
