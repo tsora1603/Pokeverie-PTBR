@@ -5,15 +5,183 @@
 ![Pokéverie 1.0.3](https://img.shields.io/badge/Pok%C3%A9verie-1.0.3%20(Core%201.1.5)-D94F4F)
 ![Idioma](https://img.shields.io/badge/idioma-PT--BR-009C3B)
 
-O modpack **Pokéverie** traduzido para o português do Brasil, com sprites 2D, interface mais limpa, ajustes de jogabilidade e otimizações de memória.
+O modpack **Pokéverie** em português do Brasil, com mudanças de jogabilidade, interface e desempenho. A base é o **Pokéverie 1.0.3 (Core 1.1.5)**, e todas as comparações abaixo são com ele.
 
-**[Instalação](#-instalação)** · **[O que muda](#-o-que-muda-em-relação-ao-pokéverie-original)** · **[Mods](#-mods)** · **[Limitações](#-limitações-conhecidas)** · **[Contribuir](#-contribuir)**
+**[Idioma](#-idioma-o-que-está-em-português-e-o-que-fica-em-inglês)** · **[O que muda](#-o-que-muda-em-relação-ao-pokéverie-original)** · **[Instalação](#-instalação)** · **[Contribuir](#-contribuir)**
+
+---
+
+## 🇧🇷 Idioma: o que está em português e o que fica em inglês
+
+O jogo abre no idioma **Português (Brasil)**. A regra é simples: **tudo o que o jogador lê está em português**, com exceção de uma lista fechada de nomes que ficam em inglês de propósito e de alguns textos técnicos que ainda não foram traduzidos.
+
+### ✅ Em português
+
+| Onde | O que |
+|---|---|
+| **História do Pokéverie** | Diálogos, narração, missões, recompensas e os 149 guias do Diário de Missões. Os guias e as falas foram traduzidos a partir do original em chinês. |
+| **Cobblemon** | Menus, Pokédex, mensagens de batalha, tipos (Fogo, Sombrio…), habilidades, naturezas (Rígida, Ingênua…), status e a **descrição** dos golpes e das habilidades. |
+| **Itens e blocos** | Todos, exceto Poké Balls e TM/TR/HM (veja abaixo). Usam o nome oficial do Minecraft e do Cobblemon quando existe (Doce Raro, Reviver, Menta Rígida, Ardósia…). As Frutas usam os nomes da lista em [`FRUTAS.md`](translation/FRUTAS.md) (Fruta Laran, Fruta Pêsso…). |
+| **Minecraft** | A tradução oficial do jogo. |
+| **Outros mods** | Interface, itens, mensagens e livros-guia dos demais mods, inclusive as telas de configuração dos mods que o jogador costuma abrir (Cobblemon, Pokéverie, Distant Horizons, Xaero, JEI, Jade, Waystones, Sodium…). |
+| **Textos fixos no código** | Traduzidos pelo complemento `pokeverie-ptbr`: nomes dos NPCs das estruturas (Enfermeira Joy, Atendente do Poké Mart…), classe dos treinadores do RCT (o nome próprio fica), placas, livros e nomes de itens das estruturas, categorias das lojas, contatos do MineChat e rótulos do Party Extras. |
+| **Lugares do Pokéverie** | Os que só existem na história: Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa, Salão de Kitakami, Santuário de Ilex, Ilha da Liberdade… |
+
+### 🔒 Fica em inglês de propósito
+
+São nomes que o jogador conhece em inglês ou que não têm forma oficial em português.
+
+| O quê | Exemplos |
+|---|---|
+| Nomes de Pokémon | Pikachu, Charizard |
+| Nomes de golpes (a descrição é traduzida) | Earthquake, Surf |
+| Stats e suas abreviações | HP, Attack, Special Defense, Speed, Sp.A |
+| Poké Balls | Poké Ball, Great Ball, Ultra Ball, Prism Ball |
+| TM, TR e HM | TM Vazia, Estojo de TR, Egg Hidden Machine |
+| Mecânicas sem nome oficial em português | Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move |
+| Biomas, estruturas e dimensões do Minecraft e de outros mods | Snowy Plains, Ocean Monument, Sky Pillar, Ultra Megalopolis, Overworld |
+| Categorias de bioma (CobbleNav, Bússola do Explorador) | Forest, Cold, Warm Ocean |
+| Nomes próprios | Personagens (Yoyo, Prof. Crystal), equipes (Equipe **Shadow**), mods, Waystone, Rotom Phone |
+
+As regras completas estão no [glossário](translation/GLOSSARY.md).
+
+### ⚠️ Ainda em inglês (não traduzido)
+
+- **Telas de configuração de mods técnicos e de bibliotecas:** Supplementaries, Mowzie's Mobs, estruturas do YUNG's, Cobblemon Trials Edition, Entity Model/Texture Features, Accelerated Rendering, Moonlight, ModernFix, (Sodium) Chloride, IMBlocker, Configured, Catalogue, Resourceful Config, oωo e Euphoria Patches.
+- **Mensagens de comandos de administrador e de depuração**, como os comandos de teste do CobbleSafari.
+- **Alguns textos fixos no código dos mods**, que aparecem em inglês ou chinês (por exemplo, partes dos créditos do Core).
+- **Placas, livros e baús colocados no mapa da cidade**, que ficam gravados nos arquivos do mundo.
+- **Treinadores que já estavam no mundo** mantêm o nome antigo até sumirem e surgirem de novo.
+
+---
+
+## ✨ O que muda em relação ao Pokéverie original
+
+Tudo o que não está listado aqui funciona como no Pokéverie 1.0.3. As mudanças de jogabilidade ficam no complemento `pokeverie-ajustes` e nas configurações do pack, e valem em qualquer idioma. Num servidor, valem as do servidor.
+
+### 🧩 Mods e pacotes
+
+| Entram | Para quê |
+|---|---|
+| Distant Horizons | Terreno distante simplificado (desativado na versão Lite) |
+| Cobblemon Catch Rate Display | Chance de captura na tela |
+| Dynamic FPS | Menos quadros com o jogo fora de foco |
+| AllTheLeaks | Corrige vazamentos de memória |
+| More Culling, ImmediatelyFast | Renderização mais leve |
+| Advancement Plaques | Conquistas em placas |
+| Cursors Extended | Cursor no estilo Cobblemon |
+
+| Saem |
+|---|
+| Cobblemon Info for REI/EMI/JEI |
+| Just Enough Characters |
+| Pokebelt |
+| Cobblemon Quick Item Swap |
+
+- **Atualizado:** CQS Animation.
+- **Pacotes de recursos que entram:** tradução (`Pokeverie-PTBR.zip`), Cobblemon Cursor, Cobblemon Classic Grass Pack, Cobblemon Grass Classic PC e Region Bias Forms (do próprio Cobblemon, ligado).
+- **Trilha sonora:** a mesma, recodificada em cerca de 128 kbps (cerca de 80 MB menor).
+
+### 💰 Economia
+
+Fabricar bolas, remédios e doces passa a sair bem mais barato que comprar.
+
+| | Original | Neste pack |
+|---|---|---|
+| Vitória contra treinador | Cresce com o quadrado da soma dos níveis (40 a 80 mil no fim do jogo) | Cerca de 10 CobbleDollars por nível da equipe derrotada (três Pokémon no Nv. 50 dão cerca de 1.500) |
+| Reides (1★ a 7★) | 1.000 / 2.000 / 5.000 / 10.000 / 20.000 / 50.000 / 100.000 | 500 / 1.000 / 2.000 / 3.500 / 6.000 / 10.000 / 20.000 |
+| Revanche de Ginásio | 500 por treinador, 2.000 pelo líder | 250 e 1.000 |
+| Venda no banco | Ex.: ferro 200, ouro 300, diamante 4.000, esmeralda 500, Fruta 128, Apricorn 64 | 133 de 153 itens valem menos. Ex.: ferro 40, ouro 60, diamante 1.000, esmeralda 150, Fruta 26, Apricorn 10 |
+| Blocos de zinco e de latão (Create), no banco | 32 (menos que um lingote) | 360 e 540 |
+| Líder de Planta comprando Frutas | 500 cada | 40 cada |
+| Aldeões comprando itens | Pagavam em CobbleDollars (750 por esmeralda) | Não compram mais; vender a eles continua igual |
+| Lojas de Lapilaz | Preço do Core | O dobro: vendedores da cidade, Mercado Negro, Creche e pousada. A loja de Kitakami não muda |
+| Bilhete de Troca Surpresa | 2.000 | 5.000 |
+| Loja de BP da Torre de Batalha | Preço do mod | O triplo |
+| Presente do vendedor de experiência no passeio por Lapilaz | Doce de Exp. M | Doce de Exp. PP |
+
+### ⚔️ Progressão e dificuldade
+
+| | Original | Neste pack |
+|---|---|---|
+| Compartilhar Experiência | 100% | 50% |
+| Exp All | Quem lutou ganha tudo, os outros ganham uma parte a mais | O time que não desmaiou divide a experiência em partes iguais, inclusive quem lutou |
+| Batalha automática | Experiência normal e EVs | Metade da experiência e nenhum EV |
+| Nível dos Pokémon selvagens | Sem teto | No máximo o **próximo** limite de nível do jogador (limite 16 → até Nv. 23; 23 → até 27…). No Fácil soma o mesmo bônus do limite; sem limite de nível (Bebê, limite desligado ou depois de virar Campeão), nada muda. Lendários, míticos e CobbleSafari ficam de fora |
+| Pokémon selvagens no Difícil | IA de selvagens do Wild Battle API | A mesma IA dos treinadores da história no Difícil, sem Teracristalização. Chefes de surtos, de reides e da Torre não mudam |
+| Treinadores de rota (RCT) | IVs e EVs zerados pelo Pokéverie | IVs e EVs do RCT original (cerca de 3 mil Pokémon com IVs), e no máximo 2 itens por batalha quando não havia limite |
+| Sincronização de nível contra treinadores do RCT | Os dois lados no Nv. 50 | Como nos ginásios: só os seus Pokémon acima do limite lutam no limite. Eles ganham EVs (não XP) e saem com o HP e os PP gastos |
+| Reides | Pokémon no nível real | Os seus acima do limite lutam no limite, sem mudar de nível |
+| Golpes aprendidos por nível | O Cobblemon junta no Nv. 1 os golpes de todas as gerações (o Marshtomp vinha com Earthquake e Surf) | Os do jogo oficial mais recente de cada espécie. Nos Pokémon já capturados, saem os golpes que só vinham da tabela antiga |
+| Botão de curar do celular | Espera 1 minuto | Espera 10 minutos |
+| Máquinas de cura colocadas por jogadores | Carga infinita | Carga limitada (o Cobblemon recarrega em 15 minutos). A Enfermeira Joy continua sem limite |
+| Ovos | Um ovo a cada 1 a 3 minutos | Um a cada 3 a 9 minutos, e chocar leva o triplo do tempo |
+| Pokémon no pasto (PastureLoot) | 25% de chance de item por minuto, em qualquer número de pastos | 10% por minuto, em até 2 pastos por jogador |
+| Troca Surpresa | 3 trocas grátis por dia; lendários 2% e pseudo-lendários cerca de 3,5% da fila | 1 troca grátis por dia; lendários 0,2% e pseudo-lendários (e pré-evoluções) cerca de 0,5%. O Pokémon recebido segue o teto de nível dos selvagens |
+| Ultra Buracos | Aparecem sozinhos no Overworld e levam à Ultra Megalopolis desde o começo | Não aparecem sozinhos. A Ultra Megalopolis abre pelos anéis de Lapilaz, depois da missão do pesquisador do Ginásio de Fogo |
+
+### 🌍 Mundo e spawns
+
+| | Original | Neste pack |
+|---|---|---|
+| Pokémon selvagens | Até cerca de 14 por área de 3×3 chunks | Metade (cerca de 7) |
+| Pokémon evoluídos | Comuns na natureza | Raros: passam ao grupo raro de spawn. As evoluções de bebês (Pikachu, Marill, Lucario…) continuam comuns; o Lucario fica com 5% do peso |
+| Treinadores do RCT | Até 6 por jogador, a cada 30 s a 3 min | Até 4 ao redor de cada jogador e até 12 dentro de vilas, com tentativas a cada 5 a 40 s |
+| Cristais de reide | 1 a cada 256 chunks | 1 a cada 128 chunks. As estrelas acompanham quem está online ([detalhes](docs/reides.md)) |
+| Estruturas | — | Mais ruínas e torres de Gimmighoul do Cobblemon, habitats, Shipwreck Coves, sítios arqueológicos, observatórios e Wishing Weald do Mega Showdown, ruínas de trilha e oceânicas e templos do deserto (só em áreas ainda não exploradas) |
+| Pokémon ainda não vistos em batalha | Nome visível | "???" no mundo, sem nome no minimapa e silhueta preta no Pokénav |
+| Mobs do Minecraft | Tentam surgir a cada tick | A cada 4 ticks. O Pokéverie já bloqueia quase todos; Pokémon e treinadores não mudam |
+
+### 🖼️ Interface
+
+- **Sprites 2D** (ícones do E19) no time da lateral, no PC, na lista do resumo, na Pokédex, nas trocas, na escolha do inicial, no Pokénav e na batalha. O Pokémon em destaque continua em 3D no resumo, na prévia do PC, na Pokédex, nas trocas e na escolha do inicial.
+  - O selecionado no time, o aberto no resumo e o que está sob o mouse no PC, na Pokédex e no Pokénav **pulam**, como nos jogos de GBA.
+  - O pacote **Pokémon em 3D nos menus** (**Opções → Pacotes de recursos**) volta ao 3D em tudo.
+- **Chance de captura** (Catch Rate Display): segurando uma Poké Ball e mirando num Pokémon, mostra a chance e o que pesa nela. O pack soma as insígnias, o Poder de Captura do CobbleSafari, a penalidade de nível e a captura garantida. **G** compara as bolas, **K** esconde.
+- **Batalha:**
+  - Saem a coluna de Poké Balls, os painéis de Mega/Gigamax/Tera e a linha de velocidade.
+  - O HP aparece sem `.0`, e descrições longas de golpe encolhem para caber.
+  - O registro fica no canto inferior direito.
+- **HUD:**
+  - Minimapa do Xaero ligado, quadrado e maior, no canto superior direito.
+  - Quadro de missões no modo Foco, logo abaixo do minimapa.
+  - Mensagens recentes do MineChat abaixo do quadro.
+  - Hotbar do Ares HUD encostada embaixo.
+- **Fonte do Minecraft** (Mojangles) também nas telas do Modern UI e nos títulos do Cobblemon.
+- **Visual Cobblemon:** grama clássica no mundo e no fundo do PC, cursor do Cobblemon (escala 1,5) e conquistas em placas.
+- **Teclas:** **F** troca o item com a mão secundária (no original, fazia o F-Sweep guardar tudo).
+- **Correções:**
+  - Loja do CobbleDollars.
+  - Cartões de golpe do Cobblemon no resumo e na troca de golpes, no lugar dos do Party Extras.
+  - Cliques nas equipes salvas.
+  - Número da Pokédex.
+  - Setinha e grade do PC.
+  - Ícones da lista de guias.
+  - Growlithe e Arcanine de Hisui com a textura certa.
+  - Loot Balls fora do minimapa e do mapa-múndi.
+  - Waypoints do Xaero compartilhados no chat aparecem no MineChat.
+  - Cobblemon Cafe baixado com as outras DLCs na primeira inicialização.
+
+### ⚡ Gráficos e desempenho
+
+- **Gráficos (versão DH):** Distant Horizons em 128 chunks, sem a tela de atualização ao abrir. O shader vem ligado: Complementary Reimagined com Euphoria Patches, perfil **Low**. Se pesar, baixe a **Carga da CPU** do DH ou troque o shader em **Configurações de vídeo**.
+- **Menos memória:**
+  - Modelos 3D e animações dos Pokémon montados só quando aparecem, e números das animações compartilhados.
+  - Modelos de blocos e itens sob demanda (ModernFix), sem o More Culling montar todos na abertura.
+  - Falas repetidas dos treinadores compartilhadas.
+  - Sem o Pokémon de exemplo de cada regra de spawn, e as funções de script de cada Pokémon só são montadas quando algum script as usa.
+  - Sem as anotações de compilador que o NeoForge guardava.
+  - Moldes de estruturas sem uso há 3 minutos saem da memória.
+- **Menos processamento:**
+  - Spawn de mobs do Minecraft a cada 4 ticks.
+  - Partículas de ambiente mais leves.
+  - Profiler em segundo plano do spark desligado.
+  - Dynamic FPS: 1 quadro por segundo fora de foco e nenhum minimizado.
+- **Memória e argumentos de Java prontos** ao importar no Prism (veja [Instalação](#-instalação)).
 
 ---
 
 ## 📥 Instalação
-
-<a name="pc-com-8-gb-de-ram"></a>
 
 Cada [release](https://github.com/tsora1603/Pokeverie-PTBR/releases/latest) tem duas versões. Escolha pela memória RAM do seu PC:
 
@@ -41,6 +209,8 @@ Cada [release](https://github.com/tsora1603/Pokeverie-PTBR/releases/latest) tem 
 | Luz dinâmica | ligada | desligada |
 | Desfoque das telas (Modern UI) | ligado | desligado |
 | Regiões do mapa-múndi na memória | 300 | 120 |
+| Ritmo de redesenho do mapa-múndi | 1.500 chunks/s | 500 chunks/s |
+| Aviso de pouca memória do Pokéverie | aparece | escondido |
 
 O Distant Horizons continua na lista de mods do Lite, desativado.
 
@@ -84,123 +254,14 @@ Os ZIPs entram por **Create Custom Profile → Import**, mas o app não lê a me
 <details>
 <summary><b>Servidor dedicado</b></summary>
 
-Instale também no servidor os dois complementos (`pokeverie-ptbr` e `pokeverie-ajustes`). Eles cuidam dos nomes dos treinadores e das lojas e dos treinadores das vilas.
+Instale também no servidor os dois complementos (`pokeverie-ptbr` e `pokeverie-ajustes`). O `pokeverie-ptbr` traduz os nomes dos NPCs e dos treinadores; o `pokeverie-ajustes` aplica as mudanças de jogabilidade, economia e spawns.
 
 </details>
 
 ---
-
-## ✨ O que muda em relação ao Pokéverie original
-
-### 🇧🇷 Tradução
-
-- **O jogo inteiro:** diálogos, narração, missões, os 149 guias do Diário de Missões, Pokédex, menus, configurações dos mods, itens e blocos.
-- **Textos fixos no código dos mods:** nomes e falas dos treinadores, placas e livros das estruturas, lojas, Party Extras e contatos do MineChat.
-
-<details>
-<summary><b>O que fica em inglês e o que fica em português</b></summary>
-
-| Em Inglês | Em Português |
-|---|---|
-| Nomes de Pokémon e de golpes | Tipos, naturezas e habilidades (Fogo, Rígida…) |
-| Stats (HP, Attack, Speed…) | Itens e blocos (Doce Raro, Fruta Laran…) |
-| Poké Balls (Great Ball, Ultra Ball…) | Megaevolução, Tipo Tera e formas regionais (Aloliano…) |
-| TM, TR e HM | Lugares do Pokéverie (Cidade de Lapilaz, Salão das Provações…) |
-| Dynamax, Gigantamax, Terastal, Shiny, IVs, EVs, Raid, Z-Move | Menus, missões, diálogos e guias |
-| Biomas, estruturas e dimensões do Minecraft e de outros mods | |
-
-Regras completas no [glossário](translation/GLOSSARY.md).
-
-</details>
-
-### 🖼️ Sprites e interface
-
-- **Sprites 2D** dos Pokémon no time, na batalha, no PC, na lista do resumo e na Pokédex, com **pulo como nos jogos de GBA**.
-  - O resumo e a prévia do PC continuam com o modelo 3D.
-  - O pacote **Pokémon em 3D nos menus** (**Opções → Pacotes de recursos**) volta ao 3D em tudo.
-- **Batalha enxuta:** sem a coluna de Poké Balls, os painéis de Mega/Gigamax/Tera e a linha de velocidade, e o HP aparece sem `.0`.
-- **Quadro de missões** no modo Foco, abaixo do minimapa, com as mensagens recentes do MineChat.
-- **Fonte do Minecraft** (Mojangles) também nas telas do Modern UI.
-- **Visual Cobblemon:** grama clássica, placas de conquista e cursor no estilo Cobblemon.
-
-<details>
-<summary><b>Correções menores</b></summary>
-
-- Layout da loja do CobbleDollars.
-- Cartões de golpes do Cobblemon no Party Extras.
-- Cliques nas equipes salvas.
-- Número da Pokédex e setinha do PC.
-- Ícones da lista de guias.
-- Loot Balls fora do minimapa.
-
-</details>
-
-### ⚔️ Jogabilidade
-
-| | Como fica |
-|---|---|
-| Pokémon selvagens | Metade da quantidade do original[^pokemon] |
-| Pokémon não vistos | Nome oculto (`???`) no mundo, no minimapa e no Pokénav, que também mostra uma silhueta |
-| Reides | O dobro de cristais, com as estrelas escolhidas pelo grupo online ([detalhes](docs/reides.md)) |
-| Treinadores | Até 12 nas vilas e até 4 ao redor de cada jogador fora delas |
-| Sincronização de nível | Contra treinadores do RCT, só os seus Pokémon acima do limite lutam no limite, como nos ginásios[^sync] |
-| Estruturas | Mais ruínas, torres de Gimmighoul, habitats, Shipwreck Coves, sítios arqueológicos, observatórios e templos |
-| Cobblemon Cafe | Baixado com as outras DLCs na primeira inicialização |
-
-### 🌄 Gráficos
-
-- **Distant Horizons** (versão DH): terreno simplificado até 128 chunks.
-  - Opções no botão do DH em **Configurações de vídeo**. Se pesar, baixe a **Carga da CPU** e a distância.
-- **Shader ligado** (versão DH): Complementary Reimagined com Euphoria Patches, perfil **Low**.
-  - Para trocar ou desligar: **Configurações de vídeo → Pacotes de shaders**.
-
-### ⚡ Desempenho
-
-- **Menos memória:**
-  - Modelos 3D e animações dos Pokémon montados só quando aparecem.
-  - Modelos de blocos e itens sob demanda.
-  - Falas repetidas dos treinadores compartilhadas na memória.
-- **Menos processamento:**
-  - Spawn de mobs vanilla a cada 4 ticks[^mobs].
-  - Partículas de ambiente mais leves.
-  - Profiler em segundo plano do spark desligado.
-- **Memória e Java prontos** ao importar no Prism, nas duas versões.
-
----
-
-## 🧩 Mods
-
-| Entram | Para quê |
-|---|---|
-| Distant Horizons | Terreno distante (só na versão DH) |
-| AllTheLeaks | Corrige vazamentos de memória |
-| More Culling, ImmediatelyFast | Renderização mais leve |
-| Advancement Plaques | Conquistas em placas |
-| Cursors Extended | Cursor no estilo Cobblemon |
-
-| Saem |
-|---|
-| Cobblemon Info for REI/EMI/JEI |
-| Just Enough Characters |
-| Pokébelt |
-| Cobblemon Quick Item Swap |
-
-Pacotes de recursos adicionados: **Cobblemon Cursor**, **Cobblemon Classic Grass** e **Cobblemon Grass Classic PC**.
-
----
-
-## 🚧 Limitações conhecidas
-
-- Alguns textos fixos no código dos mods ainda aparecem em inglês ou chinês (por exemplo, partes dos créditos do Core).
-- Placas, livros e baús colocados no mapa da cidade ficam nos arquivos do mundo e não são traduzidos.
-- Treinadores que já estavam no mundo mantêm o nome antigo até sumirem e surgirem de novo.
 
 ## 🤝 Contribuir
 
 A organização do repositório, os comandos da tradução e como publicar uma versão estão em [CONTRIBUTING.md](CONTRIBUTING.md).
 
 [Créditos e licenças](translation/resources/CREDITOS-TRADUCAO.txt)
-
-[^pokemon]: O Cobblemon para de gerar Pokémon numa área de 3×3 chunks quando ela chega a cerca de 7 (eram 14 no original).
-[^sync]: Esses Pokémon ganham EVs, mas não XP, e terminam a batalha com o HP e os PP que gastaram. O adversário fica como é.
-[^mobs]: O Pokéverie já bloqueia os mobs do Minecraft, então as tentativas a cada tick eram quase todas desperdiçadas. Pokémon e treinadores não mudam.
