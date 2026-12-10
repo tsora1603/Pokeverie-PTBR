@@ -64,6 +64,8 @@ public final class PokemonSprites {
     private static volatile ResourceManager resourceManager;
     private static final Map<ResourceLocation, float[]> windows = new ConcurrentHashMap<>();
     private static float[] window = DEFAULT_WINDOW;
+    /** Resultado de prepare, reaproveitado a cada desenho. */
+    private static final float[] FIT = new float[4];
     private static boolean summarySlot;
     private static int portraits;
     private static float bobPxPerUnit;
@@ -216,7 +218,8 @@ public final class PokemonSprites {
      * Escolhe a janela do ícone para o próximo desenho. Na lista do time do resumo e
      * nos retratos, onde o espaço é menor que o sprite, devolve o encolhimento
      * (1 = tamanho normal) e a altura do centro do desenho; na Pokédex e no PC, só o
-     * pulo do Pokémon sob o mouse; nos outros, null.
+     * pulo do Pokémon sob o mouse; nos outros, null. O array devolvido é sempre o
+     * mesmo (só a thread de desenho chama), válido até o próximo prepare.
      */
     public static float[] prepare(ResourceLocation sprite) {
         float[] chosen = windows.computeIfAbsent(sprite, PokemonSprites::measure);
@@ -224,22 +227,30 @@ public final class PokemonSprites {
         float width = chosen[3] * 2F;
         float height = chosen[4] * 2F;
         if (summarySlot) {
-            return new float[] {fit(SLOT_MAX_WIDTH / width, SLOT_MAX_HEIGHT / height), SLOT_CENTER_Y, bob(), 0F};
+            return fitted(fit(SLOT_MAX_WIDTH / width, SLOT_MAX_HEIGHT / height), SLOT_CENTER_Y, bob(), 0F);
         }
         if (portraits > 0) {
-            return new float[] {fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F, bob(), shiftX};
+            return fitted(fit(PORTRAIT_MAX / width, PORTRAIT_MAX / height), 1F, bob(), shiftX);
         }
         if (hovered) {
-            return new float[] {1F, 1F, bob(SLOT_PX_PER_UNIT), 0F};
+            return fitted(1F, 1F, bob(SLOT_PX_PER_UNIT), 0F);
         }
         if (starterSlot) {
-            return new float[] {1F, STARTER_CENTER_Y, 0F, 0F};
+            return fitted(1F, STARTER_CENTER_Y, 0F, 0F);
         }
         if (navDetail) {
             // Ampliado, o pulo é de 1 pixel do sprite em vez de 2
-            return new float[] {1F, 1F, bob(2F * SLOT_PX_PER_UNIT), 0F};
+            return fitted(1F, 1F, bob(2F * SLOT_PX_PER_UNIT), 0F);
         }
         return null;
+    }
+
+    private static float[] fitted(float scale, float centerY, float bob, float shift) {
+        FIT[0] = scale;
+        FIT[1] = centerY;
+        FIT[2] = bob;
+        FIT[3] = shift;
+        return FIT;
     }
 
     /** Deslocamento vertical do pulo, em unidades do sprite (0 se não está selecionado). */

@@ -47,6 +47,13 @@ abstract class MoveTooltipDescriptionMixin {
     /** A descrição deste quadro já foi desenhada aqui: o laço original não desenha nada. */
     @Unique
     private static boolean pokeverieAjustes$drawn;
+    /** Última descrição rearrumada e o resultado, para não refazer a cada quadro com o tooltip aberto. */
+    @Unique
+    private static List<String> pokeverieAjustes$lastWrapped = List.of();
+    @Unique
+    private static List<String> pokeverieAjustes$lastLayout = List.of();
+    @Unique
+    private static float pokeverieAjustes$lastScale;
 
     @Inject(method = "renderVanillaStyleMoveTooltip(Lnet/minecraft/client/gui/GuiGraphics;Ljava/util/List;IIILcom/cobblemon/mod/common/api/types/ElementalType;Lcom/cobblemon/mod/common/api/moves/categories/DamageCategory;I[I)V",
         require = 0, at = @At(value = "INVOKE", shift = At.Shift.AFTER,
@@ -60,16 +67,23 @@ abstract class MoveTooltipDescriptionMixin {
             return;
         }
         @SuppressWarnings("resource") Font font = Minecraft.getInstance().font;
-        String text = String.join(" ", wrapped);
-        float scale = pokeverieAjustes$SCALE;
-        List<String> layout = wrapped;
-        while (scale > pokeverieAjustes$MIN_SCALE) {
-            scale -= 0.02f;
-            layout = pokeverieAjustes$wrap(text, font, pokeverieAjustes$WIDTH / scale);
-            if (pokeverieAjustes$fits(layout.size(), scale)) {
-                break;
+        if (!wrapped.equals(pokeverieAjustes$lastWrapped)) {
+            String text = String.join(" ", wrapped);
+            float scale = pokeverieAjustes$SCALE;
+            List<String> layout = wrapped;
+            while (scale > pokeverieAjustes$MIN_SCALE) {
+                scale -= 0.02f;
+                layout = pokeverieAjustes$wrap(text, font, pokeverieAjustes$WIDTH / scale);
+                if (pokeverieAjustes$fits(layout.size(), scale)) {
+                    break;
+                }
             }
+            pokeverieAjustes$lastWrapped = List.copyOf(wrapped);
+            pokeverieAjustes$lastLayout = layout;
+            pokeverieAjustes$lastScale = scale;
         }
+        List<String> layout = pokeverieAjustes$lastLayout;
+        float scale = pokeverieAjustes$lastScale;
         float line = pokeverieAjustes$LINE * scale / pokeverieAjustes$SCALE;
         float y = pokeverieAjustes$TOP;
         for (String text1 : layout) {

@@ -3,6 +3,7 @@ package dev.pokeverie.ajustes.mixin;
 import com.cobblemon.mod.common.api.battles.model.PokemonBattle;
 import com.cobblemon.mod.common.battles.pokemon.BattlePokemon;
 import com.cobblemon.mod.common.pokemon.Pokemon;
+import dev.pokeverie.ajustes.IaSelvagem;
 import dev.pokeverie.ajustes.LevelSyncCopies;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -12,7 +13,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
  * Fim da batalha com sincronização de nível: o progresso de evoluções por derrota e os EVs vão para
- * o Pokémon de verdade, não para a cópia da batalha, e o HP e os PP gastos passam para ele.
+ * o Pokémon de verdade, não para a cópia da batalha, e o HP e os PP gastos passam para ele. Também
+ * esquece a IA do Difícil dos selvagens da batalha (IaSelvagem).
  */
 @Mixin(targets = "com.cobblemon.mod.common.api.battles.model.PokemonBattle", remap = false)
 abstract class LevelSyncBattleEndMixin {
@@ -21,6 +23,12 @@ abstract class LevelSyncBattleEndMixin {
         target = "Lcom/cobblemon/mod/common/battles/pokemon/BattlePokemon;getEffectedPokemon()Lcom/cobblemon/mod/common/pokemon/Pokemon;"))
     private Pokemon pokeverieAjustes$receiver(BattlePokemon pokemon) {
         return LevelSyncCopies.receiver(pokemon);
+    }
+
+    // A IA do Difícil escolhida para os selvagens desta batalha deixa de ser guardada (IaSelvagem)
+    @Inject(method = "end", require = 0, at = @At("HEAD"))
+    private void pokeverieAjustes$forgetWildAi(CallbackInfo callback) {
+        IaSelvagem.fimDaBatalha((PokemonBattle) (Object) this);
     }
 
     @Inject(method = "end", require = 0, at = @At("TAIL"))

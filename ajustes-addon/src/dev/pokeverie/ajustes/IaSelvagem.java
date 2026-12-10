@@ -19,7 +19,9 @@ import org.slf4j.LoggerFactory;
  * IA usar; este registra um com prioridade 150, abaixo das regras do config (300) e dos chefes da Battle
  * Tower (200) e de surtos (175), e acima da IA selvagem padrão do mod (-100). Vale quando algum jogador
  * da batalha está no Difícil; reides do Raid Dens ficam como estão. A escolha é feita uma vez por
- * Pokémon selvagem e guardada, para a RunBunAI manter o estado entre os turnos.
+ * Pokémon selvagem e guardada, para a RunBunAI manter o estado entre os turnos, e sai no fim da batalha
+ * (LevelSyncBattleEndMixin): a RunBunAI guarda a batalha, que guarda o ator, então o mapa fraco sozinho
+ * nunca soltaria a entrada.
  */
 public final class IaSelvagem {
     private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
@@ -57,6 +59,18 @@ public final class IaSelvagem {
             LOGGER.info("Wild Battle API ausente: selvagens no Difícil ficam com a IA padrão");
         } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
             LOGGER.warn("IA do Difícil para Pokémon selvagens desativada", error);
+        }
+    }
+
+    /** Fim da batalha: as IAs escolhidas para os atores dela saem do mapa. */
+    public static void fimDaBatalha(PokemonBattle battle) {
+        synchronized (ESCOLHAS) {
+            if (ESCOLHAS.isEmpty()) {
+                return;
+            }
+            for (Object actor : battle.getActors()) {
+                ESCOLHAS.remove(actor);
+            }
         }
     }
 

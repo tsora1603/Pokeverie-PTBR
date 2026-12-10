@@ -2,6 +2,7 @@ package dev.pokeverie.ajustes;
 
 import com.cobblemon.mod.common.entity.pokemon.PokemonEntity;
 import com.cobblemon.mod.common.pokemon.Pokemon;
+import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.List;
 import java.util.Map;
@@ -39,6 +40,14 @@ public final class CapturaFatores {
     public static final int GARANTIA_CORRENTES = 2;
 
     private static final org.slf4j.Logger LOGGER = org.slf4j.LoggerFactory.getLogger("pokeverie_ajustes");
+
+    /** Pedidos aceitos por jogador a cada JANELA_MS: o cliente pede 2 por segundo por alvo na mira ou na batalha. */
+    private static final int PEDIDOS_POR_JANELA = 12;
+    private static final long JANELA_MS = 1000L;
+    /** Por jogador: início da janela atual e pedidos aceitos nela. Só na thread do servidor. */
+    private static final Map<UUID, long[]> JANELAS = new java.util.HashMap<>();
+    /** Métodos e campos já procurados (ou o erro da procura, para não procurar de novo a cada pedido). */
+    private static final Map<String, Object> REFLEXAO = new ConcurrentHashMap<>();
 
     private CapturaFatores() {
     }
@@ -93,7 +102,7 @@ public final class CapturaFatores {
     // ------------------------------------------------------------------ servidor
 
     private static void responder(Pedido pedido, IPayloadContext context) {
-        if (!(context.player() instanceof ServerPlayer player)) {
+        if (!(context.player() instanceof ServerPlayer player) || !aceita(player)) {
             return;
         }
         PokemonEntity alvo = alvo(player, pedido);
@@ -105,6 +114,57 @@ public final class CapturaFatores {
         } catch (Throwable e) {
             LOGGER.debug("Pesos da captura: {}", e.toString());
         }
+    }
+
+    private static boolean aceita(ServerPlayer player) {
+        long agora = System.currentTimeMillis();
+        if (JANELAS.size() > 64) {
+            JANELAS.values().removeIf(janela -> agora - janela[0] >= JANELA_MS);
+        }
+        long[] janela = JANELAS.computeIfAbsent(player.getUUID(), ignored -> new long[2]);
+        if (agora - janela[0] >= JANELA_MS) {
+            janela[0] = agora;
+            janela[1] = 0;
+        }
+        return ++janela[1] <= PEDIDOS_POR_JANELA;
+    }
+
+    private static Method metodo(String classe, String nome, Class<?>... tipos) throws ReflectiveOperationException {
+        return (Method) procurado(classe + '#' + nome, () -> {
+            Method metodo;
+            try {
+                metodo = Class.forName(classe).getMethod(nome, tipos);
+            } catch (NoSuchMethodException publico) {
+                metodo = Class.forName(classe).getDeclaredMethod(nome, tipos);
+            }
+            metodo.setAccessible(true);
+            return metodo;
+        });
+    }
+
+    private static Object estatico(String classe, String nome) throws ReflectiveOperationException {
+        Field campo = (Field) procurado(classe + '.' + nome, () -> Class.forName(classe).getField(nome));
+        return campo.get(null);
+    }
+
+    private interface Procura {
+        Object achar() throws ReflectiveOperationException;
+    }
+
+    private static Object procurado(String chave, Procura procura) throws ReflectiveOperationException {
+        Object achado = REFLEXAO.get(chave);
+        if (achado == null) {
+            try {
+                achado = procura.achar();
+            } catch (ReflectiveOperationException | RuntimeException | LinkageError erro) {
+                achado = erro instanceof ReflectiveOperationException reflexao ? reflexao : new ReflectiveOperationException(erro);
+            }
+            REFLEXAO.put(chave, achado);
+        }
+        if (achado instanceof ReflectiveOperationException erro) {
+            throw erro;
+        }
+        return achado;
     }
 
     private static PokemonEntity alvo(ServerPlayer player, Pedido pedido) {
@@ -124,16 +184,15 @@ public final class CapturaFatores {
         float insignias = 1F;
         int tentativas = 0;
         try {
-            Object attributes = Class.forName("fr.harmex.cobblebadges.common.world.entity.ai.attributes.CobbleBadgesAttributes")
-                .getField("INSTANCE").get(null);
+            String classe = "fr.harmex.cobblebadges.common.world.entity.ai.attributes.CobbleBadgesAttributes";
             @SuppressWarnings("unchecked")
-            Holder<Attribute> holder = (Holder<Attribute>) attributes.getClass().getMethod("getCATCH_RATE_HOLDER").invoke(attributes);
+            Holder<Attribute> holder = (Holder<Attribute>) metodo(classe, "getCATCH_RATE_HOLDER").invoke(estatico(classe, "INSTANCE"));
             insignias = (float) player.getAttributes().getValue(holder);
         } catch (Throwable ignored) {
         }
         try {
-            tentativas = (Integer) Class.forName("fr.harmex.cobblebadges.common.utils.extensions.PlayerExtensionKt")
-                .getMethod("getCaptureRetryAmount", Player.class).invoke(null, player);
+            tentativas = (Integer) metodo("fr.harmex.cobblebadges.common.utils.extensions.PlayerExtensionKt",
+                "getCaptureRetryAmount", Player.class).invoke(null, player);
         } catch (Throwable ignored) {
         }
 
@@ -141,17 +200,16 @@ public final class CapturaFatores {
         String safariNome = "";
         if (selvagem) {
             try {
-                Class<?> efeitos = Class.forName("maxigregrze.cobblesafari.init.ModPowerEffects");
-                Method capture = efeitos.getMethod("capture", int.class, int.class);
-                Method temTipo = Class.forName("maxigregrze.cobblesafari.power.PowerVariantRegistry")
-                    .getMethod("pokemonHasVariantType", Pokemon.class, int.class);
+                Method capture = metodo("maxigregrze.cobblesafari.init.ModPowerEffects", "capture", int.class, int.class);
+                Method temTipo = metodo("maxigregrze.cobblesafari.power.PowerVariantRegistry",
+                    "pokemonHasVariantType", Pokemon.class, int.class);
                 busca:
                 for (int nivel = 3; nivel >= 1; nivel--) {
                     for (int tipo = 0; tipo <= 18; tipo++) {
                         @SuppressWarnings("unchecked")
                         Holder<MobEffect> efeito = (Holder<MobEffect>) capture.invoke(null, tipo, nivel);
                         if (player.hasEffect(efeito) && (Boolean) temTipo.invoke(null, pokemon, tipo)) {
-                            Object data = Class.forName("maxigregrze.cobblesafari.config.SpawnBoostConfig").getField("data").get(null);
+                            Object data = estatico("maxigregrze.cobblesafari.config.SpawnBoostConfig", "data");
                             Object ajustes = data.getClass().getField("effectSettings").get(data);
                             safari = ajustes.getClass().getField("capturePowerLevel" + nivel + "Multiplier").getFloat(ajustes);
                             safariNome = efeito.value().getDescriptionId();
@@ -165,14 +223,13 @@ public final class CapturaFatores {
 
         float penalidade = 1F;
         try {
-            Class<?> calculadora = Class.forName("com.cobblemon.mod.common.pokeball.catching.calculators.CobblemonCaptureCalculator");
-            Method maior = calculadora.getDeclaredMethod("findHighestThrowerLevel", ServerPlayer.class, Pokemon.class);
-            maior.setAccessible(true);
-            Integer nivelEquipe = (Integer) maior.invoke(calculadora.getField("INSTANCE").get(null), player, pokemon);
+            String calculadora = "com.cobblemon.mod.common.pokeball.catching.calculators.CobblemonCaptureCalculator";
+            Integer nivelEquipe = (Integer) metodo(calculadora, "findHighestThrowerLevel", ServerPlayer.class, Pokemon.class)
+                .invoke(estatico(calculadora, "INSTANCE"), player, pokemon);
             if (nivelEquipe != null && nivelEquipe < pokemon.getLevel()) {
-                Object cobblemon = Class.forName("com.cobblemon.mod.common.Cobblemon").getField("INSTANCE").get(null);
-                Object config = cobblemon.getClass().getMethod("getConfig").invoke(cobblemon);
-                int maxNivel = (Integer) config.getClass().getMethod("getMaxPokemonLevel").invoke(config);
+                Object config = metodo("com.cobblemon.mod.common.Cobblemon", "getConfig")
+                    .invoke(estatico("com.cobblemon.mod.common.Cobblemon", "INSTANCE"));
+                int maxNivel = (Integer) metodo("com.cobblemon.mod.common.config.CobblemonConfig", "getMaxPokemonLevel").invoke(config);
                 int metade = Math.max(1, maxNivel / 2);
                 penalidade = Math.max(0.1F, Math.min(1F, 1F - (float) ((pokemon.getLevel() - nivelEquipe) / metade)));
             }
@@ -181,15 +238,15 @@ public final class CapturaFatores {
 
         int garantia = GARANTIA_NENHUMA;
         try {
-            if ((Boolean) Class.forName("com.p1nero.pokeverie.integration.PokeverieMayPendant")
-                .getMethod("guaranteesCapture", PokemonEntity.class).invoke(null, alvo)) {
+            if ((Boolean) metodo("com.p1nero.pokeverie.integration.PokeverieMayPendant",
+                "guaranteesCapture", PokemonEntity.class).invoke(null, alvo)) {
                 garantia = GARANTIA_PINGENTE;
             }
         } catch (Throwable ignored) {
         }
         try {
-            if (garantia == GARANTIA_NENHUMA && selvagem && (Boolean) Class.forName("maxigregrze.cobblesafari.effect.RedShackledEffects")
-                .getMethod("isShackled", LivingEntity.class).invoke(null, alvo)) {
+            if (garantia == GARANTIA_NENHUMA && selvagem && (Boolean) metodo("maxigregrze.cobblesafari.effect.RedShackledEffects",
+                "isShackled", LivingEntity.class).invoke(null, alvo)) {
                 garantia = GARANTIA_CORRENTES;
             }
         } catch (Throwable ignored) {
