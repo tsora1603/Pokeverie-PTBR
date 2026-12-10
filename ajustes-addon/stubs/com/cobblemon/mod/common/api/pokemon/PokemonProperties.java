@@ -5,4 +5,8 @@ public class PokemonProperties {
     public final String getSpecies() {
         return null;
     }
+
+    public final com.cobblemon.mod.common.pokemon.Pokemon create(net.minecraft.server.level.ServerPlayer player) {
+        return null;
+    }
 }
