@@ -12,4 +12,8 @@ public abstract class PokemonEntity extends Entity {
     public final Pokemon getPokemon() {
         return null;
     }
+
+    public final com.cobblemon.mod.common.block.entity.PokemonPastureBlockEntity.Tethering getTethering() {
+        return null;
+    }
 }

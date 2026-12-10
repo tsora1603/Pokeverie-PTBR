@@ -538,6 +538,8 @@ def cmd_build(a):
             obj = json.loads(data.decode('utf-8-sig'), object_pairs_hook=OrderedDict)
             obj['name'] = nm
             restore_trainer_stats(obj, cat['trainers'][tid].get('rct'), mods, cache)
+            # quem não tem limite de itens na batalha passa a ter 2 (os outros têm 2 ou 4)
+            obj.setdefault('battleRules', {}).setdefault('maxItemUses', 2)
             rel =re.sub(r'^.*?(data/rctmod/trainers/)', r'\1', parts[-1])
             dfiles[rel] = json.dumps(obj, ensure_ascii=False, indent=1).encode('utf-8')
         # arquivos de dados fixos (lojas etc.) em translation/datapack/
