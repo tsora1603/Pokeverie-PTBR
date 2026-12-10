@@ -9,6 +9,7 @@ import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.event.lifecycle.FMLLoadCompleteEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.fml.loading.FMLPaths;
 import net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent;
@@ -16,6 +17,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
 @Mod("pokeverie_ajustes")
@@ -33,10 +35,14 @@ public final class PokeverieAjustes {
         NeoForge.EVENT_BUS.addListener(PlayerTickEvent.Post.class, VillageTrainers::onPlayerTick);
         // Selvagens com a IA dos treinadores no Difícil (provider do Wild Battle API)
         IaSelvagem.registrar();
+        // Moldes de estruturas sem uso saem da memória (StructureTemplateCacheMixin)
+        NeoForge.EVENT_BUS.addListener(ServerTickEvent.Post.class, EstruturasCache::onServerTick);
         NeoForge.EVENT_BUS.addListener(PlayerEvent.PlayerLoggedInEvent.class, LimpezaGolpes::onLogin);
         modBus.addListener(EventPriority.LOWEST, AddPackFindersEvent.class, PokeverieAjustes::addPacks);
         // Pesos da captura do pack para o Catch Rate Display (CapturaHud)
         modBus.addListener(RegisterPayloadHandlersEvent.class, CapturaFatores::register);
+        // Anotações que só servem ao compilador saem da lista que o NeoForge guarda dos mods
+        modBus.addListener(FMLLoadCompleteEvent.class, ScanDataLimpeza::onLoadComplete);
     }
 
     private static void addPacks(AddPackFindersEvent event) {

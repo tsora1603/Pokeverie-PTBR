@@ -10,7 +10,8 @@ Mudanças em relação ao ZIP DH:
   mapa-múndi) e o aviso que o complemento de ajustes usa (PerfilLeve.java): na
   primeira abertura ele reaplica as opções de vídeo e desativa o Distant Horizons, caso ainda esteja
   ligado (no app do CurseForge, por exemplo); enquanto o aviso existir, o mapa-múndi da Xaero é
-  redesenhado num ritmo menor (XaeroMapWriting.java).
+  redesenhado num ritmo menor (XaeroMapWriting.java);
+- o aviso do Pokéverie de que 8 GB são o recomendado vem desligado (config/pokeverie-hide-memory-notice.txt).
 
 Uso: python3 tools/perfil_leve.py <ZIP DH> <ZIP Lite>
 """
@@ -79,6 +80,8 @@ def files(read):
         options = replace_once(options, rf'^{key}:.*$', f'{key}:{value}', 'options.txt')
     yield 'options.txt', options
     yield 'config/pokeverie_ajustes/perfil-leve.txt', AVISO
+    # O Pokéverie avisa ao abrir o jogo quando há menos de 8 GB para o Java; a Lite usa 4 GB de propósito
+    yield 'config/pokeverie-hide-memory-notice.txt', 'true'
 
 
 def lite_manifest(manifest):

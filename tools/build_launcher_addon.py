@@ -21,7 +21,7 @@ from zipfile import ZipFile
 NEOFORGE = '21.1.268'
 ADDON_VERSION = '1.0.18'
 ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
-AJUSTES_VERSION = '1.0.17'
+AJUSTES_VERSION = '1.0.18'
 AJUSTES_NAME = f'pokeverie-ajustes-{AJUSTES_VERSION}.jar'
 NEOFORGE_COORDINATE = f'net/neoforged/neoforge/{NEOFORGE}/neoforge-{NEOFORGE}'
 INSTALLER_URL = f'https://maven.neoforged.net/releases/{NEOFORGE_COORDINATE}-installer.jar'
@@ -42,6 +42,7 @@ COMPILE_LIBRARIES = (
     'org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar',
     'io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar',
     'io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar',
+    'org/ow2/asm/asm/9.10.1/asm-9.10.1.jar',
 )
 
 
