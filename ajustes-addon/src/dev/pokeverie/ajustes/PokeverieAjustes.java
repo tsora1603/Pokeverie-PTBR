@@ -12,6 +12,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLLoadCompleteEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.fml.loading.FMLPaths;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
@@ -31,6 +32,7 @@ public final class PokeverieAjustes {
                     PokemonSprites.reload(resources);
                     PcOverlay.reload(resources);
                 }));
+            NeoForge.EVENT_BUS.addListener(ClientTickEvent.Post.class, PokedexCapturaCliente::onClientTick);
         }
         NeoForge.EVENT_BUS.addListener(PlayerTickEvent.Post.class, VillageTrainers::onPlayerTick);
         // Selvagens com a IA dos treinadores no Difícil (provider do Wild Battle API)
@@ -41,6 +43,10 @@ public final class PokeverieAjustes {
         modBus.addListener(EventPriority.LOWEST, AddPackFindersEvent.class, PokeverieAjustes::addPacks);
         // Pesos da captura do pack para o Catch Rate Display (CapturaHud)
         modBus.addListener(RegisterPayloadHandlersEvent.class, CapturaFatores::register);
+        // Pokédex aberta na espécie depois da primeira captura dela
+        PokedexCaptura.registrar();
+        NeoForge.EVENT_BUS.addListener(ServerTickEvent.Post.class, PokedexCaptura::onServerTick);
+        modBus.addListener(RegisterPayloadHandlersEvent.class, PokedexCaptura::register);
         // Anotações que só servem ao compilador saem da lista que o NeoForge guarda dos mods
         modBus.addListener(FMLLoadCompleteEvent.class, ScanDataLimpeza::onLoadComplete);
     }

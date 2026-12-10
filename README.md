@@ -138,6 +138,7 @@ Fabricar bolas, remédios e doces passa a sair bem mais barato que comprar.
   - O selecionado no time, o aberto no resumo e o que está sob o mouse no PC, na Pokédex e no Pokénav **pulam**, como nos jogos de GBA.
   - O pacote **Pokémon em 3D nos menus** (**Opções → Pacotes de recursos**) volta ao 3D em tudo.
 - **Chance de captura** (Catch Rate Display): segurando uma Poké Ball e mirando num Pokémon, mostra a chance e o que pesa nela. O pack soma as insígnias, o Poder de Captura do CobbleSafari, a penalidade de nível e a captura garantida. **G** compara as bolas, **K** esconde.
+- **Pokédex na primeira captura:** ao capturar uma espécie pela primeira vez, a Pokédex abre na página dela depois da captura, como nos jogos principais. Presentes, trocas, ovos e evoluções não abrem.
 - **Batalha:**
   - Saem a coluna de Poké Balls, os painéis de Mega/Gigamax/Tera e a linha de velocidade.
   - O HP aparece sem `.0`, e descrições longas de golpe encolhem para caber.
