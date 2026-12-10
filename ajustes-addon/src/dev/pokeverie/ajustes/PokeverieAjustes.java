@@ -31,6 +31,8 @@ public final class PokeverieAjustes {
                 }));
         }
         NeoForge.EVENT_BUS.addListener(PlayerTickEvent.Post.class, VillageTrainers::onPlayerTick);
+        // Selvagens com a IA dos treinadores no Difícil (provider do Wild Battle API)
+        IaSelvagem.registrar();
         NeoForge.EVENT_BUS.addListener(PlayerEvent.PlayerLoggedInEvent.class, LimpezaGolpes::onLogin);
         modBus.addListener(EventPriority.LOWEST, AddPackFindersEvent.class, PokeverieAjustes::addPacks);
         // Pesos da captura do pack para o Catch Rate Display (CapturaHud)

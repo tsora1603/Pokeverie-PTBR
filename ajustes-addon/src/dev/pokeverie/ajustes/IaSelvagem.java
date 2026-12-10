@@ -1,11 +1,12 @@
 package dev.pokeverie.ajustes;
 
 import com.cobblemon.mod.common.api.battles.model.PokemonBattle;
-import com.cobblemon.mod.common.api.battles.model.actor.BattleActor;
 import com.cobblemon.mod.common.api.battles.model.ai.BattleAI;
-import dev.pokeverie.ajustes.mixin.AIBattleActorAccessor;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
+import java.lang.reflect.Proxy;
+import java.util.Map;
+import java.util.WeakHashMap;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Player;
 import org.slf4j.Logger;
@@ -13,42 +14,71 @@ import org.slf4j.LoggerFactory;
 
 /**
  * Pokémon selvagens no Difícil: lutam com a mesma IA dos treinadores da história no Difícil (RunBunAI
- * dentro do PokeverieRunBunBattleAI do Pokéverie, sem Teracristalização), em vez da IA padrão do
- * Cobblemon. Vale quando algum jogador da batalha está no Difícil. Reides do Raid Dens têm IA própria e
- * ficam como estão. Chamado na criação da batalha (WildBattleAiMixin), antes de a IA ser usada.
+ * dentro do PokeverieRunBunBattleAI do Pokéverie, sem Teracristalização). Os selvagens já passam pelo
+ * WildDelegatingBattleAI do Wild Battle API, que pergunta a cada turno aos "providers" registrados qual
+ * IA usar; este registra um com prioridade 150, abaixo das regras do config (300) e dos chefes da Battle
+ * Tower (200) e de surtos (175), e acima da IA selvagem padrão do mod (-100). Vale quando algum jogador
+ * da batalha está no Difícil; reides do Raid Dens ficam como estão. A escolha é feita uma vez por
+ * Pokémon selvagem e guardada, para a RunBunAI manter o estado entre os turnos.
  */
 public final class IaSelvagem {
     private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
-    private static final String SELVAGEM = "com.cobblemon.mod.common.battles.actor.PokemonBattleActor";
+    private static final String API = "com.github.raguto.wildbattleapi.api.";
+    private static final Object NENHUMA = new Object();
+    private static final Map<Object, Object> ESCOLHAS = new WeakHashMap<>();
     private static Method dificil;
+    private static Method batalha;
+    private static Method ator;
     private static Constructor<?> runBun;
     private static Constructor<?> configuracao;
     private static Constructor<?> envoltorio;
-    private static boolean indisponivel;
+    private static volatile boolean indisponivel;
 
     private IaSelvagem() {
     }
 
-    public static void aplicar(PokemonBattle battle) {
+    public static void registrar() {
+        try {
+            Class<?> provider = Class.forName(API + "WildAIProvider");
+            Class<?> contexto = Class.forName(API + "WildAIContext");
+            batalha = contexto.getMethod("getBattle");
+            ator = contexto.getMethod("getActor");
+            Object instancia = Proxy.newProxyInstance(IaSelvagem.class.getClassLoader(), new Class<?>[]{provider},
+                (proxy, method, args) -> switch (method.getName()) {
+                    case "provide" -> escolher(args[0]);
+                    case "hashCode" -> System.identityHashCode(proxy);
+                    case "equals" -> proxy == args[0];
+                    case "toString" -> "pokeverie_ajustes:dificil";
+                    default -> null;
+                });
+            Class.forName(API + "WildBattleAPI").getMethod("registerProvider", String.class, int.class, provider)
+                .invoke(null, "pokeverie_ajustes:dificil", 150, instancia);
+        } catch (ClassNotFoundException ausente) {
+            LOGGER.info("Wild Battle API ausente: selvagens no Difícil ficam com a IA padrão");
+        } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
+            LOGGER.warn("IA do Difícil para Pokémon selvagens desativada", error);
+        }
+    }
+
+    private static Object escolher(Object contexto) {
         if (indisponivel) {
-            return;
+            return null;
         }
         try {
-            boolean temSelvagem = false;
-            for (BattleActor actor : battle.getActors()) {
-                temSelvagem |= actor.getClass().getName().equals(SELVAGEM);
-            }
-            if (!temSelvagem || !algumDificil(battle) || RaidLevelSync.isRaid(battle)) {
-                return;
-            }
-            for (BattleActor actor : battle.getActors()) {
-                if (actor.getClass().getName().equals(SELVAGEM)) {
-                    ((AIBattleActorAccessor) (Object) actor).pokeverieAjustes$setBattleAI(novaIa());
+            Object actor = ator.invoke(contexto);
+            synchronized (ESCOLHAS) {
+                Object escolha = ESCOLHAS.get(actor);
+                if (escolha == null) {
+                    PokemonBattle battle = (PokemonBattle) batalha.invoke(contexto);
+                    escolha = battle != null && algumDificil(battle) && !RaidLevelSync.isRaid(battle) ? novaIa() : NENHUMA;
+                    ESCOLHAS.put(actor, escolha);
                 }
+                return escolha == NENHUMA ? null : escolha;
             }
         } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
             indisponivel = true;
             LOGGER.warn("IA do Difícil para Pokémon selvagens desativada", error);
+            return null;
         }
     }
 
