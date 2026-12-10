@@ -11,4 +11,8 @@ public class PokemonBattle {
     public final boolean getStarted() {
         return false;
     }
+
+    public final java.util.List<net.minecraft.server.level.ServerPlayer> getPlayers() {
+        return null;
+    }
 }
