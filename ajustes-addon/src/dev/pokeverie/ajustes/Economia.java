@@ -9,13 +9,17 @@ import net.minecraft.world.entity.player.Player;
 /**
  * Economia voltada para o craft: o dinheiro de batalha cresce em linha com os níveis da equipe
  * derrotada (o CobbleDollars usa o quadrado da soma dos níveis, e no fim do jogo um treinador
- * pagava 40 a 80 mil), e a líder de Planta paga pouco mais que o banco pelas Frutas.
+ * pagava 40 a 80 mil), a líder de Planta paga pouco mais que o banco pelas Frutas, e as lojas de
+ * experiência e de celulares de Lapilaz cobram o triplo.
  */
 public final class Economia {
     /** CobbleDollars por nível derrotado, em média (sorteio entre 75% e 125%). */
     static final double POR_NIVEL = 10.0;
     /** Preço que a líder de Planta paga por Fruta (era 500). */
     public static final long FRUTA_LIDER = 40L;
+
+    /** Fator sobre os preços das lojas de experiência e de celulares de Lapilaz (LojasLapilazMixin). */
+    public static final int LOJAS_LAPILAZ = 3;
 
     /** Tamanho da lista de venda dos aldeões antes de o mod preenchê-la (VillagerSellMixin). */
     public static final ThreadLocal<Integer> VENDA_ANTES = new ThreadLocal<>();

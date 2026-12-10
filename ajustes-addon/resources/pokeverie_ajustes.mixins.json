@@ -4,7 +4,7 @@
   "package": "dev.pokeverie.ajustes.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "VillageTrainerSpawnMixin", "LevelSyncPrepareMixin", "LevelSyncBattleEndMixin", "RaidTierBalanceMixin", "MolangNumberValueMixin", "VanillaSpawnRateMixin", "RctDialogShareMixin", "SpeciesLearnsetMixin", "EvolvedSpawnRarityMixin", "WildLevelCapMixin", "WonderTradeReceivedMixin", "WonderTradeStartMixin", "BattlePayoutMixin", "BerryCollectorPriceMixin", "VillagerSellMixin", "PlayerBattleActorMixin", "ExpAllShareMixin", "PastureLootMixin", "StructureTemplateCacheMixin", "PokemonMoLangMixin", "QueryStructAccessor", "SpawnExampleMixin"
+    "VillageTrainerSpawnMixin", "LevelSyncPrepareMixin", "LevelSyncBattleEndMixin", "RaidTierBalanceMixin", "MolangNumberValueMixin", "VanillaSpawnRateMixin", "RctDialogShareMixin", "SpeciesLearnsetMixin", "EvolvedSpawnRarityMixin", "WildLevelCapMixin", "WonderTradeReceivedMixin", "WonderTradeStartMixin", "BattlePayoutMixin", "BerryCollectorPriceMixin", "VillagerSellMixin", "PlayerBattleActorMixin", "ExpAllShareMixin", "PastureLootMixin", "StructureTemplateCacheMixin", "PokemonMoLangMixin", "QueryStructAccessor", "SpawnExampleMixin", "LojasLapilazMixin", "PresenteDoceMixin"
   ],
   "client": [
     "PartyPresetClickMixin",
