@@ -1,6 +1,7 @@
 package dev.pokeverie.ajustes;
 
 import com.cobblemon.mod.common.api.Priority;
+import com.cobblemon.mod.common.api.battles.model.PokemonBattle;
 import com.cobblemon.mod.common.api.events.CobblemonEvents;
 import com.cobblemon.mod.common.api.events.pokemon.PokedexDataChangedEvent;
 import com.cobblemon.mod.common.api.events.pokemon.PokemonCapturedEvent;
@@ -35,8 +36,11 @@ import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 public final class PokedexCaptura {
     private static final org.slf4j.Logger LOGGER = org.slf4j.LoggerFactory.getLogger("pokeverie_ajustes");
 
-    /** Espera depois da batalha, para a tela da batalha fechar antes (1,5 s). */
-    private static final int ESPERA_TICKS = 30;
+    /**
+     * Espera depois do fim da batalha (0,5 s). A captura encerra a batalha na hora
+     * (PokemonBattle.ended), mas o Cobblemon só a tira do BattleRegistry uns 2 s depois.
+     */
+    private static final int ESPERA_TICKS = 10;
     /** Entre a espécie virar OWNED e o aviso de captura (mesmo tick, na prática). */
     private static final long JANELA_MS = 2000L;
 
@@ -110,7 +114,8 @@ public final class PokedexCaptura {
                 continue;
             }
             Object[] pendente = entrada.getValue();
-            if (BattleRegistry.getBattleByParticipatingPlayer(player) != null) {
+            PokemonBattle batalha = BattleRegistry.getBattleByParticipatingPlayer(player);
+            if (batalha != null && !batalha.getEnded()) {
                 pendente[1] = 0;
                 continue;
             }
