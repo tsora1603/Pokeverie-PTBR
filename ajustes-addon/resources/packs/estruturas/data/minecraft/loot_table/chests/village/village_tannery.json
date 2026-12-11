@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:leather"},
+        {"type": "minecraft:item", "name": "minecraft:leather_chestplate", "weight": 2},
+        {"type": "minecraft:item", "name": "minecraft:leather_helmet", "weight": 2},
+        {"type": "minecraft:item", "name": "minecraft:leather_leggings", "weight": 2},
+        {"type": "minecraft:item", "name": "minecraft:saddle"}
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+      }
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "entries": [
+        {"type": "minecraft:item", "name": "cobblemon:vivichoke_seeds", "weight": 5, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/status", "weight": 2},
+        {"type": "minecraft:item", "name": "cobblemon:potion", "weight": 2, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]}
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:chests/village/village_tannery"
+}

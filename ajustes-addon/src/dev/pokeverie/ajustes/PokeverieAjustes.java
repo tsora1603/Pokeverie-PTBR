@@ -53,7 +53,7 @@ public final class PokeverieAjustes {
 
     private static void addPacks(AddPackFindersEvent event) {
         if (event.getPackType() == PackType.SERVER_DATA) {
-            // Estruturas mais frequentes (ruínas, torres de Gimmighoul, habitats, sítios arqueológicos...), sempre ativo
+            // Frequência de estruturas e tabelas de saque das vilas, sempre ativas.
             event.addPackFinders(
                 ResourceLocation.fromNamespaceAndPath("pokeverie_ajustes", "packs/estruturas"),
                 PackType.SERVER_DATA, Component.literal("Pokéverie Ajustes - estruturas"),

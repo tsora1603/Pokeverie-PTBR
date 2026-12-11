@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:iron_nugget"},
+        {"type": "minecraft:item", "name": "minecraft:fern", "weight": 2},
+        {"type": "minecraft:item", "name": "minecraft:large_fern", "weight": 2},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:potato", "weight": 10},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:sweet_berries", "weight": 5},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:pumpkin_seeds", "weight": 5},
+        {"type": "minecraft:item", "name": "minecraft:pumpkin_pie"},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:emerald", "weight": 2},
+        {"type": "minecraft:item", "name": "minecraft:spruce_sign"},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:spruce_log", "weight": 5}
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 8
+      }
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/balls", "weight": 10},
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/berries", "weight": 5},
+        {"type": "minecraft:item", "name": "cobblemon:galarica_nuts", "weight": 5, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+        {"type": "minecraft:item", "name": "cobblemon:hyper_potion", "weight": 2, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]}
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:chests/village/village_taiga_house"
+}

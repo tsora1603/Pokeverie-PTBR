@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:emerald"},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:porkchop", "weight": 6},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:wheat", "weight": 6},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:beef", "weight": 6},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:mutton", "weight": 6},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:coal", "weight": 3}
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 5
+      }
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/balls", "weight": 20},
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/berries", "weight": 10},
+        {"type": "minecraft:item", "name": "cobblemon:sweet_apple", "weight": 2, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+        {"type": "minecraft:item", "name": "cobblemon:tart_apple", "weight": 2, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]}
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "entries": [
+        {"type": "minecraft:item", "name": "cobblemon:galarica_nuts"}
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:chests/village/village_butcher"
+}

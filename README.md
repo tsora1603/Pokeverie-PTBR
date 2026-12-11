@@ -129,6 +129,7 @@ Fabricar bolas, remédios e doces passa a sair bem mais barato que comprar.
 | Treinadores do RCT | Até 6 por jogador, a cada 30 s a 3 min | Até 4 ao redor de cada jogador e até 12 dentro de vilas, com tentativas a cada 5 a 40 s |
 | Chance de Shiny | 1 em 8.192 | 1 em 4.096, como nos jogos a partir de X/Y (vale também nas reides) |
 | Cristais de reide | 1 a cada 256 chunks | 1 a cada 128 chunks. As estrelas acompanham quem está online ([detalhes](docs/reides.md)) |
+| Baús das vilas | Loot do Minecraft com acréscimos dos mods | Recompensas e chances das vilas do Cobbleverse 1.8.1, com TMs compatíveis com o Cobblemon do Pokéverie ([detalhes](docs/saque-das-vilas.md)) |
 | Estruturas | — | Mais ruínas e torres de Gimmighoul do Cobblemon, habitats, Shipwreck Coves, sítios arqueológicos, observatórios e Wishing Weald do Mega Showdown, ruínas de trilha e oceânicas e templos do deserto (só em áreas ainda não exploradas) |
 | Pokémon ainda não vistos em batalha | Nome visível | "???" no mundo, sem nome no minimapa e silhueta preta no Pokénav |
 | Mobs do Minecraft | Tentam surgir a cada tick | A cada 4 ticks. O Pokéverie já bloqueia quase todos; Pokémon e treinadores não mudam |

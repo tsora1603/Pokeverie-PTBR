@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:iron_ingot", "weight": 5},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:gold_ingot"},
+        {"type": "minecraft:item", "name": "minecraft:iron_pickaxe", "weight": 5},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:coal"},
+        {"type": "minecraft:item", "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}], "name": "minecraft:stick", "weight": 15}
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 5
+      }
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/balls", "weight": 10},
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/status", "weight": 2},
+        {"type": "minecraft:item", "name": "cobblemon:potion", "weight": 2, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]}
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {"type": "minecraft:loot_table", "value": "pokeverie_ajustes:village/apricorn"}
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:chests/village/village_toolsmith"
+}
