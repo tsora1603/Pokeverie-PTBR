@@ -9,6 +9,10 @@ public abstract class BattleActor {
         return null;
     }
 
+    public final java.util.UUID getUuid() {
+        return null;
+    }
+
     public final com.cobblemon.mod.common.api.battles.model.PokemonBattle getBattle() {
         return null;
     }

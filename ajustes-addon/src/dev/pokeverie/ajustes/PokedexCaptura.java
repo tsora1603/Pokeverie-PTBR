@@ -2,6 +2,7 @@ package dev.pokeverie.ajustes;
 
 import com.cobblemon.mod.common.api.Priority;
 import com.cobblemon.mod.common.api.battles.model.PokemonBattle;
+import com.cobblemon.mod.common.api.battles.model.actor.BattleActor;
 import com.cobblemon.mod.common.api.events.CobblemonEvents;
 import com.cobblemon.mod.common.api.events.pokemon.PokedexDataChangedEvent;
 import com.cobblemon.mod.common.api.events.pokemon.PokemonCapturedEvent;
@@ -37,8 +38,9 @@ public final class PokedexCaptura {
     private static final org.slf4j.Logger LOGGER = org.slf4j.LoggerFactory.getLogger("pokeverie_ajustes");
 
     /**
-     * Espera depois do fim da batalha (0,5 s). A captura encerra a batalha na hora
-     * (PokemonBattle.ended), mas o Cobblemon só a tira do BattleRegistry uns 2 s depois.
+     * Espera depois da captura, ou do fim da batalha se ela continua (0,5 s). Quando o
+     * capturado era o último selvagem, a batalha acaba, mas o Cobblemon só a tira do
+     * BattleRegistry uns 2 s depois; nesse caso não espera por isso.
      */
     private static final int ESPERA_TICKS = 10;
     /** Entre a espécie virar OWNED e o aviso de captura (mesmo tick, na prática). */
@@ -49,7 +51,7 @@ public final class PokedexCaptura {
 
     /** Espécie que acabou de virar OWNED, por jogador (ainda sem saber se foi captura). */
     private static final Map<UUID, Nova> NOVAS = new HashMap<>();
-    /** Pokédex a abrir, por jogador: espécie e ticks já esperados fora de batalha. */
+    /** Pokédex a abrir, por jogador: espécie, ticks já esperados e se a batalha acaba com a captura. */
     private static final Map<UUID, Object[]> ABRIR = new HashMap<>();
 
     private PokedexCaptura() {
@@ -97,7 +99,13 @@ public final class PokedexCaptura {
         Nova nova = NOVAS.remove(player.getUUID());
         if (nova != null && System.currentTimeMillis() - nova.quando() <= JANELA_MS
                 && nova.especie().equals(event.getPokemon().getSpecies().getResourceIdentifier())) {
-            ABRIR.put(player.getUUID(), new Object[] {nova.especie(), 0});
+            boolean ultimo;
+            try {
+                ultimo = ultimoSelvagem(player);
+            } catch (RuntimeException e) {
+                ultimo = false;
+            }
+            ABRIR.put(player.getUUID(), new Object[] {nova.especie(), 0, ultimo});
         }
     }
 
@@ -114,8 +122,7 @@ public final class PokedexCaptura {
                 continue;
             }
             Object[] pendente = entrada.getValue();
-            PokemonBattle batalha = BattleRegistry.getBattleByParticipatingPlayer(player);
-            if (batalha != null && !batalha.getEnded()) {
+            if (!(Boolean) pendente[2] && BattleRegistry.getBattleByParticipatingPlayer(player) != null) {
                 pendente[1] = 0;
                 continue;
             }
@@ -126,6 +133,25 @@ public final class PokedexCaptura {
                 PacketDistributor.sendToPlayer(player, new Abrir((ResourceLocation) pendente[0], tipo(player).ordinal()));
             }
         }
+    }
+
+    /** Batalha contra selvagens em que o capturado era o único Pokémon do outro lado. */
+    private static boolean ultimoSelvagem(ServerPlayer player) {
+        PokemonBattle batalha = BattleRegistry.getBattleByParticipatingPlayer(player);
+        if (batalha == null || !batalha.isPvW()) {
+            return false;
+        }
+        java.util.Set<UUID> jogadores = new java.util.HashSet<>();
+        for (ServerPlayer p : batalha.getPlayers()) {
+            jogadores.add(p.getUUID());
+        }
+        int selvagens = 0;
+        for (BattleActor ator : batalha.getActors()) {
+            if (!jogadores.contains(ator.getUuid())) {
+                selvagens += ator.getPokemonList().size();
+            }
+        }
+        return selvagens <= 1;
     }
 
     /** A cor da Pokédex que o jogador carrega (a primeira do inventário); vermelha se não tiver. */

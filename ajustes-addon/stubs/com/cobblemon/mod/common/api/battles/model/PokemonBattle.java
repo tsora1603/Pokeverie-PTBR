@@ -12,7 +12,7 @@ public class PokemonBattle {
         return false;
     }
 
-    public final boolean getEnded() {
+    public final boolean isPvW() {
         return false;
     }
 
