@@ -2,29 +2,19 @@ package dev.pokeverie.ajustes;
 
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies;
 import com.cobblemon.mod.common.pokemon.Species;
-import java.lang.reflect.Method;
 import java.util.Locale;
 import java.util.concurrent.ThreadLocalRandom;
 import kotlin.ranges.IntRange;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.player.Player;
 
 /**
- * Pokémon selvagens vêm no máximo no próximo limite de nível do jogador que os fez aparecer: com o limite
- * 16 (sem insígnias), até o nível 23; com 23, até 27; e assim por diante (tabela de
- * PokeverieLevelCapService, docs/reides.md). Na dificuldade Fácil soma-se o mesmo bônus do limite. Sem
- * limite (dificuldade Bebê, limite desligado ou campeão), nada muda. Lendários, míticos e os spawns das
- * dimensões do CobbleSafari ficam de fora. Quando o nível sorteado passa do
- * máximo, sorteia de novo dentro da faixa do spawn cortada no máximo, para não juntar todos no mesmo nível.
+ * Os Pokémon selvagens respeitam o limite de nível atual do jogador que os fez aparecer, incluindo a
+ * dificuldade. Lendários, míticos e spawns das dimensões do CobbleSafari ficam de fora. Níveis acima
+ * do limite são sorteados novamente na faixa ajustada ao limite.
  */
 public final class NivelSelvagem {
-    private static final String CAP_SERVICE = "com.p1nero.pokeverie.integration.rct.PokeverieLevelCapService";
-    private static final int[] CAPS = {16, 23, 27, 36, 42, 49, 57, 63, 75, 80, 100};
-    private static Method progressionCap;
-    private static boolean missing;
-
     private NivelSelvagem() {
     }
 
@@ -43,12 +33,12 @@ public final class NivelSelvagem {
         if (level == null || !(cause instanceof ServerPlayer player)) {
             return level;
         }
-        return range == null ? limit(level, level, level, player) : limit(level, range.getFirst(), range.getLast(), player);
+        int max = RaidTiers.levelCap(player);
+        return range == null ? limit(level, level, level, max) : limit(level, range.getFirst(), range.getLast(), max);
     }
 
-    /** Nível dentro do máximo do jogador; acima dele, sorteia de novo na faixa first..last cortada no máximo. */
-    static int limit(int level, int first, int last, ServerPlayer player) {
-        int max = maxWildLevel(player);
+    /** Se o nível passa do máximo, sorteia novamente na faixa ajustada ao limite. */
+    static int limit(int level, int first, int last, int max) {
         if (level <= max) {
             return level;
         }
@@ -58,36 +48,5 @@ public final class NivelSelvagem {
         }
         low = Math.max(1, Math.min(low, max));
         return ThreadLocalRandom.current().nextInt(low, max + 1);
-    }
-
-    static int maxWildLevel(Player player) {
-        int cap = RaidTiers.levelCap(player);
-        int progression = progressionCap(player);
-        if (cap >= 100 || progression <= 0) {
-            return 100;
-        }
-        int next = 100;
-        for (int value : CAPS) {
-            if (value > progression) {
-                next = value;
-                break;
-            }
-        }
-        return Math.min(100, next + Math.max(0, cap - progression));
-    }
-
-    private static int progressionCap(Player player) {
-        if (missing) {
-            return -1;
-        }
-        try {
-            if (progressionCap == null) {
-                progressionCap = Class.forName(CAP_SERVICE).getMethod("getProgressionLevelCap", Player.class);
-            }
-            return (int) progressionCap.invoke(null, player);
-        } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
-            missing = true;
-            return -1;
-        }
     }
 }

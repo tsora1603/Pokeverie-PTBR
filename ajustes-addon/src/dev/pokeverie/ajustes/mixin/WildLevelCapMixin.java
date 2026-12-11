@@ -6,7 +6,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 
-/** Nível dos selvagens até o próximo limite de nível do jogador (NivelSelvagem). */
+/** Nível dos selvagens até o limite atual do jogador (NivelSelvagem). */
 @Mixin(targets = "com.cobblemon.mod.common.api.spawning.detail.PokemonSpawnAction", remap = false)
 abstract class WildLevelCapMixin {
     @ModifyArg(method = "createEntity()Lcom/cobblemon/mod/common/entity/pokemon/PokemonEntity;", require = 0, at = @At(value = "INVOKE",

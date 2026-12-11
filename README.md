@@ -107,7 +107,7 @@ Fabricar bolas, remédios e doces passa a sair bem mais barato que comprar.
 | Compartilhar Experiência | 100% | 50% |
 | Exp All | Quem lutou ganha tudo, os outros ganham uma parte a mais | O time que não desmaiou divide a experiência em partes iguais, inclusive quem lutou |
 | Batalha automática | Experiência normal e EVs | Metade da experiência e nenhum EV |
-| Nível dos Pokémon selvagens | Sem teto | No máximo o **próximo** limite de nível do jogador (limite 16 → até Nv. 23; 23 → até 27…). No Fácil soma o mesmo bônus do limite; sem limite de nível (Bebê, limite desligado ou depois de virar Campeão), nada muda. Lendários, míticos e CobbleSafari ficam de fora |
+| Nível dos Pokémon selvagens | Sem teto | No máximo o **limite de nível atual** do jogador, incluindo o ajuste de dificuldade. Lendários, míticos e CobbleSafari ficam de fora |
 | Pokémon selvagens no Difícil | IA de selvagens do Wild Battle API | A mesma IA dos treinadores da história no Difícil, sem Teracristalização. Chefes de surtos, de reides e da Torre não mudam |
 | Treinadores de rota (RCT) | IVs e EVs zerados pelo Pokéverie | IVs e EVs do RCT original (cerca de 3 mil Pokémon com IVs), e no máximo 2 itens por batalha quando não havia limite |
 | Sincronização de nível contra treinadores do RCT | Os dois lados no Nv. 50 | Como nos ginásios: só os seus Pokémon acima do limite lutam no limite. Eles ganham EVs (não XP) e saem com o HP e os PP gastos |
@@ -117,7 +117,7 @@ Fabricar bolas, remédios e doces passa a sair bem mais barato que comprar.
 | Máquinas de cura colocadas por jogadores | Carga infinita | Carga limitada (o Cobblemon recarrega em 15 minutos). A Enfermeira Joy continua sem limite |
 | Ovos | Um ovo a cada 1 a 3 minutos | Um a cada 3 a 9 minutos, e chocar leva o triplo do tempo |
 | Pokémon no pasto (PastureLoot) | 25% de chance de item por minuto, em qualquer número de pastos | 10% por minuto, em até 2 pastos por jogador |
-| Troca Surpresa | 3 trocas grátis por dia; lendários 2% e pseudo-lendários cerca de 3,5% da fila | 1 troca grátis por dia; lendários 0,2% e pseudo-lendários (e pré-evoluções) cerca de 0,5%. O Pokémon recebido segue o teto de nível dos selvagens |
+| Troca Surpresa | 3 trocas grátis por dia; lendários 2% e pseudo-lendários cerca de 3,5% da fila | 1 troca grátis por dia; lendários 0,2% e pseudo-lendários (e pré-evoluções) cerca de 0,5%. O teto de nível da troca considera a próxima etapa da progressão do jogador |
 | Ultra Buracos | Aparecem sozinhos no Overworld e levam à Ultra Megalopolis desde o começo | Não aparecem sozinhos. A Ultra Megalopolis abre pelos anéis de Lapilaz, depois da missão do pesquisador do Ginásio de Fogo |
 
 ### 🌍 Mundo e spawns
