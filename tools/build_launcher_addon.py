@@ -21,7 +21,7 @@ from zipfile import ZipFile
 NEOFORGE = '21.1.268'
 ADDON_VERSION = '1.0.19'
 ADDON_NAME = f'pokeverie-ptbr-{ADDON_VERSION}.jar'
-AJUSTES_VERSION = '1.0.21'
+AJUSTES_VERSION = '1.0.20'
 AJUSTES_NAME = f'pokeverie-ajustes-{AJUSTES_VERSION}.jar'
 NEOFORGE_COORDINATE = f'net/neoforged/neoforge/{NEOFORGE}/neoforge-{NEOFORGE}'
 INSTALLER_URL = f'https://maven.neoforged.net/releases/{NEOFORGE_COORDINATE}-installer.jar'
