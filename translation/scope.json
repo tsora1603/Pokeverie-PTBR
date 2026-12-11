@@ -503,7 +503,10 @@
   },
   "lang_namespace": {
     "_arceus_custom": "cobblemon",
-    "_pokedex_forms": "cobblemon"
+    "_pokedex_forms": "cobblemon",
+    "charta": "pokeverie_ptbr",
+    "mowziesmobs": "pokeverie_ptbr"
   },
+  "_doc_lang_namespace": "lang_namespace: namespace em que sai o pt_br.json de cada arquivo de tradução. Charta e Mowzie's Mobs trazem um pt_br.json com JSON inválido, e o Minecraft descarta todos os pt_br.json do namespace quando um falha; por isso os textos deles saem no namespace pokeverie_ptbr.",
   "_doc_allow": "allow (por namespace): padrões que voltam ao escopo mesmo batendo em global_exclude/exclude (telas de configuração e comandos que o jogador vê)."
 }
