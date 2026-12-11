@@ -91,8 +91,40 @@ def iter_zip(zf, prefix):
                 pass
         elif (re.search(r'/lang/(en_us|zh_cn|pt_br)\.json$', low)
               or re.search(r'data/[^/]+/(npcs|dialogues)/.+\.json$', low)
-              or re.search(r'data/rctmod/trainers/.+\.json$', low)):
+              or re.search(r'data/rctmod/trainers/.+\.json$', low)
+              or ADVANCEMENT.search(low)):
             yield prefix + '!' + n, zf.read(n)
+
+
+# conquistas: o título e a descrição às vezes vêm como texto fixo, que nenhum idioma traduz
+ADVANCEMENT = re.compile(r'(?:^|/)data/[^/]+/advancements?/.+\.json$')
+
+
+def literal_text(component):
+    """O texto de um componente sem chave de tradução (None se ele usa translate)."""
+    if isinstance(component, str):
+        return component or None
+    if isinstance(component, list):
+        parts = [literal_text(part) for part in component]
+        return None if None in parts else ''.join(parts) or None
+    if isinstance(component, dict) and 'translate' not in component:
+        parts = [component.get('text', '')] + [literal_text(part) or '' for part in component.get('extra', [])]
+        return ''.join(parts) or None
+    return None
+
+
+def advancement_texts(obj):
+    display = obj.get('display') if isinstance(obj, dict) else None
+    if not isinstance(display, dict):
+        return {}
+    texts = {field: literal_text(display.get(field)) for field in ('title', 'description')}
+    return {field: text for field, text in texts.items() if text and re.search(r'[A-Za-z]', text)}
+
+
+def advancement_key(rel, field):
+    """data/<ns>/advancement/<caminho>.json -> pokeverie_ptbr.advancement.<ns>.<caminho>.<campo>"""
+    m = re.match(r'data/([^/]+)/advancements?/(.+)\.json$', rel)
+    return f"pokeverie_ptbr.advancement.{m.group(1)}.{m.group(2).replace('/', '.')}.{field}"
 
 
 def layer_of(path):
@@ -122,7 +154,7 @@ def cmd_catalog(a):
                     pass
     entries.sort(key=lambda e: layer_of(e[0]))
     lang = {'en_us': defaultdict(OrderedDict), 'zh_cn': defaultdict(OrderedDict), 'pt_br': defaultdict(OrderedDict)}
-    npcs, trainers, dialogues = {}, {}, {}
+    npcs, trainers, dialogues, advancements = {}, {}, {}, {}
     for path, data in entries:
         if '/zh_translation/' in path:
             continue
@@ -138,14 +170,20 @@ def cmd_catalog(a):
             npcs[inner] = {'src': path, 'names': obj.get('names', []) if isinstance(obj, dict) else []}
         elif '/dialogues/' in inner:
             dialogues[inner] = path
+        elif ADVANCEMENT.search(inner):
+            # a camada de cima vale: se ela traduz o texto, a conquista sai da lista
+            rel = re.sub(r'^.*?(?=data/[^/]+/advancements?/)', '', inner)
+            texts = advancement_texts(obj)
+            advancements[rel] = dict(src=path, **texts) if texts else None
         elif 'rctmod/trainers/' in inner:
             tid = inner.split('/')[-1][:-5]
             trainers.setdefault(tid, {})[('pokeverie' if 'pokeverie' in path else 'rct')] = {
                 'src': path, 'name': obj.get('name') if isinstance(obj, dict) else None}
-    cat = {'en_us': lang['en_us'], 'zh_cn': lang['zh_cn'], 'pt_br': lang['pt_br'], 'npcs': npcs, 'trainers': trainers}
+    cat = {'en_us': lang['en_us'], 'zh_cn': lang['zh_cn'], 'pt_br': lang['pt_br'], 'npcs': npcs, 'trainers': trainers,
+           'advancements': {rel: info for rel, info in sorted(advancements.items()) if info}}
     jdump(cat, os.path.join(CACHE, 'catalog.json'))
     print('namespaces en:', len(lang['en_us']), 'zh:', len(lang['zh_cn']), 'pt:', len(lang['pt_br']),
-          '| npcs:', len(npcs), '| treinadores:', len(trainers))
+          '| npcs:', len(npcs), '| treinadores:', len(trainers), '| conquistas com texto fixo:', len(cat['advancements']))
 
 
 # ---------------------------------------------------------------- sources
@@ -213,7 +251,14 @@ def cmd_sources(a):
         if pv and pv.get('name') and CJK.search(pv['name']):
             tr[tid] = OrderedDict(en=(rc or {}).get('name') or '', zh=pv['name'])
     jdump(tr, os.path.join(TR, 'source', '_rct_trainers.json'))
-    print('_npc_names:', len(names), '| _rct_trainers:', len(tr))
+    # conquistas com título ou descrição em texto fixo: o pacote de dados as troca por chaves de tradução
+    adv = OrderedDict()
+    for rel, info in sorted(cat.get('advancements', {}).items()):
+        for field in ('title', 'description'):
+            if info.get(field):
+                adv[advancement_key(rel, field)] = OrderedDict(en=info[field])
+    jdump(adv, os.path.join(TR, 'source', '_advancements.json'))
+    print('_npc_names:', len(names), '| _rct_trainers:', len(tr), '| _advancements:', len(adv))
 
 
 # ---------------------------------------------------------------- batches
@@ -542,6 +587,23 @@ def cmd_build(a):
             obj.setdefault('battleRules', {}).setdefault('maxItemUses', 2)
             rel =re.sub(r'^.*?(data/rctmod/trainers/)', r'\1', parts[-1])
             dfiles[rel] = json.dumps(obj, ensure_ascii=False, indent=1).encode('utf-8')
+        # conquistas com texto fixo em inglês: a mesma conquista, com chave de tradução no lugar do texto
+        advp = os.path.join(TR, 'pt_br', '_advancements.json')
+        adv_pt = jload(advp) if os.path.exists(advp) else {}
+        nadv = 0
+        for rel, info in cat.get('advancements', {}).items():
+            fields = [f for f in ('title', 'description') if info.get(f) and advancement_key(rel, f) in adv_pt]
+            if not fields:
+                continue
+            parts = info['src'].split('!')
+            outer = (os.path.join(ROOT, 'overrides/global_packs', parts[0][4:]) if parts[0].startswith('OVR:')
+                     else os.path.join(mods, parts[0]))
+            obj = json.loads(read_nested(outer, parts[1:], cache).decode('utf-8-sig'),
+                             object_pairs_hook=OrderedDict)
+            for field in fields:
+                obj['display'][field] = OrderedDict(translate=advancement_key(rel, field), fallback=info[field])
+            dfiles[rel] = json.dumps(obj, ensure_ascii=False, indent=1).encode('utf-8')
+            nadv += 1
         # arquivos de dados fixos (lojas etc.) em translation/datapack/
         static = os.path.join(TR, 'datapack')
         nstatic = 0
@@ -555,7 +617,8 @@ def cmd_build(a):
         if os.path.exists(old):
             os.remove(old)
         zip_dir(dfiles, out2)
-        print(f'datapack: {len(names)} treinadores + {nstatic} arquivos fixos -> {os.path.relpath(out2, ROOT)}')
+        print(f'datapack: {len(names)} treinadores + {nadv} conquistas + {nstatic} arquivos fixos'
+              f' -> {os.path.relpath(out2, ROOT)}')
 
 
 # Estes pacotes já carregam de global_packs (inclusive a correção do MissingMon que vem no modpack); no

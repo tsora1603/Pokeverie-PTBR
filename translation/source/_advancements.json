@@ -1,0 +1,626 @@
+{
+  "pokeverie_ptbr.advancement.cobblebash.gym.all_gyms.title": {
+    "en": "Road to the Elite Four"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.all_gyms.description": {
+    "en": "Defeat all 18 CobbleBash Gym Leaders to earn your first Elite Four Training Disk."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.beat_first_gym.title": {
+    "en": "First Badge"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.beat_first_gym.description": {
+    "en": "Defeat any CobbleBash Gym Leader."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.bug.title": {
+    "en": "Bug Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.bug.description": {
+    "en": "Complete the Bug Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.dark.title": {
+    "en": "Dark Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.dark.description": {
+    "en": "Complete the Dark Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.dragon.title": {
+    "en": "Dragon Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.dragon.description": {
+    "en": "Complete the Dragon Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.electric.title": {
+    "en": "Electric Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.electric.description": {
+    "en": "Complete the Electric Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.fairy.title": {
+    "en": "Fairy Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.fairy.description": {
+    "en": "Complete the Fairy Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.fighting.title": {
+    "en": "Fighting Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.fighting.description": {
+    "en": "Complete the Fighting Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.fire.title": {
+    "en": "Fire Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.fire.description": {
+    "en": "Complete the Fire Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.flying.title": {
+    "en": "Flying Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.flying.description": {
+    "en": "Complete the Flying Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.ghost.title": {
+    "en": "Ghost Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.ghost.description": {
+    "en": "Complete the Ghost Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.grass.title": {
+    "en": "Grass Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.grass.description": {
+    "en": "Complete the Grass Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.ground.title": {
+    "en": "Ground Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.ground.description": {
+    "en": "Complete the Ground Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.ice.title": {
+    "en": "Ice Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.ice.description": {
+    "en": "Complete the Ice Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.normal.title": {
+    "en": "Normal Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.normal.description": {
+    "en": "Complete the Normal Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.poison.title": {
+    "en": "Poison Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.poison.description": {
+    "en": "Complete the Poison Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.psychic.title": {
+    "en": "Psychic Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.psychic.description": {
+    "en": "Complete the Psychic Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.rock.title": {
+    "en": "Rock Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.rock.description": {
+    "en": "Complete the Rock Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.steel.title": {
+    "en": "Steel Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.steel.description": {
+    "en": "Complete the Steel Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.water.title": {
+    "en": "Water Gym Completed"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.complete_gym.water.description": {
+    "en": "Complete the Water Gym."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.enter_first_gym.title": {
+    "en": "Enter Your First Gym"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.enter_first_gym.description": {
+    "en": "Use a training disk on a Training Simulator to begin a gym challenge."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.bug.title": {
+    "en": "Bug Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.bug.description": {
+    "en": "Find a Bug Training Disk in jungle temples, abandoned mineshafts, or taiga village houses."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.collect_all.title": {
+    "en": "Full Disk Archive"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.collect_all.description": {
+    "en": "Collect all 18 CobbleBash training disks."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.dark.title": {
+    "en": "Dark Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.dark.description": {
+    "en": "Find a Dark Training Disk in woodland mansions or ancient cities."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.dragon.title": {
+    "en": "Dragon Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.dragon.description": {
+    "en": "Find a Dragon Training Disk in End cities or strongholds."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.electric.title": {
+    "en": "Electric Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.electric.description": {
+    "en": "Find an Electric Training Disk in trial chamber rewards, ancient cities, or ruined portals."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.elite_four.title": {
+    "en": "Elite Four Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.elite_four.description": {
+    "en": "Earned once after defeating all 18 Gym Leaders. Rarely found in End Cities or traded by master League Representatives."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.fairy.title": {
+    "en": "Fairy Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.fairy.description": {
+    "en": "Find a Fairy Training Disk in woodland mansions, village temples, or stronghold libraries."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.fighting.title": {
+    "en": "Fighting Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.fighting.description": {
+    "en": "Find a Fighting Training Disk in pillager outposts or trial chamber rewards."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.fire.title": {
+    "en": "Fire Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.fire.description": {
+    "en": "Find a Fire Training Disk in ruined portals, Nether fortresses, or bastion treasure."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.flying.title": {
+    "en": "Flying Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.flying.description": {
+    "en": "Find a Flying Training Disk in pillager outposts, shipwreck map chests, or trial chamber supplies."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.ghost.title": {
+    "en": "Ghost Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.ghost.description": {
+    "en": "Find a Ghost Training Disk in woodland mansions or ancient cities."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.grass.title": {
+    "en": "Grass Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.grass.description": {
+    "en": "Find a Grass Training Disk in jungle temples, plains village houses, or taiga village houses."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.ground.title": {
+    "en": "Ground Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.ground.description": {
+    "en": "Find a Ground Training Disk in desert pyramids or desert village houses."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.ice.title": {
+    "en": "Ice Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.ice.description": {
+    "en": "Find an Ice Training Disk in igloos or ancient city ice boxes."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.normal.title": {
+    "en": "Normal Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.normal.description": {
+    "en": "Find a Normal Training Disk in plains village houses or simple dungeons."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.poison.title": {
+    "en": "Poison Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.poison.description": {
+    "en": "Find a Poison Training Disk in jungle temples or abandoned mineshafts."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.psychic.title": {
+    "en": "Psychic Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.psychic.description": {
+    "en": "Find a Psychic Training Disk in stronghold libraries or ancient cities."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.rock.title": {
+    "en": "Rock Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.rock.description": {
+    "en": "Find a Rock Training Disk in abandoned mineshafts or trial chamber corridors."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.steel.title": {
+    "en": "Steel Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.steel.description": {
+    "en": "Find a Steel Training Disk in armorer or weaponsmith village chests, or trial chamber rewards."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.water.title": {
+    "en": "Water Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_disk.water.description": {
+    "en": "Find a Water Training Disk in shipwrecks, buried treasure, or underwater ruins."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_training_disk.title": {
+    "en": "Find a Training Disk"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.find_training_disk.description": {
+    "en": "Training disks are found in themed structures or sold by League Representatives."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.meet_league_representative.title": {
+    "en": "Meet a League Representative"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.meet_league_representative.description": {
+    "en": "A villager with a Training Simulator job site can become a League Representative."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.root.title": {
+    "en": "CobbleBash Gyms"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.root.description": {
+    "en": "Craft a Training Simulator to challenge CobbleBash Gyms with training disks."
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.trade_league_representative.title": {
+    "en": "League Registration"
+  },
+  "pokeverie_ptbr.advancement.cobblebash.gym.trade_league_representative.description": {
+    "en": "League Representatives sell training disks, specialty Poke Balls, and battle-prep items."
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.a_cold_empty_husk.title": {
+    "en": "A Cold Empty Husk"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.a_cold_empty_husk.description": {
+    "en": "Summon Kyurem"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.a_super_hot_cave.title": {
+    "en": "A Super Hot Cave"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.a_super_hot_cave.description": {
+    "en": "Summon Heatran with a Magma Stone"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.a_world_of_nothingness.title": {
+    "en": "A World of Nothingness"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.a_world_of_nothingness.description": {
+    "en": "Enter the Distortion World"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.all_the_bells_and_whistles.title": {
+    "en": "All the bells and whistles!"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.all_the_bells_and_whistles.description": {
+    "en": "Buy all Arc Phone system upgrades"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.anyone_got_a_lint_roller.title": {
+    "en": "Anyone got a Lint Roller?"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.anyone_got_a_lint_roller.description": {
+    "en": "Summon Mew"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.blue_eyes_white_dragon.title": {
+    "en": "Blue Eyes White Dragon"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.blue_eyes_white_dragon.description": {
+    "en": "Summon the Dragon of Truths Reshiram"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.brilliant_diamond.title": {
+    "en": "Brilliant Diamond"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.brilliant_diamond.description": {
+    "en": "Summon Dialga"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.calyrex.title": {
+    "en": "The King of Bountiful Harvests"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.calyrex.description": {
+    "en": "Earn Calyrex"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.cosmic_potential_detected.title": {
+    "en": "Cosmic Potential Detected"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.cosmic_potential_detected.description": {
+    "en": "Collect Cosmic Dust"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.dark_side_of_the_moon.title": {
+    "en": "Dark Side of the Moon"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.dark_side_of_the_moon.description": {
+    "en": "Summon Darkrai"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.dead_heroes.title": {
+    "en": "Dead Heroes"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.dead_heroes.description": {
+    "en": "Obtain a Totem of Undying"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.fantastic_beasts_and_you_found_them.title": {
+    "en": "Fantastic Beasts, And You Found Them!"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.fantastic_beasts_and_you_found_them.description": {
+    "en": "Summon a Legendary Beast"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.glastrier.title": {
+    "en": "Summon a Legendary Steed"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.glastrier.description": {
+    "en": "Summon Glastrier or Spectrier"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.gotta_fix_that.title": {
+    "en": "Gotta Fix that"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.gotta_fix_that.description": {
+    "en": "Obtain a Fragmented Red Chain"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.gotta_save_em_all.title": {
+    "en": "Gotta Save Em' All!"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.gotta_save_em_all.description": {
+    "en": "Summon Celebi"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.heart_of_gold.title": {
+    "en": "Heart of Gold"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.heart_of_gold.description": {
+    "en": "Summon Ho-Oh"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.i_see_red.title": {
+    "en": "I See Red"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.i_see_red.description": {
+    "en": "Obtain an Origin Ingot"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.justice_is_served.title": {
+    "en": "Justice is Served"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.justice_is_served.description": {
+    "en": "Summon a Sword of Justice"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.lake_security.title": {
+    "en": "Lake Security"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.lake_security.description": {
+    "en": "Complete a Lake Guardian Trial"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.light_side_of_the_moon.title": {
+    "en": "Light Side of the Moon"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.light_side_of_the_moon.description": {
+    "en": "Summon Cresselia"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.love_is_in_the_air.title": {
+    "en": "Love is in the Air"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.love_is_in_the_air.description": {
+    "en": "Summon Enamorus"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.magic_flute.title": {
+    "en": "Magic Flute"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.magic_flute.description": {
+    "en": "Obtain the Celestica Flute"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.marshadow.title": {
+    "en": "Marshadow"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.marshadow.description": {
+    "en": "Summon Marshadow"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.meloetta.title": {
+    "en": "Meloetta"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.meloetta.description": {
+    "en": "Summon Meloetta"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.monster_under_the_bed.title": {
+    "en": "Monster under the bed"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.monster_under_the_bed.description": {
+    "en": "Have a nightmare"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.not_forgotten.title": {
+    "en": "Not Forgotten!"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.not_forgotten.description": {
+    "en": "Craft a GS Ball"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.pre_packaged.title": {
+    "en": "Pre-Packaged"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.pre_packaged.description": {
+    "en": "Craft a Meltan Box"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.problem_prevention_device.title": {
+    "en": "Problem Prevention Device"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.problem_prevention_device.description": {
+    "en": "Summon Zamazenta"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.problem_solving_device.title": {
+    "en": "Problem Solving Device"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.problem_solving_device.description": {
+    "en": "Summon Zacian"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.red_eyes_black_dragon.title": {
+    "en": "Red Eyes Black Dragon"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.red_eyes_black_dragon.description": {
+    "en": "Summon the Dragon of Ideals Zekrom"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.red_means_go.title": {
+    "en": "Red means go"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.red_means_go.description": {
+    "en": "Craft a Red Chain"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.renegade_platinum.title": {
+    "en": "Renegade Platinum"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.renegade_platinum.description": {
+    "en": "Summon Giratina"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.ring_delivery_service.title": {
+    "en": "Ring Delivery Service"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.ring_delivery_service.description": {
+    "en": "Summon Hoopa"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.root.title": {
+    "en": "A Legendary Call"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.root.description": {
+    "en": "Craft the Arc Phone"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.shining_pearl.title": {
+    "en": "Shining Pearl"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.shining_pearl.description": {
+    "en": "Summon Palkia"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.small_victory.title": {
+    "en": "Small Victory"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.small_victory.description": {
+    "en": "Summon Victini"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.so_many_choices.title": {
+    "en": "So Many Choices"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.so_many_choices.description": {
+    "en": "Obtain a PokéTreat Box"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.someone_cooked_here.title": {
+    "en": "Someone Cooked Here"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.someone_cooked_here.description": {
+    "en": "Cook the Curry of Justice"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.someone_lost_their_wallet.title": {
+    "en": "Someone Lost Their Wallet"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.someone_lost_their_wallet.description": {
+    "en": "Find a Liberty Pass"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.soul_dew_o.title": {
+    "en": "Soul Dew-o"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.soul_dew_o.description": {
+    "en": "Summon Latias or Latios"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.step_by_step.title": {
+    "en": "Step by Step"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.step_by_step.description": {
+    "en": "Find the footprints of a Sword of Justice"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.suspisciously_sweet_dreams.title": {
+    "en": "Suspiciously Sweet Dreams"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.suspisciously_sweet_dreams.description": {
+    "en": "Have a sweet dream"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.sweet_dreams_are_made_of_this.title": {
+    "en": "Sweet Dreams are made of this"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.sweet_dreams_are_made_of_this.description": {
+    "en": "Craft a Dream Catcher"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_beads_of_ruin.title": {
+    "en": "The Beads of Ruin"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_beads_of_ruin.description": {
+    "en": "Summon Chi-Yu"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_beast_master.title": {
+    "en": "The Beast Master"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_beast_master.description": {
+    "en": "Obtain a Rainbow Feather"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_cat_is_out_of_the_bag.title": {
+    "en": "The Cat Is Out Of The Bag"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_cat_is_out_of_the_bag.description": {
+    "en": "Summon Cosmog"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_darkest_day.title": {
+    "en": "The Darkest Day"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_darkest_day.description": {
+    "en": "Summon Eternatus"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_original_master_ball.title": {
+    "en": "The Original Master Ball"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_original_master_ball.description": {
+    "en": "Obtain an Ancient Origin Ball"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_sword_of_ruin.title": {
+    "en": "The Sword of Ruin"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_sword_of_ruin.description": {
+    "en": "Summon Chien-Pao"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_tablet_of_ruin.title": {
+    "en": "The Tablet of Ruin"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_tablet_of_ruin.description": {
+    "en": "Summon Wo-Chien"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_unicorns_out_of_the_bag.title": {
+    "en": "The Unicorn's out of the bag"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_unicorns_out_of_the_bag.description": {
+    "en": "Summon Keldeo"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_vessel_of_ruin.title": {
+    "en": "The Vessel of Ruin"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.the_vessel_of_ruin.description": {
+    "en": "Summon Ting-Lu"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.traces_of_truth_and_ideals.title": {
+    "en": "Traces of Truth and Ideals"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.traces_of_truth_and_ideals.description": {
+    "en": "Get a Lightstone or Darkstone Shard"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.unpackaged.title": {
+    "en": "Unpackaged"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.unpackaged.description": {
+    "en": "Summon Meltan"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.unsealing_a_great_evil.title": {
+    "en": "Unsealing a Great Evil"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.unsealing_a_great_evil.description": {
+    "en": "Find an Ominous Stake"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.upgrades_people_upgrades.title": {
+    "en": "Upgrades, People, Upgrades"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.upgrades_people_upgrades.description": {
+    "en": "Buy a system upgrade for the Arc Phone"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.where_it_all_began.title": {
+    "en": "Where it all began"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.where_it_all_began.description": {
+    "en": "Enter the Hall of Origin"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.xerneas.title": {
+    "en": "Xerneas"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.xerneas.description": {
+    "en": "Summon Xerneas"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.yveltal.title": {
+    "en": "The Dark Wings Descend"
+  },
+  "pokeverie_ptbr.advancement.legendarymonuments.yveltal.description": {
+    "en": "Summon Yveltal"
+  }
+}

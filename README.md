@@ -23,8 +23,8 @@ O jogo abre no idioma **Português (Brasil)**. A regra é simples: **tudo o que 
 | **Cobblemon** | Menus, Pokédex, mensagens de batalha, tipos (Fogo, Sombrio…), habilidades, naturezas (Rígida, Ingênua…), status e a **descrição** dos golpes e das habilidades. |
 | **Itens e blocos** | Todos, exceto Poké Balls e TM/TR/HM (veja abaixo). Usam o nome oficial do Minecraft e do Cobblemon quando existe (Doce Raro, Reviver, Menta Rígida, Ardósia…). As Frutas usam os nomes da lista em [`FRUTAS.md`](translation/FRUTAS.md) (Fruta Laran, Fruta Pêsso…). |
 | **Minecraft** | A tradução oficial do jogo. |
-| **Outros mods** | Interface, itens, mensagens e livros-guia dos demais mods, inclusive as telas de configuração dos mods que o jogador costuma abrir (Cobblemon, Pokéverie, Distant Horizons, Xaero, JEI, Jade, Waystones, Sodium…). |
-| **Textos fixos no código** | Traduzidos pelo complemento `pokeverie-ptbr`: nomes dos NPCs das estruturas (Enfermeira Joy, Atendente do Poké Mart…), classe dos treinadores do RCT (o nome próprio fica), placas, livros e nomes de itens das estruturas, categorias das lojas, contatos do MineChat e rótulos do Party Extras. |
+| **Outros mods** | Interface, itens, mensagens, conquistas e livros-guia dos demais mods, inclusive as telas de configuração dos mods que o jogador costuma abrir (Cobblemon, Pokéverie, Distant Horizons, Xaero, JEI, Jade, Waystones, Sodium…). |
+| **Textos fixos no código** | Traduzidos pelo complemento `pokeverie-ptbr`: nomes dos NPCs das estruturas (Enfermeira Joy, Atendente do Poké Mart…), classe dos treinadores do RCT (o nome próprio fica), placas, livros e nomes de itens das estruturas, conquistas do Legendary Monuments e do CobbleBash, categorias das lojas, contatos do MineChat e rótulos do Party Extras. |
 | **Lugares do Pokéverie** | Os que só existem na história: Cidade de Lapilaz, Salão das Provações, Instituto de Pesquisa, Salão de Kitakami, Santuário de Ilex, Ilha da Liberdade… |
 
 ### 🔒 Fica em inglês de propósito

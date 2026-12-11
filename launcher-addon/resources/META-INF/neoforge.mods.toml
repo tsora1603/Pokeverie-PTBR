@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "pokeverie_ptbr"
-version = "1.0.18"
+version = "1.0.19"
 displayName = "Pokéverie PT-BR"
 description = 'Brazilian Portuguese translation of Pokéverie: texts the resource pack cannot reach and layout for the longer Portuguese labels.'
 
