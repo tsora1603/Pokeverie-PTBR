@@ -193,7 +193,11 @@
       ]
     },
     "badgebox": {
-      "priority": 2
+      "_doc": "A caixa sem fita é traduzida no namespace pokeverie para sobrescrever o texto do pack i18n do Core.",
+      "priority": 2,
+      "exclude": [
+        "^item\\.badgebox\\.badgesbox$"
+      ]
     },
     "cobblenav": {
       "priority": 2,

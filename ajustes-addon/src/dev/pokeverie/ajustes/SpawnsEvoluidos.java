@@ -2,19 +2,20 @@ package dev.pokeverie.ajustes;
 
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies;
 import com.cobblemon.mod.common.api.pokemon.evolution.PreEvolution;
+import com.cobblemon.mod.common.api.spawning.detail.PokemonHerdSpawnDetail;
 import com.cobblemon.mod.common.api.spawning.detail.PokemonSpawnDetail;
 import com.cobblemon.mod.common.api.spawning.detail.SpawnDetail;
 import com.cobblemon.mod.common.api.spawning.detail.SpawnPool;
 import com.cobblemon.mod.common.pokemon.Species;
 import java.util.Locale;
+import java.util.function.Predicate;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * Pokémon evoluídos aparecem bem menos na natureza: os spawns deles nos grupos "common" e "uncommon"
- * passam para o grupo "rare" (0,5% das tentativas de spawn, contra 94% do "common"), com o mesmo peso
- * de antes. Ficam de fora as evoluções de bebês (Pikachu, Marill, Lucario...), que nos jogos são a forma
- * comum da espécie; o Lucario é a exceção: fica no grupo raro com peso bem menor (fora do CobbleSafari). Roda a cada recarga dos spawns, antes do Cobblemon pré-calcular os grupos.
+ * Spawns comuns ou incomuns que podem gerar um evoluído passam para a categoria rara, tanto os
+ * individuais quanto os de grupo. Evoluções de bebês como Pikachu e Marill mantêm a categoria
+ * original. O Lucario selvagem fica com peso reduzido na categoria rara, fora do CobbleSafari.
  */
 public final class SpawnsEvoluidos {
     private static final Logger LOGGER = LoggerFactory.getLogger("pokeverie_ajustes");
@@ -29,20 +30,20 @@ public final class SpawnsEvoluidos {
             int moved = 0;
             int lucario = 0;
             for (SpawnDetail detail : pool.getDetails()) {
-                if (!(detail instanceof PokemonSpawnDetail pokemon)) {
+                String bucket = detail.getBucket();
+                boolean commonOrUncommon = "common".equals(bucket) || "uncommon".equals(bucket);
+                if (detail instanceof PokemonHerdSpawnDetail && !commonOrUncommon && !"rare".equals(bucket)) {
+                    // Preserva categorias especiais de grupos, como os chefes Alpha.
                     continue;
                 }
-                if (isLucario(pokemon.getPokemon().getSpecies()) && (detail.getId() == null || !detail.getId().contains("safari"))) {
+                if ((detail.getId() == null || !detail.getId().contains("safari"))
+                        && containsSpecies(detail, SpawnsEvoluidos::isLucario)) {
                     detail.setBucket("rare");
                     detail.setWeight(detail.getWeight() * LUCARIO_WEIGHT);
                     lucario++;
                     continue;
                 }
-                String bucket = detail.getBucket();
-                if (!"common".equals(bucket) && !"uncommon".equals(bucket)) {
-                    continue;
-                }
-                if (evolved(pokemon.getPokemon().getSpecies())) {
+                if (commonOrUncommon && containsSpecies(detail, SpawnsEvoluidos::evolved)) {
                     detail.setBucket("rare");
                     moved++;
                 }
@@ -51,6 +52,17 @@ public final class SpawnsEvoluidos {
         } catch (Throwable error) {
             LOGGER.warn("Não foi possível deixar os spawns de evoluídos raros", error);
         }
+    }
+
+    private static boolean containsSpecies(SpawnDetail detail, Predicate<String> matches) {
+        if (detail instanceof PokemonSpawnDetail pokemon) {
+            return matches.test(pokemon.getPokemon().getSpecies());
+        }
+        if (detail instanceof PokemonHerdSpawnDetail herd) {
+            return herd.getHerdablePokemon().stream()
+                    .anyMatch(member -> matches.test(member.getPokemon().getSpecies()));
+        }
+        return false;
     }
 
     private static boolean isLucario(String name) {

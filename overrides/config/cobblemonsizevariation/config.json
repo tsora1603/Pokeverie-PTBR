@@ -1,5 +1,5 @@
 {
-  "sizeModificationChance": 0.5,
+  "sizeModificationChance": 0.0,
   "preventShoulderMountSize": 1.5,
   "preventRidingMinSize": 0.2,
   "preventRidingMaxSize": 2.1,

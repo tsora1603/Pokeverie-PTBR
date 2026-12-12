@@ -62,6 +62,8 @@
   "shinyNoticeParticlesDistance": 24.0,
   "captureCalculator": "cobblemon",
   "playerDamagePokemon": true,
+  "pokemonIntrinsicSizeMin": 1.0,
+  "pokemonIntrinsicSizeMax": 1.0,
   "appleLeftoversChance": 0.025,
   "maxRootsInArea": 9,
   "bigRootPropagationChance": 0.5,

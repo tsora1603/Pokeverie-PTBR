@@ -1,26 +1,27 @@
 package dev.pokeverie.ajustes.mixin;
 
 import com.mojang.blaze3d.platform.Window;
-import dev.pokeverie.ajustes.QuestTrackerBounds;
+import dev.pokeverie.ajustes.QuestHudBounds;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.function.Supplier;
-import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
+import org.spongepowered.asm.mixin.injection.ModifyArgs;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.invoke.arg.Args;
 
 /**
- * Mensagens recentes do MineChat: do lado direito, começam logo abaixo do quadro
- * de missões do Arc Quest em vez de ficar atrás dele, e só entram as que couberem
- * até o fim da tela. O balão de fala vai para baixo da última mensagem (a altura
+ * Mensagens recentes do MineChat: quando dividem a mesma faixa horizontal,
+ * começam abaixo do painel ou da notificação do Arc Quest, até o fim da tela.
+ * O balão de fala vai para baixo da última mensagem (a altura
  * da lista é medida no quadro anterior).
  */
 @Mixin(targets = "net.shelmarow.mine_chat.chat.hud.MineChatHudRenderer", remap = false)
 abstract class MineChatRecentMessagesMixin {
-    /** Respiro entre o quadro de missões e a primeira mensagem. */
+    /** Respiro entre o Arc Quest e a primeira mensagem. */
     @Unique
     private static final float pokeverieAjustes$GAP = 3F;
     /** O MineChat desenha o balão de y + 16 a y + 32 e começa as mensagens em y + 32. */
@@ -48,23 +49,21 @@ abstract class MineChatRecentMessagesMixin {
 
     // Primeiro translate do render: o balão de fala, em (x, y). Decide onde a lista começa
     // e põe o balão logo abaixo da última mensagem.
-    @ModifyArg(method = "render", require = 0, index = 1, at = @At(value = "INVOKE",
+    @ModifyArgs(method = "render", require = 0, at = @At(value = "INVOKE",
         target = "Lcom/mojang/blaze3d/vertex/PoseStack;translate(FFF)V", ordinal = 0))
-    private float pokeverieAjustes$icon(float y) {
+    private void pokeverieAjustes$icon(Args position) {
+        float x = position.get(0);
+        float y = position.get(1);
         float listHeight = pokeverieAjustes$listed ? pokeverieAjustes$height * pokeverieAjustes$size() : 0F;
         pokeverieAjustes$listed = false;
         float top = y + pokeverieAjustes$ICON_TOP + pokeverieAjustes$ICON_HEIGHT;
-        if (pokeverieAjustes$mirrored()) {
-            // Com o MineChat espelhado, a lista ocupa 128 de largura a 4 da borda direita
-            int width = Minecraft.getInstance().getWindow().getGuiScaledWidth();
-            double bottom = QuestTrackerBounds.bottomOver(width - 132.0, width - 4.0);
-            if (!Double.isNaN(bottom)) {
-                top = Math.max(top, (float) bottom + pokeverieAjustes$GAP);
-            }
+        double bottom = QuestHudBounds.bottomOver(x, x + 128.0);
+        if (!Double.isNaN(bottom)) {
+            top = Math.max(top, (float) bottom + pokeverieAjustes$GAP);
         }
         pokeverieAjustes$listTop = top;
         float gap = listHeight > 0F ? pokeverieAjustes$ICON_GAP : 0F;
-        return top + listHeight + gap - pokeverieAjustes$ICON_TOP;
+        position.set(1, top + listHeight + gap - pokeverieAjustes$ICON_TOP);
     }
 
     // Terceiro translate do render: o início da lista de mensagens, em (x, y + 32)
@@ -124,12 +123,6 @@ abstract class MineChatRecentMessagesMixin {
     private static void pokeverieAjustes$grow(float fadeIn) {
         pokeverieAjustes$height = Math.max(pokeverieAjustes$height,
             pokeverieAjustes$messageY + fadeIn * pokeverieAjustes$MESSAGE_HEIGHT);
-    }
-
-    @Unique
-    private static boolean pokeverieAjustes$mirrored() {
-        Object value = pokeverieAjustes$config("MIRRORED");
-        return value instanceof Boolean mirrored && mirrored;
     }
 
     @Unique
